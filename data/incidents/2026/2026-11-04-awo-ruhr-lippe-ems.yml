@@ -1,0 +1,81 @@
+id: 2026-11-04-awo-ruhr-lippe-ems
+organization: awo-ruhr-lippe-ems
+title:
+  de: Unbefugter Zugriff auf einen Dateiserver und Drohung mit Veröffentlichung von Daten
+  en: Unauthorized access to a file server and threat to publish data
+summary:
+  de: >-
+    Der AWO Unterbezirk Ruhr-Lippe-Ems mit Sitz in Kamen machte am 4. November
+    2026 einen Cyberangriff bekannt. Nach Angaben des Verbands drangen
+    Unbekannte in Teile der IT ein und verschafften sich unberechtigten Zugriff
+    auf interne Dateien eines Dateiservers; der Angriff wurde am 1. November
+    2026 bemerkt. Die betroffenen Systeme wurden abgeschaltet, eine Spezialfirma
+    wurde beauftragt, der Verband erstattete Anzeige und meldete den Vorfall der
+    Datenschutzaufsicht in Nordrhein-Westfalen. Die Einrichtungen blieben nach
+    Angaben des Verbands geöffnet. Die Täter drohen laut dem Verband mit einer
+    Veröffentlichung der Daten im Darknet; der beauftragte Dienstleister
+    bestätigte dem WDR am 12. November 2026 ein Erpresserschreiben.
+  en: >-
+    The AWO Unterbezirk Ruhr-Lippe-Ems, a welfare association based in Kamen,
+    made a cyberattack public on 4 November 2026. According to the association,
+    unknown attackers penetrated parts of its IT and gained unauthorized access
+    to internal files on a file server; the attack was noticed on 1 November
+    2026. The affected systems were shut down, a specialist firm was engaged,
+    and the association filed a criminal complaint and reported the incident to
+    the data protection authority of North Rhine-Westphalia. According to the
+    association, its facilities remained open. According to the association,
+    the attackers threaten to publish the data on the darknet; the engaged
+    service provider confirmed an extortion letter to WDR on 12 November 2026.
+disclosedOn: "2026-11-04"
+occurred:
+  from: "2026-11-01"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Der Verband nennt rund 170 Einrichtungen und Dienste, deren Betrieb
+      weiterlief; einzelne Abläufe wie E-Mail oder Terminvergabe waren
+      eingeschränkt. Betroffen sind nach Angaben des Verbands überwiegend
+      interne Verwaltungsunterlagen, darunter möglicherweise Unterlagen mit
+      Angaben zu Nutzern der Angebote. Laut Westfälischem Anzeiger vom 19.
+      November 2026 wurden auch Bankverbindungen, Gesundheitsdaten und
+      Zugangscodes zu Wohnungen von Privatpersonen kopiert. Eine Zahl
+      betroffener Personen nennt keine Quelle. Laut dem beauftragten
+      Dienstleister verhandelt der Verband nicht mit den Tätern.
+    en: >-
+      The association states about 170 facilities and services, which kept
+      operating; individual processes such as email or appointment scheduling
+      were restricted. According to the association, mainly internal
+      administrative documents are affected, possibly including documents with
+      information on users of its services. According to Westfälischer Anzeiger
+      of 19 November 2026, bank details, health data and access codes to homes
+      of private individuals were also copied. No source gives a number of
+      affected people. According to the engaged service provider, the
+      association does not negotiate with the attackers.
+sources:
+  - title: "Fragen und Antworten zum Cyberangriff auf die AWO Ruhr-Lippe-Ems"
+    publisher: AWO Unterbezirk Ruhr-Lippe-Ems
+    url: https://awo-rle.de/fragen-und-antworten-zum-cyberangriff-auf-die-awo-ruhr-lippe-ems/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf die AWO Ruhr-Lippe-Ems: IT-Systeme abgeschaltet"
+    publisher: KamenWeb.de
+    url: https://www.kamen-web.de/index.php/nachrichten/43547-cyberangriff-auf-die-awo-ruhr-lippe-ems-it-systeme-abgeschaltet.html
+    kind: media
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+  - title: "Nach Cyberattacke: Unbekannte Täter erpressen die AWO"
+    publisher: WDR
+    url: https://www1.wdr.de/nrw/ruhrgebiet/kreis-unna/awo-cyberangriff-ruhr-lippe-ems-100.html
+    kind: media
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf Awo: Hacker erbeuten Türcodes und Gesundheitsdaten"
+    publisher: Westfälischer Anzeiger
+    url: https://www.wa.de/hamm/cyberangriff-auf-awo-hacker-erbeuten-tuercodes-und-gesundheitsdaten-94598559.html
+    kind: media
+    publishedOn: "2026-11-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

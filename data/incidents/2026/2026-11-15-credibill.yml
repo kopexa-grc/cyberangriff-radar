@@ -1,0 +1,68 @@
+id: 2026-11-15-credibill
+organization: credibill
+title:
+  de: Cyberangriff auf den Zahlungsdienst CrediBill
+  en: Cyberattack on the payment service CrediBill
+summary:
+  de: >-
+    Der Schweizer Zahlungsdienst CrediBill ist nach eigenen Angaben seit dem
+    11. November 2026 Ziel eines Cyberangriffs und trennte seine Systeme
+    vorsorglich vom Netz; Kunden konnten sich nicht anmelden und den Dienst
+    nicht nutzen. Eine Kundenmitteilung dazu wurde am 15. November 2026 in
+    einem Forum wiedergegeben. Laut Fintech News Switzerland vom 16. November
+    2026 fanden die Ermittler bis zum Mittag des 14. November keinen Beleg
+    für einen Datenabfluss, die jüngsten Erkenntnisse deuten nach Angaben des
+    Unternehmens jedoch auf einen unbefugten Abfluss von Daten hin. Welche
+    Daten betroffen sind, stand laut CEO Alexander Segmüller noch nicht fest.
+    Das Unternehmen meldete den Vorfall laut dem Bericht der
+    Datenschutzaufsicht und erstattete Strafanzeige.
+  en: >-
+    According to its own statement, the Swiss payment service CrediBill has
+    been the target of a cyberattack since 11 November 2026 and disconnected
+    its systems from the network as a precaution; customers could not log in
+    or use the service. A customer notice to this effect was reproduced in a
+    forum on 15 November 2026. According to Fintech News Switzerland of 16
+    November 2026, investigators had found no proof of a data outflow up to
+    midday on 14 November, but according to the company the latest findings
+    point to data having been taken without authorization. According to CEO
+    Alexander Segmüller, it was not yet clear which data is affected.
+    According to the report, the company reported the incident to the data
+    protection authority and filed a criminal complaint.
+disclosedOn: "2026-11-15"
+occurred:
+  from: "2026-11-11"
+attackTypes: [other]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Art des Angriffs nennen die Quellen nicht. Betroffen sein können
+      laut Fintech News Switzerland personenbezogene Daten wie Kontaktdaten,
+      Ausweis- und KYC-Daten und Passwort-Hashes sowie Transaktionsdaten wie
+      IBANs, Karten-Token und Rechnungen. Kartennummern speichert das
+      Unternehmen nach eigenen Angaben nicht. Die Zahl der betroffenen Kunden
+      und die Dauer des Ausfalls nennen die Quellen nicht. Nach der
+      Wiederinbetriebnahme müssen alle Nutzer ein neues Passwort setzen.
+    en: >-
+      The sources do not state the type of attack. According to Fintech News
+      Switzerland, personal data such as contact details, ID and KYC data and
+      password hashes as well as transaction data such as IBANs, card tokens
+      and bills may be affected. According to the company, it does not store
+      card numbers. The sources do not state the number of affected customers
+      or the duration of the outage. Once the service is back, all users must
+      set a new password.
+sources:
+  - title: "CrediBill Suspends Service After Cyberattack Amid Signs of Data Theft"
+    publisher: Fintech News Switzerland
+    url: https://fintechnews.ch/payments/credibill-cyberattack-swiss-data-exfiltration/87101/
+    kind: media
+    publishedOn: "2026-11-16"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattack on Credibill"
+    publisher: Swiss Forum
+    url: https://swissforum.co.uk/t/cyberattack-on-credibill/145099
+    kind: media
+    publishedOn: "2026-11-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

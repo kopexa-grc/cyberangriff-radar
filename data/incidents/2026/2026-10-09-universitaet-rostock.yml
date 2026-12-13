@@ -1,0 +1,88 @@
+id: 2026-10-09-universitaet-rostock
+organization: universitaet-rostock
+title:
+  de: Unbefugter Zugriff über das Benutzerkonto eines Studierenden
+  en: Unauthorized access via a student's user account
+summary:
+  de: >-
+    Die Universität Rostock teilte am 9. Oktober 2026 mit, dass am 6. Oktober
+    2026 ein laufender Angriff auf ihre IT-Systeme erkannt und gestoppt wurde.
+    Nach Angaben der Universität wurde ausschließlich auf einen begrenzten
+    Bereich zugegriffen, der innerhalb der Universität allgemein zugänglich
+    ist. Laut NDR vom 29. Oktober 2026 erlangten die Angreifer nach Angaben der
+    Universität Zugriff auf das Konto eines Studierenden; die Kriminalpolizei
+    Rostock ermittelt. Am 4. November 2026 erklärte die Universität nach
+    Prüfung der im Darknet veröffentlichten Daten der Gruppe „Panzer“, es seien
+    lediglich Dateien heruntergeladen worden, auf die Nutzer mit den Rechten
+    eines Studierenden zugreifen können, und Lösegeld sei nicht gefordert
+    worden. Sie stuft den Vorfall als IT-Sicherheitsvorfall mit geringer
+    Auswirkung ein.
+  en: >-
+    The University of Rostock announced on 9 October 2026 that an ongoing
+    attack on its IT systems had been detected and stopped on 6 October 2026.
+    According to the university, only a limited area was accessed that is
+    generally accessible within the university. According to NDR on 29 October
+    2026, the university said the attackers had gained access to a student's
+    account; the Rostock criminal police are investigating. On 4 November 2026,
+    after examining the data published on the darknet by the group "Panzer",
+    the university said that only files had been downloaded which users with a
+    student's rights can access, and that no ransom had been demanded. It
+    classifies the incident as an IT security incident with minor impact.
+disclosedOn: "2026-10-09"
+occurred:
+  from: "2026-10"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Nach Angaben der Universität handelt es sich bei den heruntergeladenen
+      Dateien unter anderem um Serverdateien mit Windows-Programmen und
+      technisch notwendige Daten für den Betrieb eines Mehrbenutzersystems;
+      besonders schützenswerte Daten gingen nicht verloren und es gab keinen
+      erfolgreichen Angriff auf geschützte Systeme. Laut NDR hieß es in
+      Medienberichten, die Angreifer hätten 120 Gigabyte an Daten gestohlen;
+      die Universität kommentierte das nicht. Wie die Angreifer an das Konto
+      gelangten, ist laut NDR unklar. Bereits in der Mitteilung vom 9. Oktober
+      2026 hieß es, es sei öffentlich bekannt geworden, dass möglicherweise
+      Daten kopiert wurden.
+    en: >-
+      According to the university, the downloaded files include server files
+      with Windows programs and data technically required to operate a
+      multi-user system; no data requiring special protection was lost and
+      there was no successful attack on protected systems. According to NDR,
+      media reports said the attackers had stolen 120 gigabytes of data; the
+      university did not comment on this. According to NDR, it is unclear how
+      the attackers obtained access to the account. The notice of 9 October
+      2026 already said it had become publicly known that data may have been
+      copied.
+actor:
+  name: Panzer
+  attributedBy: Panzer (own publication of data on the darknet), as stated by the University of Rostock
+sources:
+  - title: "Vermehrte Angriffsversuche auf die IT-Systeme der Universität Rostock"
+    publisher: Universität Rostock
+    url: https://www.uni-rostock.de/universitaet/kommunikation-und-aktuelles/medieninformationen/detailansicht/n/vermehrte-angriffsversuche-auf-die-it-systeme-der-universitaet-rostock-289964/
+    kind: organization
+    publishedOn: "2026-10-09"
+    accessedOn: "2026-12-13"
+  - title: "Abschließende Informationen zum IT-Vorfall an der Universität Rostock"
+    publisher: Universität Rostock
+    url: https://www.uni-rostock.de/universitaet/kommunikation-und-aktuelles/medieninformationen/detailansicht/n/abschliessende-informationen-zum-it-vorfall-an-der-universitaet-rostock-293155/
+    kind: organization
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+  - title: "Nach Hackerangriff auf Uni Rostock: Polizei ermittelt"
+    publisher: NDR
+    url: https://www.ndr.de/nachrichten/mecklenburg-vorpommern/nach-hackerangriff-auf-uni-rostock-polizei-ermittelt,hackerangriff-156.html
+    kind: media
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "Nach Hackerangriff: Uni Rostock gibt Entwarnung"
+    publisher: NDR
+    url: https://www.ndr.de/nachrichten/mecklenburg-vorpommern/rostock/nach-hackerangriff-uni-rostock-gibt-entwarnung,mvregiorostock-5220.html
+    kind: media
+    publishedOn: "2026-11-05"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"
