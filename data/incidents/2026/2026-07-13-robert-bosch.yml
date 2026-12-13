@@ -1,0 +1,57 @@
+id: 2026-07-13-robert-bosch
+organization: robert-bosch
+title:
+  de: Behauptete Erpressung durch die Gruppe D1R mit angeblich entwendeten Konstruktionsdaten
+  en: Claimed extortion by the group D1R with allegedly stolen design data
+summary:
+  de: >-
+    Die Ransomware-Gruppe D1R führte Bosch am 13. Juli 2026 auf ihrer
+    Leak-Seite im Darknet. Nach Angaben der Gruppe stammen die Daten aus einem
+    Angriff auf den Softwareanbieter Synopsys; als Beleg veröffentlichte sie
+    Beispieldateien. Synopsys erklärte gegenüber SecurityWeek, es habe keine
+    Hinweise auf unbefugten Zugriff auf Daten von Synopsys oder Kunden
+    gefunden. Bosch bestätigte oder bestritt die Behauptungen laut SecurityWeek
+    nicht und äußerte sich nicht zum Umfang; ein von SecurityWeek genannter
+    Screenshot der Gruppe stammt offenbar aus einem öffentlich verfügbaren
+    Handbuch.
+  en: >-
+    The ransomware group D1R listed Bosch on its dark web leak site on 13 July
+    2026. According to the group, the data comes from an attack on the software
+    vendor Synopsys; as proof it published sample files. Synopsys told
+    SecurityWeek that it had found no evidence of unauthorized access to data
+    of Synopsys or its customers. According to SecurityWeek, Bosch neither
+    confirmed nor denied the claims and did not comment on their scope; a
+    screenshot posted by the group appears to come from a manual that is
+    already publicly available.
+disclosedOn: "2026-07-13"
+attackTypes: [data-breach]
+status: claimed
+impact:
+  note:
+    de: >-
+      Bosch hat den Umfang nicht bestätigt. Es liegt nur die Behauptung der
+      Gruppe vor, ein Datenabfluss ist nicht belegt. Laut it-daily nannte die
+      Gruppe eine Frist von elf Tagen bis zur Veröffentlichung. Der Eintrag
+      beruht auf der breiten Berichterstattung über die Behauptung.
+    en: >-
+      Bosch has not confirmed the scope. Only the group's claim exists; a data
+      outflow is not evidenced. According to it-daily, the group set a deadline
+      of eleven days before publication. The record is based on the wide
+      coverage of the claim.
+actor:
+  name: D1R
+  attributedBy: D1R (own listing on its leak site)
+sources:
+  - title: "Hackergruppe erpresst Bosch"
+    publisher: IT-Daily
+    url: https://www.it-daily.net/shortnews/hackergruppe-erpresst-bosch
+    kind: media
+    publishedOn: "2026-07-13"
+    accessedOn: "2026-12-13"
+  - title: "Synopsys Finds No Evidence of Data Breach Following Bosch Hack Claims"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/synopsys-finds-no-evidence-of-data-breach-following-bosch-hack-claims/
+    kind: media
+    publishedOn: "2026-07-14"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

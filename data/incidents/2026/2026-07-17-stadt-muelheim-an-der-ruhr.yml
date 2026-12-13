@@ -1,0 +1,54 @@
+id: 2026-07-17-stadt-muelheim-an-der-ruhr
+organization: stadt-muelheim-an-der-ruhr
+title:
+  de: Sicherheitsvorfall über eine Schwachstelle in einer Fernzugriffssoftware
+  en: Security incident via a vulnerability in remote-access software
+summary:
+  de: >-
+    Die Stadtverwaltung Mülheim an der Ruhr wurde nach Berichten von Radio
+    Mülheim vom 17. Juli 2026 anscheinend Ziel eines Hackerangriffs, der im
+    Stadtrat am 16. Juli bekannt gemacht wurde. Nach Angaben der Stadt nutzten
+    Angreifer weltweit eine Schwachstelle in einer weit verbreiteten Software
+    für Fernzugriffe, die am Abend des 14. Juli 2026 bekannt wurde. Die Stadt
+    sperrte den Zugang zur betroffenen Software, prüfte und baute das System
+    neu auf und ersetzte lokale Passwörter vorsorglich. Das Ratsinformationssystem
+    Allris war rund eine halbe Stunde ausgefallen; die Stadt nennt dafür eine
+    vom Sicherheitsvorfall isolierte, rein technische Ursache. Nach Angaben der
+    Stadt sind keine Daten abgeflossen, Radio Mülheim hält dies nach aktuellem
+    Stand für unklar.
+  en: >-
+    According to Radio Mülheim on 17 July 2026, the city administration of
+    Mülheim an der Ruhr was apparently the target of a hacker attack, which was
+    made known in the city council on 16 July. According to the city,
+    attackers worldwide exploited a vulnerability in a widely used remote-access
+    software that became known on the evening of 14 July 2026. The city blocked
+    access to the affected software, checked and rebuilt the system and changed
+    local passwords as a precaution. The council information system Allris was
+    down for about half an hour; the city names a purely technical cause that
+    was isolated from the security incident. According to the city, no data
+    left its systems; Radio Mülheim says that, as things stand, it is unclear
+    whether data was taken.
+disclosedOn: "2026-07-17"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Die Quelle nennt die Fernzugriffssoftware nicht und gibt keinen
+      Angriffszeitpunkt an. Die Angaben der Stadt zu Datenabfluss und zur
+      Ursache des Allris-Ausfalls werden von Radio Mülheim wiedergegeben, die
+      Mitteilung der Stadt selbst lag nicht vor.
+    en: >-
+      The source does not name the remote-access software and gives no time of
+      the attack. The city's statements on data outflow and on the cause of the
+      Allris outage are relayed by Radio Mülheim; the city's own statement was
+      not available.
+sources:
+  - title: "Mülheim: Update zu Hackerangriff auf Stadtverwaltung"
+    publisher: Radio Mülheim
+    url: https://www.radiomuelheim.de/artikel/muelheim-update-zu-hackerangriff-auf-stadtverwaltung-2705900
+    kind: media
+    publishedOn: "2026-07-17"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"
