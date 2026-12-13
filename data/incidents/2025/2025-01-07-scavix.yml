@@ -1,0 +1,54 @@
+id: 2025-01-07-scavix
+organization: scavix
+title:
+  de: Unbefugter Zugriff auf eine Testdatenbank von PhoneMondo
+  en: Unauthorized access to a PhoneMondo test database
+summary:
+  de: >-
+    Scavix Software, Hersteller der Cloud-Telefoniesoftware PhoneMondo,
+    informierte Kunden nach Angaben von Borns IT- und Windows-Blog über einen
+    Cyberangriff, der am 2. Januar 2025 entdeckt wurde. Angreifer erhielten
+    Zugriff auf eine Datenbank einer Testumgebung, die der Entwicklung und dem
+    Test neuer Funktionen diente. Nach Angaben des Unternehmens wurden die Daten
+    wahrscheinlich heruntergeladen; die Produktivumgebung sei nach aktuellem
+    Stand nicht betroffen. Das Unternehmen erstattete Strafanzeige, ein
+    IT-Sicherheitsdienstleister führt eine forensische Untersuchung durch.
+  en: >-
+    According to Born's IT and Windows blog, Scavix Software, maker of the cloud
+    telephony software PhoneMondo, informed customers about a cyberattack
+    discovered on 2 January 2025. Attackers gained access to a database of a
+    test environment used for developing and testing new features. According to
+    the company, the data was probably downloaded; as of the current status,
+    the production environment is not affected. The company filed a criminal
+    complaint, and an IT security service provider is conducting a forensic
+    investigation.
+disclosedOn: "2025-01-07"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Nach der Kundeninformation, die Borns Blog wiedergibt, enthält die
+      Datenbank Nutzungshistorie, überwiegend E-Mail-Adressen von Kunden und
+      vereinzelt Namen, Postadressen und Telefonnummern aus Adressbüchern. Eine
+      Zahl betroffener Personen nennt die Quelle nicht. Die Kundeninformation
+      selbst konnte nicht auf einer Seite des Unternehmens geöffnet werden; der
+      Status beruht deshalb auf der Medienwiedergabe. Der Blogbeitrag nennt im
+      Text einmal das Jahr 2024, Überschrift und Mitteilung nennen den 2.
+      Januar 2025.
+    en: >-
+      According to the customer notice reproduced in Born's blog, the database
+      holds usage history, mostly customers' email addresses and occasionally
+      names, postal addresses and phone numbers from address books. The source
+      gives no number of affected people. The customer notice itself could not
+      be opened on a page of the company; the status therefore rests on the
+      media reproduction. The blog post mentions the year 2024 once in its body,
+      while the headline and the notice give 2 January 2025.
+sources:
+  - title: "PhoneMondo-Hersteller wurde am 2.1.2025 Opfer eines Cyberangriffs"
+    publisher: "Borns IT- und Windows-Blog"
+    url: https://borncity.com/blog/2025/01/07/phonemondo-hersteller-wurde-am-2-1-2025-opfer-eines-cyberangriffs/
+    kind: media
+    publishedOn: "2025-01-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

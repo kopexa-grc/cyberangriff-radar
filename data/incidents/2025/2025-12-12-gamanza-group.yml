@@ -1,0 +1,69 @@
+id: 2025-12-12-gamanza-group
+organization: gamanza-group
+title:
+  de: Erpressung nach Diebstahl von Daten aus einer Testumgebung
+  en: Extortion after theft of data from a test environment
+summary:
+  de: >-
+    Die Gamanza Group AG mit Sitz in Baden teilte am 12. Dezember 2025 mit,
+    Opfer einer IT-Erpressung geworden zu sein. Eine unbekannte Täterschaft
+    drohte laut Mitteilung des Unternehmens, gestohlene Daten zu
+    veröffentlichen; eine Erpresser-Mail sei am Wochenende davor eingegangen
+    und habe keine konkrete Summe genannt. Nach bisherigen Kenntnissen des
+    Unternehmens ist eine Testumgebung betroffen, in der vor allem fiktive
+    Personendaten geführt werden. Gamanza geht davon aus, dass auch 37 echte
+    Personenprofile aus dem Jahr 2019 abgeflossen sind, darunter solche von
+    Mitarbeitenden des Online-Casinos jackpots.ch. Für die Produktionsumgebungen
+    fand das Unternehmen nach eigenen Angaben bisher keine Anhaltspunkte für
+    ein Eindringen. Gamanza informierte die Behörden und die betroffenen
+    Personen.
+  en: >-
+    Gamanza Group AG, based in Baden, announced on 12 December 2025 that it had
+    become the victim of an IT extortion. According to the company's statement,
+    an unknown party threatened to publish stolen data; an extortion email had
+    arrived the weekend before and had not named a specific sum. According to
+    the company's current knowledge, a test environment that mainly holds
+    fictitious personal data is affected. Gamanza assumes that 37 real personal
+    profiles from 2019 were also taken, including those of employees of the
+    online casino jackpots.ch. According to the company, it has so far found no
+    indication that attackers entered the production environments. Gamanza
+    informed the authorities and the affected persons.
+disclosedOn: "2025-12-12"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von 37 echten Personenprofilen gibt Gamanza laut Badener
+      Tagblatt als Annahme an. Die Daten betreffen Identifikationsmerkmale wie
+      Namen, Vornamen oder Identitätsnachweise und stammen aus dem Jahr 2019
+      aus Softwaretests. Das Badener Tagblatt nennt auch Mitarbeitende des
+      Grand Casino Baden als betroffen. Gamanza übernimmt nach Angaben des
+      Unternehmens unter anderem die Kosten für neue Ausweise. Den Zeitpunkt
+      des Angriffs nennen die Quellen nicht eindeutig. Eine Mitteilung des
+      Unternehmens selbst war nicht abrufbar; die Angaben stammen aus
+      Medienberichten darüber.
+    en: >-
+      According to the Badener Tagblatt, Gamanza gives the figure of 37 real
+      personal profiles as an assumption. The data covers identifiers such as
+      surnames, first names or proof of identity, and dates from 2019 software
+      tests. The Badener Tagblatt also names employees of Grand Casino Baden as
+      affected. According to the company, Gamanza covers, among other things,
+      the cost of new ID documents. The sources do not state the time of the
+      attack unambiguously. The company's own statement could not be
+      retrieved; the information comes from media reports about it.
+sources:
+  - title: "Aargauer Software-Firma gehackt: Wieso das auch Mitarbeitende des Grand Casino betrifft"
+    publisher: Badener Tagblatt
+    url: https://www.badenertagblatt.ch/aargau/baden/aargauer-software-firma-gehackt-grand-casino-baden-betroffen-ld.4092268
+    kind: media
+    publishedOn: "2025-12-12"
+    accessedOn: "2026-12-13"
+  - title: "Ransomware-Erpresser drohen Aargauer Gaming-Firma"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/ransomware-erpresser-drohen-aargauer-gaming-firma-20251215
+    kind: media
+    publishedOn: "2025-12-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,64 @@
+id: 2025-08-06-frankenspalter
+organization: frankenspalter
+title:
+  de: Abgriff von Logfiles mit Kundendaten bei einem Dienstleister
+  en: Retrieval of log files containing customer data at a service provider
+summary:
+  de: >-
+    Frankenspalter und Kibernetik warnten Anfang August 2025 ihre Kundschaft
+    vor möglichen Betrugsversuchen, nachdem bei einem Cyberangriff auf einen
+    externen Dienstleister Kundendaten abgegriffen worden waren. Laut
+    Vaterland und W&O handelt es sich um Logfiles, in denen Versanddaten,
+    Adressen, E-Mail-Adressen und Telefonnummern von Kundinnen und Kunden
+    enthalten sein könnten. Passwörter und Zahlungsdaten sind nach der
+    Mitteilung nicht betroffen. Thomas Hagmann, Verwaltungsratspräsident von
+    Kibernetik, bestätigte den Vorfall gegenüber dem Vaterland; der Angriff
+    wurde der Kantonspolizei gemeldet.
+  en: >-
+    In early August 2025, Frankenspalter and Kibernetik warned their customers
+    of possible fraud attempts after customer data had been retrieved in a
+    cyberattack on an external service provider. According to Vaterland and
+    W&O, the data consists of log files that may contain customers' shipping
+    data, addresses, email addresses and phone numbers. According to the
+    notice, passwords and payment data are not affected. Thomas Hagmann,
+    chairman of the board of Kibernetik, confirmed the incident to Vaterland;
+    the attack was reported to the cantonal police.
+disclosedOn: "2025-08-06"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Kundinnen und Kunden ist nach den Quellen nicht
+      bekannt; die Unternehmen informierten daher vorsorglich alle Kunden. Der
+      Dienstleister wird in den Quellen nicht genannt. Die Quellen sind
+      Medienberichte über Angaben der Unternehmen; die Mitteilung der
+      Unternehmen selbst konnte nicht geöffnet werden. Der Bericht erschien am
+      6. August 2025; ob der Vorfall früher öffentlich war, nennt die Quelle
+      nicht.
+    en: >-
+      According to the sources, the number of affected customers is not known;
+      the companies therefore informed all customers as a precaution. The
+      sources do not name the service provider. The sources are media reports
+      about statements by the companies; the companies' own notice could not be
+      opened. The report appeared on 6 August 2025; the source does not state
+      whether the incident was public earlier.
+related:
+  - organization: kibernetik
+    role: partner
+sources:
+  - title: "Logfiles mit Kundendaten abgegriffen"
+    publisher: W&O
+    url: https://www.wundo.ch/artikel/logfiles-mit-kundendaten-abgegriffen/
+    kind: media
+    publishedOn: "2025-08-06"
+    accessedOn: "2026-12-13"
+  - title: "Frankenspalter und Kibernetik warnen Kunden"
+    publisher: Vaterland
+    url: https://vaterland.li/story/379565/frankenspalter-und-kibernetik-warnen-kunden
+    kind: media
+    publishedOn: "2025-08-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

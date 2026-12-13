@@ -1,0 +1,74 @@
+id: 2025-11-21-luzerner-polizei
+organization: luzerner-polizei
+title:
+  de: Unbefugter Zugriff auf Mitarbeiterdaten über eine Sicherheitslücke
+  en: Unauthorized access to employee data through a security vulnerability
+summary:
+  de: >-
+    Der Kanton Luzern teilte am 21. November 2025 mit, dass über eine
+    Sicherheitslücke in einem System der Luzerner Polizei Personendaten von
+    Beschäftigten der Luzerner Polizei und der Kantonspolizei Schwyz
+    abgeflossen sind. Das System verwaltet den mobilen Zugang für die
+    Geschäftstelefone beider Korps. Die Lücke wurde nach Angaben des Kantons am
+    31. Oktober 2025 entdeckt und am selben Tag geschlossen. Betroffen sind
+    Name, Vorname, E-Mail-Adresse und geschäftliche Festnetznummer. Nach
+    Angaben des Kantons waren die Mobiltelefone und die internen Systeme nie
+    gefährdet. Der Vorfall wurde dem Bundesamt für Cybersicherheit und den
+    Datenschutzbeauftragten beider Kantone gemeldet, die Luzerner Polizei
+    erstattete Strafanzeige gegen Unbekannt.
+  en: >-
+    The Canton of Lucerne announced on 21 November 2025 that personal data of
+    employees of the Luzerner Polizei and the Kantonspolizei Schwyz had been
+    taken through a security vulnerability in a system of the Luzerner Polizei.
+    The system manages mobile access for the business phones of both police
+    forces. According to the canton, the vulnerability was discovered on 31
+    October 2025 and closed the same day. Surname, first name, email address
+    and business landline number are affected. According to the canton, the
+    mobile phones and internal systems were never at risk. The incident was
+    reported to the Federal Office for Cybersecurity and the data protection
+    officers of both cantons, and the Luzerner Polizei filed a criminal
+    complaint against unknown persons.
+disclosedOn: "2025-11-21"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Beschäftigten nennen die Quellen nicht. Den
+      Zeitpunkt des Zugriffs nennen sie nicht; genannt wird nur der Tag, an dem
+      die Lücke entdeckt und geschlossen wurde. Der Kanton nennt keine
+      Betroffenheit weiterer Personen. Die Angreifer sind unbekannt. Die
+      Angaben des Kantons liegen als Mitteilung vor, die Medien wiedergeben;
+      eine Mitteilung des Kantons selbst war nicht abrufbar.
+    en: >-
+      The sources do not state the number of affected employees. They do not
+      state when the access took place, only the day the vulnerability was
+      discovered and closed. The canton does not name any other affected
+      persons. The attackers are unknown. The canton's statements are available
+      as a release reproduced by media; the canton's own release could not be
+      retrieved.
+related:
+  - organization: kantonspolizei-schwyz
+    role: partner
+sources:
+  - title: "Luzern und Schwyz: Sicherheitslücke führt zu Datenabfluss"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/luzern-und-schwyz-sicherheitsluecke-fuehrt-zu-datenabfluss-20251121
+    kind: media
+    publishedOn: "2025-11-21"
+    accessedOn: "2026-12-13"
+  - title: "Cyberkriminelle stehlen Daten von Polizeiangestellten"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2025-11-21/cyberkriminelle-stehlen-daten-von-polizeiangestellten
+    kind: media
+    publishedOn: "2025-11-21"
+    accessedOn: "2026-12-13"
+  - title: "Luzern/Schwyz: Hacker stehlen Personendaten von Polizisten, Lücke geschlossen"
+    publisher: Polizeinews
+    url: https://www.polizeinews.ch/2025/11/21/luzern-schwyz-hacker-stehlen-personendaten-von-polizisten-luecke-geschlossen/
+    kind: media
+    publishedOn: "2025-11-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

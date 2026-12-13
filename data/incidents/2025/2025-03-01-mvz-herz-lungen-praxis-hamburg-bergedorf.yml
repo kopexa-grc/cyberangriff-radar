@@ -1,0 +1,75 @@
+id: 2025-03-01-mvz-herz-lungen-praxis-hamburg-bergedorf
+organization: mvz-herz-lungen-praxis-hamburg-bergedorf
+title:
+  de: Ransomware-Angriff auf das Praxisinformationssystem der MVZ Herz-Lungen-Praxis Hamburg-Bergedorf
+  en: Ransomware attack on the practice information system of MVZ Herz-Lungen-Praxis Hamburg-Bergedorf
+summary:
+  de: >-
+    Nach Angaben der MVZ Herz-Lungen-Praxis Hamburg-Bergedorf verschlüsselten
+    bisher unbekannte Täter über den Jahreswechsel 2024/2025 mit Schadware das
+    Praxisinformationssystem. Die Praxis konnte danach nicht mehr auf die
+    Stamm- und Gesundheitsdaten von rund 12.000 Patientinnen und Patienten
+    zugreifen. Sie stuft den Vorfall als IT-Sicherheitsvorfall und
+    Datenschutzverletzung ein, informierte das Bundesamt für Sicherheit in der
+    Informationstechnik und den Hamburgischen Beauftragten für Datenschutz und
+    Informationsfreiheit und ließ die Daten mit der Kriminalpolizei und zwei
+    externen Unternehmen wiederherstellen. Einen Missbrauch der Daten kann die
+    Praxis nicht ausschließen, Hinweise darauf gibt es nach ihren Angaben
+    derzeit nicht. Das Hamburger Abendblatt berichtete laut moin.de, die
+    Praxis sei etwa anderthalb Wochen geschlossen gewesen.
+  en: >-
+    According to MVZ Herz-Lungen-Praxis Hamburg-Bergedorf, previously unknown
+    perpetrators encrypted the practice information system with malware over
+    the turn of the year 2024/2025. The practice was then unable to access the
+    master and health data of about 12,000 patients. It classifies the incident
+    as an IT security incident and a data protection breach, informed the
+    Federal Office for Information Security and the Hamburg Commissioner for
+    Data Protection and Freedom of Information, and had the data restored with
+    the criminal police and two external companies. The practice cannot rule
+    out misuse of the data; according to its statement, nothing currently
+    indicates it. According to moin.de, the Hamburger Abendblatt reported that
+    the practice was closed for about a week and a half.
+disclosedOn: "2025-03-01"
+occurred:
+  from: "2024-12"
+  to: "2025-01"
+attackTypes: [ransomware]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Praxis nennt ca. 12.000 Patientinnen und Patienten, auf deren Stamm-
+      und Gesundheitsdaten sie nicht mehr zugreifen konnte; die Zahl ist
+      gerundet. Ob Daten abgeflossen sind, nennen die Quellen nicht. Laut
+      b2b-cyber-security.de gingen bis dahin weder eine Lösegeldforderung ein,
+      noch fanden sich Daten auf bekannten Leak-Portalen. Das Datum der
+      Mitteilung der Praxis nennt die Seite nicht. Als Tag der Offenlegung ist
+      der Tag des frühesten geprüften Berichts (moin.de) angegeben.
+    en: >-
+      The practice states about 12,000 patients whose master and health data it
+      could no longer access; the figure is rounded. The sources do not say
+      whether data was exfiltrated. According to b2b-cyber-security.de, no
+      ransom demand had been received and no data had been found on known leak
+      portals at that point. The practice's page does not give the date of its
+      notice. The disclosure day given is the day of the earliest report
+      checked (moin.de).
+sources:
+  - title: "Hinweis zu einem IT-Sicherheitsvorfall (Unsere Praxis)"
+    publisher: MVZ Herz-Lungen-Praxis Hamburg-Bergedorf
+    url: https://herz-lungen-praxis.de/mvz-herz-lungen-praxis-hamburg-bergedorf/unsere-praxis/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Hamburg: Hacker-Angriff auf Klinik! 12.000 Menschen betroffen"
+    publisher: moin.de
+    url: https://www.moin.de/hamburg/hamburg-krankenhaus-elektronisch-angriff-id300604509.html
+    kind: media
+    publishedOn: "2025-03-01"
+    accessedOn: "2026-12-13"
+  - title: "Hacker encrypts 12.000 patient records"
+    publisher: B2B Cyber Security
+    url: https://b2b-cyber-security.de/en/hacker-verschluesselt-12-000-patientendaten/
+    kind: media
+    publishedOn: "2025-03-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"
