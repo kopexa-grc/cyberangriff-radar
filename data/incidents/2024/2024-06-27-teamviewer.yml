@@ -1,0 +1,58 @@
+id: 2024-06-27-teamviewer
+organization: teamviewer
+title:
+  de: Unbefugter Zugriff auf die Unternehmens-IT von TeamViewer
+  en: Unauthorized access to TeamViewer's corporate IT
+summary:
+  de: >-
+    TeamViewer teilte am 27. Juni 2024 mit, dass sein Sicherheitsteam am 26.
+    Juni 2024 eine Unregelmäßigkeit in der internen IT-Umgebung festgestellt
+    hatte. Nach Angaben des Unternehmens nutzten die Angreifer Zugangsdaten
+    eines Standard-Mitarbeiterkontos in der Corporate-IT-Umgebung. Am 28. Juni
+    2024 ordnete TeamViewer die Aktivität der Gruppe APT29 / Midnight Blizzard
+    zu. Laut dem Unternehmen blieb der Vorfall auf die interne Corporate-IT
+    beschränkt; Produktumgebung, Konnektivitätsplattform und Kundendaten waren
+    nicht betroffen. Am 30. Juni 2024 teilte TeamViewer mit, dass
+    Verzeichnisdaten von Beschäftigten kopiert wurden.
+  en: >-
+    TeamViewer announced on 27 June 2024 that its security team had detected an
+    irregularity in its internal IT environment on 26 June 2024. According to
+    the company, the attackers used credentials of a standard employee account
+    in the corporate IT environment. On 28 June 2024, TeamViewer attributed the
+    activity to the group APT29 / Midnight Blizzard. According to the company,
+    the incident remained limited to its internal corporate IT; the product
+    environment, the connectivity platform and customer data were not
+    affected. On 30 June 2024, TeamViewer stated that employee directory data
+    had been copied.
+disclosedOn: "2024-06-27"
+attackTypes: [unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Nach Angaben von TeamViewer wurden Verzeichnisdaten von Beschäftigten
+      kopiert, nämlich Namen, geschäftliche Kontaktdaten und verschlüsselte
+      Mitarbeiterpasswörter. Zahlen nennen die Quellen nicht.
+    en: >-
+      According to TeamViewer, employee directory data was copied, namely names,
+      corporate contact information and encrypted employee passwords. The
+      sources give no figures.
+actor:
+  name: APT29 / Midnight Blizzard
+  attributedBy: TeamViewer
+sources:
+  - title: "Update on the security incident (Trust Center statement)"
+    publisher: TeamViewer
+    url: https://www.teamviewer.com/en/resources/trust-center/statement/
+    kind: organization
+    publishedOn: "2024-06-27"
+    accessedOn: "2026-12-13"
+  - title: "TeamViewer wohl (erneut) gehackt (Juni 2024)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2024/06/28/teamviewer-wohl-erneut-gehackt-juni-2024/
+    kind: media
+    publishedOn: "2024-06-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

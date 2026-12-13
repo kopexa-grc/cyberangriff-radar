@@ -1,0 +1,59 @@
+id: 2024-04-08-genios
+organization: genios
+title:
+  de: Ransomware-Angriff auf die Wirtschaftsdatenbank GBI-Genios
+  en: Ransomware attack on the business database GBI-Genios
+summary:
+  de: >-
+    Die Angebote der GBI-Genios Deutsche Wirtschaftsdatenbank GmbH waren ab
+    dem 8. April 2024 nicht erreichbar. Das Unternehmen erklärte, es handle sich
+    um einen Ransomware-Angriff. Nach Angaben des Unternehmens verschlüsselte
+    ein externer Angreifer in der Nacht vom 6. auf den 7. April 2024 die
+    virtuellen Maschinen seiner VMware-Infrastruktur. Der Angriff galt nur den
+    eigenen Systemen und den von GBI-Genios gehosteten Internetangeboten.
+    Polizei, Bundeskriminalamt, Datenschutzaufsicht und das BSI wurden
+    informiert. Bis zum 28. Mai 2024 wurden alle Produkte und Services nach
+    Angaben des Unternehmens wieder weitgehend im Regelbetrieb betrieben.
+  en: >-
+    The services of GBI-Genios Deutsche Wirtschaftsdatenbank GmbH were
+    unreachable from 8 April 2024. The company said it was a ransomware attack.
+    According to the company, an external attacker encrypted the virtual
+    machines of its VMware infrastructure in the night from 6 to 7 April 2024.
+    The attack was aimed only at its own systems and the internet services
+    hosted by GBI-Genios. Police, the Federal Criminal Police Office, the data
+    protection authority and the BSI were informed. By 28 May 2024, according to
+    the company, all products and services had been returned to largely normal
+    operation.
+disclosedOn: "2024-04-08"
+occurred:
+  from: "2024-04-06"
+  to: "2024-04-07"
+attackTypes: [ransomware]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Nach Angaben von heise waren genios.de, ebib.genios.de und wiso-net.de
+      unerreichbar; mehrere Bibliotheken und Hochschuleinrichtungen meldeten den
+      Ausfall. Ob Daten gestohlen wurden, sagen die geöffneten Quellen nicht.
+      Die Angabe zum Regelbetrieb stammt vom Stand 28. Mai 2024 der
+      Unternehmensseite.
+    en: >-
+      According to heise, genios.de, ebib.genios.de and wiso-net.de were
+      unreachable; several libraries and university facilities reported the
+      outage. The sources opened do not say whether data was stolen. The
+      statement on normal operation is from the company page as of 28 May 2024.
+sources:
+  - title: "Cyberattacke auf GBI-Genios von April 2024"
+    publisher: GBI-Genios
+    url: https://www.gbi-genios.de/de/news-events/cyberattacke-auf-gbi-genios-von-april-2024
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Server lahmgelegt: Datenbankanbieter Genios im Visier Cyberkrimineller"
+    publisher: heise online
+    url: https://www.heise.de/news/Angriff-auf-Wissenschaftsdatenbank-Cyberkriminelle-legen-Genios-lahm-9678712.html
+    kind: media
+    publishedOn: "2024-04-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

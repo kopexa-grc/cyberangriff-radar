@@ -1,0 +1,63 @@
+id: 2024-12-03-universitaet-potsdam
+organization: universitaet-potsdam
+title:
+  de: DoS-Attacken und Ausfall der IT-Dienste an der Universität Potsdam
+  en: DoS attacks and outage of IT services at the University of Potsdam
+summary:
+  de: >-
+    Die Universität Potsdam kappte Ende November 2024 ihre Verbindung ins
+    Internet; Website und viele IT-Dienste waren zeitweise nicht erreichbar.
+    Zunächst nannte die Hochschule laut Tagesspiegel technische Probleme mit
+    der zentralen Internetverbindung. In ihrer Medieninformation vom 3.
+    Dezember 2024 erklärte sie, Hauptursache sei eine ungewöhnlich hohe Zahl von
+    DoS-Attacken gewesen, die die Firewall abgewehrt habe; die externe
+    Verbindung sei getrennt worden, um Eindringlinge fernzuhalten. Nach Angaben
+    der Universität gibt es bislang keine Hinweise auf eine Kompromittierung
+    der Bewerbungssysteme oder auf Datenverlust.
+  en: >-
+    At the end of November 2024, the University of Potsdam cut its connection
+    to the internet; the website and many IT services were temporarily
+    unavailable. According to Tagesspiegel, the university first cited
+    technical problems with its central internet connection. In its press
+    release of 3 December 2024, it stated that the main cause was an unusually
+    high number of DoS attacks, which the firewall blocked; the external
+    connection had been cut to keep intruders out. According to the
+    university, there is so far no evidence that the application systems were
+    compromised or that data was lost.
+disclosedOn: "2024-12-03"
+occurred:
+  from: "2024-11"
+attackTypes: [ddos]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  dataExfiltrated: false
+  note:
+    de: >-
+      Das Bewerbungsportal und die Informationsseiten zur Bewerbung waren
+      nicht erreichbar; die Bewerbungsfristen für zulassungsbeschränkte
+      Masterstudiengänge wurden um sieben Tage verlängert. Die Quelle der
+      Attacken war laut Universität noch unklar. Der Ausfall war bereits ab dem
+      28. November 2024 öffentlich bekannt, die Ursache DoS-Attacken
+      bestätigte die Universität erst am 3. Dezember.
+    en: >-
+      The application portal and the application information pages were
+      unavailable; application deadlines for admission-restricted master's
+      programs were extended by seven days. According to the university, the
+      source of the attacks was still unclear. The outage was publicly known
+      from 28 November 2024; the university confirmed DoS attacks as the cause
+      only on 3 December.
+sources:
+  - title: "Universität Potsdam wieder online: Großteil der IT-Dienste verfügbar"
+    publisher: Universität Potsdam
+    url: https://www.uni-potsdam.de/de/nachrichten/detail/2024-12-03-universitaet-potsdam-wieder-online-grossteil-der-it-dienste-verfuegbar
+    kind: organization
+    publishedOn: "2024-12-03"
+    accessedOn: "2026-12-13"
+  - title: "Universität Potsdam: Technische Probleme oder Opfer eines Cyberangriffs?"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2024/11/28/universitaet-potsdam-technische-probleme-oder-opfer-eines-cyberangriffs/
+    kind: media
+    publishedOn: "2024-11-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

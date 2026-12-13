@@ -1,0 +1,63 @@
+id: 2024-04-16-heinrich-heine-universitaet-duesseldorf
+organization: heinrich-heine-universitaet-duesseldorf
+title:
+  de: Unbefugter Zugriff auf das E-Klausurensystem und Abfluss von Nutzerdaten
+  en: Unauthorized access to the e-exam system and outflow of user data
+summary:
+  de: >-
+    Die Heinrich-Heine-Universität Düsseldorf teilte am 16. April 2024 mit,
+    dass Kriminelle über gestohlene Zugangsdaten einiger weniger Studierender
+    Zugriff auf das E-Klausurensystem erhielten. Mitte März hatten
+    Intrusion-Detection-Systeme den Angriff erkannt. Nach Angaben der
+    Universität gelangten die Täter über eine Sicherheitslücke in dem System an
+    sonst nicht zugängliche Daten, darunter einen Datensatz mit Nutzerdaten
+    zu mehr als 60.000 Universitätskennungen. Passwörter wurden nicht
+    entwendet. Die Universität sperrte die Zugänge innerhalb von Stunden und
+    nahm das System am Folgetag außer Betrieb; sie meldete den Vorfall der
+    Datenschutzaufsicht und erstattete Strafanzeige gegen Unbekannt.
+  en: >-
+    Heinrich Heine University Düsseldorf announced on 16 April 2024 that
+    criminals gained access to the e-exam system using stolen login credentials
+    of a few students. Intrusion detection systems had detected the attack in
+    mid-March. According to the university, the attackers reached otherwise
+    inaccessible data through a security vulnerability in the system,
+    including a dataset of user data on more than 60,000 university accounts.
+    Passwords were not taken. The university blocked the accounts within hours
+    and took the system offline the next day; it reported the incident to the
+    data protection supervisory authority and filed a criminal complaint
+    against unknown persons.
+disclosedOn: "2024-04-16"
+occurred:
+  from: "2024-03"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Universität nennt Daten zu mehr als 60.000 Universitätskennungen von
+      Studierenden, Mitarbeitenden, Alumni und Gästen (Name, E-Mail-Adresse,
+      bei Studierenden Matrikelnummer und Studienfach, bei Mitarbeitenden die
+      Strukturzugehörigkeit). Der E-Klausuren-Datensatz enthält Prüfungsfragen
+      und -antworten, Bewertungen und die Namen von rund 15.000 geprüften
+      Studierenden, jedoch nicht die Klausurnoten; die Universität schließt
+      eine Manipulation der Noten aus und sieht aktuell keinen Hinweis auf einen
+      Download dieser Daten. Der genaue Angriffszeitpunkt ist nicht angegeben.
+    en: >-
+      The university states data on more than 60,000 university accounts of
+      students, employees, alumni and guests (name, email address, for students
+      matriculation number and field of study, for employees the organizational
+      unit). The e-exam dataset contains exam questions and answers, ratings
+      and the names of about 15,000 examined students, but not the exam grades;
+      the university rules out manipulation of grades and currently sees no
+      indication that this data was downloaded. The exact time of the attack is
+      not given.
+sources:
+  - title: "Hackerangriff auf IT-Systeme der HHU"
+    publisher: Heinrich-Heine-Universität Düsseldorf
+    url: https://www.hhu.de/news-einzelansicht/hackerangriff-auf-it-systeme-der-hhu
+    kind: organization
+    publishedOn: "2024-04-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

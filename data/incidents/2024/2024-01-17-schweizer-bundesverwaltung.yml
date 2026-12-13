@@ -1,0 +1,62 @@
+id: 2024-01-17-schweizer-bundesverwaltung
+organization: schweizer-bundesverwaltung
+title:
+  de: DDoS-Angriff auf Webseiten der Bundesverwaltung
+  en: DDoS attack on websites of the federal administration
+summary:
+  de: >-
+    Am 17. Januar 2024 waren nach Angaben des Bundesamts für Cybersicherheit
+    (BACS) unter anderem einzelne Webseiten der Schweizer Bundesverwaltung
+    aufgrund eines DDoS-Angriffs zeitweise nicht erreichbar. Betroffen waren
+    die Webseiten der Departemente sowie verschiedener Ämter; das Portal
+    admin.ch war nicht betroffen. Die russlandnahe Gruppierung «NoName»
+    bekannte sich zum Angriff und nannte als Begründung die Teilnahme des
+    ukrainischen Präsidenten Selenskyj am Weltwirtschaftsforum. Nach Angaben
+    des BACS war ein solcher Angriff erwartet worden, und die
+    Sicherheitsvorkehrungen waren entsprechend umgesetzt.
+  en: >-
+    On 17 January 2024, according to the Federal Office for Cybersecurity
+    (BACS), individual websites of the Swiss federal administration, among
+    others, were temporarily unreachable because of a DDoS attack. The websites
+    of the departments and of various offices were affected; the portal
+    admin.ch was not. The group «NoName», which is close to Russia, claimed
+    the attack and gave the participation of Ukrainian President Zelensky in
+    the World Economic Forum as the reason. According to the BACS, such an
+    attack had been expected and security measures had been implemented
+    accordingly.
+disclosedOn: "2024-01-17"
+occurred:
+  from: "2024-01-17"
+attackTypes: [ddos]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  dataExfiltrated: false
+  note:
+    de: >-
+      Das BACS erklärt, bei einem DDoS-Angriff flössen keine Daten ab. Laut
+      watson und Keystone-SDA begann der Angriff vor 8 Uhr, die Seiten waren
+      unterschiedlich lange nicht erreichbar, und seit dem Nachmittag
+      funktionierte wieder alles.
+    en: >-
+      The BACS explains that no data flows out in a DDoS attack. According to
+      watson and Keystone-SDA, the attack began before 8 a.m., the sites were
+      unreachable for varying lengths of time, and everything worked again
+      from the afternoon.
+actor:
+  name: NoName057(16)
+  attributedBy: NoName (own claim), as reported by the Federal Office for Cybersecurity (BACS)
+sources:
+  - title: "Diverse Webseiten der Bundesverwaltung aufgrund eines DDoS-Angriffes kurzzeitig nicht erreichbar"
+    publisher: "Bundesamt für Cybersicherheit (BACS)"
+    url: https://www.admin.ch/de/nsb?id=99736
+    kind: authority
+    publishedOn: "2024-01-17"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf Bundesverwaltung nach Selenskyj-Besuch"
+    publisher: watson
+    url: https://www.watson.ch/schweiz/digital/784100369-cyberangriff-auf-bundesverwaltung-nach-selenskyj-besuch
+    kind: media
+    publishedOn: "2024-01-17"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,70 @@
+id: 2024-09-01-deutsche-flugsicherung
+organization: deutsche-flugsicherung
+title:
+  de: Unbefugter Zugriff auf die Bürokommunikation der Deutschen Flugsicherung
+  en: Unauthorized access to the office communications of Deutsche Flugsicherung
+summary:
+  de: >-
+    Die Deutsche Flugsicherung (DFS) machte am 1. September 2024 bekannt, dass
+    Angreifer in ihre administrative IT-Infrastruktur, die Bürokommunikation
+    der DFS GmbH, eingedrungen waren. Nach Angaben eines DFS-Sprechers
+    gegenüber der dpa fand der Angriff in der Woche davor statt, der
+    Flugverkehr war nicht betroffen, und die Sicherheitsbehörden wurden
+    informiert. Das Bundesamt für Verfassungsschutz bestätigte, den Angriff zu
+    kennen und zu bearbeiten. Am 12. Dezember 2025 ordnete die Bundesregierung
+    den Angriff vom August 2024 der Gruppe APT28 zu und erklärte, der
+    russische Militärgeheimdienst GRU trage die Verantwortung.
+  en: >-
+    Deutsche Flugsicherung (DFS), the German air navigation service provider,
+    announced on 1 September 2024 that attackers had penetrated its
+    administrative IT infrastructure, the office communications of DFS GmbH.
+    According to a DFS spokesperson speaking to dpa, the attack took place the
+    week before, air traffic was not affected, and the security authorities
+    were informed. The Federal Office for the Protection of the Constitution
+    confirmed that it knew of the attack and was working on it. On 12 December
+    2025, the German government attributed the August 2024 attack to the group
+    APT28 and stated that the Russian military intelligence service GRU bears
+    responsibility.
+disclosedOn: "2024-09-01"
+occurred:
+  from: "2024-08"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Nach Angaben der DFS war der Flugbetrieb nicht beeinträchtigt. Ob Daten
+      eingesehen wurden, war laut dpa zunächst nicht bekannt. Die erste
+      Berichterstattung vom 1. und 2. September 2024 nannte APT28 nur als
+      Medienbericht (Bayerischer Rundfunk), der Verfassungsschutz konnte zu den
+      Tätern noch nichts sagen.
+    en: >-
+      According to DFS, flight operations were not affected. According to dpa,
+      it was initially not known whether data was accessed. The first reports
+      of 1 and 2 September 2024 mentioned APT28 only as a media report
+      (Bayerischer Rundfunk); the Federal Office for the Protection of the
+      Constitution could not yet say anything about the perpetrators.
+actor:
+  name: APT28
+  attributedBy: Bundesregierung
+sources:
+  - title: "Regierungspressekonferenz vom 12. Dezember 2025"
+    publisher: Bundesregierung
+    url: https://www.bundesregierung.de/breg-de/aktuelles/regierungspressekonferenz-vom-12-dezember-2025-2399440
+    kind: authority
+    publishedOn: "2025-12-12"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf Deutsche Flugsicherung - steckt APT28 dahinter?"
+    publisher: heise online
+    url: https://www.heise.de/news/Cyberangriff-auf-Deutsche-Flugsicherung-steckt-APT28-dahinter-9853967.html
+    kind: media
+    publishedOn: "2024-09-01"
+    accessedOn: "2026-12-13"
+  - title: "Deutsche Flugsicherung räumt Cyberangriff ein"
+    publisher: CIO
+    url: https://www.cio.de/article/3699670/deutsche-flugsicherung-raeumt-cyberangriff-ein.html
+    kind: media
+    publishedOn: "2024-09-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,53 @@
+id: 2024-10-14-stewards-ch
+organization: stewards-ch
+title:
+  de: Unbefugter Zugriff auf eine Testdatenbank von Stewards.ch
+  en: Unauthorized access to a test database of Stewards.ch
+summary:
+  de: >-
+    Laut Inside IT bot ein Beitrag in einem Hackerforum ein Datenpaket des
+    Schweizer Personalvermittlers Stewards.ch mit rund 5.800 Einträgen an. Die
+    Hacker geben an, der Einbruch habe Anfang Oktober 2024 stattgefunden.
+    Stewards.ch bestätigte gegenüber Inside IT den Vorfall: Er habe sich auf
+    einem nicht aktiven System ereignet, einer Testdatenbank für ein in
+    Entwicklung befindliches Logistik-Tool. Nach Angaben des Unternehmens
+    wurde die Testplattform abgeschaltet, die Betroffenen wurden schriftlich
+    informiert, Strafanzeige gegen Unbekannt wurde erstattet und der
+    Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte informiert.
+  en: >-
+    According to Inside IT, a post in a hacker forum offered a data package of
+    the Swiss staffing agency Stewards.ch with about 5,800 entries. The hackers
+    state that the breach took place in early October 2024. Stewards.ch
+    confirmed the incident to Inside IT: it occurred on an inactive system, a
+    test database for a logistics tool under development. According to the
+    company, the test platform was shut down, those affected were informed in
+    writing, a criminal complaint against unknown persons was filed and the
+    Federal Data Protection and Information Commissioner was informed.
+disclosedOn: "2024-10-14"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl von rund 5.800 Einträgen stammt von den Hackern. Inside IT sah
+      darin Namen, Post- und E-Mail-Adressen, Telefonnummern und angeblich
+      gehashte Passwörter. Nach Angaben von Stewards.ch enthielt die
+      Datenbank überwiegend fiktive Testdaten sowie teils veraltete echte
+      Adressen und keine sensiblen Daten; die Datenbank mit überprüftem
+      Sicherheitspersonal sei davon vollständig getrennt. Wie die Angreifer
+      Zugriff erhielten, nennt die Quelle nicht.
+    en: >-
+      The figure of about 5,800 entries comes from the hackers. Inside IT saw
+      names, postal and email addresses, phone numbers and allegedly hashed
+      passwords in it. According to Stewards.ch, the database mostly contained
+      fictional test data plus some partly outdated real addresses and no
+      sensitive data; the database of vetted security personnel is completely
+      separate. The source does not state how the attackers gained access.
+sources:
+  - title: "Schweizer Personalvermittler ergreift Massnahmen nach Datenleck"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/schweizer-personalvermittler-ergreift-massnahmen-nach-datenleck-20241014
+    kind: media
+    publishedOn: "2024-10-14"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

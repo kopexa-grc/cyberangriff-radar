@@ -1,0 +1,76 @@
+id: 2024-04-25-awo-muensterland-recklinghausen
+organization: awo-muensterland-recklinghausen
+title:
+  de: Unbefugter Zugriff auf das Mailsystem der AWO Münsterland-Recklinghausen
+  en: Unauthorized access to the mail system of AWO Münsterland-Recklinghausen
+summary:
+  de: >-
+    Der AWO Unterbezirk Münsterland-Recklinghausen meldete unbefugte Zugriffe
+    auf sein Mailsystem, die nach Angaben der AWO mit Phishing-E-Mails
+    begannen. Laut Radio Vest vom 25. April 2024 öffneten Beschäftigte am
+    Wochenende eine Phishing-Mail; am Montag, dem 22. April 2024, folgte laut
+    Borns IT- und Windows-Blog ein weiterer unbefugter Zugriff. Von dem System
+    aus wurden nach Angaben der AWO rund 30.000 Phishing-Mails an einen externen
+    Verteiler und an interne Empfänger versandt. Die AWO nahm das Mailsystem
+    vom Netz; Einrichtungen waren zunächst nicht per E-Mail erreichbar. Nach
+    Angaben der AWO sind Kundendaten nicht betroffen, da sie auf getrennten
+    Servern liegen.
+  en: >-
+    The AWO district association Münsterland-Recklinghausen reported
+    unauthorized access to its mail system which, according to the AWO, began
+    with phishing emails. According to Radio Vest of 25 April 2024, employees
+    opened a phishing email over the weekend; according to Borns IT- und
+    Windows-Blog, a further unauthorized access followed on Monday, 22 April
+    2024. According to the AWO, about 30,000 phishing emails were sent from the
+    system to an external distribution list and to internal recipients. The AWO
+    took the mail system offline; facilities were initially not reachable by
+    email. According to the AWO, customer data is not affected because it is
+    stored on separate servers.
+disclosedOn: "2024-04-25"
+occurred:
+  from: "2024-04-20"
+  to: "2024-04-22"
+attackTypes: [unauthorized-access, account-takeover]
+vector: phishing
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl von rund 30.000 Phishing-Mails nennt die AWO. Laut Borns IT- und
+      Windows-Blog nannte der WDR rund 300 Einrichtungen, die per E-Mail nicht
+      erreichbar waren, und einen AWO-Sprecher, es seien lediglich
+      Mail-Passwörter abgegriffen worden. Die Mitteilungen der AWO tragen kein
+      Datum; der Zeitraum ergibt sich aus den Medienberichten (Wochenende vor
+      dem 22. April 2024 bis Montag, 22. April 2024).
+    en: >-
+      The figure of about 30,000 phishing emails is given by the AWO. According
+      to Borns IT- und Windows-Blog, WDR named about 300 facilities that were
+      not reachable by email and an AWO spokesperson saying that only mail
+      passwords had been taken. The AWO notices carry no date; the period is
+      taken from the media reports (the weekend before 22 April 2024 to Monday,
+      22 April 2024).
+sources:
+  - title: "Vorsicht vor Spam- und Phishing-Mails"
+    publisher: AWO Unterbezirk Münsterland-Recklinghausen
+    url: https://www.awo-msl-re.de/organisation/meldungen/vorsicht-vor-spam-und-phishing-mails
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Unterbezirk wieder per E-Mail erreichbar"
+    publisher: AWO Unterbezirk Münsterland-Recklinghausen
+    url: https://www.awo-msl-re.de/organisation/meldungen/unterbezirk-wieder-per-e-mail-erreichbar
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Hackerangriff auf AWO-Einrichtungen im Kreis Recklinghausen"
+    publisher: Radio Vest
+    url: https://www.radiovest.de/artikel/hackerangriff-auf-awo-einrichtungen-im-kreis-recklinghausen-1968461
+    kind: media
+    publishedOn: "2024-04-25"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf AWO Kreis Recklinghausen und Münsterland"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2024/04/26/cyberangriff-auf-awo-kreis-recklinghausen-und-mnsterland/
+    kind: media
+    publishedOn: "2024-04-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

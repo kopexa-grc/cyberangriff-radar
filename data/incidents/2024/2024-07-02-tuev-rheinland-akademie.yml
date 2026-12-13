@@ -1,0 +1,51 @@
+id: 2024-07-02-tuev-rheinland-akademie
+organization: tuev-rheinland-akademie
+title:
+  de: Unbefugter Zugriff auf Teilbereiche des Schulungsnetzwerks
+  en: Unauthorized access to parts of the training network
+summary:
+  de: >-
+    Die TÜV Rheinland Akademie GmbH teilte am 2. Juli 2024 mit, dass es im Juni
+    2024 einen unbefugten Zugriff auf Teilbereiche ihres Schulungsnetzwerks
+    gegeben habe. Nach Angaben des Unternehmens wurde das betroffene
+    Netzwerksegment nach der Entdeckung deaktiviert; das Unternehmensnetzwerk
+    von TÜV Rheinland und das übrige Schulungsnetzwerk waren nicht betroffen.
+    Zugleich bestätigte die Akademie, dass bei dem Angriff Daten abgeflossen
+    sind, darunter Weiterbildungsinhalte, Raumreservierungsinformationen und
+    möglicherweise Zugangsdaten für Schulungen. Hinweise auf betroffene
+    sensible personenbezogene Daten lagen nach damaligem Stand nicht vor.
+  en: >-
+    TÜV Rheinland Akademie GmbH announced on 2 July 2024 that there had been
+    unauthorized access to parts of its training network in June 2024.
+    According to the company, the affected network segment was deactivated
+    after detection; TÜV Rheinland's corporate network and the rest of the
+    training network were not affected. The academy also confirmed that data
+    was compromised in the attack, including continuing education content, room
+    reservation information and possibly login credentials for training
+    sessions. As of then, there was no evidence that sensitive personal data
+    was affected.
+disclosedOn: "2024-07-02"
+occurred:
+  from: "2024-06"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Nach Angaben der Akademie wurden die Server des Schulungsnetzwerks im Juli
+      und August 2024 neu installiert und die Verfügbarkeit damit
+      wiederhergestellt. Zahlen zum Umfang nennt die Mitteilung nicht.
+    en: >-
+      According to the academy, the servers of the training network were
+      reinstalled in July and August 2024, restoring availability. The notice
+      gives no figures on the scope.
+sources:
+  - title: "Unauthorized access to parts of the training network of TÜV Rheinland Akademie GmbH"
+    publisher: TÜV Rheinland
+    url: https://tuv.com/de-en/newsroom/press-releases/pressemitteilungen-2024/unauthorized-access-to-parts-of-tuev-rheinland-akademie-gmbh-s-training-network
+    kind: organization
+    publishedOn: "2024-07-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

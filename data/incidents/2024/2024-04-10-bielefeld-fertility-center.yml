@@ -1,0 +1,62 @@
+id: 2024-04-10-bielefeld-fertility-center
+organization: bielefeld-fertility-center
+title:
+  de: Ransomware-Angriff auf das Bielefeld Fertility Center
+  en: Ransomware attack on the Bielefeld Fertility Center
+summary:
+  de: >-
+    Das Bielefeld Fertility Center teilte am 10. April 2024 mit, dass sein
+    IT-System am 4. April 2024 Ziel eines Ransomware-Angriffs wurde. Nach
+    Angaben des Zentrums wurden die Systeme sofort heruntergefahren und eine
+    forensische Untersuchung begonnen. Laut Haller Kreisblatt ging bei der
+    Praxis ein Erpresserschreiben mit der Forderung einer hohen sechsstelligen
+    Summe ein; die Inhaberin erklärte, es sei kein Lösegeld gezahlt worden. Das
+    Landeskriminalamt NRW ermittelt. Ob Patientendaten abgeflossen sind, war
+    zum Zeitpunkt der Mitteilung nicht sicher geklärt.
+  en: >-
+    The Bielefeld Fertility Center announced on 10 April 2024 that its IT
+    system had been the target of a ransomware attack on 4 April 2024.
+    According to the center, the systems were shut down immediately and a
+    forensic investigation was started. According to the Haller Kreisblatt, the
+    practice received a ransom note demanding a high six-figure sum; the owner
+    stated that no ransom was paid. The State Criminal Police Office of North
+    Rhine-Westphalia is investigating. At the time of the announcement it was
+    not certain whether patient data had been exfiltrated.
+disclosedOn: "2024-04-10"
+occurred:
+  from: "2024-04-04"
+attackTypes: [ransomware]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  ransomPaid: false
+  note:
+    de: >-
+      Die Praxis hat laut Haller Kreisblatt einen Patientenstamm von 80.000
+      Menschen; wie viele Personen betroffen sind, nennt keine Quelle. Die
+      Mitteilung des Zentrums hält offen, ob Patientendaten betroffen sind,
+      verweist aber auf die forensische Einschätzung, dass keine Daten
+      abgeflossen seien. Laut Haller Kreisblatt hält die Forensik einen
+      Datenabfluss für eher unwahrscheinlich. Die Zahlung verneint die
+      Inhaberin gegenüber der Zeitung.
+    en: >-
+      According to the Haller Kreisblatt, the practice has a patient base of
+      80,000 people; no source states how many people are affected. The center's
+      notice leaves open whether patient data is affected but refers to the
+      forensic assessment that no data was exfiltrated. According to the Haller
+      Kreisblatt, forensics considers a data outflow rather unlikely. The owner
+      denies a payment to the newspaper.
+sources:
+  - title: "Wichtige Patienteninformation"
+    publisher: Bielefeld Fertility Center
+    url: https://www.kinderwunsch-bielefeld.de/2024/04/10/wichtige-patienteninformation/
+    kind: organization
+    publishedOn: "2024-04-10"
+    accessedOn: "2026-12-13"
+  - title: "80.000 Patienten: Cyberattacke auf Kinderwunschpraxis in Bielefeld"
+    publisher: Haller Kreisblatt
+    url: https://www.haller-kreisblatt.de/region/23827101_80.000-Patienten-Cyberattacke-auf-Kinderwunschpraxis-in-Bielefeld.html
+    kind: media
+    publishedOn: "2024-04-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

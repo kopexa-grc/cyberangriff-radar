@@ -1,0 +1,66 @@
+id: 2024-02-01-datasport
+organization: datasport
+title:
+  de: Datendiebstahl bei Datasport
+  en: Data theft at Datasport
+summary:
+  de: >-
+    Nach einem Cyberangriff auf das Schweizer Unternehmen Datasport sind
+    laut Medienberichten Daten von bis zu einer Million Hobbysportlern
+    gestohlen worden. Datasport teilte laut APA am Donnerstag, dem 1. Februar
+    2024, mit, dass der Datensatz unter anderem Namen, Telefonnummern und
+    E-Mail-Adressen enthält und in einem Hacker-Forum zum Verkauf angeboten
+    wurde. Nach Angaben des Unternehmens sind Passwörter und Zahlungsinformationen
+    nicht betroffen. Laut Netzwoche, die sich auf Aussagen des Geschäftsführers
+    gegenüber inside-it.ch beruft, entstand kurz vor dem 23. Januar 2024 eine
+    Schwachstelle, als Nutzerdaten zwischen Rechenzentren verschoben wurden;
+    das Unternehmen habe sie innert Minuten geschlossen.
+  en: >-
+    After a cyberattack on the Swiss company Datasport, data of up to one
+    million amateur athletes was stolen, according to media reports. According
+    to APA, Datasport announced on Thursday, 1 February 2024, that the data set
+    contains names, phone numbers and email addresses, among other things, and
+    was offered for sale in a hacker forum. According to the company,
+    passwords and payment information are not affected. According to
+    Netzwoche, citing statements by the managing director to inside-it.ch, a
+    vulnerability arose shortly before 23 January 2024 while user data was
+    being moved between data centers; the company said it closed it within
+    minutes.
+disclosedOn: "2024-02-01"
+occurred:
+  from: "2024-01-22"
+attackTypes: [data-breach]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahlen beruhen auf Medienberichten: derStandard (APA) nennt Daten von
+      bis zu einer Million Hobbysportlern; laut Netzwoche werden rund 1,3
+      Millionen Datensätze zum Verkauf angeboten, davon mehr als 900.000 von
+      Personen in der Schweiz. Laut Netzwoche, die sich auf watson beruft,
+      fand der Angriff am 22. Januar 2024 statt. Der Geschäftsführer erklärte
+      laut Netzwoche, die meisten der betroffenen Informationen hätten Nutzer
+      selbst auf datasport.com öffentlich gemacht.
+    en: >-
+      The figures are based on media reports: derStandard (APA) reports data of
+      up to one million amateur athletes; according to Netzwoche, about 1.3
+      million records are offered for sale, more than 900,000 of them of
+      people in Switzerland. According to Netzwoche, citing watson, the attack
+      took place on 22 January 2024. According to Netzwoche, the managing
+      director said that most of the affected information had been made public
+      by users themselves on datasport.com.
+sources:
+  - title: "Daten von bis zu einer Million Hobbysportlern wurden gehackt"
+    publisher: derStandard
+    url: https://www.derstandard.at/story/3000000205694/daten-von-bis-zu-einer-million-hobbysportlern-wurden-gehackt
+    kind: media
+    accessedOn: "2026-12-13"
+  - title: "Cyberkriminelle klauen Daten von Datasport"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2024-02-02/cyberkriminelle-klauen-daten-von-datasport
+    kind: media
+    publishedOn: "2024-02-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

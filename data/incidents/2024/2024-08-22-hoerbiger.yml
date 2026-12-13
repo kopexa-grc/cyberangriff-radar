@@ -1,0 +1,50 @@
+id: 2024-08-22-hoerbiger
+organization: hoerbiger
+title:
+  de: Ransomware-Angriff auf den Industriekonzern Hoerbiger
+  en: Ransomware attack on the industrial group Hoerbiger
+summary:
+  de: >-
+    Der Industriekonzern Hoerbiger Holding mit Sitz in Zug meldete laut Inside
+    IT vom 22. August 2024 einen Teilausfall seiner globalen IT-Systeme am 29.
+    Juli 2024. Nach Angaben des Unternehmens ergab eine forensische Analyse,
+    dass sich eine Drittpartei unbefugt Zugang verschaffte und Server
+    verschlüsselte. Die Produktion war an einigen Standorten eingeschränkt und
+    zeitweise unterbrochen; inzwischen laufen alle Standorte wieder. Hoerbiger
+    bestätigte, dass eine begrenzte Datenmenge von zwei der 800 betroffenen
+    Server abgezogen wurde.
+  en: >-
+    According to Inside IT of 22 August 2024, the industrial group Hoerbiger
+    Holding, headquartered in Zug, reported a partial failure of its global IT
+    systems on 29 July 2024. According to the company, a forensic analysis
+    showed that a third party gained unauthorized access and encrypted servers.
+    Production was restricted at some sites and temporarily interrupted; all
+    sites have since resumed operation. Hoerbiger confirmed that a limited
+    amount of data was extracted from two of the 800 affected servers.
+disclosedOn: "2024-08-22"
+occurred:
+  from: "2024-07-29"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Hoerbiger nennt eine begrenzte Datenmenge von zwei der 800 global
+      betroffenen Server. Die Gruppe Akira gibt laut Inside IT an, über 50 GB
+      erbeutet zu haben; diese Angabe ist nicht unabhängig geprüft. Ob Lösegeld
+      gezahlt wurde, wollte das Unternehmen nicht mitteilen.
+    en: >-
+      Hoerbiger states a limited amount of data from two of the 800 globally
+      affected servers. According to Inside IT, the group Akira claims to have
+      obtained more than 50 GB; this claim has not been independently
+      verified. The company declined to say whether a ransom was paid.
+sources:
+  - title: "Schweizer Industriekonzern Hoerbiger von Ransomware getroffen"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/schweizer-industriekonzern-hoerbiger-von-ransom%C2%ADware-getroffen-20240822
+    kind: media
+    publishedOn: "2024-08-22"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

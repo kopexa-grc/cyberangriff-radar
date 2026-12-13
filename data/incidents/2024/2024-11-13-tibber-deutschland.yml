@@ -1,0 +1,60 @@
+id: 2024-11-13-tibber-deutschland
+organization: tibber-deutschland
+title:
+  de: Unbefugter Zugriff auf Kundendaten im Online-Shop von Tibber
+  en: Unauthorized access to customer data in Tibber's online shop
+summary:
+  de: >-
+    Der Stromanbieter Tibber bestätigte heise security am 13. November 2024
+    einen Einbruch in seinen Online-Shop, in dem er Hardware wie den
+    Stromverbrauchsmesser Pulse verkauft. Die Daten werden seit dem 11.
+    November 2024 in einem Darknet-Forum zum Verkauf angeboten. Nach Angaben
+    von Tibber sind rund 50.000 Kunden in Deutschland betroffen; Zahlungs- und
+    Verbrauchsdaten, genaue Adressen und Passwörter wurden demnach nicht
+    erbeutet. Tibber erstattete Anzeige bei der Berliner Polizei und
+    informierte betroffene Kunden am 13. November 2024.
+  en: >-
+    The electricity provider Tibber confirmed to heise security on 13 November
+    2024 a break-in at its online shop, where it sells hardware such as the
+    Pulse electricity tracker. The data has been offered for sale in a darknet
+    forum since 11 November 2024. According to Tibber, about 50,000 customers
+    in Germany are affected; payment and consumption data, exact addresses and
+    passwords were reportedly not obtained. Tibber filed a report with the
+    Berlin police and informed affected customers on 13 November 2024.
+disclosedOn: "2024-11-13"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Tibber nennt rund 50.000 betroffene Kunden, alle in Deutschland; die
+      Zahl ist gerundet. Die Angreifer behaupten, 243.000 Datenzeilen
+      erbeutet zu haben; Tibber vermutet, dass die Abweichung auf mehrfach
+      genannte Kunden oder auf mehrere Zeilen je Kunde zurückgeht. Die Proben
+      enthielten Namen, E-Mail-Adressen, Bestellbeträge und unvollständige
+      Adressdaten. Wie die Angreifer Zugriff erhielten, nennt die Quelle
+      nicht. Die Bestätigung durch Tibber ist durch heise wiedergegeben, ein
+      eigenes Dokument von Tibber lag nicht vor.
+    en: >-
+      Tibber states about 50,000 affected customers, all in Germany; the
+      figure is rounded. The attackers claim to have obtained 243,000 data
+      rows; Tibber suggests the gap may come from customers mentioned several
+      times or from several rows per customer. The samples contained names,
+      email addresses, order amounts and incomplete address data. The source
+      does not state how the attackers gained access. Tibber's confirmation is
+      relayed by heise; no document from Tibber itself was available.
+sources:
+  - title: "Stromanbieter Tibber gehackt, 50.000 deutsche Kunden betroffen"
+    publisher: heise online
+    url: https://www.heise.de/news/Stromanbieter-Tibber-gehackt-50-000-deutsche-Kunden-betroffen-10030864.html
+    kind: media
+    publishedOn: "2024-11-13"
+    accessedOn: "2026-12-13"
+  - title: "Tibber Opfer eines Cyberangriffs, Nutzerdaten abgeflossen (Nov. 2024)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2024/11/13/tibber-opfer-eines-cyberangriffs-nutzerdaten-abgeflossen-nov-2024/
+    kind: media
+    publishedOn: "2024-11-13"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

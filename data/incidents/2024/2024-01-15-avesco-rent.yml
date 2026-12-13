@@ -1,0 +1,64 @@
+id: 2024-01-15-avesco-rent
+organization: avesco-rent
+title:
+  de: Ransomware-Angriff auf Avesco Rent
+  en: Ransomware attack on Avesco Rent
+summary:
+  de: >-
+    Inside IT berichtete am 15. Januar 2024, dass der Baumaschinenvermieter
+    Avesco Rent von der Ransomware-Gruppe Lockbit angegriffen wurde; das
+    Unternehmen bestätigte den Angriff laut dem Bericht. Der Angriff erfolgte
+    nach diesen Angaben am 24. November 2023, bemerkt wurde er erst eine Woche
+    später, als am 1. Dezember die Verschlüsselung begann. Laut der
+    Finanzchefin wurden insgesamt 75,24 Gigabyte Daten heruntergeladen, darunter
+    Kundenrechnungen und Offerten, Personaldossiers sowie Marketing- und
+    Verkaufsmaterial. Avesco Rent nahm nach eigenen Angaben keinen Kontakt zu den
+    Erpressern auf.
+  en: >-
+    On 15 January 2024, Inside IT reported that the construction equipment
+    rental company Avesco Rent had been attacked by the ransomware group
+    Lockbit; according to the report, the company confirmed the attack.
+    According to these statements, the attack took place on 24 November 2023 and
+    was noticed only a week later, when encryption began on 1 December.
+    According to the finance director, a total of 75.24 gigabytes of data was
+    downloaded, including customer invoices and offers, personnel files, and
+    marketing and sales material. According to its own statements, Avesco Rent
+    did not contact the extortionists.
+disclosedOn: "2024-01-15"
+occurred:
+  from: "2023-11-24"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Angaben stammen von der Finanzchefin gegenüber Inside IT; eine eigene
+      Mitteilung von Avesco Rent war nicht auffindbar. Lockbit forderte laut
+      Inside IT ein Lösegeld, dessen Höhe unbekannt ist. Die Verschlüsselung
+      begann nach Angaben der Quelle am 1. Dezember 2023. Netzwoche berichtet
+      am 16. Januar 2024 auf Grundlage von Inside IT, die Daten seien im
+      Darknet aufgetaucht.
+    en: >-
+      The information comes from the finance director to Inside IT; no
+      statement by Avesco Rent itself could be found. According to Inside IT,
+      Lockbit demanded a ransom whose amount is unknown. According to the
+      source, encryption began on 1 December 2023. Netzwoche reports on 16
+      January 2024, based on Inside IT, that the data appeared on the dark web.
+actor:
+  name: Lockbit
+  attributedBy: Inside IT
+sources:
+  - title: "Avesco Rent Opfer von Cyberangriff"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/avesco-rent-opfer-von-cyberangriff-20240115
+    kind: media
+    publishedOn: "2024-01-15"
+    accessedOn: "2026-12-13"
+  - title: "Lockbit-Ransomware trifft Schweizer Vermieter von Baumaschinen"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2024-01-16/lockbit-ransomware-trifft-schweizer-vermieter-von-baumaschinen
+    kind: media
+    publishedOn: "2024-01-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

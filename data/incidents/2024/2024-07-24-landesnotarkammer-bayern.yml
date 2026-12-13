@@ -1,0 +1,71 @@
+id: 2024-07-24-landesnotarkammer-bayern
+organization: landesnotarkammer-bayern
+title:
+  de: Ransomware-Angriff auf die Standesorganisationen der Notare in Bayern und der Pfalz
+  en: Ransomware attack on the professional organizations of notaries in Bavaria and the Palatinate
+summary:
+  de: >-
+    In der Nacht vom 8. auf den 9. Juli 2024 wurden nach Angaben der
+    Standesorganisationen der Notare Bayern und Pfalz (Notarkasse,
+    Landesnotarkammer Bayern, Notarkammer Pfalz und Bayerischer Notarverein)
+    Opfer eines Ransomware-Angriffs. Schadsoftware verschlüsselte Daten auf
+    einem Teil der Server, und es wurde ein Datenabfluss festgestellt. Nach
+    aktuellem Kenntnisstand sind vorrangig unstrukturierte Metadaten der
+    Datenbanken betroffen; mutmaßlich betroffen sind Namen, Büro- und
+    Privatanschriften, Geburtsdaten, Telefonnummern, E-Mail-Adressen und
+    Sozialversicherungsnummern. Die Organisationen trennten die gesamte
+    IT-Infrastruktur vom Netz, meldeten den Vorfall der Rechtsaufsichtsbehörde,
+    den Datenschutzbehörden und dem Bayerischen Landeskriminalamt und
+    beauftragten externe IT-Dienstleister mit der forensischen Analyse.
+  en: >-
+    According to the professional organizations of notaries in Bavaria and the
+    Palatinate (Notarkasse, Landesnotarkammer Bayern, Notarkammer Pfalz and
+    Bayerischer Notarverein), they became victims of a ransomware attack in the
+    night of 8 to 9 July 2024. Malware encrypted data on some of the servers,
+    and a data outflow was established. According to current knowledge, mainly
+    unstructured metadata of the databases is affected; names, office and
+    private addresses, dates of birth, phone numbers, email addresses and
+    social security numbers are presumed to be affected. The organizations
+    disconnected the entire IT infrastructure from the network, reported the
+    incident to the supervisory authority, the data protection authorities and
+    the Bavarian State Criminal Police Office, and commissioned external IT
+    service providers with the forensic analysis.
+disclosedOn: "2024-07-24"
+occurred:
+  from: "2024-07-08"
+  to: "2024-07-09"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung nennt weder die Zahl der Betroffenen noch die Datenmenge
+      und keinen Täter. Der Blog Borns IT- und Windows-Blog berichtet, die
+      Gruppe Akira nehme für sich in Anspruch, 200 GB Daten von der Notarkasse
+      und vom Bayerischen Notarverein erbeutet zu haben; das ist eine Angabe
+      der Angreifer. Die Mitteilung der Standesorganisationen trägt kein
+      Veröffentlichungsdatum; der 24. Juli 2024 ist der Tag des Blogberichts.
+    en: >-
+      The notice gives neither the number of people affected nor the volume of
+      data, and names no perpetrator. The blog Borns IT- und Windows-Blog
+      reports that the group Akira claims to have obtained 200 GB of data from
+      the Notarkasse and the Bayerischer Notarverein; this is a statement by
+      the attackers. The notice of the professional organizations carries no
+      publication date; 24 July 2024 is the day of the blog report.
+related:
+  - organization: notarkammer-pfalz
+    role: partner
+sources:
+  - title: "Betroffenenbenachrichtigung nach Art. 34 DSGVO"
+    publisher: Notare Bayern Pfalz
+    url: https://www.notare.bayern.de/presse/pressemitteilungen/betroffenenbenachrichtigung-nach-art-34-dsgvo/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Notarkammer Pfalz ist am 8. Juli 2024 Opfer der Akira-Ransomware geworden"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2024/07/24/notarkammer-pfalz-ist-am-8-juli-2024-opfer-der-akira-ransomware-geworden/
+    kind: media
+    publishedOn: "2024-07-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

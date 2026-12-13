@@ -1,0 +1,60 @@
+id: 2024-01-08-odav
+organization: odav
+title:
+  de: Malware-Angriff auf das Rechenzentrum des IT-Dienstleisters der Handwerkskammern
+  en: Malware attack on the data center of the IT provider of the Chambers of Crafts
+summary:
+  de: >-
+    Zahlreiche Handwerkskammern in Deutschland informierten ab dem 8. Januar
+    2024 über einen Sicherheitsvorfall bei ihrem IT-Dienstleister, ihre
+    Websites und Online-Services waren nicht erreichbar. Die ODAV AG aus
+    Straubing teilte am 11. Januar 2024 auf Anfrage der Mediengruppe Bayern
+    mit, sie habe einen Malware-Angriff im Rechenzentrum festgestellt und alle
+    Systeme vom Netz genommen sowie die Verbindungen zu Kunden und Partnern
+    getrennt. Nach Angaben der Mediengruppe Bayern fand der Angriff bereits am
+    5. Januar 2024 statt. Ob Daten abgeflossen sind, ließ das Unternehmen
+    offen.
+  en: >-
+    From 8 January 2024, numerous Chambers of Crafts in Germany reported a
+    security incident at their IT provider, and their websites and online
+    services were unavailable. ODAV AG of Straubing told Mediengruppe Bayern on
+    request on 11 January 2024 that it had detected a malware attack in its
+    data center and had taken all systems offline and disconnected
+    connections to customers and partners. According to Mediengruppe Bayern,
+    the attack had already taken place on 5 January 2024. The company left
+    open whether data had been exfiltrated.
+disclosedOn: "2024-01-08"
+occurred:
+  from: "2024-01-05"
+attackTypes: [malware]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Handwerkskammern nennen die geöffneten Quellen
+      nicht. Laut Handwerksblatt war ein Datenabfluss nicht ausgeschlossen und
+      die Landesdatenschutzbeauftragten waren informiert. ODAV erklärte laut
+      Passauer Neuer Presse, die zuständigen Behörden informiert zu haben und
+      eine forensische Untersuchung mit externen Experten durchzuführen.
+    en: >-
+      The sources opened do not state the number of affected Chambers of
+      Crafts. According to Handwerksblatt, a data outflow could not be ruled out
+      and the state data protection commissioners had been informed. According
+      to Passauer Neue Presse, ODAV said it had informed the competent
+      authorities and was conducting a forensic investigation with external
+      experts.
+sources:
+  - title: "Straubinger Firma bestätigt: Handwerkskammern von Cyber-Attacke betroffen"
+    publisher: Passauer Neue Presse
+    url: https://www.pnp.de/nachrichten/wirtschaft/straubinger-firma-bestaetigt-handwerkskammern-von-cyber-attacke-betroffen-15192584
+    kind: media
+    publishedOn: "2024-01-11"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheitsvorfall bei IT-Dienstleister der Handwerkskammern"
+    publisher: Handwerksblatt
+    url: https://www.handwerksblatt.de/betriebsfuehrung/hacker-angriff-auf-it-dienstleister-der-handwerkskammern
+    kind: media
+    publishedOn: "2024-01-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

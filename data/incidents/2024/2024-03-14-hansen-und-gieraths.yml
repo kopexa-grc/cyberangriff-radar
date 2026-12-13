@@ -1,0 +1,57 @@
+id: 2024-03-14-hansen-und-gieraths
+organization: hansen-und-gieraths
+title:
+  de: Cyberangriff auf Hansen & Gieraths mit Datenabfluss
+  en: Cyberattack on Hansen & Gieraths with data leak
+summary:
+  de: >-
+    Am 14. März 2024 berichtete Borns IT- und Windows-Blog, die
+    Ransomware-Gruppe BlackSuit gebe an, den IT-Dienstleister Hansen & Gieraths
+    gehackt zu haben. Laut heise online vom 15. März 2024 teilte das
+    Unternehmen mit, am 1. März Opfer eines Cyberangriffs geworden zu sein und
+    einen Abfluss von Kundendaten nicht ausschließen zu können. Auf Anfrage von
+    heise online erklärte das Unternehmen, Daten seien abgeflossen und im
+    Darknet verfügbar gemacht worden. Es untersuche den Vorfall mit
+    Strafverfolgungsbehörden und befinde sich in der forensischen Aufarbeitung.
+  en: >-
+    On 14 March 2024, Born's IT and Windows blog reported that the ransomware
+    group BlackSuit said it had hacked the IT service provider Hansen &
+    Gieraths. According to heise online on 15 March 2024, the company stated
+    that it had fallen victim to a cyberattack on 1 March and could not rule out
+    that customer data had been leaked. In response to a request from heise
+    online, the company said that data had been leaked and made available on the
+    dark web. It is investigating the incident with law enforcement and is still
+    carrying out its forensic analysis.
+disclosedOn: "2024-03-14"
+occurred:
+  from: "2024-03-01"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Art und Umfang der Daten nennen die Quellen nicht. Die Angabe zur
+      Ransomware-Gruppe beruht auf deren eigener Darstellung laut Borns IT- und
+      Windows-Blog; heise online nennt keine Gruppe.
+    en: >-
+      The sources do not state the type and volume of the data. The information
+      about the ransomware group is based on its own claim according to Born's
+      IT and Windows blog; heise online names no group.
+actor:
+  name: BlackSuit
+  attributedBy: "Selbstbezichtigung der Gruppe, wiedergegeben von Borns IT- und Windows-Blog"
+sources:
+  - title: "Hacks: Französische Arbeitsagentur, Hansen & Gieraths, Eurofleurs und mehr"
+    publisher: Borns IT- und Windows-Blog
+    url: https://www.borncity.com/blog/2024/03/14/hacks-franzsische-arbeitsagentur-hansen-gieraths-und-mehr/
+    kind: media
+    publishedOn: "2024-03-14"
+    accessedOn: "2026-12-13"
+  - title: "IT-Vorfälle: Millionen Franzosen betroffen, keine Ehre unter Kriminellen"
+    publisher: heise online
+    url: https://www.heise.de/news/Cyberangriffe-Keine-Ehre-unter-Kriminellen-Millionen-Franzosen-betroffen-9656333.html
+    kind: media
+    publishedOn: "2024-03-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

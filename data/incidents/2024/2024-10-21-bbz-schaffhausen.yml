@@ -1,0 +1,59 @@
+id: 2024-10-21-bbz-schaffhausen
+organization: bbz-schaffhausen
+title:
+  de: Ransomware-Angriff auf das Berufsbildungszentrum des Kantons Schaffhausen
+  en: Ransomware attack on the Vocational Training Centre of the Canton of Schaffhausen
+summary:
+  de: >-
+    Das Berufsbildungszentrum des Kantons Schaffhausen (BBZ) informierte am 21.
+    Oktober 2024 über einen Ransomware-Angriff vom 2. Oktober 2024, der am
+    3. Oktober entdeckt wurde. Die Angreifer blockierten laut Medienberichten
+    den Zugriff auf mehrere IT-Systeme und forderten Lösegeld. Als
+    Einfallstor diente nach Angaben des BBZ eine Sicherheitslücke in der
+    Firewall. Das BBZ zahlte nach eigenen Angaben nichts, erstattete Anzeige
+    und ließ die Systeme mit Fachleuten wiederherstellen. Ob Daten gestohlen
+    wurden, war zum Zeitpunkt der Meldung noch nicht geklärt. Die IT des
+    Kantons Schaffhausen war nicht betroffen.
+  en: >-
+    The Vocational Training Centre of the Canton of Schaffhausen (BBZ)
+    reported on 21 October 2024 a ransomware attack that took place on 2
+    October 2024 and was discovered on 3 October. According to media reports,
+    the attackers blocked access to several IT systems and demanded a ransom.
+    According to the BBZ, a security flaw in the firewall served as the entry
+    point. The BBZ says it paid nothing, filed a complaint and had the systems
+    restored with specialists. Whether data was stolen had not yet been
+    established at the time of the report. The IT of the Canton of
+    Schaffhausen was not affected.
+disclosedOn: "2024-10-21"
+occurred:
+  from: "2024-10-02"
+attackTypes: [ransomware]
+vector: vulnerability
+status: reported
+impact:
+  ransomPaid: false
+  note:
+    de: >-
+      Die Angaben beruhen auf Medienberichten über eine Mitteilung des BBZ
+      bzw. des Erziehungsdepartements; die Mitteilung selbst konnte nicht
+      geöffnet werden. Die Höhe der Forderung und die Angreifer nennen die
+      Quellen nicht. Der Unterricht fand laut Mitteilung normal statt.
+    en: >-
+      The information is based on media reports about a release by the BBZ or
+      the Department of Education; the release itself could not be opened. The
+      sources name neither the amount demanded nor the attackers. According to
+      the release, classes took place as normal.
+sources:
+  - title: "Ransomware-Angriff auf Schaffhauser Berufsschule"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/ransomware-angriff-auf-schaffhauser-berufsschule-20241021
+    kind: media
+    publishedOn: "2024-10-21"
+    accessedOn: "2026-12-13"
+  - title: "Berufsbildungszentrum Schaffhausen wird Opfer eines Cyberangriffs"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2024-10-22/berufsbildungszentrum-schaffhausen-wird-opfer-eines-cyberangriffs
+    kind: media
+    publishedOn: "2024-10-22"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

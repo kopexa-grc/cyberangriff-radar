@@ -1,0 +1,49 @@
+id: 2024-10-23-idea
+organization: idea
+title:
+  de: Ransomware-Angriff auf die Evangelische Nachrichtenagentur IDEA
+  en: Ransomware attack on the Evangelische Nachrichtenagentur IDEA
+summary:
+  de: >-
+    Die Evangelische Nachrichtenagentur IDEA in Wetzlar teilte am 23. Oktober
+    2024 mit, am frühen Morgen des 21. Oktober Opfer eines Cyberangriffs
+    geworden zu sein. Nach Angaben des Unternehmens drang eine osteuropäische
+    Hackergruppe in die IT-Infrastruktur ein und verschlüsselte die Server
+    teilweise. IDEA meldete den Vorfall den Aufsichtsbehörden und erstattete
+    Anzeige bei der Kriminalpolizei. Lösegeld wurde nach eigenen Angaben nicht
+    gezahlt; ein unbefugter Zugriff auf gespeicherte Daten lasse sich nicht
+    ausschließen.
+  en: >-
+    The Evangelische Nachrichtenagentur IDEA in Wetzlar announced on 23 October
+    2024 that it had become the victim of a cyberattack in the early morning of
+    21 October. According to the company, an Eastern European hacker group
+    entered its IT infrastructure and partly encrypted the servers. IDEA
+    reported the incident to the supervisory authorities and filed a complaint
+    with the criminal police. According to the company, no ransom was paid; it
+    cannot rule out unauthorized access to stored data.
+disclosedOn: "2024-10-23"
+occurred:
+  from: "2024-10-21"
+attackTypes: [ransomware]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  ransomPaid: false
+  note:
+    de: >-
+      Die Wochenzeitschrift IDEA erschien nach Angaben des Unternehmens einen
+      Tag verspätet, die Erreichbarkeit war eingeschränkt. Die redaktionellen
+      Angebote konnten aufrechterhalten werden. Ob Daten abgeflossen sind,
+      nennt die Quelle nicht.
+    en: >-
+      According to the company, the weekly magazine IDEA appeared one day late
+      and availability was limited. The editorial services could be maintained.
+      The source does not say whether data was exfiltrated.
+sources:
+  - title: "IDEA wurde Opfer eines Cyberangriffs"
+    publisher: IDEA
+    url: https://www.idea.de/artikel/idea-wurde-opfer-eines-cyberangriffs
+    kind: organization
+    publishedOn: "2024-10-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

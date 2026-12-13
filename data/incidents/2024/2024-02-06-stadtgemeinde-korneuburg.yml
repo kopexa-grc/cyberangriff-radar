@@ -1,0 +1,51 @@
+id: 2024-02-06-stadtgemeinde-korneuburg
+organization: stadtgemeinde-korneuburg
+title:
+  de: Ransomware-Angriff auf die Stadtgemeinde Korneuburg
+  en: Ransomware attack on the municipality of Korneuburg
+summary:
+  de: >-
+    Die Stadtgemeinde Korneuburg teilte am 6. Februar 2024 mit, dass ihre
+    IT-Abteilung in der Nacht auf Montag, den 5. Februar 2024, einen
+    Ransomware-Angriff entdeckt hatte. Vorsorglich wurde das gesamte
+    Gemeindenetzwerk heruntergefahren. Nach Angaben der Gemeinde arbeiteten die
+    Beschäftigten zunächst mit Notfall-Laptops; im Stand vom 23. Februar 2024
+    waren die betroffenen Server wieder in Betrieb. Laut aktuellem
+    Ermittlungsstand fand keine Datenexfiltration statt. Die Gemeinde erstattete
+    Anzeige; in die Ermittlungen sind das Landeskriminalamt Niederösterreich und
+    das Bundeskriminalamt eingebunden.
+  en: >-
+    The municipality of Korneuburg announced on 6 February 2024 that its IT
+    department had discovered a ransomware attack in the night to Monday, 5
+    February 2024. As a precaution, the entire municipal network was shut down.
+    According to the municipality, staff initially worked with emergency
+    laptops; as of 23 February 2024, the affected servers were operational
+    again. According to the current state of the investigation, no data was
+    exfiltrated. The municipality filed a criminal complaint; the Lower Austria
+    State Criminal Police Office and the Federal Criminal Police Office are
+    involved in the investigation.
+disclosedOn: "2024-02-06"
+occurred:
+  from: "2024-02-05"
+attackTypes: [ransomware]
+status: confirmed
+impact:
+  dataExfiltrated: false
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Gemeinde schätzt den finanziellen Schaden zum Stand 23. Februar 2024
+      auf rund 100.000 Euro. Daten vom Backupstand 27. Jänner 2024 bis zum
+      Angriff werden mit Unterstützung der Sicherheitsbehörden entschlüsselt.
+    en: >-
+      As of 23 February 2024, the municipality estimates the financial damage at
+      about 100,000 euros. Data from the backup of 27 January 2024 up to the
+      attack is being decrypted with the support of the security authorities.
+sources:
+  - title: "Cyberangriff auf Stadtgemeinde"
+    publisher: Stadtgemeinde Korneuburg
+    url: https://www.korneuburg.gv.at/Cyberangriff_auf_Stadtgemeinde
+    kind: organization
+    publishedOn: "2024-02-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

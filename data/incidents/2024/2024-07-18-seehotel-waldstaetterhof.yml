@@ -1,0 +1,53 @@
+id: 2024-07-18-seehotel-waldstaetterhof
+organization: seehotel-waldstaetterhof
+title:
+  de: Gefälschte E-Mails an Hotelgäste nach Angriff auf ein altes Gästeprogramm
+  en: Fake emails to hotel guests after an attack on an old guest program
+summary:
+  de: >-
+    Nach Berichten von Blick vom 18. Juli 2024 erhielten Gäste des Seehotels
+    Waldstätterhof in Brunnen gefälschte E-Mails im Namen des Hotels, die zur
+    Eingabe von Zahlungsdaten aufforderten. Die Hotelleitung bestätigte
+    gegenüber den Gästen, dass E-Mails in ihrem Namen versendet wurden, die
+    nicht von ihr stammten. Nach Angaben des Hoteldirektors hatte ein Angreifer
+    ein altes Programm eines externen Softwareanbieters, mit dem Gäste vor der
+    Anreise Wünsche mitteilen konnten, gehackt und reaktiviert und darüber
+    E-Mail-Adressen und künftige Aufenthalte ermittelt. Zugang zu Daten auf dem
+    Server des Hotels oder des Softwareanbieters habe der Angreifer nicht
+    gehabt, Kreditkartendaten seien in dem Programm nicht gespeichert gewesen.
+  en: >-
+    According to Blick reports of 18 July 2024, guests of the Seehotel
+    Waldstätterhof in Brunnen received fake emails in the hotel's name asking
+    them to enter payment details. The hotel management confirmed to its guests
+    that emails had been sent in its name that did not come from it. According
+    to the hotel director, an attacker had hacked and reactivated an old
+    program of an external software provider, which guests had used to share
+    requests before arrival, and used it to obtain email addresses and upcoming
+    stays. The attacker had no access to data on the hotel's or the software
+    provider's server, and no credit card data was stored in the program.
+disclosedOn: "2024-07-18"
+attackTypes: [unauthorized-access, fraud]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Laut Blick war in der ersten Hotel-Mail für alle Gäste die Empfängerliste
+      sichtbar; daraus liest Blick ab, dass mehrere Hundert Personen aus dem
+      In- und Ausland angeschrieben wurden. Das Hotel nennt keine Zahl und
+      beantwortete Fragen von Blick nicht; die Aussagen stammen aus den
+      Gästemails, die Blick zitiert.
+    en: >-
+      According to Blick, the recipient list was visible to all guests in the
+      hotel's first email; from this Blick concludes that several hundred
+      people in Switzerland and abroad were contacted. The hotel gives no
+      figure and did not answer Blick's questions; the statements come from the
+      guest emails that Blick quotes.
+sources:
+  - title: "Kriminelle hacken Luxushotel Waldstätterhof in Brunnen und zocken Gäste ab"
+    publisher: Blick
+    url: https://www.blick.ch/wirtschaft/kriminelle-hacken-luxushotel-am-vierwaldstaettersee-fieser-angriff-auf-hunderte-hotelgaeste-mit-fake-mail-id19956798.html
+    kind: media
+    publishedOn: "2024-07-18"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

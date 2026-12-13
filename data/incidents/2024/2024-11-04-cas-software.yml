@@ -1,0 +1,64 @@
+id: 2024-11-04-cas-software
+organization: cas-software
+title:
+  de: Cyberangriff auf die CAS Software AG mit Diebstahl von Unternehmensdaten
+  en: Cyberattack on CAS Software AG with theft of corporate data
+summary:
+  de: >-
+    Die CAS Software AG aus Karlsruhe teilte am 4. November 2024 mit, dass ein
+    krimineller Cyberangriff auf ihre Betriebsinfrastruktur den Betrieb
+    teilweise gestört hat; hinzu kam ein anhaltender
+    Denial-of-Service-Angriff auf die Website cas.de. Am 21. November 2024
+    erklärte das Unternehmen, die Täter hätten eine Datei im Darknet
+    veröffentlicht, die gestohlene Inhalte enthalten könne. Am 6. Dezember 2024
+    teilte CAS mit, Teile der Unternehmensdatenbanken seien angegriffen,
+    kompromittiert und teilweise gestohlen worden, und begann nach Artikel 34
+    DSGVO Betroffene zu informieren. Die zentralen Hosting-Rechenzentren
+    waren nach Angaben des Unternehmens nicht betroffen.
+  en: >-
+    CAS Software AG from Karlsruhe announced on 4 November 2024 that a criminal
+    cyberattack on its operating infrastructure had partially disrupted
+    operations; a sustained denial-of-service attack on its website cas.de was
+    added. On 21 November 2024, the company stated that the perpetrators had
+    posted a file on the darknet that might contain stolen content. On 6
+    December 2024, CAS stated that parts of its corporate databases had been
+    attacked, compromised and in part stolen, and began informing affected
+    parties under Article 34 GDPR. According to the company, the central
+    hosting data centers were not affected.
+disclosedOn: "2024-11-04"
+occurred:
+  from: "2024-10"
+attackTypes: [data-breach, ddos]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Art und Umfang der gestohlenen Daten nennt die Mitteilung nicht. Nach
+      Angaben des Unternehmens blieb der Betrieb der CAS-Lösungen bei Kunden
+      unberührt, es gab Einschränkungen etwa bei Online-Hilfe und
+      Adressanreicherung. Laut Born City reklamierte die Ransomware-Gruppe
+      Sarcoma den Angriff für sich; das Unternehmen bestätigte dies nicht. Born
+      City berichtete bereits ab dem 30. Oktober 2024 über Ausfälle bei CAS.
+    en: >-
+      The notice does not state the type and volume of the stolen data.
+      According to the company, the operation of CAS solutions at customers was
+      unaffected; there were restrictions in online help and address
+      enrichment, for example. According to Born City, the ransomware group
+      Sarcoma claimed the attack; the company did not confirm this. Born City
+      had reported outages at CAS since 30 October 2024.
+sources:
+  - title: "Information on the cyber attack on CAS Software AG"
+    publisher: CAS Software AG
+    url: https://www2.cas.de/news/operational-disruption-of-cas-software-ag-due-to-cyber-attack/
+    kind: organization
+    publishedOn: "2024-11-04"
+    accessedOn: "2026-12-13"
+  - title: "CAS Software: CRM-Systeme bestätigt Cyberangriff"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2024/11/05/cas-software-crm-systeme-bestaetigt-cyberangriff/
+    kind: media
+    publishedOn: "2024-11-05"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

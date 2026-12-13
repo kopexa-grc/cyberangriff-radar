@@ -1,0 +1,66 @@
+id: 2024-05-02-mikrona
+organization: mikrona
+title:
+  de: Ransomware-Angriff auf Mikrona
+  en: Ransomware attack on Mikrona
+summary:
+  de: >-
+    Der Schweizer Medtech-Hersteller Mikrona stellte nach Angaben des
+    Unternehmens gegenüber Inside IT am 22. April 2024 einen Cyberangriff
+    fest, den das Magazin am 2. Mai 2024 als Ransomware-Angriff meldete. Drei
+    operative Systeme waren betroffen; das ERP-System war nach 48 Stunden
+    wieder verfügbar, die übrigen Systeme liefen ab dem 26. April wieder. Die
+    Produktion war laut Unternehmen nicht betroffen, in den ersten 48 Stunden
+    kam es teilweise zu Lieferverzögerungen. Die Ransomware-Gruppe 8Base
+    bekannte sich im Darknet zum Angriff. Mikrona erklärte, nicht verhandelt
+    und kein Lösegeld bezahlt zu haben.
+  en: >-
+    According to the company, the Swiss medtech manufacturer Mikrona detected
+    a cyberattack on 22 April 2024, as it told Inside IT, which reported it as
+    a ransomware attack on 2 May 2024. Three operational systems were
+    affected; the ERP system was available again after 48 hours and the other
+    systems were running again from 26 April. According to the company,
+    production was not affected, but there were partly delivery delays in the
+    first 48 hours. The ransomware group 8Base claimed the attack on the dark
+    web. Mikrona said it had not negotiated and had not paid a ransom.
+disclosedOn: "2024-05-02"
+occurred:
+  from: "2024-04-22"
+attackTypes: [ransomware]
+status: reported
+impact:
+  operationsDisrupted: true
+  ransomPaid: false
+  note:
+    de: >-
+      Mikrona geht laut Inside IT davon aus, dass Daten abgeflossen sind, und
+      hat Betroffene nach eigenen Angaben informiert, wo erforderlich. 8Base
+      nennt nach eigenen Angaben unter anderem Geschäftsdokumente, persönliche
+      Daten und Zertifikate als erbeutet und droht mit Veröffentlichung; diese
+      Angabe der Gruppe ist nicht unabhängig bestätigt. Eine Mitteilung des
+      Unternehmens selbst wurde nicht gefunden; die Angaben stammen aus den
+      Medienberichten.
+    en: >-
+      According to Inside IT, Mikrona assumes that data was exfiltrated and
+      says it informed those affected where required. 8Base states that it
+      obtained business documents, personal data and certificates, among other
+      things, and threatens to publish them; this claim by the group is not
+      independently confirmed. No statement by the company itself was found;
+      the details come from the media reports.
+actor:
+  name: 8Base
+  attributedBy: "Eigene Angabe der Gruppe im Darknet laut Inside IT"
+sources:
+  - title: "Cyberangriff auf Schweizer Medtech-Firma"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/cyberangriff-auf-schweizer-medtech-firma-20240502
+    kind: media
+    publishedOn: "2024-05-02"
+    accessedOn: "2026-12-13"
+  - title: "Mikrona wird Ziel von Ransomware-Attacke"
+    publisher: IT-Markt
+    url: https://www.it-markt.ch/news/2024-05-06/mikrona-wird-ziel-von-ransomware-attacke
+    kind: media
+    publishedOn: "2024-05-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

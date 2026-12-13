@@ -1,0 +1,76 @@
+id: 2025-02-12-telio
+organization: telio
+title:
+  de: Ransomware-Angriff auf den Kommunikationsdienstleister Telio
+  en: Ransomware attack on the communications provider Telio
+summary:
+  de: >-
+    Telio, Anbieter von Telefon- und Fernsehsystemen für Haftanstalten mit
+    Sitz in Hamburg, hat nach Angaben von Borns IT- und Windows-Blog seit dem
+    12. Februar 2025 auf seiner Website ein Informationsschreiben nach
+    Art. 34 DSGVO an ehemalige Beschäftigte veröffentlicht. Darin räumt das
+    Unternehmen einen Sicherheitsvorfall mit unbefugtem Zugriff auf bestimmte
+    Personalakten ein. Ende Februar 2025 berichtete die Märkische Allgemeine,
+    dass Telefone und Fernseher in Brandenburger Haftanstalten abgeschaltet
+    wurden; das Justizministerium Brandenburg nannte laut Borns Blog einen
+    Ransomware-Angriff auf die IT-Infrastruktur der Telio Group als Ursache.
+    Nach Recherchen von netzpolitik.org begann der erste Angriff in der Nacht
+    vom 13. auf den 14. Januar 2025; Telio meldete ihn am 15. Januar 2025 dem
+    Hamburgischen Datenschutzbeauftragten.
+  en: >-
+    According to Born's IT and Windows blog, Telio, a Hamburg-based provider of
+    telephone and TV systems for prisons, has published an information notice
+    under Art. 34 GDPR to former employees on its website since 12 February
+    2025. In it, the company acknowledges a security incident involving
+    unauthorized access to certain personnel files. In late February 2025,
+    the Märkische Allgemeine reported that telephones and televisions in
+    Brandenburg prisons had been switched off; according to Born's blog, the
+    Brandenburg Ministry of Justice named a ransomware attack on the IT
+    infrastructure of the Telio Group as the cause. According to research by
+    netzpolitik.org, the first attack began in the night of 13 to 14 January
+    2025; Telio reported it to the Hamburg data protection authority on 15
+    January 2025.
+disclosedOn: "2025-02-12"
+occurred:
+  from: "2025-01-13"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut netzpolitik.org nannte Telio am 17. Januar 2025 etwa 265
+      betroffene Personen und schrieb am 21. Januar 2025 über ca. 160 GB
+      exfiltrierter Daten, vor allem Mitarbeiterdaten, aber auch Daten von
+      Geschäftspartnern und Kunden; die Zahlen sind gerundet. Ein zweiter
+      Angriff am ersten Februarwochenende war laut netzpolitik.org nach
+      Unterlagen aus einer Informationsfreiheitsanfrage ein Ransomware-Angriff.
+      Zu Forderung und Zahlung machte Telio laut netzpolitik.org keine
+      Angaben. Zu den Auswirkungen in Haftanstalten berichtet netzpolitik.org,
+      dass Insassen teilweise nicht telefonieren oder Guthaben aufladen
+      konnten.
+    en: >-
+      According to netzpolitik.org, Telio stated on 17 January 2025 that about
+      265 people were affected and wrote on 21 January 2025 that about 160 GB
+      had been exfiltrated, mainly employee data but also data of business
+      partners and customers; the figures are rounded. According to
+      netzpolitik.org and documents from a freedom-of-information request, a
+      second attack on the first weekend of February was a ransomware attack.
+      According to netzpolitik.org, Telio gave no information on the demand or
+      any payment. On the impact in prisons, netzpolitik.org reports that
+      inmates were in some cases unable to make calls or top up their balance.
+sources:
+  - title: "Telio Opfer einer Ransomware-Infektion - kein Telefon/TV in Gefängnissen"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/03/04/telio-opfer-einer-ransomware-infektion-kein-telefon-tv-in-gefaengnissen/
+    kind: media
+    publishedOn: "2025-03-04"
+    accessedOn: "2026-12-13"
+  - title: "Telio: Kein sicherer Anschluss hinter Gittern"
+    publisher: netzpolitik.org
+    url: https://netzpolitik.org/2025/telio-kein-sicherer-anschluss-hinter-gittern/
+    kind: media
+    publishedOn: "2025-08-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"
