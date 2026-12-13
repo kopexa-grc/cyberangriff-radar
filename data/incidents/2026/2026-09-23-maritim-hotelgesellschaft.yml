@@ -1,0 +1,60 @@
+id: 2026-09-23-maritim-hotelgesellschaft
+organization: maritim-hotelgesellschaft
+title:
+  de: Datendiebstahl beim Buchungsdienstleister iHotelier mit Gästedaten der Maritim Hotels
+  en: Data theft at booking provider iHotelier involving guest data of Maritim Hotels
+summary:
+  de: >-
+    Die Maritim Hotelgesellschaft bestätigte laut Medienberichten vom 23.
+    September 2026 einen Datenschutzvorfall bei ihrem Dienstleister iHotelier,
+    einer Buchungsanwendung von Amadeus. Dabei wurden Gästedaten aus den
+    Systemen des Dienstleisters entwendet. Maritim informierte Gäste am 17.
+    September 2026 per E-Mail und meldete den Vorfall der zuständigen
+    Datenschutzaufsichtsbehörde. Nach Angaben des Unternehmens sind keine
+    Pass-, Zahlungskarten- oder Bankdaten betroffen. Wie die Angreifer Zugang
+    erhielten, ist laut den Berichten noch Gegenstand der Untersuchung.
+  en: >-
+    According to media reports of 23 September 2026, the Maritim
+    Hotelgesellschaft confirmed a data protection incident at its service
+    provider iHotelier, a booking application from Amadeus. Guest data was
+    taken from the provider's systems. Maritim informed guests by email on 17
+    September 2026 and reported the incident to the responsible data
+    protection supervisory authority. According to the company, no passport,
+    payment card or bank data is affected. According to the reports, how the
+    attackers gained access is still under investigation.
+disclosedOn: "2026-09-23"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Maritim versandte nach eigenen Angaben 8.716 E-Mails an Gäste; eine Zahl
+      Betroffener nennen die Quellen nicht. Der Vorfall liegt beim Dienstleister
+      iHotelier; ein eigener Eintrag zu diesem Angriff besteht nicht. Die
+      Quellen sind Medienberichte, eine eigene Mitteilung von Maritim wurde
+      nicht geprüft. Der öffentliche Tag ist der Tag der frühesten geprüften
+      Berichte, die Gäste-E-Mails gingen früher raus.
+    en: >-
+      Maritim states it sent 8,716 emails to guests; the sources give no number
+      of people affected. The incident lies with the provider iHotelier; there
+      is no separate record for that attack. The sources are media reports; a
+      statement by Maritim itself was not checked. The disclosure date is the
+      day of the earliest reports checked; the guest emails went out earlier.
+related:
+  - organization: amadeus
+    role: supplier
+sources:
+  - title: "Maritim informiert Gäste über Datendiebstahl bei iHotelier"
+    publisher: Tageskarte
+    url: https://www.tageskarte.io/hotellerie/detail/maritim-informiert-gaeste-ueber-datendiebstahl-bei-ihotelier.html
+    kind: media
+    publishedOn: "2026-09-23"
+    accessedOn: "2026-12-13"
+  - title: "Maritim informiert tausende Gäste nach Datenpanne bei iHotelier"
+    publisher: HOGAPAGE
+    url: https://www.hogapage.de/nachrichten/netzwelt/web/maritim-informiert-tausende-g%C3%A4ste-nach-datenpanne-bei-ihotelier/
+    kind: media
+    publishedOn: "2026-09-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

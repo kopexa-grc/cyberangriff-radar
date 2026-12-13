@@ -1,0 +1,59 @@
+id: 2026-08-12-statista
+organization: statista
+title:
+  de: Unbefugter Zugriff auf ein internes Metabase-Analysewerkzeug
+  en: Unauthorized access to an internal Metabase analytics tool
+summary:
+  de: >-
+    Das Hamburger Datenunternehmen Statista teilte am 12. August 2026 mit,
+    dass sein internes Analysewerkzeug Metabase über eine Schwachstelle
+    angegriffen wurde. Das Werkzeug fasst Nutzungsdaten einer begrenzten Zahl
+    gewerblicher Kunden zusammen. Nach Angaben von Statista bestätigten
+    Forensik-Spezialisten den unbefugten Zugriff am Nachmittag des 11. August
+    2026; die Anwendung wurde abgeschaltet, die Behörden informiert und die
+    betroffenen Kunden direkt benachrichtigt. Die Plattform statista.com und
+    weitere kundenseitige Systeme sind nach aktuellem Kenntnisstand nicht
+    betroffen.
+  en: >-
+    The Hamburg-based data company Statista announced on 12 August 2026 that
+    its internal analytics tool Metabase had been attacked through a
+    vulnerability. The tool aggregates usage data of a limited number of
+    business customers. According to Statista, forensic specialists confirmed
+    the unauthorized access on the afternoon of 11 August 2026; the
+    application was shut down, the authorities were informed and the affected
+    customers were notified directly. According to current knowledge, the
+    statista.com platform and other customer-facing systems are not affected.
+disclosedOn: "2026-08-12"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Die Quelle nennt weder die Zahl der betroffenen Kunden noch die Art der
+      Daten genauer; laut Security-Insider können personenbezogene Daten im
+      Sinne der DSGVO enthalten gewesen sein. Die Schwachstelle wird in der
+      Quelle nicht näher benannt, ein Zusammenhang mit dem Angriff auf
+      Metabase Cloud ist darin nicht belegt. Die Pressemitteilung von Statista
+      war nicht abrufbar; die Angaben stammen aus dem Bericht von
+      Security-Insider vom 28. August 2026. Laut diesem Bericht erschienen
+      Daten von Statista auf der Leak-Seite einer Ransomware-Gruppe; ob diese
+      hinter dem Angriff steht, geht aus der Mitteilung nicht hervor.
+    en: >-
+      The source gives neither the number of affected customers nor details on
+      the type of data; according to Security-Insider, the data may have
+      included personal data within the meaning of the GDPR. The source does
+      not name the vulnerability, and a connection to the attack on Metabase
+      Cloud is not established in it. Statista's press release could not be
+      opened; the information comes from the Security-Insider report of 28
+      August 2026. According to that report, data of Statista appeared on the
+      leak site of a ransomware group; the statement does not say whether that
+      group is behind the attack.
+sources:
+  - title: "Cyberangriff auf Statista: Metabase-Tool kompromittiert"
+    publisher: Security-Insider
+    url: https://www.security-insider.de/cyberangriff-statista-metabase-analysewerkzeug-a-ad661b214a159ccd97ddf1a9db5de5ee/
+    kind: media
+    publishedOn: "2026-08-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"
