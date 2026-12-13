@@ -1,0 +1,60 @@
+id: 2025-06-04-the-north-face
+organization: the-north-face
+title:
+  de: Credential-Stuffing-Angriff auf Kundenkonten von The North Face
+  en: Credential stuffing attack on The North Face customer accounts
+summary:
+  de: >-
+    The Record berichtete am 4. Juni 2025, dass bei einem
+    Credential-Stuffing-Angriff auf die Website von The North Face 2.861
+    Kundenkonten aufgerufen wurden. Das geht laut dem Bericht aus Meldungen
+    des Eigentümers VF Outdoor an die US-Bundesstaaten Vermont und Maine
+    hervor. Das Unternehmen stellte demnach am 23. April 2025 ungewöhnliche
+    Aktivitäten fest; der Angreifer nutzte Kombinationen aus E-Mail-Adresse
+    und Passwort aus anderen Datenlecks. Einsehbar waren laut den
+    Benachrichtigungsschreiben gekaufte Produkte, Namen, Geburtsdaten,
+    Adressen und Telefonnummern. Zahlungskartendaten waren nach Angaben des
+    Unternehmens nicht betroffen, weil sie bei einem externen
+    Zahlungsdienstleister liegen. Das Unternehmen setzte die Passwörter der
+    Konten auf der Website zurück.
+  en: >-
+    The Record reported on 4 June 2025 that 2,861 customer accounts were
+    accessed in a credential stuffing attack on The North Face website.
+    According to the report, this follows from notifications by the owner VF
+    Outdoor to the US states of Vermont and Maine. The company discovered
+    unusual activity on 23 April 2025; the attacker used combinations of
+    email address and password from other data breaches. According to the
+    notification letters, purchased products, names, dates of birth,
+    addresses and phone numbers could be viewed. According to the company,
+    payment card data was not affected because it is held by a third-party
+    payment processor. The company reset the passwords of the accounts on the
+    website.
+disclosedOn: "2025-06-04"
+occurred:
+  from: "2025-04-23"
+attackTypes: [account-takeover, data-breach]
+vector: stolen-credentials
+status: reported
+impact:
+  peopleAffected: 2861
+  note:
+    de: >-
+      Die Zahl von 2.861 Personen stammt laut The Record aus den Meldungen an
+      Vermont und Maine. Die Meldungen selbst ließen sich nicht abrufen; das
+      Datum ihrer Einreichung nennt der Bericht nicht. Auf der Website war
+      laut Unternehmen nur ein Token gespeichert, mit dem sich außerhalb der
+      Website keine Käufe auslösen lassen.
+    en: >-
+      According to The Record, the figure of 2,861 people comes from the
+      notifications to Vermont and Maine. The notifications themselves could
+      not be retrieved; the report does not state the date they were filed.
+      According to the company, the website only stored a token that cannot
+      be used to make purchases outside the website.
+sources:
+  - title: "Nearly 3,000 North Face website customer accounts breached as retail incidents continue"
+    publisher: The Record
+    url: https://therecord.media/north-face-customer-accounts-data-breach-notification
+    kind: media
+    publishedOn: "2025-06-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

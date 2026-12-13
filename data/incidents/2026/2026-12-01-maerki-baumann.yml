@@ -1,0 +1,69 @@
+id: 2026-12-01-maerki-baumann
+organization: maerki-baumann
+title:
+  de: Diebstahl archivierter Bankdaten bei einem externen IT-Dienstleister
+  en: Theft of archived bank data at an external IT service provider
+summary:
+  de: >-
+    Die Zürcher Privatbank Maerki Baumann teilte am 1. Dezember 2026 mit, dass
+    Cyberkriminelle durch einen Angriff auf einen externen IT-Dienstleister
+    archivierte Daten der Bank entwendet haben. Nach Angaben der Bank enthalten
+    die Daten voraussichtlich Informationen zu Kunden und Mitarbeitenden; auf
+    Konten oder Zugangsdaten hatten die Täter zu keinem Zeitpunkt Zugriff. Das
+    zentrale IT-System war nicht betroffen, die Dienstleistungen der Bank
+    blieben verfügbar. Die Bank informierte die Polizei, die
+    Finanzmarktaufsicht FINMA und weitere Behörden und erstattete Strafanzeige.
+    Laut inside-it.ch vom 8. Dezember 2026 bekannte sich die Gruppe Inc Ransom
+    zu dem Angriff und drohte mit der Veröffentlichung der Daten.
+  en: >-
+    The Zurich private bank Maerki Baumann announced on 1 December 2026 that
+    cybercriminals had stolen archived data of the bank through an attack on an
+    external IT service provider. According to the bank, the data is expected
+    to contain information on customers and employees; the perpetrators never
+    had access to accounts or login credentials. The central IT system was not
+    affected, and the bank's services remained available. The bank informed the
+    police, the financial market supervisory authority FINMA and other
+    authorities and filed a criminal complaint. According to inside-it.ch of 8
+    December 2026, the group Inc Ransom claimed the attack and threatened to
+    publish the data.
+disclosedOn: "2026-12-01"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Den Namen des Dienstleisters, den Zeitpunkt des Angriffs, den Umfang der
+      Daten und die Zahl der Betroffenen nennen die Quellen nicht. Die Bank
+      warnt davor, dass die Daten für Betrugsversuche im Namen der Bank
+      verwendet werden könnten.
+    en: >-
+      The sources do not state the name of the service provider, the time of
+      the attack, the volume of the data or the number of people affected. The
+      bank warns that the data could be used for fraud attempts in the name of
+      the bank.
+actor:
+  name: Inc Ransom
+  attributedBy: Inc Ransom (own claim), as reported by inside-it.ch
+sources:
+  - title: "Cyber-Angriff bei externem IT-Dienstleister von Maerki Baumann"
+    publisher: Maerki Baumann & Co. AG
+    url: https://www.maerki-baumann.ch/de/unsere-bank/medienmitteilungen/cyber-angriff-externer-it-dienstleister
+    kind: organization
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+  - title: "Swiss private bank Maerki Baumann hit by cyberattack"
+    publisher: SWI swissinfo.ch
+    url: https://www.swissinfo.ch/eng/finance-banking/swiss-private-bank-maerki-baumann-hit-by-cyberattack/92469830
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+  - title: "Ransomware-Bande bekennt sich zu Angriff auf Zürcher Privatbank"
+    publisher: inside-it.ch
+    url: https://inside-it.ch/ransomware-bande-bekennt-sich-zu-angriff-auf-zuercher-privatbank-20261208
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

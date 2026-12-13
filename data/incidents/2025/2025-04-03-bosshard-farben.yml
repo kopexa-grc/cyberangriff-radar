@@ -1,0 +1,69 @@
+id: 2025-04-03-bosshard-farben
+organization: bosshard-farben
+title:
+  de: Ransomware-Angriff auf Bosshard-Farben mit Veröffentlichung von Daten
+  en: Ransomware attack on Bosshard-Farben with publication of data
+summary:
+  de: >-
+    Der Farbenhersteller Bosshard-Farben aus Rümlang wurde am 26. März 2025
+    Opfer eines Cyberangriffs, bei dem Zugänge zu Servern und Daten
+    verschlüsselt wurden, wie Inside IT am 3. April 2025 unter Berufung auf
+    eine Mitteilung des Unternehmens berichtete. Nach Angaben des Unternehmens
+    konnten Kunden nur stark reduziert bedient werden; seit dem 1. April 2025
+    lief der Betrieb auf einer neu aufgesetzten Plattform wieder an. Die
+    Ransomware-Gruppe Cloak bekannte sich laut Inside IT am 28. März 2025 zu
+    dem Angriff; am 3. April 2025 wurden entwendete Daten im Darknet
+    veröffentlicht. Das Unternehmen informierte den Eidgenössischen
+    Datenschutz- und Öffentlichkeitsbeauftragten und das Bundesamt für
+    Cybersicherheit, erstattete Anzeige bei der Kantonspolizei Zürich und
+    erklärte, auf keine Forderungen einzugehen.
+  en: >-
+    The paint manufacturer Bosshard-Farben from Rümlang was the victim of a
+    cyberattack on 26 March 2025 in which access to servers and data was
+    encrypted, as Inside IT reported on 3 April 2025, citing a statement by
+    the company. According to the company, customers could be served only to a
+    greatly reduced extent; since 1 April 2025, operations have been starting
+    up again on a newly set-up platform. According to Inside IT, the
+    ransomware group Cloak claimed the attack on 28 March 2025; on 3 April
+    2025, stolen data was published on the darknet. The company informed the
+    Federal Data Protection and Information Commissioner and the Federal
+    Office for Cybersecurity, filed a criminal complaint with the Zurich
+    Cantonal Police and stated that it would not meet any demands.
+disclosedOn: "2025-04-03"
+occurred:
+  from: "2025-03-26"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Veröffentlichung entwendeter Daten im Darknet berichten Inside IT
+      und Netzwoche; Art und Umfang der Daten nennen sie nicht. Laut dem
+      Unternehmen waren mit Aussenstehenden verbundene Systeme zu keinem
+      Zeitpunkt betroffen. Die Mitteilung des Unternehmens liegt nur in der
+      Wiedergabe der Medien vor.
+    en: >-
+      Inside IT and Netzwoche report the publication of stolen data on the
+      darknet; they do not state the type and volume of the data. According to
+      the company, systems connected with outside parties were not affected at
+      any time. The company's statement is available only as reproduced by the
+      media.
+actor:
+  name: Cloak
+  attributedBy: Cloak (own claim), as reported by inside-it.ch
+sources:
+  - title: "Cyberangriff trifft Bosshard-Farben"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/cyberangriff-trifft-bosshard-farben-20250403
+    kind: media
+    publishedOn: "2025-04-03"
+    accessedOn: "2026-12-13"
+  - title: "Cyberkriminelle leaken Daten von Bosshard-Farben im Darknet"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2025-04-07/cyberkriminelle-leaken-daten-von-bosshard-farben-im-darknet
+    kind: media
+    publishedOn: "2025-04-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

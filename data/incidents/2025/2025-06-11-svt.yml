@@ -1,0 +1,57 @@
+id: 2025-06-11-svt
+organization: svt
+title:
+  de: DDoS-Angriffe auf den schwedischen Rundfunksender SVT
+  en: DDoS attacks on the Swedish broadcaster SVT
+summary:
+  de: >-
+    Der öffentlich-rechtliche schwedische Fernsehsender SVT wurde vom 8. bis
+    11. Juni 2025 von mehreren Überlastungsangriffen getroffen. Angriffe am
+    Sonntag und Montag führten laut Sweden Herald zu technischen Problemen; ein
+    weiterer Angriff begann am Dienstagabend nach 21 Uhr, dauerte die Nacht
+    über an und störte den Streamingdienst SVT Play. Technikdirektor Adde
+    Granberg erklärte in einer SVT-Sendung, er könne nicht sagen, wer hinter
+    den Angriffen stehe. Die schwedische Zivilschutzbehörde MSB untersucht den
+    Vorfall gemeinsam mit SVT. CERT-EU ordnet die Angriffe einem unbekannten
+    Akteur zu und nennt vorübergehende Ausfälle.
+  en: >-
+    The Swedish public service television broadcaster SVT was hit by several
+    overload attacks from 8 to 11 June 2025. According to Sweden Herald,
+    attacks on Sunday and Monday caused technical problems; a further attack
+    began after 9 pm on Tuesday, continued overnight and disrupted the
+    streaming service SVT Play. Technology director Adde Granberg said on an
+    SVT programme that he could not say who was behind the attacks. The
+    Swedish Civil Contingencies Agency MSB is investigating the incident
+    together with SVT. CERT-EU attributes the attacks to an unknown actor and
+    states temporary downtime.
+disclosedOn: "2025-06-11"
+occurred:
+  from: "2025-06-08"
+  to: "2025-06-11"
+attackTypes: [ddos]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Dauer der Ausfälle nennen die Quellen nicht. Eine frühere Fassung
+      des Berichts von Sweden Herald nannte auch die Website des Reichstags als
+      betroffen; das wurde laut Korrekturhinweis dementiert.
+    en: >-
+      The sources do not state the duration of the downtime. An earlier
+      version of the Sweden Herald report also named the website of the
+      Riksdag as affected; according to the correction note, that was denied.
+sources:
+  - title: "Cyber Brief 25-07 - June 2025"
+    publisher: CERT-EU
+    url: https://cert.europa.eu/publications/threat-intelligence/cb25-07/
+    kind: authority
+    publishedOn: "2025-07-01"
+    accessedOn: "2026-12-13"
+  - title: "SVT and Swedish Parliament websites hit by overload attacks"
+    publisher: Sweden Herald
+    url: https://swedenherald.com/article/svt-and-swedish-parliament-websites-hit-by-overload-attacks
+    kind: media
+    publishedOn: "2025-06-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

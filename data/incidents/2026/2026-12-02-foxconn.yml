@@ -1,0 +1,67 @@
+id: 2026-12-02-foxconn
+organization: foxconn
+title:
+  de: Kompromittierung von Servern bei Foxconn
+  en: Compromise of servers at Foxconn
+summary:
+  de: >-
+    Foxconn (Hon Hai Precision Industry) erklärte am 2. Dezember 2026
+    gegenüber Recorded Future News, von Behauptungen im Darknet über
+    gestohlene Daten zu wissen; die IT-Teams hätten die kompromittierten
+    Server gesichert und die betreffenden Sicherheitslücken geschlossen. Nach
+    Angaben des Unternehmens wurde keine böswillige Verschlüsselung von
+    Systemen festgestellt, die IT-Dienste und der Betrieb laufen normal, und
+    es gibt keine wesentlichen Auswirkungen auf Finanzen oder Geschäft. Zuvor
+    hatte die Ransomware-Gruppe WhiteArmor Foxconn auf ihrer Leak-Seite
+    aufgeführt und laut The Record 15 Millionen US-Dollar gefordert. Umfang
+    und Art der angeblich gestohlenen Daten hat das Unternehmen laut SC Media
+    nicht bestätigt.
+  en: >-
+    Foxconn (Hon Hai Precision Industry) told Recorded Future News on
+    2 December 2026 that it was aware of dark web claims of stolen data; its
+    IT teams had secured the compromised servers and patched the relevant
+    security vulnerabilities. According to the company, no malicious
+    encryption of host systems was detected, IT services and operations
+    continue normally, and there is no material impact on its finances or
+    business. The ransomware group WhiteArmor had previously listed Foxconn
+    on its leak site and, according to The Record, demanded 15 million US
+    dollars. According to SC Media, the company did not verify the volume or
+    nature of the allegedly stolen data.
+disclosedOn: "2026-12-02"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Den Datendiebstahl behauptet nur die Gruppe WhiteArmor. Zum Umfang
+      weichen die Berichte voneinander ab: The Record nennt 12 Gigabyte,
+      SC Media 55 Gigabyte mit mehr als 30.000 Dateien. Die Forderung beträgt
+      laut beiden Berichten 15 Millionen US-Dollar. Den Zeitpunkt des
+      Angriffs und die betroffenen Server nennen die Quellen nicht. The
+      Record führt den Vorfall getrennt vom Angriff auf nordamerikanische
+      Werke früher im Jahr 2026.
+    en: >-
+      The data theft is claimed only by the group WhiteArmor. Reports differ
+      on the volume: The Record states 12 gigabytes, SC Media 55 gigabytes
+      with more than 30,000 files. According to both reports, the demand is
+      15 million US dollars. The sources do not state the time of the attack
+      or the affected servers. The Record treats the incident as separate
+      from the attack on North American plants earlier in 2026.
+actor:
+  name: WhiteArmor
+  attributedBy: WhiteArmor (own claim on its leak site), as reported by The Record and SC Media
+sources:
+  - title: "Accenture, Foxconn confirm breaches after ransomware groups claim attacks"
+    publisher: The Record
+    url: https://therecord.media/accenture-foxconn-ransomware-cyber
+    kind: media
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-13"
+  - title: "Foxconn confirms security breach following data theft claims"
+    publisher: SC Media
+    url: https://www.scworld.com/brief/foxconn-confirms-security-breach-following-data-theft-claims
+    kind: media
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

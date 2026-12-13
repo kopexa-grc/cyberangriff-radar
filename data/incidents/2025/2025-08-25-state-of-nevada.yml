@@ -1,0 +1,87 @@
+id: 2025-08-25-state-of-nevada
+organization: state-of-nevada
+title:
+  de: Ransomware-Angriff auf IT-Systeme des US-Bundesstaats Nevada
+  en: Ransomware attack on IT systems of the US state of Nevada
+summary:
+  de: >-
+    Der US-Bundesstaat Nevada machte am 25. August 2025 einen Netzwerkvorfall
+    öffentlich, der Websites und Telefonanschlüsse der Staatsverwaltung
+    beeinträchtigte; die Behörden blieben an diesem Tag geschlossen. Am 26.
+    August bestätigte das Governor's Technology Office laut SecurityWeek einen
+    Cyberangriff. Nach dem Abschlussbericht des Bundesstaats setzten die
+    Angreifer am 24. August 2025 Ransomware ein, verschlüsselten virtuelle
+    Maschinen und löschten Backup-Volumes; mehr als 60 Behörden waren
+    betroffen. Der erste Zugriff geht laut Bericht auf den 14. Mai 2025
+    zurück, als ein Beschäftigter ein mit Schadsoftware versehenes
+    Administrationswerkzeug von einer gefälschten Website herunterlud. Nevada
+    zahlte nach eigenen Angaben kein Lösegeld und stellte die Dienste
+    innerhalb von 28 Tagen wieder her.
+  en: >-
+    On 25 August 2025, the US state of Nevada made public a network incident
+    that affected websites and phone lines of the state administration; state
+    offices remained closed that day. On 26 August, the Governor's Technology
+    Office confirmed a cyberattack, according to SecurityWeek. According to
+    the state's after action report, the attackers deployed ransomware on 24
+    August 2025, encrypted virtual machines and deleted backup volumes; more
+    than 60 agencies were affected. According to the report, initial access
+    dates back to 14 May 2025, when an employee downloaded a system
+    administration tool laced with malware from a spoofed website. Nevada
+    states that it paid no ransom and restored services within 28 days.
+disclosedOn: "2025-08-25"
+occurred:
+  from: "2025-05-14"
+  to: "2025-08-24"
+attackTypes: [ransomware, unauthorized-access]
+vector: social-engineering
+status: confirmed
+impact:
+  downtimeDays: 28
+  operationsDisrupted: true
+  ransomPaid: false
+  note:
+    de: >-
+      Laut Abschlussbericht griffen die Angreifer auf 26.408 Dateien zu, 3.241
+      Dateien wurden offengelegt. Sie packten Daten in ein sechsteiliges
+      ZIP-Archiv; einen Beleg für einen erfolgreichen Abfluss oder eine
+      Veröffentlichung fand die Untersuchung nicht. Nur ein Dokument enthielt
+      personenbezogene Daten, betroffen ist ein früherer Beschäftigter. Rund 90
+      Prozent der betroffenen Daten wurden wiederhergestellt. Der Bericht
+      nennt 1.314.200 US-Dollar für externe Dienstleister und 210.599,87
+      US-Dollar direkte Überstundenkosten. Einen Angreifer benennt der Bericht
+      nicht.
+    en: >-
+      According to the after action report, the attackers accessed 26,408
+      files, and 3,241 files were exposed. They packaged data into a six-part
+      ZIP archive; the investigation found no confirmation of successful
+      extraction or publication. Only one document contained personal
+      information, affecting a former employee. About 90 percent of the
+      affected data was recovered. The report states 1,314,200 US dollars for
+      external vendor support and 210,599.87 US dollars in direct overtime
+      costs. The report does not name an attacker.
+sources:
+  - title: "After Action Report – 2025 Statewide Cyber Incident"
+    publisher: State of Nevada – Governor's Technology Office
+    url: https://www.it.nv.gov/siteassets/itnew.nv.gov/content/governance/GTO_Statewide_Cyber_Event_AAR_Final.pdf
+    kind: organization
+    publishedOn: "2025-11-06"
+    accessedOn: "2026-12-13"
+  - title: "2025 Statewide Cyber Incident After Action Report"
+    publisher: State of Nevada – Governor's Technology Office
+    url: https://www.it.nv.gov/press-releases/2025-statewide-cyber-incident-after-action-report/
+    kind: organization
+    publishedOn: "2025-11-06"
+    accessedOn: "2026-12-13"
+  - title: "Nevada State Offices Closed Following Disruptive Cyberattack"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/nevada-state-offices-closed-following-disruptive-cyberattack/
+    kind: media
+    publishedOn: "2025-08-27"
+    accessedOn: "2026-12-13"
+  - title: "Nevada State Offices Halt Services After Cyber Incident"
+    publisher: GovInfoSecurity
+    url: https://www.govinfosecurity.com/nevada-state-offices-halts-services-after-cyber-incident-a-29290
+    kind: media
+    publishedOn: "2025-08-25"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,82 @@
+id: 2026-12-04-gironde-numerique
+organization: gironde-numerique
+title:
+  de: Unbefugter Zugriff auf Dienste für Kommunen und Abfluss von Daten
+  en: Unauthorized access to services for local authorities and exfiltration of data
+summary:
+  de: >-
+    Der kommunale Zweckverband Gironde Numérique stellte am 4. Dezember 2026
+    ein Eindringen in seine IT fest. Betroffen waren laut Localtis die vier
+    Dienste Podoc, Visa, SignClic und ComClic; weitere Dienste, darunter
+    Pastell, i-Parapheur, die E-Mail-Dienste und die Videokonferenzseite,
+    nahm der Verband vorsorglich vom Netz. Nach Angaben von Localtis
+    bestätigte der Verband einen Abfluss von Daten, erklärte, dass keine
+    Passwörter kompromittiert wurden, und informierte Gendarmerie, CNIL und
+    ANSSI. Die Gruppe BlackHatSect0r beansprucht den Angriff für sich. Am 11.
+    Dezember 2026 kündigte der Verband an, die Dienste ab der Folgewoche
+    schrittweise wieder bereitzustellen.
+  en: >-
+    The inter-municipal association Gironde Numérique detected an intrusion
+    into its IT on 4 December 2026. According to Localtis, the four services
+    Podoc, Visa, SignClic and ComClic were affected; the association took
+    further services offline as a precaution, including Pastell, i-Parapheur,
+    the email services and the video conferencing site. According to Localtis,
+    the association confirmed an exfiltration of data, stated that no
+    passwords were compromised and informed the gendarmerie, CNIL and ANSSI.
+    The group BlackHatSect0r claims the attack. On 11 December 2026 the
+    association announced that the services would be restored step by step
+    from the following week.
+disclosedOn: "2026-12-04"
+occurred:
+  from: "2026-12-04"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der 4. Dezember 2026 ist der Tag der Entdeckung; den Beginn des Zugriffs
+      nennt keine Quelle. Den Umfang der abgeflossenen Daten hat der Verband
+      nicht beziffert. Die Angreifer beanspruchen laut Localtis 211.949
+      Dateien mit 374 GB, laut cyberattaque.org insgesamt 1,7 TB; diese
+      Angaben sind nicht unabhängig bestätigt. Nach Angaben von Localtis hat
+      der Verband 734 Mitgliedskörperschaften. Laut ZATAZ behaupten die
+      Angreifer außerdem, über die Zugänge Phishing-Nachrichten versendet zu
+      haben.
+    en: >-
+      4 December 2026 is the day of detection; no source states when the
+      access began. The association has not quantified the exfiltrated data.
+      According to Localtis, the attackers claim 211,949 files with 374 GB,
+      and according to cyberattaque.org 1.7 TB in total; these figures have
+      not been independently confirmed. According to Localtis, the
+      association has 734 member authorities. According to ZATAZ, the
+      attackers also claim to have sent phishing messages via the access.
+actor:
+  name: BlackHatSect0r
+  attributedBy: BlackHatSect0r (own claim), as reported by Localtis
+sources:
+  - title: "Informations intrusion informatique"
+    publisher: Gironde Numérique
+    url: https://www.girondenumerique.fr/blog/actualites-3/informations-intrusion-informatique-12
+    kind: organization
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "Gironde Numérique et Mégalis Bretagne victimes de vols de données"
+    publisher: Localtis (Banque des Territoires)
+    url: https://www.banquedesterritoires.fr/gironde-numerique-et-megalis-bretagne-victimes-de-vols-de-donnees
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+  - title: "Gironde Numérique : une fuite massive de 1,7 To revendiquée, des fichiers confidentiels diffusés"
+    publisher: cyberattaque.org
+    url: https://www.cyberattaque.org/gironde-un-pirate-revendique-le-vol-de-17-to-de-donnees-des-documents-administratifs-confidentiels-diffuses/
+    kind: media
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+  - title: "Gironde numérique : les pirates revendiquent le vol de milliers de docs et lancent des phishing"
+    publisher: ZATAZ
+    url: https://www.zataz.com/gironde-numerique-les-pirates-revendiquent-le-vol-de-milliers-de-documents/
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

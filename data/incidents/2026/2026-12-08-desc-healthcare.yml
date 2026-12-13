@@ -1,0 +1,70 @@
+id: 2026-12-08-desc-healthcare
+organization: desc-healthcare
+title:
+  de: Unbefugter Zugriff auf die Gesundheits-App kencom
+  en: Unauthorized access to the health app kencom
+summary:
+  de: >-
+    DeSC Healthcare teilte am 8. Dezember 2026 mit, dass die Gesundheits-App
+    kencom vom 4. Dezember 2026 gegen 23 Uhr bis in die frühen Morgenstunden
+    des 5. Dezember von Dritten unbefugt angegriffen wurde. Das Unternehmen
+    schaltete kencom und das Verwaltungswerkzeug MiRAI für Vertragsorganisationen
+    am Morgen des 5. Dezember ab und sperrte nach eigenen Angaben den
+    ermittelten Zugriffsweg. Nach Angaben des Unternehmens vom 11. Dezember
+    wurden 80.594 Mitglieds-IDs zusammen mit Geschenkcodes unbefugt abgerufen;
+    betroffen sind 86 Vertragsorganisationen. Ein Abruf von Namen,
+    Geburtsdaten, E-Mail-Adressen oder Ergebnissen von Gesundheitsuntersuchungen
+    war am 8. Dezember nicht bestätigt und wurde am 11. Dezember weiter
+    untersucht. Eine Wiederaufnahme des Dienstes im Jahr 2026 ist nach Angaben
+    des Unternehmens voraussichtlich nicht möglich.
+  en: >-
+    DeSC Healthcare announced on 8 December 2026 that the health app kencom
+    was subject to unauthorized access by third parties from about 11 p.m. on
+    4 December 2026 into the early hours of 5 December. The company took
+    kencom and the administration tool MiRAI for contracting organizations
+    offline on the morning of 5 December and, by its own account, blocked the
+    access route it had identified. According to the company's update of 11
+    December, 80,594 member IDs were obtained without authorization together
+    with gift codes; 86 contracting organizations are affected. An acquisition
+    of names, dates of birth, email addresses or health checkup results was
+    not confirmed on 8 December and was still under investigation on 11
+    December. According to the company, a resumption of the service in 2026
+    is unlikely.
+disclosedOn: "2026-12-08"
+occurred:
+  from: "2026-12-04"
+  to: "2026-12-05"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  recordsAffected: 80594
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl von 80.594 Mitglieds-IDs nannte das Unternehmen am 11. Dezember
+      2026; sie schließt IDs von Personen ein, die kencom bereits verlassen
+      haben. Die Mitglieds-ID enthält laut der Präfektur Miyagi eine interne
+      Verwaltungsnummer zur Identifizierung der Nutzer. Den Zugriffsweg nennt
+      das Unternehmen nicht. Die Dienste waren am 11. Dezember 2026 weiterhin
+      abgeschaltet.
+    en: >-
+      The company stated the figure of 80,594 member IDs on 11 December 2026;
+      it includes IDs of people who have already left kencom. According to
+      Miyagi Prefecture, the member ID is an internal management number used
+      to identify users. The company does not name the access route. The
+      services were still offline on 11 December 2026.
+sources:
+  - title: "ヘルスケアエンターテインメントアプリ「kencom」への不正アクセスとサービスの一時停止について"
+    publisher: DeSC Healthcare
+    url: https://desc-hc.co.jp/archives/6905
+    kind: organization
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+  - title: "受託事業者による個人情報等の漏えいの可能性について"
+    publisher: Präfektur Miyagi
+    url: https://www.pref.miyagi.jp/soshiki/kensui/kenzouapp-pl261209.html
+    kind: related-party
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

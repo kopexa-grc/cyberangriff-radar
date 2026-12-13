@@ -1,0 +1,72 @@
+id: 2025-07-05-ingram-micro
+organization: ingram-micro
+title:
+  de: Ransomware-Angriff auf Ingram Micro mit Ausfall der Bestellplattformen
+  en: Ransomware attack on Ingram Micro with outage of ordering platforms
+summary:
+  de: >-
+    Der IT-Distributor Ingram Micro erklärte in einer Mitteilung vom 5. Juli
+    2025, er habe Ransomware auf einigen seiner internen Systeme festgestellt.
+    Laut SecurityWeek nahm das Unternehmen bestimmte Systeme vom Netz; Kunden
+    konnten demnach nicht auf Verwaltungsportale zugreifen und keine
+    Bestellungen aufgeben. Nach Angaben des Unternehmens arbeitete es daran,
+    die betroffenen Systeme wiederherzustellen, um Bestellungen bearbeiten
+    und ausliefern zu können. Laut einem von SecurityWeek zitierten Bericht
+    von BleepingComputer bekannte sich die Ransomware-Gruppe SafePay zu dem
+    Angriff; Ingram Micro nannte keine Angreifer.
+  en: >-
+    The IT distributor Ingram Micro said in a statement of 5 July 2025 that
+    it had identified ransomware on certain of its internal systems.
+    According to SecurityWeek, the company took certain systems offline;
+    customers were reportedly unable to access management portals or place
+    orders. According to the company, it was working to restore the affected
+    systems so that it could process and ship orders. According to a
+    BleepingComputer report cited by SecurityWeek, the ransomware group
+    SafePay claimed the attack; Ingram Micro did not name any attackers.
+disclosedOn: "2025-07-05"
+occurred:
+  from: "2025-07"
+attackTypes: [ransomware]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Mitteilung von Ingram Micro konnte bei der Prüfung nicht geöffnet
+      werden; die Angaben des Unternehmens stammen aus Medienberichten. Kaseya
+      nennt den 3. Juli 2025 als Tag des Angriffs und die Plattformen Xvantage
+      und Impulse in Europa, den USA und Asien als betroffen; laut
+      SecurityWeek nahm das Unternehmen die Systeme an einem Freitagnachmittag
+      vom Netz. Ob Daten gestohlen wurden, hat das Unternehmen laut
+      SecurityWeek nicht mitgeteilt. Laut Kaseya gab SafePay an, über
+      kompromittierte VPN-Zugangsdaten und fehlkonfigurierte Systeme
+      eingedrungen zu sein; das Unternehmen hat den Angriffsweg nicht genannt.
+      Die Dauer des Ausfalls nennen die Quellen nicht.
+    en: >-
+      The statement by Ingram Micro could not be opened at the time of review;
+      the company's statements come from media reports. Kaseya gives 3 July
+      2025 as the day of the attack and names the platforms Xvantage and
+      Impulse in Europe, the US and Asia as affected; according to
+      SecurityWeek, the company took the systems offline on a Friday
+      afternoon. According to SecurityWeek, the company has not said whether
+      data was stolen. According to Kaseya, SafePay said it had entered
+      through compromised VPN credentials and misconfigured systems; the
+      company has not named the attack path. The sources do not state the
+      duration of the outage.
+actor:
+  name: SafePay
+  attributedBy: "SafePay (own claim), as reported by BleepingComputer according to SecurityWeek"
+sources:
+  - title: "Ingram Micro Scrambling to Restore Systems After Ransomware Attack"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/ingram-micro-scrambling-to-restore-systems-after-ransomware-attack/
+    kind: media
+    publishedOn: "2025-07-07"
+    accessedOn: "2026-12-13"
+  - title: "The Week In Breach News: July 09, 2025"
+    publisher: Kaseya
+    url: https://www.kaseya.com/blog/the-week-in-breach-news-07-09-25/
+    kind: media
+    publishedOn: "2025-07-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

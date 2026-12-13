@@ -1,0 +1,58 @@
+id: 2025-12-15-soundcloud
+organization: soundcloud
+title:
+  de: Unbefugter Zugriff auf Nutzerdaten und DDoS-Angriffe auf SoundCloud
+  en: Unauthorized access to user data and DDoS attacks on SoundCloud
+summary:
+  de: >-
+    SoundCloud teilte am 15. Dezember 2025 mit, unbefugte Aktivitäten in einem
+    Dashboard eines Nebendienstes festgestellt und eingedämmt zu haben.
+    Betroffen waren nach Angaben des Unternehmens E-Mail-Adressen und
+    Informationen, die bereits auf öffentlichen SoundCloud-Profilen sichtbar
+    sind, von etwa 20 Prozent der Nutzer; Finanz- und Passwortdaten waren laut
+    Unternehmen nicht betroffen. Nach der Eindämmung folgten
+    Denial-of-Service-Angriffe, von denen zwei die Web-Plattform
+    vorübergehend unerreichbar machten. Am 13. Januar 2026 erklärte
+    SoundCloud, eine Gruppe, die sich zu dem Vorfall bekenne, habe Forderungen
+    gestellt und Nutzer, Beschäftigte und Partner mit E-Mail-Fluten
+    belästigt. Am 24. Februar 2026 teilte das Unternehmen mit, die
+    Untersuchung durch Dritte sei abgeschlossen.
+  en: >-
+    SoundCloud announced on 15 December 2025 that it had detected and
+    contained unauthorized activity in an ancillary service dashboard.
+    According to the company, email addresses and information already visible
+    on public SoundCloud profiles of approximately 20 percent of users were
+    affected; financial and password data were not affected, the company said.
+    After containment, denial-of-service attacks followed, two of which
+    temporarily made the web platform unavailable. On 13 January 2026,
+    SoundCloud said a group claiming responsibility for the incident had made
+    demands and harassed users, employees and partners with email flooding. On
+    24 February 2026, the company said the third-party investigation had been
+    completed.
+disclosedOn: "2025-12-15"
+attackTypes: [unauthorized-access, data-breach, ddos]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      SoundCloud nennt etwa 20 Prozent der Nutzer, aber keine absolute Zahl.
+      Den Zeitpunkt des Zugriffs und den Namen der Gruppe nennt die Mitteilung
+      nicht. Die Gruppe behauptete, sensible Daten zu besitzen; SoundCloud
+      erklärte, dafür keine Belege zu haben. Änderungen an der Konfiguration
+      führten laut Unternehmen vorübergehend zu Verbindungsproblemen für
+      Nutzer mit VPN.
+    en: >-
+      SoundCloud states approximately 20 percent of users but no absolute
+      number. The notice does not give the time of the access or the name of
+      the group. The group claimed to hold sensitive data; SoundCloud said it
+      had no evidence of this. According to the company, configuration changes
+      temporarily caused connectivity issues for users on VPNs.
+sources:
+  - title: "Protecting Our Users and Our Service"
+    publisher: SoundCloud
+    url: https://soundcloud.com/playbook-articles/protecting-our-users-and-our-service
+    kind: organization
+    publishedOn: "2025-12-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

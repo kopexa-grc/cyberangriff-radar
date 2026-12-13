@@ -1,0 +1,67 @@
+id: 2026-12-10-changi-airport-group
+organization: changi-airport-group
+title:
+  de: Unbefugter Zugriff auf eine Cloud-Umgebung der Changi Airport Group und Abfluss von Passagierdaten
+  en: Unauthorized access to a cloud environment of Changi Airport Group and exfiltration of passenger data
+summary:
+  de: >-
+    Die Changi Airport Group, Betreiberin des Flughafens Singapur, teilte am
+    10. Dezember 2026 mit, dass sie einen unbefugten Zugriff auf eine ihrer
+    Cloud-Umgebungen untersucht, in der unterstützende Systeme betrieben
+    werden. Der Zugriff wurde laut Medienberichten am 6. Dezember 2026
+    entdeckt. Nach ersten Prüfungen des Unternehmens wurden personenbezogene
+    Daten zu Flugbuchungen abgezogen, darunter Passdaten von rund
+    1,7 Millionen Passagieren; Kreditkarten- und Bankdaten sind demnach nicht
+    betroffen. Kritische Flughafensysteme waren nach Angaben des
+    Unternehmens und der Luftfahrtbehörde CAAS nicht betroffen, der
+    Flugbetrieb lief normal weiter. Das Unternehmen isolierte die betroffenen
+    Systeme, informierte die Behörden und zog externe Spezialisten hinzu.
+  en: >-
+    Changi Airport Group, the operator of Singapore's airport, announced on
+    10 December 2026 that it is investigating unauthorized access to one of
+    its cloud-based computing environments, which hosts support systems.
+    According to media reports, the access was detected on 6 December 2026.
+    Based on the company's initial checks, personal data tied to flight
+    bookings was extracted, including passport information of about
+    1.7 million passengers; according to the company, credit card and banking
+    details are not affected. According to the company and the aviation
+    authority CAAS, no critical airport systems were affected and flight
+    operations continued as normal. The company isolated the affected
+    systems, informed the authorities and brought in external specialists.
+disclosedOn: "2026-12-10"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Das Unternehmen nennt rund 1,7 Millionen Passagiere; die Zahl ist
+      gerundet und beruht auf ersten Prüfungen. Den Zeitpunkt des Zugriffs,
+      den Zugriffsweg, den Zeitraum der betroffenen Buchungen und den
+      Cloud-Anbieter nennen die Quellen nicht.
+    en: >-
+      The company states about 1.7 million passengers; the figure is rounded
+      and based on initial checks. The sources do not state the time of the
+      access, how access was gained, the period of the affected bookings or
+      the cloud provider.
+sources:
+  - title: "Cybersecurity incident at Changi Airport"
+    publisher: Changi Airport Group
+    url: https://www.changiairport.com/en/corporate/our-media-hub/newsroom/press-releases.cybersecurity-incident.2026.all.html
+    kind: organization
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "Changi Airport Group probing cyberattack; passport information of 1.7 million passengers exposed"
+    publisher: The Star
+    url: https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/changi-airport-group-probing-cyberattack-passport-information-of-17-million-passengers-exposed
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "CAAS: No critical airport systems hit in Changi Airport cybersecurity incident"
+    publisher: AsiaOne
+    url: https://www.asiaone.com/singapore/changi-airport-passenger-data-stolen-caas
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

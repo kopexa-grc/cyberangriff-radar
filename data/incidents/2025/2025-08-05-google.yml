@@ -1,0 +1,64 @@
+id: 2025-08-05-google
+organization: google
+title:
+  de: Unbefugter Zugriff auf eine Salesforce-Instanz von Google
+  en: Unauthorized access to a Salesforce instance of Google
+summary:
+  de: >-
+    Google teilte am 5. August 2025 in einer Ergänzung zu einem Beitrag seiner
+    Threat Intelligence Group mit, dass im Juni eine seiner
+    unternehmenseigenen Salesforce-Instanzen von Aktivitäten der Gruppe
+    UNC6040 betroffen war, die der Beitrag als Voice-Phishing-Kampagne
+    beschreibt. Die Instanz enthielt Kontaktinformationen und zugehörige
+    Notizen zu kleinen und mittleren Unternehmen. Nach Angaben von Google
+    riefen die Angreifer in einem kurzen Zeitfenster Daten ab, bevor der
+    Zugriff unterbunden wurde; es handelte sich um grundlegende und
+    weitgehend öffentlich verfügbare Geschäftsinformationen wie
+    Unternehmensnamen und Kontaktdaten. Am 8. August 2025 erklärte Google,
+    die Benachrichtigung der Betroffenen per E-Mail sei abgeschlossen.
+  en: >-
+    Google stated on 5 August 2025, in an update to a post by its Threat
+    Intelligence Group, that in June one of its corporate Salesforce instances
+    was impacted by activity of the group UNC6040, which the post describes as
+    a voice phishing campaign. The instance held contact information and
+    related notes for small and medium businesses. According to Google, the
+    attackers retrieved data during a small window of time before the access
+    was cut off; the data was basic and largely publicly available business
+    information such as business names and contact details. On 8 August 2025,
+    Google said it had completed its email notifications to those affected.
+disclosedOn: "2025-08-05"
+occurred:
+  from: "2025-06"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt Google nicht. Laut Security Affairs
+      behauptet die Gruppe ShinyHunters, es gehe um etwa 2,55 Millionen
+      Datensätze; das ist eine Angabe der Angreifer. Security Affairs
+      berichtet zudem unter Berufung auf Databreaches.net von einer
+      Lösegeldforderung an Google.
+    en: >-
+      Google does not state a number of people affected. According to Security
+      Affairs, the group ShinyHunters claims that about 2.55 million records
+      are involved; this is the attackers' own claim. Citing Databreaches.net,
+      Security Affairs also reports an extortion demand sent to Google.
+actor:
+  name: UNC6040 (ShinyHunters)
+  attributedBy: "Google Threat Intelligence Group (UNC6040); the equation with ShinyHunters as reported by Security Affairs"
+sources:
+  - title: "The Cost of a Call: From Voice Phishing to Data Extortion"
+    publisher: Google Threat Intelligence Group
+    url: https://cloud.google.com/blog/topics/threat-intelligence/voice-phishing-data-extortion
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Google confirms Salesforce CRM breach, faces extortion threat"
+    publisher: Security Affairs
+    url: https://securityaffairs.com/181017/data-breach/google-confirms-salesforce-crm-breach-faces-extortion-threat.html
+    kind: media
+    publishedOn: "2025-08-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

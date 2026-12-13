@@ -1,0 +1,77 @@
+id: 2025-11-19-gainsight
+organization: gainsight
+title:
+  de: Unbefugter Zugriff auf Salesforce-Daten über Anwendungen von Gainsight
+  en: Unauthorized access to Salesforce data via Gainsight applications
+summary:
+  de: >-
+    Salesforce teilte am 19. November 2025 mit, ungewöhnliche Aktivitäten im
+    Zusammenhang mit von Gainsight veröffentlichten Anwendungen zu untersuchen,
+    die über die Verbindung der Anwendungen unbefugten Zugriff auf
+    Salesforce-Daten bestimmter Kunden ermöglicht haben könnten. Laut heise
+    online widerrief Salesforce die aktiven Zugriffe und Token dieser
+    Anwendungen und entfernte sie vorläufig aus dem AppExchange; Hinweise auf
+    eine Schwachstelle der Salesforce-Plattform gebe es nicht. Die Google
+    Threat Intelligence Group erklärte laut TechCrunch am 21. November 2025,
+    ihr seien mehr als 200 möglicherweise betroffene Salesforce-Instanzen
+    bekannt. Die Gruppe Scattered Lapsus$ Hunters, zu der ShinyHunters gehört,
+    reklamierte den Angriff für sich. Gainsight erklärte laut TechCrunch, mit
+    Mandiant zusammenzuarbeiten.
+  en: >-
+    Salesforce said on 19 November 2025 that it was investigating unusual
+    activity involving applications published by Gainsight, which may have
+    enabled unauthorized access to certain customers' Salesforce data through
+    the applications' connection. According to heise online, Salesforce
+    revoked the active access and tokens of these applications and temporarily
+    removed them from the AppExchange; there was no indication of a
+    vulnerability in the Salesforce platform. According to TechCrunch, the
+    Google Threat Intelligence Group said on 21 November 2025 that it was
+    aware of more than 200 potentially affected Salesforce instances. The
+    group Scattered Lapsus$ Hunters, which includes ShinyHunters, claimed
+    responsibility for the attack. According to TechCrunch, Gainsight said it
+    was working with Mandiant.
+disclosedOn: "2025-11-19"
+attackTypes: [supply-chain, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Google nennt laut TechCrunch mehr als 200 möglicherweise betroffene
+      Salesforce-Instanzen; eine bestätigte Zahl betroffener Unternehmen gibt
+      es in den Quellen nicht. Die Angreifer behaupteten, Daten von fast
+      tausend Unternehmen erbeutet zu haben, und gaben an, über ihre frühere
+      Kampagne gegen Kunden von Salesloft Drift zu Gainsight gelangt zu sein;
+      beides ist nicht bestätigt. Von den Angreifern genannte Unternehmen wie
+      CrowdStrike und Docusign erklärten laut TechCrunch, nicht betroffen zu
+      sein oder keine Hinweise auf einen Datenabfluss zu haben. Den Zeitraum
+      der Zugriffe nennen die Quellen nicht.
+    en: >-
+      According to TechCrunch, Google states more than 200 potentially
+      affected Salesforce instances; the sources contain no confirmed number
+      of affected companies. The attackers claimed to have taken data from
+      close to a thousand companies and said they had reached Gainsight
+      through their earlier campaign against customers of Salesloft Drift;
+      neither is confirmed. According to TechCrunch, companies named by the
+      attackers such as CrowdStrike and Docusign said they were not affected
+      or had no indication of a data compromise. The sources do not state the
+      period of the access.
+sources:
+  - title: "Salesforce says some of its customers' data was accessed after Gainsight breach"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2025/11/20/salesforce-says-some-of-its-customers-data-was-accessed-after-gainsight-breach/
+    kind: media
+    publishedOn: "2025-11-20"
+    accessedOn: "2026-12-13"
+  - title: "Salesforce: Gainsight-Apps mit potenziell unbefugten Datenzugriffen"
+    publisher: heise online
+    url: https://www.heise.de/news/Salesforce-untersucht-moegliche-unbefugte-Zugriffe-von-Gainsight-Apps-11087136.html
+    kind: media
+    publishedOn: "2025-11-21"
+    accessedOn: "2026-12-13"
+  - title: "Google says hackers stole data from 200 companies following Gainsight breach"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2025/11/21/google-says-hackers-stole-data-from-200-companies-following-gainsight-breach/
+    kind: media
+    publishedOn: "2025-11-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

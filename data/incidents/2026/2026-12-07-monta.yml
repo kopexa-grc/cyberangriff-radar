@@ -1,0 +1,68 @@
+id: 2026-12-07-monta
+organization: monta
+title:
+  de: Unbefugter Zugriff auf Kontaktdaten von Endkunden beim Fulfillment-Dienstleister Monta
+  en: Unauthorized access to consumer contact details at fulfilment provider Monta
+summary:
+  de: >-
+    Der niederländische Fulfillment-Dienstleister Monta bestätigte einen
+    IT-Sicherheitsvorfall vom 30. November 2026, bei dem ein unbefugter
+    Dritter auf bestimmte Kontaktdaten von Endkunden zugreifen konnte.
+    Betroffen sind nach Angaben des Unternehmens Namen, Adressen,
+    E-Mail-Adressen und in einigen Fällen Telefonnummern; Passwörter,
+    Zahlungsdaten und Kaufinformationen seien nicht betroffen. Monta erklärte,
+    die Schwachstelle geschlossen zu haben; interne Systeme seien nicht
+    erreicht worden. Das Unternehmen meldete den Vorfall der niederländischen
+    Datenschutzbehörde und informierte die betroffenen Onlinehändler. Laut
+    Borns IT- und Windows-Blog unterrichtete die Deal-Plattform iBOOD ihre
+    Kunden am 7. Dezember 2026 per E-Mail über den Vorfall.
+  en: >-
+    The Dutch fulfilment provider Monta confirmed an IT security incident on
+    30 November 2026 in which an unauthorized third party was able to access
+    certain consumer contact details. According to the company, names,
+    addresses, email addresses and in some cases telephone numbers are
+    affected; passwords, payment details and purchase information are not.
+    Monta said it had closed the vulnerability and that no internal systems
+    were accessed. The company reported the incident to the Dutch Data
+    Protection Authority and informed the affected online retailers.
+    According to Borns IT- und Windows-Blog, the deal platform iBOOD informed
+    its customers about the incident by email on 7 December 2026.
+disclosedOn: "2026-12-07"
+occurred:
+  from: "2026-11-30"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt keine Quelle. Monta spricht von Daten
+      aus einem begrenzten Zeitraum; laut Borns IT- und Windows-Blog betrifft
+      der Vorfall nach der Mitteilung von iBOOD Kunden, deren Bestellungen in
+      den vergangenen 90 Tagen von Monta abgewickelt wurden. Hinweise auf
+      einen Missbrauch der Daten gibt es nach Angaben von Monta derzeit nicht.
+      Die Erklärung von Monta trägt kein Veröffentlichungsdatum.
+    en: >-
+      No source gives a number of people affected. Monta speaks of data from
+      a limited period; according to Borns IT- und Windows-Blog, iBOOD's
+      notice says the incident concerns customers whose orders were handled
+      by Monta in the past 90 days. According to Monta, there is currently no
+      indication that the data has been misused. Monta's statement carries no
+      publication date.
+related:
+  - organization: ibood
+    role: customer
+sources:
+  - title: "Security incident"
+    publisher: Monta
+    url: https://gomonta.com/en-gb/security-incident/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriffe auf ON1"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/08/cyberangriffe-auf-on1/
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,59 @@
+id: 2026-12-10-lighthouse
+organization: lighthouse
+title:
+  de: Diebstahl von Reservierungs- und Personendaten von Hotelgästen
+  en: Theft of reservation and personal data of hotel guests
+summary:
+  de: >-
+    Am 10. Dezember 2026 wurde bekannt, dass das Genter Unternehmen
+    Lighthouse, das Software für Hotels liefert, gehackt wurde. Nach Angaben
+    des Mitgründers Matthias Geeroms gegenüber De Tijd wurden Reservierungs-
+    und Personendaten erbeutet, aber keine Bank- oder Kreditkartendaten;
+    betroffen sind laut VRT NWS etwa 750 bis 1.000 Hotels in Belgien und den
+    Niederlanden. Laut Security.NL erklärte Lighthouse, Kriminelle hätten über
+    Schadsoftware auf dem Computer eines Hotels Zugang zu einem Teil der
+    Systeme erhalten. Die Daten wurden laut Security.NL für Phishing
+    missbraucht; die belgische Stelle Safeonweb warnte vor gefälschten
+    WhatsApp-Nachrichten zu Hotelreservierungen. Die Lücke ist nach Angaben
+    des Unternehmens geschlossen.
+  en: >-
+    On 10 December 2026 it became known that the Ghent-based company
+    Lighthouse, which supplies software for hotels, was hacked. According to
+    co-founder Matthias Geeroms speaking to De Tijd, reservation and personal
+    data was taken, but no bank or credit card data; according to VRT NWS,
+    about 750 to 1,000 hotels in Belgium and the Netherlands are affected.
+    According to Security.NL, Lighthouse said criminals gained access to part
+    of its systems through malware on a hotel's computer. According to
+    Security.NL, the data was misused for phishing; the Belgian service
+    Safeonweb warned of fake WhatsApp messages about hotel reservations.
+    According to the company, the gap has been closed.
+disclosedOn: "2026-12-10"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind laut VRT NWS etwa 750 bis 1.000 Hotels in Belgien und den
+      Niederlanden. Security.NL spricht von Zehntausenden Gästen; eine genaue
+      Zahl nennt keine Quelle. Den Zeitpunkt des Angriffs nennen die Quellen
+      nicht.
+    en: >-
+      According to VRT NWS, about 750 to 1,000 hotels in Belgium and the
+      Netherlands are affected. Security.NL speaks of tens of thousands of
+      guests; no source gives an exact number. The sources do not state when
+      the attack took place.
+sources:
+  - title: "Klantengegevens van hotelreserveringen op straat na hacking bij Lighthouse"
+    publisher: VRT NWS
+    url: https://www.vrt.be/vrtnws/nl/2026/12/10/klantengegevens-van-hotelreserveringen-op-straat-na-hacking-bij/
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "Nieuw datalek hotelsector raakt gegevens van tienduizenden gasten"
+    publisher: Security.NL
+    url: https://www.security.nl/posting/965433/Nieuw+datalek+hotelsector+raakt+gegevens+van+tienduizenden+gasten
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

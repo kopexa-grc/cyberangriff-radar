@@ -1,0 +1,67 @@
+id: 2026-12-03-com-network
+organization: com-network
+title:
+  de: Cyberangriff auf Tablet-Dienstleister der Région Sud mit Abfluss von Schülerdaten
+  en: Cyberattack on tablet service provider of Région Sud with leak of student data
+summary:
+  de: >-
+    Die französische Région Sud (Provence-Alpes-Côte d'Azur) bestätigte laut
+    einem Bericht von Alpes 1 vom 3. Dezember 2026 einen Abfluss
+    personenbezogener Daten nach einem Cyberangriff auf ihren Dienstleister
+    Com Network, der die an Gymnasiasten ausgegebenen Tablets betreut.
+    Angegriffen wurde demnach die Software, mit der das Unternehmen die Geräte
+    verwaltet; die Région wurde am 1. Dezember informiert. Betroffen sind
+    Daten von Schülern, möglicherweise auch von Lehrkräften und
+    Verwaltungspersonal; das Ausmaß ist nach Angaben der Région noch nicht
+    bestimmt. Die Tablets und die Plattform Atrium sind laut der Région nicht
+    betroffen. Die Région und Com Network kündigten Strafanzeigen und eine
+    Meldung an die Datenschutzbehörde CNIL an.
+  en: >-
+    According to a report by Alpes 1 of 3 December 2026, the French Région Sud
+    (Provence-Alpes-Côte d'Azur) confirmed a leak of personal data after a
+    cyberattack on its service provider Com Network, which looks after the
+    tablets issued to high-school students. According to the report, the
+    software the company uses to manage the devices was attacked; the Région
+    was informed on 1 December. Data of students is affected, possibly also of
+    teachers and administrative staff; according to the Région, the extent
+    has not yet been determined. According to the Région, the tablets and the
+    Atrium platform are not affected. The Région and Com Network announced
+    criminal complaints and a notification to the data protection authority
+    CNIL.
+disclosedOn: "2026-12-03"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen und die Art der Daten nennt die Région nicht.
+      Laut Selectra behauptet ein Angreifer, 488.000 Datensätze zum Verkauf
+      anzubieten; die Zahl ist unbestätigt. Den Tag der Erklärung der Région
+      nennen die Berichte nicht; der Tag der Bekanntgabe folgt den Berichten
+      vom 3. Dezember 2026. Den Zeitpunkt des Angriffs nennen die Quellen
+      nicht.
+    en: >-
+      The Région does not give a number of people affected or the type of
+      data. According to Selectra, an attacker claims to be offering 488,000
+      records for sale; the figure is unconfirmed. The reports do not state
+      the day of the Région's statement; the day of disclosure follows the
+      reports of 3 December 2026. The sources do not state when the attack
+      took place.
+related:
+  - organization: region-sud
+    role: customer
+sources:
+  - title: "Cyberattaque chez un prestataire de la Région Sud : des données de lycéens divulguées"
+    publisher: Alpes 1
+    url: https://alpesdusud.alpes1.com/news/region-paca/113600/cyberattaque-chez-un-prestataire-de-la-region-sud-des-donnees-de-lyceens-divulguees
+    kind: media
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+  - title: "Vous étiez au lycée en Paca dès 2019 ? Des données liées aux tablettes ont fuité suite à une cyberattaque"
+    publisher: Selectra
+    url: https://selectra.info/telecom/actualites/marche/tablettes-lyceens-paca-2026-fuite-donnees
+    kind: media
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

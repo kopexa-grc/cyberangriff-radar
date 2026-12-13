@@ -1,0 +1,60 @@
+id: 2026-12-11-kirkland-ellis
+organization: kirkland-ellis
+title:
+  de: Unbefugter Zugriff auf Dateien im Netzwerk der Kanzlei nach Täuschung von Beschäftigten
+  en: Unauthorized access to files on the law firm's network after deception of personnel
+summary:
+  de: >-
+    Die US-Kanzlei Kirkland & Ellis informierte mit einem Schreiben vom 11.
+    Dezember 2026 betroffene Personen über einen Datenschutzvorfall. Nach
+    Angaben der Kanzlei täuschte ein unbefugter Dritter im Oktober 2026
+    Beschäftigte über seine Identität und griff auf einige Dateien im Netzwerk
+    zu. Einige der betroffenen Dokumente enthalten personenbezogene Daten, die
+    die Kanzlei im Rahmen ihrer Rechtsberatung für Mandanten erhalten hatte.
+    Die Kanzlei leitete eine Untersuchung ein, sicherte die betroffenen
+    Systeme und bietet den Betroffenen für 24 Monate eine kostenlose
+    Kreditüberwachung an. Das Justizministerium von Kalifornien führt den
+    Vorfall mit dem Datum 5. Oktober 2026.
+  en: >-
+    In a letter dated 11 December 2026, the US law firm Kirkland & Ellis
+    notified affected individuals of a data breach. According to the firm, an
+    unauthorized third party deceived personnel about its identity in October
+    2026 and accessed some files on the network. Some of the affected
+    documents contain personal information that the firm had obtained in the
+    course of providing legal services to clients. The firm initiated an
+    investigation, secured the relevant systems and is offering affected
+    individuals free credit monitoring for 24 months. The California
+    Department of Justice lists the incident with the date 5 October 2026.
+disclosedOn: "2026-12-11"
+occurred:
+  from: "2026-10-05"
+attackTypes: [unauthorized-access, data-breach]
+vector: social-engineering
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen Personen und die Art der Daten nennen die
+      Quellen nicht; im veröffentlichten Musterschreiben sind die Datenarten
+      geschwärzt. Das Schreiben nennt als Zeitpunkt nur Oktober 2026, den 5.
+      Oktober 2026 nennt das Register des kalifornischen Justizministeriums.
+      Der Kanzlei ist nach eigenen Angaben kein Missbrauch der Daten bekannt.
+    en: >-
+      The sources do not state the number of affected individuals or the type
+      of data; the data types are redacted in the published sample notice. The
+      notice gives only October 2026 as the time; 5 October 2026 is stated in
+      the register of the California Department of Justice. According to the
+      firm, it is not aware of any misuse of the data.
+sources:
+  - title: "Notice of Data Breach (Sample Individual Notice)"
+    publisher: Kirkland & Ellis LLP
+    url: https://oag.ca.gov/system/files/Sample%20Individual%20Notice%20(12%2011%2026).pdf
+    kind: organization
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+  - title: "Submitted Breach Notification Sample: Kirkland & Ellis LLP"
+    publisher: State of California Department of Justice
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-634222
+    kind: authority
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,68 @@
+id: 2026-12-03-verivox
+organization: verivox
+title:
+  de: Abfluss von Kundendaten und Bankverbindungen bei Verivox
+  en: Outflow of customer data and bank details at Verivox
+summary:
+  de: >-
+    Am 3. Dezember 2026 berichtete Finanztip über einen Cyberangriff auf das
+    Vergleichsportal Verivox, über den das Unternehmen betroffene Kunden
+    persönlich informiert. Nach Angaben von Verivox dauerte der Angriff vom
+    Abend des 29. Oktober bis zum frühen Morgen des 31. Oktober 2026. Laut
+    heise online nutzten die Angreifer eine Schwachstelle in einer
+    Schnittstelle der Website aus und entwendeten Namen, Anschriften,
+    E-Mail-Adressen und Telefonnummern, in einigen Fällen auch IBANs.
+    Zugangsdaten zu Kundenkonten sind nach Angaben des Unternehmens nicht
+    betroffen. Verivox informierte die zuständige Datenschutzbehörde und
+    stellte laut heise online Strafanzeige bei der Staatsanwaltschaft
+    Heidelberg.
+  en: >-
+    On 3 December 2026, Finanztip reported on a cyberattack on the comparison
+    portal Verivox, about which the company is informing affected customers
+    personally. According to Verivox, the attack lasted from the evening of 29
+    October until the early morning of 31 October 2026. According to heise
+    online, the attackers exploited a vulnerability in an interface of the
+    website and stole names, addresses, email addresses and phone numbers, in
+    some cases also IBANs. According to the company, login credentials for
+    customer accounts are not affected. Verivox informed the competent data
+    protection authority and, according to heise online, filed a criminal
+    complaint with the Heidelberg public prosecutor's office.
+disclosedOn: "2026-12-03"
+occurred:
+  from: "2026-10-29"
+  to: "2026-10-31"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden nennt Verivox nicht; das Unternehmen
+      bezeichnet den Umfang laut heise online als begrenzt. Verivox bestätigte
+      den Vorfall gegenüber heise online auf Anfrage; eine öffentliche
+      Erklärung des Unternehmens wurde nicht gefunden. Laut heise online
+      handelt es sich nach Angaben von Verivox nicht um einen
+      Ransomware-Angriff, eine Lösegeldforderung gab es nicht. Hinweise auf
+      einen Missbrauch der Daten lagen dem Unternehmen nicht vor.
+    en: >-
+      Verivox does not state the number of affected customers; according to
+      heise online, the company describes the scope as limited. Verivox
+      confirmed the incident to heise online on request; no public statement
+      by the company was found. According to heise online, Verivox said it was
+      not a ransomware attack and that there was no ransom demand. The company
+      had no indication that the data had been misused.
+sources:
+  - title: "Datenabfluss bei Verivox: Persönliche Daten und IBANs entwendet"
+    publisher: heise online
+    url: https://www.heise.de/news/Cyberangriff-auf-Verivox-Angreifer-erbeuten-auch-Bankverbindungen-11549882.html
+    kind: media
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+  - title: "Datenleck bei Verivox: was Du jetzt tun kannst"
+    publisher: Finanztip
+    url: https://www.finanztip.de/daily/web/datenleck-bei-verivox-was-du-jetzt-tun-kannst/
+    kind: media
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

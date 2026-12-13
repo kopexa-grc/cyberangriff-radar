@@ -1,0 +1,56 @@
+id: 2026-12-02-bred-banque-populaire
+organization: bred-banque-populaire
+title:
+  de: Cyberangriff auf BRED Banque Populaire mit Datenabfluss
+  en: Cyberattack on BRED Banque Populaire with data leak
+summary:
+  de: >-
+    Die französische Bank BRED Banque Populaire teilte am 2. Dezember 2026
+    mit, dass sie am 1. Dezember Ziel eines Cyberangriffs war, der zu einem
+    Datenabfluss führte. Die Bank sperrte vorübergehend den Zugang zu ihrem
+    Online-Banking-Portal und zu ihrer App und setzte bestimmte Vorgänge und
+    Transaktionen aus, um betrügerische Bewegungen zu verhindern. Nach Angaben
+    der Bank wurden zum Zeitpunkt der Mitteilung keine finanziellen
+    Auswirkungen und keine betrügerischen Transaktionen im Zusammenhang mit
+    dem Vorfall festgestellt. Die zuständigen Behörden, darunter die
+    Datenschutzbehörde CNIL, wurden informiert, und die Bank erstattete
+    Strafanzeige.
+  en: >-
+    The French bank BRED Banque Populaire announced on 2 December 2026 that it
+    had been the target of a cyberattack on 1 December that led to a data
+    leak. The bank temporarily suspended access to its online banking portal
+    and its app and paused certain operations and transactions to prevent
+    fraudulent movements. According to the bank, no financial impact and no
+    fraudulent transactions linked to the incident had been identified at the
+    time of the statement. The competent authorities, including the data
+    protection authority CNIL, were informed, and the bank filed a criminal
+    complaint.
+disclosedOn: "2026-12-02"
+occurred:
+  from: "2026-12-01"
+attackTypes: [data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Art und Umfang der abgeflossenen Daten, die Zahl der Betroffenen, die
+      Art des Angriffs und die Dauer der Sperrung nennt die Mitteilung nicht.
+    en: >-
+      The statement does not give the type and volume of the leaked data, the
+      number of people affected, the kind of attack or the duration of the
+      suspension.
+sources:
+  - title: "Information - Accès aux services BRED et appli"
+    publisher: BRED Banque Populaire
+    url: https://newsroom.bred.fr/actualites/information-acces-aux-services-bred-et-appli-a67fc-9c1c2.html
+    kind: organization
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: BRED"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

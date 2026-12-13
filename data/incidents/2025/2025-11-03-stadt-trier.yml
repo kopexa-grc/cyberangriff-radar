@@ -1,0 +1,69 @@
+id: 2025-11-03-stadt-trier
+organization: stadt-trier
+title:
+  de: DDoS-Angriff auf die Internetseiten der Stadt Trier
+  en: DDoS attack on the websites of the City of Trier
+summary:
+  de: >-
+    Die Internetseite trier.de und weitere städtische Webseiten waren nach
+    einem DDoS-Angriff seit dem ersten Novemberwochenende 2025 nicht
+    erreichbar. Die Stadt Trier teilte am 3. November 2025 laut
+    Medienberichten mit, dass nur die öffentlichen Online-Auftritte betroffen
+    seien und die internen IT-Systeme einschließlich E-Mail-Verkehr und
+    digitaler Dienste stabil arbeiteten. Am 5. November 2025 meldete die
+    Stadt, dass die Seiten wieder online seien, die Angriffe aber andauerten.
+    Nach Angaben der Stadt waren keine Daten von Bürgern betroffen, weil die
+    Webseiten auf externen Servern liegen, die von den internen Systemen des
+    Rathauses getrennt sind.
+  en: >-
+    The website trier.de and other municipal websites were unreachable after
+    a DDoS attack from the first weekend of November 2025. According to media
+    reports, the City of Trier said on 3 November 2025 that only its public
+    online presence was affected and that the internal IT systems, including
+    email and digital services, were working stably. On 5 November 2025 the
+    city reported that the sites were back online but that the attacks were
+    continuing. According to the city, no citizens' data was affected because
+    the websites run on external servers that are separated from the internal
+    systems of the city hall.
+disclosedOn: "2025-11-03"
+occurred:
+  from: "2025-11"
+attackTypes: [ddos]
+status: confirmed
+impact:
+  dataExfiltrated: false
+  note:
+    de: >-
+      Betroffen waren nur die öffentlichen Webseiten; die Verwaltung arbeitete
+      nach Angaben der Stadt normal weiter. Laut Stadt stieg das Datenvolumen
+      auf trier.de von üblicherweise etwa 1 GB auf über 112 GB pro Tag, die
+      Zahl der Anfragen von üblicherweise 30.000 bis 40.000 pro Stunde auf in
+      der Spitze bis zu 217 Millionen in einer Stunde. Wer hinter dem Angriff
+      steht, nennt die Stadt nicht.
+    en: >-
+      Only the public websites were affected; according to the city, the
+      administration continued to work normally. According to the city, the
+      data volume on trier.de rose from the usual 1 GB or so to more than
+      112 GB per day, and the number of requests from the usual 30,000 to
+      40,000 per hour to a peak of up to 217 million in one hour. The city
+      does not say who is behind the attack.
+sources:
+  - title: "Trier.de wieder online – Cyberangriffe gehen weiter"
+    publisher: Stadt Trier
+    url: https://www.trier.de/aktuelles/nachrichten/16986.Trier.de-wieder-online--Cyberangriffe-gehen-weiter.html
+    kind: organization
+    publishedOn: "2025-11-05"
+    accessedOn: "2026-12-13"
+  - title: "Aktuell: Massiver Cyberangriff legt Trierer Stadtseiten lahm - alle Infos"
+    publisher: Lokalo
+    url: https://lokalo.de/artikel/387952/aktuell-massiver-cyberangriff-legt-trierer-stadtseiten-lahm-alle-infos/
+    kind: media
+    publishedOn: "2025-11-03"
+    accessedOn: "2026-12-13"
+  - title: "Webseiten der Stadt Trier wegen DDoS offline (3. Nov. 2025)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/11/03/webseiten-der-stadt-trier-wegen-ddos-offline/
+    kind: media
+    publishedOn: "2025-11-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

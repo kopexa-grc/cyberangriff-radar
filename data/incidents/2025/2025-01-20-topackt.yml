@@ -1,0 +1,121 @@
+id: 2025-01-20-topackt
+organization: topackt
+title:
+  de: Ransomware-Angriff auf Schulnetzwerk des IT-Dienstleisters Topackt
+  en: Ransomware attack on the school network of the IT service provider Topackt
+summary:
+  de: >-
+    Die Kreisverwaltung Germersheim teilte am 20. Januar 2025 mit, dass die
+    Schulserver mehrerer weiterführender Schulen im Landkreis über einen
+    externen IT-Dienstleister angegriffen wurden; auch Schulen in Speyer waren
+    betroffen. Nach Angaben des Dienstleisters gelangte ein
+    Verschlüsselungstrojaner auf die lokalen Schulserver. Laut
+    Landeskriminalamt Rheinland-Pfalz ereignete sich der Angriff vermutlich in
+    der Nacht vom 14. auf den 15. Januar 2025, 45 der rund 70 betreuten
+    Schulen waren mittelbar betroffen. Der Speyerer Dienstleister Topackt IT
+    Solutions nennt den 15. Januar 2025 als Tag des Angriffs auf sein
+    DNSX-Netzwerk und bestätigte am 5. März 2026, dass abgeflossene Daten im
+    Darknet veröffentlicht wurden. Laut heise online und der Stadt Speyer
+    wurden die Daten von der Gruppe Lockbit veröffentlicht.
+  en: >-
+    The district administration of Germersheim announced on 20 January 2025
+    that the school servers of several secondary schools in the district had
+    been attacked via an external IT service provider; schools in Speyer were
+    also affected. According to the service provider, an encryption trojan
+    reached the local school servers. According to the Rhineland-Palatinate
+    State Criminal Police Office, the attack presumably took place in the
+    night of 14 to 15 January 2025, and 45 of the about 70 schools served
+    were indirectly affected. The Speyer-based service provider Topackt IT
+    Solutions gives 15 January 2025 as the day of the attack on its DNSX
+    network and confirmed on 5 March 2026 that exfiltrated data had been
+    published on the darknet. According to heise online and the City of
+    Speyer, the data was published by the group Lockbit.
+disclosedOn: "2025-01-20"
+occurred:
+  from: "2025-01-15"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut Landeskriminalamt waren 45 Schulen mittelbar betroffen, der
+      Dienstleister betreut rund 70 Schulen; die Zahl der betroffenen Personen
+      nennt keine Quelle. Laut heise online wurden mehr als 2 Terabyte Daten
+      veröffentlicht. Die Stadt Speyer nennt unter anderem Namen, Adressen und
+      Geburtsdaten von Schülern, Zeugnisse und Fehlzeiten, in Einzelfällen
+      Gesundheitsdaten. Wie die Angreifer eindrangen, konnten laut heise
+      online weder Topackt noch das Landeskriminalamt klären. Die Berichte vom
+      20. Januar 2025 nennen den Dienstleister nicht namentlich; die Stadt
+      Speyer bemerkte den Angriff laut Rheinpfalz bereits in der Vorwoche.
+    en: >-
+      According to the State Criminal Police Office, 45 schools were
+      indirectly affected, and the service provider serves about 70 schools;
+      no source gives the number of affected persons. According to heise
+      online, more than 2 terabytes of data were published. The City of
+      Speyer lists, among other things, names, addresses and dates of birth
+      of pupils, report cards and absence records, in individual cases health
+      data. According to heise online, neither Topackt nor the State Criminal
+      Police Office could determine how the attackers got in. The reports of
+      20 January 2025 do not name the service provider; according to
+      Rheinpfalz, the City of Speyer had already noticed the attack in the
+      previous week.
+actor:
+  name: LockBit
+  attributedBy: Stadt Speyer; Topackt (laut heise online)
+related:
+  - organization: stadt-speyer
+    role: customer
+  - organization: landkreis-germersheim
+    role: customer
+sources:
+  - title: "DNSX: Bitte Passwörter ändern!"
+    publisher: Topackt IT Solutions
+    url: https://topackt.com/blog/dnsx-bitte-passwoerter-aendern/
+    kind: organization
+    publishedOn: "2025-01-27"
+    accessedOn: "2026-12-13"
+  - title: "Schuldaten aus dem Hackerangriff vom Januar 25 abgeflossen"
+    publisher: Topackt IT Solutions
+    url: https://topackt.com/blog/schuldaten-aus-dem-hackerangriff-vom-januar-25-abgeflossen/
+    kind: organization
+    publishedOn: "2026-03-05"
+    accessedOn: "2026-12-13"
+  - title: "Aktueller Sachstand zu Datenveröffentlichung aus Hackerangriff"
+    publisher: Stadt Speyer
+    url: https://www.speyer.de/de/rathaus/medieninformationen/aktuelle-informationen/aktueller-sachstand-zu-datenveroeffentlichung-aus-hackerangriff/
+    kind: related-party
+    publishedOn: "2026-03-18"
+    accessedOn: "2026-12-13"
+  - title: "Organisierte Kriminalität und Daten im Darknet: Update zum Hackerangriff auf Schulen im Kreis Germersheim"
+    publisher: Wochenblatt-Reporter
+    url: https://www.wochenblatt-reporter.de/germersheim/c-lokales/organisierte-kriminalitaet-und-daten-im-darknet-update-zum-hackerangriff-auf-schulen-im-kreis-germersheim_a620025
+    kind: media
+    publishedOn: "2025-01-20"
+    accessedOn: "2026-12-13"
+  - title: "Hackerangriff auf mehrere Schulen"
+    publisher: Die Rheinpfalz
+    url: https://www.rheinpfalz.de/lokal/kreis-germersheim_artikel,-hackerangriff-auf-mehrere-schulen-_arid,5735243.html
+    kind: media
+    publishedOn: "2025-01-20"
+    accessedOn: "2026-12-13"
+  - title: "Hackerangriff auf Schulen: Das ist bisher bekannt"
+    publisher: Die Rheinpfalz
+    url: https://www.rheinpfalz.de/lokal/speyer_artikel,-hackerangriff-auf-schulen-das-ist-bisher-bekannt-_arid,5735298.html
+    kind: media
+    publishedOn: "2025-01-20"
+    accessedOn: "2026-12-13"
+  - title: "Mehrere Schulen von Cyberangriff betroffen"
+    publisher: it-daily.net
+    url: https://www.it-daily.net/shortnews/mehrere-schulen-von-cyberangriff-betroffen
+    kind: media
+    publishedOn: "2025-01-24"
+    accessedOn: "2026-12-13"
+  - title: "School data published on the darknet: Affected party files complaint"
+    publisher: heise online
+    url: https://heise.de/-11212918
+    kind: media
+    publishedOn: "2026-03-17"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

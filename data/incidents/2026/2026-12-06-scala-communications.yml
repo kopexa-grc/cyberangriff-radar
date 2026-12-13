@@ -1,0 +1,76 @@
+id: 2026-12-06-scala-communications
+organization: scala-communications
+title:
+  de: Unbefugter Zugriff auf das Formularsystem i-entry und Diebstahl von Kundendaten
+  en: Unauthorized access to the i-entry form system and theft of customer data
+summary:
+  de: >-
+    Der japanische Dienstleister Scala Communications bestätigte am 8. Dezember
+    2026 einen unbefugten Zugriff auf sein Formularsystem i-entry. Nach Angaben
+    des Unternehmens griffen Dritte am 4. Dezember 2026 zwischen etwa 3:28 Uhr
+    und 18:11 Uhr auf den Webserver zu, installierten ein Schadprogramm und
+    entwendeten Daten vom gemeinsam genutzten Datenbankserver. Betroffen sind
+    Antworten auf Umfrage- und Anmeldeformulare in den Umgebungen von acht
+    Kundenunternehmen, vor allem Name, E-Mail-Adresse, Telefonnummer, Anschrift
+    und Passwörter für Mitgliederbereiche. Scala schaltete noch am 4. Dezember
+    alle Umgebungen von i-entry ab. Der Kamerahersteller Sigma hatte den
+    Vorfall bereits am 6. Dezember 2026 öffentlich gemacht und 79.798
+    möglicherweise betroffene Datensätze genannt.
+  en: >-
+    The Japanese service provider Scala Communications confirmed on 8 December
+    2026 unauthorized access to its form system i-entry. According to the
+    company, third parties accessed the web server between about 3:28 a.m. and
+    6:11 p.m. on 4 December 2026, installed a malicious program and took data
+    from the shared database server. Affected are responses to survey and
+    application forms in the environments of eight client companies, mainly
+    name, email address, phone number, address and passwords for member areas.
+    Scala shut down all i-entry environments on 4 December. The camera
+    manufacturer Sigma had already made the incident public on 6 December 2026
+    and stated 79,798 records that may be affected.
+disclosedOn: "2026-12-06"
+occurred:
+  from: "2026-12-04"
+  to: "2026-12-04"
+attackTypes: [data-breach, unauthorized-access, malware]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine Gesamtzahl nennt Scala nicht; Datenarten und Anzahl werden nach
+      Angaben des Unternehmens noch geprüft. Sigma nennt für seine Dienste
+      79.798 Datensätze nach Bereinigung um doppelte E-Mail-Adressen und
+      spricht von einem möglichen Abfluss. Scala nennt die acht betroffenen
+      Kundenunternehmen nicht. Auch Kontodaten der Verwaltungsoberfläche von
+      i-entry wurden entwendet; die Passwörter sind nach Angaben von Scala
+      gehasht gespeichert. Den Einstiegsweg nennt die Mitteilung nicht; laut
+      Scala unterscheidet sich das Vorgehen von dem beim am 6. Oktober 2026
+      bekannt gemachten Vorfall im System i-ask.
+    en: >-
+      Scala gives no total; according to the company, the data items and the
+      number of records are still being reviewed. Sigma states 79,798 records
+      for its services after removing duplicate email addresses and speaks of
+      a possible leak. Scala does not name the eight affected client
+      companies. Account data of the i-entry administration site was also
+      taken; according to Scala, the passwords are stored hashed. The notice
+      does not state the point of entry; according to Scala, the method
+      differs from the one in the incident in the i-ask system disclosed on
+      6 October 2026.
+related:
+  - organization: sigma
+    role: customer
+sources:
+  - title: "アンケートフォームシステム「i-entry」への不正アクセスによる個人情報流出に関するお詫びとお知らせ"
+    publisher: SCALA COMMUNICATIONS
+    url: https://scala-com.jp/news/2026/12-1/
+    kind: organization
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+  - title: "弊社が利用する外部システムへの不正アクセスおよびお客様情報漏えいの可能性に関するお詫びとお知らせ"
+    publisher: SIGMA
+    url: https://www.sigma-global.com/jp/news/2026/12/06/012483/
+    kind: related-party
+    publishedOn: "2026-12-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

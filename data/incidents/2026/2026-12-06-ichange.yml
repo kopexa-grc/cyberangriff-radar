@@ -1,0 +1,62 @@
+id: 2026-12-06-ichange
+organization: ichange
+title:
+  de: Unbefugter Zugriff auf Datenbankumgebungen des Wallet-Anbieters iChange
+  en: Unauthorized access to database environments of the wallet provider iChange
+summary:
+  de: >-
+    Die Muttergesellschaft Intraco teilte laut The Straits Times am
+    6. Dezember 2026 in einer Börsenmitteilung mit, dass es beim
+    singapurischen Anbieter der Mehrwährungs-Wallet iChange nach einem
+    Cybersicherheitsvorfall zu einer vorübergehenden Dienstunterbrechung
+    gekommen ist. Der Infrastrukturdienstleister von iChange hatte das
+    Unternehmen demnach am 4. Dezember 2026 auf unbefugte Zugriffe auf Server
+    hingewiesen; festgestellt wurde ein unbefugter Zugriff auf bestimmte
+    Datenbankumgebungen. iChange schaltete am 6. Dezember 2026 vorübergehend
+    die Kartennutzung, Überweisungen und den Wallet-Zugang ab; App,
+    Wallet-Zugang und Überweisungen waren am selben Tag wiederhergestellt,
+    die Kartendienste blieben zunächst außer Betrieb. Ob Kundendaten
+    eingesehen wurden, stand nach Angaben des Unternehmens noch nicht fest.
+    iChange informierte die Finanzaufsicht MAS.
+  en: >-
+    According to The Straits Times, the parent company Intraco said in a
+    stock exchange filing on 6 December 2026 that the Singapore-based
+    multi-currency wallet provider iChange had experienced a temporary
+    service disruption after a cybersecurity incident. According to the
+    filing, iChange's infrastructure service provider alerted the company on
+    4 December 2026 to unauthorized access activity on servers; unauthorized
+    access to certain database environments was identified. On 6 December
+    2026, iChange temporarily shut down payment card usage, remittances and
+    wallet access; the app, wallet access and remittances were restored the
+    same day, while card services initially remained unavailable. According
+    to the company, it had not yet been determined whether customer
+    information was accessed. iChange informed the financial regulator MAS.
+disclosedOn: "2026-12-06"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Dauer des Ausfalls der Kartendienste und die Zahl der betroffenen
+      Kunden nennt die Quelle nicht. Nach Angaben von iChange speichert das
+      System keine vollständigen Kartennummern, Sicherheitscodes oder PINs;
+      Kundengelder liegen auf gesonderten Konten bei einer lizenzierten Bank
+      in Singapur. Die Börsenmitteilung selbst wurde nicht eingesehen; die
+      Angaben stammen aus dem bei AsiaOne veröffentlichten Bericht der
+      Straits Times.
+    en: >-
+      The source does not state the duration of the card service outage or
+      the number of affected customers. According to iChange, its system
+      does not hold full card numbers, security codes or PINs; customer funds
+      are held in separate accounts with a licensed bank in Singapore. The
+      stock exchange filing itself was not viewed; the information comes from
+      the Straits Times report published by AsiaOne.
+sources:
+  - title: "Multi-currency mobile wallet iChange hit by cyber breach; card services remain down"
+    publisher: AsiaOne (The Straits Times)
+    url: https://www.asiaone.com/money/multi-currency-mobile-wallet-ichange-hit-cyber-breach-card-services-remain-down
+    kind: media
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

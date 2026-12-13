@@ -1,0 +1,81 @@
+id: 2026-12-02-formitable
+organization: formitable
+title:
+  de: Unbefugter Zugriff auf Reservierungsdaten im Reservierungssystem Formitable
+  en: Unauthorized access to reservation data in the reservation system Formitable
+summary:
+  de: >-
+    Am 2. Dezember 2026 berichteten niederländische Medien, dass Unbefugte
+    Zugriff auf Reservierungsdaten im Reservierungssystem Formitable erlangt
+    haben, das zum Anbieter Zenchef gehört. Gäste von Restaurants in den
+    gesamten Niederlanden erhielten laut NOS WhatsApp-Nachrichten mit der
+    Aufforderung, eine Anzahlung zu leisten. Ein Sprecher von Zenchef sagte
+    NOS, das Problem liege möglicherweise bei Formitable, Zenchef selbst habe
+    keine Probleme und das Unternehmen untersuche den Vorfall. Laut
+    DutchNews.nl schrieb Formitable in einer E-Mail, über die Het Parool
+    berichtete, böswillige Akteure hätten Zugang zu Reservierungsinformationen
+    erlangt. Das Restaurant De Librije in Zwolle teilte mit, es habe einen
+    unerwünschten Zugriff auf sein früheres Reservierungssystem gegeben.
+  en: >-
+    On 2 December 2026, Dutch media reported that unauthorized parties had
+    gained access to reservation data in the reservation system Formitable,
+    which belongs to the provider Zenchef. According to NOS, guests of
+    restaurants across the Netherlands received WhatsApp messages asking them
+    to make a deposit. A Zenchef spokesperson told NOS that the problem
+    possibly lies with Formitable, that Zenchef itself has no problems and
+    that the company is investigating the incident. According to DutchNews.nl,
+    Formitable wrote in an email reported on by Het Parool that malicious
+    actors had gained access to reservation information. The restaurant De
+    Librije in Zwolle stated that there had been unwanted access to its former
+    reservation system.
+disclosedOn: "2026-12-02"
+attackTypes: [unauthorized-access, fraud]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen Restaurants und Gäste, die Art der Daten, den
+      Zeitpunkt und den Weg des Zugriffs nennen die Quellen nicht. Laut
+      Security.NL nutzten die Angreifer die vorhandenen Kundendaten für den
+      Versand der WhatsApp-Nachrichten; die aktuelle Zenchef-Plattform sei
+      nicht betroffen. Laut DutchNews.nl verlangten die Betrüger Anzahlungen
+      von 200 Euro. Wie viele Personen darauf eingingen, ist laut NOS
+      unbekannt. Erste Berichte nannten auch das System Guestplan; der
+      Anbieter bestritt laut DutchNews.nl, betroffen zu sein.
+    en: >-
+      The sources do not state the number of restaurants and guests affected,
+      the type of data, or the time and method of access. According to
+      Security.NL, the attackers used the customer data present to send the
+      WhatsApp messages; the current Zenchef platform is said not to be
+      affected. According to DutchNews.nl, the fraudsters demanded deposits of
+      200 euros. According to NOS, it is unknown how many people responded.
+      Initial reports also named the system Guestplan; according to
+      DutchNews.nl, the provider denied being affected.
+related:
+  - organization: de-librije
+    role: customer
+sources:
+  - title: "Hack reserveringssysteem treft horeca: verzoek om aanbetaling via WhatsApp"
+    publisher: NOS
+    url: https://nos.nl/artikel/2641965-hack-reserveringssysteem-treft-horeca-verzoek-om-aanbetaling-via-whatsapp
+    kind: media
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-13"
+  - title: "Reserveringssystemen restaurants gehackt, data misbruikt voor phishing"
+    publisher: Security.NL
+    url: https://www.security.nl/posting/963987/Reserveringssystemen+restaurants+gehackt,+data+misbruikt+voor+phishing
+    kind: media
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-13"
+  - title: "Hackers breach reservations system used by top Dutch restaurants"
+    publisher: DutchNews.nl
+    url: https://dutchnews.nl/2026/12/hackers-breach-reservations-system-used-by-top-dutch-restaurants
+    kind: media
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-13"
+  - title: "Hinweis auf der Website von De Librije zu unerwünschtem Zugriff auf das frühere Reservierungssystem"
+    publisher: De Librije
+    url: https://www.librije.com/
+    kind: related-party
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,61 @@
+id: 2026-12-07-gesundheitsministerium-japan
+organization: gesundheitsministerium-japan
+title:
+  de: Unbefugter Zugriff auf ein System für Prüfausschüsse klinischer Forschung
+  en: Unauthorized access to a system for clinical research review boards
+summary:
+  de: >-
+    Das japanische Ministerium für Gesundheit, Arbeit und Soziales teilte am 7.
+    Dezember 2026 mit, dass Dritte unbefugt auf das Antrags- und
+    Veröffentlichungssystem für zertifizierte Prüfausschüsse klinischer
+    Forschung zugegriffen haben. Nach Angaben des Ministeriums meldete der mit
+    Betrieb und Wartung beauftragte Dienstleister den Vorfall am 4. Dezember
+    2026; von einer bestimmten IP-Adresse aus war vielfach unbefugt zugegriffen
+    worden. Rund 5.700 PDF-Dateien könnten abgeflossen sein, davon rund 2.500
+    nicht öffentliche mit personenbezogenen Daten wie Werdegängen und
+    Qualifikationen von Ausschussmitgliedern. Das Ministerium stellte den
+    Betrieb des Systems und eines weiteren Systems mit ähnlichen Zugriffen am
+    4. Dezember ein und schaltete drei weitere Systeme ab, bei denen dieselbe
+    Programmschwachstelle vermutet wird. Die Ursache wird noch untersucht.
+  en: >-
+    Japan's Ministry of Health, Labour and Welfare announced on 7 December 2026
+    that third parties had gained unauthorized access to the application and
+    information disclosure system for certified clinical research review
+    boards. According to the ministry, the contractor in charge of operation
+    and maintenance reported the incident on 4 December 2026; there had been
+    repeated unauthorized access from a specific IP address. About 5,700 PDF
+    files may have been leaked, about 2,500 of them non-public and containing
+    personal data such as career histories and qualifications of board
+    members. The ministry suspended the system and a further system showing
+    similar access on 4 December and shut down three more systems in which the
+    same program vulnerability is suspected. The cause is still under
+    investigation.
+disclosedOn: "2026-12-07"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Ministerium spricht von rund 5.700 möglicherweise abgeflossenen
+      PDF-Dateien, davon rund 2.500 nicht öffentlich und rund 3.200
+      öffentlich; die Zahlen sind gerundet, der Umfang wird noch untersucht.
+      Den Zeitpunkt der Zugriffe nennt die Mitteilung nicht. Beim zweiten
+      System mit ähnlichen Zugriffen wurde bisher kein Datenabfluss
+      festgestellt. Die Wiederinbetriebnahme dauert nach Angaben des
+      Ministeriums voraussichtlich einige Zeit.
+    en: >-
+      The ministry speaks of about 5,700 PDF files that may have been leaked,
+      about 2,500 of them non-public and about 3,200 public; the figures are
+      rounded and the scope is still being investigated. The notice does not
+      state when the access took place. For the second system showing similar
+      access, no data leak has been found so far. According to the ministry,
+      bringing the systems back into operation is expected to take some time.
+sources:
+  - title: "認定臨床研究審査委員会申請・情報公開システムへの不正アクセスに係る個人情報の漏えいについて"
+    publisher: Ministry of Health, Labour and Welfare
+    url: https://www.mhlw.go.jp/stf/newpage_77887.html
+    kind: organization
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

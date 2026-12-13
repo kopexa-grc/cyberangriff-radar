@@ -1,0 +1,74 @@
+id: 2026-12-11-apexx
+organization: apexx
+title:
+  de: Unbefugter Zugriff auf Kundendaten von Fluggesellschaften beim Zahlungsdienstleister Apexx
+  en: Unauthorized access to airline customer data at payment provider Apexx
+summary:
+  de: >-
+    Am 11. Dezember 2026 wurde ein Sicherheitsvorfall beim britischen
+    Zahlungsdienstleister Apexx Fintech Limited bekannt, bei dem Daten von
+    Kunden mehrerer Fluggesellschaften abgeflossen sind. Nach Angaben von
+    Ryanair griff ein Unbefugter am oder um den 3. Dezember 2026 auf eine
+    Datenbank von Apexx zu; betroffen sind laut Medienberichten etwa 500.000
+    Ryanair-Passagiere mit Namen, Kontaktdaten und Buchungsnummern, nicht aber
+    Ausweis- oder Zahlungsdaten. Ryanair erklärte, die eigene Infrastruktur
+    sei nicht kompromittiert worden, und setzte die Zahlungsabwicklung über
+    Apexx aus. Laut heise online sollen außerdem 75.000 Datensätze von
+    Reisenden der Fluggesellschaft Jet2 und Daten von rund 100 Kunden von
+    Virgin Atlantic betroffen sein. Apexx hatte sich laut heise online bis zum
+    12. Dezember 2026 nicht selbst geäußert.
+  en: >-
+    On 11 December 2026, a security incident at the British payment provider
+    Apexx Fintech Limited became known in which data of customers of several
+    airlines was taken. According to Ryanair, an unauthorized party accessed
+    an Apexx database on or around 3 December 2026; according to media
+    reports, about 500,000 Ryanair passengers are affected with names, contact
+    details and booking numbers, but not identity document or payment data.
+    Ryanair said its own infrastructure had not been compromised and suspended
+    payment processing via Apexx. According to heise online, 75,000 records of
+    travellers of the airline Jet2 and data of about 100 Virgin Atlantic
+    customers are also said to be affected. According to heise online, Apexx
+    had not commented itself by 12 December 2026.
+disclosedOn: "2026-12-11"
+occurred:
+  from: "2026-12"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      heise online nennt insgesamt rund 575.000 betroffene Flugreisende; die
+      Zahl ist gerundet. Davon entfallen etwa 500.000 auf Ryanair, 75.000
+      Datensätze auf Jet2 (bei 23 davon auch Zahlungsdaten) und rund 100
+      Kunden auf Virgin Atlantic. Die Angaben zu Jet2 und Virgin Atlantic gibt
+      heise online als Berichte anderer Medien wieder. Ob Kunden weiterer
+      Apexx-Kunden betroffen sind, war nicht bekannt.
+    en: >-
+      heise online gives a total of about 575,000 affected air travellers; the
+      figure is rounded. Of these, about 500,000 are attributed to Ryanair,
+      75,000 records to Jet2 (23 of them including payment data) and about 100
+      customers to Virgin Atlantic. heise online presents the figures for Jet2
+      and Virgin Atlantic as reports by other media. Whether customers of
+      further Apexx clients are affected was not known.
+related:
+  - organization: ryanair
+    role: customer
+  - organization: jet2
+    role: customer
+  - organization: virgin-atlantic
+    role: customer
+sources:
+  - title: "Datenabfluss bei Zahlungsdienstleister von Ryanair"
+    publisher: heise online
+    url: https://www.heise.de/news/Datenabfluss-bei-Zahlungsdienstleister-von-Ryanair-11558540.html
+    kind: media
+    publishedOn: "2026-12-12"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheits-News zum 11.12.2026"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/11/sicherheits-news-zum-11-12-2026/
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

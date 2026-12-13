@@ -1,0 +1,53 @@
+id: 2026-12-10-hey
+organization: hey
+title:
+  de: Unbefugter Zugriff auf Kundendaten des belgischen Mobilfunkanbieters hey!
+  en: Unauthorized access to customer data of the Belgian mobile provider hey!
+summary:
+  de: >-
+    Der belgische Mobilfunkanbieter hey! informierte Kunden per E-Mail über
+    ein betrügerisches Eindringen in eine seiner Plattformen, bei dem
+    personenbezogene Daten einer begrenzten Zahl von Kunden eingesehen und
+    kopiert wurden. Das Register Bonjour la fuite gibt die E-Mail wieder und
+    führt sie unter dem 10. Dezember 2026. Nach Angaben des Unternehmens
+    handelt es sich um Daten, die zwischen dem Start 2021 und Januar 2023 beim
+    Abschluss des Abonnements erfasst wurden: Name und Vorname, Kontaktdaten,
+    Nationalregisternummer, Geburtsdatum, Personalausweisnummer, Kundennummer
+    und gegebenenfalls Umsatzsteuernummer. Zugangsdaten, Passwörter sowie PIN-
+    und PUK-Codes sind laut der E-Mail nicht betroffen; Hinweise auf eine
+    missbräuchliche Verwendung gab es demnach nicht.
+  en: >-
+    The Belgian mobile provider hey! informed customers by email about a
+    fraudulent intrusion into one of its platforms in which personal data of a
+    limited number of customers was viewed and copied. The Bonjour la fuite
+    register reproduces the email and lists it under 10 December 2026.
+    According to the company, the data was recorded between the launch in 2021
+    and January 2023 when the subscription was taken out: surname and first
+    name, contact details, national register number, date of birth, identity
+    card number, customer number and, where applicable, VAT number. According
+    to the email, login credentials, passwords and PIN and PUK codes are not
+    affected, and there was no evidence of malicious use.
+disclosedOn: "2026-12-10"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Einzige Quelle ist die von Bonjour la fuite wiedergegebene
+      Kunden-E-Mail; eine eigene Veröffentlichung des Unternehmens war bei der
+      Prüfung nicht auffindbar. Die E-Mail spricht von einer begrenzten Zahl
+      von Kunden und nennt weder eine Zahl noch den Zeitpunkt des Zugriffs.
+    en: >-
+      The only source is the customer email reproduced by Bonjour la fuite; a
+      publication by the company itself could not be found during the review.
+      The email speaks of a limited number of customers and states neither a
+      figure nor the time of the access.
+sources:
+  - title: "Bonjour la fuite: Hey"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/hey.png
+    kind: researcher
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

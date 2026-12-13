@@ -1,0 +1,59 @@
+id: 2025-11-11-miniatur-wunderland
+organization: miniatur-wunderland
+title:
+  de: Abgriff von Kreditkartendaten über die Bestellseite des Ticketshops
+  en: Skimming of credit card data via the order page of the ticket shop
+summary:
+  de: >-
+    Das Miniatur Wunderland Hamburg informierte am 11. November 2025 Kunden
+    per E-Mail über einen Datenschutzvorfall gemäß Art. 34 DSGVO, wie Borns
+    IT- und Windows-Blog berichtet. Nach dem dort wiedergegebenen Schreiben
+    geht der Betreiber davon aus, dass die Bestellseite seines Ticketshops
+    kompromittiert wurde und Kreditkartendaten zusätzlich an einen fremden
+    Server übermittelt wurden. Betroffen sein können vollständige
+    Kreditkartendaten (Karteninhaber, Kartennummer, CVV, Gültigkeitsdatum) aus
+    Bestellungen mit Kreditkartenzahlung vom 6. Juni bis 29. Oktober 2025. Der
+    Betreiber meldete den Vorfall laut Schreiben der zuständigen
+    Datenschutzaufsichtsbehörde, isolierte den betroffenen Server und
+    beauftragte IT-Forensiker.
+  en: >-
+    Miniatur Wunderland Hamburg informed customers by email on 11 November
+    2025 about a data protection incident under Art. 34 GDPR, as reported by
+    Borns IT- und Windows-Blog. According to the notice reproduced there, the
+    operator assumes that the order page of its ticket shop was compromised
+    and that credit card data was additionally transmitted to a third-party
+    server. Complete credit card data (cardholder, card number, CVV, expiry
+    date) from orders paid by credit card between 6 June and 29 October 2025
+    may be affected. According to the notice, the operator reported the
+    incident to the competent data protection supervisory authority, isolated
+    the affected server and engaged IT forensics specialists.
+disclosedOn: "2025-11-11"
+occurred:
+  from: "2025-06-06"
+  to: "2025-10-29"
+attackTypes: [data-breach, malware]
+status: reported
+impact:
+  note:
+    de: >-
+      Laut dem Blog sagte Gründer Frederik Braun dem NDR, es seien etwa 30.000
+      bis 35.000 Personen als möglicherweise betroffen benachrichtigt worden
+      und an einer Stelle sei eine Schadsoftware installiert worden, die die
+      Daten abgegriffen habe. Hinweise auf den Abfluss weiterer
+      personenbezogener Daten wie Adresse oder E-Mail-Adresse gibt es laut
+      Schreiben nicht. Das Schreiben selbst ist nicht öffentlich abrufbar.
+    en: >-
+      According to the blog, founder Frederik Braun told NDR that about 30,000
+      to 35,000 people had been notified as possibly affected and that malware
+      had been installed at one point which captured the data. According to
+      the notice, there are no indications that other personal data such as
+      addresses or email addresses was leaked. The notice itself is not
+      publicly available.
+sources:
+  - title: "Miniatur Wunderland: Kreditkartendatenabfluss nach Cyberangriff"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/11/12/miniatur-wunderland-kreditkartendatenabfluss-nach-cyberangriff/
+    kind: media
+    publishedOn: "2025-11-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

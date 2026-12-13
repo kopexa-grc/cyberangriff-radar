@@ -1,0 +1,57 @@
+id: 2025-08-06-bouygues-telecom
+organization: bouygues-telecom
+title:
+  de: Unbefugter Zugriff auf Daten von 6,4 Millionen Kundenkonten
+  en: Unauthorized access to data of 6.4 million customer accounts
+summary:
+  de: >-
+    Bouygues Telecom teilte am 6. August 2025 mit, Opfer eines Cyberangriffs
+    geworden zu sein. Nach Angaben des Unternehmens ermöglichte der Angriff
+    einen unbefugten Zugriff auf bestimmte personenbezogene Daten von 6,4
+    Millionen Kundenkonten. Laut CERT-EU handelt es sich um personenbezogene
+    Daten und Vertragsdaten einschließlich IBAN. Das Unternehmen meldete den
+    Vorfall der französischen Datenschutzbehörde CNIL, erstattete Anzeige bei
+    den Justizbehörden und informierte die betroffenen Kunden per E-Mail oder
+    SMS.
+  en: >-
+    Bouygues Telecom announced on 6 August 2025 that it had been the victim of
+    a cyberattack. According to the company, the attack allowed unauthorized
+    access to certain personal data of 6.4 million customer accounts.
+    According to CERT-EU, this concerns personal and contractual data
+    including IBANs. The company reported the incident to the French data
+    protection authority CNIL, filed a complaint with the judicial authorities
+    and informed the affected customers by email or text message.
+disclosedOn: "2025-08-06"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  recordsAffected: 6400000
+  note:
+    de: >-
+      Die Zahl bezieht sich laut Mitteilung auf Kundenkonten. Die
+      Pressemitteilung nennt weder den Zeitpunkt des Angriffs noch die Art der
+      Daten im Einzelnen; die Angabe zu Vertragsdaten und IBAN stammt von
+      CERT-EU. CERT-EU nennt den 4. August 2025 als Tag der Bekanntgabe, die
+      Pressemitteilung ist auf den 6. August 2025 datiert. Wie der Zugriff
+      zustande kam, ist laut CERT-EU nicht bekannt.
+    en: >-
+      According to the press release, the figure refers to customer accounts.
+      The press release states neither the time of the attack nor the
+      individual types of data; the information on contractual data and IBANs
+      comes from CERT-EU. CERT-EU gives 4 August 2025 as the day of
+      disclosure, while the press release is dated 6 August 2025. According to
+      CERT-EU, it is not known how the access came about.
+sources:
+  - title: "Bouygues Telecom annonce avoir été victime d’une cyberattaque"
+    publisher: Bouygues Telecom
+    url: https://www.corporate.bouyguestelecom.fr/archives-communique-presse/bouygues-telecom-annonce-avoir-ete-victime-dune-cyberattaque/
+    kind: organization
+    publishedOn: "2025-08-06"
+    accessedOn: "2026-12-13"
+  - title: "Cyber Brief 25-09 - August 2025"
+    publisher: CERT-EU
+    url: https://www.cert.europa.eu/publications/threat-intelligence/cb25-09/
+    kind: authority
+    publishedOn: "2025-09-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

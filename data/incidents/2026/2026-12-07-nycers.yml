@@ -1,0 +1,63 @@
+id: 2026-12-07-nycers
+organization: nycers
+title:
+  de: Ransomware-Angriff auf einen Dienstleister des New Yorker Pensionsfonds NYCERS
+  en: Ransomware attack on a vendor of the New York City pension fund NYCERS
+summary:
+  de: >-
+    Das New York City Employees' Retirement System (NYCERS) teilte am 7.
+    Dezember 2026 mit, es sei kürzlich über einen Cybervorfall bei einem
+    externen Dienstleister informiert worden; der Dienstleister sei Opfer
+    eines Ransomware-Angriffs geworden. Nach Angaben des Pensionsfonds
+    arbeitet er mit dem Dienstleister und den Strafverfolgungsbehörden
+    zusammen. Laut The Record vom 8. Dezember 2026 wurden bei dem Vorfall
+    Daten von NYCERS gestohlen; die Ransomware-Gruppe INC hatte den
+    Pensionsfonds zuvor auf ihrer Leak-Seite aufgeführt und nach eigenen
+    Angaben Namen, Adressen und Sozialversicherungsnummern erbeutet. Den
+    Dienstleister nennt NYCERS nicht.
+  en: >-
+    The New York City Employees' Retirement System (NYCERS) announced on 7
+    December 2026 that it had recently been notified of a cyber incident
+    involving a third-party vendor; the vendor was the victim of a ransomware
+    attack. According to the pension fund, it is working with the vendor and
+    law enforcement agencies. According to The Record of 8 December 2026,
+    data from NYCERS was stolen in the incident; the ransomware group INC had
+    previously listed the pension fund on its leak site and claims to have
+    taken names, addresses and Social Security numbers. NYCERS does not name
+    the vendor.
+disclosedOn: "2026-12-07"
+attackTypes: [ransomware, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Den Datendiebstahl nennt The Record; die Mitteilung von NYCERS sagt
+      nicht, ob und welche Mitgliederdaten betroffen sind. Die Zahl der
+      Betroffenen und den Zeitpunkt des Angriffs nennt keine Quelle. NYCERS
+      betreut laut The Record 430.000 aktive Mitglieder und Rentner. Die
+      Angaben zu den Datenarten stammen von der Gruppe INC.
+    en: >-
+      The data theft is stated by The Record; the NYCERS notice does not say
+      whether and which member data is affected. No source states the number
+      of people affected or the time of the attack. According to The Record,
+      NYCERS serves 430,000 active members and retirees. The information on
+      the data types comes from the INC group.
+actor:
+  name: INC
+  attributedBy: INC (own claim on its leak site), as reported by The Record
+sources:
+  - title: "Important Security Update for NYCERS Members"
+    publisher: NYCERS
+    url: https://www.nycers.org/member-resources/updates-alerts/important-security-update-for-nycers-members
+    kind: organization
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+  - title: "NYC pension fund says vendor incident exposed member data"
+    publisher: The Record
+    url: https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

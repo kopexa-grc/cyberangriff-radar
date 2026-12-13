@@ -1,0 +1,78 @@
+id: 2025-10-19-askul
+organization: askul
+title:
+  de: Ransomware-Angriff auf Logistik- und interne Systeme von ASKUL
+  en: Ransomware attack on logistics and internal systems of ASKUL
+summary:
+  de: >-
+    Der japanische Versandhändler ASKUL stellte am 19. Oktober 2025 einen
+    Ransomware-Angriff fest und machte ihn am selben Tag öffentlich. Nach
+    Angaben des Unternehmens wurden Logistik- und interne Systeme einschließlich
+    Sicherungsdaten verschlüsselt; Bestellannahme und Versand der Dienste
+    ASKUL, Soloel Arena und LOHACO wurden am selben Tag gestoppt. Am 22.
+    Oktober 2025 kam es zudem zu einem unbefugten Zugriff auf ein System zur
+    Verwaltung von Kundenanfragen bei einem externen Cloud-Dienst. Laut dem
+    Untersuchungsbericht vom 12. Dezember 2025 nutzten die Angreifer ein
+    Administratorkonto eines Dienstleisters, für das keine
+    Mehr-Faktor-Authentifizierung galt; Daten von Kunden, Geschäftspartnern und
+    Beschäftigten wurden entwendet und von den Angreifern veröffentlicht. ASKUL
+    erklärte, keinen Kontakt zu den Angreifern aufgenommen und kein Lösegeld
+    gezahlt zu haben.
+  en: >-
+    The Japanese mail-order retailer ASKUL detected a ransomware attack on 19
+    October 2025 and made it public on the same day. According to the company,
+    logistics and internal systems including backup data were encrypted; order
+    intake and shipping for the services ASKUL, Soloel Arena and LOHACO were
+    stopped on the same day. On 22 October 2025, there was also unauthorized
+    access to a customer inquiry management system at an external cloud
+    service. According to the investigation report of 12 December 2025, the
+    attackers used an administrator account of a contractor to which
+    multi-factor authentication did not apply; data of customers, business
+    partners and employees was stolen and published by the attackers. ASKUL
+    stated that it had not contacted the attackers and had not paid a ransom.
+disclosedOn: "2025-10-19"
+occurred:
+  from: "2025-10-19"
+  to: "2025-10-22"
+attackTypes: [ransomware, data-breach]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  ransomPaid: false
+  note:
+    de: >-
+      ASKUL nennt mit Stand 12. Dezember 2025 gerundete Zahlen zu den
+      abgeflossenen Daten: rund 590.000 Einträge zu Kunden der Dienste für
+      Unternehmen, rund 132.000 zu Kunden der Dienste für Privatpersonen, rund
+      15.000 zu Geschäftspartnern und rund 2.700 zu Führungskräften und
+      Beschäftigten. Kreditkartendaten von Privatkunden hält das Unternehmen
+      nach eigenen Angaben nicht vor. Die Bestellannahme über die Websites von
+      Soloel Arena und ASKUL wurde laut Bericht am 3. Dezember 2025 wieder
+      aufgenommen. Wie die Zugangsdaten abhandenkamen, konnte laut ASKUL nicht
+      geklärt werden, weil Protokolle gelöscht waren. Den Beginn des
+      Eindringens nennt der Bericht nicht.
+    en: >-
+      As of 12 December 2025, ASKUL gives rounded figures for the leaked data:
+      about 590,000 entries on customers of its services for businesses, about
+      132,000 on customers of its services for consumers, about 15,000 on
+      business partners and about 2,700 on executives and employees. According
+      to the company, it does not hold credit card data of consumer customers.
+      According to the report, order intake via the Soloel Arena and ASKUL
+      websites resumed on 3 December 2025. According to ASKUL, it could not be
+      established how the credentials were lost because logs had been deleted.
+      The report does not state when the intrusion began.
+sources:
+  - title: "ランサムウェア攻撃の影響調査結果および安全性強化に向けた取り組みのご報告（ランサムウェア攻撃によるシステム障害関連・第13報）"
+    publisher: ASKUL
+    url: https://pdf.irpocket.com/C0032/PDLX/O3bg/N4O3.pdf
+    kind: organization
+    publishedOn: "2025-12-12"
+    accessedOn: "2026-12-13"
+  - title: "アスクルのサイバーセキュリティ"
+    publisher: ASKUL
+    url: https://www.askul.co.jp/corp/security/
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

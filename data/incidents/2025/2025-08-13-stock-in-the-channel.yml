@@ -1,0 +1,62 @@
+id: 2025-08-13-stock-in-the-channel
+organization: stock-in-the-channel
+title:
+  de: Ransomware-Angriff auf die Handelsplattform Stock in the Channel
+  en: Ransomware attack on the trading platform Stock in the Channel
+summary:
+  de: >-
+    Die Plattform Stock in the Channel, die Lagerbestände und Preise von
+    IT-Produkten anzeigt, wurde nach eigenen Angaben am Abend des 12. August
+    2025 Ziel eines Ransomware-Angriffs. Laut The Register veröffentlichte das
+    Unternehmen am 13. August 2025 eine Mitteilung auf seiner Website; die
+    Website war zu diesem Zeitpunkt nicht erreichbar. Nach Angaben des
+    Unternehmens nutzten die Angreifer eine Zero-Day-Schwachstelle in einer
+    eingesetzten Anwendung eines Drittanbieters aus. Hinweise auf einen
+    Datenabfluss gab es laut dem Unternehmen nicht. Später erklärte es
+    gegenüber The Register, die Plattform sei innerhalb von 24 Stunden wieder
+    online gewesen.
+  en: >-
+    The platform Stock in the Channel, which displays stock levels and prices
+    of IT products, says it was the target of a ransomware attack on the
+    evening of 12 August 2025. According to The Register, the company published
+    a notice on its website on 13 August 2025; the website was unreachable at
+    that time. According to the company, the attackers exploited a zero-day
+    vulnerability in a third-party application it uses. According to the
+    company, there was no evidence of a data breach. It later told The Register
+    that the platform had been back online within 24 hours.
+disclosedOn: "2025-08-13"
+occurred:
+  from: "2025-08-12"
+attackTypes: [ransomware]
+vector: vulnerability
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Angaben des Unternehmens liegen nur über Medienberichte vor; die
+      Mitteilung auf der Website des Unternehmens konnte nicht geöffnet werden.
+      Die betroffene Anwendung des Drittanbieters nennt das Unternehmen nicht.
+      E-Mail und Telefon funktionierten laut The Register weiter. Die Angabe,
+      die Plattform sei innerhalb von 24 Stunden wieder online gewesen, stammt
+      vom Unternehmen.
+    en: >-
+      The company's statements are available only through media reports; the
+      notice on the company's website could not be opened. The company does not
+      name the affected third-party application. According to The Register,
+      email and phone lines continued to work. The statement that the platform
+      was back online within 24 hours comes from the company.
+sources:
+  - title: "Stock in the Channel pulls website amid cyberattack"
+    publisher: The Register
+    url: https://www.theregister.com/security/2025/08/14/stock-in-the-channel-pulls-website-amid-cyberattack/451924
+    kind: media
+    publishedOn: "2025-08-14"
+    accessedOn: "2026-12-13"
+  - title: "The Week in Breach News: 08/20/25"
+    publisher: Kaseya
+    url: https://www.kaseya.com/de/blog/the-week-in-breach-news-08-20-25/
+    kind: media
+    publishedOn: "2025-08-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

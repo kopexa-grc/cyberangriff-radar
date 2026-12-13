@@ -1,0 +1,69 @@
+id: 2025-06-03-landespolizei-mecklenburg-vorpommern
+organization: landespolizei-mecklenburg-vorpommern
+title:
+  de: Unbefugter Zugriff auf den Server zur Verwaltung der Diensthandys der Polizei
+  en: Unauthorized access to the server managing the police's service phones
+summary:
+  de: >-
+    Am 3. Juni 2025 wurde ein Angriff auf die Server-Infrastruktur bekannt, mit
+    der die Landespolizei Mecklenburg-Vorpommern ihre dienstlichen Smartphones
+    und Tablets zentral verwaltet (mPol-Server). Das Innenministerium
+    bestätigte den Angriff laut Nordkurier auf Anfrage; weder die Geräte noch
+    der Server waren demnach im Einsatz, Abfragen wurden wieder per Funk über
+    die Dienststelle abgewickelt. Ob Daten abgeflossen sind, war nach Angaben
+    des Ministeriums Gegenstand der laufenden forensischen Untersuchung;
+    polizeiliche Informationen seien nach bisherigem Stand nicht erlangt
+    worden. Laut PC-Welt verschafften sich die Angreifer Anfang Juni 2025
+    Zugang zum Server, die Polizei bemerkte den Angriff erst nach Hinweisen
+    der Telekom, und das Landeskriminalamt ermittelt.
+  en: >-
+    On 3 June 2025, an attack became known on the server infrastructure that
+    the state police of Mecklenburg-Vorpommern uses to centrally manage its
+    service smartphones and tablets (mPol server). According to Nordkurier,
+    the state interior ministry confirmed the attack on request; neither the
+    devices nor the server were in use, and queries were again handled by
+    radio via the police station. According to the ministry, whether data was
+    taken was the subject of the ongoing forensic investigation; as far as
+    known, no police information had been obtained. According to PC-Welt, the
+    attackers gained access to the server in early June 2025, the police
+    noticed the attack only after hints from Telekom, and the state criminal
+    police office is investigating.
+disclosedOn: "2025-06-03"
+occurred:
+  from: "2025-06"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      PC-Welt nennt über 3.500 betroffene Smartphones; das Innenministerium
+      nannte laut Nordkurier keine Zahl. Auf dem Server lagen laut Nordkurier
+      Benutzernamen, Dienstgrade, Dienststellen, dienstliche E-Mail-Adressen,
+      Zugangsinformationen und Gerätenummern; ein Abfluss ist nicht bestätigt.
+      Private Informationen und Daten zu laufenden Ermittlungen sind demnach
+      nicht betroffen. Angaben zu Tätern und zum Schaden kündigte das
+      Ministerium erst für die Zeit nach Abschluss der Ermittlungen an.
+    en: >-
+      PC-Welt states more than 3,500 affected smartphones; according to
+      Nordkurier, the interior ministry gave no figure. According to
+      Nordkurier, the server held user names, ranks, units, official email
+      addresses, access information and device numbers; an outflow of data is
+      not confirmed. Private information and data on ongoing investigations
+      are said not to be affected. The ministry announced information on the
+      perpetrators and the damage only for the time after the investigation
+      is completed.
+sources:
+  - title: "Cyberattacke auf Diensthandys und Tablets wirft Polizei in MV weit zurück"
+    publisher: Nordkurier
+    url: https://www.nordkurier.de/regional/mecklenburg-vorpommern/cyberattacke-hackerangriff-auf-diensthandys-und-tablets-wirft-polizei-in-mv-weit-zurueck-3684521
+    kind: media
+    publishedOn: "2025-06-21"
+    accessedOn: "2026-12-13"
+  - title: "Hacker machen über 3.500 deutsche Polizei-iPhones unbrauchbar"
+    publisher: PC-Welt
+    url: https://www.pcwelt.de/article/2825276/hacker-zerstoeren-uber-3-500-deutsche-polizei-smartphones.html
+    kind: media
+    publishedOn: "2025-06-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

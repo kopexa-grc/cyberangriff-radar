@@ -1,0 +1,62 @@
+id: 2025-12-18-dxs-international
+organization: dxs-international
+title:
+  de: Sicherheitsvorfall auf Büroservern des NHS-Softwarezulieferers DXS International
+  en: Security incident on office servers of NHS software supplier DXS International
+summary:
+  de: >-
+    DXS International, ein britischer Anbieter von Software für das
+    Gesundheitswesen und Zulieferer von NHS England, meldete am 18. Dezember
+    2025 über die Londoner Börse einen Cybersicherheitsvorfall. Nach Angaben
+    des Unternehmens wurde der Vorfall am 14. Dezember 2025 entdeckt und
+    betraf seine Büroserver; die Auswirkungen auf die Dienste seien minimal,
+    die klinischen Dienste liefen weiter. Das Unternehmen beauftragte laut
+    TechCrunch eine externe Sicherheitsfirma und informierte
+    Strafverfolgungs- und Aufsichtsbehörden, darunter die
+    Datenschutzbehörde ICO. Die Ransomware-Gruppe DevMan beanspruchte den
+    Angriff laut TechCrunch für sich und gab an, rund 300 Gigabyte Daten
+    gestohlen zu haben. Ob Daten abgeflossen sind, bestätigte das Unternehmen
+    nicht.
+  en: >-
+    DXS International, a British provider of healthcare software and supplier
+    to NHS England, reported a cyber security incident via the London Stock
+    Exchange on 18 December 2025. According to the company, the incident was
+    discovered on 14 December 2025 and affected its office servers; the impact
+    on its services was minimal and clinical services remained operational.
+    According to TechCrunch, the company hired an external security firm and
+    notified law enforcement and regulators, including the data protection
+    authority ICO. According to TechCrunch, the ransomware group DevMan claimed
+    the attack and said it had stolen about 300 gigabytes of data. The company
+    did not confirm whether data was taken.
+disclosedOn: "2025-12-18"
+attackTypes: [other]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Art des Angriffs nennt das Unternehmen nicht. Die Angabe von rund
+      300 Gigabyte gestohlener Daten stammt allein von der Gruppe DevMan und
+      ist nicht bestätigt. NHS England erklärte laut TechCrunch, es seien
+      keine beeinträchtigten Patientendienste bekannt.
+    en: >-
+      The company does not state the type of attack. The figure of about 300
+      gigabytes of stolen data comes solely from the DevMan group and is not
+      confirmed. According to TechCrunch, NHS England said it was not aware of
+      any patient services being affected.
+actor:
+  name: DevMan
+  attributedBy: DevMan (own claim on its leak site), as reported by TechCrunch
+sources:
+  - title: "DXS International plc (AQSE:DXSP) Notice of Cyber Security Incident"
+    publisher: DXS International (London Stock Exchange)
+    url: https://www.londonstockexchange.com/news-article/market-news/dxs-international-plc-aqse-dxsp-notice-of-cyber-security-incident/17379494
+    kind: organization
+    publishedOn: "2025-12-18"
+    accessedOn: "2026-12-13"
+  - title: "Tech provider for NHS England confirms data breach"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2025/12/18/tech-provider-for-nhs-england-confirms-data-breach/
+    kind: media
+    publishedOn: "2025-12-18"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

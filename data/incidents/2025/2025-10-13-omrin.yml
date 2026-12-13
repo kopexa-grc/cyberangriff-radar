@@ -1,0 +1,82 @@
+id: 2025-10-13-omrin
+organization: omrin
+title:
+  de: Ransomware-Angriff auf den friesischen Entsorger Omrin
+  en: Ransomware attack on the Frisian waste company Omrin
+summary:
+  de: >-
+    Der niederländische Entsorger Omrin meldete am 13. Oktober 2025 eine
+    technische Störung durch einen Ransomware-Angriff. Nach Angaben des
+    Unternehmens fand der Angriff am Wochenende des 11. und 12. Oktober 2025
+    statt; die Server wurden daraufhin gesperrt. Die Recyclingläden der Marke
+    Estafette blieben bis auf einen Standort zunächst geschlossen und waren ab
+    dem 15. Oktober wieder geöffnet, die Abfallkalender und die Abfall-App
+    standen bis zum 22. beziehungsweise 24. Oktober nicht zur Verfügung. Die
+    Abfallsammlung lief nach Angaben des Unternehmens weiter. Am 27. Oktober
+    teilte Omrin mit, dass die Angreifer Screenshots von Personen- und
+    Unternehmensdaten im Darknet veröffentlicht haben und unter anderem
+    personenbezogene Daten von Beschäftigten entwendet wurden; die
+    Datenschutzbehörde wurde informiert.
+  en: >-
+    The Dutch waste company Omrin reported a technical disruption caused by a
+    ransomware attack on 13 October 2025. According to the company, the attack
+    took place on the weekend of 11 and 12 October 2025; the servers were then
+    locked. The recycling shops of the Estafette brand initially remained
+    closed except for one location and were open again from 15 October, and
+    the waste calendars and the waste app were unavailable until 22 and 24
+    October respectively. According to the company, waste collection
+    continued. On 27 October, Omrin stated that the attackers had published
+    screenshots of personal and business data on the dark web and that
+    personal data of employees, among other things, had been taken; the data
+    protection authority was informed.
+disclosedOn: "2025-10-13"
+occurred:
+  from: "2025-10-11"
+  to: "2025-10-12"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine Zahl der betroffenen Personen nennt keine Quelle. Laut Omrin
+      entdeckten Sicherheitsspezialisten am 30. Oktober 2025 außerdem eine
+      entwendete Datei mit personenbezogenen Daten von Einwohnern der Gemeinde
+      Schiermonnikoog; nach Angaben des Unternehmens ist sie höchstwahrscheinlich
+      die einzige Gemeinde, von der eine solche Datei erbeutet wurde. Laut
+      Security.NL hat die Ransomware-Gruppe Qilin den Angriff für sich
+      reklamiert und wurden unter Berufung auf die Zeitung DVHN Wohnadressen von
+      Beschäftigten, Gehaltsdaten, Unternehmensbudgets und Ausweiskopien
+      veröffentlicht. Zu einer Lösegeldforderung oder Zahlung machen die
+      geöffneten Quellen keine Angaben.
+    en: >-
+      No source gives a number of people affected. According to Omrin, security
+      specialists also discovered on 30 October 2025 a stolen file with
+      personal data of residents of the municipality of Schiermonnikoog;
+      according to the company, it is most likely the only municipality from
+      which such a file was taken. According to Security.NL, the ransomware
+      group Qilin claimed the attack and, citing the newspaper DVHN, home
+      addresses of employees, salary data, company budgets and copies of
+      identity documents were published. The sources opened do not state a
+      ransom demand or payment.
+sources:
+  - title: "Liveblog: UPDATE actueel media"
+    publisher: Omrin
+    url: https://www.omrin.nl/ons-verhaal/nieuws/liveblog-update-actueel-media
+    kind: organization
+    publishedOn: "2025-10-13"
+    accessedOn: "2026-12-13"
+  - title: "Kringloopwinkels Friese afvalverwerker Omrin dicht wegens ransomware"
+    publisher: Security.NL
+    url: https://www.security.nl/posting/909069/Kringloopwinkels+Friese+afvalverwerker+Omrin+dicht+wegens+ransomware
+    kind: media
+    publishedOn: "2025-10-14"
+    accessedOn: "2026-12-13"
+  - title: "Gestolen gegevens personeel afvalverwerker Omrin gepubliceerd op internet"
+    publisher: Security.NL
+    url: https://www.security.nl/posting/910889/Gestolen+gegevens+personeel+afvalverwerker+Omrin+gepubliceerd+op+internet
+    kind: media
+    publishedOn: "2025-10-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

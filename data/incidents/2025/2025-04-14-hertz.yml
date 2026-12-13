@@ -1,0 +1,89 @@
+id: 2025-04-14-hertz
+organization: hertz
+title:
+  de: Abfluss von Kundendaten über Schwachstellen in der Cleo-Dateitransferplattform
+  en: Theft of customer data via vulnerabilities in the Cleo file transfer platform
+summary:
+  de: >-
+    Die Hertz Corporation informierte im April 2025 im Namen der Marken Hertz,
+    Dollar und Thrifty über einen Datenvorfall bei ihrem Dienstleister Cleo,
+    dessen Dateitransferplattform Hertz nach eigenen Angaben für begrenzte
+    Zwecke nutzte. Nach Angaben des Unternehmens bestätigte sich am 10.
+    Februar 2025, dass ein unbefugter Dritter Hertz-Daten erlangt hat, der im
+    Oktober und Dezember 2024 Zero-Day-Schwachstellen in der Plattform
+    ausgenutzt haben soll. Die am 2. April 2025 abgeschlossene Auswertung
+    ergab, dass Namen, Kontaktdaten, Geburtsdaten, Kreditkarten- und
+    Führerscheindaten sowie Angaben zu Arbeitsunfallansprüchen betroffen sein
+    können. Hertz meldete den Vorfall den Strafverfolgungsbehörden und hat
+    nach eigenen Angaben keine Kenntnis von einem Missbrauch der Daten.
+    SecurityWeek ordnet die Ausnutzung der Schwachstellen der Gruppe Cl0p zu.
+  en: >-
+    In April 2025, The Hertz Corporation gave notice, on behalf of the Hertz,
+    Dollar and Thrifty brands, of a data incident at its vendor Cleo, whose
+    file transfer platform Hertz said it used for limited purposes. According
+    to the company, it confirmed on 10 February 2025 that Hertz data had been
+    acquired by an unauthorized third party that is understood to have
+    exploited zero-day vulnerabilities in the platform in October and December
+    2024. The analysis completed on 2 April 2025 found that names, contact
+    information, dates of birth, credit card and driver's license information
+    and information related to workers' compensation claims may be affected.
+    Hertz reported the incident to law enforcement and said it was not aware
+    of any misuse of the data. SecurityWeek attributes the exploitation of the
+    vulnerabilities to the Cl0p group.
+disclosedOn: "2025-04-14"
+occurred:
+  from: "2024-10"
+  to: "2024-12"
+attackTypes: [data-breach, supply-chain]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Gesamtzahl der Betroffenen nennt Hertz nicht. Laut SecurityWeek
+      meldete das Unternehmen der Generalstaatsanwaltschaft von Maine 3.409
+      betroffene Einwohner des Bundesstaats. Bei einer nach Angaben von Hertz
+      sehr kleinen Zahl von Personen können auch Sozialversicherungs- oder
+      andere Ausweisnummern, Passdaten, Medicare- oder Medicaid-Kennungen oder
+      verletzungsbezogene Angaben aus Unfallansprüchen betroffen sein. Das
+      eigene Netzwerk von Hertz war laut SecurityWeek nach Angaben des
+      Unternehmens nicht betroffen. Den Tag der Veröffentlichung der Mitteilung
+      (14. April 2025) nennt Borns IT- und Windows-Blog; laut SecurityWeek
+      begann Hertz in der Woche zuvor mit der Benachrichtigung von Kunden.
+    en: >-
+      Hertz gives no total number of people affected. According to
+      SecurityWeek, the company told the Maine Attorney General's Office that
+      3,409 residents of the state were affected. For what Hertz calls a very
+      small number of individuals, Social Security or other government
+      identification numbers, passport information, Medicare or Medicaid IDs
+      or injury-related information from accident claims may also be affected.
+      According to SecurityWeek, Hertz said its own network was not affected.
+      The day the notice was published (14 April 2025) is given by Borns IT-
+      und Windows-Blog; according to SecurityWeek, Hertz began notifying
+      customers the week before.
+actor:
+  name: Cl0p
+  attributedBy: SecurityWeek
+related:
+  - organization: cleo
+    role: supplier
+sources:
+  - title: "Notice of Data Incident"
+    publisher: The Hertz Corporation
+    url: https://www.hertz.com/content/dam/hertz/global/resources/Notice_of_Data_Incident-United_States.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Hertz Discloses Data Breach Linked to Cleo Hack"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/hertz-discloses-data-breach-linked-to-cleo-hack/
+    kind: media
+    publishedOn: "2025-04-15"
+    accessedOn: "2026-12-13"
+  - title: "Mögliche Cybervorfälle bei Lugitsch & Partner sowie toolsign GmbH; Datenabflüsse bei Hertz und US-Versicherern"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/04/16/moegliche-cybervorfaelle-bei-lugitsch-partner-sowie-toolsign-gmbh/
+    kind: media
+    publishedOn: "2025-04-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,85 @@
+id: 2026-12-05-kontist
+organization: kontist
+title:
+  de: Unbefugter Zugriff auf Systeme und Kundendaten von Kontist
+  en: Unauthorized access to systems and customer data of Kontist
+summary:
+  de: >-
+    Der Berliner Geschäftskonto-Anbieter Kontist nahm Anfang Dezember 2026 App
+    und Online-Banking vom Netz; am 5. Dezember 2026 wurde der Ausfall
+    öffentlich. Das Unternehmen spricht in seiner Stellungnahme von einem
+    Vorfall, der seine Systeme betroffen hat, und hat nach eigenen Angaben die
+    zuständigen Aufsichtsbehörden informiert. In einem Kundenschreiben, aus dem
+    Borns IT- und Windows-Blog zitiert, heißt es, Kontist habe am 3. Dezember
+    2026 unautorisierte Zugriffe unbefugter Dritter festgestellt. Demnach
+    erhielten die Angreifer Zugriff auf die IT-Umgebung und auf Kundendaten,
+    darunter E-Mail-Adressen und gehashte Passwörter, und meldeten sich in
+    einigen Fällen in Kundenkonten an. Ein finanzieller Schaden ist laut dem
+    Schreiben nicht entstanden; alle Passwörter wurden zurückgesetzt.
+  en: >-
+    The Berlin business account provider Kontist took its app and online
+    banking offline at the beginning of December 2026; the outage became public
+    on 5 December 2026. In its statement, the company speaks of an incident
+    that affected its systems and says it has informed the competent
+    supervisory authorities. A customer letter quoted by Borns IT- und
+    Windows-Blog says that Kontist detected unauthorized access by third
+    parties on 3 December 2026. According to the letter, the attackers gained
+    access to the IT environment and to customer data, including email
+    addresses and hashed passwords, and in some cases logged into customer
+    accounts. According to the letter, no financial damage has occurred; all
+    passwords were reset.
+disclosedOn: "2026-12-05"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die öffentliche Stellungnahme von Kontist nennt weder einen Angriff noch
+      betroffene Daten; die Angaben zum unbefugten Zugriff stammen aus dem von
+      Medien zitierten Kundenschreiben. Als möglicherweise betroffen nennt das
+      Schreiben laut Borns IT- und Windows-Blog je nach Kunde Name,
+      Geburtsdatum, Adresse, E-Mail-Adresse, Telefonnummer, Steuernummer,
+      gehashte Passwörter, Kontodaten wie IBAN, Salden und Umsätze sowie
+      technische Sicherheitsdaten. Eine Zahl betroffener Kunden nennt keine
+      Quelle. Seit dem 11. Dezember 2026 sind laut Kontist ausgehende
+      Überweisungen über die App wieder möglich; weitere Einschränkungen
+      bestanden fort. Die Partnerbank Solaris erklärte laut it-daily.net, ihre
+      eigene Plattform sei nicht kompromittiert.
+    en: >-
+      Kontist's public statement mentions neither an attack nor affected data;
+      the information on unauthorized access comes from the customer letter
+      quoted by media. According to Borns IT- und Windows-Blog, the letter
+      lists as possibly affected, depending on the customer, name, date of
+      birth, address, email address, phone number, tax number, hashed
+      passwords, account data such as IBAN, balances and transactions, and
+      technical security data. No source gives a number of affected customers.
+      According to Kontist, outgoing transfers via the app have been possible
+      again since 11 December 2026; further restrictions remained. According to
+      it-daily.net, the partner bank Solaris stated that its own platform was
+      not compromised.
+sources:
+  - title: "Informationen zum aktuellen Kontist Vorfall"
+    publisher: Kontist
+    url: https://kontist.com/product/statement-zum-aktuellen-kontist-vorfall/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Nach Cybervorfall: Neues vom Drama bei Kontist (10. Dez. 2026)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/10/nach-cybervorfall-neues-vom-drama-bei-kontist-10-dez-2026/
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "Angriffswelle auf deutsche Anbieter: Kontist, CLARK und webgo"
+    publisher: it-daily.net
+    url: https://www.it-daily.net/shortnews/angriffswelle-kontist-clark-webgo
+    kind: media
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+  - title: "Cybervorfall bei Kontist-App und Online-Banking"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/05/cybervorfall-bei-kontist-app-und-online-banking/
+    kind: media
+    publishedOn: "2026-12-05"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

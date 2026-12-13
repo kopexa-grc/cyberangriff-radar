@@ -1,0 +1,59 @@
+id: 2025-12-01-bpost
+organization: bpost
+title:
+  de: Ransomware-Angriff auf eine Abteilung von bpost
+  en: Ransomware attack on a department of bpost
+summary:
+  de: >-
+    Die Ransomware-Gruppe Tridentlocker veröffentlichte laut ZATAZ am
+    1. Dezember 2025 auf ihrer Leak-Seite Daten, die sie dem belgischen
+    Postunternehmen bpost zuschreibt. Ein Sprecher von bpost räumte laut ZATAZ
+    einen Ransomware-Angriff ein, der eine einzelne Abteilung ohne direkten
+    Bezug zur Sortierung und Zustellung von Briefen und Paketen betrifft. Nach
+    Angaben des Unternehmens handelt es sich um einen begrenzten Abfluss
+    persönlicher und beruflicher Informationen einer Reihe von Kunden dieser
+    Abteilung, beschränkt auf eine von einem externen Dienstleister betriebene
+    Austauschplattform; die Zustellung sei nicht beeinträchtigt. bpost
+    erklärte demnach, die zuständigen Behörden informiert und externe
+    Fachleute hinzugezogen zu haben.
+  en: >-
+    According to ZATAZ, the ransomware group Tridentlocker published data on
+    its leak site on 1 December 2025 that it attributes to the Belgian postal
+    operator bpost. According to ZATAZ, a bpost spokesperson acknowledged a
+    ransomware attack affecting a single department with no direct link to the
+    sorting and delivery of letters and parcels. According to the company,
+    this is a limited leak of personal and professional information of a
+    number of customers of that department, confined to an exchange platform
+    operated by an external provider; delivery was said not to be affected.
+    bpost stated accordingly that it had informed the competent authorities
+    and called in external experts.
+disclosedOn: "2025-12-01"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Laut ZATAZ umfasst die Veröffentlichung 5.140 Dateien mit 30,46 GB, zu
+      etwa 90 Prozent PDF-Dateien von Briefmarken aus den Jahren 2022 bis
+      2025. Die Zahl der betroffenen Kunden nennt bpost nicht. Den Tag der
+      Stellungnahme von bpost, den Zeitpunkt des Angriffs und den Namen des
+      Dienstleisters nennt die Quelle nicht.
+    en: >-
+      According to ZATAZ, the publication comprises 5,140 files totalling
+      30.46 GB, about 90 percent of them PDF files of stamps from 2022 to
+      2025. bpost does not state the number of customers affected. The source
+      does not state the day of bpost's statement, the time of the attack or
+      the name of the provider.
+actor:
+  name: Tridentlocker
+  attributedBy: Tridentlocker (own claim on its leak site), as reported by ZATAZ
+sources:
+  - title: "Bpost : un service de la poste piraté, 30 Go de données diffusées"
+    publisher: ZATAZ
+    url: https://www.zataz.com/bpost-un-service-de-la-poste-pirate-30-go-de-donnees-diffusees/
+    kind: media
+    publishedOn: "2025-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

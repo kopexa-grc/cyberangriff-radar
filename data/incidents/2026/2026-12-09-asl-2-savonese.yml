@@ -1,0 +1,77 @@
+id: 2026-12-09-asl-2-savonese
+organization: asl-2-savonese
+title:
+  de: Mutmaßlicher Diebstahl von Diagnosebildern und Gesundheitsdaten bei der ASL 2 Savonese
+  en: Alleged theft of diagnostic images and health data at ASL 2 Savonese
+summary:
+  de: >-
+    Die Gruppe Rhysida behauptete am 9. Dezember 2026, in das PACS-System der
+    Gesundheitsbehörde von Savona (ATS Liguria – Area 2, ehemals ASL 2
+    Savonese) eingedrungen zu sein und Diagnosebilder sowie Gesundheitsdaten
+    gestohlen zu haben. Als Beleg veröffentlichte sie laut ANSA einige
+    Diagnosebilder mit Personendaten von Patienten und drohte mit der
+    Veröffentlichung, falls binnen sieben Tagen kein Lösegeld gezahlt wird.
+    Das regionale IT-Unternehmen Liguria Digitale machte den Vorfall am Abend
+    des 9. Dezember bekannt und unterstützt nach eigenen Angaben die
+    Bewältigung. Es gab laut ANSA keine Hinweise auf blockierte Systeme oder
+    unbrauchbar gemachte Daten, die Dienste waren in Betrieb. Die
+    Gesundheitsbehörde selbst hatte bis zum 10. Dezember 2026 keine Mitteilung
+    veröffentlicht.
+  en: >-
+    On 9 December 2026, the group Rhysida claimed to have entered the PACS
+    system of the Savona health authority (ATS Liguria – Area 2, formerly ASL
+    2 Savonese) and to have stolen diagnostic images and health data. As
+    evidence, according to ANSA, it published some diagnostic images showing
+    patients' personal data and threatened publication if no ransom is paid
+    within seven days. The regional IT company Liguria Digitale made the
+    incident public on the evening of 9 December and says it is supporting the
+    response. According to ANSA, there was no evidence of blocked systems or
+    of data made unusable, and services were operational. The health authority
+    itself had not published a statement by 10 December 2026.
+disclosedOn: "2026-12-09"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Angaben der Angreifer, von der Behörde nicht bestätigt: laut
+      Cybersecurity360 über 2,5 Millionen DICOM-Objekte zu rund 193.000
+      Untersuchungen; unter Berufung auf SOCRadar und Ransomware.live 97.048
+      eindeutige Patienten-IDs, 89.519 verschiedene Namen und 193.069
+      Untersuchungen aus den Jahren 2004 bis 2026. Die Forderung soll 13
+      Bitcoin betragen. Das PACS wird laut ANSA im Rechenzentrum der
+      ehemaligen ASL 2 betrieben; Liguria Digitale erklärte laut Genova
+      Quotidiana, an der Kompromittierung nicht beteiligt zu sein.
+    en: >-
+      Figures stated by the attackers, not confirmed by the authority:
+      according to Cybersecurity360, more than 2.5 million DICOM objects
+      relating to about 193,000 exams; citing SOCRadar and Ransomware.live,
+      97,048 unique patient IDs, 89,519 distinct names and 193,069 exams from
+      2004 to 2026. The demand is said to be 13 bitcoin. According to ANSA,
+      the PACS is hosted in the data centre of the former ASL 2; according to
+      Genova Quotidiana, Liguria Digitale stated that it was not involved in
+      the compromise.
+actor:
+  name: Rhysida
+  attributedBy: Rhysida (own claim), as reported by ANSA
+sources:
+  - title: "Attacco informatico all'Asl di Savona, il gruppo Rhysida rivendica il furto di dati sanitari"
+    publisher: ANSA
+    url: https://www.ansa.it/sito/notizie/cronaca/2026/12/09/attacco-informatico-allasl-di-savona-il-gruppo-rhysida-rivendica-il-furto-di-dati-sanitari_ad8e601a-ae43-42a7-adeb-4833c170607c.html
+    kind: media
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-13"
+  - title: "Grave attacco all'Asl di Savona: i rischi per i pazienti"
+    publisher: Cybersecurity360
+    url: https://www.cybersecurity360.it/nuove-minacce/grave-attacco-allasl-di-savona-i-rischi-per-i-pazienti/
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "Attacco informatico alla Asl, Rhysida rivendica il furto di dati sanitari"
+    publisher: Genova Quotidiana
+    url: https://genovaquotidiana.com/2026/12/09/attacco-informatico-alla-asl-rhysida-rivendica-il-furto-di-dati-sanitari/
+    kind: media
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

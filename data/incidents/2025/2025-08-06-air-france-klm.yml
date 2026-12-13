@@ -1,0 +1,71 @@
+id: 2025-08-06-air-france-klm
+organization: air-france-klm
+title:
+  de: Unbefugter Zugriff auf Kundendaten von Air France und KLM bei einem externen Dienstleister
+  en: Unauthorized access to customer data of Air France and KLM at an external service provider
+summary:
+  de: >-
+    KLM teilte am 6. August 2025 mit, dass Air France und KLM ungewöhnliche
+    Aktivitäten auf einer externen Plattform für den Kundenservice
+    festgestellt haben und dabei unbefugt auf Kundendaten zugegriffen wurde.
+    Nach Angaben von KLM waren interne Systeme von Air France und KLM nicht
+    betroffen; Passwörter, Reisedaten, Flying-Blue-Meilen, Pass- und
+    Kreditkartendaten wurden nicht erbeutet. Laut CERT-EU umfassen die
+    betroffenen Daten Namen, Kontaktdaten, Angaben zum Flying-Blue-Konto und
+    Betreffzeilen von Serviceanfragen. KLM meldete den Vorfall der
+    niederländischen Datenschutzbehörde, Air France der französischen CNIL.
+    Die Plattform und die Zahl der betroffenen Kunden nannten die
+    Unternehmen nicht.
+  en: >-
+    KLM announced on 6 August 2025 that Air France and KLM had detected
+    unusual activity on an external platform used for customer service and
+    that customer data had been accessed without authorization. According to
+    KLM, internal systems of Air France and KLM were not affected; passwords,
+    travel data, Flying Blue miles, passport and credit card data were not
+    taken. According to CERT-EU, the affected data includes names, contact
+    details, Flying Blue account information and subject lines of service
+    requests. KLM reported the incident to the Dutch data protection
+    authority, Air France to the French CNIL. The companies did not name the
+    platform or the number of affected customers.
+disclosedOn: "2025-08-06"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Eine Zahl der betroffenen Kunden nennt keine Quelle. Den Betreiber der
+      externen Plattform und den Zeitpunkt des Zugriffs nennen die Quellen
+      nicht. CERT-EU nennt den 7. August 2025 als Tag der Bekanntgabe, die
+      Mitteilung von KLM ist auf den 6. August 2025 datiert.
+    en: >-
+      No source gives a number of affected customers. The sources do not name
+      the operator of the external platform or the time of the access. CERT-EU
+      gives 7 August 2025 as the day of disclosure, while KLM's statement is
+      dated 6 August 2025.
+sources:
+  - title: "KLM informeert klanten over incident met persoonsgegevens"
+    publisher: KLM
+    url: https://nieuws.klm.com/klm-informeert-klanten-over-incident-met-persoonsgegevens/
+    kind: organization
+    publishedOn: "2025-08-06"
+    accessedOn: "2026-12-13"
+  - title: "Cyber Brief 25-09 - August 2025"
+    publisher: CERT-EU
+    url: https://www.cert.europa.eu/publications/threat-intelligence/cb25-09/
+    kind: authority
+    publishedOn: "2025-09-02"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff: Kundendaten von Air France und KLM entwendet"
+    publisher: heise online
+    url: https://www.heise.de/news/Cyberangriff-Kundendaten-von-Air-France-und-KLM-entwendet-10515579.html
+    kind: media
+    publishedOn: "2025-08-09"
+    accessedOn: "2026-12-13"
+  - title: "Datenlecks bei Air France, KLM"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/08/08/datenlecks-bei-air-france-klm/
+    kind: media
+    publishedOn: "2025-08-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

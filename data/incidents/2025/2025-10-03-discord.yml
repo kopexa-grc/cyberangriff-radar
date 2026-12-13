@@ -1,0 +1,69 @@
+id: 2025-10-03-discord
+organization: discord
+title:
+  de: Unbefugter Zugriff auf Nutzerdaten über einen Kundendienst-Dienstleister
+  en: Unauthorized access to user data through a customer service provider
+summary:
+  de: >-
+    Discord teilte am 3. Oktober 2025 mit, dass eine unbefugte Partei einen
+    externen Kundendienst-Dienstleister des Unternehmens kompromittiert und
+    darüber auf Daten von Nutzern zugegriffen hat, die Kontakt mit dem
+    Kundensupport oder dem Team für Trust & Safety hatten. Als Dienstleister
+    nennt Discord das Unternehmen 5CA; die eigenen Systeme seien nicht
+    kompromittiert worden. Betroffen sein können nach Angaben des Unternehmens
+    Namen, Benutzernamen, E-Mail-Adressen und weitere Kontaktdaten, begrenzte
+    Abrechnungsdaten wie die letzten vier Ziffern der Kreditkarte,
+    IP-Adressen, Nachrichten an den Kundendienst sowie Bilder von
+    Ausweisdokumenten; vollständige Kreditkartennummern und Passwörter seien
+    nicht betroffen. Discord entzog dem Dienstleister den Zugang zum
+    Ticketsystem, informierte Datenschutzbehörden und arbeitet mit
+    Strafverfolgungsbehörden zusammen. Nach Angaben des Unternehmens wollte
+    der Angreifer ein Lösegeld erpressen.
+  en: >-
+    Discord announced on 3 October 2025 that an unauthorized party had
+    compromised one of the company's third-party customer service providers
+    and thereby accessed data of users who had been in contact with Customer
+    Support or the Trust & Safety team. Discord names the company 5CA as the
+    provider and says its own systems were not breached. According to the
+    company, names, usernames, email addresses and other contact details,
+    limited billing information such as the last four digits of the credit
+    card, IP addresses, messages to customer service and images of government
+    IDs may be affected; full credit card numbers and passwords are not
+    affected. Discord revoked the provider's access to the ticketing system,
+    notified data protection authorities and is working with law enforcement.
+    According to the company, the attacker intended to extort a ransom.
+disclosedOn: "2025-10-03"
+occurred:
+  from: "2025-09-20"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Discord spricht von einer begrenzten Zahl betroffener Nutzer und nennt
+      keine Gesamtzahl. In der am 9. Oktober 2025 aktualisierten Mitteilung
+      heißt es, bei etwa 70.000 Nutzern könnten Fotos von Ausweisdokumenten
+      offengelegt worden sein. Den Tag des Angriffs, den 20. September 2025,
+      nennt Borns IT- und Windows-Blog unter Berufung auf BleepingComputer;
+      die Mitteilung von Discord nennt kein Datum.
+    en: >-
+      Discord speaks of a limited number of affected users and gives no total.
+      The statement as updated on 9 October 2025 says that approximately
+      70,000 users may have had government-ID photos exposed. The day of the
+      attack, 20 September 2025, is given by Borns IT- und Windows-Blog citing
+      BleepingComputer; Discord's statement gives no date.
+sources:
+  - title: "Update on a Security Incident Involving Third-Party Customer Service"
+    publisher: Discord
+    url: https://discord.com/press-releases/update-on-security-incident-involving-third-party-customer-service
+    kind: organization
+    publishedOn: "2025-10-03"
+    accessedOn: "2026-12-13"
+  - title: "Cybervorfälle: Asahi, Bonify, Renault & Dacia, Oracle, Salesforce"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/10/05/cybervorfaelle-asahi-bonify-renault-dacia-oracle-salesforce/
+    kind: media
+    publishedOn: "2025-10-05"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,68 @@
+id: 2025-02-19-genea
+organization: genea
+title:
+  de: Unbefugter Zugriff auf Patientendaten des Kinderwunschanbieters Genea
+  en: Unauthorized access to patient data of the fertility provider Genea
+summary:
+  de: >-
+    Der australische Kinderwunschanbieter Genea bestätigte am 19. Februar 2025,
+    dass ein unbefugter Dritter auf Daten des Unternehmens zugegriffen hat.
+    Nach Angaben des Unternehmens bemerkte es am 14. Februar 2025 verdächtige
+    Aktivitäten in seinem Netzwerk. Am 24. Februar teilte Genea mit, dass auf
+    sein Patientenverwaltungssystem zugegriffen wurde, und am 26. Februar, dass
+    aus seinen Systemen entwendete Daten offenbar vom Angreifer veröffentlicht
+    wurden; das Unternehmen erwirkte eine gerichtliche Verfügung gegen die
+    Nutzung und Verbreitung der Daten. Genea informierte die australische
+    Datenschutzbehörde OAIC und das Australian Cyber Security Centre.
+  en: >-
+    The Australian fertility provider Genea confirmed on 19 February 2025 that
+    an unauthorized third party had accessed company data. According to the
+    company, it became aware of suspicious activity on its network on 14
+    February 2025. On 24 February, Genea stated that its patient management
+    system had been accessed, and on 26 February that data taken from its
+    systems appeared to have been published by the threat actor; the company
+    obtained a court injunction against the use and dissemination of the data.
+    Genea notified the Office of the Australian Information Commissioner and
+    the Australian Cyber Security Centre.
+disclosedOn: "2025-02-19"
+occurred:
+  from: "2025-02"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt Genea nicht. Als möglicherweise
+      betroffen nennt das Unternehmen unter anderem Namen, Kontaktdaten,
+      Medicare- und Krankenversicherungsdaten, Krankengeschichte, Diagnosen,
+      Testergebnisse und Medikation; Hinweise auf betroffene Finanzdaten fand
+      es nicht. Laut TechCrunch waren Patientendienste gestört und die
+      Telefonleitungen ab dem 13. Februar 2025 ausgefallen. Am 4. März 2025
+      bestätigte Genea, dass weitere gestohlene Daten im Darknet
+      veröffentlicht wurden, und meldete dies der australischen Bundespolizei.
+      Die Art des Angriffs und die Täter nennen die Quellen nicht.
+    en: >-
+      Genea does not state a number of people affected. As potentially
+      affected, the company lists names, contact details, Medicare and health
+      insurance details, medical history, diagnoses, test results and
+      medications, among others; it found no evidence that financial
+      information was affected. According to TechCrunch, patient services were
+      disrupted and phone lines were down from 13 February 2025. On 4 March
+      2025, Genea confirmed that additional stolen data had been published on
+      the dark web and reported this to the Australian Federal Police. The
+      sources do not state the type of attack or the perpetrators.
+sources:
+  - title: "Important update about a cyber incident"
+    publisher: Genea
+    url: https://www.genea.com.au/pages/important-update-about-a-cyber-incident-MCI2XUN2KJWRFXNMZI2ZZ3QVD2JA
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Australian IVF giant Genea confirms hackers 'accessed data' during cyberattack"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2025/02/19/australian-ivf-giant-genea-confirms-hackers-accessed-data-during-cyberattack/
+    kind: media
+    publishedOn: "2025-02-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

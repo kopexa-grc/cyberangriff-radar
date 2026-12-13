@@ -1,0 +1,53 @@
+id: 2025-09-04-drei-oesterreich
+organization: drei-oesterreich
+title:
+  de: Externe Zugriffe auf Kundennummern und Rufnummern bei Drei Österreich
+  en: External access to customer numbers and phone numbers at Drei Austria
+summary:
+  de: >-
+    Der österreichische Telekommunikationsanbieter Hutchison Drei Austria informierte
+    laut Borns IT- und Windows-Blog vom 4. September 2025 Kunden per Brief
+    über einen Datenschutzvorfall. Demnach waren wegen einer fehlerhaften
+    Server-Konfiguration vom 21. bis 31. Juli 2025 Kundennummer und Rufnummer
+    von Kunden durch Dritte von außen abrufbar, und es fanden mehrere externe
+    Zugriffe auf diese Daten statt. Das Unternehmen behob den Fehler laut dem
+    Bericht, meldete den Vorfall den Behörden und bietet Betroffenen einen
+    kostenlosen Wechsel der Rufnummer an.
+  en: >-
+    According to Borns IT- und Windows-Blog of 4 September 2025, the Austrian
+    telecommunications provider Hutchison Drei Austria informed customers by letter about
+    a data protection incident. According to the report, a faulty server
+    configuration made the customer number and phone number of customers
+    retrievable by outside third parties from 21 to 31 July 2025, and several
+    external accesses to this data took place. According to the report, the
+    company fixed the error, reported the incident to the authorities and
+    offers affected customers a free change of phone number.
+disclosedOn: "2025-09-04"
+occurred:
+  from: "2025-07-21"
+  to: "2025-07-31"
+attackTypes: [data-breach, unauthorized-access]
+vector: misconfiguration
+status: reported
+impact:
+  note:
+    de: >-
+      Der Bericht stützt sich auf das Schreiben des Unternehmens an einen
+      Kunden; eine öffentliche Mitteilung des Unternehmens liegt nicht vor.
+      Die Zahl der betroffenen Kunden nennt die Quelle nicht. Die Quelle
+      spricht nicht von einem gezielten Angriff; laut dem Bericht wurden bei
+      den Zugriffen wohl Informationen abgezogen.
+    en: >-
+      The report is based on the company's letter to a customer; there is no
+      public statement by the company. The source does not give the number of
+      affected customers. The source does not speak of a targeted attack;
+      according to the report, information was apparently taken during the
+      accesses.
+sources:
+  - title: "DSGVO-Vorfall bei Hutchison Drei Austria GmbH"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/09/04/dsgvo-vorfall-bei-hutchison-drei-austria-gmbh/
+    kind: media
+    publishedOn: "2025-09-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

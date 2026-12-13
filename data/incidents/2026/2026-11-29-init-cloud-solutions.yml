@@ -1,0 +1,96 @@
+id: 2026-11-29-init-cloud-solutions
+organization: init-cloud-solutions
+title:
+  de: IT-Sicherheitsvorfall mit Ausfall der Ticketingplattform
+  en: IT security incident with outage of the ticketing platform
+summary:
+  de: >-
+    INIT Cloud Solutions teilte am 29. November 2026 mit, auf einem Teilsystem
+    in Deutschland Unregelmäßigkeiten festgestellt und die betroffenen Systeme
+    isoliert zu haben. Am 1. Dezember 2026 sprach das Unternehmen von einem
+    IT-Sicherheitsvorfall; seine Monitoringsysteme hätten die
+    Unregelmäßigkeiten am 25. November 2026 erkannt. Betroffen sind nach
+    Angaben des Unternehmens Teilsysteme für HandyTicket Deutschland, die
+    Mobilitätsplattform und die Deutschlandticket App; Tickets konnten über
+    diese Kanäle nicht gekauft und bereits gekaufte nicht angezeigt werden.
+    Einen Angriff nennt das Unternehmen nicht. Heise online berichtete am 30.
+    November 2026 unter Berufung auf mehrere unabhängige Quellen von Hinweisen
+    auf eine Cyberattacke. Am 4. Dezember 2026 erklärte das Unternehmen, der
+    teilweise Wiederaufbau der Systeme habe begonnen und es gebe nach
+    aktuellem Kenntnisstand keine Hinweise auf einen Abfluss
+    personenbezogener Daten.
+  en: >-
+    INIT Cloud Solutions announced on 29 November 2026 that it had found
+    irregularities on a subsystem in Germany and had isolated the affected
+    systems. On 1 December 2026, the company spoke of an IT security incident;
+    its monitoring systems had detected the irregularities on 25 November
+    2026. According to the company, subsystems for HandyTicket Deutschland,
+    the mobility platform and the Deutschlandticket app are affected; tickets
+    could not be bought through these channels and tickets already bought
+    could not be displayed. The company does not mention an attack. On 30
+    November 2026, heise online reported indications of a cyberattack, citing
+    several independent sources. On 4 December 2026, the company stated that
+    the partial rebuilding of the systems had begun and that, according to
+    current knowledge, there is no evidence that personal data has been
+    exfiltrated.
+disclosedOn: "2026-11-29"
+occurred:
+  from: "2026-11"
+attackTypes: [other]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen bestätigt einen IT-Sicherheitsvorfall, aber keinen
+      Angriff; die forensische Untersuchung dauerte am 4. Dezember 2026 an.
+      Laut heise online wurde Geschäftskunden mitgeteilt, der Vorfall sei den
+      Behörden fristgerecht gemeldet worden. Als betroffen nennt heise online
+      neben der Deutschlandticket App lokale Apps in Dresden, Bielefeld und
+      Mainz sowie die App des Verkehrsverbunds ZVON. Die Apps waren laut
+      Borns IT- und Windows-Blog seit dem 26. November 2026 gestört. Einen
+      Zeitpunkt für die vollständige Wiederherstellung nannte das Unternehmen
+      nicht; Angaben zu Kunden und zur Zahl der App-Nutzer macht es nicht.
+    en: >-
+      The company confirms an IT security incident but not an attack; the
+      forensic investigation was still ongoing on 4 December 2026. According
+      to heise online, business customers were told that the incident had
+      been reported to the authorities in due time. Besides the
+      Deutschlandticket app, heise online names local apps in Dresden,
+      Bielefeld and Mainz and the app of the transport association ZVON as
+      affected. According to Borns IT- und Windows-Blog, the apps had been
+      disrupted since 26 November 2026. The company gave no date for full
+      restoration and provides no information on customers or the number of
+      app users.
+sources:
+  - title: "Verfügbarkeit der Ticketingplattform"
+    publisher: INIT Cloud Solutions
+    url: https://cs.initse.com/news/2026/29112026-verfuegbarkeit-der-ticketingplattform.html
+    kind: organization
+    publishedOn: "2026-11-29"
+    accessedOn: "2026-12-13"
+  - title: "Informationen zum IT-Sicherheitsvorfall bei der Business Unit INIT Cloud Solutions"
+    publisher: INIT Cloud Solutions
+    url: https://cs.initse.com/news/2026/01.12.2026-informationen-zum-it-sicherheitsvorfall.html
+    kind: organization
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+  - title: "Information zum IT-Sicherheitsvorfall: Wiederaufbau der Systeme hat begonnen, Tickets an Verkehrsunternehmen ausgeliefert"
+    publisher: INIT Cloud Solutions
+    url: https://cs.initse.com/news/2026/04.12.2026-information-zum-it-sicherheitsvorfall.html
+    kind: organization
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+  - title: "Hinweise auf Cyberattacke: Deutschlandticket-App und weitere noch offline"
+    publisher: heise online
+    url: https://www.heise.de/news/Hinweise-auf-Cyberattacke-Deutschlandticket-App-und-weitere-noch-offline-11543495.html
+    kind: media
+    publishedOn: "2026-11-30"
+    accessedOn: "2026-12-13"
+  - title: "App-Störung bei HandyTicket Deutschland und Deutschlandticket durch Cyberangriff?"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/01/app-stoerung-bei-handyticket-deutschland-und-deutschlandticket-durch-cyberangriff/
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

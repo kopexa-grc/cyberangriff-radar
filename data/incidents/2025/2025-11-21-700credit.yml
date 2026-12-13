@@ -1,0 +1,62 @@
+id: 2025-11-21-700credit
+organization: 700credit
+title:
+  de: Diebstahl von Personendaten und Sozialversicherungsnummern bei 700Credit
+  en: Theft of personal data and Social Security numbers at 700Credit
+summary:
+  de: >-
+    Beim US-Unternehmen 700Credit, das für Autohäuser in den USA
+    Bonitätsprüfungen und Identitätsprüfungen durchführt, wurden Namen,
+    Adressen, Geburtsdaten und Sozialversicherungsnummern von Verbrauchern
+    gestohlen. Die Verbraucherschutzbehörde des US-Bundesstaats Wisconsin
+    nennt als Tag des Vorfalls den 25. Oktober 2025 und als Tag der
+    Information der Öffentlichkeit den 21. November 2025. Laut TechCrunch
+    stammen die Daten nach Angaben der Generalstaatsanwältin von Michigan aus
+    Erhebungen der Händler zwischen Mai und Oktober 2025. Das Unternehmen
+    schrieb den Vorfall laut TechCrunch einem nicht identifizierten Angreifer
+    zu und informiert die Betroffenen per Brief.
+  en: >-
+    At the US company 700Credit, which runs credit checks and identity
+    verification for car dealerships in the United States, names, addresses,
+    dates of birth and Social Security numbers of consumers were stolen. The
+    consumer protection agency of the US state of Wisconsin gives 25 October
+    2025 as the date of the incident and 21 November 2025 as the date the
+    public was notified. According to TechCrunch, Michigan's attorney general
+    said the data had been collected by dealers between May and October 2025.
+    According to TechCrunch, the company attributed the incident to an
+    unidentified attacker and is informing those affected by letter.
+disclosedOn: "2025-11-21"
+occurred:
+  from: "2025-10-25"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Behörde in Wisconsin nennt 5,6 Millionen betroffene Personen, davon
+      87.947 Einwohner von Wisconsin; TechCrunch spricht von mindestens 5,6
+      Millionen. Die Gesamtzahl ist gerundet. Geburtsdaten nennt nur
+      TechCrunch. Wie der Zugriff erfolgte, nennen die Quellen nicht. Das
+      Unternehmen bietet laut der Behörde 12 bis 24 Monate Identitäts- und
+      Kreditüberwachung an.
+    en: >-
+      The Wisconsin agency states 5.6 million affected individuals, 87,947 of
+      them residents of Wisconsin; TechCrunch speaks of at least 5.6 million.
+      The total is rounded. Dates of birth are mentioned only by TechCrunch.
+      The sources do not state how the access took place. According to the
+      agency, the company offers 12 to 24 months of identity and credit
+      monitoring.
+sources:
+  - title: "Data Breaches"
+    publisher: Wisconsin Department of Agriculture, Trade and Consumer Protection
+    url: https://datcp.wi.gov/Pages/Programs_Services/DataBreaches.aspx
+    kind: authority
+    accessedOn: "2026-12-13"
+  - title: "Data breach at credit check giant 700Credit affects at least 5.6 million"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2025/12/12/data-breach-at-credit-check-giant-700credit-affects-at-least-5-6-million/
+    kind: media
+    publishedOn: "2025-12-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

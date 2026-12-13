@@ -1,0 +1,54 @@
+id: 2025-06-04-hmrc
+organization: hmrc
+title:
+  de: Unbefugter Zugriff auf Online-Steuerkonten und betrügerische Erstattungen
+  en: Unauthorized access to online tax accounts and fraudulent repayments
+summary:
+  de: >-
+    Die britische Steuerbehörde HMRC gab am 4. Juni 2025 bekannt, dass sie
+    unbefugte Zugriffe auf die Online-Konten einzelner Steuerpflichtiger
+    festgestellt hat. Nach Angaben der Behörde vor dem Finanzausschuss des
+    Unterhauses waren rund 100.000 Personen betroffen, und es wurden etwa 47
+    Millionen Pfund an betrügerischen Erstattungen ausgezahlt. Laut ICAEW
+    nutzten die Täter Informationen, die sie durch Phishing bei Einzelpersonen
+    außerhalb von HMRC erlangt hatten; in vielen Fällen legten sie neue
+    Zugangsdaten für Personen an, die kein aktives Online-Konto hatten. HMRC
+    erklärte, es habe sich nicht um einen Einbruch in die eigenen Systeme
+    gehandelt. Die Behörde löschte die Zugangsdaten der betroffenen Konten und
+    schrieb die Betroffenen an.
+  en: >-
+    The UK tax authority HMRC announced on 4 June 2025 that it had detected
+    unauthorized access to the online accounts of some individuals. According
+    to the authority's evidence to the Treasury Select Committee, around
+    100,000 individuals were affected and approximately 47 million pounds were
+    paid out in fraudulent repayments. According to ICAEW, the perpetrators
+    used information obtained through phishing attacks on individuals outside
+    HMRC; in many cases they set up new credentials for people who had no
+    active online account. HMRC stated that it was not a breach of its own
+    systems. The authority deleted the login credentials of the affected
+    accounts and wrote to those affected.
+disclosedOn: "2025-06-04"
+attackTypes: [account-takeover, fraud]
+vector: phishing
+status: reported
+impact:
+  note:
+    de: >-
+      HMRC nennt rund 100.000 betroffene Personen, überwiegend aus dem
+      Lohnsteuerverfahren PAYE, und etwa 47 Millionen Pfund an betrügerischen
+      Erstattungen; beide Angaben sind gerundet. Den Zeitraum der Zugriffe
+      nennt die Quelle nicht. Die Schreiben an die Betroffenen sollten bis zum
+      25. Juni 2025 verschickt sein.
+    en: >-
+      HMRC states around 100,000 affected individuals, mostly in PAYE, and
+      approximately 47 million pounds in fraudulent repayments; both figures
+      are rounded. The source does not give the period of the access. The
+      letters to those affected were expected to be sent by 25 June 2025.
+sources:
+  - title: "HMRC loses £47m in fraudulent tax repayments"
+    publisher: ICAEW
+    url: https://www.icaew.com/insights/tax-news/2025/jun-2025/hmrc-loses-47m-in-fraudulent-tax-repayments
+    kind: media
+    publishedOn: "2025-06-05"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

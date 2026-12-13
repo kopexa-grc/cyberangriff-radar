@@ -1,0 +1,92 @@
+id: 2025-01-13-ausgleichskasse-swissmem
+organization: ausgleichskasse-swissmem
+title:
+  de: Ransomware-Angriff auf die Ausgleichskasse Swissmem mit Datenabfluss
+  en: Ransomware attack on the Swissmem compensation fund with data exfiltration
+summary:
+  de: >-
+    Die Ausgleichskasse Swissmem stellte nach eigenen Angaben in der Nacht des
+    4. Januar 2025 einen Cyberangriff fest und schaltete ihre Systeme ab. Am
+    13. Januar 2025 berichtete Blick über den Angriff und einen bestätigten
+    Datendiebstahl. Laut Netzwoche handelte es sich um einen
+    Ransomware-Angriff, bei dem Zugänge zu Servern und Daten verschlüsselt und
+    Daten entwendet wurden. Nach Angaben der Ausgleichskasse gelang der
+    Angriff aufgrund einer Sicherheitslücke bei einem beauftragten
+    IT-Dienstleister; auf finanzielle Forderungen der Täterschaft ging sie
+    nicht ein, und die kopierten Daten wurden im anonymisierten Internet
+    veröffentlicht. Die Ausgleichskasse informierte den EDÖB, das BSV und das
+    BACS und erstattete Strafanzeige bei der Kantonspolizei Zürich.
+  en: >-
+    According to its own statement, the Swissmem compensation fund detected a
+    cyberattack in the night of 4 January 2025 and shut down its systems. On
+    13 January 2025, Blick reported on the attack and a confirmed data theft.
+    According to Netzwoche, it was a ransomware attack in which access to
+    servers and data was encrypted and data was stolen. According to the
+    fund, the attack succeeded because of a security gap at a contracted IT
+    service provider; it did not respond to financial demands by the
+    attackers, and the copied data was published on the anonymized internet.
+    The fund informed the Federal Data Protection and Information
+    Commissioner (EDÖB), the Federal Social Insurance Office (BSV) and the
+    Federal Office for Cybersecurity (BACS) and filed a criminal complaint
+    with the Zurich cantonal police.
+disclosedOn: "2025-01-13"
+occurred:
+  from: "2025-01-04"
+attackTypes: [ransomware, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  ransomPaid: false
+  note:
+    de: >-
+      Laut Netzwoche und cash.ch waren nach Angaben der Ausgleichskasse rund
+      zehn Prozent ihres gesamten Datenvolumens betroffen. Eine Zahl
+      betroffener Personen nennt keine Quelle; die Ausgleichskasse informierte
+      nach eigenen Angaben rund 1.400 Mitgliedfirmen und über diese rund
+      200.000 Mitarbeitende sowie rund 60.000 Leistungsbeziehende und
+      Nichterwerbstätige per Post. Der Betrieb stand laut Ausgleichskasse nach
+      drei Arbeitstagen wieder vollumfänglich zur Verfügung; laut
+      Medienberichten lief er seit dem 9. Januar 2025 auf einer neu
+      aufgesetzten Plattform. Geld floss nicht ab. Die Spuren der Ermittlungen
+      führten laut Ausgleichskasse nach Russland; eine Täterschaft nennt sie
+      nicht. Das Datum der ersten eigenen Mitteilung ist nicht belegt.
+    en: >-
+      According to Netzwoche and cash.ch, the fund stated that about ten
+      percent of its total data volume was affected. No source gives a number
+      of affected persons; according to its own statement, the fund informed
+      about 1,400 member companies and, through them, about 200,000 employees,
+      as well as about 60,000 benefit recipients and non-employed persons by
+      post. According to the fund, operations were fully available again
+      after three working days; according to media reports, they had been
+      running on a newly set up platform since 9 January 2025. No money was
+      lost. According to the fund, the traces of the investigation led to
+      Russia; it does not name a perpetrator. The date of the fund's first
+      own notice is not documented.
+sources:
+  - title: "Cyberangriff auf die Ausgleichskasse Swissmem – Vorfall bewältigt, Konsequenzen gezogen, für die Zukunft gerüstet"
+    publisher: Ausgleichskasse Swissmem
+    url: https://www.ak-swissmem.ch/de/aktuelles/technische-stoerung.html
+    kind: organization
+    publishedOn: "2025-04-22"
+    accessedOn: "2026-12-13"
+  - title: "Hackerangriff auf Ausgleichskasse Swissmem: Datendiebstahl bestätigt"
+    publisher: Blick
+    url: https://www.blick.ch/wirtschaft/opfer-von-cyberangriff-ausgleichskasse-swissmem-warnt-seine-200000-versicherten-id20490292.html
+    kind: media
+    publishedOn: "2025-01-13"
+    accessedOn: "2026-12-13"
+  - title: "Swissmem-Ausgleichskasse von Cyberangriff betroffen"
+    publisher: cash.ch
+    url: https://www.cash.ch/news/top-news/swissmem-ausgleichskasse-von-cyberangriff-betroffen-792027
+    kind: media
+    publishedOn: "2025-02-04"
+    accessedOn: "2026-12-13"
+  - title: "Swissmem-Ausgleichskasse meldet Datenabfluss"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2025-02-05/swissmem-ausgleichskasse-meldet-datenabfluss
+    kind: media
+    publishedOn: "2025-02-05"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

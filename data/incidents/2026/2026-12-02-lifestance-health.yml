@@ -1,0 +1,62 @@
+id: 2026-12-02-lifestance-health
+organization: lifestance-health
+title:
+  de: Unbefugter Zugriff auf Patientendaten bei einem Dienstleister von LifeStance Health
+  en: Unauthorized access to patient data at a vendor of LifeStance Health
+summary:
+  de: >-
+    Der US-Telehealth-Anbieter LifeStance Health machte einen Cybersicherheitsvorfall bei einem externen Dienstleister für
+    Patientenkommunikation öffentlich; das Verzeichnis KonBriefing führt die
+    Offenlegung unter dem 2. Dezember 2026. Nach Angaben des Unternehmens
+    wurde dabei unbefugt auf bestimmte LifeStance-Daten in den Systemen des
+    Dienstleisters zugegriffen, nach bisherigem Stand auf Namen,
+    Telefonnummern und E-Mail-Adressen von Patienten. Hinweise auf einen
+    Zugriff auf Sozialversicherungsnummern, Versicherungsnummern,
+    Finanzinformationen oder elektronische Patientenakten gibt es nach Angaben
+    des Unternehmens nicht; die eigenen Systeme seien nicht kompromittiert
+    worden. Einige Patienten berichteten laut LifeStance, vom unbefugten
+    Akteur direkt mit Nachrichten samt Links kontaktiert worden zu sein. Den
+    Dienstleister nennt das Unternehmen nicht.
+  en: >-
+    The US telehealth provider LifeStance Health made public a
+    cybersecurity incident at an external patient engagement vendor; the
+    KonBriefing register lists the disclosure under 2 December 2026.
+    According to the company, certain LifeStance data on the vendor's systems
+    was accessed without authorization, to date patient names, phone numbers
+    and email addresses. According to the company, there is no indication
+    that Social Security numbers, insurance policy numbers, financial
+    information or electronic health records were involved; its own systems
+    were not compromised. According to LifeStance, some patients reported
+    being contacted directly by the unauthorized actor with messages
+    containing links. The company does not name the vendor.
+disclosedOn: "2026-12-02"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Zahl der Betroffenen sowie den Zeitpunkt des Vorfalls und seiner
+      Entdeckung nennt das Unternehmen nicht. Weitere, begrenzte Datenarten
+      werden nach Angaben des Unternehmens noch geprüft. Die Mitteilung des
+      Unternehmens trägt nur den Stand vom 3. Dezember 2026; der Tag der
+      Offenlegung folgt dem Eintrag bei KonBriefing.
+    en: >-
+      The company does not state the number of people affected or when the
+      incident occurred and was detected. According to the company, other
+      limited data elements are still being assessed. The company's notice
+      only carries a last update of 3 December 2026; the day of disclosure
+      follows the entry at KonBriefing.
+sources:
+  - title: "Patient Update"
+    publisher: LifeStance Health
+    url: https://lifestance.com/patient-update/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Cyber attacks: current incidents worldwide"
+    publisher: KonBriefing
+    url: https://konbriefing.com/en-topics/cyber-attacks.html
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

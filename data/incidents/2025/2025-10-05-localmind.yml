@@ -1,0 +1,74 @@
+id: 2025-10-05-localmind
+organization: localmind
+title:
+  de: Unbefugter Zugriff auf interne Systeme des KI-Anbieters Localmind
+  en: Unauthorized access to internal systems of the AI provider Localmind
+summary:
+  de: >-
+    Der Innsbrucker KI-Anbieter Localmind veröffentlichte am 5. Oktober 2025
+    eine Meldung über einen Sicherheitsvorfall und nahm die betroffenen
+    Systeme vom Netz. Laut heise online legte eine Person auf einem öffentlich
+    erreichbaren System des Unternehmens ein Konto an, das sofort
+    Administratorrechte hatte; Localmind sprach von einer extern erreichbaren
+    Beta-Testinstanz. Das Unternehmen bestätigte laut heise online einen
+    lesenden Zugriff auf seine interne Wissensdatenbank, die Informationen zur
+    Infrastruktur sowie Zugangsdaten enthielt. Die Person informierte nach dem
+    Bericht betroffene Unternehmen und Medien und gab an, auch auf Systeme von
+    Kunden zugegriffen zu haben.
+  en: >-
+    The Innsbruck-based AI provider Localmind published a notice about a
+    security incident on 5 October 2025 and took the affected systems
+    offline. According to heise online, a person created an account on a
+    publicly reachable system of the company that immediately had
+    administrator rights; Localmind spoke of an externally reachable beta test
+    instance. According to heise online, the company confirmed read access to
+    its internal knowledge base, which contained information about the
+    infrastructure as well as credentials. According to the report, the person
+    informed affected companies and media and stated that they had also
+    accessed customer systems.
+disclosedOn: "2025-10-05"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Unterlagen der Person nennen laut heise online mehr als 150
+      möglicherweise betroffene Einrichtungen, überwiegend in Österreich und
+      Deutschland; nicht alle waren in gleichem Maß betroffen. Localmind
+      erklärte laut heise online, es gebe keine Hinweise, dass bei Kunden
+      betriebene Systeme betroffen sind, und laut Borns IT- und Windows-Blog
+      am 8. Oktober 2025, es gebe bislang keine Hinweise auf eine großflächige
+      Datenexfiltration. Den Sicherheitsvorfall stellte das Unternehmen nach
+      eigener Meldung am 5. Oktober 2025 fest; seit wann der Zugang bestand,
+      ist nicht belegt.
+    en: >-
+      According to heise online, documents from the person list more than 150
+      potentially affected entities, mainly in Austria and Germany; not all
+      were affected to the same degree. According to heise online, Localmind
+      stated that there is no indication that systems operated at customers
+      are affected, and according to Borns IT- und Windows-Blog it said on 8
+      October 2025 that there was so far no indication of large-scale data
+      exfiltration. According to its own notice, the company detected the
+      security incident on 5 October 2025; since when the access existed is
+      not documented.
+sources:
+  - title: "Das passiert, wenn der KI-Betreiber die Sicherheit vernachlässigt"
+    publisher: heise online
+    url: https://www.heise.de/news/Sensible-Unternehmensdaten-ueber-Sicherheitsprobleme-bei-KI-Firma-kompromittiert-10731728.html
+    kind: media
+    publishedOn: "2025-10-07"
+    accessedOn: "2026-12-13"
+  - title: "Desaster: Sicherheitsvorfall KI-Anbieter localmind.ai – Teil 1"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/10/06/desaster-sicherheitsvorfall-ki-anbieter-localmind-ai/
+    kind: media
+    publishedOn: "2025-10-06"
+    accessedOn: "2026-12-13"
+  - title: "localmind.ai: KI-Sicherheitsvorfall, es ist noch nicht vorbei – Teil 3"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/10/09/localmind-ai-ki-sicherheitsvorfall-es-ist-noch-nicht-vorbei-teil-3/
+    kind: media
+    publishedOn: "2025-10-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

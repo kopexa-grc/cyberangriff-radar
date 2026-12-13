@@ -1,0 +1,62 @@
+id: 2025-04-17-groupe-3r
+organization: groupe-3r
+title:
+  de: Datendiebstahl und Lösegeldforderung beim Westschweizer Radiologienetzwerk Groupe 3R
+  en: Data theft and ransom demand at the Western Swiss radiology network Groupe 3R
+summary:
+  de: >-
+    Die Groupe 3R (Réseau Radiologique Romand) teilte am 17. April 2025 mit,
+    Opfer eines Eindringens in ihre IT-Systeme mit Datendiebstahl und
+    Lösegeldforderung geworden zu sein. Nach Angaben der Gruppe kopierten die
+    Angreifer zahlreiche medizinische und administrative Patientendaten. Die
+    Gruppe lehnte die Zahlung des Lösegelds ab und folgte damit den
+    Empfehlungen des Bundes. Der Betrieb aller Bildgebungszentren lief nach
+    ihren Angaben ohne Störung für die Patienten weiter; Untersuchungsergebnisse
+    und Bilder gingen nicht verloren. Der Vorfall wurde dem Bundesamt für
+    Cybersicherheit gemeldet, zudem wurde Strafanzeige erstattet.
+  en: >-
+    Groupe 3R (Réseau Radiologique Romand) announced on 17 April 2025 that it
+    had been the victim of an intrusion into its IT systems involving data
+    theft and a ransom demand. According to the group, the attackers copied
+    numerous medical and administrative patient records. The group refused to
+    pay the ransom, following the recommendations of the federal authorities.
+    According to the group, all imaging centres continued to operate without
+    disruption for patients; no examination results or images were lost. The
+    incident was reported to the National Cyber Security Centre, and a
+    criminal complaint was filed.
+disclosedOn: "2025-04-17"
+attackTypes: [data-breach, ransomware]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  ransomPaid: false
+  note:
+    de: >-
+      Den Zeitpunkt des Eindringens, die Zahl der betroffenen Patienten und die
+      Höhe der Forderung nennt die Mitteilung nicht. Die Netzwoche bezeichnet
+      den Vorfall als Ransomware-Angriff; eine Verschlüsselung erwähnen die
+      Quellen nicht. Laut Netzwoche betreibt die Gruppe 20 Radiologiezentren in
+      sieben Westschweizer Kantonen. Der Angriff vom April 2026 ist ein eigener
+      Eintrag.
+    en: >-
+      The notice does not state when the intrusion took place, how many
+      patients are affected or the amount demanded. Netzwoche calls the
+      incident a ransomware attack; the sources do not mention encryption.
+      According to Netzwoche, the group operates 20 radiology centres in seven
+      cantons of Western Switzerland. The attack of April 2026 is a separate
+      record.
+sources:
+  - title: "Suite à un vol de données, le Groupe 3R appelle les patients de ses centres d'imagerie romands à la prudence"
+    publisher: Groupe 3R
+    url: https://www.groupe3r.ch/fr/le-groupe-3r/actualites/suite-a-un-vol-de-donnees-le-groupe-3r-appelle-les-patients-de-ses-centres-dimagerie-romands-a-la-prudence-5040/
+    kind: organization
+    publishedOn: "2025-04-17"
+    accessedOn: "2026-12-13"
+  - title: "Hacker greifen Westschweizer Radiologiezentren an"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2025-04-23/hacker-greifen-westschweizer-radiologiezentren-an
+    kind: media
+    publishedOn: "2025-04-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

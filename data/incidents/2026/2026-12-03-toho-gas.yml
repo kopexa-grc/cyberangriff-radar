@@ -1,0 +1,69 @@
+id: 2026-12-03-toho-gas
+organization: toho-gas
+title:
+  de: Unbefugter Zugriff auf das Geschäftskundenportal TOHOBIZNEX
+  en: Unauthorized access to the TOHOBIZNEX business customer portal
+summary:
+  de: >-
+    Der japanische Energieversorger Toho Gas gab laut Medienberichten am 3.
+    Dezember 2026 bekannt, dass nach einem unbefugten Zugriff auf sein
+    Mitgliederportal für Geschäftskunden TOHOBIZNEX 218 Datensätze mit
+    personenbezogenen Daten abgeflossen sind. Betroffen sind laut Kobe
+    Shimbun Namen, Zahlungsarten und Vertragsinhalte von Kunden;
+    Kreditkartendaten und amtliche Ausweisdokumente sind nicht enthalten.
+    Nach einem Bericht von and secure stellte das Unternehmen am 2. Dezember
+    2026 zahlreiche Zugriffe auf mehrere seiner Websites und das Anlegen
+    verdächtiger Konten fest; der Zugriff erfolgte über unrechtmäßig
+    angelegte Konten. Toho Gas trennte die betroffenen Systeme vom externen
+    Zugriff. Die Gas- und Stromversorgung war nach Angaben des Unternehmens
+    nicht beeinträchtigt.
+  en: >-
+    According to media reports, the Japanese energy supplier Toho Gas
+    announced on 3 December 2026 that 218 records containing personal data
+    had been leaked after unauthorized access to its TOHOBIZNEX member portal
+    for business customers. According to Kobe Shimbun, names, payment methods
+    and contract details of customers are affected; credit card data and
+    official identity documents are not included. According to a report by
+    and secure, the company identified a large number of requests to several
+    of its websites and the creation of suspicious accounts on 2 December
+    2026; the access took place through improperly created accounts. Toho Gas
+    cut the affected systems off from external access. According to the
+    company, the supply of gas and electricity was not affected.
+disclosedOn: "2026-12-03"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  recordsAffected: 218
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von 218 Datensätzen gilt laut and secure mit Stand 3. Dezember
+      2026, 16 Uhr: 194 Datensätze mit Namen und Zahlungsarten, 24 mit
+      Kundennummern, Namen und Adressen der Verbrauchsstellen,
+      Vertragsinhalten und Stromkosten. Ein Missbrauch der Daten ist laut
+      Kobe Shimbun nicht festgestellt worden. Einige Funktionen der Website
+      wurden laut and secure für eine Notfallwartung ausgesetzt. Die
+      Pressemitteilung von Toho Gas selbst war am 13. Dezember 2026 nicht
+      erreichbar.
+    en: >-
+      According to and secure, the figure of 218 records is as of 3 December
+      2026, 4 p.m.: 194 records with names and payment methods, 24 with
+      customer numbers, names and addresses of supply locations, contract
+      details and electricity charges. According to Kobe Shimbun, no misuse
+      of the data has been identified. According to and secure, some
+      functions of the website were suspended for emergency maintenance.
+      Toho Gas's own press release could not be reached on 13 December 2026.
+sources:
+  - title: "東邦ガスに不正アクセス　個人情報２１８件流出"
+    publisher: Kobe Shimbun
+    url: https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021100602.shtml
+    kind: media
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+  - title: "東邦ガスの法人向けサイトに不正アクセス｜顧客情報218件が流出"
+    publisher: and secure
+    url: https://and-secure.com/2026/12/04/toho-gas-tohobiznex-unauthorized-access-202612/
+    kind: media
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,51 @@
+id: 2026-12-10-lcnb
+organization: lcnb
+title:
+  de: Unbefugter Zugriff auf den Dienstrechner eines Mitarbeiters nach Social Engineering
+  en: Unauthorized access to an employee's company computer through social engineering
+summary:
+  de: >-
+    LCNB teilte am 10. Dezember 2026 in einer Meldung an die
+    US-Börsenaufsicht SEC mit, dass sich ein Angreifer am oder um den 3.
+    Dezember 2026 durch Social Engineering unbefugten Zugriff auf den
+    Dienstrechner eines Mitarbeiters und auf Dateien verschafft hat. LCNB
+    erkannte die Aktivität am 4. Dezember 2026 und sperrte das Konto des
+    Mitarbeiters. Nach Angaben des Unternehmens erlangte der Angreifer Zugriff
+    auf bestimmte nicht öffentliche Informationen und versuchte, das Abgreifen
+    von Zugangsdaten fortzusetzen. Die Untersuchung von Art und Umfang dauert
+    mit Unterstützung externer Fachleute an.
+  en: >-
+    LCNB stated on 10 December 2026 in a filing with the US Securities and
+    Exchange Commission that on or around 3 December 2026 a threat actor used
+    social engineering to gain unauthorized access to an employee's
+    company-issued computer and to files. LCNB identified the activity on 4
+    December 2026 and disabled the employee's account. According to the
+    company, the threat actor gained access to certain non-public information
+    and attempted to continue a credential harvesting scheme. The
+    investigation of the nature and scope is continuing with the assistance of
+    external experts.
+disclosedOn: "2026-12-10"
+occurred:
+  from: "2026-12-03"
+attackTypes: [unauthorized-access]
+vector: social-engineering
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Meldung nennt den Zeitpunkt des Zugriffs mit „am oder um den 3.
+      Dezember 2026“. Zahl der betroffenen Kunden und Art der Daten nennt sie
+      nicht; das Unternehmen arbeitet nach eigenen Angaben daran, betroffene
+      Kunden zu benachrichtigen.
+    en: >-
+      The filing gives the time of access as "on or around December 3, 2026".
+      It does not state the number of affected customers or the type of data;
+      the company says it is working to notify affected customers.
+sources:
+  - title: "LCNB Corp. Form 8-K (Item 8.01 Other Events)"
+    publisher: LCNB Corp.
+    url: https://www.sec.gov/Archives/edgar/data/1074902/000143774926039360/lcnb20261209_8k.htm
+    kind: organization
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

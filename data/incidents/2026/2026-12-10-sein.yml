@@ -1,0 +1,58 @@
+id: 2026-12-10-sein
+organization: sein
+title:
+  de: Unbefugter Zugriff auf Daten von Patienten und Bewohnern des Epilepsiezentrums SEIN
+  en: Unauthorized access to data of patients and residents of the epilepsy centre SEIN
+summary:
+  de: >-
+    Die Stichting Epilepsie Instellingen Nederland (SEIN), ein
+    niederländisches Fachzentrum für Epilepsie und Schlafmedizin, stellte am
+    Abend des 2. Dezember 2026 abweichende Aktivitäten auf einer von ihr
+    genutzten Datenplattform fest. Nach Angaben von SEIN wurden Name, Adresse,
+    Telefonnummer, E-Mail-Adresse und Bürgerservicenummer eingesehen und
+    kopiert. SEIN trennte die Verbindung, schloss die Plattform und leitete
+    eine forensische Untersuchung ein. Die Patienten- und Klientenakten sind
+    nach Angaben von SEIN nicht betroffen. Neben SEIN sind laut der Mitteilung
+    weitere Organisationen betroffen, die dieselbe Plattform nutzen.
+  en: >-
+    Stichting Epilepsie Instellingen Nederland (SEIN), a Dutch centre of
+    expertise for epilepsy and sleep medicine, detected unusual activity on a
+    data platform it uses on the evening of 2 December 2026. According to
+    SEIN, name, address, telephone number, email address and citizen service
+    number were viewed and copied. SEIN cut the connection, shut down the
+    platform and started a forensic investigation. According to SEIN, the
+    patient and client records are not affected. According to the notice,
+    other organizations that use the same platform are affected besides SEIN.
+disclosedOn: "2026-12-10"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt keine Quelle. Die Datenplattform und die
+      weiteren betroffenen Organisationen werden nicht genannt. Laut
+      Security.NL ist der genaue Zeitpunkt des Angriffs auf die Plattform noch
+      nicht bekannt, die Daten betreffen Patienten und Bewohner, und SEIN
+      meldete den Vorfall der niederländischen Datenschutzbehörde. Die
+      Mitteilung von SEIN trägt kein festes Veröffentlichungsdatum.
+    en: >-
+      No source gives a number of people affected. The data platform and the
+      other affected organizations are not named. According to Security.NL,
+      the exact time of the attack on the platform is not yet known, the data
+      concerns patients and residents, and SEIN reported the incident to the
+      Dutch Data Protection Authority. SEIN's notice carries no fixed
+      publication date.
+sources:
+  - title: "Gegevens van cliënten ingezien door derden"
+    publisher: SEIN
+    url: https://www.sein.nl/nieuws/2026/gegevens-van-clienten-ingezien-door-derden/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Datalek epilepsiecentrum SEIN raakt burgerservicenummers van patiënten"
+    publisher: Security.NL
+    url: https://www.security.nl/posting/965198/Datalek+epilepsiecentrum+SEIN+raakt+burgerservicenummers+van+pati%C3%ABnten
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

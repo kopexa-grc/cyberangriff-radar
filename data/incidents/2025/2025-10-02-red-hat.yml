@@ -1,0 +1,65 @@
+id: 2025-10-02-red-hat
+organization: red-hat
+title:
+  de: Unbefugter Zugriff auf eine GitLab-Instanz von Red Hat Consulting
+  en: Unauthorized access to a GitLab instance of Red Hat Consulting
+summary:
+  de: >-
+    Red Hat teilte am 2. Oktober 2025 mit, einen unbefugten Zugriff auf eine
+    GitLab-Instanz festgestellt zu haben, die für die interne Zusammenarbeit
+    von Red Hat Consulting genutzt wird. Nach Angaben des Unternehmens hat
+    eine unbefugte dritte Partei Daten aus dieser Instanz kopiert; sie
+    enthielt Daten aus Beratungsprojekten, darunter möglicherweise
+    Projektspezifikationen, Beispielcode, interne Kommunikation und in
+    begrenztem Umfang geschäftliche Kontaktdaten. Red Hat entzog den Zugriff,
+    isolierte die Instanz und informierte Behörden. Das Unternehmen sieht
+    keinen Anlass zur Annahme, dass andere Dienste oder Produkte oder die
+    Software-Lieferkette betroffen sind. Laut Borns IT- und Windows-Blog
+    hatte zuvor eine Gruppe namens Crimson Collective den Zugriff für sich
+    reklamiert.
+  en: >-
+    Red Hat announced on 2 October 2025 that it had detected unauthorized
+    access to a GitLab instance used for internal Red Hat Consulting
+    collaboration. According to the company, an unauthorized third party
+    copied data from this instance; it held consulting engagement data, which
+    may include project specifications, example code, internal communications
+    and limited forms of business contact information. Red Hat removed the
+    access, isolated the instance and contacted authorities. The company has
+    no reason to believe that other services or products or the software
+    supply chain are affected. According to Borns IT- und Windows-Blog, a
+    group calling itself Crimson Collective had previously claimed the
+    access.
+disclosedOn: "2025-10-02"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Den Zeitpunkt des Zugriffs und den Umfang der kopierten Daten nennt Red
+      Hat nicht. Die Gruppe Crimson Collective behauptete laut Borns IT- und
+      Windows-Blog, Zugriff auf über 28.000 private Repositories erhalten zu
+      haben; Red Hat hat diese Angabe in seiner Mitteilung nicht bestätigt. Ob
+      Beratungskunden betroffen sind, prüfte das Unternehmen zum Zeitpunkt der
+      Mitteilung noch.
+    en: >-
+      Red Hat does not state when the access took place or how much data was
+      copied. According to Borns IT- und Windows-Blog, the group Crimson
+      Collective claimed to have gained access to more than 28,000 private
+      repositories; Red Hat did not confirm this figure in its statement. At
+      the time of the statement, the company was still examining whether
+      consulting customers are affected.
+sources:
+  - title: "Security update: Incident related to Red Hat Consulting GitLab instance"
+    publisher: Red Hat
+    url: https://www.redhat.com/en/blog/security-update-incident-related-red-hat-consulting-gitlab-instance
+    kind: organization
+    publishedOn: "2025-10-02"
+    accessedOn: "2026-12-13"
+  - title: "Security-News: Google/T-Mobile gehackt? Redhat Repositories gehackt! und mehr"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/10/02/security-news-google-t-mobile-gehackt/
+    kind: media
+    publishedOn: "2025-10-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

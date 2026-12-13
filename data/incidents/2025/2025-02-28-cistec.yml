@@ -1,0 +1,62 @@
+id: 2025-02-28-cistec
+organization: cistec
+title:
+  de: Ransomware-Angriff auf den Anbieter von Klinikinformationssystemen Cistec
+  en: Ransomware attack on the hospital information system vendor Cistec
+summary:
+  de: >-
+    Der Schweizer Anbieter des Klinikinformationssystems Kisim, Cistec, wurde
+    in der Nacht vom 12. Februar 2025 Ziel eines Ransomware-Angriffs. Das
+    bestätigte das Unternehmen laut Inside IT am 28. Februar 2025 auf Anfrage.
+    Betroffen waren Dienste, die an das Active Directory angebunden sind,
+    etwa Exchange. Nach Angaben des Unternehmens fuhr es alle seine Systeme
+    herunter, zog externe Spezialisten hinzu und informierte die
+    Kantonspolizei Zürich, den Eidgenössischen Datenschutzbeauftragten und
+    das GovCERT des Bundesamts für Cybersicherheit. Kundensysteme waren laut
+    Cistec nicht betroffen; Patientendaten aus Kundensystemen habe das
+    Unternehmen nicht bei sich gespeichert.
+  en: >-
+    Cistec, the Swiss vendor of the hospital information system Kisim, was
+    hit by a ransomware attack in the night of 12 February 2025. According to
+    Inside IT, the company confirmed this on request on 28 February 2025.
+    Services connected to the Active Directory, such as Exchange, were
+    affected. According to the company, it shut down all its systems, brought
+    in external specialists and informed the Zurich cantonal police, the
+    Federal Data Protection and Information Commissioner and the GovCERT of
+    the Federal Office for Cybersecurity. According to Cistec, customer
+    systems were not affected; the company said it had not stored patient
+    data from customer systems on its own premises.
+disclosedOn: "2025-02-28"
+occurred:
+  from: "2025-02-12"
+attackTypes: [ransomware]
+status: reported
+impact:
+  note:
+    de: >-
+      Cistec schliesst nach eigenen Angaben aus, dass Patientendaten
+      verschlüsselt oder gestohlen wurden. Ob andere Daten abgeflossen sind,
+      wer hinter dem Angriff steht und ob eine Lösegeldforderung vorliegt,
+      nennen die Quellen nicht. Die internen Systeme wurden laut Unternehmen
+      in einer neuen IT-Umgebung aufgebaut und schrittweise wieder in Betrieb
+      genommen.
+    en: >-
+      Cistec states that it can rule out that patient data was encrypted or
+      stolen. The sources do not say whether other data was taken, who is
+      behind the attack or whether a ransom was demanded. According to the
+      company, the internal systems were rebuilt in a new IT environment and
+      gradually put back into operation.
+sources:
+  - title: "Ransomware-Angriff auf KIS-Anbieter Cistec"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/ransomware-angriff-auf-kis-anbieter-cistec-20250228
+    kind: media
+    publishedOn: "2025-02-28"
+    accessedOn: "2026-12-13"
+  - title: "Cyberkriminelle nehmen KIS-Anbieter Cistec ins Visier"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2025-03-03/cyberkriminelle-nehmen-kis-anbieter-cistec-ins-visier
+    kind: media
+    publishedOn: "2025-03-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

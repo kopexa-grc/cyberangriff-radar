@@ -1,0 +1,55 @@
+id: 2026-12-05-japan-tennis-association
+organization: japan-tennis-association
+title:
+  de: Unbefugter Zugriff auf das Registrierungssystem JTA-membership
+  en: Unauthorized access to the JTA-membership registration system
+summary:
+  de: >-
+    Der japanische Tennisverband (Japan Tennis Association, JTA) teilte am 5.
+    Dezember 2026 mit, dass durch eine unbefugte Bedienung seines
+    Registrierungssystems JTA-membership durch Dritte ein Teil der
+    personenbezogenen Daten von rund 6.000 registrierten Personen abgeflossen
+    ist. Nach Angaben des Verbands wurde der Verdacht am 1. Dezember 2026
+    bekannt; am 2. Dezember meldete der Systemdienstleister, dass Daten
+    wahrscheinlich von Dritten eingesehen wurden, und die betroffene Funktion
+    wurde abgeschaltet. Betroffen sind Mitglieds-ID, Name, Geburtsdatum,
+    Geschlecht, E-Mail-Adresse und Telefonnummer; Passwörter und
+    Kreditkartendaten sind laut Verband nicht betroffen. Der Verband
+    informierte die japanische Datenschutzbehörde und führte eine
+    Zwei-Faktor-Authentifizierung ein.
+  en: >-
+    The Japan Tennis Association (JTA) announced on 5 December 2026 that an
+    unauthorized operation of its JTA-membership registration system by a
+    third party had leaked part of the personal data of about 6,000
+    registrants. According to the association, the suspicion became known on
+    1 December 2026; on 2 December the system vendor reported that data had
+    probably been viewed by a third party, and the affected function was
+    suspended. Member ID, name, date of birth, gender, email address and
+    phone number are affected; according to the association, passwords and
+    credit card data are not. The association informed the Japanese Personal
+    Information Protection Commission and introduced two-factor
+    authentication.
+disclosedOn: "2026-12-05"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Der Verband nennt rund 6.000 registrierte Personen; die Zahl ist
+      gerundet. Den Zeitpunkt und die Art des Zugriffs nennt die Mitteilung
+      nicht. Ein Missbrauch der Daten ist laut Verband bislang nicht
+      festgestellt worden.
+    en: >-
+      The association states about 6,000 registrants; the figure is rounded.
+      The notice does not give the time or the method of the access.
+      According to the association, no misuse of the data has been identified
+      so far.
+sources:
+  - title: "【重要】個人情報漏えいに関するお詫びとご報告（JTA-membership）"
+    publisher: Japan Tennis Association
+    url: https://jta-membership.jp/news/51
+    kind: organization
+    publishedOn: "2026-12-05"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

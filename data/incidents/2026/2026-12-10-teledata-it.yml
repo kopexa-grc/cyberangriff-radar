@@ -1,0 +1,83 @@
+id: 2026-12-10-teledata-it
+organization: teledata-it
+title:
+  de: Sicherheitsvorfall beim Hosting-Dienstleister TELEDATA IT
+  en: Security incident at the hosting provider TELEDATA IT
+summary:
+  de: >-
+    TELEDATA IT-Lösungen, ein IT-Dienstleister für Steuerkanzleien aus
+    Fellbach, meldete am 10. Dezember 2026 auf seiner Statusseite einen
+    Sicherheitsvorfall. Nach Angaben des Unternehmens stellte es am Abend des
+    9. Dezember 2026 erste Anzeichen für Versuche fest, eine Schwachstelle in
+    einer Fernzugriffssoftware von Microsoft auszunutzen; daraufhin schaltete
+    es die betroffenen Anmeldedienste ab und trennte die Kundensysteme vom
+    Netz. Ein externes IT-Sicherheitsteam prüft die Kundenumgebungen, und das
+    Unternehmen erstattete am 10. Dezember 2026 Strafanzeige. Ob Unbefugte
+    Daten eingesehen, kopiert oder verändert haben, wird nach Angaben des
+    Unternehmens geprüft. Die ersten Kundenumgebungen sollten laut der
+    Mitteilung vom 12. Dezember 2026 ab dem 14. Dezember 2026 schrittweise
+    wieder freigegeben werden.
+  en: >-
+    TELEDATA IT-Lösungen, an IT service provider for tax advisory firms based
+    in Fellbach, reported a security incident on its status page on 10
+    December 2026. According to the company, on the evening of 9 December
+    2026 it found initial signs of attempts to exploit a vulnerability in
+    remote access software from Microsoft; it then shut down the affected
+    login services and disconnected the customer systems from the network. An
+    external IT security team is examining the customer environments, and the
+    company filed a criminal complaint on 10 December 2026. According to the
+    company, it is being examined whether unauthorized parties viewed, copied
+    or changed data. According to the notice of 12 December 2026, the first
+    customer environments were to be released step by step from 14 December
+    2026.
+disclosedOn: "2026-12-10"
+occurred:
+  from: "2026-12-09"
+attackTypes: [other]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden nennt das Unternehmen nicht; laut Borns
+      IT- und Windows-Blog hostet es DATEV-Lösungen für mehrere hundert
+      Kanzleien. Die Statusseite meldete die Systeme seit dem 9. Dezember
+      2026, 19:37 Uhr, als nicht erreichbar. Gesicherte Erkenntnisse zu einem
+      Datenzugriff lagen laut der Mitteilung vom 10. Dezember 2026 nicht vor.
+      Der Blog vermutet einen Zusammenhang mit der Schwachstelle NemesIIS; das
+      Unternehmen nennt sie nicht. Eine Dauer des Ausfalls nennt keine Quelle.
+    en: >-
+      The company does not state the number of affected customers; according
+      to Borns IT- und Windows-Blog, it hosts DATEV solutions for several
+      hundred firms. The status page reported the systems as unreachable from
+      9 December 2026, 19:37. According to the notice of 10 December 2026,
+      there were no confirmed findings on data access. The blog suspects a
+      connection with the NemesIIS vulnerability; the company does not name
+      it. No source states the duration of the outage.
+sources:
+  - title: "Systeme nicht erreichbar"
+    publisher: TELEDATA IT-Lösungen
+    url: https://asp.teledata-status.de/incidents/259139
+    kind: organization
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheitsvorfall: Zugang zu betroffenen Kundensystemen unterbrochen"
+    publisher: TELEDATA IT-Lösungen
+    url: https://395398.seu2.cleverreach.com/m/17641264/522304-cf678f33145c892d7d7f1d158c7aa7ef25f29541b6d7a9dcdfcee793603e88f075e4afab605624f11866ec21b1c0153b
+    kind: organization
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheitsvorfall: Externes IT-Sicherheitsteam prüft die Kundensysteme"
+    publisher: TELEDATA IT-Lösungen
+    url: https://395398.seu2.cleverreach.com/m/17644872/522304-035ae81adf1dd1d593ae44cb2be0c10092052119400f0430ad6bbc9d5ed2bb69a46b2257a663d5878b695ff0f2d83b05
+    kind: organization
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheitsvorfall bei TELEDATA IT (NemesIIS-Opfer?)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/12/sicherheitsvorfall-bei-teledata-it-nemesiis-opfer/
+    kind: media
+    publishedOn: "2026-12-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

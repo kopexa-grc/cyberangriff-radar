@@ -1,0 +1,120 @@
+id: 2026-11-27-turnitin
+organization: turnitin
+title:
+  de: Unbefugter Zugriff auf Systeme des Plagiatssoftware-Anbieters Turnitin
+  en: Unauthorized access to systems of plagiarism software provider Turnitin
+summary:
+  de: >-
+    Zwischen dem 1. Oktober und dem 23. November 2026 hatten Unbefugte Zugriff
+    auf einen Teil der Systeme des US-amerikanischen Plagiatssoftware-Anbieters
+    Turnitin. Das teilten unter anderem die Radboud Universiteit und die
+    Hogeschool Rotterdam mit, die nach eigenen Angaben von Turnitin informiert
+    wurden. Demnach nutzten die Angreifer Schwachstellen in der Software aus,
+    die inzwischen behoben sind. Laut Medienberichten nannte Turnitin Namen
+    und E-Mail-Adressen eines Teils der Nutzer als möglicherweise betroffen
+    und sah keine Hinweise auf einen Zugriff auf eingereichte Arbeiten. Laut
+    Security.NL veröffentlichten elf niederländische Universitäten und
+    Hochschulen Hinweise zu dem Vorfall.
+  en: >-
+    Between 1 October and 23 November 2026, unauthorized persons had access to
+    part of the systems of the US plagiarism software provider Turnitin. This
+    was announced, among others, by Radboud University and Rotterdam
+    University of Applied Sciences, which say they were informed by Turnitin.
+    According to them, the attackers exploited vulnerabilities in the
+    software, which have since been fixed. According to media reports,
+    Turnitin named names and email addresses of a subset of users as
+    potentially affected and saw no indication that submitted work was
+    accessed. According to Security.NL, eleven Dutch universities and
+    universities of applied sciences published notices about the incident.
+disclosedOn: "2026-11-27"
+occurred:
+  from: "2026-10-01"
+  to: "2026-11-23"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt keine Quelle. Laut Hogeschool Rotterdam
+      informierte Turnitin SURF und die Einrichtungen am 23. November 2026;
+      nach ersten, von Turnitin nicht bestätigten Informationen sind neben
+      Namen und E-Mail-Adressen auch API-Schlüssel sowie Titel und
+      Plagiatswerte eingereichter Arbeiten betroffen, und die Schwachstellen
+      lagen in den APIs von Turnitin. Laut Medienberichten betrifft der
+      Vorfall die Produkte Similarity, SimCheck, iThenticate und Turnitin
+      Feedback Studio, und Turnitin beauftragte Kroll mit der forensischen
+      Untersuchung. Weitere Angaben kündigte Turnitin bis zum 14. Dezember
+      2026 an. Die Erklärung von Turnitin selbst war nicht abrufbar.
+    en: >-
+      No source gives a number of people affected. According to Rotterdam
+      University of Applied Sciences, Turnitin informed SURF and the
+      institutions on 23 November 2026; according to first information not
+      confirmed by Turnitin, API keys as well as titles and plagiarism scores
+      of submitted work are affected in addition to names and email addresses,
+      and the vulnerabilities were in Turnitin's APIs. According to media
+      reports, the incident concerns the products Similarity, SimCheck,
+      iThenticate and Turnitin Feedback Studio, and Turnitin engaged Kroll for
+      the forensic investigation. Turnitin announced further information by 14
+      December 2026. Turnitin's own statement could not be retrieved.
+related:
+  - organization: hogeschool-rotterdam
+    role: customer
+  - organization: radboud-universiteit
+    role: customer
+  - organization: universiteit-leiden
+    role: customer
+  - organization: tilburg-university
+    role: customer
+  - organization: vrije-universiteit-amsterdam
+    role: customer
+  - organization: universiteit-van-amsterdam
+    role: customer
+  - organization: haagse-hogeschool
+    role: customer
+  - organization: tu-eindhoven
+    role: customer
+  - organization: saxion
+    role: customer
+  - organization: windesheim
+    role: customer
+  - organization: universiteit-twente
+    role: customer
+sources:
+  - title: "Datalek bij Turnitin"
+    publisher: Hogeschool Rotterdam
+    url: https://www.hogeschoolrotterdam.nl/hogeschool/nieuws/datalek-bij-turnitin/
+    kind: related-party
+    publishedOn: "2026-11-30"
+    accessedOn: "2026-12-13"
+  - title: "Datalek bij plagiaatsoftware Turnitin"
+    publisher: Radboud Universiteit
+    url: https://www.ru.nl/over-ons/nieuws/datalek-bij-plagiaatsoftware-turnitin
+    kind: related-party
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+  - title: "Turnitin investigates unauthorized activity in customer-facing systems"
+    publisher: SC Media
+    url: https://www.scworld.com/brief/turnitin-investigates-unauthorized-activity-in-customer-facing-systems
+    kind: media
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+  - title: "Turnitin Confirms Breach: User Names and Emails May Have Been Exposed"
+    publisher: eSecurity Planet
+    url: https://www.esecurityplanet.com/threats/news-turnitin-breach-user-names-email-addresses/
+    kind: media
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-13"
+  - title: "Turnitin Suffers Significant Data Breach"
+    publisher: Plagiarism Today
+    url: https://www.plagiarismtoday.com/2026/12/03/turnitin-suffers-significant-data-breach/
+    kind: media
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+  - title: "Nederlandse universiteiten getroffen door datalek bij plagiaatsoftware Turnitin"
+    publisher: Security.NL
+    url: https://www.security.nl/posting/964640
+    kind: media
+    publishedOn: "2026-12-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

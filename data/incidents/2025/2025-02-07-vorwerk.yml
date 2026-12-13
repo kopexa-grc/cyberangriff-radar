@@ -1,0 +1,56 @@
+id: 2025-02-07-vorwerk
+organization: vorwerk
+title:
+  de: Unbefugter Zugriff auf Nutzerdaten des Thermomix-Forums Rezeptwelt.de
+  en: Unauthorized access to user data of the Thermomix forum Rezeptwelt.de
+summary:
+  de: >-
+    Unbekannte griffen vom 30. Januar bis zum 3. Februar 2025 auf
+    Nutzerprofildaten des Rezepteforums Rezeptwelt.de zu, wie die
+    WirtschaftsWoche am 7. Februar 2025 unter Berufung auf eine Stellungnahme
+    des Herstellers Vorwerk berichtete. Nach Angaben des Unternehmens lag der
+    Zugriff auf einem nachgeordneten Server bei einem externen Dienstleister.
+    Abgegriffen wurden laut der Stellungnahme je nach Eingabe der Nutzer
+    vollständige Namen, Adressen, Geburtstage, Telefonnummern und
+    E-Mail-Adressen. Laut Spiegel wurden die Daten in einem Darknet-Forum
+    angeboten. Andere Dienste von Vorwerk wie Cookidoo oder der Webshop sind
+    nach Angaben des Unternehmens nicht betroffen.
+  en: >-
+    Unknown parties accessed user profile data of the recipe forum
+    Rezeptwelt.de from 30 January to 3 February 2025, as WirtschaftsWoche
+    reported on 7 February 2025, citing a statement by the manufacturer
+    Vorwerk. According to the company, the access took place on a downstream
+    server at an external service provider. According to the statement, full
+    names, addresses, dates of birth, telephone numbers and email addresses
+    were obtained, depending on what users had entered. According to Spiegel,
+    the data was offered in a darknet forum. Other Vorwerk services such as
+    Cookidoo or the web shop are not affected, according to the company.
+disclosedOn: "2025-02-07"
+occurred:
+  from: "2025-01-30"
+  to: "2025-02-03"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut Spiegel, zitiert von der WirtschaftsWoche, enthält die Datenbank
+      Informationen von 3,3 Millionen Nutzern des Forums; Vorwerk nennt in der
+      zitierten Stellungnahme keine Zahl. Passwörter und Zahlungsinformationen
+      wurden laut Vorwerk nicht entwendet, das Unternehmen konnte aber nicht
+      zusichern, dass Passwörter nicht betroffen sind.
+    en: >-
+      According to Spiegel, as quoted by WirtschaftsWoche, the database
+      contains information on 3.3 million users of the forum; Vorwerk gives no
+      figure in the quoted statement. According to Vorwerk, passwords and
+      payment information were not stolen, but the company could not give an
+      assurance that passwords are unaffected.
+sources:
+  - title: "Rezeptwelt.de: Hacker erbeuten Millionen Nutzerdaten aus Thermomix-Forum"
+    publisher: WirtschaftsWoche
+    url: https://www.wiwo.de/unternehmen/handel/rezeptwelt-de-hacker-erbeuten-millionen-nutzerdaten-aus-thermomix-forum/30202590.html
+    kind: media
+    publishedOn: "2025-02-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

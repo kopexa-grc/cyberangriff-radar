@@ -1,0 +1,67 @@
+id: 2025-04-22-marks-and-spencer
+organization: marks-and-spencer
+title:
+  de: Cyberangriff auf Marks & Spencer mit Abfluss von Kundendaten
+  en: Cyberattack on Marks & Spencer with theft of customer data
+summary:
+  de: >-
+    Der britische Einzelhändler Marks & Spencer teilte am 22. April 2025 in
+    einer Börsenmitteilung mit, seit einigen Tagen einen Cybervorfall zu
+    bewältigen. Nach Angaben des Unternehmens wurden kleinere, vorübergehende
+    Änderungen am Filialbetrieb vorgenommen; bei Click-and-Collect-Bestellungen
+    kam es zu Verzögerungen. Kunden berichteten laut The Record von Störungen
+    bei Kartenzahlungen und Geschenkkarten. Das Unternehmen zog externe
+    Sicherheitsexperten hinzu und meldete den Vorfall den zuständigen
+    Aufsichtsbehörden und dem National Cyber Security Centre. Später erklärte
+    Marks & Spencer, dass personenbezogene Kundendaten entwendet wurden,
+    darunter möglicherweise Kontaktdaten, Geburtsdaten und Bestellhistorien,
+    jedoch keine nutzbaren Zahlungsdaten und keine Passwörter.
+  en: >-
+    The British retailer Marks & Spencer announced in a stock exchange filing
+    on 22 April 2025 that it had been managing a cyber incident for several
+    days. According to the company, minor, temporary changes were made to
+    store operations; Click and Collect orders were delayed. According to The
+    Record, customers reported disruption to card payments and gift cards. The
+    company brought in external security experts and reported the incident to
+    the relevant regulators and the National Cyber Security Centre. Marks &
+    Spencer later stated that personal customer data had been taken, possibly
+    including contact details, dates of birth and order histories, but no
+    usable payment data and no passwords.
+disclosedOn: "2025-04-22"
+attackTypes: [data-breach, other]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Art des Angriffs und die Zahl der betroffenen Kunden nennen die
+      Quellen nicht. Laut Unternehmen können auch maskierte Zahlungskartendaten
+      aus Online-Käufen und Kundenreferenznummern betroffen sein; Hinweise auf
+      eine Weitergabe der Daten gibt es nach Angaben des Unternehmens nicht.
+      Die Unternehmensseite zum Datenabfluss ist undatiert.
+    en: >-
+      The sources do not state the type of attack or the number of affected
+      customers. According to the company, masked payment card details from
+      online purchases and customer reference numbers may also be affected;
+      according to the company, there is no evidence that the data has been
+      shared. The company's page on the data theft is undated.
+sources:
+  - title: "Cyber Update"
+    publisher: Marks & Spencer
+    url: https://corporate.marksandspencer.com/cyber-update
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Cyber Incident Update"
+    publisher: Marks and Spencer Group PLC (London Stock Exchange RNS)
+    url: https://www.londonstockexchange.com/news-article/MKS/cyber-incident-update/16999905
+    kind: organization
+    publishedOn: "2025-04-22"
+    accessedOn: "2026-12-13"
+  - title: "British retailer M&S confirms being hit by 'cyber incident' amid store delays"
+    publisher: The Record
+    url: https://therecord.media/british-retailer-MS-confirms-cyber-incident-store-delays
+    kind: media
+    publishedOn: "2025-04-22"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

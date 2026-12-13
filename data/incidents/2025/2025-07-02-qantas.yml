@@ -1,0 +1,67 @@
+id: 2025-07-02-qantas
+organization: qantas
+title:
+  de: Unbefugter Zugriff auf Kundendaten über die Plattform eines Kontaktzentrums
+  en: Unauthorized access to customer data via a contact centre platform
+summary:
+  de: >-
+    Qantas teilte am 2. Juli 2025 mit, dass Angreifer Zugriff auf die Plattform
+    eines Drittanbieters erlangt haben, die ein Kontaktzentrum der
+    Fluggesellschaft nutzt. Nach Angaben des Unternehmens wurde die
+    ungewöhnliche Aktivität am 30. Juni 2025 entdeckt und der Vorfall
+    eingedämmt; die eigenen Systeme von Qantas seien sicher. Laut ABC News
+    lagen auf der Plattform Datensätze von 6 Millionen Kunden mit Namen,
+    E-Mail-Adressen, Telefonnummern, Geburtsdaten und Vielfliegernummern;
+    Kreditkarten-, Finanz- und Passdaten waren dort nach Angaben von Qantas
+    nicht gespeichert, Passwörter, PINs und Anmeldedaten wurden nicht
+    abgegriffen. Qantas informierte unter anderem das Australian Cyber Security
+    Centre, die Datenschutzbehörde OAIC und die australische Bundespolizei. Am
+    12. Oktober 2025 erklärte das Unternehmen, dass Cyberkriminelle gestohlene
+    Daten veröffentlicht haben.
+  en: >-
+    Qantas announced on 2 July 2025 that attackers had gained access to a
+    third-party platform used by one of the airline's contact centres.
+    According to the company, the unusual activity was detected on 30 June
+    2025 and the incident was contained; Qantas's own systems remain secure.
+    According to ABC News, the platform held records of 6 million customers
+    with names, email addresses, phone numbers, birth dates and frequent flyer
+    numbers; according to Qantas, credit card, financial and passport details
+    were not held there, and passwords, PINs and login details were not
+    accessed. Qantas notified, among others, the Australian Cyber Security
+    Centre, the privacy regulator OAIC and the Australian Federal Police. On
+    12 October 2025, the company stated that cyber criminals had released
+    stolen data.
+disclosedOn: "2025-07-02"
+occurred:
+  from: "2025-06-30"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut ABC News hatten 6 Millionen Kunden Datensätze auf der Plattform;
+      Qantas ging am 2. Juli 2025 davon aus, dass ein erheblicher Teil davon
+      entwendet wurde. Der 30. Juni 2025 ist der Tag, an dem Qantas die
+      Aktivität entdeckte. Qantas bestätigte laut ABC News keine Zuordnung zu
+      einer Tätergruppe.
+    en: >-
+      According to ABC News, 6 million customers had records on the platform;
+      on 2 July 2025 Qantas expected that a significant proportion of them had
+      been stolen. 30 June 2025 is the day on which Qantas detected the
+      activity. According to ABC News, Qantas did not confirm any attribution
+      to a group of attackers.
+sources:
+  - title: "Information for customers on cyber incident"
+    publisher: Qantas
+    url: https://www.qantas.com/au/en/support/information-for-customers-on-cyber-incident.html
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Qantas hit by cyber attack, leaving 6 million customer records at risk of data breach"
+    publisher: ABC News
+    url: https://www.abc.net.au/news/2025-07-02/qantas-cyber-attack-significant-data-stolen/105484720
+    kind: media
+    publishedOn: "2025-07-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

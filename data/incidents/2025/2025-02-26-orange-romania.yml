@@ -1,0 +1,65 @@
+id: 2025-02-26-orange-romania
+organization: orange-romania
+title:
+  de: Unbefugter Zugriff auf eine Anwendung von Orange Romania
+  en: Unauthorized access to an application of Orange Romania
+summary:
+  de: >-
+    Der französische Telekommunikationskonzern Orange bestätigte laut einem
+    Bericht von SC Media vom 26. Februar 2025, dass bei einem Angriff auf sein
+    rumänisches Geschäft eine nicht kritische Anwendung kompromittiert wurde.
+    Zuvor hatte ein Mitglied der Ransomware-Gruppe HellCat unter dem Namen
+    „Rey“ dem Bericht zufolge interne Dateien veröffentlicht; SC Media beruft
+    sich dabei auf BleepingComputer. Nach Darstellung des Angreifers wurden
+    rund 6,5 GB an Daten in etwa 12.000 Dateien entwendet. Die
+    veröffentlichten Proben enthielten laut Bericht E-Mail-Adressen von
+    Beschäftigten, Auftragnehmern und Partnern sowie überwiegend abgelaufene,
+    unvollständige Zahlungskartendaten. Nach Angaben von Orange hatte der
+    Angriff keine Auswirkungen auf den Betrieb.
+  en: >-
+    According to a report by SC Media of 26 February 2025, the French
+    telecommunications group Orange confirmed that a non-critical application
+    was breached in an attack on its Romanian operations. According to the
+    report, a member of the HellCat ransomware group using the name "Rey" had
+    previously published internal files; SC Media cites BleepingComputer for
+    this. According to the attacker, about 6.5 GB of data in roughly 12,000
+    files were taken. According to the report, the published samples
+    contained email addresses of employees, contractors and partners as well
+    as mostly expired, partial payment card details. According to Orange, the
+    attack had no impact on operations.
+disclosedOn: "2025-02-26"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Umfang (rund 6,5 GB, etwa 12.000 Dateien), eine Zugriffsdauer von mehr
+      als einem Monat und die Ausnutzung von Schwachstellen in Jira und
+      internen Portalen sind Angaben des Angreifers, wiedergegeben von SC
+      Media nach BleepingComputer. Der Angreifer erklärte, unabhängig von der
+      Ransomware-Gruppe HellCat gehandelt zu haben. Die Stellungnahme von
+      Orange selbst und der ursprüngliche Bericht waren nicht abrufbar; das
+      Datum der ersten Veröffentlichung ist daher nicht belegt, laut SC Media
+      wurden die Dateien an einem Dienstag veröffentlicht.
+    en: >-
+      The volume (about 6.5 GB, roughly 12,000 files), an access period of
+      more than a month and the exploitation of vulnerabilities in Jira and
+      internal portals are statements by the attacker, as reported by SC Media
+      citing BleepingComputer. The attacker said he acted independently of the
+      HellCat ransomware group. The statement by Orange itself and the
+      original report could not be retrieved; the date of the first
+      publication is therefore not evidenced, and according to SC Media the
+      files were published on a Tuesday.
+actor:
+  name: Rey
+  attributedBy: Rey (own claim), as reported by SC Media citing BleepingComputer
+sources:
+  - title: "Orange Group hack confirmed following leak by HellCat ransomware member"
+    publisher: SC Media
+    url: https://www.scworld.com/brief/orange-group-hack-confirmed-following-leak-by-hellcat-ransomware-member
+    kind: media
+    publishedOn: "2025-02-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

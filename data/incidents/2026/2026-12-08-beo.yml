@@ -1,0 +1,70 @@
+id: 2026-12-08-beo
+organization: beo
+title:
+  de: Sicherheitsvorfall beim SaaS-Dienst BEO-Sanktionsprüfung
+  en: Security incident at the SaaS service BEO-Sanktionsprüfung
+summary:
+  de: >-
+    Borns IT- und Windows-Blog berichtete am 8. Dezember 2026 über einen
+    Ausfall der BEO-Sanktionsprüfung, einer Software der BEO GmbH aus Endingen
+    zum Abgleich von Geschäftspartnern mit Sanktionslisten. Laut einer von
+    einem Leser im Blog wiedergegebenen Mitteilung des Unternehmens nahm BEO
+    am 2. Dezember 2026 im Zusammenhang mit einem Sicherheitsvorfall bei dem
+    SaaS-Dienst die betroffenen Server vom Netz; die Wiederaufnahme war
+    frühestens für den 9. Dezember 2026 geplant. Laut MVC Computertechnik
+    nannte die Statusseite des Unternehmens am 8. Dezember 2026 einen
+    Sicherheitsvorfall als Grund und führte auch die Dienste
+    BEO-Präferenzkalkulation und BEO-Gelangensbestätigung als vorübergehend
+    nicht verfügbar. Art und Ursache des Vorfalls nennen die Quellen nicht.
+  en: >-
+    Borns IT- und Windows-Blog reported on 8 December 2026 on an outage of
+    BEO-Sanktionsprüfung, a software product of BEO GmbH in Endingen for
+    screening business partners against sanctions lists. According to a
+    company notice reproduced by a reader in the blog, BEO took the affected
+    servers offline on 2 December 2026 in connection with a security incident
+    at the SaaS service; resumption was planned for 9 December 2026 at the
+    earliest. According to MVC Computertechnik, the company's status page
+    gave a security incident as the reason on 8 December 2026 and also listed
+    the services BEO-Präferenzkalkulation and BEO-Gelangensbestätigung as
+    temporarily unavailable. The sources do not state the type or cause of the
+    incident.
+disclosedOn: "2026-12-08"
+attackTypes: [other]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Ob Kundendaten betroffen sind und wie viele Kunden den Dienst nutzen,
+      nennen die Quellen nicht. Den Zeitpunkt des Vorfalls nennen sie nicht;
+      belegt ist nur die Abschaltung am 2. Dezember 2026. Leser hatten bereits
+      am 5. Dezember 2026 in Kommentaren des Blogs auf den Ausfall
+      hingewiesen. Am 13. Dezember 2026 zeigte die Seite beo-sanktion.de
+      keinen Hinweis mehr; eine Dauer des Ausfalls nennt keine Quelle.
+    en: >-
+      The sources do not state whether customer data is affected or how many
+      customers use the service. They do not state when the incident took
+      place; only the shutdown on 2 December 2026 is documented. Readers had
+      already pointed out the outage in comments on the blog on 5 December
+      2026. On 13 December 2026, the page beo-sanktion.de no longer showed a
+      notice; no source states the duration of the outage.
+sources:
+  - title: "Cyberangriffe auf ON1; iBOOD, BEO-SANKTIONSPRÜFUNG etc."
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/08/cyberangriffe-auf-on1/
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheits-News zum 4.12.2026"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/04/sicherheits-news-zum-4-12-2026/
+    kind: media
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+  - title: "BEO: Dienste für Sanktionsprüfung und Präferenzkalkulation nach Sicherheitsvorfall vom Netz genommen"
+    publisher: MVC Computertechnik
+    url: https://www.mvc-computertechnik.de/cyberradar/beo-sanktionspruefung-sicherheitsvorfall-2026-12/
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

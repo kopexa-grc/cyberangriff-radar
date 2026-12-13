@@ -1,0 +1,90 @@
+id: 2025-08-26-miljoedata
+organization: miljoedata
+title:
+  de: Ransomware-Angriff auf Systemanbieter schwedischer Kommunen und Regionen
+  en: Ransomware attack on system supplier of Swedish municipalities and regions
+summary:
+  de: >-
+    Der schwedische Systemanbieter Miljödata wurde nach Angaben der
+    Datenschutzbehörde IMY am Samstag, dem 23. August 2025, Ziel eines
+    IT-Angriffs, bei dem der Angreifer personenbezogene Daten verschlüsselte.
+    TV4 berichtete am 26. August 2025 über den Angriff und eine Forderung von
+    1,5 Bitcoin; die Polizei in Blekinge sprach von einem Erpressungsversuch.
+    Laut IMY waren mindestens 164 Kommunen und 4 Regionen sowie mehrere größere
+    Unternehmen und Hochschulen betroffen. Am 14. September 2025 teilte
+    Miljödata mit, dass der Angreifer gestohlene Daten einiger Kunden im
+    Darknet veröffentlicht hat. IMY verhängte am 22. September 2026 eine
+    Sanktionsgebühr von 1,8 Millionen Kronen gegen Miljödata wegen
+    unzureichender Sicherheit.
+  en: >-
+    According to the data protection authority IMY, the Swedish system
+    supplier Miljödata was the target of an IT attack on Saturday, 23 August
+    2025, in which the attacker encrypted personal data. TV4 reported on the
+    attack and a demand of 1.5 bitcoin on 26 August 2025; the police in
+    Blekinge spoke of an extortion attempt. According to IMY, at least 164
+    municipalities and 4 regions as well as several larger companies and
+    higher education institutions were affected. On 14 September 2025,
+    Miljödata announced that the attacker had published stolen data of some
+    customers on the darknet. On 22 September 2026, IMY imposed an
+    administrative fine of 1.8 million kronor on Miljödata for inadequate
+    security.
+disclosedOn: "2025-08-26"
+occurred:
+  from: "2025-08-23"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Nach Angaben des Unternehmens umfasste der Vorfall laut IMY 2,2 Millionen
+      Personen; die Zahl ist gerundet. Betroffen sind laut IMY
+      Personennummern, Kontaktdaten sowie sensible Angaben zu Krankheitszeiten,
+      Rehabilitation und Vorfällen mit Schülern. Bis zum 27. August 2025
+      gingen bei IMY rund 250 Meldungen betroffener Organisationen ein. Die
+      Forderung von 1,5 Bitcoin (etwa 1,5 Millionen Kronen) nennt TV4; ob
+      gezahlt wurde, nennen die Quellen nicht. Miljödata meldete die
+      Wiederherstellung der Dienste als abgeschlossen; die Dauer des Ausfalls
+      nennen die Quellen nicht.
+    en: >-
+      According to IMY, the company stated that the incident covered 2.2
+      million people; the figure is rounded. According to IMY, personal
+      identity numbers, contact details and sensitive data on sick leave,
+      rehabilitation and incidents involving pupils are affected. By 27 August
+      2025, IMY had received about 250 notifications from affected
+      organizations. The demand of 1.5 bitcoin (about 1.5 million kronor) is
+      reported by TV4; the sources do not say whether it was paid. Miljödata
+      reported that the restoration of its services was complete; the sources
+      do not state the duration of the outage.
+sources:
+  - title: "Omfattande personuppgiftsincident hos Miljödata"
+    publisher: Integritetsskyddsmyndigheten (IMY)
+    url: https://www.imy.se/nyheter/omfattande-personuppgiftsincident-hos-miljodata/
+    kind: authority
+    publishedOn: "2025-08-27"
+    accessedOn: "2026-12-13"
+  - title: "Sanktionsavgift mot Miljödata för bristande säkerhet"
+    publisher: Integritetsskyddsmyndigheten (IMY)
+    url: https://www.imy.se/nyheter/sanktionsavgift-mot-miljodata-for-bristande-sakerhet
+    kind: authority
+    publishedOn: "2026-09-22"
+    accessedOn: "2026-12-13"
+  - title: "Uppdatering kring publicerad stulen data"
+    publisher: Miljödata
+    url: https://www.miljodata.se/aktuellt/uppdatering-kring-publicerad-data
+    kind: organization
+    publishedOn: "2025-09-14"
+    accessedOn: "2026-12-13"
+  - title: "Uppdatering rörande incident"
+    publisher: Miljödata
+    url: https://www.miljodata.se/aktuellt/aktuellt-rorande-incidenten
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Cyberattack mot kommunsystem – känslig info kan ha läckt"
+    publisher: TV4 Nyheterna
+    url: https://www.tv4.se/artikel/LKbcNGU8j9W36DypFcNMo/cyberattack-mot-stort-kommunsystem-kaensliga-uppgfiter-kan-ha-laeckts
+    kind: media
+    publishedOn: "2025-08-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

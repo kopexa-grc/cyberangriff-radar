@@ -1,0 +1,69 @@
+id: 2025-01-16-d-trust
+organization: d-trust
+title:
+  de: Unbefugter Zugriff auf das Antragsportal für Signatur- und Siegelkarten
+  en: Unauthorized access to the application portal for signature and seal cards
+summary:
+  de: >-
+    Der Vertrauensdiensteanbieter D-Trust teilte am 16. Januar 2025 mit, dass
+    am 13. Januar 2025 ein Angriff auf sein Antragsportal für Signatur- und
+    Siegelkarten festgestellt wurde. Nach Angaben des Unternehmens wurde eine
+    Schnittstelle des Portals portal.d-trust.net gezielt manipuliert, sodass
+    Daten aus dem Antragsbearbeitungssystem ausgelesen werden konnten.
+    Betroffen sind Vor- und Nachname, E-Mail-Adresse und Geburtsdatum von
+    Antragstellern, in einigen Fällen auch Adress- und Ausweisdaten.
+    Ausgegebene Signatur- und Siegelkarten wurden nach Angaben von D-Trust
+    nicht kompromittiert. Am 23. Januar 2025 erhielt D-Trust nach eigenen
+    Angaben ein Schreiben des Chaos Computer Clubs, das den Zugriff einem
+    anonymen Sicherheitsforscher zuschreibt.
+  en: >-
+    The trust service provider D-Trust announced on 16 January 2025 that an
+    attack on its application portal for signature and seal cards had been
+    detected on 13 January 2025. According to the company, an interface of
+    the portal portal.d-trust.net was deliberately manipulated so that data
+    could be read from the application processing system. First and last
+    names, email addresses and dates of birth of applicants are affected, in
+    some cases also address and ID document data. According to D-Trust,
+    issued signature and seal cards were not compromised. According to
+    D-Trust, it received a letter from the Chaos Computer Club on 23 January
+    2025 that attributes the access to an anonymous security researcher.
+disclosedOn: "2025-01-16"
+occurred:
+  from: "2025-01"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Personen nennt D-Trust nicht. Die Daten wurden
+      nach Angaben des Unternehmens ausgelesen, aber nicht verändert; PINs,
+      Passwörter und Zahlungsinformationen sind nicht betroffen. Laut dem
+      Schreiben des Chaos Computer Clubs wurden die Daten Anfang Januar in
+      mehreren Sitzungen ausgelesen und später gelöscht; D-Trust erklärte am
+      24. Januar 2025, diese Angaben noch zu prüfen. D-Trust meldete den
+      Vorfall den Aufsichtsbehörden und erstattete Strafanzeige gegen
+      Unbekannt.
+    en: >-
+      D-Trust does not state the number of affected persons. According to the
+      company, the data was read but not altered; PINs, passwords and payment
+      information are not affected. According to the letter from the Chaos
+      Computer Club, the data was read in several sessions in early January
+      and later deleted; D-Trust said on 24 January 2025 that it was still
+      examining these statements. D-Trust reported the incident to the
+      supervisory authorities and filed a criminal complaint against persons
+      unknown.
+sources:
+  - title: "Updates: Datenschutzvorfall 13. Januar 2025"
+    publisher: D-Trust
+    url: https://www.d-trust.net/de/newsroom/news/information-datenschutzvorfall-13-januar-2025
+    kind: organization
+    publishedOn: "2025-01-16"
+    accessedOn: "2026-12-13"
+  - title: "eHealth: Trust service provider D-Trust informs about data protection incident"
+    publisher: heise online
+    url: https://heise.de/-10246915
+    kind: media
+    publishedOn: "2025-01-17"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

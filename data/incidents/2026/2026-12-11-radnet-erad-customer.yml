@@ -1,0 +1,51 @@
+id: 2026-12-11-radnet-erad-customer
+organization: radnet
+title:
+  de: Zugriff auf Daten eines DeepHealth-Kunden über eine Schwachstelle in der Software eRAD
+  en: Access to data of a DeepHealth customer through a vulnerability in the eRAD software
+summary:
+  de: >-
+    RadNet teilte am 11. Dezember 2026 in einer Meldung an die
+    US-Börsenaufsicht SEC mit, im Oktober 2026 von Cybersicherheitsvorfällen
+    bei einem Kunden seiner hundertprozentigen Tochter DeepHealth erfahren zu
+    haben. Dabei wurde eine Schwachstelle in älteren Versionen der Software
+    eRAD ausgenutzt und auf Daten dieses Kunden zugegriffen. Nach Angaben des
+    Unternehmens wurden die Dienste nach Entdeckung der Schwachstelle und
+    Abhilfemaßnahmen wiederhergestellt. Die Untersuchung ergab bislang eine
+    mögliche Offenlegung von Patientendaten und keine Kompromittierung weiterer
+    Kundenumgebungen.
+  en: >-
+    RadNet stated on 11 December 2026 in a filing with the US Securities and
+    Exchange Commission that in October 2026 it became aware of cybersecurity
+    incidents affecting a customer of its wholly-owned subsidiary DeepHealth.
+    A vulnerability in older versions of the eRAD software was exploited and
+    data of this customer was accessed. According to the company, services
+    were restored after the vulnerability was discovered and remediated. The
+    investigation to date has identified a potential exposure of patient data
+    and no compromise of other customer environments.
+disclosedOn: "2026-12-11"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Meldung nennt den betroffenen Kunden nicht und gibt weder den Tag
+      des Zugriffs noch die Zahl der betroffenen Patienten an. Sie spricht von
+      einer möglichen Offenlegung von Patientendaten. Dieselbe Meldung
+      beschreibt zwei weitere Vorfälle aus November und Dezember 2026, die
+      eigene Einträge haben.
+    en: >-
+      The filing does not name the affected customer and states neither the
+      day of the access nor the number of affected patients. It speaks of a
+      potential exposure of patient data. The same filing describes two
+      further incidents from November and December 2026, which have records of
+      their own.
+sources:
+  - title: "RadNet, Inc. Form 8-K (Item 8.01 Other Events)"
+    publisher: RadNet
+    url: https://www.sec.gov/Archives/edgar/data/790526/000168316826009451/radnet_8k.htm
+    kind: organization
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

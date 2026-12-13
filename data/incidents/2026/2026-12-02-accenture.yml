@@ -1,0 +1,63 @@
+id: 2026-12-02-accenture
+organization: accenture
+title:
+  de: Sicherheitsvorfall in einer Kundenumgebung von Accenture
+  en: Security incident in a client environment of Accenture
+summary:
+  de: >-
+    Der IT-Dienstleister Accenture erklärte laut The Record am 2. Dezember
+    2026, Behauptungen der Ransomware-Gruppe INC zu kennen und zu untersuchen;
+    es gebe keine Hinweise auf weitreichende Auswirkungen auf Systeme von
+    Accenture oder von Kunden. Laut SecurityWeek hatte die Gruppe Accenture am
+    1. Dezember 2026 auf ihrer Leak-Seite aufgeführt und behauptet, mehr als
+    35 GB Daten gestohlen zu haben. Am 3. Dezember 2026 teilte Accenture laut
+    SecurityWeek mit, die Angelegenheit betreffe ausschließlich eine
+    Umgebung zur Leistungserbringung für einen einzelnen Kunden und stehe
+    nicht in Verbindung mit Systemen, Netzwerken oder Umgebungen für andere
+    Kunden. Den Kunden nannte Accenture nicht.
+  en: >-
+    According to The Record, the IT services provider Accenture said on 2
+    December 2026 that it was aware of claims by the INC ransomware group and
+    was investigating; there was no evidence of widespread impact to Accenture
+    or client systems. According to SecurityWeek, the group had listed
+    Accenture on its leak site on 1 December 2026 and claimed to have stolen
+    more than 35 GB of data. On 3 December 2026, according to SecurityWeek,
+    Accenture stated that the matter relates solely to a service delivery
+    environment for one client and is not connected to systems, networks or
+    environments supporting other clients. Accenture did not name the client.
+disclosedOn: "2026-12-02"
+attackTypes: [other]
+status: reported
+impact:
+  note:
+    de: >-
+      Der Datenumfang von mehr als 35 GB ist eine Angabe der Angreifer und
+      nicht bestätigt. Ob Daten verschlüsselt oder personenbezogene Daten
+      kompromittiert wurden, ist laut SecurityWeek unbekannt; den Zeitpunkt
+      des Angriffs nennen die Quellen nicht. SecurityWeek erwähnt, dass im
+      Juli 2026 ein anderer Angreifer angeblich von Accenture gestohlene Daten
+      zum Verkauf angeboten hatte, stellt aber keinen Zusammenhang her.
+    en: >-
+      The data volume of more than 35 GB is a claim by the attackers and has
+      not been confirmed. According to SecurityWeek, it is unknown whether
+      data was encrypted or personal data was compromised; the sources do not
+      give the time of the attack. SecurityWeek mentions that in July 2026 a
+      different attacker had offered data allegedly stolen from Accenture for
+      sale, but does not link the two.
+actor:
+  name: "INC Ransom"
+  attributedBy: INC Ransom (own claim), as reported by SecurityWeek
+sources:
+  - title: "Accenture, Foxconn confirm breaches after ransomware groups claim attacks"
+    publisher: The Record
+    url: https://therecord.media/accenture-foxconn-ransomware-cyber
+    kind: media
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-13"
+  - title: "Accenture Responds to INC Ransomware Group's Data Theft Claims"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/
+    kind: media
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

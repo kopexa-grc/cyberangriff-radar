@@ -1,0 +1,76 @@
+id: 2025-07-25-tea-app
+organization: tea-app
+title:
+  de: Unbefugter Zugriff auf Bilder und Direktnachrichten von Nutzerinnen der App Tea
+  en: Unauthorized access to images and direct messages of users of the Tea app
+summary:
+  de: >-
+    Der Betreiber der Dating-Advice-App Tea bestätigte am 25. Juli 2025
+    gegenüber ABC News und NBC News einen Angriff, bei dem auf mehr als 72.000
+    Bilder zugegriffen wurde, darunter rund 13.000 Selfies und Ausweisfotos zur
+    Kontoverifizierung. Betroffen war nach Angaben des Unternehmens eine mehr
+    als zwei Jahre alte Datenbank; Telefonnummern und E-Mail-Adressen wurden
+    demnach nicht abgerufen. Laut NBC News wurden Ausweisfotos anschließend auf
+    4chan und X verbreitet. Am 28. Juli 2025 erklärte das Unternehmen laut CBS
+    News, dass auch Direktnachrichten betroffen sind, und schaltete die
+    Nachrichtenfunktion laut 404 Media ab.
+  en: >-
+    The operator of the dating advice app Tea confirmed to ABC News and NBC
+    News on 25 July 2025 an attack in which more than 72,000 images were
+    accessed, including about 13,000 selfies and photo IDs submitted for
+    account verification. According to the company, a database more than two
+    years old was affected; phone numbers and email addresses were not
+    accessed. According to NBC News, ID photos were subsequently shared on
+    4chan and X. On 28 July 2025, the company said according to CBS News that
+    direct messages were also affected, and according to 404 Media it turned
+    off the messaging feature.
+disclosedOn: "2025-07-25"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen nennt mehr als 72.000 Bilder, davon rund 13.000 Selfies
+      und Ausweisfotos sowie knapp 60.000 für alle Nutzer der App sichtbare
+      Bilder; eine Zahl
+      betroffener Personen nennt keine Quelle. Laut NBC News und 404 Media
+      legte eine davon getrennte Schwachstelle mehr als 1,1 Millionen
+      Direktnachrichten offen, die ein Sicherheitsforscher 404 Media vorlegte;
+      ob Dritte diese Nachrichten heruntergeladen haben, ist laut NBC News
+      unklar. Die Bestätigung des Unternehmens liegt nur über Medienberichte
+      vor.
+    en: >-
+      The company states more than 72,000 images, about 13,000 of them selfies
+      and photo IDs and nearly 60,000 images viewable by all app users; no
+      source gives a
+      number of people affected. According to NBC News and 404 Media, a
+      separate flaw exposed more than 1.1 million direct messages, which a
+      security researcher shared with 404 Media; according to NBC News it is
+      unclear whether third parties downloaded these messages. The company's
+      confirmation is available only through media reports.
+sources:
+  - title: "Tea dating advice app confirms hack, says 72K images, including selfies, accessed"
+    publisher: ABC News
+    url: https://abcnews.com/living/story/new-dating-advice-app-tea-rockets-1-app/?id=124067965
+    kind: media
+    publishedOn: "2025-07-25"
+    accessedOn: "2026-12-13"
+  - title: "Hackers leak 13,000 user photos and IDs from the Tea app, designed as a women's safe space"
+    publisher: NBC News
+    url: https://www.nbcnews.com/tech/social-media/tea-app-hacked-13000-photos-leaked-4chan-call-action-rcna221139
+    kind: media
+    publishedOn: "2025-07-25"
+    accessedOn: "2026-12-13"
+  - title: "Tea dating app disables direct messaging as it investigates data breach"
+    publisher: CBS News
+    url: https://www.cbsnews.com/news/tea-dating-advice-app-data-breach/
+    kind: media
+    accessedOn: "2026-12-13"
+  - title: "Tea App Turns Off DMs After Exposing Messages About Abortions, Cheating"
+    publisher: 404 Media
+    url: https://www.404media.co/tea-app-turns-off-dms-after-exposing-messages-about-abortions-cheating/
+    kind: media
+    publishedOn: "2025-07-29"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

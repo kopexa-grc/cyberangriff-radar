@@ -1,0 +1,49 @@
+id: 2026-12-12-pll-lot
+organization: pll-lot
+title:
+  de: Unbefugter Zugriff auf Reklamationssysteme von PLL LOT bei einem externen Dienstleister
+  en: Unauthorized access to complaint systems of PLL LOT at an external supplier
+summary:
+  de: >-
+    Laut CyberDefence24 vom 12. Dezember 2026 teilte die Polska Grupa Lotnicza
+    mit, dass Unbefugte Zugriff auf Systeme eines externen Dienstleisters
+    erlangt haben, der die Reklamationssysteme der Fluggesellschaft PLL LOT
+    betreibt. Nach vorläufigen Erkenntnissen der Gruppe nutzten die Täter
+    Zugangsdaten, die sie direkt beim Dienstleister erbeutet hatten. Der
+    Vorfall wurde nach Angaben der Gruppe schnell erkannt und der Zugang
+    gesperrt; die Unbefugten konnten jedoch einen Teil der Daten
+    herunterladen. Den Dienstleister nennt der Bericht nicht.
+  en: >-
+    According to CyberDefence24 of 12 December 2026, Polska Grupa Lotnicza
+    stated that unauthorized persons had gained access to systems of an
+    external supplier that runs the complaint systems of the airline PLL LOT.
+    According to the group's preliminary findings, the perpetrators used login
+    credentials they had taken directly from the supplier. According to the
+    group, the incident was detected quickly and the access was blocked;
+    however, the unauthorized persons were able to download part of the data.
+    The report does not name the supplier.
+disclosedOn: "2026-12-12"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Art und Umfang der Daten, die Zahl der Betroffenen und den Zeitpunkt des
+      Angriffs nennt der Bericht nicht. CyberDefence24 gibt die Mitteilung der
+      Polska Grupa Lotnicza nach PAP Biznes wieder; die Mitteilung selbst war
+      bei der Prüfung nicht abrufbar.
+    en: >-
+      The report does not state the type and volume of the data, the number of
+      people affected or the time of the attack. CyberDefence24 cites the
+      statement by Polska Grupa Lotnicza as reported by PAP Biznes; the
+      statement itself could not be retrieved during the review.
+sources:
+  - title: "Atak hakerski na systemy reklamacyjne PLL LOT. Sprawcy pobrali dane"
+    publisher: CyberDefence24
+    url: https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/atak-hakerski-na-systemy-reklamacyjne-pll-lot-sprawcy-pobrali-dane
+    kind: media
+    publishedOn: "2026-12-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

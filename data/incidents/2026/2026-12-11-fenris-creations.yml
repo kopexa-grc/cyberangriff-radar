@@ -1,0 +1,68 @@
+id: 2026-12-11-fenris-creations
+organization: fenris-creations
+title:
+  de: Unbefugter Abruf von Kontodaten der Spiele EVE Online und EVE Vanguard
+  en: Unauthorized collection of account data of the games EVE Online and EVE Vanguard
+summary:
+  de: >-
+    Fenris Creations (ehemals CCP Games), der Betreiber des Online-Spiels EVE
+    Online, teilte am 11. Dezember 2026 mit, dass bei einem Sicherheitsvorfall
+    Kontoinformationen von EVE Online und EVE Vanguard offengelegt wurden.
+    Nach Angaben des Unternehmens erlangte ein Dritter am 5. Dezember 2026
+    über eine der Websites des Unternehmens interne Zugangsdaten des
+    Anmeldedienstes und rief damit in großem Umfang Kontoinformationen ab. Das
+    Unternehmen stellte den Vorfall am 9. Dezember 2026 fest und schloss die
+    Schwachstelle nach eigenen Angaben am selben Tag. Betroffen sind bei den
+    meisten Konten E-Mail-Adressen, Benutzernamen und Charakternamen, bei
+    einem Teil der Konten, überwiegend solchen aus der Zeit vor Juni 2019,
+    zusätzlich vollständiger Name und Geburtsdatum. Passwörter und
+    Zahlungsdaten sind laut Unternehmen nicht betroffen; die isländische
+    Datenschutzbehörde wird informiert.
+  en: >-
+    Fenris Creations (formerly CCP Games), the operator of the online game EVE
+    Online, announced on 11 December 2026 that a security incident had exposed
+    account information of EVE Online and EVE Vanguard. According to the
+    company, a third party obtained an internal credential for the login
+    service from one of the company's websites on 5 December 2026 and used it
+    to collect account information at scale. The company identified the
+    incident on 9 December 2026 and, by its own account, closed the
+    vulnerability the same day. For most accounts, email addresses, account
+    usernames and character names are affected; for some accounts, mostly
+    those created before June 2019, the full name and date of birth are
+    affected as well. According to the company, passwords and payment
+    information were not involved; the Icelandic data protection authority is
+    being notified.
+disclosedOn: "2026-12-11"
+occurred:
+  from: "2026-12-05"
+  to: "2026-12-09"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Konten nennt das Unternehmen nicht. Nach
+      eigenen Angaben gibt es keine Hinweise auf die Übernahme von Konten. Das
+      Unternehmen benachrichtigt die Betroffenen per E-Mail; Bonjour la fuite
+      gibt eine solche E-Mail wieder und führt den Vorfall unter dem 5.
+      Dezember 2026, dem Tag des Zugriffs.
+    en: >-
+      The company does not state the number of affected accounts. By its own
+      account, there is no evidence of any account being taken over. The
+      company is notifying those affected by email; Bonjour la fuite
+      reproduces such an email and lists the incident under 5 December 2026,
+      the day of the access.
+sources:
+  - title: "Important EVE Online Security Update – 11 December 2026"
+    publisher: Fenris Creations
+    url: https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026
+    kind: organization
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: Eve Online"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

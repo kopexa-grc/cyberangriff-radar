@@ -1,0 +1,86 @@
+id: 2026-11-03-norad
+organization: norad
+title:
+  de: Unbefugter Zugriff auf das Förderportal von Norad
+  en: Unauthorized access to Norad's grants portal
+summary:
+  de: >-
+    Die norwegische Entwicklungsbehörde Norad teilte laut Panorama Nyheter am
+    3. November 2026 mit, dass 27 Benutzerkonten ihres Förderportals
+    missbraucht wurden. Nach Angaben von Norad wurde der Angriff am 30. Oktober
+    entdeckt und das Portal geschlossen. Unbefugte erhielten demnach Zugriff
+    auf Namen und E-Mail-Adressen der Portalnutzer; Antragsinformationen von
+    drei Organisationen flossen ab. Die von Norad beauftragte Sicherheitsfirma
+    Mnemonic stellte Schwachstellen im Portal fest. Am 18. November 2026
+    erklärte Norad, frühere Angriffe mit Zugriff auf alle Informationen im
+    Portal nicht ausschließen zu können, und kündigte an, die rund 12.500
+    Organisationen zu informieren. Norad erstattete Anzeige bei der Polizei.
+  en: >-
+    According to Panorama Nyheter, the Norwegian Agency for Development
+    Cooperation (Norad) said on 3 November 2026 that 27 user accounts of its
+    grants portal had been misused. According to Norad, the attack was
+    discovered on 30 October and the portal was closed. Unauthorized parties
+    gained access to names and email addresses of the portal users, and
+    application information from three organizations was leaked. The security
+    firm Mnemonic, brought in by Norad, identified vulnerabilities in the
+    portal. On 18 November 2026, Norad said it could not rule out earlier
+    attacks with access to all information in the portal and announced that it
+    would notify the roughly 12,500 organizations. Norad reported the attack to
+    the police.
+disclosedOn: "2026-11-03"
+occurred:
+  from: "2026-10-30"
+attackTypes: [unauthorized-access, account-takeover, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Norad nennt 20.614 registrierte Nutzer, deren Namen und E-Mail-Adressen
+      offengelegt wurden, und rund 12.500 Organisationen, deren Informationen
+      offengelegt worden sein können. Wie die 27 Konten kompromittiert wurden,
+      nennen die Quellen nicht. Laut Panorama Nyheter fehlte für ausländische
+      Nutzer eine Zwei-Faktor-Authentifizierung, und ein erster Angriff auf das
+      Portal fand bereits 2020 statt. Das Portal war am 18. November 2026
+      weiterhin geschlossen. Die Täter sind nach Angaben von Norad unbekannt.
+    en: >-
+      Norad states 20,614 registered users whose names and email addresses were
+      exposed and about 12,500 organizations whose information may have been
+      exposed. The sources do not say how the 27 accounts were compromised.
+      According to Panorama Nyheter, two-factor authentication was missing for
+      foreign users, and a first attack on the portal took place as early as
+      2020. The portal was still closed on 18 November 2026. According to
+      Norad, the perpetrators are unknown.
+sources:
+  - title: "Cyberattack on Norad: Information for affected users"
+    publisher: Norad
+    url: https://www.norad.no/en/for-partners/partner/cyberattack-on-norad-information-for-affected-users/
+    kind: organization
+    publishedOn: "2026-11-05"
+    accessedOn: "2026-12-13"
+  - title: "Norad apologises for security breach in its grants portal"
+    publisher: Norad
+    url: https://www.norad.no/en/news/news/2026/norad-beklager-sikkerhetsbrudd-i-tilskuddsportalen/
+    kind: organization
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+  - title: "Norad har satt krisestab: Sensitiv informasjon om partnere i konfliktområder kan være stjålet"
+    publisher: Panorama Nyheter
+    url: https://www.panoramanyheter.no/krig-og-konflikt-menneskerettigheter-norad/norad-har-satt-krisestab-sensitiv-informasjon-om-partnere-i-konfliktomrader-kan-vaere-stjalet/434933
+    kind: media
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+  - title: "Varsler 12 500 organisasjoner etter angrep – alle data kan være på avveie"
+    publisher: Panorama Nyheter
+    url: https://www.panoramanyheter.no/bistandsorganisasjoner-norad-norsk-bistand/varsler-12-500-organisasjoner-etter-angrep-alle-data-kan-vaere-pa-avveie/435948
+    kind: media
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+  - title: "Norad varsler 12.500 organisasjoner etter dataangrep"
+    publisher: Digi.no
+    url: https://www.digi.no/it-bransjen/norad-varsler-12500-organisasjoner-etter-dataangrep/7185953
+    kind: media
+    publishedOn: "2026-11-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,70 @@
+id: 2026-12-10-south-carolina-department-of-employment-and-workforce
+organization: south-carolina-department-of-employment-and-workforce
+title:
+  de: Unbefugter Zugriff auf Lohndaten von rund 2.400 Beschäftigten
+  en: Unauthorized access to wage records of about 2,400 workers
+summary:
+  de: >-
+    Das South Carolina Department of Employment and Workforce meldete laut
+    WRDW am 10. Dezember 2026 einen Vorfall in dem Online-System, über das
+    Arbeitgeber Löhne melden und Beiträge zur Arbeitslosenversicherung zahlen
+    (laut Attack Brief das State Unemployment Insurance Tax System, SUITS).
+    Nach Angaben der Behörde nutzte ein unbefugter Nutzer eine zuvor
+    unbekannte Schwachstelle in der Software des Dienstleisters aus und lud
+    Dokumente herunter. Betroffen sind rund 2.400 Beschäftigte mit vollem
+    Namen, dem Lohn eines Quartals und den letzten vier Ziffern der
+    Sozialversicherungsnummer. Das System wurde vom Netz genommen, nach einem
+    Patch am Abend des 7. Dezember wieder freigeschaltet und am 9. Dezember
+    für einen zweiten Patch erneut vorsorglich abgeschaltet. Das System für
+    Anträge und Auszahlungen von Arbeitslosengeld war laut Behörde nicht
+    betroffen.
+  en: >-
+    According to WRDW, the South Carolina Department of Employment and
+    Workforce reported on 10 December 2026 an incident in the online system
+    employers use to report wages and pay unemployment taxes (according to
+    Attack Brief the State Unemployment Insurance Tax System, SUITS).
+    According to the agency, an unauthorized user exploited a previously
+    unknown weakness in the vendor's software and downloaded documents. About
+    2,400 workers are affected, with their full names, the wages of one
+    quarter and the last four digits of their Social Security numbers. The
+    system was taken offline, brought back after a patch on the evening of
+    7 December and shut down again as a precaution on 9 December for a second
+    patch. According to the agency, the system for unemployment claims and
+    payments was not affected.
+disclosedOn: "2026-12-10"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Behörde nennt laut WRDW rund 2.400 betroffene Beschäftigte; die Zahl
+      ist gerundet. Vollständige Sozialversicherungsnummern wurden laut
+      Behörde nicht abgerufen. Den Namen des Dienstleisters und den Tag des
+      Zugriffs nennen die geöffneten Quellen nicht. Die zweite Schwachstelle
+      wurde laut WRDW bereits in einem anderen Bundesstaat ausgenutzt. Die
+      Mitteilung der Behörde selbst konnte nicht abgerufen werden; die Angaben
+      stützen sich auf WRDW und Attack Brief, die sie wiedergeben.
+    en: >-
+      According to WRDW, the agency states about 2,400 affected workers; the
+      figure is rounded. According to the agency, no full Social Security
+      numbers were accessed. The sources opened do not state the name of the
+      vendor or the day of the access. According to WRDW, the second flaw was
+      already being exploited in another state. The agency's own notice could
+      not be retrieved; the information is based on WRDW and Attack Brief,
+      which relay it.
+sources:
+  - title: "Data breach hits thousands in cyberattack on S.C. unemployment system"
+    publisher: WRDW
+    url: https://www.wrdw.com/2026/12/10/data-breach-hits-thousands-cyberattack-sc-unemployment-system/
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "South Carolina reports access to wage records of about 2,400 workers"
+    publisher: Attack Brief
+    url: https://www.attackbrief.com/incident/scan-south-carolina-suits-unauthorized-access-2026-12
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,63 @@
+id: 2026-12-04-g-skill
+organization: g-skill
+title:
+  de: Manipulierte Download-Links auf der Website von G.SKILL führten zu Schadsoftware
+  en: Manipulated download links on the G.SKILL website led to malware
+summary:
+  de: >-
+    CyberInsider berichtete am 4. Dezember 2026, dass Download-Links für
+    Windows-Software auf der offiziellen Website des Hardwareherstellers
+    G.SKILL auf eine fremde Domain mit schädlichen Installationsdateien
+    verwiesen. Betroffen waren laut dem Bericht die Links zur Software
+    Trident Z Lighting Control und zur Software der Tastatur Ripjaws KM570
+    RGB; in den Installationsdateien wurde der Schadsoftware-Lader
+    HijackLoader festgestellt. G.SKILL bestätigte am 7. Dezember 2026 in
+    einem Sicherheitshinweis unbefugte Änderungen an den Download-Links und
+    erklärte, die betroffenen Links am 5. Dezember 2026 entfernt zu haben.
+    Das Unternehmen rät allen, die seit dem 30. November 2026 Software von
+    der Website heruntergeladen haben, zu Vorsichtsmaßnahmen; die
+    Untersuchung dauert nach Angaben des Unternehmens an.
+  en: >-
+    CyberInsider reported on 4 December 2026 that download links for Windows
+    software on the official website of the hardware manufacturer G.SKILL
+    pointed to a third-party domain with malicious installers. According to
+    the report, the links to the Trident Z Lighting Control software and to
+    the software of the Ripjaws KM570 RGB keyboard were affected; the malware
+    loader HijackLoader was identified in the installers. On 7 December
+    2026, G.SKILL confirmed unauthorized modifications to the download links
+    in a security notice and said it had removed the affected links on
+    5 December 2026. The company advises everyone who has downloaded
+    software from the website since 30 November 2026 to take precautions;
+    according to the company, the investigation is ongoing.
+disclosedOn: "2026-12-04"
+attackTypes: [malware, supply-chain]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Wann die Links verändert wurden, nennen die Quellen nicht. Laut
+      CyberInsider verwiesen sie in einem Archivabbild vom 23. November 2026
+      noch auf die Domain von G.SKILL; der Hinweis des Unternehmens bezieht
+      sich auf Downloads ab dem 30. November 2026. Wie viele Nutzer die
+      Dateien ausgeführt haben und wie die Links verändert wurden, ist nicht
+      bekannt.
+    en: >-
+      The sources do not state when the links were modified. According to
+      CyberInsider, an archive snapshot of 23 November 2026 still showed them
+      pointing to G.SKILL's own domain; the company's notice refers to
+      downloads on or after 30 November 2026. It is not known how many users
+      ran the files or how the links were modified.
+sources:
+  - title: "G.SKILL Issues Security Notice Regarding Website Software Downloads"
+    publisher: G.SKILL
+    url: https://www.gskill.com/community/1502239313/1796637082/G.SKILL-Issues-Security-Notice-Regarding-Website-Software-Downloads
+    kind: organization
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+  - title: "G.Skill's official download pages link to malware-laced Windows installers"
+    publisher: CyberInsider
+    url: https://cyberinsider.com/g-skills-download-pages-malware-windows-installers/
+    kind: media
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,86 @@
+id: 2025-04-15-szblind
+organization: szblind
+title:
+  de: Cyberangriff auf das IT-Netzwerk des SZBLIND mit Datenabfluss
+  en: Cyberattack on the IT network of SZBLIND with data outflow
+summary:
+  de: >-
+    Der Schweizerische Zentralverein für das Blindenwesen (SZBLIND) teilte am
+    15. April 2025 mit, am 14. April einen Angriff von Hackern auf sein
+    IT-Netzwerk festgestellt zu haben. Nach Angaben des Vereins hat mit hoher
+    Wahrscheinlichkeit ein Datenabfluss stattgefunden; am 25. April erklärte
+    er, der Datenabfluss sei lokalisiert worden, und eine Publikation der Daten
+    könne nicht ausgeschlossen werden. Der Verein zog externe Spezialisten bei,
+    involvierte die zuständigen Behörden und konnte zunächst nur reduziert
+    arbeiten. Laut Netzwoche wurde der Online-Hilfsmittelshop vom Netz
+    genommen. Am 30. Juni 2025 teilte der SZBLIND mit, dass keine Personendaten
+    publiziert wurden.
+  en: >-
+    The Swiss umbrella organization for the blind, Schweizerischer
+    Zentralverein für das Blindenwesen (SZBLIND), announced on 15 April 2025
+    that it had detected an attack by hackers on its IT network on 14 April. According to the association, a data outflow had most likely
+    taken place; on 25 April it stated that the data outflow had been located
+    and that a publication of the data could not be ruled out. The association
+    brought in external specialists, involved the competent authorities and
+    was initially able to work only to a reduced extent. According to
+    Netzwoche, the online shop for assistive devices was taken offline. On 30
+    June 2025, SZBLIND stated that no personal data had been published.
+disclosedOn: "2025-04-15"
+occurred:
+  from: "2025-04"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Art und Umfang der abgeflossenen Daten nennen die Mitteilungen nicht;
+      auf Anfrage der Netzwoche erklärte der SZBLIND, potenziell könnten
+      Personendaten betroffen sein. Laut Mitteilung vom 15. Mai 2025 waren die
+      CRM- und Adressdatenbanken nicht vom Datenabfluss betroffen, die
+      Angreifer hatten eine Publikation von Daten angedroht, und das Team
+      konnte seit rund einer Woche wieder vollumfänglich arbeiten. Eine
+      Lösegeldforderung nennen die Quellen nicht. Die Mitgliedorganisationen
+      betreiben laut Netzwoche eigene IT-Infrastrukturen.
+    en: >-
+      The notices do not state the type and extent of the data taken; in
+      response to an inquiry by Netzwoche, SZBLIND said that personal data
+      could potentially be affected. According to the notice of 15 May 2025,
+      the CRM and address databases were not affected by the data outflow, the
+      attackers had threatened to publish data, and the team had been able to
+      work fully again for about a week. The sources do not mention a ransom
+      demand. According to Netzwoche, the member organizations operate their
+      own IT infrastructures.
+sources:
+  - title: "Cyberangriff auf IT-Netzwerk von SZBLIND"
+    publisher: SZBLIND
+    url: https://www.szblind.ch/aktuelles/detail/news/cyberangriff-auf-it-netzwerk-von-szblind
+    kind: organization
+    publishedOn: "2025-04-15"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheitsmassnahmen greifen"
+    publisher: SZBLIND
+    url: https://www.szblind.ch/aktuelles/detail/news/sicherheitsmassnahmen-greifen
+    kind: organization
+    publishedOn: "2025-04-25"
+    accessedOn: "2026-12-13"
+  - title: "Personendaten gesichert und alle Systeme hochgefahren"
+    publisher: SZBLIND
+    url: https://www.szblind.ch/aktuelles/detail/news/personendaten-gesichert-und-alle-systeme-hochgefahren
+    kind: organization
+    publishedOn: "2025-05-15"
+    accessedOn: "2026-12-13"
+  - title: "Entwarnung: Keine Publikation von Personendaten"
+    publisher: SZBLIND
+    url: https://www.szblind.ch/aktuelles/detail/news/entwarnung-keine-publikation-von-personendaten
+    kind: organization
+    publishedOn: "2025-06-30"
+    accessedOn: "2026-12-13"
+  - title: "Szblind wird Opfer einer Cyberattacke"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2025-04-25/szblind-wird-opfer-einer-cyberattacke
+    kind: media
+    publishedOn: "2025-04-25"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

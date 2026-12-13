@@ -1,0 +1,53 @@
+id: 2025-03-28-akto
+organization: akto
+title:
+  de: Verschlüsselung von Daten und Datenabfluss beim Kompetenzträger AKTO
+  en: Encryption of data and data extraction at the skills operator AKTO
+summary:
+  de: >-
+    Der französische Kompetenzträger (OPCO) AKTO teilte am 28. März 2025 mit,
+    Opfer eines Eindringens in sein Informationssystem geworden zu sein. Nach
+    Angaben der Organisation wurde durch die Verschlüsselung von Daten der
+    Zugang zu einigen Werkzeugen blockiert, außerdem wurden technische und
+    personenbezogene Daten abgezogen. AKTO sperrte vorsorglich alle Werkzeuge
+    zur Einreichung von Weiterbildungsanträgen; die digitale Einreichung und
+    Bearbeitung der Anträge wurde ausgesetzt. Fördermittel wurden nach Angaben
+    von AKTO nicht entwendet. Die Organisation erstattete Anzeige, informierte
+    die Cybersicherheitsbehörde ANSSI und schaltete die Datenschutzbehörde
+    CNIL ein.
+  en: >-
+    The French skills operator (OPCO) AKTO announced on 28 March 2025 that it
+    had been the victim of an intrusion into its information system. According
+    to the organization, the encryption of data blocked access to some tools,
+    and technical and personal data was extracted. As a precaution, AKTO
+    blocked all tools for submitting training applications; digital submission
+    and processing of the applications was suspended. According to AKTO, no
+    funding was stolen. The organization filed a criminal complaint, informed
+    the cybersecurity agency ANSSI and referred the matter to the data
+    protection authority CNIL.
+disclosedOn: "2025-03-28"
+occurred:
+  from: "2025-03"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Mitteilung nennt als Zeitpunkt des Eindringens nur "Sonntag", ohne
+      Datum. Die abgezogenen Daten bezeichnet AKTO als unvollständig; ihre
+      genaue Art wurde noch ermittelt. Zahlen zu Betroffenen nennt die
+      Mitteilung nicht.
+    en: >-
+      The notice gives only "Sunday" as the time of the intrusion, without a
+      date. AKTO describes the extracted data as partial; its exact nature was
+      still being determined. The notice gives no figures on affected persons.
+sources:
+  - title: "AKTO, victime d'une intrusion de son système d'information, informe ses parties prenantes de la suspension temporaire de ses services et d'une fuite de données à caractère personnelle"
+    publisher: AKTO
+    url: https://www.akto.fr/akto-victime-dune-intrusion-de-son-systeme-dinformation-informe-ses-parties-prenantes-de-la-suspension-temporaire-de-ses-services-et-dune-fuite-de-donnees-a-caractere-pers/
+    kind: organization
+    publishedOn: "2025-03-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

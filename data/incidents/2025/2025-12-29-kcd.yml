@@ -1,0 +1,63 @@
+id: 2025-12-29-kcd
+organization: kcd
+title:
+  de: Abfluss von Daten von Beschäftigten von Korean Air beim Caterer KC&D
+  en: Leak of Korean Air employee data at the caterer KC&D
+summary:
+  de: >-
+    Korean Air informierte seine Beschäftigten laut Security Affairs am 29.
+    Dezember 2025 in einer internen Mitteilung über einen Angriff auf KC&D
+    (Korean Air Catering & Duty-Free), seinen Lieferanten für Bordverpflegung
+    und Bordverkauf. Nach Angaben von Korean Air sind dabei persönliche Daten
+    von rund 30.000 Beschäftigten abgeflossen, die auf einem ERP-Server von
+    KC&D gespeichert waren, darunter Namen und Kontonummern. Kundendaten sind
+    nach Angaben der Fluggesellschaft offenbar nicht betroffen. Korean Air
+    erfuhr von dem Vorfall durch KC&D, meldete ihn den zuständigen Behörden und
+    untersucht den Umfang. KC&D wurde 2020 aus Korean Air ausgegliedert und
+    arbeitet als eigenständiges Unternehmen. Die Ransomware-Gruppe Clop hatte
+    den Angriff auf KC&D laut Security Affairs im November 2025 für sich
+    reklamiert.
+  en: >-
+    According to Security Affairs, Korean Air informed its employees in an
+    internal notice on 29 December 2025 about an attack on KC&D (Korean Air
+    Catering & Duty-Free), its supplier of in-flight catering and duty-free
+    sales. According to Korean Air, personal data of about 30,000 employees
+    stored on an ERP server of KC&D was leaked, including names and account
+    numbers. According to the airline, customer data does not appear to be
+    affected. Korean Air learned of the incident from KC&D, reported it to the
+    relevant authorities and is investigating the scope. KC&D was spun off from
+    Korean Air in 2020 and operates as a separate company. According to
+    Security Affairs, the ransomware group Clop had claimed the attack on KC&D
+    in November 2025.
+disclosedOn: "2025-12-29"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von rund 30.000 Beschäftigten ist gerundet und stammt von
+      Korean Air. Eine eigene Stellungnahme von KC&D nennt die Quelle nicht.
+      Den Zeitpunkt des Angriffs und den Tag der Veröffentlichung durch Clop
+      im November 2025 nennt die Quelle nicht; laut Security Affairs hat Clop
+      die mutmaßlich gestohlenen Daten bereits veröffentlicht.
+    en: >-
+      The figure of about 30,000 employees is rounded and comes from Korean
+      Air. The source does not cite a statement by KC&D itself. The source
+      does not state the time of the attack or the day of Clop's listing in
+      November 2025; according to Security Affairs, Clop has already published
+      the allegedly stolen data.
+actor:
+  name: Clop
+  attributedBy: Clop (own claim on its leak site), as reported by Security Affairs
+related:
+  - organization: korean-air
+    role: customer
+sources:
+  - title: "Korean Air discloses data breach after the hack of its catering and duty-free supplier"
+    publisher: Security Affairs
+    url: https://securityaffairs.com/186275/data-breach/korean-air-discloses-data-breach-after-the-hack-of-its-catering-and-duty-free-supplier.html
+    kind: media
+    publishedOn: "2025-12-29"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

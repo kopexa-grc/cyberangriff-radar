@@ -1,0 +1,73 @@
+id: 2025-08-26-salesloft
+organization: salesloft
+title:
+  de: Datendiebstahl aus Salesforce-Instanzen über OAuth-Token von Salesloft Drift
+  en: Data theft from Salesforce instances via OAuth tokens of Salesloft Drift
+summary:
+  de: >-
+    Die Google Threat Intelligence Group berichtete am 26. August 2025, dass
+    ein als UNC6395 bezeichneter Akteur vom 8. bis mindestens zum 18. August
+    2025 über kompromittierte OAuth-Token der Anwendung Salesloft Drift auf
+    Salesforce-Instanzen von Kunden zugriff und große Datenmengen aus
+    zahlreichen Unternehmensinstanzen exportierte. Nach Einschätzung von Google
+    zielte der Akteur vor allem auf Zugangsdaten wie AWS-Zugriffsschlüssel,
+    Passwörter und Snowflake-Token. Am 20. August 2025 widerrief Salesloft laut
+    Google gemeinsam mit Salesforce alle aktiven Token der Drift-Anwendung;
+    Salesforce entfernte die Anwendung vorläufig aus dem AppExchange. Am 28.
+    August 2025 ergänzte Google, dass auch OAuth-Token der Integration „Drift
+    Email“ kompromittiert wurden und damit am 9. August 2025 auf E-Mails einer
+    sehr kleinen Zahl von Google-Workspace-Konten zugegriffen wurde.
+  en: >-
+    The Google Threat Intelligence Group reported on 26 August 2025 that an
+    actor tracked as UNC6395 accessed customers' Salesforce instances from 8
+    until at least 18 August 2025 through compromised OAuth tokens of the
+    Salesloft Drift application and exported large volumes of data from
+    numerous corporate instances. According to Google's assessment, the actor
+    primarily targeted credentials such as AWS access keys, passwords and
+    Snowflake tokens. On 20 August 2025, according to Google, Salesloft
+    together with Salesforce revoked all active tokens of the Drift
+    application; Salesforce temporarily removed the application from the
+    AppExchange. On 28 August 2025, Google added that OAuth tokens of the
+    "Drift Email" integration had also been compromised and had been used on 9
+    August 2025 to access email from a very small number of Google Workspace
+    accounts.
+disclosedOn: "2025-08-26"
+occurred:
+  from: "2025-08-08"
+  to: "2025-08-18"
+attackTypes: [supply-chain, data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl betroffener Organisationen nennen die Quellen nicht; Google
+      spricht von zahlreichen Salesforce-Instanzen von Unternehmen. Abgefragt
+      wurden laut Google unter anderem die Salesforce-Objekte Cases, Accounts,
+      Users und Opportunities. Wie die OAuth-Token kompromittiert wurden,
+      nennen die Quellen nicht. Der Zeitraum endet laut Google „mindestens“ am
+      18. August 2025.
+    en: >-
+      The sources do not state a number of affected organizations; Google
+      speaks of numerous corporate Salesforce instances. According to Google,
+      the Salesforce objects queried included Cases, Accounts, Users and
+      Opportunities. The sources do not state how the OAuth tokens were
+      compromised. According to Google, the period ends "at least" on 18
+      August 2025.
+actor:
+  name: UNC6395
+  attributedBy: Google Threat Intelligence Group
+sources:
+  - title: "Widespread Data Theft Targets Salesforce Instances via Salesloft Drift"
+    publisher: Google Threat Intelligence Group
+    url: https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift
+    kind: researcher
+    publishedOn: "2025-08-26"
+    accessedOn: "2026-12-13"
+  - title: "Schwachstellen in Fortinet FortiWeb; Directus, Hack bei Salesloft und mehr"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/08/27/schwachstellen-in-fortigate-directus-und-mehr/
+    kind: media
+    publishedOn: "2025-08-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

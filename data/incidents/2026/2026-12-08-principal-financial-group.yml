@@ -1,0 +1,68 @@
+id: 2026-12-08-principal-financial-group
+organization: principal-financial-group
+title:
+  de: IT-Systeme nach verdächtigen Aktivitäten vom Netz genommen
+  en: IT systems taken offline after suspicious activity
+summary:
+  de: >-
+    Der US-Finanz- und Versicherungskonzern Principal Financial Group stellte
+    nach eigenen Angaben am 2. Dezember 2026 verdächtige Aktivitäten in seiner
+    Technologieumgebung fest und nahm zur Eindämmung bestimmte Systeme vom
+    Netz. In einer Meldung an die US-Börsenaufsicht SEC vom 11. Dezember 2026
+    erklärte das Unternehmen, die Aktivitäten nach eigener Einschätzung
+    eingedämmt zu haben; einige Systeme würden bereits wiederhergestellt.
+    Principal zog externe Sicherheitsfachleute für eine forensische
+    Untersuchung hinzu. Auf seiner Website teilte das Unternehmen mit, dass
+    es bei der Wiederherstellung der Dienste und des Zugangs der Kunden zu
+    ihren Konten vorankommt.
+  en: >-
+    According to its own statement, the US financial and insurance group
+    Principal Financial Group identified suspicious activity in its
+    technology environment on 2 December 2026 and took certain systems
+    offline to contain it. In a filing with the US Securities and Exchange
+    Commission of 11 December 2026, the company said it believes it has
+    contained the activity and that some systems were already being
+    restored. Principal engaged outside cybersecurity experts for a forensic
+    investigation. On its website, the company said that it continues
+    to make progress in restoring services and customers' access to their
+    accounts.
+disclosedOn: "2026-12-08"
+attackTypes: [other]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Principal nennt weder die Art des Vorfalls noch die betroffenen Systeme
+      oder die Dauer der Ausfälle. Ob Daten betroffen sind, sagt die
+      SEC-Meldung nicht; Umfang und Auswirkungen wurden noch untersucht. Laut
+      Stingrai hieß es im Hinweis des Unternehmens mit Stand 8. Dezember 2026,
+      die Untersuchung habe keine Auswirkungen auf Kundendaten oder
+      Kundenkonten ergeben. Principal erwartet keine wesentlichen
+      Auswirkungen auf Finanzlage und Ergebnis.
+    en: >-
+      Principal states neither the nature of the incident nor the systems
+      affected nor the duration of the outages. The SEC filing does not say
+      whether data is affected; scope and impact were still under
+      investigation. According to Stingrai, the company's notice as of 8
+      December 2026 said the investigation had found no impact on customer
+      data or customer accounts. Principal does not expect a material impact
+      on its financial condition or results of operations.
+sources:
+  - title: "Form 8-K, Item 8.01 Other Events"
+    publisher: Principal Financial Group
+    url: https://www.sec.gov/Archives/edgar/data/1126328/000110465926136587/tm2631756d2_8k.htm
+    kind: organization
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+  - title: "Principal: notice on the restoration of services"
+    publisher: Principal Financial Group
+    url: https://www.principal.com/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Recent Cyber Attacks 2026"
+    publisher: Stingrai
+    url: https://www.stingrai.io/blog/recent-cyber-attacks-2026
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

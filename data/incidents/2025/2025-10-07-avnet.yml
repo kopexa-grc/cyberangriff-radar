@@ -1,0 +1,53 @@
+id: 2025-10-07-avnet
+organization: avnet
+title:
+  de: Unbefugter Zugriff auf einen Cloud-Speicher von Avnet
+  en: Unauthorized access to a cloud storage of Avnet
+summary:
+  de: >-
+    Der Elektronik-Distributor Avnet bestätigte laut Borns IT- und
+    Windows-Blog gegenüber BleepingComputer einen unbefugten Zugriff auf
+    einen extern gehosteten Cloud-Speicher, der ein internes Verkaufstool für
+    die Region EMEA unterstützt. Laut BleepingComputer entdeckte Avnet den
+    Angriff am 26. September 2025. Nach Angaben des Unternehmens sind die
+    meisten Daten ohne das proprietäre Verkaufstool nicht ohne Weiteres
+    lesbar. BleepingComputer berichtete dem Blog zufolge, Stichproben der
+    Daten lägen im Klartext vor und enthielten personenbezogene Daten. Ein
+    Angreifer gibt an, 1,3 Terabyte komprimierte Daten erbeutet zu haben.
+  en: >-
+    According to Borns IT- und Windows-Blog, the electronics distributor
+    Avnet confirmed to BleepingComputer unauthorized access to externally
+    hosted cloud storage that supports an internal sales tool for the EMEA
+    region. According to BleepingComputer, Avnet discovered the attack on 26
+    September 2025. According to the company, most of the data is not easily
+    readable without the proprietary sales tool. According to the blog,
+    BleepingComputer reported that samples of the data were in plain text and
+    contained personal data. An attacker claims to have obtained 1.3
+    terabytes of compressed data.
+disclosedOn: "2025-10-07"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Menge von 1,3 Terabyte komprimierter Daten ist eine Angabe des
+      Angreifers und nicht bestätigt. Die Zahl betroffener Personen nennt die
+      Quelle nicht. Die Bestätigung von Avnet liegt nur als Medienbericht vor;
+      eine eigene öffentliche Mitteilung des Unternehmens wurde nicht
+      gefunden. Der Blogbeitrag vom 8. Oktober 2025 gibt an, der Bericht von
+      BleepingComputer sei dem Autor seit dem Vortag bekannt.
+    en: >-
+      The volume of 1.3 terabytes of compressed data is a claim by the
+      attacker and not confirmed. The source does not state the number of
+      people affected. Avnet's confirmation is available only as a media
+      report; no public statement of its own by the company was found. The
+      blog post of 8 October 2025 says the author had known the BleepingComputer
+      report since the previous day.
+sources:
+  - title: "Elektronik-Distributor Avnet bestätigt Datenabfluss (Sept. 2025)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/10/08/elektronik-distributor-avnet-bestaetigt-datenabfluss/
+    kind: media
+    publishedOn: "2025-10-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

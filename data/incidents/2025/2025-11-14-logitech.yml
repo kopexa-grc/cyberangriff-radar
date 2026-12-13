@@ -1,0 +1,64 @@
+id: 2025-11-14-logitech
+organization: logitech
+title:
+  de: Abfluss von Daten aus einem internen IT-System über eine Zero-Day-Lücke
+  en: Exfiltration of data from an internal IT system via a zero-day vulnerability
+summary:
+  de: >-
+    Logitech meldete am 14. November 2025 in einer Mitteilung an die
+    US-Börsenaufsicht SEC einen Cybersicherheitsvorfall mit Datenabfluss. Nach
+    Angaben des Unternehmens nutzte ein unbefugter Dritter eine
+    Zero-Day-Schwachstelle in einer Softwareplattform eines Drittanbieters aus
+    und kopierte Daten aus einem internen IT-System. Die Daten umfassen
+    wahrscheinlich begrenzte Informationen über Beschäftigte und Verbraucher
+    sowie Daten zu Kunden und Lieferanten. Logitech geht nicht davon aus, dass
+    in dem System sensible personenbezogene Daten wie Ausweisnummern oder
+    Kreditkartendaten lagen. Produkte, Geschäftsbetrieb und Fertigung waren
+    laut Unternehmen nicht beeinträchtigt.
+  en: >-
+    On 14 November 2025, Logitech reported a cybersecurity incident involving
+    the exfiltration of data in a filing with the US Securities and Exchange
+    Commission. According to the company, an unauthorized third party used a
+    zero-day vulnerability in a third-party software platform and copied data
+    from an internal IT system. The data likely included limited information
+    about employees and consumers as well as data relating to customers and
+    suppliers. Logitech does not believe that sensitive personal information
+    such as national ID numbers or credit card information was housed in the
+    system. According to the company, products, business operations and
+    manufacturing were not affected.
+disclosedOn: "2025-11-14"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Logitech nennt weder die betroffene Softwareplattform noch den Zeitpunkt
+      des Zugriffs, den Umfang der Daten oder einen Täter. Laut heise online
+      führte die Gruppe Clop Logitech zuvor als Opfer auf und gibt an, über
+      eine Schwachstelle in der Oracle E-Business Suite (CVE-2025-61882) in
+      Systeme verschiedener Unternehmen eingedrungen zu sein; Logitech hat
+      diese Zuordnung nicht bestätigt.
+    en: >-
+      Logitech names neither the affected software platform nor the time of
+      the access, the volume of data or a perpetrator. According to heise
+      online, the Clop group had previously listed Logitech as a victim and
+      says it entered the systems of various companies through a
+      vulnerability in Oracle E-Business Suite (CVE-2025-61882); Logitech has
+      not confirmed this attribution.
+sources:
+  - title: "Form 8-K, Item 7.01 Regulation FD Disclosure"
+    publisher: Logitech International S.A.
+    url: https://www.sec.gov/Archives/edgar/data/1032975/000103297525000085/logi-20251114.htm
+    kind: organization
+    publishedOn: "2025-11-14"
+    accessedOn: "2026-12-13"
+  - title: "Angreifer steigen über Zero-Day-Lücke bei Logitech ein"
+    publisher: heise online
+    url: https://www.heise.de/news/Angreifer-steigen-ueber-Zero-Day-Luecke-bei-Logitech-ein-11080333.html
+    kind: media
+    publishedOn: "2025-11-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

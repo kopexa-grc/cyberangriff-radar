@@ -1,0 +1,63 @@
+id: 2026-12-10-beyond
+organization: beyond
+title:
+  de: Unbefugter Zugriff auf das Reservierungssystem EDISONE mit Kundendaten von HIMARAYA
+  en: Unauthorized access to the EDISONE reservation system holding HIMARAYA customer data
+summary:
+  de: >-
+    Der japanische Sportartikelhändler HIMARAYA teilte am 10. Dezember 2026
+    mit, dass Dritte unbefugt auf das Reservierungssystem EDISONE zugegriffen
+    haben, das das Unternehmen Beyond in seinem Auftrag betreibt. Nach Angaben
+    von HIMARAYA wurden zwischen dem 4. Dezember 2026, etwa 3:13 Uhr, und dem
+    6. Dezember 2026, etwa 3:36 Uhr, Kundendaten eingesehen und abgerufen.
+    Betroffen sind Personen, die zwischen dem 1. April und dem 4. Dezember 2026
+    über die Website des Reservierungssystems eine Reservierung oder Anfrage
+    erfasst haben; genannt werden Name, E-Mail-Adresse, Telefonnummer,
+    Anschrift, Geburtsdatum, Geschlecht sowie Reservierungs- und
+    Bestellinhalte. Aufgefallen war der Vorfall am 4. Dezember, als ein Konto
+    eines Mitarbeiters nach Anmeldeversuchen gesperrt war, an die er sich nicht
+    erinnerte. HIMARAYA stellte die Nutzung des Dienstes ein und ließ die
+    betroffenen Server vom Netz trennen.
+  en: >-
+    The Japanese sporting goods retailer HIMARAYA announced on 10 December 2026
+    that third parties had gained unauthorized access to the EDISONE
+    reservation system, which the company Beyond operates on its behalf.
+    According to HIMARAYA, customer data was viewed and obtained between about
+    3:13 a.m. on 4 December 2026 and about 3:36 a.m. on 6 December 2026.
+    Affected are people who registered a reservation or an inquiry through the
+    reservation system's website between 1 April and 4 December 2026; the data
+    named are name, email address, phone number, address, date of birth, gender
+    and the contents of reservations and orders. The incident was noticed on
+    4 December when a staff member's account was locked after login attempts he
+    did not remember. HIMARAYA stopped using the service and had the affected
+    servers disconnected from the network.
+disclosedOn: "2026-12-10"
+occurred:
+  from: "2026-12-04"
+  to: "2026-12-06"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      HIMARAYA nennt bis zu 162.241 Datensätze. Eine eigene Mitteilung von
+      Beyond lag bei der Prüfung nicht vor; ob weitere Kunden von EDISONE
+      betroffen sind, nennt die Quelle nicht. Einen Missbrauch der Daten hat
+      HIMARAYA nach eigenen Angaben bisher nicht festgestellt.
+    en: >-
+      HIMARAYA states up to 162,241 records. No statement by Beyond itself was
+      available at the time of review; the source does not say whether other
+      EDISONE customers are affected. According to HIMARAYA, no misuse of the
+      data has been found so far.
+related:
+  - organization: himaraya
+    role: customer
+sources:
+  - title: "当社予約システムへの不正アクセスに伴う個人情報流出について"
+    publisher: HIMARAYA
+    url: https://www.hmry.jp/news/news-5275/
+    kind: related-party
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

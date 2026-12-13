@@ -1,0 +1,77 @@
+id: 2025-04-29-hitachi-vantara
+organization: hitachi-vantara
+title:
+  de: Ransomware-Angriff auf Hitachi Vantara
+  en: Ransomware attack on Hitachi Vantara
+summary:
+  de: >-
+    Hitachi Vantara stellte am 26. April 2025 verdächtige Aktivitäten fest und
+    bestätigte einen Ransomware-Vorfall, der einen Teil seiner Systeme sowie
+    Hitachi Vantara Manufacturing beeinträchtigte. Nach Angaben des
+    Unternehmens wurden Server zur Eindämmung vom Netz genommen und externe
+    Fachleute hinzugezogen; betroffene Systeme blieben offline, bis ihre
+    Wiederinbetriebnahme als sicher bestätigt war. Laut Techzine und TechRadar
+    vom 29. April 2025 waren Support und externe Dienste teilweise nicht
+    erreichbar, während Kunden mit selbst betriebenen Umgebungen weiter auf
+    ihre Daten zugreifen konnten. BleepingComputer ordnete den Angriff unter
+    Berufung auf nicht genannte Quellen der Ransomware-Gruppe Akira zu; das
+    Unternehmen nannte keine Angreifer. Nach Angaben des Unternehmens ist der
+    Vorfall vollständig eingedämmt, seit dem 27. April 2025 wurde keine
+    Aktivität der Angreifer mehr festgestellt.
+  en: >-
+    Hitachi Vantara identified suspicious activity on 26 April 2025 and
+    confirmed a ransomware incident that disrupted some of its systems as well
+    as Hitachi Vantara Manufacturing. According to the company, servers were
+    taken offline to contain the incident and external experts were engaged;
+    affected systems remained offline until they were validated as safe to
+    restore. According to Techzine and TechRadar on 29 April 2025, support and
+    external services were partially unavailable, while customers with
+    self-hosted environments could still access their data. BleepingComputer
+    attributed the attack to the Akira ransomware group, citing unnamed
+    sources; the company did not name any attackers. According to the company,
+    the incident is fully contained and no threat actor activity has been
+    detected since 27 April 2025.
+disclosedOn: "2025-04-29"
+occurred:
+  from: "2025-04-26"
+attackTypes: [ransomware]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Nach nicht genannten Quellen von BleepingComputer, wiedergegeben von
+      Techzine und TechRadar, stahlen die Angreifer Dateien aus dem
+      Unternehmensnetz und hinterließen Lösegeldforderungen; das Unternehmen
+      bestätigt das in seiner Mitteilung nicht. Laut Mitteilung des
+      Unternehmens war der Zugang zu Support Connect am 12. Mai 2025
+      wiederhergestellt. Eine Ausfalldauer insgesamt nennt keine Quelle.
+    en: >-
+      According to unnamed sources of BleepingComputer, as relayed by Techzine
+      and TechRadar, the attackers stole files from the company network and
+      left ransom notes; the company does not confirm this in its statement.
+      According to the company's statement, access to Support Connect was
+      restored on 12 May 2025. No source gives a total duration of the
+      disruption.
+actor:
+  name: Akira
+  attributedBy: BleepingComputer (citing unnamed sources), as reported by Techzine and TechRadar
+sources:
+  - title: "Cybersecurity Incident Update"
+    publisher: Hitachi Vantara
+    url: https://hitachivantara.com/en-us/blog/systems-update
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Hitachi Vantara takes servers offline after attack with Akira ransomware"
+    publisher: Techzine
+    url: https://www.techzine.eu/news/security/130945/hitachi-vantara-takes-servers-offline-after-attack-with-akira-ransomware
+    kind: media
+    publishedOn: "2025-04-29"
+    accessedOn: "2026-12-13"
+  - title: "Hitachi Vantara takes down important systems following Akira ransomware attack"
+    publisher: TechRadar
+    url: https://www.techradar.com/pro/security/hitachi-vantara-takes-down-important-systems-following-akira-ransomware-attack
+    kind: media
+    publishedOn: "2025-04-29"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

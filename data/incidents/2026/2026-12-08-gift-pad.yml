@@ -1,0 +1,62 @@
+id: 2026-12-08-gift-pad
+organization: gift-pad
+title:
+  de: Unbefugter Zugriff auf digitales Ticketsystem der Stadt Himeji beim Dienstleister Gift Pad
+  en: Unauthorized access to the City of Himeji's digital ticket system at the contractor Gift Pad
+summary:
+  de: >-
+    Die japanische Stadt Himeji teilte am 8. Dezember 2026 mit, dass bei dem
+    von ihr beauftragten Dienstleister Gift Pad personenbezogene Daten aus dem
+    digitalen Ticketsystem für Fahrtkostenzuschüsse nach außen gelangt sind.
+    Nach Angaben der Stadt meldete sich am 5. Dezember 2026 ein Dritter
+    unbefugt mit einem Administratorkonto an der Verwaltungsoberfläche des
+    Systems an; Ursache war ein Fehler in der Zugriffsbeschränkung der
+    Verwaltungsoberfläche, der inzwischen behoben ist. Betroffen sind 41.443
+    Datensätze von Taxinutzern und 949 Datensätze von Taxiunternehmen, darunter
+    Namen, Geburtsdaten, Adressen, Telefonnummern, E-Mail-Adressen, Login-IDs
+    und vorläufige Passwörter. Kreditkartendaten sind nicht enthalten. Die
+    digitalen Tickets können nach Angaben der Stadt weiter genutzt werden.
+  en: >-
+    The Japanese city of Himeji announced on 8 December 2026 that personal
+    data from the digital ticket system for transport subsidies had been
+    leaked at Gift Pad, the contractor it had commissioned. According to the
+    city, a third party logged in to the system's administration screen
+    without authorization using an administrator account on 5 December 2026;
+    the cause was a flaw in the access restriction of the administration
+    screen, which has since been fixed. 41,443 records of taxi users and 949
+    records of taxi operators are affected, including names, dates of birth,
+    addresses, telephone numbers, email addresses, login IDs and temporary
+    passwords. Credit card data is not included. According to the city, the
+    digital tickets can still be used.
+disclosedOn: "2026-12-08"
+occurred:
+  from: "2026-12-05"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Stadt Himeji nennt 41.443 Datensätze von Taxinutzern und 949
+      Datensätze von Taxiunternehmen; eine Gesamtzahl nennt sie nicht. Die
+      Stadt erhielt am 6. Dezember 2026 die Meldung über den unbefugten
+      Zugriff und am 7. Dezember die Meldung über den Datenabfluss. Eine
+      eigene Mitteilung von Gift Pad lag bei der Prüfung nicht vor.
+    en: >-
+      The City of Himeji states 41,443 records of taxi users and 949 records
+      of taxi operators; it does not give a total. The city received the
+      report of the unauthorized access on 6 December 2026 and the report of
+      the leak on 7 December. No statement by Gift Pad itself was available at
+      the time of review.
+related:
+  - organization: city-of-himeji
+    role: customer
+sources:
+  - title: "「交通優待助成デジタルチケットシステム」の委託先における不正アクセスに伴う個人情報漏えいについて"
+    publisher: City of Himeji
+    url: https://www.city.himeji.lg.jp/shisei/0000034907.html
+    kind: related-party
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,80 @@
+id: 2025-08-08-clinical-diagnostics
+organization: clinical-diagnostics
+title:
+  de: Cyberangriff auf das Labor Clinical Diagnostics mit Abfluss von Patientendaten
+  en: Cyberattack on the laboratory Clinical Diagnostics with theft of patient data
+summary:
+  de: >-
+    Das Netzwerk von Clinical Diagnostics Nederland wurde nach Angaben des
+    Unternehmens Anfang Juli 2025 Ziel eines gezielten Cyberangriffs. Die
+    Angreifer erhielten Zugang zu einem Teil der IT-Umgebung der Labore
+    Clinical Diagnostics NMDL und Clinical Diagnostics LCPL und kopierten
+    personenbezogene Daten. Betroffen sind laut dem Unternehmen Name,
+    Geschlecht, Geburtsdatum, Adresse, Art und Ergebnis der Untersuchung,
+    Bürgerservicenummer (BSN) sowie Angaben zum Auftraggeber und zur
+    Krankenversicherung, unter anderem aus Untersuchungen im Auftrag von
+    Bevolkingsonderzoek Nederland. Am 29. August 2025 teilte das Unternehmen
+    mit, die Angreifer hätten mit hoher Sicherheit Zugang zu Daten von 850.000
+    Patienten gehabt. Ein Teil der Daten war nach Angaben des Unternehmens
+    zeitweise im Darknet veröffentlicht.
+  en: >-
+    According to the company, the network of Clinical Diagnostics Nederland was
+    the target of a targeted cyberattack at the beginning of July 2025. The
+    attackers gained access to part of the IT environment of the laboratories
+    Clinical Diagnostics NMDL and Clinical Diagnostics LCPL and copied personal
+    data. According to the company, name, sex, date of birth, address, type and
+    result of the examination, citizen service number (BSN) and details of the
+    requester and the health insurer are affected, among others from
+    examinations commissioned by Bevolkingsonderzoek Nederland. On 29 August
+    2025, the company stated that the attackers had, with a high degree of
+    certainty, had access to data of 850,000 patients. According to the
+    company, some of the data was temporarily published on the dark web.
+disclosedOn: "2025-08-08"
+occurred:
+  from: "2025-07"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  peopleAffected: 850000
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von 850.000 Patienten nennt das Unternehmen in seiner
+      Aktualisierung vom 29. August 2025. Die Mitteilung des Unternehmens ist
+      auf seiner Website mit dem 8. August 2025 datiert; den Tag der ersten
+      öffentlichen Bekanntgabe nennt sie nicht ausdrücklich. Laut der
+      Aktualisierung vom 18. August 2025 drohte der Angreifer erneut mit der
+      Veröffentlichung der kopierten Daten; laut der Aktualisierung vom
+      27. August 2025 ermittelt die Staatsanwaltschaft (Openbaar Ministerie).
+      Das Unternehmen spricht nicht von Ransomware und äußert sich nicht zu
+      einer Lösegeldzahlung. Die Monatsübersicht der Cyber Management Alliance
+      nennt unter Berufung auf RTL Nieuws die Gruppe Nova, rund 300 GB
+      gestohlene Daten, etwa 485.000 betroffene Frauen aus dem
+      Bevölkerungsscreening auf Gebärmutterhalskrebs und eine Lösegeldzahlung
+      des Labors; der Bericht von RTL Nieuws konnte nicht geöffnet werden.
+    en: >-
+      The company states the figure of 850,000 patients in its update of
+      29 August 2025. The company's notice is dated 8 August 2025 on its
+      website; it does not explicitly state the day of the first public
+      announcement. According to the update of 18 August 2025, the attacker
+      again threatened to publish the copied data; according to the update of
+      27 August 2025, the public prosecution service (Openbaar Ministerie) is
+      investigating. The company does not speak of ransomware and does not
+      comment on a ransom payment. The monthly overview by Cyber Management
+      Alliance, citing RTL Nieuws, names the group Nova, about 300 GB of
+      stolen data, about 485,000 affected women from the cervical cancer
+      screening programme and a ransom payment by the laboratory; the RTL
+      Nieuws report could not be opened.
+sources:
+  - title: "Belangrijk bericht over gegevens van patiënten en zorgverleners"
+    publisher: Clinical Diagnostics
+    url: https://clinicaldiagnostics.nl/nl/belangrijk-bericht-over-gegevens-van-patienten-en-zorgverleners/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Major Cyber Attacks, Ransomware Attacks and Data Breaches: August 2025"
+    publisher: Cyber Management Alliance
+    url: https://cm-alliance.com/cybersecurity-blog/major-cyber-attacks-ransomware-attacks-and-data-breaches-august-2025
+    kind: media
+    publishedOn: "2025-09-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

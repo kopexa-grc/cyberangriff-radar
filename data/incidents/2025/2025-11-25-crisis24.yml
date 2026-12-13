@@ -1,0 +1,82 @@
+id: 2025-11-25-crisis24
+organization: crisis24
+title:
+  de: Ransomware-Angriff auf die Notfallwarnplattform OnSolve CodeRED
+  en: Ransomware attack on the OnSolve CodeRED emergency alert platform
+summary:
+  de: >-
+    Ein Cyberangriff auf die von Crisis24 betriebene Notfallwarnplattform
+    OnSolve CodeRED führte dazu, dass Kommunen und Behörden in zahlreichen
+    US-Bundesstaaten keine Warnmeldungen über das System versenden konnten. Die
+    Stadt Melissa (Texas) teilte am 25. November 2025 mit, ihr Anbieter habe
+    sie über einen Sicherheitsvorfall in der abgelösten CodeRED-Plattform
+    informiert; das Altsystem sei dabei dauerhaft beschädigt worden. Betroffen
+    sein können nach Angaben des Anbieters Namen, Adressen, E-Mail-Adressen,
+    Telefonnummern und Passwörter von Nutzerprofilen. Gegenüber SecurityWeek
+    bestätigte Crisis24 am 26. November 2025, dass Daten, die möglicherweise
+    aus der Altplattform stammen, im Internet veröffentlicht wurden. Laut
+    SecurityWeek steht die Gruppe Inc Ransom hinter dem Angriff; sie gibt an,
+    am 1. November 2025 Zugriff erlangt und am 10. November 2025 Systeme
+    verschlüsselt zu haben.
+  en: >-
+    A cyberattack on the OnSolve CodeRED emergency alert platform operated by
+    Crisis24 left municipalities and agencies in numerous US states unable to
+    send alerts through the system. The City of Melissa (Texas) announced on
+    25 November 2025 that its provider had informed it of a security incident
+    in the retired CodeRED platform; the legacy system was permanently damaged
+    in the attack. According to the provider, names, addresses, email
+    addresses, phone numbers and passwords of user profiles may be affected.
+    Crisis24 confirmed to SecurityWeek on 26 November 2025 that data
+    potentially originating from the legacy platform had been published
+    online. According to SecurityWeek, the Inc Ransom group is behind the
+    attack; it says it gained access on 1 November 2025 and encrypted systems
+    on 10 November 2025.
+disclosedOn: "2025-11-25"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Personen und Kommunen nennt keine Quelle. Laut
+      SecurityWeek informierten Kommunen und Behörden die Öffentlichkeit im
+      Lauf der Woche vor dem 26. November 2025; die Mitteilung der Stadt
+      Melissa vom 25. November 2025 ist die früheste datierte, die geprüft
+      werden konnte. Das landesweite Emergency Alert System war nicht
+      betroffen. Crisis24 hat die Altplattform stillgelegt und Kunden auf eine
+      neue Plattform umgestellt. Die Zeitangaben zum Angriff, gescheiterte
+      Verhandlungen über ein Angebot von 100.000 US-Dollar und der Verkauf der
+      Daten sind Behauptungen der Angreifer.
+    en: >-
+      No source states the number of affected people or municipalities.
+      According to SecurityWeek, municipalities and agencies informed the
+      public during the week before 26 November 2025; the notice by the City
+      of Melissa of 25 November 2025 is the earliest dated one that could be
+      checked. The national Emergency Alert System was not affected. Crisis24
+      has decommissioned the legacy platform and moved customers to a new
+      platform. The dates of the attack, failed negotiations over an offer of
+      100,000 US dollars and the sale of the data are claims by the attackers.
+actor:
+  name: "Inc Ransom"
+  attributedBy: "SecurityWeek"
+sources:
+  - title: "City of Melissa Issues Update on Vendor's CodeRED Security Incident"
+    publisher: City of Melissa
+    url: https://www.cityofmelissa.com/CivicAlerts.aspx?AID=167
+    kind: related-party
+    publishedOn: "2025-11-25"
+    accessedOn: "2026-12-13"
+  - title: "Ransomware Attack Disrupts Local Emergency Alert System Across US"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/ransomware-attack-disrupts-local-emergency-alert-system-across-us/
+    kind: media
+    publishedOn: "2025-11-26"
+    accessedOn: "2026-12-13"
+  - title: "Airbus nach Stromausfall in Spanien vor Produktionsabbruch; US-Notfallsystem steht nach Cyberangriff"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/11/26/airbus-nach-stromausfall-in-spanien-vor-produktionsabbruch-us-notfallsystem-steht-nach-cyberangriff/
+    kind: media
+    publishedOn: "2025-11-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

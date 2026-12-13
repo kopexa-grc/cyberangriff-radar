@@ -1,0 +1,89 @@
+id: 2026-04-14-ministere-de-l-education-nationale
+organization: ministere-de-l-education-nationale
+title:
+  de: Abfluss von Schülerdaten aus dem Anmeldedienst EduConnect des französischen Bildungsministeriums
+  en: Exfiltration of student data from the EduConnect login service of the French Ministry of National Education
+summary:
+  de: >-
+    Das französische Bildungsministerium machte laut Medienberichten am 14.
+    April 2026 bekannt, dass Daten von Schülern aus dem Anmeldedienst
+    EduConnect abgeflossen sind. Laut Selectra wurde Ende 2025 das Konto
+    eines berechtigten Beschäftigten missbraucht; möglich machte das eine
+    technische Schwachstelle, die im Dezember 2025 erkannt und danach behoben
+    wurde. Betroffen sind laut Localtis Vor- und Nachnamen,
+    EduConnect-Kennungen, Schule und Klasse sowie E-Mail-Adressen, soweit
+    hinterlegt. Das Ministerium setzte laut den Berichten die Zugangscodes
+    der betroffenen Konten zurück, sperrte noch nicht aktivierte Konten,
+    schaltete die Behörde ANSSI ein und erstattete Anzeige. Am 6. Dezember
+    2026 wurde laut FrenchBreaches eine Datei mit 3.692.329 Einträgen, die
+    aus diesem Vorfall zu stammen scheint, in einem Forum kostenlos
+    verbreitet; ein neuer Zugriff ist laut Selectra nicht belegt.
+  en: >-
+    According to media reports, the French Ministry of National Education
+    disclosed on 14 April 2026 that student data had been taken from the
+    EduConnect login service. According to Selectra, the account of an
+    authorized staff member was misused at the end of 2025; this was made
+    possible by a technical vulnerability that was identified in December
+    2025 and then fixed. According to Localtis, first and last names,
+    EduConnect identifiers, school and class as well as email addresses,
+    where provided, are affected. According to the reports, the ministry
+    reset the access codes of the affected accounts, blocked accounts that
+    had not yet been activated, called in the agency ANSSI and filed a
+    criminal complaint. On 6 December 2026, according to FrenchBreaches, a
+    file with 3,692,329 entries that appears to stem from this incident was
+    circulated free of charge in a forum; according to Selectra, a new
+    intrusion is not established.
+disclosedOn: "2026-04-14"
+occurred:
+  from: "2025"
+attackTypes: [data-breach, account-takeover]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Ministerium nannte laut den Berichten keine Zahl der Betroffenen.
+      Die Gruppe DumpSec reklamierte den Angriff laut FrenchBreaches am 12.
+      April 2026 für sich und nannte laut Selectra 3,5 Millionen Schüler. Die
+      am 6. Dezember 2026 verbreitete Datei umfasst laut ihrem Urheber
+      3.692.329 Einträge; laut FrenchBreaches entspricht das nicht
+      zwangsläufig der Zahl der Schüler, und einzelne Auszüge zeigen
+      Passwörter im Klartext. Zu dieser Verbreitung hatten sich Ministerium
+      und Datenschutzbehörde CNIL laut Selectra bis zum 9. Dezember 2026 nicht
+      geäußert. Die Mitteilung des Ministeriums selbst war bei der Prüfung
+      nicht abrufbar.
+    en: >-
+      According to the reports, the ministry gave no number of people
+      affected. According to FrenchBreaches, the group DumpSec claimed the
+      attack on 12 April 2026 and, according to Selectra, stated 3.5 million
+      students. According to its author, the file circulated on 6 December
+      2026 comprises 3,692,329 entries; according to FrenchBreaches, this does
+      not necessarily equal the number of students, and some extracts show
+      passwords in clear text. According to Selectra, the ministry and the
+      data protection authority CNIL had not commented on this circulation by
+      9 December 2026. The ministry's own notice could not be retrieved
+      during the review.
+actor:
+  name: DumpSec
+  attributedBy: DumpSec (own claim), as reported by FrenchBreaches
+sources:
+  - title: "Cyberattaque : des données d'élèves piratées au ministère de l'Education nationale"
+    publisher: Localtis (Banque des Territoires)
+    url: https://www.banquedesterritoires.fr/cyberattaque-des-donnees-deleves-piratees-au-ministere-de-leducation-nationale
+    kind: media
+    publishedOn: "2026-04-15"
+    accessedOn: "2026-12-13"
+  - title: "Piratage d'EduConnect : les données de millions d'élèves désormais accessibles gratuitement sur le dark web"
+    publisher: FrenchBreaches
+    url: https://frenchbreaches.com/blog/educonnect-piratage-donnees-eleves-publication-gratuite-dark-web
+    kind: media
+    publishedOn: "2026-12-06"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattaque chez EduConnect : bulletins, mots de passe... ce qui circule vraiment sur votre enfant"
+    publisher: Selectra
+    url: https://selectra.info/telecom/actualites/marche/educonnect-donnees-eleves-diffusees-gratuitement
+    kind: media
+    publishedOn: "2026-12-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

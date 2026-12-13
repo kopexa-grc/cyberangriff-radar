@@ -1,0 +1,64 @@
+id: 2026-11-25-au10tix
+organization: au10tix
+title:
+  de: Unbefugter Zugriff auf Daten aus Identitätsprüfungen
+  en: Unauthorized access to identity verification data
+summary:
+  de: >-
+    Der Anbieter von Identitätsprüfungen AU10TIX stellte nach eigenen Angaben
+    am 25. November 2026 einen unbefugten Zugriff auf Daten aus
+    Identitätsprüfungen fest. Der Angriff ging nach Angaben des Unternehmens
+    von legitimen Verifizierungslinks aus, die über ein Kundenkonto
+    ausgestellt worden waren; über eine Schwachstelle der Plattform erreichten
+    die Angreifer Daten einer begrenzten Zahl weiterer Kundenorganisationen.
+    Die Schwachstelle wurde laut AU10TIX innerhalb von Stunden behoben, die
+    zuständigen Behörden wurden informiert. Die Online-Bank Saxo warnte laut
+    Security.NL eine begrenzte Zahl von Kunden, dass bei AU10TIX Kopien von
+    Ausweisdokumenten und weitere Daten gestohlen wurden.
+  en: >-
+    The identity verification provider AU10TIX says it identified unauthorized
+    access to identity verification data on 25 November 2026. According to the
+    company, the attack originated from legitimate verification links issued
+    through a customer account; through a vulnerability in the platform, the
+    attackers reached data of a limited number of other customer
+    organizations. According to AU10TIX, the vulnerability was fixed within
+    hours and the competent authorities were notified. According to
+    Security.NL, the online bank Saxo warned a limited number of customers
+    that copies of identity documents and other data were stolen at AU10TIX.
+disclosedOn: "2026-11-25"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      AU10TIX nennt keine Zahl betroffener Personen oder Kunden; die
+      betroffenen Daten unterscheiden sich je Prüfung. Bei Saxo sind laut
+      Security.NL Namen, Geburtsdaten, Bürgerservicenummern, Dokumentnummern,
+      Fotos und Unterschriften betroffen, je nach Kunde in unterschiedlichem
+      Umfang. Den Diebstahl der Daten nennt Security.NL unter Berufung auf
+      Saxo; AU10TIX selbst spricht von unbefugtem Zugriff.
+    en: >-
+      AU10TIX gives no number of affected people or customers; the affected
+      data varies by verification. At Saxo, according to Security.NL, names,
+      dates of birth, citizen service numbers, document numbers, photos and
+      signatures are affected, to a varying extent per customer. The theft of
+      the data is stated by Security.NL, citing Saxo; AU10TIX itself speaks of
+      unauthorized access.
+related:
+  - organization: saxo-bank
+    role: customer
+sources:
+  - title: "Security Incident Update"
+    publisher: AU10TIX
+    url: https://www.au10tix.com/blog/security-incident-update/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Saxo waarschuwt voor datalek met identiteitsbewijzen van klanten"
+    publisher: Security.NL
+    url: https://www.security.nl/posting/965570/Saxo+waarschuwt+voor+datalek+met+identiteitsbewijzen+van+klanten
+    kind: media
+    publishedOn: "2026-12-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

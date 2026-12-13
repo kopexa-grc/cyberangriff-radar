@@ -1,0 +1,72 @@
+id: 2026-12-11-deloitte-us
+organization: deloitte-us
+title:
+  de: Unbefugter Zugriff auf Gehaltsabrechnungsdaten von Beschäftigten
+  en: Unauthorized access to payroll data of employees
+summary:
+  de: >-
+    Deloitte LLP meldete dem Generalstaatsanwalt von Kalifornien einen
+    Sicherheitsvorfall vom 21. September 2026 und informierte Betroffene mit
+    einem Schreiben vom 11. Dezember 2026. Nach Angaben des Unternehmens
+    verschaffte sich ein unbefugter Dritter an diesem Tag Zugriff auf interne
+    Daten zu Gehaltsabrechnungen des Personals; Deloitte blockierte den
+    Zugriff und informierte die Strafverfolgungsbehörden. Betroffen sein
+    können Namen, Sozialversicherungsnummern, Geburtsdaten, Konto- und
+    Bankleitzahlen, Nummern von Firmenkreditkarten und Vergütungsdaten. Laut
+    Cybersecurity News erklärte Deloitte, Kunden und Kundensysteme seien nicht
+    betroffen.
+  en: >-
+    Deloitte LLP reported a security incident of 21 September 2026 to the
+    California Attorney General and informed affected individuals in a letter
+    dated 11 December 2026. According to the company, an unauthorized third
+    party gained access that day to internal data relating to personnel
+    payroll records; Deloitte blocked the access and notified law enforcement.
+    Names, Social Security numbers, dates of birth, financial account and
+    bank routing numbers, corporate credit card numbers and compensation
+    information may be affected. According to Cybersecurity News, Deloitte
+    said no clients or client systems were affected.
+disclosedOn: "2026-12-11"
+occurred:
+  from: "2026-09-21"
+  to: "2026-09-21"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl der Betroffenen nennt keine Quelle. Deloitte stellte nach
+      eigenen Angaben am 12. November 2026 fest, dass personenbezogene Daten
+      betroffen sein können, und sieht keine Hinweise auf eine
+      Veröffentlichung oder einen Missbrauch der Daten. Wie der Zugriff
+      erfolgte und wer dahintersteht, nennen die Quellen nicht.
+    en: >-
+      No source gives the number of people affected. According to Deloitte, it
+      determined on 12 November 2026 that personal information may be
+      affected, and it sees no evidence that the data was published or
+      misused. The sources do not state how the access took place or who is
+      behind it.
+sources:
+  - title: "Submitted Breach Notification Sample: Deloitte LLP"
+    publisher: California Department of Justice, Office of the Attorney General
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-634281
+    kind: authority
+    accessedOn: "2026-12-13"
+  - title: "Sample Consumer Notice"
+    publisher: Deloitte LLP
+    url: https://oag.ca.gov/system/files/Sample%20Consumer%20Notice%201_Redacted.pdf
+    kind: organization
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+  - title: "Deloitte Confirms Data Breach Exposing US Employee Payroll Records"
+    publisher: Cybersecurity News
+    url: https://cybersecuritynews.com/deloitte-confirms-data-breach/
+    kind: media
+    publishedOn: "2026-12-12"
+    accessedOn: "2026-12-13"
+  - title: "Deloitte US Payroll Data Breach Explained: What the California AG Filing Shows"
+    publisher: Brandefense
+    url: https://brandefense.io/blog/deloitte-us-payroll-data-breach-2026
+    kind: researcher
+    publishedOn: "2026-12-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

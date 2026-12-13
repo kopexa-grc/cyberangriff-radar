@@ -1,0 +1,59 @@
+id: 2026-12-12-apo-pharmacy
+organization: apo-pharmacy
+title:
+  de: Abfluss von Daten aus eingescannten Papierrezepten bei der Online-Apotheke Apolux.de
+  en: Theft of data from scanned paper prescriptions at the online pharmacy Apolux.de
+summary:
+  de: >-
+    Die APO Pharmacy B.V., Betreiberin der niederländischen Online-Apotheke
+    Apolux.de, informierte Kunden über einen Cyberangriff mit Datenabfluss;
+    Borns IT- und Windows-Blog berichtete darüber am 12. Dezember 2026. Nach
+    Angaben des Unternehmens wurde der Vorfall am 7. November 2026 am Standort
+    Duiven festgestellt. Angreifer verschafften sich Zugang zu Teilen der
+    IT-Infrastruktur, kopierten dort gespeicherte Daten und übertrugen sie auf
+    externe Systeme. Betroffen sind Daten aus eingescannten Papierrezepten,
+    darunter Name, Anschrift, Geburtsdatum, Angaben zur Krankenversicherung,
+    verordnende Arztpraxis und verordnete Arzneimittel. Das Unternehmen
+    informierte laut dem Bericht die Behörden und erstattete Strafanzeige bei
+    der niederländischen und der sächsischen Polizei.
+  en: >-
+    APO Pharmacy B.V., operator of the Dutch online pharmacy Apolux.de,
+    informed customers about a cyberattack involving a data leak; Borns IT- und
+    Windows-Blog reported on it on 12 December 2026. According to the company,
+    the incident was detected on 7 November 2026 at its Duiven site. Attackers
+    gained access to parts of the IT infrastructure, copied data stored there
+    and transferred it to external systems. Data from scanned paper
+    prescriptions is affected, including name, address, date of birth, health
+    insurance details, the prescribing medical practice and the prescribed
+    medicines. According to the report, the company informed the authorities
+    and filed criminal complaints with the Dutch and the Saxon police.
+disclosedOn: "2026-12-12"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Nicht betroffen sind laut der im Blogbeitrag wiedergegebenen forensischen
+      Untersuchung Zugangsdaten zu Online-Kundenkonten, dort hinterlegte
+      Zahlungsdaten, Daten aus E-Rezepten und Daten zu gekauften nicht
+      verschreibungspflichtigen Artikeln. Eine Zahl der Betroffenen, den
+      Zeitpunkt des Angriffs und das Datum des Kundenschreibens nennt der
+      Beitrag nicht. Eine öffentliche Mitteilung des Unternehmens wurde nicht
+      gefunden; die Kundeninformation ist nur über den Blogbeitrag belegt.
+    en: >-
+      According to the forensic investigation as reproduced in the blog post,
+      login data for online customer accounts, payment data stored there, data
+      from e-prescriptions and data on purchased non-prescription items are not
+      affected. The post does not give a number of people affected, the time of
+      the attack or the date of the customer letter. No public statement by the
+      company was found; the customer notice is documented only through the
+      blog post.
+sources:
+  - title: "Sicherheitsvorfälle: Klinikum Chemnitz und Online-Apotheke Apolux.de"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/12/sicherheitsvorfaelle-klinikum-chemnitz-und-online-apotheke-apolux-de/
+    kind: media
+    publishedOn: "2026-12-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

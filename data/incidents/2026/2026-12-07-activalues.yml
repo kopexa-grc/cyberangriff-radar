@@ -1,0 +1,70 @@
+id: 2026-12-07-activalues
+organization: activalues
+title:
+  de: Unbefugter Zugriff auf Formulardienst für Beherbergungsbetriebe
+  en: Unauthorized access to form service for accommodation providers
+summary:
+  de: >-
+    Der japanische Softwareanbieter ActiValues teilte am 8. Dezember 2026 mit,
+    dass ein Dritter am 5. Dezember 2026 unbefugt auf die Funktion zur Anzeige
+    von Antragsergebnissen seines Formulardienstes für Beherbergungsbetriebe
+    zugegriffen hat und personenbezogene Daten von Gästen möglicherweise nach
+    außen gelangt sind. Nach Angaben des Unternehmens lag ein Fehler in dem
+    Programm vor, das den Zugriff auf berechtigte Nutzer beschränken soll; er
+    wurde am selben Tag behoben, in den Server wurde nicht eingedrungen. Mit
+    Stand 7. Dezember 2026 waren 629 Einrichtungen von 210 Unternehmen
+    betroffen. Die Hotelgruppe JR-West Hotels hatte bereits am 7. Dezember 2026
+    über den Vorfall informiert. Betroffen sein können Namen, Telefonnummern,
+    E-Mail-Adressen, Adressen und weitere Formularangaben. ActiValues
+    erstattete der japanischen Datenschutzkommission eine vorläufige Meldung.
+  en: >-
+    The Japanese software provider ActiValues announced on 8 December 2026
+    that on 5 December 2026 a third party had gained unauthorized access to
+    the function for displaying application results in its form service for
+    accommodation providers and that personal data of guests may have been
+    leaked. According to the company, there was a defect in the program that
+    is meant to restrict access to legitimate users; it was fixed on the same
+    day, and the server was not intruded into. As of 7 December 2026, 629
+    facilities of 210 companies were affected. The hotel group JR-West Hotels
+    had already informed about the incident on 7 December 2026. Names,
+    telephone numbers, email addresses, addresses and other form entries may
+    be affected. ActiValues submitted a preliminary report to Japan's Personal
+    Information Protection Commission.
+disclosedOn: "2026-12-07"
+occurred:
+  from: "2026-12-05"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen Personen nennt keine Quelle. ActiValues nennt
+      mit Stand 7. Dezember 2026, 17 Uhr, 210 Unternehmen mit 629
+      Einrichtungen. Ob Daten tatsächlich eingesehen oder abgezogen wurden,
+      wurde noch untersucht. JR-West Hotels nennt als Dienst „talkappi
+      INQUIRY/ORDER“. Kreditkartendaten werden nach Angaben beider Unternehmen
+      nicht erfasst.
+    en: >-
+      No source states the number of people affected. ActiValues states 210
+      companies with 629 facilities as of 5 p.m. on 7 December 2026. Whether
+      data was actually viewed or taken was still under investigation. JR-West
+      Hotels names the service as "talkappi INQUIRY/ORDER". According to both
+      companies, credit card data is not collected.
+related:
+  - organization: jr-west-hotels
+    role: customer
+sources:
+  - title: "【お詫びとお知らせ】当社サービスへの不正アクセスに伴う個人情報漏えいのおそれについて"
+    publisher: ActiValues
+    url: https://activalues.com/articles/news/personal-information-incident-202612-01
+    kind: organization
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+  - title: "Regarding the possibility of personal information leakage due to unauthorized access to the application and inquiry reception system"
+    publisher: JR-West Hotels
+    url: https://jrwest-hotels.jp/en/news/2200/
+    kind: related-party
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

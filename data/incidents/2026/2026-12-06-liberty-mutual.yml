@@ -1,0 +1,64 @@
+id: 2026-12-06-liberty-mutual
+organization: liberty-mutual
+title:
+  de: Untersuchung eines Datenabflusses bei einem Dienstleister für Schadenfotos
+  en: Investigation of a data breach at a vendor for claims photos
+summary:
+  de: >-
+    Der US-Versicherer Liberty Mutual untersucht laut einem Bericht von
+    BleepingComputer vom 6. Dezember 2026 einen Datenabfluss bei einem
+    Drittanbieter, nachdem eine Erpressergruppe E-Mails an Kunden verschickt
+    hatte. Laut Attack Brief bestätigte das Unternehmen die Untersuchung eines
+    nicht genannten Dienstleisters, über den Kunden in der App Fotos zu
+    Schadenfällen der Wohngebäudeversicherung einreichen, und sperrte dessen
+    Zugang. Die eigenen Systeme und andere Wege der Fotoübermittlung seien
+    nach Angaben des Unternehmens nicht betroffen. Einen Datendiebstahl und
+    die Zahl der betroffenen Kunden bestätigte Liberty Mutual nicht.
+  en: >-
+    According to a report by BleepingComputer of 6 December 2026, the US
+    insurer Liberty Mutual is investigating a data breach at a third-party
+    vendor after an extortion group sent emails to customers. According to
+    Attack Brief, the company confirmed the investigation of an unnamed vendor
+    through which customers submit photos for homeowners claims in the app,
+    and disabled its access. According to the company, its own systems and
+    other channels for submitting photos are not affected. Liberty Mutual did
+    not confirm a data theft or the number of affected customers.
+disclosedOn: "2026-12-06"
+attackTypes: [data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Die Erpressergruppe, die Privacy Guides und Attack Brief Redwire nennen,
+      behauptet laut Privacy Guides, 165.014 Datensätze zu
+      Versicherungsprojekten und 257.063 Fotos erbeutet zu haben, darunter
+      Namen, Wohnadressen, Angaben zu Immobilien und Schadenfällen sowie Fotos
+      von Häusern der Kunden. Diese Angaben stammen allein von den Angreifern
+      und sind nicht bestätigt. Den Namen des Dienstleisters und den Zeitpunkt
+      des Angriffs nennen die Quellen nicht. Der Bericht von BleepingComputer
+      selbst konnte nicht abgerufen werden; die Angaben stützen sich auf
+      Privacy Guides und Attack Brief, die ihn wiedergeben.
+    en: >-
+      According to Privacy Guides, the extortion group, which Privacy Guides
+      and Attack Brief call Redwire, claims to have obtained 165,014 insurance
+      project records and 257,063 photographs, including names, home
+      addresses, property and claim information and photos of customers'
+      homes. These figures come from the attackers alone and are not
+      confirmed. The sources do not state the name of the vendor or the time
+      of the attack. The BleepingComputer report itself could not be
+      retrieved; the information is based on Privacy Guides and Attack Brief,
+      which relay it.
+sources:
+  - title: "Data Breach Roundup (Dec 4 - 10, 2026)"
+    publisher: Privacy Guides
+    url: https://privacyguides.org/news/2026/12/11/data-breach-roundup-dec-4-10-2026
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+  - title: "Liberty Mutual investigates its homeowners-claims photo vendor"
+    publisher: Attack Brief
+    url: https://www.attackbrief.com/incident/scan-liberty-mutual-vendor-photo-submission-2026-12
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

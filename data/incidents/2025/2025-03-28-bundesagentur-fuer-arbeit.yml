@@ -1,0 +1,82 @@
+id: 2025-03-28-bundesagentur-fuer-arbeit
+organization: bundesagentur-fuer-arbeit
+title:
+  de: Unbefugter Zugriff auf Online-Accounts von Kunden der Bundesagentur für Arbeit
+  en: Unauthorized access to online accounts of customers of the Federal Employment Agency
+summary:
+  de: >-
+    Die Bundesagentur für Arbeit teilte am 28. März 2025 mit, dass unbefugte
+    Dritte auf eine dreistellige Zahl von Online-Accounts ihrer Kunden
+    zugegriffen und in einigen Fällen die Bankverbindung geändert haben. Nach
+    Angaben der Behörde hatten die Täter die Zugangsdaten über private
+    Endgeräte der Kunden erlangt; die Systeme der Bundesagentur selbst seien
+    nicht überwunden worden. Die Bundesagentur deaktivierte die betroffenen
+    Profile, sperrte die Online-Änderung von Adress- und Bankdaten, erstattete
+    Strafanzeige und informierte die Bundesdatenschutzbeauftragte und das BSI.
+    Die Generalstaatsanwaltschaft Bamberg teilte am 13. Oktober 2025 mit, dass
+    es zwischen dem 30. Januar und dem 19. März 2025 Anmeldeversuche bei mehr
+    als 20.000 Accounts gab, von denen rund 1.000 erfolgreich waren, und dass
+    acht Tatverdächtige ermittelt wurden.
+  en: >-
+    The Federal Employment Agency announced on 28 March 2025 that unauthorized
+    third parties had accessed a three-digit number of its customers' online
+    accounts and in some cases changed the bank details. According to the
+    agency, the perpetrators had obtained the login data via the customers'
+    private devices; the agency's own systems were not breached. The agency
+    deactivated the affected profiles, blocked online changes of address and
+    bank data, filed a criminal complaint and informed the Federal Data
+    Protection Commissioner and the BSI. The Bamberg Public Prosecutor
+    General's Office said on 13 October 2025 that between 30 January and 19
+    March 2025 there were login attempts on more than 20,000 accounts, about
+    1,000 of which succeeded, and that eight suspects had been identified.
+disclosedOn: "2025-03-28"
+occurred:
+  from: "2025-01-30"
+  to: "2025-03-19"
+attackTypes: [account-takeover, fraud]
+vector: stolen-credentials
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Bundesagentur nannte am 28. März 2025 eine dreistellige Zahl
+      betroffener Profile und keine bekannten Zahlungsabflüsse. Die
+      Generalstaatsanwaltschaft Bamberg nannte am 13. Oktober 2025 mehr als
+      20.000 angegriffene Accounts, rund 1.000 erfolgreiche Anmeldungen und
+      über 150 Accounts mit geänderter Bankverbindung; der tatsächliche
+      Schaden liege bei knapp 1.000 Euro. Die Einschränkung betrifft die von
+      der Bundesagentur selbst gesperrte Online-Änderung von Adress- und
+      Bankdaten, wodurch auch Online-Anträge eingeschränkt waren. Wie die
+      Täter an die Zugangsdaten kamen, nennt die Generalstaatsanwaltschaft
+      nicht.
+    en: >-
+      On 28 March 2025 the agency stated a three-digit number of affected
+      profiles and no known outgoing payments. On 13 October 2025 the Bamberg
+      Public Prosecutor General's Office stated more than 20,000 targeted
+      accounts, about 1,000 successful logins and over 150 accounts with
+      changed bank details; the actual damage is just under 1,000 euros. The
+      restriction concerns the online change of address and bank data, which
+      the agency itself blocked and which also limited online applications.
+      The prosecutor's office does not say how the perpetrators obtained the
+      login data.
+sources:
+  - title: "Online-Accounts der BA aktuell nur eingeschränkt nutzbar"
+    publisher: Bundesagentur für Arbeit
+    url: https://www.arbeitsagentur.de/presse/2025-15-online-accounts-der-ba-aktuell-nur-eingeschraenkt-nutzbar
+    kind: organization
+    publishedOn: "2025-03-28"
+    accessedOn: "2026-12-13"
+  - title: "Tätergruppierung kompromittierte mutmaßlich mehrere tausend Benutzeraccounts der Bundesagentur für Arbeit in Nürnberg"
+    publisher: Generalstaatsanwaltschaft Bamberg
+    url: https://www.justiz.bayern.de/gerichte-und-behoerden/generalstaatsanwaltschaft/bamberg/presse/2025/24.php
+    kind: authority
+    publishedOn: "2025-10-13"
+    accessedOn: "2026-12-13"
+  - title: "Kriminelle wollten Leistungen der Bundesagentur ergaunern"
+    publisher: heise online
+    url: https://www.heise.de/news/Kriminelle-wollten-Leistungen-der-Bundesagentur-ergaunern-10333185.html
+    kind: media
+    publishedOn: "2025-03-29"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

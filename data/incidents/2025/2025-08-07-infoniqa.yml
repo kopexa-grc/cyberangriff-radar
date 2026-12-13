@@ -1,0 +1,90 @@
+id: 2025-08-07-infoniqa
+organization: infoniqa
+title:
+  de: Unbefugter Zugriff auf Systeme von Infoniqa mit Datenabfluss
+  en: Unauthorized access to Infoniqa systems with data exfiltration
+summary:
+  de: >-
+    Der Anbieter von HR- und Lohnsoftware Infoniqa wurde in der Nacht vom 3.
+    auf den 4. August 2025 Ziel eines Cyberangriffs und informierte seine
+    Kunden am 6. August 2025 darüber; inside-it.ch berichtete am 7. August
+    2025. Laut Netzwoche nahm das Unternehmen einen Teil seiner Plattform vom
+    Netz; die Statusseite führte ONE Start Cloud, das Kundenportal
+    myInfoniqa und das Help Center als gestört. Gegenüber heise online
+    erklärte Infoniqa, die technischen Einschränkungen seien bis zum 12.
+    August 2025 behoben worden, die Angreifer hätten über eine
+    Zero-Day-Schwachstelle in der Microsoft-SharePoint-Umgebung Zugriff
+    erlangt und es sei zu einem Datenabfluss gekommen, über den die Kunden am
+    18. August 2025 informiert wurden. Laut heise online bekannte sich die
+    Gruppe Warlock im Darknet zu dem Angriff.
+  en: >-
+    The HR and payroll software provider Infoniqa was the target of a
+    cyberattack in the night of 3 to 4 August 2025 and informed its customers
+    about it on 6 August 2025; inside-it.ch reported on 7 August 2025.
+    According to Netzwoche, the company took part of its platform offline;
+    the status page listed ONE Start Cloud, the customer portal myInfoniqa and
+    the help center as disrupted. Infoniqa told heise online that the
+    technical restrictions had been resolved by 12 August 2025, that the
+    attackers had gained access through a zero-day vulnerability in the
+    Microsoft SharePoint environment and that data had been exfiltrated, of
+    which customers were informed on 18 August 2025. According to heise
+    online, the group Warlock claimed responsibility for the attack on the
+    darknet.
+disclosedOn: "2025-08-07"
+occurred:
+  from: "2025-08-03"
+  to: "2025-08-04"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Nach Angaben von Infoniqa gegenüber heise online ist von rund 30.000
+      Kunden 1 Prozent vom Datenabfluss betroffen, und zwar 300 Kunden in
+      Österreich; Kunden in Deutschland und der Schweiz seien nicht betroffen.
+      Der Zugriff habe sich auf ein Netzwerksegment beschränkt. Die Gruppe
+      Warlock gibt laut heise online an, 165 Gigabyte Daten kopiert zu haben,
+      legte dafür aber keine Belege vor. Laut heise online liegt offenbar eine
+      Lösegeldforderung vor, auf die Infoniqa nicht eingehen will. Eine eigene
+      öffentliche Mitteilung des Unternehmens war am Prüftag nicht abrufbar.
+    en: >-
+      According to Infoniqa's statement to heise online, 1 percent of about
+      30,000 customers are affected by the data exfiltration, namely 300
+      customers in Austria; customers in Germany and Switzerland are said not
+      to be affected. Access was said to be limited to one network segment.
+      According to heise online, the group Warlock claims to have copied 165
+      gigabytes of data but provided no evidence. According to heise online,
+      there apparently is a ransom demand that Infoniqa does not intend to
+      meet. A public statement of the company's own could not be retrieved on
+      the day of review.
+actor:
+  name: Warlock
+  attributedBy: own claim of the group on the darknet, as reported by heise online
+sources:
+  - title: "Services von Infoniqa nach Cyberangriff eingeschränkt"
+    publisher: inside-it.ch
+    url: https://www.inside-it.ch/services-von-infoniqa-nach-cyberangriff-eingeschraenkt-20250807
+    kind: media
+    publishedOn: "2025-08-07"
+    accessedOn: "2026-12-13"
+  - title: "HR-Plattform Infoniqa erleidet einen Cyberangriff"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2025-08-08/hr-plattform-infoniqa-erleidet-einen-cyberangriff
+    kind: media
+    publishedOn: "2025-08-08"
+    accessedOn: "2026-12-13"
+  - title: "IT-Sicherheitsvorfall bei Infoniqa – Ausmaß noch unbekannt"
+    publisher: heise online
+    url: https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Infoniqa-Ausmass-noch-unbekannt-10531133.html
+    kind: media
+    publishedOn: "2025-08-15"
+    accessedOn: "2026-12-13"
+  - title: "Infoniqa-IT-Vorfall: Cyberbande will umfangreich Daten kopiert haben"
+    publisher: heise online
+    url: https://www.heise.de/news/Infoniqa-IT-Vorfall-Cyberbande-will-umfangreich-Daten-kopiert-haben-10553109.html
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

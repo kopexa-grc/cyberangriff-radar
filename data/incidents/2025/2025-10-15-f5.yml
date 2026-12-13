@@ -1,0 +1,60 @@
+id: 2025-10-15-f5
+organization: f5
+title:
+  de: Langfristiger unbefugter Zugriff auf die Entwicklungsumgebung von BIG-IP
+  en: Long-term unauthorized access to the BIG-IP development environment
+summary:
+  de: >-
+    F5 teilte am 15. Oktober 2025 in einer Meldung an die US-Börsenaufsicht
+    SEC mit, am 9. August 2025 erfahren zu haben, dass ein Angreifer
+    langfristigen, dauerhaften Zugriff auf bestimmte Systeme des Unternehmens
+    hatte, darunter die Produktentwicklungsumgebung für BIG-IP und eine
+    Plattform für technisches Wissensmanagement. Nach Angaben des
+    Unternehmens wurden Dateien abgezogen, die zum Teil Abschnitte des
+    BIG-IP-Quellcodes enthielten; einige Dateien enthielten Konfigurations-
+    oder Implementierungsinformationen eines kleinen Prozentsatzes der
+    Kunden. F5 beschreibt den Angreifer als hochentwickelten staatlichen
+    Akteur. Das US-Justizministerium hatte am 12. September 2025 einen
+    Aufschub der Veröffentlichung für gerechtfertigt erklärt. Nach Angaben
+    des Unternehmens hatte der Vorfall keine wesentlichen Auswirkungen auf
+    den Geschäftsbetrieb.
+  en: >-
+    F5 disclosed on 15 October 2025 in a filing with the US Securities and
+    Exchange Commission that it had learned on 9 August 2025 that a threat
+    actor had long-term, persistent access to certain company systems,
+    including the BIG-IP product development environment and an engineering
+    knowledge management platform. According to the company, files were
+    exfiltrated, some of which contained portions of the BIG-IP source code;
+    some files contained configuration or implementation information for a
+    small percentage of customers. F5 describes the attacker as a highly
+    sophisticated nation-state threat actor. On 12 September 2025, the US
+    Department of Justice had determined that a delay in public disclosure
+    was warranted. According to the company, the incident has not had a
+    material impact on its operations.
+disclosedOn: "2025-10-15"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Den Beginn des Zugriffs und den Namen des Angreifers nennt die Meldung
+      nicht; F5 spricht von einem staatlichen Akteur, ohne einen Staat zu
+      nennen. Die Zahl der Kunden, deren Konfigurations- oder
+      Implementierungsinformationen in den abgezogenen Dateien enthalten
+      waren, beziffert das Unternehmen nur als kleinen Prozentsatz.
+    en: >-
+      The filing does not state when the access began or name the attacker; F5
+      speaks of a nation-state actor without naming a state. The company
+      quantifies the customers whose configuration or implementation
+      information was contained in the exfiltrated files only as a small
+      percentage.
+sources:
+  - title: "Form 8-K, Item 1.05: Material Cybersecurity Incidents"
+    publisher: F5
+    url: https://www.sec.gov/Archives/edgar/data/1048695/000104869525000149/ffiv-20251015.htm
+    kind: organization
+    publishedOn: "2025-10-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

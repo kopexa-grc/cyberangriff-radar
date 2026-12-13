@@ -1,0 +1,66 @@
+id: 2026-12-10-electro-depot
+organization: electro-depot
+title:
+  de: Unbefugter Zugriff auf Kundendaten des Onlineshops electrodepot.fr
+  en: Unauthorized access to customer data of the online shop electrodepot.fr
+summary:
+  de: >-
+    Der französische Elektronikhändler Electro Dépôt informierte am 10.
+    Dezember 2026 betroffene Kunden per E-Mail darüber, dass seine Website
+    electrodepot.fr Ziel eines Cyberangriffs war. Betroffen sind nach Angaben
+    des Unternehmens Name, Vorname, E-Mail-Adresse, Geburtsdatum,
+    Telefonnummer, Bestelldetails, Rechnungs- und Lieferadressen sowie die
+    Zahlungsart, die letzten vier Ziffern und das Ablaufdatum verwendeter
+    Bankkarten und die Nummern und Codes von Electro-Dépôt-Geschenkkarten.
+    Die Passwörter der Kundenkonten sind nicht betroffen. Das Unternehmen
+    deaktivierte die Geschenkkarten vorsorglich, meldete den Vorfall der CNIL
+    und erstattete Anzeige. Laut Selectra fand der Angriff am 27. und 28.
+    November 2026 statt und wurde am 30. November entdeckt.
+  en: >-
+    The French electronics retailer Electro Dépôt informed affected customers
+    by email on 10 December 2026 that its website electrodepot.fr had been
+    the target of a cyberattack. According to the company, surname, first
+    name, email address, date of birth, telephone number, order details,
+    billing and delivery addresses as well as the payment method, the last
+    four digits and the expiry date of bank cards used and the numbers and
+    codes of Electro Dépôt gift cards are affected. The passwords of customer
+    accounts are not affected. The company deactivated the gift cards as a
+    precaution, reported the incident to CNIL and filed a criminal complaint.
+    According to Selectra, the attack took place on 27 and 28 November 2026
+    and was detected on 30 November.
+disclosedOn: "2026-12-10"
+occurred:
+  from: "2026-11-27"
+  to: "2026-11-28"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden hat das Unternehmen nicht genannt. Die
+      Daten des Angriffs (27. und 28. November 2026) und der Entdeckung (30.
+      November) stammen von Selectra; die Mitteilung des Unternehmens nennt
+      sie nicht. Geschenkkarten von Illicado sind nach Angaben des
+      Unternehmens nicht betroffen, ebenso wenig Daten von Partnern und
+      Lieferanten.
+    en: >-
+      The company has not stated the number of affected customers. The dates
+      of the attack (27 and 28 November 2026) and of its detection (30
+      November) come from Selectra; the company's notice does not state them.
+      According to the company, Illicado gift cards are not affected, nor is
+      data of partners and suppliers.
+sources:
+  - title: "FAQ incident données clients"
+    publisher: Electro Dépôt
+    url: https://www.electrodepot.fr/faq-incident-donnees-clients
+    kind: organization
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattaque chez Electro Dépôt : cartes cadeaux bloquées, données bancaires et de contact exposées"
+    publisher: Selectra
+    url: https://selectra.info/telecom/actualites/marche/electro-depot-cyberattaque-2026-cartes-cadeaux
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

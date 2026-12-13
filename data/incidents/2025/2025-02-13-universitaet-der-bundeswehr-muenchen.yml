@@ -1,0 +1,63 @@
+id: 2025-02-13-universitaet-der-bundeswehr-muenchen
+organization: universitaet-der-bundeswehr-muenchen
+title:
+  de: Unbefugter Zugriff auf zentrale IT-Dienste der Universität der Bundeswehr München
+  en: Unauthorized access to central IT services of the Bundeswehr University Munich
+summary:
+  de: >-
+    Das Handelsblatt berichtete am 13. Februar 2025 über einen Angriff auf die
+    Universität der Bundeswehr München, der am 23. Januar 2025 festgestellt
+    wurde. Das Kommando Cyber- und Informationsraum der Bundeswehr bestätigte
+    den Vorfall laut Handelsblatt auf Anfrage und erklärte, die Netze der
+    Bundeswehr seien nicht betroffen und nach aktuellem Kenntnisstand seien
+    keine Daten gelöscht oder unzulässig verschlüsselt worden. Laut dem Bericht
+    verschafften sich die Angreifer mit einer geleakten Nutzerkennung Zugang zu
+    den zentralen IT-Diensten der Universität. Betroffene wurden per E-Mail
+    informiert, dass signifikante Datenmengen aus verschiedenen Bereichen
+    kopiert worden oder abgeflossen seien.
+  en: >-
+    On 13 February 2025, Handelsblatt reported an attack on the Bundeswehr
+    University Munich that was detected on 23 January 2025. According to
+    Handelsblatt, the Bundeswehr's Cyber and Information Domain Command
+    confirmed the incident on request and stated that the Bundeswehr's networks
+    were not affected and that, according to current knowledge, no data had
+    been deleted or unlawfully encrypted. According to the report, the
+    attackers gained access to the university's central IT services with a
+    leaked user ID. Those affected were informed by email that significant
+    amounts of data from various areas had been copied or had leaked.
+disclosedOn: "2025-02-13"
+occurred:
+  from: "2025-01"
+attackTypes: [unauthorized-access, data-breach]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      Laut Handelsblatt sind unter anderem Klarnamen und Passwörter,
+      dienstliche und hinterlegte private E-Mail-Adressen, Log-in-Daten und
+      Kursinhalte betroffen, außerdem private Konto- und Handynummern sowie
+      Adressen. Eine Zahl der Betroffenen nennt der Bericht nicht. Eine eigene
+      Mitteilung der Universität wurde nicht gefunden; die Bestätigung des
+      Kommandos ist nur über den Medienbericht belegt.
+    en: >-
+      According to Handelsblatt, the affected data includes real names and
+      passwords, official and stored private email addresses, login data and
+      course content, as well as private bank account and mobile numbers and
+      addresses. The report gives no number of people affected. No statement by
+      the university itself was found; the confirmation by the command is
+      documented only through the media report.
+sources:
+  - title: "Cyberkriminalität: Hackerangriff auf die Universität der Bundeswehr"
+    publisher: Handelsblatt
+    url: https://www.handelsblatt.com/politik/deutschland/cyberkriminalitaet-hackerangriff-auf-die-universitaet-der-bundeswehr/100107638.html
+    kind: media
+    publishedOn: "2025-02-13"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheitsmeldungen (14.2.2024)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/?p=308575
+    kind: media
+    publishedOn: "2025-02-14"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

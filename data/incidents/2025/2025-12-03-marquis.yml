@@ -1,0 +1,57 @@
+id: 2025-12-03-marquis
+organization: marquis
+title:
+  de: Ransomware-Angriff auf Marquis mit Diebstahl von Bankkundendaten
+  en: Ransomware attack on Marquis with theft of bank customer data
+summary:
+  de: >-
+    Der texanische Anbieter von Marketing- und Compliance-Software Marquis
+    informierte laut TechCrunch vom 3. Dezember 2025 Dutzende Banken und
+    Kreditgenossenschaften in den USA über einen Datendiebstahl. In Meldungen
+    an mehrere US-Bundesstaaten bezeichnete das Unternehmen den Vorfall vom
+    14. August 2025 als Ransomware-Angriff, bei dem Angreifer eine
+    Schwachstelle in seiner SonicWall-Firewall ausnutzten. Gestohlen wurden
+    laut TechCrunch Namen, Geburtsdaten, Postanschriften, Konto- und
+    Kartennummern sowie Sozialversicherungsnummern von Kunden der
+    Finanzinstitute. Eine Anfrage von TechCrunch beantwortete Marquis bis zur
+    Veröffentlichung nicht.
+  en: >-
+    According to TechCrunch on 3 December 2025, the Texas-based marketing and
+    compliance software provider Marquis notified dozens of banks and credit
+    unions in the United States of a data theft. In notices to several US
+    states, the company described the incident of 14 August 2025 as a
+    ransomware attack in which attackers exploited a vulnerability in its
+    SonicWall firewall. According to TechCrunch, names, dates of birth, postal
+    addresses, bank account and card numbers and Social Security numbers of
+    the financial institutions' customers were stolen. Marquis did not respond
+    to a request from TechCrunch before publication.
+disclosedOn: "2025-12-03"
+occurred:
+  from: "2025-08-14"
+attackTypes: [ransomware, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      TechCrunch nennt auf Grundlage der Meldungen in Iowa, Maine, Texas,
+      Massachusetts und New Hampshire mindestens 400.000 bestätigte
+      Betroffene, davon mindestens 354.000 in Texas, und erwartet eine höhere
+      Zahl. Als betroffenes Institut wird nur die Maine State Credit Union
+      genannt. Ob Lösegeld gezahlt wurde, ist nicht bekannt. Marquis nannte
+      keine Angreifergruppe.
+    en: >-
+      Based on the notices in Iowa, Maine, Texas, Massachusetts and New
+      Hampshire, TechCrunch states at least 400,000 confirmed affected people,
+      at least 354,000 of them in Texas, and expects the number to rise. Only
+      Maine State Credit Union is named as an affected institution. Whether a
+      ransom was paid is not known. Marquis did not name an attacker group.
+sources:
+  - title: "Fintech firm Marquis alerts dozens of US banks and credit unions of a data breach after ransomware attack"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2025/12/03/fintech-firm-marquis-alerts-dozens-of-us-banks-and-credit-unions-of-a-data-breach-after-ransomware-attack/
+    kind: media
+    publishedOn: "2025-12-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

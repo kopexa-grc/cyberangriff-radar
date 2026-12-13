@@ -1,0 +1,49 @@
+id: 2026-12-08-orient-master
+organization: orient-master
+title:
+  de: Unbefugter Zugriff auf Bestelldaten im Online-Shop go asia
+  en: Unauthorized access to order data in the go asia online shop
+summary:
+  de: >-
+    Die Orient Master GmbH, Betreiberin des Online-Shops go asia, machte laut
+    Borns IT- und Windows-Blog einen Sicherheitsvorfall öffentlich. Demnach
+    verschafften sich Unbefugte am 30. November 2026 über eine Sicherheitslücke
+    im Webshop Zugriff auf Bestelldaten. Das Unternehmen erfuhr nach eigenen
+    Angaben am 4. Dezember 2026 davon, nahm den Shop vom Netz, schloss die
+    Lücke und erneuerte alle Zugangsdaten und Sicherheitsschlüssel. Alle Kunden
+    wurden vorsorglich informiert. Ob Kundendaten konkret betroffen sind, war
+    zum Zeitpunkt der Mitteilung noch nicht festgestellt.
+  en: >-
+    According to Borns IT- und Windows-Blog, Orient Master GmbH, operator of
+    the go asia online shop, made a security incident public. Unauthorized
+    persons accordingly gained access to order data on 30 November 2026 through
+    a vulnerability in the web shop. According to the company, it learned of
+    this on 4 December 2026, took the shop offline, closed the vulnerability
+    and renewed all access credentials and security keys. All customers were
+    informed as a precaution. Whether customer data is actually affected had
+    not yet been determined at the time of the notice.
+disclosedOn: "2026-12-08"
+occurred:
+  from: "2026-11-30"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden und Bestellungen nennt die Quelle nicht.
+      Die Sicherheitsmitteilung des Unternehmens selbst war am 13. Dezember
+      2026 nicht abrufbar; die Angaben stammen aus dem Bericht darüber.
+    en: >-
+      The source does not state the number of affected customers and orders.
+      The company's own security notice could not be retrieved on 13 December
+      2026; the information comes from the report about it.
+sources:
+  - title: "Cyberangriff auf Online-Shop von GoAsia (OrientMaster GmbH); Frisch-Shop mit Malware infiziert"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/08/cyberangriff-auf-online-shop-von-goasia-orientmaster-gmbh-frisch-shop-mit-malware-infiziert/
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

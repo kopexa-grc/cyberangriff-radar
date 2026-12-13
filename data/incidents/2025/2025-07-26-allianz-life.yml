@@ -1,0 +1,58 @@
+id: 2025-07-26-allianz-life
+organization: allianz-life
+title:
+  de: Diebstahl personenbezogener Daten aus einem CRM-System von Allianz Life
+  en: Theft of personal data from a CRM system of Allianz Life
+summary:
+  de: >-
+    Der US-Versicherer Allianz Life bestätigte am 26. Juli 2025 gegenüber
+    TechCrunch, dass Angreifer am 16. Juli 2025 Zugriff auf ein cloudbasiertes
+    CRM-System eines Drittanbieters erlangt haben. Nach Angaben des
+    Unternehmens nutzten sie dafür eine Social-Engineering-Technik und
+    erbeuteten personenbezogene Daten der Mehrheit der Kunden sowie von
+    Finanzberatern und ausgewählten Beschäftigten. Laut TechCrunch legte
+    Allianz Life den Vorfall in einer Pflichtmeldung an den Generalstaatsanwalt
+    des US-Bundesstaats Maine offen. Das Unternehmen informierte das FBI und
+    erklärte, es gebe keine Hinweise auf eine Kompromittierung weiterer Systeme
+    in seinem Netzwerk.
+  en: >-
+    The US insurer Allianz Life confirmed to TechCrunch on 26 July 2025 that
+    attackers gained access to a third-party, cloud-based CRM system on 16 July
+    2025. According to the company, they used a social engineering technique
+    and obtained personal data of the majority of its customers as well as of
+    financial professionals and select employees. According to TechCrunch,
+    Allianz Life disclosed the incident in a legally required filing with the
+    attorney general of the US state of Maine. The company notified the FBI and
+    said there was no evidence that other systems on its network had been
+    compromised.
+disclosedOn: "2025-07-26"
+occurred:
+  from: "2025-07-16"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt die Quelle nicht. Allianz Life hat nach
+      Angaben eines Sprechers 1,4 Millionen Kunden und spricht von der
+      Mehrheit dieser Kunden. Die Betroffenen sollten laut der Meldung ab etwa
+      dem 1. August 2025 benachrichtigt werden. Einer Gruppe ordnete das
+      Unternehmen den Angriff nicht zu. Die Bestätigung des Unternehmens liegt
+      nur über den Medienbericht vor.
+    en: >-
+      The source gives no number of people affected. According to a
+      spokesperson, Allianz Life has 1.4 million customers and speaks of the
+      majority of these customers. According to the filing, affected
+      individuals were to be notified from around 1 August 2025. The company
+      did not attribute the attack to a group. The company's confirmation is
+      available only through the media report.
+sources:
+  - title: "Allianz Life says 'majority' of customers' personal data stolen in cyberattack"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2025/07/26/allianz-life-says-majority-of-customers-personal-data-stolen-in-cyberattack/
+    kind: media
+    publishedOn: "2025-07-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

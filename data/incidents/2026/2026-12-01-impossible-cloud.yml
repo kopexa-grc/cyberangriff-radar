@@ -1,0 +1,72 @@
+id: 2026-12-01-impossible-cloud
+organization: impossible-cloud
+title:
+  de: Unbefugter Zugriff auf Kontoinformationen beim Cloud-Speicheranbieter Impossible Cloud
+  en: Unauthorized access to account information at cloud storage provider Impossible Cloud
+summary:
+  de: >-
+    Der Hamburger Cloud-Speicheranbieter Impossible Cloud stellte nach eigenen
+    Angaben am 30. November 2026 verdächtige Aktivitäten in einem
+    Backend-System für die Schlüsselverwaltung fest und deaktivierte am selben
+    Tag um 21:20 Uhr MEZ alle betroffenen S3-Zugriffsschlüssel. Am 1. Dezember
+    2026 machte das Unternehmen den Vorfall auf seiner Statusseite öffentlich;
+    Borns IT- und Windows-Blog berichtete am selben Tag über eine Mitteilung
+    an Kunden nach Art. 33 DSGVO. Nach Angaben des Unternehmens wurde auf
+    Kontoinformationen in den Verwaltungssystemen zugegriffen, etwa
+    Kontonamen, E-Mail-Adressen und Nutzungsdaten, nicht aber auf gespeicherte
+    Objekte; Zugangsdaten für die Konsolen seien nicht betroffen. Die Dienste
+    waren bis zum 2. Dezember 2026 nicht verfügbar, Kunden müssen neue
+    S3-Zugriffsschlüssel und Partner-API-Schlüssel erstellen.
+  en: >-
+    According to its own statements, the Hamburg cloud storage provider
+    Impossible Cloud detected suspicious activity in a backend system used for
+    key management on 30 November 2026 and disabled all affected S3 access
+    keys at 21:20 CET on the same day. On 1 December 2026, the company made
+    the incident public on its status page; Borns IT- und Windows-Blog
+    reported on the same day about a notice to customers under Art. 33 GDPR.
+    According to the company, account information in its administration
+    systems was accessed, such as account names, email addresses and usage
+    data, but stored objects were not; login credentials for the consoles
+    were not affected. The services were unavailable until 2 December 2026,
+    and customers have to create new S3 access keys and partner API keys.
+disclosedOn: "2026-12-01"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen fand nach eigenen Angaben keine Belege dafür, dass
+      S3-Zugriffsschlüssel und geheime Schlüssel offengelegt wurden, konnte
+      dies aber nicht vollständig ausschließen und widerrief deshalb alle
+      möglicherweise betroffenen Schlüssel. Laut der von Borns IT- und
+      Windows-Blog wiedergegebenen Mitteilung enthalten die Kontoinformationen
+      keine Zahlungskartendaten; betroffen sind auch Angaben zu Kundenkonten,
+      die IT-Dienstleister bei dem Anbieter verwalten. Die Zahl der
+      betroffenen Konten und den Zeitpunkt des Zugriffs nennen die Quellen
+      nicht. Die Statusseite meldete die Dienste am 2. Dezember 2026 um 18:34
+      Uhr MEZ als wieder verfügbar.
+    en: >-
+      According to its own statements, the company found no evidence that S3
+      access keys and secret keys were exposed, but could not fully rule this
+      out and therefore revoked all potentially affected keys. According to
+      the notice as reproduced by Borns IT- und Windows-Blog, the account
+      information contains no payment card data; information on customer
+      accounts that IT service providers manage with the provider is also
+      affected. The sources do not state the number of affected accounts or
+      the time of the access. The status page reported the services as
+      available again on 2 December 2026 at 18:34 CET.
+sources:
+  - title: "Scheduled maintenance: S3 access keys temporarily disabled as a security precaution"
+    publisher: Impossible Cloud
+    url: https://status.impossiblecloud.com/incidents/257746
+    kind: organization
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheits-News zum 1.12.2026 (Flightradar 24, Impossible Cloud, Wolters Kluwer etc.)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/01/sicherheits-news-zum-1-12-2026-flightradar-24-impossible-cloud-wolters-kluvers-etc/
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

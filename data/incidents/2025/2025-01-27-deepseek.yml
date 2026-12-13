@@ -1,0 +1,65 @@
+id: 2025-01-27-deepseek
+organization: deepseek
+title:
+  de: Angriffe auf die Dienste von DeepSeek mit Einschränkung der Registrierung
+  en: Attacks on DeepSeek's services with restriction of registrations
+summary:
+  de: >-
+    Das chinesische KI-Unternehmen DeepSeek teilte am 27. Januar 2025 auf
+    seiner Statusseite mit, wegen groß angelegter böswilliger Angriffe auf
+    seine Dienste die Registrierung neuer Nutzer vorübergehend einzuschränken.
+    Bestehende Nutzer konnten sich nach Angaben des Unternehmens wie gewohnt
+    anmelden. Einzelheiten zu den Angriffen nannte DeepSeek laut
+    BleepingComputer und SecurityWeek nicht. Beide Medien gingen von einem
+    DDoS-Angriff aus; BleepingComputer nannte als Ziel die API und den
+    Web-Chat.
+  en: >-
+    The Chinese AI company DeepSeek stated on its status page on 27 January
+    2025 that it was temporarily limiting the registration of new users
+    because of large-scale malicious attacks on its services. According to the
+    company, existing users could log in as usual. According to
+    BleepingComputer and SecurityWeek, DeepSeek gave no details about the
+    attacks. Both outlets assumed a DDoS attack; BleepingComputer named the
+    API and the web chat as the target.
+disclosedOn: "2025-01-27"
+occurred:
+  from: "2025-01-27"
+attackTypes: [other]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Art des Angriffs hat DeepSeek nicht genannt; die Einordnung als
+      DDoS-Angriff ist eine Annahme der Medien. Wie lange die Einschränkung
+      dauerte, nennen die Quellen nicht. Die Mitteilung auf der Statusseite ist
+      dort nicht mehr abrufbar und hier nach den Medienberichten wiedergegeben.
+      Laut CERT-EU beeinträchtigten die Angriffe neue Registrierungen und den
+      Zugriff auf die Website.
+    en: >-
+      DeepSeek did not state the type of attack; the classification as a DDoS
+      attack is an assumption by the media. The sources do not state how long
+      the restriction lasted. The notice on the status page can no longer be
+      retrieved there and is given here as reported by the media. According to
+      CERT-EU, the attacks disrupted new registrations and access to the
+      website.
+sources:
+  - title: "DeepSeek halts new signups amid \"large-scale\" cyberattack"
+    publisher: BleepingComputer
+    url: https://www.bleepingcomputer.com/news/security/deepseek-halts-new-signups-amid-large-scale-cyberattack/
+    kind: media
+    publishedOn: "2025-01-27"
+    accessedOn: "2026-12-13"
+  - title: "DeepSeek Blames Disruption on Cyberattack as Vulnerabilities Emerge"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/deepseek-blames-disruption-on-cyberattack-as-vulnerabilities-emerge/
+    kind: media
+    publishedOn: "2025-01-28"
+    accessedOn: "2026-12-13"
+  - title: "Cyber Brief 25-02 - January 2025"
+    publisher: CERT-EU
+    url: https://www.cert.europa.eu/publications/threat-intelligence/cb25-02/
+    kind: authority
+    publishedOn: "2025-02-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

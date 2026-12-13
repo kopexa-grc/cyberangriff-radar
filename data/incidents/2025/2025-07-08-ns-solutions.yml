@@ -1,0 +1,61 @@
+id: 2025-07-08-ns-solutions
+organization: ns-solutions
+title:
+  de: Unbefugter Zugriff auf Server über eine Zero-Day-Schwachstelle
+  en: Unauthorized access to servers via a zero-day vulnerability
+summary:
+  de: >-
+    NS Solutions, die IT-Tochter von Nippon Steel, teilte am 8. Juli 2025 mit,
+    dass Angreifer eine Zero-Day-Schwachstelle in Netzwerkgeräten des
+    Unternehmens ausgenutzt haben. Nach Angaben des Unternehmens wurde der
+    verdächtige Zugriff auf einen Server am 7. März 2025 entdeckt und der
+    Server vom Netz getrennt. Möglicherweise abgeflossen sind geschäftliche
+    Kontaktdaten von Kunden, Namen und geschäftliche E-Mail-Adressen von
+    Partnern sowie Namen, Abteilungen, Positionen und geschäftliche
+    E-Mail-Adressen von Beschäftigten. Hinweise auf eine Verbreitung der Daten
+    in sozialen Medien oder im Darknet fand das Unternehmen nicht; die für
+    Kunden erbrachten Cloud-Dienste waren nicht betroffen. Das Unternehmen
+    informierte die Polizei und die japanische Datenschutzkommission.
+  en: >-
+    NS Solutions, the IT subsidiary of Nippon Steel, announced on 8 July 2025
+    that attackers had exploited a zero-day vulnerability in the company's
+    network equipment. According to the company, the suspicious access to a
+    server was detected on 7 March 2025 and the server was disconnected from
+    the network. Business contact details of customers, names and business
+    email addresses of partners as well as names, departments, job titles and
+    business email addresses of employees may have been leaked. The company
+    found no signs that the data was spreading on social media or the dark
+    web; the cloud services provided to customers were not affected. The
+    company informed the police and the Japanese Personal Information
+    Protection Commission.
+disclosedOn: "2025-07-08"
+occurred:
+  from: "2025-03-07"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Das Unternehmen spricht von einem möglichen Datenabfluss; ein
+      tatsächlicher Abfluss ist nicht bestätigt. Die Zahl der betroffenen
+      Personen und das betroffene Netzwerkgerät nennen die Quellen nicht. Der
+      7. März 2025 ist der Tag der Entdeckung.
+    en: >-
+      The company speaks of a possible data leak; an actual leak is not
+      confirmed. The sources do not state the number of people affected or the
+      network device concerned. 7 March 2025 is the day of detection.
+sources:
+  - title: "不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ"
+    publisher: NS Solutions
+    url: https://www.nssol.nipponsteel.com/press/2025/20250708_160000.html
+    kind: organization
+    publishedOn: "2025-07-08"
+    accessedOn: "2026-12-13"
+  - title: "Nippon Steel Subsidiary Blames Data Breach on Zero-Day Attack"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/nippon-steel-subsidiary-blames-data-breach-on-zero-day-attack/
+    kind: media
+    publishedOn: "2025-07-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

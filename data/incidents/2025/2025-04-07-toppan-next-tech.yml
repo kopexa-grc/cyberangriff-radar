@@ -1,0 +1,52 @@
+id: 2025-04-07-toppan-next-tech
+organization: toppan-next-tech
+title:
+  de: Ransomware-Angriff auf Toppan Next Tech mit Abfluss von Bankkundendaten
+  en: Ransomware attack on Toppan Next Tech with extraction of bank customer data
+summary:
+  de: >-
+    Die Cyber Security Agency of Singapore (CSA) und die Monetary Authority of
+    Singapore (MAS) teilten am 7. April 2025 mit, dass Toppan Next Tech am
+    Abend des 6. April 2025 einen Ransomware-Angriff an die
+    Datenschutzbehörde Personal Data Protection Commission gemeldet hat. Nach
+    Angaben der Behörden hat der Angreifer Kundeninformationen der DBS Bank
+    und der Niederlassung der Bank of China in Singapur abgezogen.
+    Anmeldedaten von Kunden wurden laut der Mitteilung nicht kompromittiert.
+    Die Banken überwachen die betroffenen Konten verstärkt und informieren die
+    betroffenen Kunden.
+  en: >-
+    The Cyber Security Agency of Singapore (CSA) and the Monetary Authority of
+    Singapore (MAS) announced on 7 April 2025 that Toppan Next Tech had
+    reported a ransomware attack to the Personal Data Protection Commission on
+    the evening of 6 April 2025. According to the authorities, the threat
+    actor extracted customer information of DBS Bank and of the Singapore
+    branch of Bank of China. According to the release, no customer log-in
+    information was compromised. The banks have placed the affected accounts
+    under enhanced monitoring and are contacting the affected customers.
+disclosedOn: "2025-04-07"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung nennt weder die Zahl der betroffenen Kunden noch die Art
+      der Kundeninformationen noch den Zeitpunkt des Angriffs; sie nennt nur
+      den Tag der Meldung an die Datenschutzbehörde.
+    en: >-
+      The release states neither the number of affected customers nor the type
+      of customer information nor the time of the attack; it only gives the
+      day of the report to the data protection authority.
+related:
+  - organization: dbs
+    role: customer
+  - organization: bank-of-china
+    role: customer
+sources:
+  - title: "Ransomware Attack on Toppan Next Tech"
+    publisher: Monetary Authority of Singapore
+    url: https://www.mas.gov.sg/news/media-releases/2025/ransomware-attack-on-toppan-next-tech
+    kind: authority
+    publishedOn: "2025-04-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

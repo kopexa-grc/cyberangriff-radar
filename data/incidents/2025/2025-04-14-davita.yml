@@ -1,0 +1,75 @@
+id: 2025-04-14-davita
+organization: davita
+title:
+  de: Ransomware-Angriff auf den Dialyseanbieter DaVita
+  en: Ransomware attack on dialysis provider DaVita
+summary:
+  de: >-
+    Der Dialyseanbieter DaVita teilte der US-Börsenaufsicht SEC in einer auf
+    den 14. April 2025 datierten Mitteilung mit, am 12. April 2025 einen
+    Ransomware-Angriff bemerkt zu haben, bei dem bestimmte Teile seines
+    Netzwerks verschlüsselt wurden. Das Unternehmen isolierte nach eigenen
+    Angaben betroffene Systeme, zog externe Sicherheitsfachleute hinzu und
+    informierte die Strafverfolgungsbehörden. Die Patientenversorgung lief
+    nach Angaben des Unternehmens weiter, ein Teil des Betriebs war jedoch
+    beeinträchtigt. Laut TechTarget vom 25. August 2025 bestätigte DaVita,
+    dass 2,7 Millionen Personen betroffen sind und dass der Vorfall am 24.
+    März 2025 begann.
+  en: >-
+    Dialysis provider DaVita told the US Securities and Exchange Commission in
+    a filing dated 14 April 2025 that it had become aware on 12 April 2025 of
+    a ransomware attack that encrypted certain elements of its network.
+    According to the company, it isolated affected systems, brought in
+    external security specialists and notified law enforcement. According to
+    the company, patient care continued, but some of its operations were
+    affected. According to TechTarget on 25 August 2025, DaVita confirmed that
+    2.7 million individuals were affected and that the incident began on 24
+    March 2025.
+disclosedOn: "2025-04-14"
+occurred:
+  from: "2025-03-24"
+  to: "2025-04-12"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl von 2,7 Millionen Betroffenen und den Zeitraum vom 24. März bis
+      zum 12. April 2025 nennt TechTarget unter Berufung auf DaVita; die Zahl
+      ist gerundet. Betroffen waren laut dem Bericht Daten aus der
+      Dialyselabor-Datenbank, darunter Namen, Adressen,
+      Sozialversicherungsnummern, Krankenversicherungsdaten, Geburtsdaten,
+      Angaben zu Erkrankungen und bestimmte Laborergebnisse. Laut TechTarget
+      reklamierte die Ransomware-Gruppe Interlock den Angriff für sich; die
+      SEC-Mitteilung nennt keine Täter.
+    en: >-
+      TechTarget gives the figure of 2.7 million affected individuals and the
+      period from 24 March to 12 April 2025 with reference to DaVita; the
+      figure is rounded. According to the report, data from the dialysis labs
+      database was affected, including names, addresses, Social Security
+      numbers, health insurance information, dates of birth, health conditions
+      and certain lab test results. According to TechTarget, the ransomware
+      group Interlock claimed responsibility for the attack; the SEC filing
+      names no perpetrators.
+sources:
+  - title: "Form 8-K, Item 8.01 Other Events"
+    publisher: DaVita (SEC filing)
+    url: https://www.sec.gov/Archives/edgar/data/927066/000119312525079593/d948299d8k.htm
+    kind: organization
+    publishedOn: "2025-04-14"
+    accessedOn: "2026-12-13"
+  - title: "Kidney Dialysis Services Provider DaVita Hit by Ransomware"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/kidney-dialysis-services-provider-davita-hit-by-ransomware/
+    kind: media
+    publishedOn: "2025-04-15"
+    accessedOn: "2026-12-13"
+  - title: "DaVita ransomware attack impacts 2.7M individuals"
+    publisher: TechTarget
+    url: https://www.techtarget.com/healthtechsecurity/news/366629809/DaVita-ransomware-attack-impacts-27M-individuals
+    kind: media
+    publishedOn: "2025-08-25"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

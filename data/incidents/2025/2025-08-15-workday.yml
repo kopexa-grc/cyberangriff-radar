@@ -1,0 +1,64 @@
+id: 2025-08-15-workday
+organization: workday
+title:
+  de: Unbefugter Zugriff auf eine CRM-Plattform eines Drittanbieters bei Workday
+  en: Unauthorized access to a third-party CRM platform at Workday
+summary:
+  de: >-
+    Der Anbieter von Personal- und Finanzsoftware Workday teilte in einem
+    Blogbeitrag mit, dass Angreifer im Zuge einer Social-Engineering-Kampagne
+    auf Informationen in einer CRM-Plattform eines Drittanbieters zugegriffen
+    haben. Laut TechCrunch erschien der Beitrag am späten Freitag, dem 15.
+    August 2025. Nach Angaben des Unternehmens handelt es sich vor allem um
+    allgemein verfügbare geschäftliche Kontaktdaten wie Namen,
+    E-Mail-Adressen und Telefonnummern. Hinweise auf einen Zugriff auf
+    Kundenmandanten oder die darin enthaltenen Daten gibt es laut Workday
+    nicht. Das Unternehmen erklärte, den Zugriff unterbunden und zusätzliche
+    Schutzmaßnahmen eingeführt zu haben.
+  en: >-
+    Workday, a provider of HR and finance software, stated in a blog post that
+    attackers accessed information in a third-party CRM platform in the course
+    of a social engineering campaign. According to TechCrunch, the post was
+    published late on Friday, 15 August 2025. According to the company, the
+    information is mainly commonly available business contact data such as
+    names, email addresses and phone numbers. Workday says there is no
+    indication of access to customer tenants or the data within them. The
+    company said it had cut off the access and added further safeguards.
+disclosedOn: "2025-08-15"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: confirmed
+impact:
+  note:
+    de: >-
+      Der Blogbeitrag trägt kein Datum und nennt weder die Plattform noch die
+      Zahl der Betroffenen oder den Zeitpunkt des Zugriffs. Laut TechCrunch,
+      das sich auf BleepingComputer beruft, wurde der Vorfall am 6. August
+      2025 entdeckt. In der Kampagne geben sich die Angreifer laut Workday per
+      SMS oder Telefon als Mitarbeiter der Personal- oder IT-Abteilung aus.
+      Einen Täter nennt Workday nicht.
+    en: >-
+      The blog post is undated and names neither the platform nor the number
+      of people affected or the time of the access. According to TechCrunch,
+      citing BleepingComputer, the incident was discovered on 6 August 2025.
+      According to Workday, the attackers in this campaign pose as HR or IT
+      staff by text message or phone. Workday does not name a perpetrator.
+sources:
+  - title: "Protecting You From Social Engineering Campaigns: An Update From Workday"
+    publisher: Workday
+    url: https://blog.workday.com/en-us/protecting-you-from-social-engineering-campaigns-update-from-workday.html
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "HR giant Workday says hackers stole personal data in recent breach"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2025/08/18/hr-giant-workday-says-hackers-stole-personal-data-in-recent-breach/
+    kind: media
+    publishedOn: "2025-08-18"
+    accessedOn: "2026-12-13"
+  - title: "Workday: Datenleck beim HR-Software-Anbieter"
+    publisher: heise online
+    url: https://www.heise.de/news/Workday-Datenleck-beim-HR-Software-Anbieter-10540931.html
+    kind: media
+    publishedOn: "2025-08-18"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

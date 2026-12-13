@@ -1,0 +1,52 @@
+id: 2025-04-09-sensata
+organization: sensata
+title:
+  de: Ransomware-Angriff auf Sensata Technologies
+  en: Ransomware attack on Sensata Technologies
+summary:
+  de: >-
+    Sensata Technologies meldete der US-Börsenaufsicht SEC in einer am 9. April
+    2025 eingereichten Mitteilung einen Ransomware-Angriff, bei dem am 6. April
+    2025 bestimmte Geräte im Unternehmensnetzwerk verschlüsselt wurden. Das
+    Unternehmen nahm sein Netzwerk nach eigenen Angaben vom Netz, zog externe
+    Sicherheitsfachleute hinzu und informierte die Strafverfolgungsbehörden.
+    Versand, Wareneingang, Fertigung und weitere unterstützende Funktionen
+    waren vorübergehend beeinträchtigt. Nach Angaben des Unternehmens ergab
+    die vorläufige Untersuchung, dass Dateien aus seiner Umgebung entwendet
+    wurden.
+  en: >-
+    In a filing submitted to the US Securities and Exchange Commission on 9
+    April 2025, Sensata Technologies reported a ransomware attack that
+    encrypted certain devices in the company's network on 6 April 2025.
+    According to the company, it took its network offline, brought in external
+    security specialists and notified law enforcement. Shipping, receiving,
+    manufacturing and other support functions were temporarily affected.
+    According to the company, the preliminary investigation found that files
+    were taken from its environment.
+disclosedOn: "2025-04-09"
+occurred:
+  from: "2025-04-06"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Art und Umfang der entwendeten Dateien, die Täter und den Zeitpunkt der
+      vollständigen Wiederherstellung nennt die Mitteilung nicht. Das
+      Unternehmen erwartete zum Zeitpunkt der Mitteilung keine wesentlichen
+      Auswirkungen auf das Ergebnis des Quartals bis zum 30. Juni 2025.
+    en: >-
+      The filing does not state the type and volume of the files taken, the
+      perpetrators or the time of full restoration. At the time of the filing,
+      the company did not expect a material impact on its results for the
+      quarter ending 30 June 2025.
+sources:
+  - title: "Form 8-K, Item 1.05 Material Cybersecurity Incidents"
+    publisher: Sensata Technologies (SEC filing)
+    url: https://www.sec.gov/Archives/edgar/data/1477294/000147729425000047/st-20250406.htm
+    kind: organization
+    publishedOn: "2025-04-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,76 @@
+id: 2025-03-23-oracle
+organization: oracle
+title:
+  de: Behaupteter Diebstahl von sechs Millionen Datensätzen aus Anmeldeservern der Oracle Cloud
+  en: Claimed theft of six million records from Oracle Cloud login servers
+summary:
+  de: >-
+    Ein Anbieter mit dem Namen rose87168 bot im März 2025 im Forum
+    BreachForums sechs Millionen Datensätze zum Kauf an, die nach seinen
+    Angaben von Single-Sign-on-Anmeldeservern der Oracle Cloud stammen.
+    Darunter sollen verschlüsselte SSO- und LDAP-Passwörter, Java-KeyStore-
+    Dateien und Schlüssel sein. Oracle wies dies zurück: Es habe keinen
+    Einbruch in die Oracle Cloud gegeben, die veröffentlichten Zugangsdaten
+    gehörten nicht zur Oracle Cloud, und kein Kunde der Oracle Cloud habe
+    Daten verloren. The Register berichtete am 8. April 2025, Oracle habe
+    gegenüber einzelnen Kunden einen Zugriff auf einen alten Server mit acht
+    Jahre alten Daten eingeräumt; eine öffentliche Bestätigung gab es danach
+    nicht.
+  en: >-
+    In March 2025, a seller using the name rose87168 offered six million
+    records for sale on the forum BreachForums which, according to the seller,
+    came from single sign-on login servers of Oracle Cloud. They are said to
+    include encrypted SSO and LDAP passwords, Java KeyStore files and keys.
+    Oracle rejected this: there had been no breach of Oracle Cloud, the
+    published credentials were not for Oracle Cloud, and no Oracle Cloud
+    customer had lost any data. The Register reported on 8 April 2025 that
+    Oracle had acknowledged to individual customers that an old server holding
+    eight-year-old data had been accessed; according to that report there was
+    no public confirmation.
+disclosedOn: "2025-03-23"
+attackTypes: [data-breach, unauthorized-access]
+status: denied
+impact:
+  note:
+    de: >-
+      Die Zahl von sechs Millionen Datensätzen ist eine Angabe des Anbieters.
+      SecurityWeek nennt nach dessen Angaben mehr als 140.000 betroffene
+      Mandanten der Oracle Cloud, The Register spricht von Tausenden Kunden.
+      Das Angebot erschien laut The Register am Donnerstag vor dem 23. März
+      2025; ein Datum nennt der Bericht nicht. Der Anbieter gab an, eine
+      Schwachstelle ausgenutzt zu haben; das Sicherheitsunternehmen CloudSEK
+      hält die Ausnutzung von CVE-2021-35587 für möglich. Laut The Register
+      vom 8. April 2025 gab ein Kunde an, es seien auch Anmeldedaten aus dem
+      Jahr 2024 betroffen.
+    en: >-
+      The figure of six million records is the seller's claim. According to
+      the seller's claims as reported by SecurityWeek, more than 140,000
+      Oracle Cloud tenants are affected; The Register speaks of thousands of
+      customers. According to The Register, the listing appeared on the
+      Thursday before 23 March 2025; the report gives no date. The seller said
+      a vulnerability had been exploited; the security firm CloudSEK considers
+      exploitation of CVE-2021-35587 possible. According to The Register of
+      8 April 2025, one customer said login data from 2024 was also affected.
+actor:
+  name: rose87168
+  attributedBy: rose87168 (own claim in a cybercrime forum), as reported by The Register
+sources:
+  - title: "Oracle Cloud says it's not true someone broke into its login servers and stole data"
+    publisher: The Register
+    url: https://www.theregister.com/2025/03/23/oracle_cloud_customers_keys_credentials/
+    kind: media
+    publishedOn: "2025-03-23"
+    accessedOn: "2026-12-13"
+  - title: "Oracle Denies Cloud Breach After Hacker Offers to Sell Data"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/oracle-denies-cloud-breach-after-hacker-offers-to-sell-data/
+    kind: media
+    publishedOn: "2025-03-24"
+    accessedOn: "2026-12-13"
+  - title: "Oracle says its cloud was in fact compromised"
+    publisher: The Register
+    url: https://www.theregister.com/2025/04/08/oracle_cloud_compromised/
+    kind: media
+    publishedOn: "2025-04-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

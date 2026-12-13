@@ -1,0 +1,59 @@
+id: 2026-12-08-international-bancshares
+organization: international-bancshares
+title:
+  de: Abfluss von Kundendaten aus einem externen Cloud-Konto
+  en: Exfiltration of customer data from an offsite cloud account
+summary:
+  de: >-
+    Die US-Bankholding International Bancshares Corporation, Muttergesellschaft
+    der International Bank of Commerce, teilte am 8. Dezember 2026 in einer
+    Meldung an die US-Börsenaufsicht SEC mit, dass ein Angreifer Kundendaten
+    aus einem externen Cloud-Konto abgezogen hat. Nach Angaben des
+    Unternehmens verschaffte sich der Angreifer ab etwa dem 25. November 2026
+    Zugang, indem er sich gegenüber einem Beschäftigten als Mitarbeiter des
+    Unternehmens ausgab, und zog am 25. und 26. November Daten ab. Betroffen
+    sind Namen, Kontonummern, Adressen, Sozialversicherungsnummern und
+    Ausweisnummern von Kunden. Der Angreifer forderte Geld dafür, die Daten
+    nicht zu veröffentlichen. Die Kernsysteme und der Bankbetrieb waren nach
+    Angaben des Unternehmens nicht betroffen, Kundengelder nicht gefährdet.
+  en: >-
+    The US bank holding company International Bancshares Corporation, parent
+    of International Bank of Commerce, stated on 8 December 2026 in a filing
+    with the US Securities and Exchange Commission that a threat actor
+    exfiltrated customer data from an offsite cloud account. According to the
+    company, the threat actor gained access beginning on or about 25 November
+    2026 by impersonating company personnel towards an employee and
+    exfiltrated data on 25 and 26 November. Customer names, account numbers,
+    addresses, Social Security numbers and government ID numbers are
+    affected. The threat actor demanded money in exchange for not publishing
+    the data. According to the company, its core operating systems and the
+    bank's operations were not affected and customer funds were not at risk.
+disclosedOn: "2026-12-08"
+occurred:
+  from: "2026-11-25"
+  to: "2026-11-26"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Das Unternehmen bemerkte den Vorfall am 26. November 2026 und stufte ihn
+      am 2. Dezember 2026 als wesentlich ein. Die Zahl der betroffenen Kunden,
+      die Höhe der Forderung und eine Zahlung nennt die Meldung nicht; die
+      Untersuchung der betroffenen Daten dauerte an.
+    en: >-
+      The company became aware of the incident on 26 November 2026 and
+      determined it to be material on 2 December 2026. The filing does not
+      state the number of customers affected, the amount demanded or any
+      payment; the investigation of the affected data was ongoing.
+sources:
+  - title: "Form 8-K, Item 1.05 Material Cybersecurity Incidents"
+    publisher: International Bancshares Corporation
+    url: https://www.sec.gov/Archives/edgar/data/0000315709/000110465926135614/iboc-20261202x8k.htm
+    kind: organization
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

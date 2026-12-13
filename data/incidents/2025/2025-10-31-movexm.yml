@@ -1,0 +1,61 @@
+id: 2025-10-31-movexm
+organization: movexm
+title:
+  de: Cyberangriff mit Verschlüsselung von Dateien bei moveXM
+  en: Cyberattack with encryption of files at moveXM
+summary:
+  de: >-
+    Der Anbieter von Customer-Experience-Software moveXM wurde nach eigenen
+    Angaben am 26. Oktober 2025 Ziel eines Cyberangriffs. Borns IT- und
+    Windows-Blog berichtete am 31. Oktober 2025 darüber, nachdem ein Leser den
+    Vorfall am Vortag gemeldet hatte. Demnach wurde die gesamte CEM-Plattform
+    einschließlich aller Kundenportale vorsorglich isoliert und abgeschaltet,
+    und das Unternehmen informierte die zuständigen Aufsichtsbehörden. In einer
+    dem Blog am 4. November 2025 übermittelten Stellungnahme erklärte moveXM,
+    der Angriff habe sich auf eine überschaubare Verschlüsselung von Dateien
+    beschränkt und die forensischen Untersuchungen hätten keine Anhaltspunkte
+    für einen Abfluss von Daten ergeben. Alle Systeme wurden nach Angaben des
+    Unternehmens vollständig neu aufgesetzt.
+  en: >-
+    According to its own statement, the customer experience software provider
+    moveXM was the target of a cyberattack on 26 October 2025. Borns IT- und
+    Windows-Blog reported on it on 31 October 2025 after a reader had reported
+    the incident the day before. According to the report, the entire CEM
+    platform including all customer portals was isolated and shut down as a
+    precaution, and the company notified the competent supervisory
+    authorities. In a statement sent to the blog on 4 November 2025, moveXM
+    said the attack had been limited to a manageable encryption of files and
+    that the forensic investigation had found no indications of data
+    exfiltration. According to the company, all systems were completely
+    rebuilt.
+disclosedOn: "2025-10-31"
+occurred:
+  from: "2025-10-26"
+attackTypes: [ransomware]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Angaben des Unternehmens liegen nur als Wiedergabe in Borns IT- und
+      Windows-Blog vor. Das Wort Ransomware verwendet das Unternehmen nicht; es
+      spricht von einer Verschlüsselung von Dateien. Dass kein Datenabfluss
+      festgestellt wurde, ist eine Angabe des Unternehmens. Nach Angaben eines
+      Lesers des Blogs betreibt moveXM das CEM-Portal für die deutschen VW- und
+      Audi-Händler; der Blog hat das nicht überprüft. Die Dauer des Ausfalls
+      nennt die Quelle nicht.
+    en: >-
+      The company's statements are available only as reproduced in Borns IT-
+      und Windows-Blog. The company does not use the word ransomware; it speaks
+      of an encryption of files. That no data exfiltration was found is a
+      statement by the company. According to a reader of the blog, moveXM
+      operates the CEM portal for the German VW and Audi dealers; the blog did
+      not verify this. The source does not state how long the outage lasted.
+sources:
+  - title: "Cyberangriff auf move XM; Dienstleister für alle VW- / Audi-Händler – Teil 2"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/10/31/cyberangriff-auf-move-xm-dienstleister-fuer-alle-vw-audi-haendler/
+    kind: media
+    publishedOn: "2025-10-31"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

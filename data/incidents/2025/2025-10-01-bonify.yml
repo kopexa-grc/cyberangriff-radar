@@ -1,0 +1,60 @@
+id: 2025-10-01-bonify
+organization: bonify
+title:
+  de: Abfluss von Identifizierungsdaten von Bonify-Nutzern
+  en: Leak of identification data of Bonify users
+summary:
+  de: >-
+    Der Betreiber des Bonitätsdienstes Bonify, die Schufa-Tochter Forteil,
+    informierte am 1. Oktober 2025 betroffene Kunden per E-Mail darüber, dass
+    Unbefugte Zugriff auf Identifizierungsdaten erhalten haben. Das Unternehmen
+    bestätigte den Vorfall laut heise online gegenüber dem Magazin c't.
+    Betroffen sind nach dem Bericht Nutzer, die sich per Videoident
+    identifiziert haben; es geht um Ausweisdaten, Adressdaten sowie Fotos oder
+    Videos aus dem Identifizierungsverfahren. Nach Angaben des Unternehmens
+    sind keine Passwörter, Kontoinformationen oder Bonitätsdaten betroffen.
+    Forteil schaltete laut heise online den Hessischen
+    Datenschutzbeauftragten, die BaFin und die Strafverfolgungsbehörden ein.
+  en: >-
+    The operator of the credit score service Bonify, the Schufa subsidiary
+    Forteil, informed affected customers by email on 1 October 2025 that
+    unauthorized persons had gained access to identification data. According
+    to heise online, the company confirmed the incident to the magazine c't.
+    According to the report, users who identified themselves via video
+    identification are affected; the data comprises ID document data, address
+    data and photos or videos from the identification procedure. According to
+    the company, no passwords, bank account information or credit data are
+    affected. According to heise online, Forteil involved the Hessian data
+    protection commissioner, BaFin and the law enforcement authorities.
+disclosedOn: "2025-10-01"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Nutzer und den Zeitpunkt des Zugriffs nannte das
+      Unternehmen laut heise online nicht. Nach Informationen von c't soll es
+      eine Erpressungsforderung der Täter geben; das Unternehmen äußerte sich
+      dazu nicht näher. Nutzer, die sich per eID oder Girokonto identifiziert
+      haben, sind laut Bericht nicht betroffen.
+    en: >-
+      According to heise online, the company did not state the number of
+      affected users or the time of the access. According to c't, the
+      perpetrators are said to have made an extortion demand; the company did
+      not comment on this in detail. According to the report, users who
+      identified themselves via eID or bank account are not affected.
+sources:
+  - title: "Datenschutzvorfall: Identitätsdaten bei Schufa-Tochter Bonify abgeflossen"
+    publisher: heise online
+    url: https://www.heise.de/news/Datenschutzvorfall-Identitaetsdaten-bei-Schufa-Tochter-Bonify-abgeflossen-10689766.html
+    kind: media
+    publishedOn: "2025-10-01"
+    accessedOn: "2026-12-13"
+  - title: "Cybervorfälle: Asahi, Bonify, Renault & Dacia, Oracle, Salesforce"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/10/05/cybervorfaelle-asahi-bonify-renault-dacia-oracle-salesforce/
+    kind: media
+    publishedOn: "2025-10-05"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

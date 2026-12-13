@@ -1,0 +1,62 @@
+id: 2026-12-11-direction-generale-du-tresor
+organization: direction-generale-du-tresor
+title:
+  de: Unbefugter Zugriff auf das Informationssystem der Direction générale du Trésor
+  en: Unauthorized access to the information system of the Direction générale du Trésor
+summary:
+  de: >-
+    Das französische Wirtschafts- und Finanzministerium teilte in einer auf
+    den 11. Dezember 2026 datierten Pressemitteilung mit, dass das
+    Informationssystem der Direction générale du Trésor von einem Cyberangriff
+    betroffen ist. Nach Angaben des Ministeriums nutzte ein böswilliger Akteur
+    in der Nacht vom 9. auf den 10. Dezember eine kürzlich bekannt gewordene
+    kritische Schwachstelle in einer Microsoft-Anwendung aus, um auf das
+    Informationssystem der Direktion zuzugreifen. Dienste wurden für die Dauer
+    der Untersuchungen vorsorglich vom Netz genommen. Die Aufarbeitung erfolgt
+    laut Mitteilung in enger Abstimmung mit den ministeriellen und
+    interministeriellen Stellen für die Sicherheit der Informationssysteme.
+  en: >-
+    The French Ministry of Economy and Finance stated in a press release dated
+    11 December 2026 that the information system of the Direction générale du
+    Trésor is affected by a cyberattack. According to the ministry, a
+    malicious actor exploited a recently disclosed critical vulnerability in a
+    Microsoft application during the night of 9 to 10 December to access the
+    directorate's information system. Services were taken offline as a
+    precaution for the duration of the investigations. According to the
+    release, the work is being carried out in close coordination with the
+    ministerial and interministerial information system security services.
+disclosedOn: "2026-12-11"
+occurred:
+  from: "2026-12-09"
+  to: "2026-12-10"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Pressemitteilung Nr. 1323 ist auf den 11. Dezember 2026 datiert; die
+      Presseseite des Ministeriums und Bonjour la fuite führen sie unter dem
+      12. Dezember 2026. Die Mitteilung nennt weder das betroffene
+      Microsoft-Produkt noch die abgeschalteten Dienste und macht keine
+      Angaben dazu, ob Daten eingesehen oder entwendet wurden.
+    en: >-
+      Press release no. 1323 is dated 11 December 2026; the ministry's press
+      page and Bonjour la fuite list it under 12 December 2026. The release
+      names neither the Microsoft product concerned nor the services taken
+      offline and does not say whether data was viewed or taken.
+sources:
+  - title: "Accès illégitime au système d'information de la direction générale du Trésor"
+    publisher: Ministère de l'Économie, des Finances et de la Souveraineté industrielle, énergétique et numérique
+    url: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/
+    kind: organization
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: Direction Générale du Trésor"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/direction-generale-tresor.png
+    kind: researcher
+    publishedOn: "2026-12-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

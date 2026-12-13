@@ -1,0 +1,66 @@
+id: 2025-08-01-cisco
+organization: cisco
+title:
+  de: Unbefugter Zugriff auf ein CRM-System mit Profildaten von Cisco.com-Nutzern
+  en: Unauthorized access to a CRM system holding profile data of Cisco.com users
+summary:
+  de: >-
+    Cisco teilte am 1. August 2025 mit, dass ein Angreifer einen Mitarbeiter
+    per Voice-Phishing getäuscht und sich so Zugriff auf eine Instanz eines
+    cloudbasierten CRM-Systems eines Drittanbieters verschafft hat. Nach
+    Angaben des Unternehmens wurde der Vorfall am 24. Juli 2025 bekannt. Der
+    Angreifer exportierte einen Teil grundlegender Profildaten von Personen,
+    die ein Benutzerkonto auf Cisco.com registriert hatten: Namen,
+    Organisationsnamen, Adressen, von Cisco vergebene Benutzerkennungen,
+    E-Mail-Adressen, Telefonnummern und Metadaten zum Konto. Vertrauliche
+    Informationen von Unternehmenskunden und Passwörter waren laut Cisco nicht
+    betroffen, ebenso wenig Produkte, Dienste oder andere CRM-Instanzen. Cisco
+    wandte sich an Datenschutzbehörden und benachrichtigte betroffene Nutzer,
+    soweit gesetzlich vorgeschrieben.
+  en: >-
+    Cisco announced on 1 August 2025 that an attacker had deceived an employee
+    through voice phishing and thereby gained access to one instance of a
+    third-party, cloud-based CRM system. According to the company, it became
+    aware of the incident on 24 July 2025. The attacker exported a subset of
+    basic profile information of individuals who had registered a user account
+    on Cisco.com: names, organization names, addresses, Cisco-assigned user
+    IDs, email addresses, phone numbers and account metadata. According to
+    Cisco, confidential information of organizational customers and passwords
+    were not affected, nor were products, services or other CRM instances.
+    Cisco engaged with data protection authorities and notified affected users
+    where required by law.
+disclosedOn: "2025-08-01"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Nutzer und den Anbieter des CRM-Systems nennt
+      Cisco nicht. Den Zeitpunkt des Zugriffs nennt die Mitteilung nicht, nur
+      das Bekanntwerden am 24. Juli 2025. In einer Aktualisierung vom 3.
+      Oktober 2025 erklärte Cisco, es gebe keine Hinweise darauf, dass der
+      Angreifer mehr Informationen erlangt hat als im Juli 2025 festgestellt.
+      Einen Täter nennt Cisco nicht.
+    en: >-
+      Cisco does not state the number of affected users or the vendor of the
+      CRM system. The statement does not give the time of the access, only
+      that Cisco became aware of it on 24 July 2025. In an update of 3 October
+      2025, Cisco said there was no evidence that the attacker had obtained
+      more information than assessed in July 2025. Cisco does not name a
+      perpetrator.
+sources:
+  - title: "Cisco Event Response: Vishing Attack Impacting Third-Party CRM System"
+    publisher: Cisco
+    url: https://sec.cloudapps.cisco.com/security/center/resources/CRM-vishing
+    kind: organization
+    publishedOn: "2025-08-01"
+    accessedOn: "2026-12-13"
+  - title: "Cisco Says User Data Stolen in CRM Hack"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/cisco-says-user-data-stolen-in-crm-hack/
+    kind: media
+    publishedOn: "2025-08-05"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

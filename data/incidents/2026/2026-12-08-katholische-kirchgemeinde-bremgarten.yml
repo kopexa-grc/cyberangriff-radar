@@ -1,0 +1,61 @@
+id: 2026-12-08-katholische-kirchgemeinde-bremgarten
+organization: katholische-kirchgemeinde-bremgarten
+title:
+  de: Unbefugter Zugriff auf die Serverplattform und Diebstahl personenbezogener Daten
+  en: Unauthorized access to the server platform and theft of personal data
+summary:
+  de: >-
+    Unbefugte haben auf die Serverplattform der Römisch-Katholischen
+    Kirchgemeinde Bremgarten zugegriffen und elektronisch gespeicherte Daten
+    gestohlen. Das teilte die Kirchenpflege laut einem Bericht des Bremgarter
+    Bezirks-Anzeigers vom 8. Dezember 2026 mit. Betroffen sind nach ihren
+    Angaben Daten von Mitarbeitenden, Stimmberechtigten, Firmlingen und deren
+    Eltern sowie Klassenlisten des Religionsunterrichts. Der Zugriff wurde
+    demnach unterbunden und die ausgenutzte Schwachstelle geschlossen. Die
+    Kirchgemeinde erstattete Anzeige bei der Kantonspolizei Aargau und
+    informierte unter anderem die Datenschutzbeauftragten von Kanton und Bund
+    sowie das Bundesamt für Cybersicherheit.
+  en: >-
+    Unauthorized persons accessed the server platform of the Roman Catholic
+    parish of Bremgarten and stole electronically stored data. The parish
+    council announced this according to a report by the Bremgarter
+    Bezirks-Anzeiger of 8 December 2026. According to the council, data of
+    employees, voters, confirmation candidates and their parents as well as
+    class lists of religious education are affected. According to the report,
+    the access was stopped and the exploited vulnerability was closed. The
+    parish filed a complaint with the Aargau cantonal police and informed,
+    among others, the cantonal and federal data protection commissioners and
+    the Federal Office for Cybersecurity.
+disclosedOn: "2026-12-08"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Nach Angaben der Kirchenpflege geht es um Namen und Adressen, möglicherweise
+      auch um Geburtsdaten, E-Mail-Adressen und Telefonnummern; die
+      Klassenlisten enthalten Namen, Klasse und Konfession. Notizen aus
+      Seelsorgegesprächen sind nicht betroffen. Eine Zahl der Betroffenen
+      nennt der Bericht nicht; der Umfang wird noch untersucht. Hinweise auf
+      einen Missbrauch der Daten gibt es danach bisher nicht. Die
+      Kirchgemeinde erfuhr laut Bericht am Montag vor der Veröffentlichung von
+      dem Vorfall; den Zeitpunkt des Zugriffs nennt er nicht.
+    en: >-
+      According to the parish council, names and addresses are concerned,
+      possibly also dates of birth, email addresses and telephone numbers; the
+      class lists contain name, class and denomination. Notes from pastoral
+      conversations are not affected. The report gives no number of people
+      affected; the extent is still being investigated. According to the
+      report, there are no indications so far that the data has been misused.
+      According to the report, the parish learned of the incident on the
+      Monday before publication; it does not state when the access took place.
+sources:
+  - title: "Cyberangriff auf die Kirchgemeinde"
+    publisher: Bremgarter Bezirks-Anzeiger
+    url: https://bremgarterbezirksanzeiger.ch/cyberangriff-auf-die-kirchgemeinde
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

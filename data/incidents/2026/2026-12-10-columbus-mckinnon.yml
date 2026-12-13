@@ -1,0 +1,65 @@
+id: 2026-12-10-columbus-mckinnon
+organization: columbus-mckinnon
+title:
+  de: Unbefugter Zugriff und Abfluss vertraulicher Unternehmensdaten
+  en: Unauthorized access and exfiltration of confidential company data
+summary:
+  de: >-
+    Das US-Unternehmen Columbus McKinnon teilte am 10. Dezember 2026 in einer
+    Meldung an die US-Börsenaufsicht SEC mit, dass
+    es am 3. Dezember 2026 verdächtige Aktivitäten festgestellt hat, bei
+    denen eine unbefugte dritte Partei auf bestimmte Informationssysteme
+    zugriff. Nach Angaben des Unternehmens wurden Dateien und Daten mit
+    geschäftlich sensiblen und vertraulichen Informationen abgezogen,
+    darunter Dateien aus der Kollaborationsumgebung des Unternehmens. Der
+    reguläre Geschäftsbetrieb und die Auftragsabwicklung waren zum Zeitpunkt
+    der Meldung nicht beeinträchtigt. Das Unternehmen zog externe
+    Sicherheitsfachleute hinzu und informierte Strafverfolgungsbehörden und
+    Versicherer.
+  en: >-
+    The US company Columbus
+    McKinnon stated on 10 December 2026 in a filing with the US Securities
+    and Exchange Commission that on 3 December 2026 it detected suspicious
+    activity involving access to certain of its information systems by an
+    unauthorized third party. According to the company, files and data
+    containing commercially sensitive and confidential information were
+    exfiltrated, including files from the company's collaborative
+    environment. Regular business operations and the ability to fulfill
+    orders were not impacted at the time of the filing. The company engaged
+    external cybersecurity experts and notified law enforcement and its
+    insurance carriers.
+disclosedOn: "2026-12-10"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Art und Umfang der abgezogenen Daten wurden zum Zeitpunkt der Meldung
+      noch untersucht; das Unternehmen nennt weder die Angreifer noch den
+      Zugriffsweg. Columbus McKinnon erwartet keine wesentlichen Auswirkungen
+      auf Geschäft und Finanzlage, prüft betriebliche Auswirkungen aber
+      weiter und kündigte an, Betroffene und Aufsichtsbehörden zu
+      benachrichtigen.
+    en: >-
+      The scope and nature of the exfiltrated data were still under
+      investigation at the time of the filing; the company names neither the
+      attackers nor the means of access. Columbus McKinnon does not expect a
+      material impact on its business or financial condition, but continues
+      to assess operational impacts and said it would notify affected parties
+      and regulators.
+sources:
+  - title: "Form 8-K, Item 8.01 Other Events"
+    publisher: Columbus McKinnon
+    url: https://www.sec.gov/Archives/edgar/data/1005229/000100522926000075/cmco-20261210.htm
+    kind: organization
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "Columbus McKinnon reports cybersecurity incident, business operations unaffected"
+    publisher: Investing.com
+    url: https://uk.investing.com/news/stock-market-news/columbus-mckinnon-reports-cybersecurity-incident-business-operations-unaffected-93CH-5031030
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

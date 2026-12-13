@@ -1,0 +1,57 @@
+id: 2026-12-02-liftstar
+organization: liftstar
+title:
+  de: Cyberangriff mit Abfluss von Kunden- und Mitarbeiterdaten
+  en: Cyberattack with exfiltration of customer and employee data
+summary:
+  de: >-
+    Die Kölner Liftstar Gruppe, ein Anbieter von Treppenliften, ist nach
+    eigenen Angaben Ziel eines kriminellen Cyberangriffs geworden, bei dem
+    Daten von Kunden und Mitarbeitenden kopiert wurden. Öffentlich wurde der
+    Vorfall am 2. Dezember 2026 durch Borns IT- und Windows-Blog, dem ein
+    Leser das Informationsschreiben des Unternehmens vorlegte. Nach Angaben
+    des Unternehmens hat die Kriminalpolizei die Kopien im Zuge von
+    Ermittlungen beschlagnahmt; es gebe aber Hinweise, dass weitere, bisher
+    nicht beschlagnahmte Kopien bei den Tätern verblieben sind. Das
+    Unternehmen erklärte, den Zugangsweg geschlossen, die Behörden
+    eingeschaltet und Kunden und Mitarbeitende direkt informiert zu haben.
+  en: >-
+    The Cologne-based Liftstar Group, a provider of stairlifts, has
+    according to its own statement become the target of a criminal
+    cyberattack in which data of customers and employees was copied. The
+    incident became public on 2 December 2026 through Borns IT- und
+    Windows-Blog, to which a reader had submitted the company's notification
+    letter. According to the company, the criminal police seized the copies
+    in the course of investigations; however, there are indications that
+    further copies not yet seized remain with the perpetrators. The company
+    stated that it had closed the access route, called in the authorities
+    and informed customers and employees directly.
+disclosedOn: "2026-12-02"
+attackTypes: [data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Zeitpunkt des Angriffs, Art der Daten und Zahl der Betroffenen nennen
+      die Quellen nicht. Die Mitteilung des Unternehmens auf seiner Website
+      trägt kein Datum. Laut dem Leser des Blogs stammen seine Daten aus
+      einem rund 15 Jahre alten Angebot.
+    en: >-
+      The sources do not state the time of the attack, the type of data or
+      the number of affected persons. The company's notice on its website is
+      undated. According to the blog's reader, his data stems from a quote
+      about 15 years old.
+sources:
+  - title: "Informationen zum Cyberangriff"
+    publisher: Liftstar
+    url: https://www.liftstar.de/cyber-security
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Sicherheits-News zum 2.12.2026 (IONOS Cloud, 2FA-Apps mit Malware etc.)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/02/sicherheits-news-zum-2-12-2026-ionos-cloud-2fa-apps-mit-malware-etc/
+    kind: media
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

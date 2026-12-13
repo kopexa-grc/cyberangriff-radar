@@ -1,0 +1,66 @@
+id: 2026-12-07-helsana
+organization: helsana
+title:
+  de: Unbefugter Zugriff auf Kundenkonten im Portal myHelsana
+  en: Unauthorized access to customer accounts in the myHelsana portal
+summary:
+  de: >-
+    Am 4. Dezember 2026 griffen Unbekannte unberechtigt auf einzelne
+    Kundenkonten des Portals myHelsana der Krankenversicherung Helsana zu;
+    20 Minuten berichtete darüber am 7. Dezember 2026. Nach Angaben von
+    Helsana waren rund 100 Nutzerinnen und Nutzer betroffen, es wurden
+    persönliche Daten heruntergeladen. Die Logindaten beschafften sich die
+    Angreifer laut Helsana nicht bei Helsana, sondern über eine
+    Phishing-Kampagne bei den Kunden selbst. Helsana nahm myHelsana am
+    Nachmittag des 4. Dezember vorsorglich offline; am 7. Dezember war das
+    Portal laut einem Sprecher wieder online. Die Betroffenen wurden nach
+    Angaben des Unternehmens direkt informiert und müssen ihre Passwörter
+    zurücksetzen.
+  en: >-
+    On 4 December 2026, unknown persons gained unauthorized access to
+    individual customer accounts of myHelsana, the portal of the health
+    insurer Helsana; 20 Minuten reported on it on 7 December 2026. According
+    to Helsana, about 100 users were affected and personal data was
+    downloaded. According to Helsana, the attackers did not obtain the login
+    data from Helsana but through a phishing campaign aimed at the customers
+    themselves. Helsana took myHelsana offline as a precaution on the
+    afternoon of 4 December; according to a spokesperson, the portal was back
+    online on 7 December. According to the company, the affected persons were
+    informed directly and have to reset their passwords.
+disclosedOn: "2026-12-07"
+occurred:
+  from: "2026-12-04"
+attackTypes: [account-takeover, data-breach]
+vector: phishing
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Helsana nennt rund 100 betroffene Nutzerinnen und Nutzer; die Zahl ist
+      gerundet. Welche persönlichen Daten heruntergeladen wurden, nennen die
+      Berichte nicht. Helsana betont laut 20 Minuten, selbst nicht gehackt
+      worden zu sein. Die Angaben von Helsana sind über Medienberichte
+      überliefert; eine eigene Mitteilung des Unternehmens wurde nicht
+      gefunden.
+    en: >-
+      Helsana states about 100 affected users; the figure is rounded. The
+      reports do not say which personal data was downloaded. According to
+      20 Minuten, Helsana stresses that it was not hacked itself. Helsana's
+      statements are conveyed by media reports; no notice published by the
+      company itself was found.
+sources:
+  - title: "Helsana-Konten gesperrt: Kunden können sich seit Freitag nicht einloggen"
+    publisher: 20 Minuten
+    url: https://www.20min.ch/story/cyberangriffe-helsana-konten-voruebergehend-gesperrt-einige-wurden-gehackt-103680994
+    kind: media
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+  - title: "Phisher erlangen Zugriff auf Helsana Konten"
+    publisher: SwissCybersecurity.net
+    url: https://www.swisscybersecurity.net/news/2026-12-08/phisher-erlangen-zugriff-auf-helsana-konten
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,55 @@
+id: 2026-12-09-idemitsu-kosan
+organization: idemitsu-kosan
+title:
+  de: Unbefugter Zugriff auf den Carsharing-Dienst idemitsu Auto Share
+  en: Unauthorized access to the car sharing service idemitsu Auto Share
+summary:
+  de: >-
+    Idemitsu Kosan teilte am 9. Dezember 2026 mit, dass der Dienst „idemitsu
+    Auto Share“ von Dritten unbefugt angegriffen wurde und personenbezogene
+    Daten von Kunden nach außen gelangt sind. Nach Angaben des Unternehmens
+    wurde am 29. November 2026 ein ungewöhnlicher Zugriff erkannt und am 3.
+    Dezember der Datenabfluss bestätigt. Betroffen sind 2.997 Datensätze,
+    davon 1.523 von Mitgliedern und 1.474 von Personen, die als Notfallkontakt
+    eingetragen waren. Sie enthalten unter anderem Namen, Geburtsdaten,
+    Anschriften, Telefonnummern, E-Mail-Adressen und Führerscheinnummern. Der
+    Dienst ist seit dem 3. Dezember 2026 vorübergehend eingestellt.
+  en: >-
+    Idemitsu Kosan announced on 9 December 2026 that the service "idemitsu
+    Auto Share" was subject to unauthorized access by third parties and that
+    personal data of customers was leaked. According to the company, unusual
+    access was detected on 29 November 2026 and the data leak was confirmed on
+    3 December. 2,997 records are affected, 1,523 of them of members and 1,474
+    of people registered as emergency contacts. They include names, dates of
+    birth, addresses, telephone numbers, email addresses and driving licence
+    numbers, among other data. The service has been temporarily suspended
+    since 3 December 2026.
+disclosedOn: "2026-12-09"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  recordsAffected: 2997
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Bei einem Teil der Kunden gelangten zusätzlich die Kreditkartenmarke und
+      die letzten vier Ziffern der Kartennummer nach außen. Ein Abfluss von
+      Führerscheinfotos oder vollständigen Kreditkartennummern ist nach
+      Angaben des Unternehmens nicht bestätigt. Die Mitteilung ist als erste
+      Meldung bezeichnet und nennt weder den Zugriffsweg noch einen Termin für
+      die Wiederaufnahme des Dienstes.
+    en: >-
+      For some customers, the credit card brand and the last four digits of
+      the card number were also leaked. According to the company, a leak of
+      driving licence photos or full credit card numbers has not been
+      confirmed. The notice is marked as a first report and names neither the
+      access route nor a date for resuming the service.
+sources:
+  - title: "「idemitsu オートシェア」への不正アクセスによる個人情報漏洩およびサービス停止について（第一報）"
+    publisher: Idemitsu Kosan
+    url: https://www.idemitsu.com/jp/information/2026/261209.pdf
+    kind: organization
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

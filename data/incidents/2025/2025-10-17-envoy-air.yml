@@ -1,0 +1,66 @@
+id: 2025-10-17-envoy-air
+organization: envoy-air
+title:
+  de: Unbefugter Zugriff auf Oracle-E-Business-Suite-System von Envoy Air
+  en: Unauthorized access to Oracle E-Business Suite system of Envoy Air
+summary:
+  de: >-
+    Die American-Airlines-Tochter Envoy Air bestätigte laut SecurityWeek
+    gegenüber Medien, von der Angriffskampagne auf Kunden der Oracle
+    E-Business Suite betroffen zu sein. Nach Angaben des Unternehmens wurden
+    keine Kundendaten oder anderen sensiblen Daten kompromittiert;
+    möglicherweise seien eine begrenzte Menge an Geschäftsinformationen und
+    geschäftliche Kontaktdaten betroffen. Zuvor war American Airlines laut
+    SecurityWeek auf der Leak-Seite der Gruppe Cl0p aufgeführt worden, die
+    dort mehr als 26 Gigabyte angeblich gestohlener Daten veröffentlichte. Die
+    Monatsübersicht von GRC Solutions nennt den 17. Oktober 2025 als Tag der
+    Bekanntgabe.
+  en: >-
+    According to SecurityWeek, the American Airlines subsidiary Envoy Air
+    confirmed to the media that it was affected by the attack campaign
+    against customers of the Oracle E-Business Suite. According to the
+    company, no customer data or other sensitive data was compromised; a
+    limited amount of business information and commercial contact details may
+    have been affected. According to SecurityWeek, American Airlines had
+    previously been listed on the leak site of the group Cl0p, which published
+    more than 26 gigabytes of allegedly stolen data there. The monthly
+    overview by GRC Solutions gives 17 October 2025 as the day of disclosure.
+disclosedOn: "2025-10-17"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Laut SecurityWeek nannten die Angreifer American Airlines, betroffen
+      war jedoch eine von Envoy Air genutzte Instanz der Oracle E-Business
+      Suite. Die Veröffentlichung von mehr als 26 Gigabyte Daten behaupten die
+      Angreifer; Envoy Air spricht nur von möglicherweise betroffenen
+      Geschäftsinformationen und geschäftlichen Kontaktdaten. Laut
+      SecurityWeek wurde in der Kampagne offenbar die Schwachstelle
+      CVE-2025-61882 ausgenutzt. Den Zeitpunkt des Angriffs nennen die Quellen
+      nicht.
+    en: >-
+      According to SecurityWeek, the attackers named American Airlines, but
+      the affected system was an Oracle E-Business Suite instance used by
+      Envoy Air. The publication of more than 26 gigabytes of data is claimed
+      by the attackers; Envoy Air speaks only of business information and
+      commercial contact details that may have been affected. According to
+      SecurityWeek, the vulnerability CVE-2025-61882 was apparently exploited
+      in the campaign. The sources do not state the time of the attack.
+actor:
+  name: Cl0p
+  attributedBy: Cl0p (own claim on its leak site), as reported by SecurityWeek
+sources:
+  - title: "American Airlines Subsidiary Envoy Air Hit by Oracle Hack"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/american-airlines-subsidiary-envoy-air-hit-by-oracle-hack/
+    kind: media
+    publishedOn: "2025-10-20"
+    accessedOn: "2026-12-13"
+  - title: "Global Data Breaches and Cyber Attacks in October 2025 – At Least 21.2 Million Breached Records"
+    publisher: GRC Solutions
+    url: https://grcsolutions.io/global-data-breaches-and-cyber-attacks-in-october-2025
+    kind: media
+    publishedOn: "2025-11-14"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

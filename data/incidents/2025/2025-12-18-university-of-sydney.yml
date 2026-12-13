@@ -1,0 +1,67 @@
+id: 2025-12-18-university-of-sydney
+organization: university-of-sydney
+title:
+  de: Unbefugter Zugriff auf eine Code-Bibliothek mit historischen Personendaten
+  en: Unauthorized access to a code library containing historical personal data
+summary:
+  de: >-
+    Die University of Sydney teilte am 18. Dezember 2025 mit, dass eine
+    Online-Code-Bibliothek für Codeablage und Entwicklung bei einem
+    Cybervorfall kompromittiert wurde. Nach Angaben der Universität wurde sie
+    in der Woche zuvor auf verdächtige Aktivitäten aufmerksam und sperrte den
+    unbefugten Zugriff. Die Bibliothek enthielt historische, zu Testzwecken
+    genutzte Datendateien mit personenbezogenen Daten von Beschäftigten,
+    Affiliierten, Studierenden und Alumni, auf die zugegriffen wurde und die
+    heruntergeladen wurden. Bei Beschäftigten sind Namen, Geburtsdaten,
+    Telefonnummern, Wohnanschriften und grundlegende Angaben zur Stelle
+    betroffen. Die Universität erklärte, es gebe keine Hinweise darauf, dass
+    die Daten verwendet oder veröffentlicht wurden, und informierte unter
+    anderem den NSW Privacy Commissioner und das Australian Cyber Security
+    Centre.
+  en: >-
+    The University of Sydney announced on 18 December 2025 that an online code
+    library used for code storage and development had been compromised in a
+    cyber incident. According to the university, it was alerted to suspicious
+    activity the week before and blocked the unauthorized access. The library
+    held historical data files used for testing that contained personal
+    information of staff, affiliates, students and alumni; these were accessed
+    and downloaded. For staff, names, dates of birth, phone numbers, home
+    addresses and basic job details are affected. The university stated that
+    there was no evidence that the data had been used or published, and
+    informed, among others, the NSW Privacy Commissioner and the Australian
+    Cyber Security Centre.
+disclosedOn: "2025-12-18"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Universität nennt nur gerundete Zahlen: etwa 10.000 aktuelle
+      Beschäftigte und Affiliierte sowie etwa 12.500 ehemalige Beschäftigte
+      und Affiliierte (jeweils Stand 4. September 2018), dazu etwa 5.000
+      Alumni und Studierende aus historischen Datensätzen überwiegend der
+      Jahre 2010 bis 2019 und sechs Unterstützer. Security Affairs nennt als
+      Summe rund 27.500 Personen. Den Zeitpunkt des Zugriffs nennt die
+      Mitteilung nicht.
+    en: >-
+      The university gives rounded figures only: about 10,000 current staff
+      and affiliates and about 12,500 former staff and affiliates (each as at
+      4 September 2018), plus about 5,000 alumni and students from historical
+      data sets mostly from 2010 to 2019 and six supporters. Security Affairs
+      gives a total of about 27,500 people. The notice does not state when the
+      access took place.
+sources:
+  - title: "Notification of cyber and data breach"
+    publisher: University of Sydney
+    url: https://www.sydney.edu.au/news-opinion/news/2025/12/18/notification-of-cyber-and-data-breach.html
+    kind: organization
+    publishedOn: "2025-12-18"
+    accessedOn: "2026-12-13"
+  - title: "University of Sydney discloses a data breach impacting 27,000 people"
+    publisher: Security Affairs
+    url: https://securityaffairs.com/185947/breaking-news/university-of-sydney-discloses-a-data-breach-impacting-27000-people.html
+    kind: media
+    publishedOn: "2025-12-22"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

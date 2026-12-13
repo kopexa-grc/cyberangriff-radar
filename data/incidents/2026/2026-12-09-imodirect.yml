@@ -1,0 +1,49 @@
+id: 2026-12-09-imodirect
+organization: imodirect
+title:
+  de: Unbefugter Download von Ausweisdokumenten und Bankverbindungen bei Imodirect
+  en: Unauthorized download of identity documents and bank details at Imodirect
+summary:
+  de: >-
+    Die französische Online-Hausverwaltung Imodirect informierte Kunden per
+    E-Mail über einen IT-Sicherheitsvorfall, der zum unbefugten Download
+    bestimmter personenbezogener Daten geführt hat, darunter Ausweisdokumente
+    und Bankverbindungen (RIB). Nach Angaben des Unternehmens wurden die
+    betroffenen Zugänge nach der Entdeckung gesichert und die kompromittierten
+    Download-Links deaktiviert. Der Vorfall wurde der Datenschutzbehörde CNIL
+    gemeldet.
+  en: >-
+    The French online property manager Imodirect informed customers by email
+    about an IT security incident that led to the unauthorized download of
+    certain personal data, including identity documents and bank details
+    (RIB). According to the company, the affected accesses were secured after
+    detection and the compromised download links were deactivated. The
+    incident was reported to the data protection authority CNIL.
+disclosedOn: "2026-12-09"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen und den Zeitpunkt des Vorfalls nennt die E-Mail
+      nicht. Sie trägt kein Datum; der Tag der Bekanntgabe folgt Bonjour la
+      fuite. Eine eigene Veröffentlichung des Unternehmens war bei der Prüfung
+      nicht auffindbar.
+    en: >-
+      The email does not state the number of people affected or the time of
+      the incident. It carries no date; the day of disclosure follows Bonjour
+      la fuite. A publication by the company itself could not be found during
+      the review.
+sources:
+  - title: "Imodirect: E-Mail an Kunden (Bildschirmfoto)"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/imo-direct.png
+    kind: researcher
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

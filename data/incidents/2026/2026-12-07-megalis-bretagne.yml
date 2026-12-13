@@ -1,0 +1,66 @@
+id: 2026-12-07-megalis-bretagne
+organization: megalis-bretagne
+title:
+  de: Abfluss von Daten aus einer Vorproduktionsumgebung
+  en: Exfiltration of data from a pre-production environment
+summary:
+  de: >-
+    Der bretonische Zweckverband Mégalis Bretagne meldete am 7. Dezember 2026
+    einen Abfluss von Daten aus einer Vorproduktionsumgebung. Nach Angaben
+    des Verbands wurde die betroffene Umgebung isoliert; die Dienste im
+    Produktivbetrieb und das interne IT-System sind nicht betroffen. Am 9.
+    Dezember 2026 teilte der Verband mit, dass knapp 800 MB an Dateien
+    abgeflossen sind, dass nur berufliche Daten betroffen sind und dass die
+    Inhaber der betroffenen Konten informiert werden. Der Verband wandte sich
+    an CNIL und ANSSI und erstattete Anzeige. Laut Localtis beansprucht die
+    Gruppe BlackHatSect0r den Angriff für sich.
+  en: >-
+    The Breton inter-municipal association Mégalis Bretagne reported on 7
+    December 2026 an exfiltration of data from a pre-production environment.
+    According to the association, the affected environment was isolated; the
+    services in production and the internal IT system are not affected. On 9
+    December 2026 the association stated that nearly 800 MB of files had been
+    exfiltrated, that only professional data is affected and that the holders
+    of the affected accounts will be informed. The association contacted CNIL
+    and ANSSI and filed a criminal complaint. According to Localtis, the
+    group BlackHatSect0r claims the attack.
+disclosedOn: "2026-12-07"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Der Verband nennt knapp 800 MB abgeflossene Dateien und keine Zahl der
+      betroffenen Konten. Die Angreifer beanspruchen laut Localtis mehr als
+      84.000 Konten und 373 MB an Daten. Nach Angaben des Verbands sind keine
+      Ausweisdokumente betroffen und keine Daten der Projekte Bretagne Très
+      Haut Débit und Mon-compte.bzh abgeflossen. Die Passwörter der
+      Produktivdienste wurden vorsorglich zurückgesetzt. Den Zeitpunkt des
+      Angriffs nennen die Quellen nicht.
+    en: >-
+      The association states nearly 800 MB of exfiltrated files and gives no
+      number of affected accounts. According to Localtis, the attackers claim
+      more than 84,000 accounts and 373 MB of data. According to the
+      association, no identity documents are affected and no data of the
+      projects Bretagne Très Haut Débit and Mon-compte.bzh was exfiltrated.
+      The passwords of the production services were reset as a precaution.
+      The sources do not state the time of the attack.
+actor:
+  name: BlackHatSect0r
+  attributedBy: BlackHatSect0r (own claim), as reported by Localtis
+sources:
+  - title: "Incident informatique"
+    publisher: Mégalis Bretagne
+    url: https://www.megalis.bretagne.bzh/incident-informatique/
+    kind: organization
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+  - title: "Gironde Numérique et Mégalis Bretagne victimes de vols de données"
+    publisher: Localtis (Banque des Territoires)
+    url: https://www.banquedesterritoires.fr/gironde-numerique-et-megalis-bretagne-victimes-de-vols-de-donnees
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

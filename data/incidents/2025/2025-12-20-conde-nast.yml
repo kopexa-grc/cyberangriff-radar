@@ -1,0 +1,79 @@
+id: 2025-12-20-conde-nast
+organization: conde-nast
+title:
+  de: Veröffentlichung von rund 2,3 Millionen Nutzerdatensätzen des Magazins WIRED
+  en: Publication of about 2.3 million user records of the magazine WIRED
+summary:
+  de: >-
+    Eine Person mit dem Pseudonym „Lovely“ veröffentlichte laut Security
+    Affairs am 20. Dezember 2025 in einem Hackerforum rund 2,3 Millionen
+    Datensätze von Nutzern des Magazins WIRED, die aus Systemen des
+    Mutterkonzerns Condé Nast stammen sollen. Have I Been Pwned nahm den
+    Datensatz am 27. Dezember 2025 auf; Alon Gal von Hudson Rock stufte die
+    Daten nach einem Abgleich als echt ein, mit Einträgen bis zum 8. September
+    2025. Enthalten sind E-Mail-Adressen und Anzeigenamen, bei einem kleinen
+    Teil auch Namen, Telefonnummern, Geburtsdaten und Anschriften. Passwörter
+    und Zahlungsdaten sind laut Security Affairs nicht enthalten. „Lovely“
+    drohte, Daten von bis zu 40 Millionen weiteren Nutzern anderer Marken von
+    Condé Nast zu veröffentlichen. Condé Nast und WIRED hatten sich laut heise
+    online bis zum 28. Dezember 2025 nicht öffentlich geäußert.
+  en: >-
+    According to Security Affairs, a person using the alias "Lovely" published
+    about 2.3 million records of users of the magazine WIRED on a hacking forum
+    on 20 December 2025; the records are said to come from systems of the
+    parent company Condé Nast. Have I Been Pwned added the dataset on 27
+    December 2025; Alon Gal of Hudson Rock assessed the data as genuine after
+    cross-checking it, with entries up to 8 September 2025. It contains email
+    addresses and display names and, for a small share, also names, phone
+    numbers, dates of birth and postal addresses. According to Security
+    Affairs, passwords and payment data are not included. "Lovely" threatened
+    to publish data on up to 40 million further users of other Condé Nast
+    brands. According to heise online, Condé Nast and WIRED had not commented
+    publicly by 28 December 2025.
+disclosedOn: "2025-12-20"
+occurred:
+  from: "2025-09"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Quellen nennen rund 2,3 Millionen Datensätze; Have I Been Pwned weist
+      in der Übersicht 2,4 Millionen Konten aus und nennt September 2025 als
+      Zeitpunkt des Vorfalls. Laut heise online enthalten die Daten 285.936
+      Namen, 32.426 Telefonnummern und 102.479 Anschriften. Die Drohung mit
+      bis zu 40 Millionen weiteren Datensätzen ist eine Behauptung des Täters
+      und nicht bestätigt. Wie der Zugriff erfolgte, nennen die Quellen nicht.
+      Eine Bestätigung durch Condé Nast liegt in den Quellen nicht vor.
+    en: >-
+      The sources state about 2.3 million records; Have I Been Pwned lists 2.4
+      million accounts in its overview and gives September 2025 as the time of
+      the incident. According to heise online, the data contains 285,936
+      names, 32,426 phone numbers and 102,479 postal addresses. The threat of
+      up to 40 million further records is a claim by the perpetrator and has
+      not been confirmed. The sources do not state how access was gained. The
+      sources contain no confirmation by Condé Nast.
+actor:
+  name: Lovely
+  attributedBy: Lovely (own claim), as reported by Security Affairs and heise online
+sources:
+  - title: "WIRED Data Breach"
+    publisher: Have I Been Pwned
+    url: https://haveibeenpwned.com/Breach/WIRED
+    kind: researcher
+    publishedOn: "2025-12-27"
+    accessedOn: "2026-12-13"
+  - title: "Condé Nast faces major data breach: 2.3M WIRED records leaked, 40M more at risk"
+    publisher: Security Affairs
+    url: https://securityaffairs.com/186224/data-breach/conde-nast-faces-major-data-breach-2-3m-wired-records-leaked-40m-more-at-risk.html
+    kind: media
+    publishedOn: "2025-12-28"
+    accessedOn: "2026-12-13"
+  - title: "Millionen Kundendaten vom Wired-Magazin im Netz – Diebstahl bei Condé Nast?"
+    publisher: heise online
+    url: https://www.heise.de/news/Millionen-Kundendaten-vom-Wired-Magazin-im-Netz-Diebstahl-bei-Conde-Nast-11125531.html
+    kind: media
+    publishedOn: "2025-12-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

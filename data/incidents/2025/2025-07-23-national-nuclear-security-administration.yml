@@ -1,0 +1,48 @@
+id: 2025-07-23-national-nuclear-security-administration
+organization: national-nuclear-security-administration
+title:
+  de: Unbefugter Zugriff auf die NNSA über eine SharePoint-Schwachstelle
+  en: Unauthorized access to the NNSA through a SharePoint vulnerability
+summary:
+  de: >-
+    Die US-amerikanische National Nuclear Security Administration (NNSA)
+    bestätigte am 23. Juli 2025 laut CERT-EU, dass Angreifer über eine Kette
+    von Zero-Day-Schwachstellen in Microsoft SharePoint in ihre Systeme
+    eingedrungen sind. Der Angriff war demnach Teil einer breiten Kampagne, die
+    staatlich unterstützten chinesischen Akteuren zugeschrieben wird. Das
+    US-Energieministerium meldete laut CERT-EU minimale Beeinträchtigungen und
+    keinen Abfluss von als geheim eingestuften Daten.
+  en: >-
+    According to CERT-EU, the US National Nuclear Security Administration
+    (NNSA) confirmed on 23 July 2025 that attackers had breached its systems
+    through a chain of zero-day vulnerabilities in Microsoft SharePoint. The
+    attack was part of a widespread campaign attributed to Chinese
+    state-sponsored actors. According to CERT-EU, the US Department of Energy
+    reported minimal disruption and no exposure of classified data.
+disclosedOn: "2025-07-23"
+attackTypes: [unauthorized-access, espionage]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Den Zeitpunkt des Zugriffs und die betroffenen Systeme nennt die Quelle
+      nicht. Laut CERT-EU betraf die Kampagne insgesamt mehr als 400 Server
+      und 148 Organisationen weltweit. Wer die Kampagne chinesischen Akteuren
+      zuschreibt, nennt CERT-EU nicht. Eine eigene Mitteilung der NNSA oder des
+      Energieministeriums lag bei der Prüfung nicht vor.
+    en: >-
+      The source does not state when the access took place or which systems
+      were affected. According to CERT-EU, the campaign affected more than 400
+      servers and 148 organizations worldwide in total. CERT-EU does not say
+      who attributes the campaign to Chinese actors. A statement published by
+      the NNSA or the Department of Energy itself was not available at the
+      time of review.
+sources:
+  - title: "Cyber Brief 25-08 - July 2025"
+    publisher: CERT-EU
+    url: https://cert.europa.eu/publications/threat-intelligence/cb25-08
+    kind: authority
+    publishedOn: "2025-08-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

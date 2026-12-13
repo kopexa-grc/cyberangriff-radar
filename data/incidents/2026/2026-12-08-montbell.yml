@@ -1,0 +1,83 @@
+id: 2026-12-08-montbell
+organization: montbell
+title:
+  de: Unbefugter Zugriff auf die Montbell-Website und Abfluss von Kundendaten
+  en: Unauthorized access to the Montbell website and leak of customer data
+summary:
+  de: >-
+    Der japanische Outdoor-Ausrüster Montbell gab laut Impress Watch bekannt,
+    dass seine Website montbell.jp unbefugt aufgerufen wurde und
+    personenbezogene Daten von Kunden abgeflossen sind. Betroffen sind
+    einschließlich Dubletten insgesamt rund 4,39 Millionen Datensätze; die
+    Zahl der Personen wird noch ermittelt. Nach Angaben des Unternehmens
+    wurde der Zugriff am 7. Dezember 2026 festgestellt, der Abgriff der Daten
+    fand am 3. Dezember 2026 statt. Laut einer Mitteilung der Stadt Nakagawa,
+    deren Reservierungsseite auf der Montbell-Website liegt, wurden am 8.
+    Dezember 2026 alle Dienste der Website ausgesetzt. Montbell informierte
+    laut Impress Watch die japanische Datenschutzbehörde; der Zugriffsweg
+    wird noch untersucht.
+  en: >-
+    According to Impress Watch, the Japanese outdoor equipment retailer
+    Montbell announced that its website montbell.jp had been accessed without
+    authorization and that personal data of customers had been leaked. A
+    total of about 4.39 million records including duplicates is affected; the
+    number of individuals is still being determined. According to the
+    company, the access was identified on 7 December 2026, and the data was
+    obtained on 3 December 2026. According to a notice by the city of
+    Nakagawa, whose reservation site is hosted on the Montbell website, all
+    services of the website were suspended on 8 December 2026. According to
+    Impress Watch, Montbell informed the Japanese Personal Information
+    Protection Commission; the route of entry is still under investigation.
+disclosedOn: "2026-12-08"
+occurred:
+  from: "2026-12-03"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Montbell nennt laut Impress Watch insgesamt rund 4,39 Millionen
+      Datensätze einschließlich Dubletten; die Zahl ist gerundet und keine
+      Personenzahl. Betroffen sind Personen, die zwischen dem 1. Oktober 2015
+      und dem 2. Dezember 2026 Mitglied im Montbell Club waren oder auf der
+      Website Anträge gestellt haben, darunter Furusato-Nozei-Anträge. Zu den
+      Daten gehören Name, Adresse, Telefonnummer, Geschlecht, Geburtsdatum,
+      E-Mail-Adresse, Kundennummer, Login-ID, verschlüsseltes Passwort und
+      Punktestand sowie bei eingegebenen Kreditkarten die ersten zwei und die
+      letzten drei oder vier Ziffern der Kartennummer und das Ablaufdatum.
+      Den 8. Dezember 2026 als Tag der Bekanntgabe nennt das Register Attack
+      Brief; die Mitteilung von Montbell selbst war am 13. Dezember 2026
+      nicht erreichbar.
+    en: >-
+      According to Impress Watch, Montbell states a total of about 4.39
+      million records including duplicates; the figure is rounded and is not
+      a number of people. Affected are people who were Montbell Club members
+      or made applications on the website between 1 October 2015 and 2
+      December 2026, including Furusato Nozei applications. The data includes
+      name, address, phone number, gender, date of birth, email address,
+      customer number, login ID, encrypted password and points balance and,
+      where credit cards were entered, the first two and the last three or
+      four digits of the card number and the expiry date. The Attack Brief
+      register gives 8 December 2026 as the day of disclosure; Montbell's own
+      notice could not be reached on 13 December 2026.
+sources:
+  - title: "モンベルに不正アクセス、個人情報が漏えい　対象は延べ約439万件"
+    publisher: Impress Watch
+    url: https://www.watch.impress.co.jp/docs/news/2163319.html
+    kind: media
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-13"
+  - title: "モンベル・ウェブサイトへの不正アクセスに伴う個人情報漏えいに関して"
+    publisher: Stadt Nakagawa
+    url: https://www.city.nakagawa.lg.jp/soshiki/35/fusei.html
+    kind: related-party
+    accessedOn: "2026-12-13"
+  - title: "Montbell suspends website after disclosure affecting about 4.39 million records"
+    publisher: Attack Brief
+    url: https://www.attackbrief.com/incident/scan-montbell-website-data-breach-2026-12
+    kind: researcher
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

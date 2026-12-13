@@ -1,0 +1,66 @@
+id: 2025-08-19-iinet
+organization: iinet
+title:
+  de: Unbefugter Zugriff auf das Bestellsystem des Internetanbieters iiNet
+  en: Unauthorized access to the order management system of internet provider iiNet
+summary:
+  de: >-
+    Der australische Internetanbieter iiNet teilte am 19. August 2025 mit,
+    dass ein unbekannter Dritter unbefugt auf sein Bestellverwaltungssystem
+    zugegriffen hat. Das Unternehmen bestätigte den Vorfall nach eigenen
+    Angaben am 16. August 2025 und unterband den Zugriff. Ersten
+    Untersuchungen zufolge wurden gestohlene Zugangsdaten eines Beschäftigten
+    verwendet. Nach Angaben des Unternehmens wurde eine Liste mit
+    E-Mail-Adressen und Telefonnummern aus dem System extrahiert; Kreditkarten-
+    und Bankdaten sowie Ausweisdokumente sind in dem System nicht gespeichert.
+    iiNet informierte unter anderem das Australian Cyber Security Centre und
+    die Datenschutzbehörde OAIC.
+  en: >-
+    The Australian internet provider iiNet announced on 19 August 2025 that an
+    unknown third party had gained unauthorized access to its order management
+    system. According to the company, it confirmed the incident on 16 August
+    2025 and removed the access. Early investigations suggest that stolen
+    account credentials of one employee were used. According to the company, a
+    list of email addresses and phone numbers was extracted from the system;
+    credit card and banking details and identity documents are not held in the
+    system. iiNet engaged, among others, the Australian Cyber Security Centre
+    and the privacy regulator OAIC.
+disclosedOn: "2025-08-19"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      iiNet nennt gerundete Zahlen: rund 280.000 aktive E-Mail-Adressen und
+      rund 20.000 aktive Festnetznummern sowie inaktive Adressen und Nummern
+      in der extrahierten Liste; zudem wurde offenbar auf rund 10.000
+      Benutzernamen, Anschriften und Telefonnummern sowie rund 1.700
+      Modem-Einrichtungspasswörter zugegriffen. Eine Zahl betroffener Personen
+      nennt das Unternehmen nicht. Den Zeitpunkt des Zugriffs nennen die
+      Quellen nicht, nur die Bestätigung des Vorfalls am 16. August 2025. Die
+      Mitteilung zitiert den Chef von TPG Telecom.
+    en: >-
+      iiNet gives rounded figures: around 280,000 active email addresses and
+      around 20,000 active landline phone numbers plus inactive addresses and
+      numbers in the extracted list; in addition, around 10,000 usernames,
+      street addresses and phone numbers and around 1,700 modem set-up
+      passwords appear to have been accessed. The company gives no number of
+      affected people. The sources do not state when the access took place,
+      only that the incident was confirmed on 16 August 2025. The statement
+      quotes the chief executive of TPG Telecom.
+sources:
+  - title: "Media Statement: iiNet cyber incident"
+    publisher: iiNet
+    url: https://www.iinet.net.au/sites/iinet/files/2025-08/Media-statement_iiNet-cyber-incident.pdf
+    kind: organization
+    publishedOn: "2025-08-19"
+    accessedOn: "2026-12-13"
+  - title: "Information on cyber incident"
+    publisher: iiNet
+    url: https://help.iinet.net.au/information-on-cyber-incident
+    kind: organization
+    publishedOn: "2025-08-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

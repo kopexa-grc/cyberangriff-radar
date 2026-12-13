@@ -1,0 +1,89 @@
+id: 2025-08-04-chanel
+organization: chanel
+title:
+  de: Unbefugter Zugriff auf eine Kundendatenbank von Chanel in den USA
+  en: Unauthorized access to a Chanel customer database in the US
+summary:
+  de: >-
+    Chanel informierte Kunden in einem Schreiben darüber, dass das Unternehmen
+    am 25. Juli 2025 auf einen Sicherheitsvorfall in einer Datenbank der Chanel
+    Inc. in den USA aufmerksam wurde, die bei einem externen Dienstleister
+    gehostet wird. Eine Sprecherin bestätigte den Vorfall laut Medienberichten
+    gegenüber WWD; Anfang August 2025 berichteten Fachmedien darüber. Nach
+    Angaben des Unternehmens enthielten die abgeflossenen Daten Namen,
+    E-Mail-Adressen, Postanschriften und Telefonnummern eines Teils der
+    Personen, die das Kundenservice-Center in den USA kontaktiert hatten;
+    weitere Informationen habe die Datenbank nicht enthalten. Laut
+    BleepingComputer, zitiert von Techzine und Cyber Daily, stammen die Daten
+    aus einer Salesforce-Umgebung von Chanel, und der Angriff wird der
+    Erpressergruppe ShinyHunters zugeschrieben.
+  en: >-
+    Chanel informed clients in a letter that on 25 July 2025 it became aware of
+    a security incident involving a database of Chanel Inc. in the US hosted by
+    a third-party service provider. According to media reports, a spokeswoman
+    confirmed the incident to WWD; trade media reported on it at the beginning
+    of August 2025. According to the company, the data obtained contained
+    names, email addresses, mailing addresses and phone numbers of a subset of
+    the people who had contacted the client care center in the US; the database
+    contained no other information. According to BleepingComputer, as cited by
+    Techzine and Cyber Daily, the data comes from a Salesforce environment of
+    Chanel, and the attack is attributed to the extortion group ShinyHunters.
+disclosedOn: "2025-08-04"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nannte Chanel nicht. Die Angaben des
+      Unternehmens liegen nur über Medienberichte vor. Glossy schrieb am
+      6. August 2025, Chanel habe den Vorfall Ende der Vorwoche offengelegt;
+      den genauen Tag nennt keine der geöffneten Quellen. Als frühester
+      datierter Bericht ist der von BleepingComputer vom 4. August 2025
+      belegt. Den Namen des Dienstleisters nannte Chanel nicht. Salesforce
+      erklärte laut Medienberichten, die eigene Plattform sei nicht
+      kompromittiert worden.
+    en: >-
+      Chanel did not state a number of people affected. The company's
+      statements are available only through media reports. Glossy wrote on
+      6 August 2025 that Chanel had disclosed the incident late in the
+      previous week; none of the sources opened gives the exact day. The
+      earliest dated report evidenced is the one by BleepingComputer of
+      4 August 2025. Chanel did not name the service provider. According to
+      media reports, Salesforce stated that its own platform had not been
+      compromised.
+actor:
+  name: ShinyHunters
+  attributedBy: BleepingComputer (as cited by Techzine and Cyber Daily)
+sources:
+  - title: "Salesforce data breach affects fashion house Chanel"
+    publisher: Techzine
+    url: https://www.techzine.eu/news/security/133527/salesforce-data-breach-affects-fashion-house-chanel
+    kind: media
+    publishedOn: "2025-08-05"
+    accessedOn: "2026-12-13"
+  - title: "Chanel caught up in Salesforce data breach wave"
+    publisher: Cyber Daily
+    url: https://www.cyberdaily.au/security/12468-chanel-caught-up-in-salesforce-data-breach-wave
+    kind: media
+    publishedOn: "2025-08-05"
+    accessedOn: "2026-12-13"
+  - title: "Luxury Briefing: Chanel data breach signals rising luxury cyber risks"
+    publisher: Glossy
+    url: https://www.glossy.co/fashion/luxury/luxury-briefing-chanel-data-breach-signals-rising-luxury-cyber-risks/
+    kind: media
+    publishedOn: "2025-08-06"
+    accessedOn: "2026-12-13"
+  - title: "ShinyHunters Target Chanel in Salesforce Linked Data Breach"
+    publisher: Hackread
+    url: https://hackread.com/shinyhunters-target-chanel-salesforce-data-breach/
+    kind: media
+    publishedOn: "2025-08-07"
+    accessedOn: "2026-12-13"
+  - title: "Major Cyber Attacks, Ransomware Attacks and Data Breaches: August 2025"
+    publisher: Cyber Management Alliance
+    url: https://cm-alliance.com/cybersecurity-blog/major-cyber-attacks-ransomware-attacks-and-data-breaches-august-2025
+    kind: media
+    publishedOn: "2025-09-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

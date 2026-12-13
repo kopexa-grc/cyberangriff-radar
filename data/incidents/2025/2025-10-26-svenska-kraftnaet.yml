@@ -1,0 +1,76 @@
+id: 2025-10-26-svenska-kraftnaet
+organization: svenska-kraftnaet
+title:
+  de: Unbefugter Zugriff auf eine Dateiübertragungslösung von Svenska kraftnät
+  en: Unauthorized access to a file transfer solution of Svenska kraftnät
+summary:
+  de: >-
+    Der schwedische Übertragungsnetzbetreiber Svenska kraftnät teilte am 26.
+    Oktober 2025 mit, Ziel eines Dateneinbruchs geworden zu sein, bei dem
+    Unbefugte Zugang zu bestimmten Informationen erhielten. Nach Angaben der
+    Behörde wurde der Einbruch am Abend des 25. Oktober 2025 festgestellt und
+    betraf eine abgegrenzte, externe Dateiübertragungslösung; die
+    Stromversorgung war demnach nicht beeinträchtigt. Svenska kraftnät
+    erstattete Anzeige bei der Polizei, die laut SVT wegen schweren
+    Dateneinbruchs ermittelt. Laut Security Affairs bekannte sich die Gruppe
+    Everest zu dem Angriff und führte die Behörde auf ihrer Leak-Seite.
+  en: >-
+    The Swedish transmission system operator Svenska kraftnät announced on 26
+    October 2025 that it had been subjected to a data intrusion in which
+    unauthorized parties gained access to certain information. According to the
+    agency, the intrusion was identified on the evening of 25 October 2025 and
+    concerned an isolated, external file transfer solution; the electricity
+    supply was not affected. Svenska kraftnät reported the incident to the
+    police, who according to SVT are investigating aggravated data intrusion.
+    According to Security Affairs, the Everest group claimed responsibility for
+    the attack and listed the agency on its leak site.
+disclosedOn: "2025-10-26"
+occurred:
+  from: "2025-10-25"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Angreifer drohten laut SVT mit der Veröffentlichung von 280 GB
+      gestohlener Daten; die Menge ist eine Angabe der Angreifer. Nach Angaben
+      der Behörde gegenüber SVT beschränkte sich der Einbruch auf den Diebstahl
+      von Informationen, ein Übergreifen auf weitere Systeme sei den Angreifern
+      nicht gelungen. Art und Inhalt der Daten nennen die Quellen nicht.
+    en: >-
+      According to SVT, the attackers threatened to publish 280 GB of stolen
+      data; the volume is a claim by the attackers. According to the agency's
+      statements to SVT, the intrusion was limited to the theft of information,
+      and the attackers failed to move on to other systems. The sources do not
+      state the type and content of the data.
+actor:
+  name: Everest
+  attributedBy: Everest (own claim on its leak site), as reported by Security Affairs
+sources:
+  - title: "Svenska kraftnät har blivit utsatta för ett dataintrång"
+    publisher: Svenska kraftnät
+    url: https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2025/svenska-kraftnat-har-blivit-utsatta-for-ett-dataintrang/
+    kind: organization
+    publishedOn: "2025-10-26"
+    accessedOn: "2026-12-13"
+  - title: "Elförsörjningen har inte påverkats av dataintrånget bedömer Svenska kraftnät"
+    publisher: Svenska kraftnät
+    url: https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2025/elforsorjningen-har-inte-paverkats-av-dataintranget-bedomer-svenska-kraftnat/
+    kind: organization
+    publishedOn: "2025-10-27"
+    accessedOn: "2026-12-13"
+  - title: "Svenska kraftnät: Vi har begränsat dataintrånget"
+    publisher: SVT Nyheter
+    url: https://www.svt.se/nyheter/inrikes/svenska-kraftnat-inga-personuppgifter-ska-ha-lackt
+    kind: media
+    publishedOn: "2025-10-28"
+    accessedOn: "2026-12-13"
+  - title: "Everest group claimed the hack of Sweden's power grid operator Svenska kraftnät"
+    publisher: Security Affairs
+    url: https://securityaffairs.com/183963/cyber-crime/everest-group-claimed-the-hack-of-swedens-power-grid-operator-svenska-kraftnat.html
+    kind: media
+    publishedOn: "2025-10-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

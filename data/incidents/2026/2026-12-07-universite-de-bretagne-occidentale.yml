@@ -1,0 +1,77 @@
+id: 2026-12-07-universite-de-bretagne-occidentale
+organization: universite-de-bretagne-occidentale
+title:
+  de: Veröffentlichung von Kontodaten von Studierenden und Beschäftigten
+  en: Publication of account data of students and staff
+summary:
+  de: >-
+    Die Université de Bretagne Occidentale (UBO) in Brest teilte am 7.
+    Dezember 2026 mit, Opfer eines Cyberangriffs geworden zu sein, bei dem
+    Verwaltungsdaten von Studierenden und Beschäftigten abgeflossen sind.
+    Betroffen sind Namen, Vornamen, Kennungen des Hochschulportals und
+    dienstliche E-Mail-Adressen; Passwörter, Telefonnummern, Bankdaten und
+    Postanschriften sind nach Angaben der Universität nicht betroffen. Als
+    Ursache nennt die Universität ein kompromittiertes Benutzerkonto, dessen
+    Passwort gestohlen wurde. Laut franceinfo sind 30.647 Personen betroffen;
+    die Daten wurden in der Nacht vom 6. auf den 7. Dezember 2026 in einem
+    Forum veröffentlicht, ein Akteur namens Chimera beansprucht den Angriff
+    für sich. Die Universität informierte die ANSSI und meldete den Vorfall
+    der CNIL.
+  en: >-
+    The Université de Bretagne Occidentale (UBO) in Brest announced on 7
+    December 2026 that it had been the victim of a cyberattack in which
+    administrative data of students and staff was leaked. Surnames, first
+    names, identifiers of the university portal and institutional email
+    addresses are affected; according to the university, passwords, telephone
+    numbers, bank details and postal addresses are not affected. The
+    university names a compromised user account whose password had been
+    stolen as the cause. According to franceinfo, 30,647 people are affected;
+    the data was published on a forum in the night of 6 to 7 December 2026,
+    and an actor called Chimera claims the attack. The university informed
+    ANSSI and reported the incident to CNIL.
+disclosedOn: "2026-12-07"
+occurred:
+  from: "2026-12-06"
+  to: "2026-12-07"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  peopleAffected: 30647
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Zahl von 30.647 Personen, darunter 30.642 E-Mail-Adressen, nennt
+      franceinfo; die Mitteilung der Universität nennt keine Zahl. Die
+      Universität datiert den Angriff auf den 7. Dezember 2026, franceinfo
+      auf die Nacht vom 6. auf den 7. Dezember. Nach Angaben der Universität
+      blieben alle Websites und digitalen Dienste in Betrieb; ab dem 8.
+      Dezember 2026 gilt für Studierende bei vier Diensten eine
+      Mehr-Faktor-Authentifizierung. Die Universität kündigte eine Meldung an
+      die Staatsanwaltschaft Brest an.
+    en: >-
+      The figure of 30,647 people, including 30,642 email addresses, is given
+      by franceinfo; the university's notice gives no figure. The university
+      dates the attack to 7 December 2026, franceinfo to the night of 6 to 7
+      December. According to the university, all websites and digital
+      services remained in operation; from 8 December 2026, multi-factor
+      authentication applies to students for four services. The university
+      announced a report to the public prosecutor in Brest.
+actor:
+  name: Chimera
+  attributedBy: Chimera (own claim), as reported by franceinfo
+sources:
+  - title: "Fuite de données numériques du 7 décembre 2027"
+    publisher: Université de Bretagne Occidentale
+    url: https://www.univ-brest.fr/fr/actualite/fuite-de-donnees-numeriques-du-7-decembre-2027
+    kind: organization
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+  - title: "L'université de Brest, dans le Finistère, victime d'une cyberattaque, les données de plus de 30 000 étudiants et personnels divulguées"
+    publisher: franceinfo
+    url: https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/l-universite-de-brest-dans-le-finistere-victime-d-une-cyberattaque-les-donnees-de-plus-de-30-000-etudiants-et-personnels-divulguees_8318493.html
+    kind: media
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

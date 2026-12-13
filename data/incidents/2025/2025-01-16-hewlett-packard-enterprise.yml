@@ -1,0 +1,71 @@
+id: 2025-01-16-hewlett-packard-enterprise
+organization: hewlett-packard-enterprise
+title:
+  de: Behaupteter Diebstahl von Quellcode und Daten bei Hewlett Packard Enterprise
+  en: Claimed theft of source code and data at Hewlett Packard Enterprise
+summary:
+  de: >-
+    Der Akteur IntelBroker bot laut SecurityWeek am 16. Januar 2025 in einem
+    Cybercrime-Forum Daten zum Verkauf an, die aus Systemen von Hewlett Packard
+    Enterprise (HPE) stammen sollen. Er behauptet, Quellcode von Zerto und
+    iLO, private GitHub-Repositories, Zertifikate, Docker-Builds und ältere
+    personenbezogene Daten zu Lieferungen erbeutet zu haben. HPE erklärte
+    gegenüber BleepingComputer, am 16. Januar von den Behauptungen erfahren,
+    zugehörige Zugangsdaten deaktiviert und eine Untersuchung zur Prüfung der
+    Behauptungen eingeleitet zu haben. Nach Angaben des Unternehmens gab es
+    keine Auswirkungen auf den Betrieb und keine Hinweise darauf, dass
+    Kundendaten betroffen sind; Belege für einen Sicherheitsvorfall habe es
+    bis zum 20. Januar 2025 nicht gefunden.
+  en: >-
+    According to SecurityWeek, the actor IntelBroker offered data for sale on
+    a cybercrime forum on 16 January 2025 that is said to come from systems of
+    Hewlett Packard Enterprise (HPE). The actor claims to have obtained source
+    code of Zerto and iLO, private GitHub repositories, certificates, Docker
+    builds and old personal data relating to deliveries. HPE told
+    BleepingComputer that it had become aware of the claims on 16 January, had
+    disabled related credentials and had launched an investigation to evaluate
+    the validity of the claims. According to the company, there was no
+    operational impact and no evidence that customer information was involved;
+    it said it had found no evidence of a security breach as of 20 January
+    2025.
+disclosedOn: "2025-01-16"
+attackTypes: [data-breach, unauthorized-access]
+status: claimed
+impact:
+  note:
+    de: >-
+      Alle Angaben zu den Daten stammen vom Angreifer; den Umfang nennen die
+      Quellen nicht. Der Akteur gibt laut BleepingComputer an, mindestens zwei
+      Tage lang Zugriff auf API, WePay und GitHub-Repositories des Unternehmens
+      gehabt zu haben. HPE hat einen Einbruch in den geöffneten Quellen nicht
+      bestätigt. Das Ergebnis der Untersuchung nennen die geöffneten Quellen
+      nicht.
+    en: >-
+      All statements about the data come from the attacker; the sources do not
+      state the volume. According to BleepingComputer, the actor says it had
+      access to the company's API, WePay and GitHub repositories for at least
+      two days. In the sources opened, HPE has not confirmed a breach. The
+      sources opened do not state the outcome of the investigation.
+actor:
+  name: IntelBroker
+  attributedBy: IntelBroker (own claim in a cybercrime forum), as reported by BleepingComputer and SecurityWeek
+sources:
+  - title: "HPE investigates breach as hacker claims to steal source code"
+    publisher: BleepingComputer
+    url: https://www.bleepingcomputer.com/news/security/hewlett-packard-enterprise-investigates-new-breach-claims/
+    kind: media
+    publishedOn: "2025-01-20"
+    accessedOn: "2026-12-13"
+  - title: "HPE Investigating Breach Claims After Hacker Offers to Sell Data"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/hpe-investigating-breach-claims-after-hacker-offers-to-sell-data/
+    kind: media
+    publishedOn: "2025-01-20"
+    accessedOn: "2026-12-13"
+  - title: "Cyber Brief 25-02 - January 2025"
+    publisher: CERT-EU
+    url: https://www.cert.europa.eu/publications/threat-intelligence/cb25-02/
+    kind: authority
+    publishedOn: "2025-02-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

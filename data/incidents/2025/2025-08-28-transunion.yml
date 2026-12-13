@@ -1,0 +1,66 @@
+id: 2025-08-28-transunion
+organization: transunion
+title:
+  de: Unbefugter Zugriff auf personenbezogene Daten von rund 4,4 Millionen Menschen
+  en: Unauthorized access to personal data of about 4.4 million people
+summary:
+  de: >-
+    Die Auskunftei TransUnion meldete am 28. August 2025 dem Generalstaatsanwalt
+    des US-Bundesstaats Maine laut Medienberichten einen Vorfall vom 28. Juli
+    2025, von dem 4.461.511 Personen betroffen sind. Nach Angaben des
+    Unternehmens griffen Unbefugte auf eine Anwendung eines Drittanbieters zu,
+    die für den Verbraucherservice in den USA genutzt wird; der Vorfall sei
+    innerhalb von Stunden erkannt und eingedämmt worden. Laut einer Meldung an
+    den Generalstaatsanwalt von Texas gehören Namen, Geburtsdaten und
+    Sozialversicherungsnummern zu den betroffenen Daten. TransUnion erklärte,
+    die zentrale Kreditdatenbank sei nicht betroffen und es sei nicht auf
+    Kreditinformationen zugegriffen worden.
+  en: >-
+    According to media reports, the credit bureau TransUnion notified the
+    Attorney General of the US state of Maine on 28 August 2025 of an incident
+    of 28 July 2025 that affects 4,461,511 people. According to the company,
+    unauthorized parties accessed a third-party application used for consumer
+    support in the US; the incident was identified and contained within hours.
+    According to a filing with the Attorney General of Texas, names, dates of
+    birth and Social Security numbers are among the affected data. TransUnion
+    stated that its core credit database was not involved and that no credit
+    information was accessed.
+disclosedOn: "2025-08-28"
+occurred:
+  from: "2025-07-28"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  peopleAffected: 4461511
+  note:
+    de: >-
+      Die Zahl von 4.461.511 Betroffenen stammt laut SecurityWeek aus der
+      Meldung an den Generalstaatsanwalt von Maine. Den Anbieter der Anwendung
+      nannte TransUnion nicht. Eine Zuordnung des Angriffs durch das
+      Unternehmen gibt es laut den Berichten nicht.
+    en: >-
+      According to SecurityWeek, the figure of 4,461,511 affected people comes
+      from the notification to the Maine Attorney General. TransUnion did not
+      name the vendor of the application. According to the reports, the company
+      has not attributed the attack.
+sources:
+  - title: "TransUnion says hackers stole 4.4 million customers' personal information"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2025/08/28/transunion-says-hackers-stole-4-4-million-customers-personal-information/
+    kind: media
+    publishedOn: "2025-08-28"
+    accessedOn: "2026-12-13"
+  - title: "Data breach at TransUnion impacts 4.4 million people"
+    publisher: The Record
+    url: https://therecord.media/transunion-data-breach-4-million
+    kind: media
+    publishedOn: "2025-08-28"
+    accessedOn: "2026-12-13"
+  - title: "TransUnion Data Breach Impacts 4.4 Million"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/transunion-data-breach-impacts-4-4-million/
+    kind: media
+    publishedOn: "2025-08-29"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

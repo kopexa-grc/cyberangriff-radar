@@ -1,0 +1,42 @@
+id: 2025-09-10-lner
+organization: lner
+title:
+  de: Unbefugter Zugriff auf Kundendaten bei einem Dienstleister von LNER
+  en: Unauthorized access to customer data at a supplier of LNER
+summary:
+  de: >-
+    Der Bahnbetreiber London North Eastern Railway (LNER) meldete
+    laut CERT-EU am 10. September 2025, dass auf Dateien bei einem externen
+    Dienstleister unbefugt zugegriffen wurde. Betroffen sind Kontaktdaten von
+    Kunden und Teilangaben zu früheren Reisen. Zahlungs- und Bankdaten sowie
+    Passwörter waren laut CERT-EU nicht enthalten. Zugverkehr und
+    Fahrkartenverkauf waren dem Bericht zufolge nicht beeinträchtigt.
+  en: >-
+    According to CERT-EU, the train operator London North Eastern
+    Railway (LNER) reported on 10 September 2025 that files held by a
+    third-party supplier had been accessed without authorization. Customer
+    contact details and partial information about past journeys are affected.
+    According to CERT-EU, payment and bank data and passwords were not
+    included. According to the report, train services and ticketing were not
+    affected.
+disclosedOn: "2025-09-10"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Den Dienstleister, die Zahl der betroffenen Kunden und den Zeitpunkt des
+      Zugriffs nennt die Quelle nicht.
+    en: >-
+      The source does not name the supplier, the number of affected customers
+      or the time of the access.
+sources:
+  - title: "Cyber Brief 25-10 - September 2025"
+    publisher: CERT-EU
+    url: https://cert.europa.eu/publications/threat-intelligence/cb25-10/markdown
+    kind: authority
+    publishedOn: "2025-10-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

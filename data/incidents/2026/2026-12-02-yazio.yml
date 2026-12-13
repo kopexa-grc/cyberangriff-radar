@@ -1,0 +1,66 @@
+id: 2026-12-02-yazio
+organization: yazio
+title:
+  de: Unbefugter Zugriff auf Nutzerdaten der Ernährungs-App Yazio
+  en: Unauthorized access to user data of the nutrition app Yazio
+summary:
+  de: >-
+    Der Erfurter App-Anbieter Yazio informierte laut Medienberichten vom 2.
+    Dezember 2026 Nutzer per E-Mail über einen Sicherheitsvorfall. Demnach
+    verschaffte sich Mitte November ein unbefugter Dritter mit kompromittierten
+    technischen Zugangsdaten Zugriff auf Nutzerdaten. Betroffen sein können
+    laut der Mitteilung E-Mail-Adresse, Name, Geburtsdatum, Angaben aus dem
+    Ernährungs- und Fitnessprofil wie Gewicht, Größe und Ernährungsziele sowie
+    bestimmte Abo- und Abrechnungsinformationen. Passwörter sowie vollständige
+    Kreditkarten- und Kontonummern sind nach Angaben des Unternehmens nicht
+    betroffen. Yazio blockierte den Zugriff nach eigenen Angaben, tauschte
+    Zugangsdaten und Schlüssel aus und informierte die zuständige
+    Datenschutzbehörde.
+  en: >-
+    According to media reports of 2 December 2026, the Erfurt-based app
+    provider Yazio informed users by email about a security incident. According
+    to the notice, an unauthorized third party gained access to user data in
+    mid-November using compromised technical credentials. According to the
+    notice, the email address, name, date of birth, information from the
+    nutrition and fitness profile such as weight, height and nutrition goals,
+    and certain subscription and billing information may be affected.
+    According to the company, passwords and full credit card and bank account
+    numbers are not affected. Yazio said it blocked the access, replaced
+    credentials and keys and informed the competent data protection authority.
+disclosedOn: "2026-12-02"
+occurred:
+  from: "2026-11"
+attackTypes: [unauthorized-access, data-breach]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl der Betroffenen nennen die Quellen nicht. Die Mitteilung an die
+      Nutzer liegt nur in der Wiedergabe durch Blogs vor; eine öffentliche
+      Erklärung des Unternehmens wurde nicht gefunden. Bei einer kleineren
+      Gruppe können laut Mitteilung auch Wohnort oder Postleitzahl sowie Daten
+      verknüpfter Dienste wie Polar betroffen sein. Hinweise auf eine
+      Veröffentlichung oder einen Missbrauch der Daten lagen dem Unternehmen
+      laut Mitteilung nicht vor.
+    en: >-
+      The sources do not state the number of people affected. The notice to
+      users is available only as reproduced by blogs; no public statement by
+      the company was found. According to the notice, for a smaller group the
+      place of residence or postal code and data of linked services such as
+      Polar may also be affected. According to the notice, the company had no
+      indication that the data had been published or misused.
+sources:
+  - title: "Sicherheitsvorfall bei Ernährungs-App Yazio mit Datenabfluss"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/02/sicherheitsvorfall-bei-ernaehrungs-app-yazio-mit-datenabfluss/
+    kind: media
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-13"
+  - title: "Yazio: Sicherheitsvorfall betrifft Nutzerdaten nach Zugriff auf interne Systeme"
+    publisher: Caschys Blog
+    url: https://stadt-bremerhaven.de/yazio-sicherheitsvorfall-betrifft-nutzerdaten-nach-zugriff-auf-interne-systeme/
+    kind: media
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

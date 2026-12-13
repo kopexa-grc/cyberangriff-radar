@@ -1,0 +1,62 @@
+id: 2025-12-30-esa
+organization: esa
+title:
+  de: Unbefugter Zugriff auf externe Server der Europäischen Weltraumorganisation ESA
+  en: Unauthorized access to external servers of the European Space Agency ESA
+summary:
+  de: >-
+    Die Europäische Weltraumorganisation ESA erklärte am 30. Dezember 2025 auf
+    X, ihr sei ein Cybersicherheitsvorfall bei Servern außerhalb ihres
+    Unternehmensnetzes bekannt. Nach der bisherigen Analyse der ESA könnte
+    nur eine sehr kleine Zahl externer Server betroffen sein, die nicht
+    eingestufte gemeinsame Ingenieursarbeiten der Wissenschaftsgemeinschaft
+    unterstützen. Laut Security Affairs hatte ein Akteur mit dem Namen „888“
+    am 18. Dezember in einem Forum rund 200 GB angeblich entwendeter Daten
+    zum Kauf angeboten, darunter Quellcode, Zugriffstoken,
+    Konfigurationsdateien und Zugangsdaten. Die ESA leitete eine Untersuchung
+    ein und informierte die Beteiligten.
+  en: >-
+    The European Space Agency ESA stated on X on 30 December 2025 that it was
+    aware of a cybersecurity issue involving servers located outside its
+    corporate network. According to ESA's analysis so far, only a very small
+    number of external servers that support unclassified collaborative
+    engineering activities within the scientific community may have been
+    impacted. According to Security Affairs, an actor using the name "888"
+    had offered about 200 GB of allegedly stolen data for sale on a forum on
+    18 December, including source code, access tokens, configuration files
+    and credentials. ESA launched an investigation and notified the
+    stakeholders.
+disclosedOn: "2025-12-30"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Umfang und Inhalt der Daten beruhen auf Angaben des Akteurs „888“; die
+      ESA hat sie nicht bestätigt. Der Beitrag der ESA auf X war nicht
+      abrufbar; sein Wortlaut ist über Security Affairs belegt. CERT-EU
+      erwähnt den Vorfall vom 30. Dezember 2025 als getrennt von dem im
+      Januar 2026 bekannt gewordenen Vorfall.
+    en: >-
+      The volume and content of the data are based on the claims of the actor
+      "888"; ESA has not confirmed them. ESA's post on X could not be
+      retrieved; its wording is documented through Security Affairs. CERT-EU
+      mentions the incident of 30 December 2025 as separate from the incident
+      that became known in January 2026.
+actor:
+  name: "888"
+  attributedBy: 888 (own claim), as reported by Security Affairs
+sources:
+  - title: "ESA disclosed a data breach, hackers breached external servers"
+    publisher: Security Affairs
+    url: https://securityaffairs.com/186370/security/esa-disclosed-a-data-breach-hackers-breached-external-servers.html
+    kind: media
+    publishedOn: "2025-12-31"
+    accessedOn: "2026-12-13"
+  - title: "Cyber Brief 26-02 - January 2026"
+    publisher: CERT-EU
+    url: https://www.cert.europa.eu/publications/threat-intelligence/cb26-02/
+    kind: authority
+    publishedOn: "2026-02-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

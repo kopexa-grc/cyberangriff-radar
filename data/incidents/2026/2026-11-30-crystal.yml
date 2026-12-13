@@ -1,0 +1,66 @@
+id: 2026-11-30-crystal
+organization: crystal
+title:
+  de: Unbefugter Zugriff auf IT-Systeme der Groupe Crystal
+  en: Unauthorized access to IT systems of Groupe Crystal
+summary:
+  de: >-
+    Le Brief Patrimonial berichtete am 30. November 2026, dass die
+    Vermögensverwaltungsgruppe Crystal nach einem Cyberangriff alle ihre
+    Anwendungen abgeschaltet hat; das Eindringen sei in der Nacht von Samstag
+    auf Sonntag entdeckt worden. Die Gruppe bestätigte am 3. Dezember 2026,
+    am Sonntag, 29. November, einen IT-Sicherheitsvorfall festgestellt zu
+    haben, der einen Teil ihrer Systeme betraf, und ihre IT-Systeme daraufhin
+    isoliert zu haben. Nach Angaben des Unternehmens wurde der Angriff schnell
+    entdeckt und gestoppt, die Folgen für Kundendaten seien sehr begrenzt;
+    acht Kunden seien von einem Datenabfluss betroffen. Die Anwendungen
+    sollten ab Anfang der Folgewoche schrittweise wieder in Betrieb gehen.
+  en: >-
+    Le Brief Patrimonial reported on 30 November 2026 that the wealth
+    management group Crystal had shut down all its applications after a
+    cyberattack; the intrusion was said to have been detected during the night
+    from Saturday to Sunday. On 3 December 2026, the group confirmed that it
+    had detected an IT security incident affecting part of its systems on
+    Sunday, 29 November, and had then isolated its IT systems. According to
+    the company, the attack was detected and stopped quickly and the
+    consequences for client data are very limited; eight clients are affected
+    by a data leak. The applications were to be restarted gradually from the
+    beginning of the following week.
+disclosedOn: "2026-11-30"
+occurred:
+  from: "2026-11"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Nach Angaben des Unternehmens sind acht Kunden von einem Datenabfluss
+      betroffen; welche Daten betroffen sind, nennt die Mitteilung nicht. Die
+      bei Versicherungspartnern und Depotbanken gehaltenen Vermögenswerte der
+      Kunden seien nicht betroffen. Die Art des Angriffs nennt das Unternehmen
+      nicht. Die Dauer der Abschaltung ist nicht belegt; die Mitteilung vom
+      3. Dezember 2026 kündigt die schrittweise Wiederinbetriebnahme unter
+      Vorbehalt abschließender Sicherheitsprüfungen an.
+    en: >-
+      According to the company, eight clients are affected by a data leak; the
+      statement does not say which data is affected. Client assets held with
+      insurance partners and custodians are said not to be affected. The
+      company does not state the type of attack. The duration of the shutdown
+      is not documented; the statement of 3 December 2026 announces the gradual
+      restart subject to final security checks.
+sources:
+  - title: "Incident de sécurité informatique : point de situation et reprise progressive de ses services"
+    publisher: Groupe Crystal
+    url: https://groupe-crystal.com/publications/communique-presse/incident-de-securite-informatique-point-de-situation-et-reprise-progressive-de-ses-services
+    kind: organization
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+  - title: "Crystal : le groupe de CGP visé par une cyberattaque"
+    publisher: Le Brief Patrimonial
+    url: https://fr.lebriefpatrimonial.fr/actualites/crystal-le-groupe-de-cgp-vise-par-une-cyberattaque/
+    kind: media
+    publishedOn: "2026-11-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

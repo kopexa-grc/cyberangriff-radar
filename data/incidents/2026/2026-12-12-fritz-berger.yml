@@ -1,0 +1,63 @@
+id: 2026-12-12-fritz-berger
+organization: fritz-berger
+title:
+  de: Abruf von Kundendaten über eine Sicherheitslücke im Onlineshop von Fritz Berger
+  en: Retrieval of customer data through a vulnerability in the online shop of Fritz Berger
+summary:
+  de: >-
+    Der Camping-Händler Fritz Berger informierte Kunden über einen
+    Sicherheitsvorfall in seinem Onlineshop; Borns IT- und Windows-Blog
+    berichtete darüber am 12. Dezember 2026 nach Hinweisen mehrerer Leser. Nach
+    Angaben des Unternehmens nutzte ein unbefugter Dritter am 27. Oktober 2026
+    eine Sicherheitslücke im Onlineshop aus und rief Kundendaten ab; entdeckt
+    wurde der Vorfall Anfang Dezember 2026. Betroffen sind E-Mail-Adressen und
+    geschützte Passwortdaten, bei Produktbewertungen zusätzlich Vorname,
+    E-Mail-Adresse und IP-Adresse. Anschriften, Telefonnummern, Bestellungen
+    und Zahlungsdaten sind nach bisheriger Untersuchung nicht betroffen. Das
+    Unternehmen setzte die bisherigen Passwörter zurück.
+  en: >-
+    The camping retailer Fritz Berger informed customers about a security
+    incident in its online shop; Borns IT- und Windows-Blog reported on it on
+    12 December 2026 after tips from several readers. According to the company,
+    an unauthorized third party exploited a vulnerability in the online shop on
+    27 October 2026 and retrieved customer data; the incident was discovered in
+    early December 2026. Email addresses and protected password data are
+    affected, and for product reviews additionally first name, email address
+    and IP address. According to the investigation so far, postal addresses,
+    phone numbers, orders and payment data are not affected. The company reset
+    the existing passwords.
+disclosedOn: "2026-12-12"
+occurred:
+  from: "2026-10-27"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt der Blogbeitrag nicht. Ein Leser schrieb
+      am 12. Dezember 2026 in einem Kommentar unter dem Beitrag vom 11.
+      Dezember, er habe die Information des Unternehmens am 10. Dezember 2026
+      erhalten. Eine öffentliche Mitteilung des Unternehmens wurde nicht
+      gefunden; die Kundeninformation ist nur über den Blog belegt.
+    en: >-
+      The blog post does not give a number of people affected. On 12 December
+      2026, a reader wrote in a comment under the post of 11 December that he
+      had received the company's notice on 10 December 2026. No public
+      statement by the company was found; the customer notice is documented
+      only through the blog.
+sources:
+  - title: "Sicherheits-News zum 12.12.2026 (Douglas, Fritz Berger etc.)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/12/sicherheits-news-zum-12-12-2026-douglas-fritz-berger-etc/
+    kind: media
+    publishedOn: "2026-12-12"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheits-News zum 11.12.2026"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/11/sicherheits-news-zum-11-12-2026/
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,74 @@
+id: 2026-12-11-bedag
+organization: bedag
+title:
+  de: Cyberangriff auf die IT-Infrastruktur der Bedag Informatik
+  en: Cyberattack on the IT infrastructure of Bedag Informatik
+summary:
+  de: >-
+    Die Bedag Informatik AG, IT-Dienstleisterin vor allem für den Kanton Bern,
+    teilte am 11. Dezember 2026 mit, von einem KI-unterstützten Cybervorfall
+    betroffen zu sein. Betroffen sind nach Angaben des Unternehmens Systeme der
+    Berner Kantonsverwaltung; einzelne Fachanwendungen wurden aus
+    Sicherheitsgründen vom Netz getrennt. Die Bedag informierte das Bundesamt
+    für Cybersicherheit und lässt ihre Infrastruktur mit externen Spezialisten
+    überprüfen. Am 12. Dezember 2026 erklärte das Unternehmen, die Lage habe
+    sich stabilisiert und alle produktiven Systeme bis auf die Anwendung für
+    die Fischerei- und Jagdverwaltung seien wieder verfügbar. Ob Daten
+    abgeflossen sind, kann die Bedag nach eigenen Angaben weder bestätigen noch
+    ausschliessen.
+  en: >-
+    Bedag Informatik AG, an IT service provider working mainly for the canton
+    of Bern, announced on 11 December 2026 that it was affected by an
+    AI-supported cyber incident. According to the company, systems of the
+    Bernese cantonal administration are affected; individual specialist
+    applications were disconnected from the network for security reasons.
+    Bedag informed the Federal Office for Cybersecurity and is having its
+    infrastructure reviewed with external specialists. On 12 December 2026,
+    the company said the situation had stabilized and all production systems
+    except the application for fishing and hunting administration were
+    available again. According to Bedag, it can neither confirm nor rule out
+    that data was leaked.
+disclosedOn: "2026-12-11"
+attackTypes: [other]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Art des Angriffs nennt die Bedag nicht. Die Software für die
+      elektronische Fischerei- und Jagdverwaltung wurde am 11. Dezember 2026
+      vollständig gestoppt. Systeme von Kunden ausserhalb der
+      Kantonsverwaltung sind nach Angaben des Unternehmens nach bisherigen
+      Erkenntnissen nicht betroffen. Seit dem 11. Dezember 2026, 9.30 Uhr,
+      wurden laut Bedag keine kritischen Aktivitäten mehr festgestellt. Den
+      Beginn des Angriffs nennt die Mitteilung nicht.
+    en: >-
+      Bedag does not state the type of attack. The software for electronic
+      fishing and hunting administration was stopped completely on 11 December
+      2026. According to the company, systems of clients outside the cantonal
+      administration are not affected based on current findings. According to
+      Bedag, no critical activity has been recorded since 11 December 2026,
+      9:30 a.m. The notice does not state when the attack began.
+related:
+  - organization: kanton-bern
+    role: customer
+sources:
+  - title: "Cybervorfall bei der Bedag"
+    publisher: Bedag Informatik AG
+    url: https://www.bedag.ch/de/aktuelles/meldungen/2026/cybervorfall-bei-der-bedag.php
+    kind: organization
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf Bedag"
+    publisher: Inside IT
+    url: https://inside-it.ch/cyberangriff-auf-bedag-20261211
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+  - title: "Cyberkriminelle greifen IT-Infrastruktur der Bedag an"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-12-11/cyberkriminelle-greifen-it-infrastruktur-der-bedag-an
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

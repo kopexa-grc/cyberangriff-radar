@@ -1,0 +1,77 @@
+id: 2026-12-04-onlinecity
+organization: onlinecity
+title:
+  de: Unbefugter Zugriff auf Telefonnummern und SMS-Inhalte beim SMS-Dienstleister OnlineCity.io
+  en: Unauthorized access to phone numbers and SMS content at the SMS provider OnlineCity.io
+summary:
+  de: >-
+    Die dänischen Regionen Sjælland und Hovedstaden teilten am 4. Dezember
+    2026 mit, dass Unbefugte bei einem Hackerangriff auf ihren
+    Telekommunikationsdienstleister OnlineCity.io Zugriff auf die
+    Telefonnummern von 129.145 Bürgern erlangt haben. Die Regionen nutzen den
+    Anbieter für den Versand von SMS an Bürger. Der Zugriff bestand nach
+    Angaben der Regionen vom 22. Oktober bis zum 21. November; in einigen
+    Fällen waren auch Namen und Bruchstücke von SMS wie Terminerinnerungen
+    von Krankenhäusern einsehbar. Laut der Mitteilung hat der Angriff eine
+    Reihe weiterer Organisationen und Unternehmen getroffen, und der Anbieter
+    hat bestätigt, dass der Zugang geschlossen ist. Die Regionen meldeten den
+    Vorfall der Datenschutzbehörde Datatilsynet.
+  en: >-
+    The Danish regions Sjælland and Hovedstaden announced on 4 December 2026
+    that, in a hacking attack on their telecommunications provider
+    OnlineCity.io, unauthorized persons gained access to the phone numbers of
+    129,145 citizens. The regions use the provider to send text messages to
+    citizens. According to the regions, the access lasted from 22 October to
+    21 November; in some cases names and fragments of text messages such as
+    appointment reminders from hospitals were also visible. According to the
+    release, the attack hit a number of other organizations and companies,
+    and the provider has confirmed that the access is closed. The regions
+    reported the incident to the data protection authority Datatilsynet.
+disclosedOn: "2026-12-04"
+occurred:
+  from: "2026-10-22"
+  to: "2026-11-21"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Eine Gesamtzahl für alle Kunden des Anbieters nennt keine Quelle. Die
+      Zahl von 129.145 Bürgern gilt für die Regionen Sjælland und Hovedstaden.
+      Bei acht Personen enthielten die Nachrichten nach Angaben der Regionen
+      Gesundheitsangaben. Die Region Midtjylland meldete am selben Tag einen
+      Sicherheitsvorfall bei einem Unterauftragnehmer ihres
+      Telefonieanbieters mit Zugriff auf Telefonnummern und SMS-Inhalte
+      zwischen dem 21. Oktober und dem 21. November 2026, von dem nach ihren
+      Angaben mehrere andere Behörden und Unternehmen betroffen sind; den
+      Unterauftragnehmer nennt die Mitteilung nicht. Eine eigene Mitteilung
+      von OnlineCity.io war bei der Prüfung nicht abrufbar.
+    en: >-
+      No source gives a total for all customers of the provider. The figure of
+      129,145 citizens applies to the regions Sjælland and Hovedstaden.
+      According to the regions, the messages contained health information for
+      eight people. On the same day, Region Midtjylland reported a security
+      breach at a subcontractor of its telephony provider with access to phone
+      numbers and SMS content between 21 October and 21 November 2026, which
+      according to the region affects several other authorities and
+      companies; the release does not name the subcontractor. A statement by
+      OnlineCity.io itself could not be retrieved during the review.
+related:
+  - organization: region-sjaelland
+    role: customer
+  - organization: region-hovedstaden
+    role: customer
+sources:
+  - title: "Telefonnumre fra 129.000 borgere i Østdanmark indgår i datalæk"
+    publisher: Region Østdanmark
+    url: https://via.ritzau.dk/pressemeddelelse/15331337/telefonnumre-fra-129000-borgere-i-ostdanmark-indgar-i-datalaek?lang=da
+    kind: related-party
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+  - title: "Region Midtjylland ramt af sikkerhedsbrud"
+    publisher: Region Midtjylland
+    url: https://via.ritzau.dk/pressemeddelelse/15330981/region-midtjylland-ramt-af-sikkerhedsbrud?lang=da
+    kind: related-party
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

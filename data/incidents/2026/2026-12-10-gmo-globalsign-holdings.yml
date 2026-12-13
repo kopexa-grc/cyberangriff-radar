@@ -1,0 +1,59 @@
+id: 2026-12-10-gmo-globalsign-holdings
+organization: gmo-globalsign-holdings
+title:
+  de: Unbefugter Zugriff auf WordPress-Hosting-Server von WADAX byGMO
+  en: Unauthorized access to WordPress hosting servers of WADAX byGMO
+summary:
+  de: >-
+    GMO GlobalSign Holdings teilte am 10. Dezember 2026 mit, dass Dritte
+    unbefugt auf den „Anshin WP Server“ seines Hosting-Dienstes WADAX byGMO
+    zugegriffen haben und Kundendaten abgeflossen sind. Nach Angaben des
+    Unternehmens begann der Zugriff am 3. Dezember 2026; am 4. Dezember
+    erlangten die Angreifer wegen eines Mangels in der Serververwaltung
+    Administratorrechte. Sie platzierten Schadprogramme auf Websites einiger
+    Kunden und brachten Daten nach außen. Das Unternehmen entdeckte den
+    Vorfall am 7. Dezember und schaltete bis zum 9. Dezember vier Server ab.
+    Die Vertragsdaten, die das Unternehmen zur Verwaltung der WADAX-Verträge
+    hält, sind nach seinen Angaben nach bisherigem Stand nicht betroffen.
+  en: >-
+    GMO GlobalSign Holdings announced on 10 December 2026 that third parties
+    had gained unauthorized access to the "Anshin WP Server" of its hosting
+    service WADAX byGMO and that customer data had leaked. According to the
+    company, the access began on 3 December 2026; on 4 December the attackers
+    obtained administrator rights because of a deficiency in server
+    management. They placed malicious programs on some customers' websites and
+    took data out. The company detected the incident on 7 December and shut
+    down four servers by 9 December. According to the company, the
+    registration data it holds for managing WADAX contracts is not affected as
+    things stand.
+disclosedOn: "2026-12-10"
+occurred:
+  from: "2026-12-03"
+attackTypes: [unauthorized-access, data-breach, malware]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen sind nach Angaben des Unternehmens 712 Verträge auf vier
+      Servern (Stand 9. Dezember 2026). Für einen Server ist der Abfluss von
+      Website-Inhalten, E-Mail-Inhalten, E-Mail-Adressen, Datenbanken,
+      WordPress-Konfigurationsdateien und Sicherungsdaten bestätigt; für die
+      drei weiteren Server sowie für Passwörter von E-Mail-Konten und FTP wird
+      er untersucht. Weitere Server werden noch geprüft.
+    en: >-
+      According to the company, 712 contracts on four servers are affected (as
+      of 9 December 2026). For one server, the leak of website content, email
+      content, email addresses, databases, WordPress configuration files and
+      backup data is confirmed; for the three other servers and for email
+      account and FTP passwords it is under investigation. Further servers are
+      still being checked.
+sources:
+  - title: "「WADAX byGMO」の「あんしんWPサーバー」への不正アクセスによるお客さま情報の漏えいにつきまして（第1報）"
+    publisher: GMO GlobalSign Holdings
+    url: https://www.gmogshd.com/news/news-17676
+    kind: organization
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

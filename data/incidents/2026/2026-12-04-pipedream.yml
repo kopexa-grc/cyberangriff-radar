@@ -1,0 +1,79 @@
+id: 2026-12-04-pipedream
+organization: pipedream
+title:
+  de: Unbefugter Zugriff auf Entwicklungsumgebung und Diebstahl statischer API-Schlüssel
+  en: Unauthorized access to development environment and theft of static API keys
+summary:
+  de: >-
+    Der Integrationsanbieter Pipedream meldete am 4. Dezember 2026 auf seiner
+    Statusseite einen Cybersicherheitsvorfall und schaltete seinen Dienst
+    vorsorglich ab. Nach Angaben des Unternehmens verschaffte sich ein
+    Angreifer am 2. Dezember über eine Schwachstelle Zugang zur
+    Entwicklungsumgebung und trat am 3. Dezember über eine weitere
+    Schwachstelle im Einladungssystem einer begrenzten Zahl von Workspaces
+    bei, aus denen er statische API-Schlüssel abzog. Mit den Schlüsseln wurden
+    laut Pipedream im Namen einiger Endnutzer Anfragen an Systeme Dritter
+    gestellt. Der Kunde Perplexity stellte nach eigenen Angaben schädliche
+    Aktivitäten mit bei Pipedream gespeicherten statischen API-Schlüsseln fest
+    und deaktivierte die betroffenen Konnektoren. Pipedream Connect war ab dem
+    10. Dezember 2026 wieder verfügbar.
+  en: >-
+    The integration provider Pipedream reported a cybersecurity incident on
+    its status page on 4 December 2026 and disabled its service as a
+    precaution. According to the company, an attacker gained access to the
+    development environment through a vulnerability on 2 December and, on
+    3 December, joined a limited number of workspaces through a further
+    vulnerability in the invitation system and exfiltrated static API keys
+    from them. According to Pipedream, the keys were used to make requests to
+    third-party systems on behalf of some end users. The customer Perplexity
+    said it had detected malicious activity from static API keys stored at
+    Pipedream and disabled the affected connectors. Pipedream Connect became
+    available again on 10 December 2026.
+disclosedOn: "2026-12-04"
+occurred:
+  from: "2026-12-02"
+attackTypes: [unauthorized-access, data-breach, supply-chain]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Pipedream nennt keine Zahl betroffener Kunden oder Schlüssel und spricht
+      von einer begrenzten Zahl von Workspaces und einem Teil der Kunden. Am
+      10. Dezember 2026 widerrief das Unternehmen vorsorglich alle
+      Client-Secrets der Connect-API und alle API-Schlüssel der Nutzer. Laut
+      Perplexity gab es keine Hinweise darauf, dass OAuth-Token betroffen
+      waren. Eine Wiederherstellung von Pipedream Workflows nennt die
+      Statusmeldung bis zum 10. Dezember 2026 nicht.
+    en: >-
+      Pipedream gives no number of affected customers or keys and speaks of a
+      limited number of workspaces and a subset of its customers. On
+      10 December 2026 the company revoked all Connect API client secrets and
+      all user API keys as a preventive measure. According to Perplexity,
+      there was no indication that OAuth tokens were affected. The status
+      report does not state a restoration of Pipedream Workflows up to
+      10 December 2026.
+related:
+  - organization: perplexity
+    role: customer
+sources:
+  - title: "Outage - Pipedream Workflows"
+    publisher: Pipedream
+    url: https://status.pipedream.com/incidents/b0z0nrj3gdk9
+    kind: organization
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+  - title: "Third-party Computer connectors unavailable"
+    publisher: Perplexity
+    url: https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE
+    kind: related-party
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+  - title: "Pipedream confirms theft of static API keys from customer workspaces"
+    publisher: The Attack Brief
+    url: https://www.attackbrief.com/incident/scan-pipedream-workspace-key-theft-2026-12
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

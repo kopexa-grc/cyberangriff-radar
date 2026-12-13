@@ -1,0 +1,66 @@
+id: 2025-12-22-apele-romane
+organization: apele-romane
+title:
+  de: Ransomware-Angriff auf die rumänische Wasserverwaltung Apele Române
+  en: Ransomware attack on the Romanian water administration Apele Române
+summary:
+  de: >-
+    Die rumänische Cybersicherheitsbehörde DNSC berichtete laut CERT-EU am 22.
+    Dezember 2025 über einen Ransomware-Angriff auf die nationale
+    Wasserverwaltung Apele Române. Nach Angaben der DNSC, die am 20. Dezember
+    2025 informiert wurde, wurden etwa 1.000 IT- und Kommunikationssysteme in
+    der Zentrale und in zehn der elf regionalen Wasserverwaltungen
+    kompromittiert. Die Angreifer verschlüsselten die Systeme laut Security
+    Affairs mit Windows BitLocker und hinterließen eine Lösegeldforderung mit
+    einer Frist von sieben Tagen zur Kontaktaufnahme. Die Systeme zur
+    Steuerung der Wasserinfrastruktur (OT) waren demnach nicht betroffen, der
+    Betrieb lief normal weiter. Die DNSC riet davon ab, mit den Angreifern
+    Kontakt aufzunehmen oder zu verhandeln.
+  en: >-
+    According to CERT-EU, the Romanian cyber security directorate DNSC
+    reported on 22 December 2025 a ransomware attack on the national water
+    administration Apele Române. According to the DNSC, which was notified on
+    20 December 2025, about 1,000 IT and communications systems at the
+    headquarters and at ten of the eleven regional water administrations were
+    compromised. According to Security Affairs, the attackers encrypted the
+    systems with Windows BitLocker and left a ransom note with a deadline of
+    seven days for making contact. The systems controlling the water
+    infrastructure (OT) were not affected, and operations continued normally.
+    The DNSC advised against contacting or negotiating with the attackers.
+disclosedOn: "2025-12-22"
+occurred:
+  from: "2025-12"
+attackTypes: [ransomware]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die DNSC nennt etwa 1.000 kompromittierte Systeme, darunter Server für
+      GIS-Anwendungen, Datenbankserver, Windows-Arbeitsplätze und -Server,
+      E-Mail- und Webserver sowie DNS-Server; die Zahl ist gerundet. Der
+      Angriffsweg war laut Security Affairs noch nicht ermittelt, eine
+      Zuordnung zu einer Gruppe nennen die Quellen nicht. Die
+      Pressemitteilung der DNSC selbst war nicht abrufbar; ihre Angaben sind
+      über CERT-EU und Security Affairs belegt.
+    en: >-
+      The DNSC states about 1,000 compromised systems, including GIS
+      application servers, database servers, Windows workstations and servers,
+      email and web servers and DNS servers; the figure is rounded. According
+      to Security Affairs, the attack vector had not yet been identified, and
+      the sources do not attribute the attack to a group. The DNSC press
+      release itself could not be retrieved; its statements are documented
+      through CERT-EU and Security Affairs.
+sources:
+  - title: "Cyber Brief 26-01 - December 2025"
+    publisher: CERT-EU
+    url: https://www.cert.europa.eu/publications/threat-intelligence/cb26-01/
+    kind: authority
+    publishedOn: "2026-01-05"
+    accessedOn: "2026-12-13"
+  - title: "Romanian Waters confirms cyberattack, critical water operations unaffected"
+    publisher: Security Affairs
+    url: https://securityaffairs.com/186010/cyber-crime/romanian-waters-confirms-cyberattack-critical-water-operations-unaffected.html
+    kind: media
+    publishedOn: "2025-12-22"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

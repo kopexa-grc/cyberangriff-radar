@@ -1,0 +1,51 @@
+id: 2026-12-11-radnet-erad-integration-server
+organization: radnet
+title:
+  de: Cybersicherheitsvorfall an einem Integrationsserver für die Software eRAD
+  en: Cybersecurity incident involving an integration server for the eRAD software
+summary:
+  de: >-
+    RadNet teilte am 11. Dezember 2026 in einer Meldung an die
+    US-Börsenaufsicht SEC mit, im November 2026 von einem
+    Cybersicherheitsvorfall an einem Integrationsserver eines Drittanbieters
+    erfahren zu haben, der dem Datenaustausch der Software eRAD in lokal
+    betriebenen Installationen dient. Der Server wurde isoliert, die Dienste
+    wurden auf einen anderen Server verlegt und möglicherweise offengelegte
+    Zugangsdaten gesperrt. Nach Angaben des Unternehmens wurden klinische
+    Abläufe nicht gestört. Die Untersuchung ergab bislang eine mögliche
+    Offenlegung von Patientendaten.
+  en: >-
+    RadNet stated on 11 December 2026 in a filing with the US Securities and
+    Exchange Commission that in November 2026 it became aware of a
+    cybersecurity incident involving a third-party integration server used for
+    the data exchange of the eRAD software in on-premise installations. The
+    server was isolated, services were moved to another server and potentially
+    exposed credentials were suspended. According to the company, clinical
+    workflows were not disrupted. The investigation to date has identified a
+    potential exposure of patient data.
+disclosedOn: "2026-12-11"
+attackTypes: [other]
+status: confirmed
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Meldung nennt weder die Art des Angriffs noch den Tag des Vorfalls,
+      den Betreiber des Servers oder die Zahl der betroffenen Patienten. Sie
+      spricht von einer möglichen Offenlegung von Patientendaten. Dieselbe
+      Meldung beschreibt zwei weitere Vorfälle aus Oktober und Dezember 2026,
+      die eigene Einträge haben.
+    en: >-
+      The filing states neither the type of attack nor the day of the
+      incident, the operator of the server or the number of affected patients.
+      It speaks of a potential exposure of patient data. The same filing
+      describes two further incidents from October and December 2026, which
+      have records of their own.
+sources:
+  - title: "RadNet, Inc. Form 8-K (Item 8.01 Other Events)"
+    publisher: RadNet
+    url: https://www.sec.gov/Archives/edgar/data/790526/000168316826009451/radnet_8k.htm
+    kind: organization
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

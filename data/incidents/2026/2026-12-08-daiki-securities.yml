@@ -1,0 +1,59 @@
+id: 2026-12-08-daiki-securities
+organization: daiki-securities
+title:
+  de: Unbefugter Zugriff auf das Handelssystem von Daiki Securities
+  en: Unauthorized access to the trading system of Daiki Securities
+summary:
+  de: >-
+    Das japanische Wertpapierhaus Daiki Securities teilte am 8. Dezember 2026
+    mit, dass es nach einem unbefugten Zugriff auf sein Handelssystem die
+    Server der PC-Version des Handelssystems vorübergehend abgeschaltet hat.
+    Kunden konnten sich nicht in die PC-Version von „Click 365“ (FX) und
+    „Click Kabu 365“ (CFD) einloggen, und auch das Auftragszentrum nahm keine
+    Aufträge an. Die Smartphone-Version lief nach Angaben des Unternehmens
+    normal. Ursache und Umfang wurden untersucht. Am 12. Dezember 2026 gab das
+    Unternehmen bekannt, dass der Handel in der PC- und der
+    Smartphone-Version wieder aufgenommen wurde.
+  en: >-
+    The Japanese securities firm Daiki Securities announced on 8 December 2026
+    that it had temporarily shut down the servers of the PC version of its
+    trading system following unauthorized access to the trading system.
+    Customers were unable to log in to the PC version of "Click 365" (FX) and
+    "Click Kabu 365" (CFD), and the order centre did not accept orders either.
+    According to the company, the smartphone version was operating normally.
+    The cause and the scope were under investigation. On 12 December 2026, the
+    company announced that trading had resumed in both the PC and the
+    smartphone version.
+disclosedOn: "2026-12-08"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Den Zeitpunkt des Zugriffs und einen Abfluss von Daten nennen die
+      Mitteilungen nicht. Nach der Liste der Mitteilungen des Unternehmens
+      nahm das Auftragszentrum noch am 8. Dezember 2026 wieder Aufträge an.
+    en: >-
+      The notices state neither the time of the access nor any leak of data.
+      According to the company's list of notices, the order centre resumed
+      accepting orders on 8 December 2026.
+sources:
+  - title: "【FX・CFD】不正アクセスに伴うPC版取引システムの一時停止について"
+    publisher: Daiki Securities
+    url: https://www.daikiweb.co.jp/wordpress/wp-content/uploads/2026/12/ds20261208.pdf
+    kind: organization
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+  - title: "【FX・CFD】取引システムにおける取引再開のお知らせ"
+    publisher: Daiki Securities
+    url: https://www.daikiweb.co.jp/wordpress/wp-content/uploads/2026/12/ds20261212fxcfd.pdf
+    kind: organization
+    publishedOn: "2026-12-12"
+    accessedOn: "2026-12-13"
+  - title: "お知らせ"
+    publisher: Daiki Securities
+    url: https://www.daikiweb.co.jp/news/
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

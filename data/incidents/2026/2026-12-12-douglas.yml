@@ -1,0 +1,53 @@
+id: 2026-12-12-douglas
+organization: douglas
+title:
+  de: Unbefugter Zugriff auf die Kundendatenplattform von Douglas
+  en: Unauthorized access to the customer data platform of Douglas
+summary:
+  de: >-
+    Die Parfümeriekette Douglas informierte Kunden in einem Schreiben über
+    einen Sicherheitsvorfall; Borns IT- und Windows-Blog, dem das Schreiben
+    vorliegt, berichtete darüber am 12. Dezember 2026. Nach Angaben des
+    Unternehmens stellte die IT am 9. Dezember 2026 fest, dass Unbefugte auf
+    die Kundendatenplattform zugegriffen und personenbezogene Kundendaten
+    abgegriffen haben. Nach aktuellem Kenntnisstand können insbesondere Name,
+    Kontaktdaten und weitere Angaben im Kundenprofil betroffen sein;
+    Zahlungsdaten und Passwörter sind demnach nicht betroffen. Douglas sperrte
+    den betroffenen technischen Zugang und informierte das Landeskriminalamt
+    Nordrhein-Westfalen sowie die Datenschutzaufsichtsbehörde LDI NRW.
+  en: >-
+    The perfumery chain Douglas informed customers in a letter about a security
+    incident; Borns IT- und Windows-Blog, which has the letter, reported on it
+    on 12 December 2026. According to the company, its IT department found on
+    9 December 2026 that unauthorized persons had accessed the customer data
+    platform and obtained personal customer data. According to current
+    knowledge, name, contact data and further details in the customer profile
+    in particular may be affected; payment data and passwords are not affected
+    according to the letter. Douglas blocked the affected technical access and
+    informed the State Criminal Police Office of North Rhine-Westphalia and
+    the data protection authority LDI NRW.
+disclosedOn: "2026-12-12"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen, den Zeitpunkt des Zugriffs und das Datum des
+      Kundenschreibens nennt der Blogbeitrag nicht; der 9. Dezember 2026 ist
+      der Tag der Feststellung. Eine öffentliche Mitteilung des Unternehmens
+      wurde nicht gefunden; das Kundenschreiben ist nur über den Blogbeitrag
+      belegt.
+    en: >-
+      The blog post does not give a number of people affected, the time of the
+      access or the date of the customer letter; 9 December 2026 is the day of
+      detection. No public statement by the company was found; the customer
+      letter is documented only through the blog post.
+sources:
+  - title: "Sicherheits-News zum 12.12.2026 (Douglas, Fritz Berger etc.)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/12/sicherheits-news-zum-12-12-2026-douglas-fritz-berger-etc/
+    kind: media
+    publishedOn: "2026-12-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

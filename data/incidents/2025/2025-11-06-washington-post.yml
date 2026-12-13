@@ -1,0 +1,93 @@
+id: 2025-11-06-washington-post
+organization: washington-post
+title:
+  de: Abfluss von Personaldaten der Washington Post über eine Oracle-E-Business-Suite-Schwachstelle
+  en: Theft of Washington Post personnel data through an Oracle E-Business Suite vulnerability
+summary:
+  de: >-
+    Die Washington Post erklärte am 6. November 2025 laut Reuters, sie sei von
+    dem Angriff auf die Plattform Oracle E-Business Suite betroffen; zuvor
+    hatte die Gruppe Cl0p die Zeitung auf ihrer Website als Opfer genannt. In
+    ihrem Schreiben an Betroffene vom 12. November 2025 teilte die Zeitung mit,
+    dass zwischen dem 10. Juli und dem 22. August 2025 über eine zuvor
+    unbekannte Schwachstelle in Oracle E-Business Suite unbefugt auf Daten
+    zugegriffen wurde und diese abgezogen wurden. Betroffen sind laut dem
+    Schreiben Namen sowie Sozialversicherungs- oder Steuernummern; Medien
+    nennen zudem Bankkonto- und Routingnummern. Laut CyberScoop geht es um
+    9.720 aktuelle und frühere Beschäftigte und Auftragnehmer. Die Zeitung
+    bietet den Betroffenen kostenlosen Identitätsschutz an.
+  en: >-
+    According to Reuters, the Washington Post said on 6 November 2025 that it
+    was affected by the breach of the Oracle E-Business Suite platform; the
+    Cl0p group had previously named the newspaper as a victim on its website.
+    In its letter to affected individuals dated 12 November 2025, the
+    newspaper said that between 10 July and 22 August 2025 data was accessed
+    and acquired without authorization through a previously unknown
+    vulnerability in Oracle E-Business Suite. According to the letter, names
+    and Social Security or tax ID numbers are affected; media also mention
+    bank account and routing numbers. According to CyberScoop, 9,720 current
+    and former employees and contractors are concerned. The newspaper offers
+    those affected free identity protection.
+disclosedOn: "2025-11-06"
+occurred:
+  from: "2025-07-10"
+  to: "2025-08-22"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  peopleAffected: 9720
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl 9.720 nennt CyberScoop unter Verweis auf die Meldung der Zeitung
+      an den Generalstaatsanwalt von Maine; diese Meldung selbst wurde nicht
+      eingesehen. Das beim Generalstaatsanwalt von Kalifornien hinterlegte
+      Musterschreiben nennt 9.562 benachrichtigte Personen. Laut dem Schreiben
+      meldete sich ein Angreifer bei der Zeitung und behauptete, Zugriff auf
+      ihre Oracle-Anwendungen zu haben; Medien datieren dies auf den 29.
+      September 2025. Am 27. Oktober 2025 stellte die Zeitung fest, dass
+      personenbezogene Daten betroffen sind.
+    en: >-
+      CyberScoop gives the figure of 9,720 with reference to the newspaper's
+      notification to the Maine Attorney General; that notification itself was
+      not consulted. The sample letter filed with the California Attorney
+      General states 9,562 individuals notified. According to the letter, an
+      attacker contacted the newspaper claiming to have access to its Oracle
+      applications; media date this to 29 September 2025. On 27 October 2025
+      the newspaper determined that personal information was affected.
+actor:
+  name: Cl0p
+  attributedBy: Cl0p (own claim), as reported by Reuters
+sources:
+  - title: "Notice of Data Security Incident (notification letter, regulatory packet California)"
+    publisher: The Washington Post, filed with the California Attorney General
+    url: https://oag.ca.gov/system/files/WashPost%20-%20Regulatory%20Notification%20Packet%20%28CA%29_0.pdf
+    kind: organization
+    publishedOn: "2025-11-12"
+    accessedOn: "2026-12-13"
+  - title: "Washington Post says it is among victims of cyber breach tied to Oracle software"
+    publisher: Reuters (via The Star)
+    url: https://www.thestar.com.my/tech/tech-news/2025/11/07/washington-post-says-it-is-among-victims-of-cyber-breach-tied-to-oracle-software
+    kind: media
+    publishedOn: "2025-11-07"
+    accessedOn: "2026-12-13"
+  - title: "Washington Post confirms data breach linked to Oracle hacks"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2025/11/07/washington-post-confirms-data-breach-linked-to-oracle-hacks/
+    kind: media
+    publishedOn: "2025-11-07"
+    accessedOn: "2026-12-13"
+  - title: "Washington Post confirms data on nearly 10,000 people stolen from its Oracle environment"
+    publisher: CyberScoop
+    url: https://cyberscoop.com/washington-post-oracle-clop-attacks/
+    kind: media
+    publishedOn: "2025-11-13"
+    accessedOn: "2026-12-13"
+  - title: "Washington Post notifies 10,000 individuals affected in Oracle-linked data theft"
+    publisher: Security Affairs
+    url: https://securityaffairs.com/184596/data-breach/washington-post-notifies-10000-individuals-affected-in-oracle-linked-data-theft.html
+    kind: media
+    publishedOn: "2025-11-14"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

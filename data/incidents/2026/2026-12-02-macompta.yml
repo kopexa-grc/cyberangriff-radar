@@ -1,0 +1,55 @@
+id: 2026-12-02-macompta
+organization: macompta
+title:
+  de: Cyberangriff auf den Online-Buchhaltungsanbieter Macompta.fr
+  en: Cyberattack on the online accounting provider Macompta.fr
+summary:
+  de: >-
+    Der französische Anbieter von Online-Buchhaltungssoftware Macompta.fr
+    bestätigte laut Selectra am 2. Dezember 2026 einen Cyberangriff, der am
+    30. November um 21 Uhr entdeckt worden war. Die Dienste waren dem Bericht
+    zufolge bis zum Morgen des 3. Dezember ausgesetzt. Ein Angreifer
+    behauptet, 56.000 IBAN sowie Rechnungen, Buchhaltungsunterlagen,
+    Gehaltsabrechnungen und Passkopien erbeutet zu haben; diese Angaben stammen
+    laut Selectra allein vom Angreifer. Das Unternehmen bestätigte dem Bericht
+    zufolge das Eindringen, nannte aber noch keine Zahl betroffener Kunden.
+  en: >-
+    According to Selectra, the French online accounting software provider
+    Macompta.fr confirmed on 2 December 2026 a cyberattack that had been
+    detected on 30 November at 9 pm. According to the report, the services
+    were suspended until the morning of 3 December. An attacker claims to have
+    taken 56,000 IBANs as well as invoices, accounting documents, payslips and
+    passport copies; according to Selectra, these details come from the
+    attacker alone. According to the report, the company confirmed the
+    intrusion but had not yet said how many customers are affected.
+disclosedOn: "2026-12-02"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl von 56.000 IBAN und der Diebstahl von Dokumenten sind
+      Behauptungen des Angreifers und vom Unternehmen nicht bestätigt. Die
+      Mitteilung des Unternehmens vom 2. Dezember lag bei der Prüfung nicht im
+      Original vor; auf seiner Website fand sich kein Hinweis. Bonjour la
+      fuite führt den Vorfall als bestätigt unter dem 30. November 2026.
+    en: >-
+      The figure of 56,000 IBANs and the theft of documents are claims by the
+      attacker and not confirmed by the company. The company's communication
+      of 2 December was not available in the original at the time of review;
+      its website carried no notice. Bonjour la fuite lists the incident as
+      confirmed under 30 November 2026.
+sources:
+  - title: "Macompta.fr confirme une cyberattaque : IBAN, fiches de paie et passeports ont fuité, ce que l'on sait"
+    publisher: Selectra
+    url: https://selectra.info/telecom/actualites/marche/cyberattaque-macompta-fr-iban-donnees-volees
+    kind: media
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: MaCompta.fr"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

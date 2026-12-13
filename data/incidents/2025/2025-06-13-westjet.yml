@@ -1,0 +1,85 @@
+id: 2025-06-13-westjet
+organization: westjet
+title:
+  de: Unbefugter Zugriff auf Systeme von WestJet und Abfluss von Kundendaten
+  en: Unauthorized access to WestJet systems and theft of customer data
+summary:
+  de: >-
+    Die kanadische Fluggesellschaft WestJet meldete am 13. Juni 2025 einen
+    Cybersicherheitsvorfall, der interne Systeme und die WestJet-App betraf
+    und den Zugang für mehrere Nutzer einschränkte. In den folgenden Tagen kam
+    es nach Angaben des Unternehmens zu zeitweisen Störungen in der App und
+    auf der Website; der Flugbetrieb war nicht beeinträchtigt. WestJet
+    schaltete Strafverfolgungsbehörden und Transport Canada ein. In späteren
+    Mitteilungen erklärte das Unternehmen, ein krimineller Dritter habe sich
+    unbefugt Zugang zu den Systemen verschafft und bestimmte Daten erlangt,
+    darunter je nach Person Namen, Kontaktdaten sowie Angaben und Dokumente
+    zu Buchung und Reise. Kredit- und Debitkartennummern sowie Passwörter von
+    Kundenkonten wurden nach Angaben von WestJet nicht erlangt. Der
+    kanadische Datenschutzbeauftragte leitete im August 2025 eine
+    Untersuchung ein.
+  en: >-
+    The Canadian airline WestJet reported a cybersecurity incident on 13 June
+    2025 that involved internal systems and the WestJet app and restricted
+    access for several users. According to the company, there were
+    intermittent interruptions in the app and on the website in the following
+    days; flight operations were not affected. WestJet involved law
+    enforcement and Transport Canada. In later notices, the company said a
+    criminal third party had gained unauthorized access to its systems and
+    obtained certain data, including, depending on the person, names, contact
+    details and information and documents relating to reservation and travel.
+    According to WestJet, no credit or debit card numbers and no guest user
+    passwords were obtained. The Privacy Commissioner of Canada opened an
+    investigation in August 2025.
+disclosedOn: "2025-06-13"
+occurred:
+  from: "2025-06"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der betroffenen Personen nennen die geöffneten Quellen nicht.
+      WestJet stellte die verdächtige Aktivität nach eigenen Angaben am 13.
+      Juni 2025 fest; die Analyse war laut Unternehmen am 15. September 2025
+      abgeschlossen. App und Website waren zeitweise gestört, der Flugbetrieb
+      laut WestJet nicht. Die Art des Angriffs und den Angreifer nennt das
+      Unternehmen nicht.
+    en: >-
+      The sources opened do not state the number of people affected. WestJet
+      says it identified the suspicious activity on 13 June 2025; according to
+      the company, its analysis was completed on 15 September 2025. The app
+      and website were intermittently disrupted, flight operations were not,
+      according to WestJet. The company does not name the type of attack or
+      the attacker.
+sources:
+  - title: "Advisory: Cybersecurity incident"
+    publisher: WestJet
+    url: https://www.westjet.com/en-ca/news/2025/advisory--cybersecurity-incident-
+    kind: organization
+    publishedOn: "2025-06-13"
+    accessedOn: "2026-12-13"
+  - title: "WestJet provides further update on June 13, 2025 cybersecurity incident"
+    publisher: WestJet
+    url: https://www.westjet.com/en-ca/news/2025/westjet-provides-further-update-on-june-13-2025-cybersecurity-incident
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "WestJet Provides Notice of Data Incident to United States Residents"
+    publisher: WestJet
+    url: https://westjet.mediaroom.com/2025-09-29-WestJet-Provides-Notice-of-Data-Incident-to-United-States-Residents
+    kind: organization
+    publishedOn: "2025-09-29"
+    accessedOn: "2026-12-13"
+  - title: "Privacy Commissioner of Canada to investigate cybersecurity breach at WestJet"
+    publisher: Office of the Privacy Commissioner of Canada
+    url: https://www.priv.gc.ca/en/opc-news/news-and-announcements/2025/nr-c-20250812/
+    kind: authority
+    accessedOn: "2026-12-13"
+  - title: "Canadian Airline WestJet Says Hackers Stole Customer Data"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/canadian-airline-westjet-says-hackers-stole-customer-data/
+    kind: media
+    publishedOn: "2025-10-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

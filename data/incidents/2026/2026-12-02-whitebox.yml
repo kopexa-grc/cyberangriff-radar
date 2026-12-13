@@ -1,0 +1,77 @@
+id: 2026-12-02-whitebox
+organization: whitebox
+title:
+  de: Unbefugter Zugriff auf Kundendaten und Erpressungsversuch
+  en: Unauthorized access to customer data and extortion attempt
+summary:
+  de: >-
+    Der Freiburger Vermögensverwalter Whitebox stellte nach eigenen Angaben am
+    30. November 2026 einen Cyberangriff fest, bei dem sich Unbefugte Zugang zu
+    seinen Systemen verschafften. Am 2. Dezember 2026 wurde ein Schreiben an
+    die Kunden öffentlich, nach dem E-Mail-Adressen, nicht im Klartext
+    gespeicherte Passwörter sowie Depotnummern, Bestände, Depotwerte und
+    Transaktionsdaten betroffen sind. Nach Angaben des Unternehmens sind auch
+    Daten früherer Kunden und Interessenten betroffen; auf Konten, Depots und
+    Vermögenswerte hatten die Angreifer keinen Zugriff. Mit dem Angriff war
+    eine Erpressungsforderung verbunden, die Whitebox nach Absprache mit der
+    Polizei ablehnte. Das Unternehmen sperrte vorübergehend den Login-Bereich,
+    informierte die Datenschutzaufsicht und erstattete Strafanzeige.
+  en: >-
+    The Freiburg-based asset manager Whitebox says it detected a cyberattack on
+    30 November 2026 in which unauthorized persons gained access to its
+    systems. On 2 December 2026, a letter to customers became public according
+    to which email addresses, passwords not stored in plain text, and custody
+    account numbers, holdings, account values and transaction data are
+    affected. According to the company, data of former customers and
+    prospects is also affected; the attackers had no access to accounts,
+    custody accounts or assets. The attack was accompanied by an extortion
+    demand, which Whitebox rejected after consulting the police. The company
+    temporarily locked the login area, informed the data protection
+    supervisory authority and filed a criminal complaint.
+disclosedOn: "2026-12-02"
+occurred:
+  from: "2026-11-30"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  ransomPaid: false
+  note:
+    de: >-
+      Die Zahl der Betroffenen und die Höhe der Forderung nennen die Quellen
+      nicht. Der 30. November 2026 ist der Tag, an dem Whitebox den Angriff
+      feststellte; den Beginn nennt das Unternehmen nicht. Depotnummern,
+      Bestände, Depotwerte und Transaktionsdaten nennt das von Borns IT- und
+      Windows-Blog wiedergegebene Kundenschreiben; die Website spricht von
+      einem Zugriff auf grundsätzlich alle Datenkategorien. Nach Angaben des
+      Unternehmens ist nicht auszuschließen, dass die Angreifer die Daten
+      veröffentlichen; Erkenntnisse über eine Veröffentlichung lagen nicht vor.
+    en: >-
+      The sources do not state the number of people affected or the amount
+      demanded. 30 November 2026 is the day on which Whitebox detected the
+      attack; the company does not state when it began. Custody account
+      numbers, holdings, account values and transaction data are named in the
+      customer letter reproduced by Borns IT- und Windows-Blog; the website
+      speaks of access to essentially all categories of data. According to
+      the company, it cannot be ruled out that the attackers will publish the
+      data; it had no knowledge of any publication.
+sources:
+  - title: "Mehr Informationen zum Datenschutzvorfall vom 30.11.2026"
+    publisher: Whitebox
+    url: https://www.whitebox.eu/13589762
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Sicherheitshinweise für frühere Interessenten"
+    publisher: Whitebox
+    url: https://www.whitebox.eu/94681652
+    kind: organization
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheits-News zum 2.12.2026 (IONOS Cloud, 2FA-Apps mit Malware etc.)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/02/sicherheits-news-zum-2-12-2026-ionos-cloud-2fa-apps-mit-malware-etc/
+    kind: media
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,58 @@
+id: 2025-06-02-asefa-seguros
+organization: asefa-seguros
+title:
+  de: Cyberangriff auf den Versicherer Asefa Seguros
+  en: Cyberattack on the insurer Asefa Seguros
+summary:
+  de: >-
+    Der spanische Versicherer Asefa Seguros räumte laut Escudo Digital am 2.
+    Juni 2025 in einer Mitteilung auf seiner Website einen Cyberangriff ein.
+    Nach Angaben des Unternehmens waren die zentralen Geschäftssysteme nicht
+    betroffen und blieben in Betrieb; die meisten Dienste einschließlich der
+    geschäftlichen E-Mail seien wiederhergestellt, der Zugang zur Website
+    bleibe vorübergehend geschlossen. Laut Escudo Digital führt die Gruppe
+    Qilin Asefa auf ihrer Leak-Seite und behauptet, 210 GB an Daten erbeutet
+    zu haben.
+  en: >-
+    According to Escudo Digital, the Spanish insurer Asefa Seguros
+    acknowledged a cyberattack in a notice on its website on 2 June 2025.
+    According to the company, its core business systems were not affected and
+    remained in operation; most services including corporate email had been
+    restored, while access to the website remained temporarily closed.
+    According to Escudo Digital, the group Qilin lists Asefa on its leak site
+    and claims to have obtained 210 GB of data.
+disclosedOn: "2025-06-02"
+attackTypes: [ransomware]
+status: reported
+impact:
+  note:
+    de: >-
+      Den Zeitpunkt des Angriffs nennen die Quellen nicht. Die Website war
+      laut Escudo Digital knapp zwei Wochen nach der Mitteilung weiterhin
+      geschlossen. Die Datenmenge von 210 GB ist eine Behauptung der Gruppe
+      Qilin; laut Escudo Digital sollen interne Dokumente, Pässe, Belege und
+      Verträge darunter sein. Asefa hat einen Datenabfluss nach den
+      vorliegenden Quellen nicht bestätigt.
+    en: >-
+      The sources do not state the time of the attack. According to Escudo
+      Digital, the website was still closed almost two weeks after the notice.
+      The data volume of 210 GB is a claim by the group Qilin; according to
+      Escudo Digital, it is said to include internal documents, passports,
+      receipts and contracts. According to the available sources, Asefa has
+      not confirmed that data was taken.
+actor:
+  name: Qilin
+  attributedBy: Qilin (own claim on its leak site), as reported by Escudo Digital
+sources:
+  - title: "La aseguradora Asefa, nueva víctima del ransomware Qilin"
+    publisher: Escudo Digital
+    url: https://www.escudodigital.com/ciberseguridad/asefa-seguros-ciberataque-ransomware-qilin.html
+    kind: media
+    publishedOn: "2025-06-14"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: June 2025"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-june-2025/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

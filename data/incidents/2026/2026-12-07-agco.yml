@@ -1,0 +1,65 @@
+id: 2026-12-07-agco
+organization: agco
+title:
+  de: Unbefugter Zugriff auf Geschäfts- und Fertigungssysteme der Sparte PTx
+  en: Unauthorized access to business and manufacturing systems of the PTx unit
+summary:
+  de: >-
+    Das US-Unternehmen AGCO teilte am 7. Dezember 2026 in einer Meldung an
+    die US-Börsenaufsicht SEC mit, dass es am 15. November 2026
+    einen unbefugten Zugriff Dritter auf bestimmte Geschäfts- und
+    Fertigungssysteme seiner Sparte für Präzisionslandwirtschaft PTx
+    festgestellt hat. Nach Angaben des Unternehmens war der Betrieb an
+    einigen PTx-Standorten zum Zeitpunkt der Meldung vorübergehend nicht
+    verfügbar und die Erfüllung bestimmter PTx-Aufträge beeinträchtigt. AGCO
+    geht davon aus, die Bedrohung innerhalb von PTx eingedämmt zu haben, und
+    fand keine Hinweise auf eine weitergehende Kompromittierung der
+    Konzernumgebung. Das Unternehmen zog externe Berater hinzu und
+    informierte Strafverfolgungsbehörden und Versicherer.
+  en: >-
+    The US company AGCO stated on 7 December 2026
+    in a filing with the US Securities and Exchange Commission that on 15
+    November 2026 it detected unauthorized access by a third party to certain
+    business and manufacturing systems of PTx, its precision agriculture
+    technology business. According to the company, operations at certain PTx
+    facilities were temporarily unavailable at the time of the filing and its
+    ability to fulfill certain PTx orders was impacted. AGCO believes it has
+    contained the threat within PTx and found no evidence of a broader
+    compromise of its corporate environment. The company engaged outside
+    advisors and notified law enforcement and its insurance carriers.
+disclosedOn: "2026-12-07"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      AGCO nennt weder die Art des Angriffs noch die Angreifer oder die Dauer
+      der Ausfälle; ob Daten abgeflossen sind, sagt die Meldung nicht. Das
+      Unternehmen rechnet mit wesentlichen Auswirkungen auf das Ergebnis des
+      vierten Quartals und des Gesamtjahres 2026, beziffert sie aber nicht,
+      und erwartet, einen bedeutenden Teil des betroffenen PTx-Umsatzes
+      nachzuholen. Hinweise auf Auswirkungen auf Qualität oder Sicherheit von
+      PTx-Produkten im Markt gibt es nach Angaben des Unternehmens nicht.
+    en: >-
+      AGCO states neither the type of attack nor the attackers nor the
+      duration of the outages; the filing does not say whether data was
+      exfiltrated. The company expects a material impact on its results for
+      the fourth quarter and full year 2026 but does not quantify it, and
+      anticipates recovering a meaningful portion of the impacted PTx
+      revenue. According to the company, there is no evidence that the
+      quality or safety of PTx products in the market has been impacted.
+sources:
+  - title: "Form 8-K, Item 1.05 Material Cybersecurity Incidents"
+    publisher: AGCO
+    url: https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/agco-20261206x8k.htm
+    kind: organization
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+  - title: "AGCO Files Material SEC 8-K After Cyberattack Disrupts PTx Precision Agriculture Operations"
+    publisher: Tech Jacks Solutions
+    url: https://techjacksolutions.com/scc-intel/agco-files-material-sec-8-k-after-cyberattack-disrupts-ptx-precision-agriculture-operations/
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

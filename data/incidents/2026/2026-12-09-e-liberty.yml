@@ -1,0 +1,62 @@
+id: 2026-12-09-e-liberty
+organization: e-liberty
+title:
+  de: Diebstahl von Bestelldaten aus Ticketshops mehrerer Skigebiete
+  en: Theft of order data from ticket shops of several ski resorts
+summary:
+  de: >-
+    Der Ticketing-Dienstleister e-Liberty, der digitale Ticketverkaufssysteme
+    für Skigebiete und Freizeitbetriebe bereitstellt, wurde laut 5 Minuten in
+    der Nacht auf den 2. Dezember 2026 Ziel eines Cyberangriffs. Unter Berufung
+    auf die Kleine Zeitung berichtete das Portal am 9. Dezember 2026, die
+    Angreifer hätten auf eine Sicherungskopie mit Daten von rund 200
+    Geschäftskunden zugegriffen und einen Teil davon entwendet. Zu den Kunden
+    zählen die Bad Kleinkirchheimer Bergbahnen, die Katschbergbahnen, das
+    Goldeck und der Kärntner Skipass. Betroffen sein könnten Namen,
+    Kontaktdaten und Angaben zu Ticketbestellungen; Bank- und
+    Kreditkartendaten sowie Passwörter sind nach bisherigem Stand nicht
+    betroffen. Es wurde Anzeige erstattet.
+  en: >-
+    According to 5 Minuten, the ticketing service provider e-Liberty, which
+    provides digital ticket sales systems for ski resorts and leisure
+    businesses, was the target of a cyberattack in the night leading to 2
+    December 2026. Citing Kleine Zeitung, the portal reported on 9 December
+    2026 that the attackers had accessed a backup containing data of about 200
+    business customers and taken part of it. Its customers include Bad
+    Kleinkirchheimer Bergbahnen, Katschbergbahnen, Goldeck and Kärntner
+    Skipass. Names, contact details and information on ticket orders may be
+    affected; according to current knowledge, bank and credit card data and
+    passwords are not affected. A criminal complaint was filed.
+disclosedOn: "2026-12-09"
+occurred:
+  from: "2026-12-02"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Sicherungskopie enthielt laut Bericht Daten von rund 200
+      Geschäftskunden; eine Zahl betroffener Personen nennt die Quelle nicht.
+      Welche Daten genau entwendet wurden, wurde noch untersucht.
+    en: >-
+      According to the report, the backup contained data of about 200 business
+      customers; the source gives no number of affected persons. Exactly which
+      data was taken was still under investigation.
+related:
+  - organization: bad-kleinkirchheimer-bergbahnen
+    role: customer
+  - organization: katschbergbahnen
+    role: customer
+  - organization: goldeck-bergbahnen
+    role: customer
+  - organization: kaerntner-skipass
+    role: customer
+sources:
+  - title: "Skipass online gekauft? Skifahrer in Kärnten sollten jetzt aufpassen"
+    publisher: 5 Minuten
+    url: https://www.5min.at/kaernten/5202612092027/skipass-online-gekauft-skifahrer-in-kaernten-sollten-jetzt-aufpassen/
+    kind: media
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

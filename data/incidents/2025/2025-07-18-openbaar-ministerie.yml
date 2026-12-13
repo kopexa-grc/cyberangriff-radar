@@ -1,0 +1,44 @@
+id: 2025-07-18-openbaar-ministerie
+organization: openbaar-ministerie
+title:
+  de: Niederländische Staatsanwaltschaft trennt Systeme nach mutmaßlicher Ausnutzung einer Citrix-Schwachstelle vom Internet
+  en: Dutch Public Prosecution Service disconnects systems from the internet after suspected exploitation of a Citrix vulnerability
+summary:
+  de: >-
+    Die niederländische Staatsanwaltschaft (Openbaar Ministerie, OM) trennte
+    am 18. Juli 2025 sämtliche Internetzugänge. Nach Angaben von CERT-EU hatte
+    sie zuvor festgestellt, dass Angreifer wahrscheinlich die Schwachstelle
+    „Citrix Bleed 2“ ausgenutzt hatten. Laut CERT-EU konnte die Störung
+    Wochen dauern; Fernzugriff, E-Mail und die digitale Bearbeitung von Akten
+    waren stark eingeschränkt.
+  en: >-
+    The Dutch Public Prosecution Service (Openbaar Ministerie, OM) shut down
+    all internet access on 18 July 2025. According to CERT-EU, it had
+    previously found that attackers had likely exploited the "Citrix Bleed 2"
+    vulnerability. According to CERT-EU, the disruption could last weeks;
+    remote access, email and digital editing of case files were severely
+    restricted.
+disclosedOn: "2025-07-18"
+attackTypes: [other]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      CERT-EU spricht von einer wahrscheinlichen Ausnutzung der Schwachstelle;
+      ob Angreifer tatsächlich auf Systeme oder Daten zugegriffen haben, nennt
+      die Quelle nicht. Eine Mitteilung der Staatsanwaltschaft selbst war
+      nicht abrufbar.
+    en: >-
+      CERT-EU speaks of a likely exploitation of the vulnerability; the source
+      does not say whether attackers actually accessed systems or data. A
+      statement by the prosecution service itself could not be retrieved.
+sources:
+  - title: "Cyber Brief 25-08 - July 2025"
+    publisher: CERT-EU
+    url: https://cert.europa.eu/publications/threat-intelligence/cb25-08
+    kind: authority
+    publishedOn: "2025-08-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

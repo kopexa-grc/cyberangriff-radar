@@ -1,0 +1,75 @@
+id: 2026-12-08-urzad-transportu-kolejowego
+organization: urzad-transportu-kolejowego
+title:
+  de: Unbefugter Zugriff auf IT-Systeme der polnischen Eisenbahnbehörde UTK
+  en: Unauthorized access to IT systems of the Polish rail transport office UTK
+summary:
+  de: >-
+    Die polnische Eisenbahnbehörde Urząd Transportu Kolejowego (UTK) teilte am
+    8. Dezember 2026 mit, dass Unbefugte Zugriff auf ihre IT-Systeme erlangt
+    und einen Teil der gespeicherten Daten heruntergeladen haben. Den Vorfall
+    stellte die Behörde nach eigenen Angaben am 26. November 2026 fest.
+    Betroffen sind Vor- und Nachnamen, PESEL-Nummern und Lizenznummern von
+    Triebfahrzeugführern, die ihre Lizenz 2016 erhielten, Daten von Nutzern
+    der Anwendung Kolejowe e-Bezpieczeństwo sowie ein Teil der
+    E-Mail-Korrespondenz der Behörde und eine Liste aller E-Mail-Nutzer. Die
+    Behörde setzte die Anwendung aus Sicherheitsgründen aus, erzwang
+    Passwortänderungen für Dienstkonten und beseitigte nach eigenen Angaben
+    die Ursache des Angriffs. Sie meldete den Vorfall nach dem Gesetz über das
+    nationale Cybersicherheitssystem und informierte den Präsidenten der
+    Datenschutzbehörde UODO.
+  en: >-
+    The Polish rail transport office Urząd Transportu Kolejowego (UTK)
+    announced on 8 December 2026 that unauthorized persons had gained access
+    to its IT systems and downloaded part of the stored data. According to
+    the office, it identified the incident on 26 November 2026. First and
+    last names, PESEL numbers and licence numbers of train drivers who
+    obtained their licence in 2016 are affected, as are data of users of the
+    Kolejowe e-Bezpieczeństwo application, part of the office's email
+    correspondence and a list of all email users. The office suspended the
+    application for security reasons, forced password changes for staff
+    accounts and, according to its own statement, removed the cause of the
+    attack. It reported the incident under the act on the national
+    cybersecurity system and informed the president of the data protection
+    authority UODO.
+disclosedOn: "2026-12-08"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung der Behörde nennt keine Zahl der Betroffenen. Money.pl
+      und XYZ nennen rund 4.500 Triebfahrzeugführer; die Zahl ist gerundet.
+      Die Behörde nennt den 26. November 2026 als Tag der Feststellung; XYZ
+      nennt diesen Tag als Tag des Zugriffs. Laut XYZ konnten Nachrichten und
+      Anhänge auch Telefonnummern, Adressen, Ausweisdaten und Kontonummern
+      enthalten. Die Art des Angriffs nennen die Quellen nicht.
+    en: >-
+      The office's notice gives no number of people affected. Money.pl and XYZ
+      state about 4,500 train drivers; the figure is rounded. The office gives
+      26 November 2026 as the day it identified the incident; XYZ gives that
+      day as the day of the access. According to XYZ, messages and
+      attachments may also have contained telephone numbers, addresses,
+      identity document data and bank account numbers. The sources do not
+      state the kind of attack.
+sources:
+  - title: "Informacja o incydencie bezpieczeństwa w UTK"
+    publisher: Urząd Transportu Kolejowego
+    url: https://www.utk.gov.pl/pl/aktualnosci/23694,Informacja-o-incydencie-bezpieczenstwa-w-UTK.html
+    kind: organization
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+  - title: "Wyciek danych z UTK. Tysiące maszynistów muszą zastrzec PESEL"
+    publisher: Money.pl
+    url: https://www.money.pl/biznes/wyciek-danych-z-utk-tysiace-maszynistow-musza-zastrzec-pesel-7359428667316608a.html
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+  - title: "UTK padł ofiarą cyberataku. Naruszenie objęło dane maszynistów i korespondencję urzędu"
+    publisher: XYZ
+    url: https://xyz.pl/dzieje-sie/utk-padl-ofiara-cyberataku-naruszenie-objelo-dane-maszynistow-i-korespondencje-urzedu-1602
+    kind: media
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

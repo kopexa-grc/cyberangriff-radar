@@ -1,0 +1,59 @@
+id: 2026-12-07-oro
+organization: oro
+title:
+  de: Unbefugter Zugriff auf den Cloud-Dienst applog und Diebstahl von Kundendaten
+  en: Unauthorized access to the applog cloud service and theft of customer data
+summary:
+  de: >-
+    Das japanische Softwareunternehmen oRo teilte am 7. Dezember 2026 mit, dass
+    Dritte seit dem 4. Dezember 2026 unbefugt auf seinen Cloud-Dienst applog
+    (früher dxeco) zugegriffen und einen Teil der Kundendaten gestohlen haben.
+    Das Unternehmen stellte den Zugriff am 6. Dezember gegen 5:53 Uhr fest,
+    stoppte den Dienst am selben Tag gegen 11:52 Uhr und sperrte den genutzten
+    Zugriffsweg. Nach Angaben des Unternehmens sind Angaben zu
+    Kundenorganisationen und deren SaaS-Verträgen, Nutzerdaten wie
+    E-Mail-Adressen sowie Zugangsdaten für angebundene externe Dienste
+    betroffen, darunter Passwörter, API-Schlüssel und Client Secrets. Ursache
+    und Umfang werden noch untersucht; ein Termin für die Wiederaufnahme des
+    Dienstes steht nicht fest.
+  en: >-
+    The Japanese software company oRo announced on 7 December 2026 that third
+    parties had accessed its cloud service applog (formerly dxeco) without
+    authorization since 4 December 2026 and had stolen part of the customer
+    data. The company detected the access at about 5:53 a.m. on 6 December,
+    suspended the service at about 11:52 a.m. the same day and blocked the
+    route that had been used. According to the company, information on customer
+    organizations and their SaaS contracts, user data such as email addresses
+    and credentials for connected external services are affected, including
+    passwords, API keys and client secrets. The cause and the scope are still
+    under investigation; no date has been set for resuming the service.
+disclosedOn: "2026-12-07"
+occurred:
+  from: "2026-12-04"
+  to: "2026-12-06"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden und Datensätze wird nach Angaben des
+      Unternehmens noch ermittelt. Andere Dienste von oRo laufen in einer
+      getrennten Umgebung und sind nach Angaben des Unternehmens nicht
+      betroffen. oRo bereitet eine Meldung an die japanische
+      Datenschutzbehörde vor und hat sich an die Polizei gewandt.
+    en: >-
+      According to the company, the number of affected customers and records
+      is still being determined. Other oRo services run in a separate
+      environment and, according to the company, are not affected. oRo is
+      preparing a report to the Japanese data protection authority and has
+      consulted the police.
+sources:
+  - title: "当社サービス「applog」への不正アクセスによる情報漏えいに関するお詫びとお知らせ"
+    publisher: oRo
+    url: https://www.oro.com/ja/pressrelease/2026/20261207.html
+    kind: organization
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

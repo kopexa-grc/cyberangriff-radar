@@ -1,0 +1,60 @@
+id: 2025-09-04-cgn
+organization: cgn
+title:
+  de: Schadskript auf der Website der Schifffahrtsgesellschaft CGN
+  en: Malicious script on the website of the shipping company CGN
+summary:
+  de: >-
+    Die Schifffahrtsgesellschaft CGN teilte am 4. September 2025 mit, dass am
+    Nachmittag des 2. September 2025 ein Schadskript auf ihrer Website
+    entdeckt wurde. Das Skript war nach Angaben des Unternehmens fünf Tage
+    lang aktiv; die Website wurde sofort abgeschaltet und am 4. September
+    2025 wieder in Betrieb genommen. Die rund 400 Kunden, die in dem Zeitraum
+    Transaktionen auf der Website getätigt hatten, wurden informiert und
+    gebeten, ihre Abrechnungen zu prüfen und ihre Bank zu kontaktieren.
+    Interne Systeme waren nach Angaben der CGN nicht betroffen. Das
+    Unternehmen kündigte eine Meldung an den Eidgenössischen Datenschutz- und
+    Öffentlichkeitsbeauftragten und eine Strafanzeige an.
+  en: >-
+    The shipping company CGN announced on 4 September 2025 that a malicious
+    script had been detected on its website on the afternoon of 2 September
+    2025. According to the company, the script was active for five days; the
+    website was taken offline immediately and put back into operation on 4
+    September 2025. The roughly 400 customers who had made transactions on
+    the website during that period were informed and asked to check their
+    statements and contact their bank. According to CGN, internal systems
+    were not affected. The company announced a notification to the Federal
+    Data Protection and Information Commissioner and a criminal complaint.
+disclosedOn: "2025-09-04"
+occurred:
+  from: "2025-08"
+  to: "2025-09-02"
+attackTypes: [malware]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die CGN nennt rund 400 vorsorglich informierte Kunden; die Zahl ist
+      gerundet. Welche Daten das Skript erfassen konnte, nennt die Mitteilung
+      nicht; nach Angaben der CGN ist es wenig wahrscheinlich, dass die Daten
+      verwendet werden können. Die Website war rund 48 Stunden abgeschaltet.
+    en: >-
+      CGN states about 400 customers informed as a precaution; the figure is
+      rounded. The release does not say which data the script could capture;
+      according to CGN, it is unlikely that the data can be used. The website
+      was offline for about 48 hours.
+sources:
+  - title: "Cyberattaque contre le site web de la CGN"
+    publisher: CGN
+    url: https://www.cgn.ch/media/pdf/presse/2025.09.04_Communique_cyberattaque.pdf
+    kind: organization
+    publishedOn: "2025-09-04"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattaque contre le site internet de la CGN"
+    publisher: SWI swissinfo.ch
+    url: https://www.swissinfo.ch/fre/cyberattaque-contre-le-site-internet-de-la-cgn/89950936
+    kind: media
+    publishedOn: "2025-09-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

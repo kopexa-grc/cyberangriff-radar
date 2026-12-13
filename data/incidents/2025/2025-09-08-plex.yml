@@ -1,0 +1,47 @@
+id: 2025-09-08-plex
+organization: plex
+title:
+  de: Unbefugter Zugriff auf Kundendaten in einer Datenbank von Plex
+  en: Unauthorized access to customer data in a Plex database
+summary:
+  de: >-
+    Plex teilte am 8. September 2025 mit, dass ein unbefugter Dritter auf
+    einen begrenzten Teil der Kundendaten in einer seiner Datenbanken
+    zugegriffen hat. Betroffen sind E-Mail-Adressen,
+    Benutzernamen, gehashte Passwörter und Authentifizierungsdaten.
+    Kreditkartendaten speichert Plex nach eigenen Angaben nicht auf seinen
+    Servern. Nach Angaben des Unternehmens wurde der Zugriffsweg geschlossen.
+    Plex forderte die Nutzer auf, ihr Passwort zurückzusetzen und verbundene
+    Geräte abzumelden.
+  en: >-
+    Plex announced on 8 September 2025 that an unauthorized third party had
+    accessed a limited subset of customer data in one of its databases. Email addresses, usernames, hashed passwords and
+    authentication data are affected. According to Plex, it does not store
+    credit card data on its servers. According to the company, the method of
+    access has been closed. Plex asked users to reset their password and sign
+    out connected devices.
+disclosedOn: "2025-09-08"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen Konten, den Zeitpunkt des Zugriffs und den
+      Zugriffsweg nennen die Quellen nicht.
+    en: >-
+      The sources do not state the number of affected accounts, the time of
+      the access or the method of access.
+sources:
+  - title: "Important Notice of Security Incident"
+    publisher: Plex
+    url: https://forums.plex.tv/t/important-notice-of-security-incident/930523
+    kind: organization
+    publishedOn: "2025-09-08"
+    accessedOn: "2026-12-13"
+  - title: "Hacks mit Datenlecks bei Plex und Tenable"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/09/09/hacks-mit-datenlecks-bei-plex-und-tenable/
+    kind: media
+    publishedOn: "2025-09-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,60 @@
+id: 2026-12-04-nrg-energy
+organization: nrg-energy
+title:
+  de: Unbefugter Zugriff auf Unternehmens- und Kundendaten
+  en: Unauthorized access to company and customer data
+summary:
+  de: >-
+    Der US-Energieversorger NRG Energy teilte am 4. Dezember 2026 in einer
+    Meldung an die US-Börsenaufsicht SEC mit, dass eine unbefugte dritte
+    Partei Unternehmensdaten erlangt hat, darunter Informationen über einige
+    Kunden. Nach Angaben des Unternehmens handelt es sich nach bisherigem
+    Stand vor allem um Namen, Adressen und Geburtsdaten einer begrenzten Zahl
+    von Kunden und Interessenten. Die Kraftwerke und die Versorgung der Kunden
+    waren nach Angaben des Unternehmens nicht beeinträchtigt. NRG zog externe
+    Sicherheitsfachleute hinzu und informierte Strafverfolgungs- und
+    Aufsichtsbehörden; die Untersuchung dauerte zum Zeitpunkt der Meldung an.
+  en: >-
+    The US energy company NRG Energy stated on 4 December 2026 in a filing
+    with the US Securities and Exchange Commission that an unauthorized third
+    party obtained company data, including information about some customers.
+    According to the company, the information appears to consist mainly of
+    names, addresses and dates of birth of a limited number of customers and
+    prospective customers. According to the company, its power generation
+    facilities and its ability to serve customers were not affected. NRG
+    engaged external cybersecurity experts and informed law enforcement and
+    regulators; the investigation was ongoing at the time of the filing.
+disclosedOn: "2026-12-04"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      NRG nennt weder den Zeitpunkt des Zugriffs noch die Zahl der Betroffenen
+      oder die Angreifer; das Unternehmen sei "kürzlich" auf den Vorfall
+      aufmerksam geworden. Nach Einschätzung des Unternehmens sind andere
+      besonders sensible persönliche oder finanzielle Daten nicht betroffen.
+      NRG erwartet keine wesentlichen Auswirkungen auf Geschäft und
+      Finanzergebnisse.
+    en: >-
+      NRG states neither the time of the access nor the number of people
+      affected nor the attackers; the company says it "recently" became aware
+      of the incident. The company believes that other highly sensitive
+      personal or financial information is not affected. NRG does not expect
+      a material impact on its business or financial results.
+sources:
+  - title: "Form 8-K, Item 8.01 Other Events"
+    publisher: NRG Energy
+    url: https://www.sec.gov/Archives/edgar/data/1013871/000110465926134787/tm2631255d1_8k.htm
+    kind: organization
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+  - title: "Data Breach Roundup: Dec 4 - Dec 10, 2026"
+    publisher: Privacy Guides
+    url: https://privacyguides.org/news/2026/12/11/data-breach-roundup-dec-4-10-2026
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

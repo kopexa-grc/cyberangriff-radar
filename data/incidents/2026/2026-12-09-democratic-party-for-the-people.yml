@@ -1,0 +1,63 @@
+id: 2026-12-09-democratic-party-for-the-people
+organization: democratic-party-for-the-people
+title:
+  de: Unbefugter Zugriff auf ein Mitgliederformular und Abfluss personenbezogener Daten
+  en: Unauthorized access to a membership form and leak of personal data
+summary:
+  de: >-
+    Die japanische Democratic Party For the People teilte am 9. Dezember 2026
+    mit, dass durch unbefugten Zugriff auf ihr allgemeines Eingangsformular für
+    das Mitgliederportal personenbezogene Daten abgeflossen sind. Nach Angaben
+    der Partei richteten sich vom 3. bis 5. Dezember 2026 Cyberangriffe gegen
+    ihre Website, Seiten zur Gewinnung von Kandidaten und Freiwilligen sowie
+    Formulare des Mitgliederportals; aufgefallen waren sie am 4. Dezember durch
+    einen gefälschten Aufruf für Freiwillige. Bei 879 Personen ist der Abfluss
+    bestätigt, bei weiteren 45 möglich. Betroffen sind unter anderem
+    Mitgliedsnummer, Name, Geburtsdatum, Anschrift, Telefonnummer,
+    E-Mail-Adresse und Angaben zur Mitgliedschaft, nicht aber Kreditkartendaten
+    oder Passwörter. Die Partei nennt zudem einen Mangel im Systemdesign und
+    schaltete das Formular am frühen Morgen des 5. Dezember ab.
+  en: >-
+    Japan's Democratic Party For the People announced on 9 December 2026 that
+    personal data had been leaked through unauthorized access to its general
+    reception form for the membership portal. According to the party,
+    cyberattacks targeted its website, pages for recruiting candidates and
+    volunteers and forms of the membership portal from 3 to 5 December 2026;
+    they were noticed on 4 December because of a fake call for volunteers. The
+    leak is confirmed for 879 people and possible for a further 45. Affected
+    are, among other things, member number, name, date of birth, address,
+    phone number, email address and membership details, but not credit card
+    data or passwords. The party also states a flaw in the system design and
+    took the form offline in the early hours of 5 December.
+disclosedOn: "2026-12-09"
+occurred:
+  from: "2026-12-03"
+  to: "2026-12-05"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  peopleAffected: 879
+  dataExfiltrated: true
+  note:
+    de: >-
+      879 Personen mit bestätigtem Abfluss; bei weiteren 45 Personen ist ein
+      Abfluss möglich, insgesamt nennt die Partei 924 Betroffene. Seit dem 4.
+      Dezember 2026, 19:20 Uhr, wurden nach Angaben der Partei keine weiteren
+      unbefugten Zugriffe festgestellt. Der Dienstleister hat die japanische
+      Datenschutzbehörde informiert. Ein Missbrauch der Daten war der Partei
+      nicht bekannt.
+    en: >-
+      879 people with a confirmed leak; for a further 45 people a leak is
+      possible, and the party states 924 affected people in total. According
+      to the party, no further unauthorized access has been found since 7:20
+      p.m. on 4 December 2026. The contractor has informed the Japanese data
+      protection authority. The party was not aware of any misuse of the data.
+sources:
+  - title: "【重要】個人情報漏えいに関するお詫びとお知らせ"
+    publisher: Democratic Party For the People
+    url: https://new-kokumin.jp/news/business/20261209_1
+    kind: organization
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

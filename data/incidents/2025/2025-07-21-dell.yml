@@ -1,0 +1,56 @@
+id: 2025-07-21-dell
+organization: dell
+title:
+  de: Unbefugter Zugriff auf eine Demo- und Testumgebung von Dell
+  en: Unauthorized access to a demo and test environment of Dell
+summary:
+  de: >-
+    Dell bestätigte am 21. Juli 2025 laut CERT-EU, dass die Erpressergruppe
+    World Leaks in seine Customer Solution Centers eingedrungen ist, eine von
+    den Kernsystemen getrennte Testumgebung. Entwendet wurden demnach
+    überwiegend synthetische und nicht sensible Daten. World Leaks
+    veröffentlichte rund 1,3 Terabyte an Daten. Nach Angaben von Dell waren
+    keine sensiblen Kunden- oder Unternehmensdaten betroffen.
+  en: >-
+    According to CERT-EU, Dell confirmed on 21 July 2025 that the extortion
+    group World Leaks had breached its Customer Solution Centers, a test
+    environment isolated from core systems. Mostly synthetic and non-sensitive
+    data was stolen. World Leaks published about 1.3 terabytes of data.
+    According to Dell, no sensitive customer or corporate data was involved.
+disclosedOn: "2025-07-21"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Den Zeitpunkt des Angriffs nennen die Quellen nicht. Laut Kaseya umfasst
+      die Veröffentlichung rund 1,3 TB mit über 416.000 Dateien; Dell erklärte
+      demnach, die Umgebung verarbeite keine Kunden- oder Partnerdaten und
+      nutze in erster Linie synthetische Daten, öffentlich zugängliche
+      Datensätze und nicht sensible interne Informationen. Eine eigene
+      Mitteilung von Dell lag bei der Prüfung nicht vor.
+    en: >-
+      The sources do not state when the attack took place. According to
+      Kaseya, the publication comprises about 1.3 TB with more than 416,000
+      files; Dell said the environment does not process customer or partner
+      data and primarily uses synthetic data, publicly available datasets and
+      non-sensitive internal information. A statement published by Dell itself
+      was not available at the time of review.
+actor:
+  name: World Leaks
+  attributedBy: Dell, according to CERT-EU
+sources:
+  - title: "Cyber Brief 25-08 - July 2025"
+    publisher: CERT-EU
+    url: https://cert.europa.eu/publications/threat-intelligence/cb25-08
+    kind: authority
+    publishedOn: "2025-08-04"
+    accessedOn: "2026-12-13"
+  - title: "Die Woche in den Nachrichten zu Datenschutzverletzungen: 6. August 2025"
+    publisher: Kaseya
+    url: https://www.kaseya.com/de/blog/the-week-in-breach-news-08-06-25/
+    kind: media
+    publishedOn: "2025-08-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

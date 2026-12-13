@@ -1,0 +1,98 @@
+id: 2025-07-28-aeroflot
+organization: aeroflot
+title:
+  de: Cyberangriff auf die IT-Systeme von Aeroflot mit Flugausfällen
+  en: Cyberattack on Aeroflot's IT systems with flight cancellations
+summary:
+  de: >-
+    Die russische Fluggesellschaft Aeroflot teilte am 28. Juli 2025 mit, dass
+    sie wegen einer Störung ihrer IT-Infrastruktur den Flugplan anpassen und
+    einen Teil der Flüge streichen musste. Die russische
+    Generalstaatsanwaltschaft erklärte am selben Tag, Ursache der Verspätungen
+    und Ausfälle am Flughafen Scheremetjewo sei ein Ausfall des
+    Informationssystems von Aeroflot infolge eines Hackerangriffs, und
+    leitete ein Strafverfahren wegen unbefugten Zugriffs auf
+    Computerinformationen ein. Laut The Record wurden mehr als 50 Flüge
+    gestrichen. Die Gruppen Silent Crow und Belarusian Cyber-Partisans
+    bekannten sich zu dem Angriff und erklärten, sie hätten mehr als ein Jahr
+    lang Zugriff auf das Unternehmensnetz gehabt, die IT-Infrastruktur
+    zerstört und Daten entwendet.
+  en: >-
+    The Russian airline Aeroflot announced on 28 July 2025 that it had to
+    adjust its flight schedule and cancel some flights because of a failure
+    in its IT infrastructure. On the same day, the Russian Prosecutor
+    General's Office stated that the delays and cancellations at Sheremetyevo
+    airport were caused by a failure of Aeroflot's information system
+    resulting from a hacker attack, and opened a criminal case over
+    unauthorized access to computer information. According to The Record,
+    more than 50 flights were cancelled. The groups Silent Crow and
+    Belarusian Cyber-Partisans claimed responsibility and said they had had
+    access to the corporate network for more than a year, destroyed the IT
+    infrastructure and stolen data.
+disclosedOn: "2025-07-28"
+occurred:
+  from: "2025-07-28"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Zahl der gestrichenen Flüge: mehr als 50 laut The Record, rund 42 bis
+      50 ab Moskau-Scheremetjewo laut CERT-EU; Interfax nannte am 28. Juli
+      2025 für Moskau 19 gestrichene Abflüge und 16 gestrichene Ankünfte. Die
+      Angaben der Angreifer sind nicht bestätigt: Sie nannten laut CERT-EU
+      rund 7.000 zerstörte Server und laut The Record den Diebstahl der
+      Flughistorien-Datenbank, von Mitschnitten interner Telefonate und von
+      Überwachungsdaten. Aeroflot selbst sprach nur von einer Störung der
+      IT-Infrastruktur; den Angriff nannte die Generalstaatsanwaltschaft. Als
+      Beginn ist der Tag der Störung angegeben; den nach Angaben der
+      Angreifer mehr als ein Jahr zurückliegenden Erstzugriff bestätigt keine
+      Quelle.
+    en: >-
+      Number of cancelled flights: more than 50 according to The Record,
+      around 42 to 50 from Moscow Sheremetyevo according to CERT-EU; on 28
+      July 2025 Interfax reported 19 cancelled departures and 16 cancelled
+      arrivals for Moscow. The attackers' statements are not confirmed:
+      according to CERT-EU they spoke of about 7,000 destroyed servers, and
+      according to The Record of the theft of the flight history database,
+      recordings of internal calls and surveillance data. Aeroflot itself
+      spoke only of a failure in its IT infrastructure; the attack was named
+      by the Prosecutor General's Office. The start date given is the day of
+      the failure; no source confirms the initial access that, according to
+      the attackers, dates back more than a year.
+actor:
+  name: Silent Crow, Belarusian Cyber-Partisans
+  attributedBy: Silent Crow and Belarusian Cyber-Partisans (own claim on Telegram), as reported by The Record
+sources:
+  - title: "Telegram-Mitteilung des Pressedienstes von Aeroflot zur Störung der IT-Infrastruktur"
+    publisher: Aeroflot
+    url: https://t.me/aeroflot_pr/889
+    kind: organization
+    publishedOn: "2025-07-28"
+    accessedOn: "2026-12-13"
+  - title: "Telegram-Mitteilung der Generalstaatsanwaltschaft Russlands zu Flugausfällen in Scheremetjewo"
+    publisher: Generalstaatsanwaltschaft der Russischen Föderation
+    url: https://t.me/genprocrf/5308
+    kind: authority
+    publishedOn: "2025-07-28"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattack on Aeroflot causing mass flight disruptions, Russia says"
+    publisher: The Record
+    url: https://therecord.media/cyberattack-aeroflot-russia-delays
+    kind: media
+    publishedOn: "2025-07-28"
+    accessedOn: "2026-12-13"
+  - title: "В Кремле встревожены предполагаемой хакерской атакой на \"Аэрофлот\""
+    publisher: Interfax
+    url: https://www.interfax.ru/russia/1038434
+    kind: media
+    publishedOn: "2025-07-28"
+    accessedOn: "2026-12-13"
+  - title: "Cyber Brief 25-08 - July 2025"
+    publisher: CERT-EU
+    url: https://cert.europa.eu/publications/threat-intelligence/cb25-08
+    kind: authority
+    publishedOn: "2025-08-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

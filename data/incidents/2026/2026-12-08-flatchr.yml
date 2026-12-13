@@ -1,0 +1,68 @@
+id: 2026-12-08-flatchr
+organization: flatchr
+title:
+  de: Unbefugter Zugriff auf Bewerberdaten beim Recruiting-Software-Anbieter Flatchr
+  en: Unauthorized access to applicant data at the recruiting software provider Flatchr
+summary:
+  de: >-
+    Der französische Cloud-Anbieter Bleu informierte Bewerber per E-Mail, dass
+    ein unbefugter Dritter auf Daten in den Systemen seines Dienstleisters
+    Flatchr zugegriffen hat, dessen SaaS-Plattform Bleu für die Verwaltung von
+    Bewerbungen nutzt. Nach Angaben von Bleu teilte Flatchr mit, die
+    ursächliche Lücke sei am selben Tag behoben worden und es seien keine
+    Änderungen oder Löschungen von Daten festgestellt worden. Betroffen sein
+    können Namen, E-Mail-Adressen, Telefonnummern, Angaben zu Werdegang,
+    Ausbildung und Kompetenzen, Links zu beruflichen Online-Profilen, die
+    angestrebte Stelle, der Stand der Bewerbung und der Text des
+    Motivationsschreibens. Postanschriften, Lebensläufe und andere Anhänge,
+    Fotos, Passwörter und Bankdaten sind laut Bleu nicht betroffen. Der
+    Vorfall wurde der Datenschutzbehörde CNIL gemeldet.
+  en: >-
+    The French cloud provider Bleu informed applicants by email that an
+    unauthorized third party had accessed data in the systems of its service
+    provider Flatchr, whose SaaS platform Bleu uses to manage applications.
+    According to Bleu, Flatchr said the flaw that caused the incident was
+    fixed the same day and that no modification or deletion of data was
+    found. Names, email addresses, phone numbers, information on career,
+    education and skills, links to professional online profiles, the position
+    applied for, the status of the application and the text of the cover
+    letter may be affected. According to Bleu, postal addresses, CVs and
+    other attachments, photos, passwords and bank details are not affected.
+    The incident was reported to the data protection authority CNIL.
+disclosedOn: "2026-12-08"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl der Betroffenen und den Zeitpunkt des Zugriffs nennt die E-Mail
+      nicht. Bleu betrachtet die Daten vorsorglich als möglicherweise
+      betroffen. Laut Bleu hat Flatchr bislang keine missbräuchliche Nutzung,
+      Verbreitung oder ein Verkaufsangebot der Daten festgestellt. Ob weitere
+      Kunden von Flatchr betroffen sind, nennt die Quelle nicht. Die E-Mail
+      trägt kein Datum; der Tag der Bekanntgabe folgt Bonjour la fuite. Eine
+      eigene Veröffentlichung von Flatchr war bei der Prüfung nicht
+      auffindbar.
+    en: >-
+      The email does not state the number of people affected or the time of
+      the access. Bleu treats the data as possibly affected as a precaution.
+      According to Bleu, Flatchr has so far found no fraudulent use,
+      distribution or offer for sale of the data. The source does not say
+      whether other customers of Flatchr are affected. The email carries no
+      date; the day of disclosure follows Bonjour la fuite. A publication by
+      Flatchr itself could not be found during the review.
+related:
+  - organization: bleu
+    role: customer
+sources:
+  - title: "Bleu: E-Mail an Bewerber (Bildschirmfoto)"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/bleu.png
+    kind: researcher
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,78 @@
+id: 2025-11-26-mixpanel
+organization: mixpanel
+title:
+  de: Unbefugter Zugriff auf Kundendaten des Analysedienstes Mixpanel
+  en: Unauthorized access to customer data of the analytics service Mixpanel
+summary:
+  de: >-
+    OpenAI machte am 26. November 2025 einen Sicherheitsvorfall bei seinem
+    Webanalyse-Dienstleister Mixpanel öffentlich. Mixpanel erklärte, am 8.
+    November 2025 eine Smishing-Kampagne festgestellt zu haben, die zu
+    unbefugtem Zugriff führte; betroffen sei eine begrenzte Zahl von Kunden.
+    Nach Angaben von OpenAI exportierte ein Angreifer einen Datensatz, den
+    Mixpanel am 25. November 2025 an OpenAI übermittelte. Er enthielt Namen,
+    E-Mail-Adressen, ungefähre Standorte, Angaben zu Betriebssystem und
+    Browser, verweisende Websites sowie Organisations- oder Nutzer-IDs von
+    Nutzern der OpenAI-API. Chat-Inhalte, API-Anfragen, Passwörter,
+    API-Schlüssel und Zahlungsdaten waren laut OpenAI nicht betroffen; OpenAI
+    beendete die Nutzung von Mixpanel.
+  en: >-
+    OpenAI made public on 26 November 2025 a security incident at its web
+    analytics provider Mixpanel. Mixpanel said it had detected a smishing
+    campaign on 8 November 2025 that led to unauthorized access; a limited
+    number of customers were affected. According to OpenAI, an attacker
+    exported a dataset, which Mixpanel shared with OpenAI on 25 November 2025.
+    It contained names, email addresses, approximate locations, operating
+    system and browser details, referring websites and organization or user
+    IDs of users of the OpenAI API. According to OpenAI, chat content, API
+    requests, passwords, API keys and payment details were not affected;
+    OpenAI terminated its use of Mixpanel.
+disclosedOn: "2025-11-26"
+occurred:
+  from: "2025-11-08"
+attackTypes: [data-breach, unauthorized-access]
+vector: phishing
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Mixpanel nennt weder die Zahl der betroffenen Kunden noch die Art der
+      abgerufenen Daten; die eigene Mitteilung ist auf den 27. November 2025
+      datiert. Die Angaben zum Datensatz stammen von OpenAI, das keine Zahl
+      betroffener Nutzer nennt. Am 19. Dezember 2025 ergänzte OpenAI, dass
+      auch eine begrenzte Zahl von ChatGPT-Nutzern betroffen ist, die
+      Support-Anfragen gestellt hatten oder bei platform.openai.com angemeldet
+      waren. Laut OpenAI bemerkte Mixpanel den unbefugten Zugriff am 9.
+      November 2025.
+    en: >-
+      Mixpanel states neither the number of affected customers nor the type of
+      data accessed; its own notice is dated 27 November 2025. The details of
+      the dataset come from OpenAI, which gives no number of affected users.
+      On 19 December 2025, OpenAI added that a limited number of ChatGPT users
+      who had submitted help center tickets or were logged in to
+      platform.openai.com are also affected. According to OpenAI, Mixpanel
+      became aware of the unauthorized access on 9 November 2025.
+related:
+  - organization: openai
+    role: customer
+sources:
+  - title: "Our response to a recent security incident"
+    publisher: Mixpanel
+    url: https://mixpanel.com/blog/sms-security-incident/
+    kind: organization
+    publishedOn: "2025-11-27"
+    accessedOn: "2026-12-13"
+  - title: "What to know about a recent Mixpanel security incident"
+    publisher: OpenAI
+    url: https://openai.com/index/mixpanel-incident/
+    kind: related-party
+    publishedOn: "2025-11-26"
+    accessedOn: "2026-12-13"
+  - title: "OpenAI meldet Datenklau bei Dienstleister Mixpanel"
+    publisher: heise online
+    url: https://www.heise.de/news/OpenAI-meldet-Datenklau-bei-Webanalyse-Dienstleister-Mixpanel-11093777.html
+    kind: media
+    publishedOn: "2025-11-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

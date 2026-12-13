@@ -1,0 +1,72 @@
+id: 2025-11-14-eurofiber-france
+organization: eurofiber-france
+title:
+  de: Abfluss von Daten aus der Ticketplattform und dem Kundenportal von Eurofiber France
+  en: Exfiltration of data from the ticketing platform and customer portal of Eurofiber France
+summary:
+  de: >-
+    Eurofiber France stellte nach eigenen Angaben am 13. November 2025 einen
+    Cybersicherheitsvorfall fest: Ein Angreifer nutzte eine
+    Software-Schwachstelle in der Ticketplattform des Unternehmens und seiner
+    Regionalmarken Eurafibre, FullSave, Netiwan und Avelia sowie im
+    Kundenportal ATE aus und zog Daten dieser Plattformen ab. Laut Security
+    Affairs erschien am 14. November 2025 ein Beitrag in einem
+    Cybercrime-Forum, der den Angriff für sich beanspruchte; die Mitteilung des
+    Unternehmens ist auf den 16. November 2025 datiert. Bankdaten und kritische
+    Daten in anderen Systemen sind nach Angaben des Unternehmens nicht
+    betroffen, und die Dienste blieben durchgehend verfügbar. Eurofiber France
+    meldete den Vorfall der CNIL und der ANSSI und erstattete Anzeige wegen
+    Erpressung.
+  en: >-
+    According to its own statement, Eurofiber France identified a
+    cybersecurity incident on 13 November 2025: an attacker exploited a
+    software vulnerability in the ticketing platform of the company and its
+    regional brands Eurafibre, FullSave, Netiwan and Avelia and in the ATE
+    customer portal and exfiltrated data from these platforms. According to
+    Security Affairs, a post claiming the attack appeared on a cybercrime forum
+    on 14 November 2025; the company's statement is dated 16 November 2025.
+    According to the company, bank details and critical data in other systems
+    are not affected, and services remained available throughout. Eurofiber
+    France reported the incident to the CNIL and the ANSSI and filed a
+    complaint for extortion.
+disclosedOn: "2025-11-14"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Eine Zahl der betroffenen Kunden nennt keine Quelle. Der Vorfall
+      beschränkt sich nach Angaben des Unternehmens auf Kunden von Eurofiber
+      France und der genannten Marken; Kunden anderer Eurofiber-Gesellschaften
+      in Belgien, Deutschland und den Niederlanden sind nicht betroffen. Die
+      Kunden wurden laut Unternehmen bereits bei Feststellung des Vorfalls
+      informiert. Angaben des Forenbeitrags zum Inhalt der Daten (unter anderem
+      SSH-Schlüssel, VPN-Konfigurationen, API-Schlüssel und SQL-Backups) gibt
+      Security Affairs als Behauptung des Angreifers wieder; das Unternehmen
+      hat sie nicht bestätigt.
+    en: >-
+      No source gives a number of customers affected. According to the company,
+      the incident is limited to customers of Eurofiber France and the brands
+      mentioned; customers of other Eurofiber entities in Belgium, Germany and
+      the Netherlands are not affected. According to the company, customers
+      were informed as soon as the incident was detected. Security Affairs
+      reports the forum post's statements about the content of the data
+      (including SSH keys, VPN configurations, API keys and SQL backups) as the
+      attacker's claim; the company has not confirmed them.
+sources:
+  - title: "Incident de cybersécurité chez Eurofiber France"
+    publisher: Eurofiber France
+    url: https://www.eurofiber.com/fr-fr/actualites/incident-de-cybersecurite-chez-eurofiber-france
+    kind: organization
+    publishedOn: "2025-11-16"
+    accessedOn: "2026-12-13"
+  - title: "Eurofiber confirms November 13 hack, data theft, and extortion attempt"
+    publisher: Security Affairs
+    url: https://securityaffairs.com/184822/data-breach/eurofiber-confirms-november-13-hack-data-theft-and-extortion-attempt.html
+    kind: media
+    publishedOn: "2025-11-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

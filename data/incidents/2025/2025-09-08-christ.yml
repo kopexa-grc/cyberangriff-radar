@@ -1,0 +1,72 @@
+id: 2025-09-08-christ
+organization: christ
+title:
+  de: Unbefugter Zugriff auf Kundendaten der CHRIST Group
+  en: Unauthorized access to customer data of the CHRIST Group
+summary:
+  de: >-
+    Die CHRIST Group (CHRIST Juweliere und Uhrmacher seit 1863 GmbH, Valmano
+    GmbH, NXT LVL GmbH) teilte in einer auf ihrer Unternehmensseite mit dem
+    8. September 2025 datierten Information mit, Opfer eines gezielten
+    Cyberangriffs geworden zu sein. Nach Angaben des Unternehmens wurde der
+    Angriff früh erkannt und eingedämmt, sodass keine Systeme verschlüsselt
+    wurden; die Angreifer griffen jedoch auf personenbezogene Daten zu und
+    kopierten einen Teil davon. Betroffen sein können Kundennummern, Namen,
+    Kontaktdaten, Kaufhistorie und Einwilligungserklärungen, nicht aber
+    Passwörter oder Zahlungsdaten. Das Unternehmen meldete den Vorfall der
+    Landesdatenschutzbeauftragten Nordrhein-Westfalen und erstattete
+    Strafanzeige beim Landeskriminalamt.
+  en: >-
+    The CHRIST Group (CHRIST Juweliere und Uhrmacher seit 1863 GmbH, Valmano
+    GmbH, NXT LVL GmbH) stated in a notice dated 8 September 2025 on its
+    corporate website that it had been the victim of a targeted cyberattack.
+    According to the company, the attack was detected early and contained, so
+    that no systems were encrypted; however, the attackers accessed personal
+    data and copied part of it. Customer numbers, names, contact details,
+    purchase history and declarations of consent may be affected, but not
+    passwords or payment data. The company reported the incident to the data
+    protection commissioner of North Rhine-Westphalia and filed a criminal
+    complaint with the State Criminal Police Office.
+disclosedOn: "2025-09-08"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung selbst trägt kein Datum und nennt weder den Zeitpunkt des
+      Angriffs noch die Zahl der Betroffenen; das Datum 8. September 2025
+      stammt aus der Nachrichtenübersicht der Unternehmensseite. Borns IT- und
+      Windows-Blog schrieb am 21. Oktober 2025, der Angriff sei zwei Wochen
+      zuvor bekannt geworden. Laut dem Blog begann die Gruppe Worldleaks,
+      Daten zu veröffentlichen, und behauptete, monatelang unbemerkt im
+      Netzwerk gewesen zu sein und 10 TB Daten entwendet zu haben; diese
+      Angaben sind nicht überprüft. Onlineshops und Filialen blieben nach
+      Angaben des Unternehmens ohne größere Einschränkungen in Betrieb.
+    en: >-
+      The notice itself bears no date and states neither the time of the
+      attack nor the number of people affected; the date 8 September 2025 is
+      taken from the news overview of the corporate website. Borns IT- und
+      Windows-Blog wrote on 21 October 2025 that the attack had become known
+      two weeks earlier. According to the blog, the group Worldleaks began
+      publishing data and claimed to have been in the network unnoticed for
+      months and to have taken 10 TB of data; these claims are not verified.
+      According to the company, online shops and stores remained in operation
+      without major restrictions.
+actor:
+  name: World Leaks
+  attributedBy: World Leaks (own claim on the darknet), as reported by Borns IT- und Windows-Blog
+sources:
+  - title: "Information zu Cyber-Angriff auf die CHRIST Group"
+    publisher: CHRIST Group
+    url: https://www.christ-corporate.com/2025/09/information-zu-cyber-angriff-auf-die-christ-group/
+    kind: organization
+    publishedOn: "2025-09-08"
+    accessedOn: "2026-12-13"
+  - title: "Cyber-Vorfall bei Christ Group (Juweliere) – Angreifer melden sich"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/10/21/cyber-vorfall-bei-christ-group-juweliere-angreifer-melden-sich/
+    kind: media
+    publishedOn: "2025-10-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

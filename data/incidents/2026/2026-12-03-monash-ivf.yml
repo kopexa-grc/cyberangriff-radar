@@ -1,0 +1,75 @@
+id: 2026-12-03-monash-ivf
+organization: monash-ivf
+title:
+  de: Unbefugter Zugriff auf Patientendaten der Monash IVF Group
+  en: Unauthorized access to patient data of Monash IVF Group
+summary:
+  de: >-
+    Die australische Monash IVF Group teilte am 3. Dezember 2026 mit, Ziel
+    eines erheblichen unbefugten Datenzugriffs geworden zu sein. Nach Angaben
+    des Unternehmens wurde der Zugriff zwischen dem 1. und 2. Dezember 2026
+    festgestellt und erfolgte über zwei Wege: einen erfolgreichen
+    Social-Engineering-Versuch und eine Schwachstelle der Website. Bei einigen
+    Personen wurden Gesundheits- und Behandlungsdaten eingesehen und kopiert;
+    am 8. Dezember bestätigte das Unternehmen, dass Finanzdaten von 53
+    Patienten betroffen sind. Kliniken, Labore und Tageskliniken arbeiteten
+    nach Angaben des Unternehmens normal weiter, gelagerte Embryonen, Eizellen
+    und Spermien waren nicht betroffen. Am 11. Dezember 2026 erwirkte Monash
+    IVF nach eigenen Angaben eine einstweilige Verfügung des Supreme Court of
+    New South Wales zum Schutz der betroffenen Daten.
+  en: >-
+    The Australian Monash IVF Group announced on 3 December 2026 that it had
+    been the target of material unauthorized data access. According to the
+    company, the access was identified between 1 and 2 December 2026 and took
+    place via two pathways: a successful social engineering attempt and a
+    website vulnerability. For some individuals, health and treatment
+    information was accessed and copied; on 8 December the company confirmed
+    that financial information of 53 patients is affected. According to the
+    company, clinics, laboratories and day hospitals continued to operate as
+    normal, and stored embryos, eggs and sperm were not affected. On 11
+    December 2026, Monash IVF said it had obtained an interim injunction from
+    the Supreme Court of New South Wales to protect the affected data.
+disclosedOn: "2026-12-03"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Eine Gesamtzahl der Betroffenen nennt das Unternehmen nicht; bestätigt
+      sind 53 Patienten mit betroffenen Finanzdaten, überwiegend
+      Bankverbindungen. Neben dem Social-Engineering-Versuch nennt das
+      Unternehmen als zweiten Weg eine Schwachstelle der Website. Laut ABC
+      News vom 10. Dezember 2026 droht eine Gruppe namens 2027 Dataleaks mit
+      der Veröffentlichung von Daten von mehr als 18.000 Patienten und
+      behauptet, 18.395 Kunden-IDs erbeutet zu haben; das Unternehmen hat
+      diese Zahlen nicht bestätigt.
+    en: >-
+      The company gives no total number of people affected; 53 patients with
+      affected financial information, mainly bank account details, are
+      confirmed. Besides the social engineering attempt, the company names a
+      website vulnerability as the second pathway. According to ABC News of
+      10 December 2026, a group calling itself 2027 Dataleaks threatens to
+      release data of more than 18,000 patients and claims to have taken
+      18,395 client IDs; the company has not confirmed these figures.
+sources:
+  - title: "Statement from Monash IVF"
+    publisher: Monash IVF Group
+    url: https://www.monashivfgroup.com.au/statement-from-monash-ivf/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Material unauthorised data access"
+    publisher: Monash IVF Group (ASX announcement)
+    url: https://announcements.asx.com.au/asxpdf/20261204/pdf/077g9l9j6v30cd.pdf
+    kind: organization
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+  - title: "Monash IVF hacker threatens data release"
+    publisher: ABC News
+    url: https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

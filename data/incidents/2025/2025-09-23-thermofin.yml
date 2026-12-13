@@ -1,0 +1,61 @@
+id: 2025-09-23-thermofin
+organization: thermofin
+title:
+  de: Unbefugter Zugriff auf IT-Systeme und Abfluss personenbezogener Daten
+  en: Unauthorized access to IT systems and outflow of personal data
+summary:
+  de: >-
+    Der Kältetechnik-Hersteller thermofin erklärte laut borncity.com in einer
+    Mitteilung auf seiner Website, dass das deutsche Unternehmen und seine
+    Tochtergesellschaften in Polen und China Opfer eines gezielten
+    Cyberangriffs geworden sind. Unbekannte verschafften sich demnach
+    unbefugten Zugriff auf IT-Systeme und entwendeten unter anderem
+    personenbezogene Daten. Nach Angaben des Unternehmens wurden die
+    betroffenen Systeme isoliert, externe IT-Sicherheitsexperten eingeschaltet
+    und die zuständige Datenschutzaufsichtsbehörde informiert. Bekannt wurde
+    der Vorfall laut borncity.com am 23. September 2025, als die
+    Ransomware-Gruppe Sarcoma das Unternehmen auf ihrer Leak-Seite nannte.
+  en: >-
+    According to borncity.com, the refrigeration technology manufacturer
+    thermofin stated in a notice on its website that the German company and
+    its subsidiaries in Poland and China had fallen victim to a targeted
+    cyberattack. According to the notice, unknown attackers gained
+    unauthorized access to IT systems and stole personal data, among other
+    things. According to the company, the affected systems were isolated,
+    external IT security experts were called in and the competent data
+    protection authority was informed. According to borncity.com, the incident
+    became known on 23 September 2025, when the ransomware group Sarcoma named
+    the company on its leak site.
+disclosedOn: "2025-09-23"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung des Unternehmens war am 13. Dezember 2026 nicht mehr
+      abrufbar; ihr Inhalt ist nur über borncity.com belegt. Demnach könnten
+      Namen, Adressen, Kontaktdaten und Bankverbindungen von Kunden
+      abgeflossen sein; der genaue Umfang war noch nicht geklärt. Den
+      Zeitpunkt des Angriffs und eine Verschlüsselung von Systemen nennt die
+      Quelle nicht. Die Gruppe Sarcoma behauptet laut borncity.com, 2,9
+      Terabyte an Daten kopiert zu haben; das ist eine Angabe der Angreifer.
+    en: >-
+      The company's notice was no longer available on 13 December 2026; its
+      content is documented only via borncity.com. According to it, names,
+      addresses, contact details and bank details of customers may have been
+      taken; the exact extent had not yet been determined. The source does not
+      state the time of the attack or any encryption of systems. According to
+      borncity.com, the Sarcoma group claims to have copied 2.9 terabytes of
+      data; this is a statement by the attackers.
+actor:
+  name: Sarcoma
+  attributedBy: Sarcoma (own claim on its leak site), as reported by borncity.com
+sources:
+  - title: "Cyberangriffe: Thermofin (Sarcoma) und ZEF der Uni Bonn"
+    publisher: borncity.com
+    url: https://borncity.com/blog/2025/09/26/cyberangriffe-thermofin-sarcoma-und-zef-der-uni-bonn/
+    kind: media
+    publishedOn: "2025-09-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

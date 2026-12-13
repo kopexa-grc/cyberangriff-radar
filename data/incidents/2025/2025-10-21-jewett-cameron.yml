@@ -1,0 +1,65 @@
+id: 2025-10-21-jewett-cameron
+organization: jewett-cameron
+title:
+  de: Ransomware-Angriff auf Jewett-Cameron mit Diebstahl von Finanzdaten
+  en: Ransomware attack on Jewett-Cameron with theft of financial data
+summary:
+  de: >-
+    Der Zaunhersteller Jewett-Cameron mit Sitz in Oregon meldete der
+    US-Börsenaufsicht SEC am 21. Oktober 2025, dass er am 15. Oktober 2025 einen
+    unbefugten Zugriff auf Teile seiner IT-Umgebung festgestellt hat. Nach
+    Angaben des Unternehmens setzten die Angreifer Verschlüsselungs- und
+    Überwachungssoftware ein; Geschäftsanwendungen waren gestört und wurden
+    vorsorglich vom Netz genommen. Entwendet wurden demnach Aufnahmen von
+    Videobesprechungen und Bildschirmen sowie IT- und Finanzdaten, die für den
+    Jahresbericht zusammengestellt wurden; die Angreifer drohten mit der
+    Veröffentlichung, falls keine Zahlung erfolgt. Hinweise auf einen Abfluss
+    personenbezogener Daten von Beschäftigten, Kunden oder Lieferanten hatte
+    das Unternehmen nach eigenen Angaben nicht.
+  en: >-
+    The fence manufacturer Jewett-Cameron, based in Oregon, reported to the US
+    Securities and Exchange Commission on 21 October 2025 that it had detected
+    unauthorized access to parts of its IT environment on 15 October 2025.
+    According to the company, the attackers deployed encryption and monitoring
+    software; business applications were disrupted and were taken offline as a
+    precaution. According to the filing, images of video meetings and computer
+    screens as well as IT and financial data compiled for the annual report
+    were taken; the attackers threatened to publish them unless a payment was
+    made. According to the company, it had no evidence that personal data of
+    employees, customers or suppliers was taken.
+disclosedOn: "2025-10-21"
+occurred:
+  from: "2025-10-15"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Meldung an die SEC verwendet das Wort Ransomware nicht; so bezeichnet
+      The Record den Angriff. Laut Meldung kann der Vorfall den Geschäftsbetrieb
+      und die Ergebnisse des ersten Quartals des Geschäftsjahres 2026
+      wesentlich beeinträchtigen. Das Unternehmen erwartet, dass seine
+      Cyberversicherung die Kosten größtenteils deckt. Die Höhe der Forderung
+      und eine Zahlung nennen die Quellen nicht.
+    en: >-
+      The SEC filing does not use the word ransomware; The Record describes the
+      attack as such. According to the filing, the incident may materially
+      impact operations and the results of the first quarter of fiscal year
+      2026. The company expects its cyber insurance to cover most of the costs.
+      The sources do not state the amount demanded or any payment.
+sources:
+  - title: "Form 8-K, Item 1.05 Material Cybersecurity Incidents"
+    publisher: Jewett-Cameron Trading Company (SEC EDGAR)
+    url: https://www.sec.gov/Archives/edgar/data/885307/000107997325001631/jctc_8k.htm
+    kind: organization
+    publishedOn: "2025-10-21"
+    accessedOn: "2026-12-13"
+  - title: "Ransomware gang steals meeting videos, financial secrets from fence wholesaler"
+    publisher: The Record
+    url: https://therecord.media/ransomware-gang-steals-meeting-video-fence-manufacturer
+    kind: media
+    publishedOn: "2025-10-22"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

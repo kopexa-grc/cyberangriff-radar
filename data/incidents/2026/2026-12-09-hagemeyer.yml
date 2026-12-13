@@ -1,0 +1,75 @@
+id: 2026-12-09-hagemeyer
+organization: hagemeyer
+title:
+  de: Unbefugter Zugriff auf Kundendaten und Schadcode im Onlineshop von Hagemeyer
+  en: Unauthorized access to customer data and malicious code in Hagemeyer's online shop
+summary:
+  de: >-
+    Das Modehaus Hagemeyer aus Minden teilte mit Stand vom 9. Dezember 2026
+    mit, dass Angreifer eine Sicherheitslücke in der Software seines
+    Onlineshops ausgenutzt haben. Nach Angaben des Unternehmens wurden am 24.
+    November 2026 Kunden- und Bestelldaten unbefugt abgerufen, mindestens
+    Namen, E-Mail-Adressen und Kundennummern. Vom 7. Dezember bis zum 8.
+    Dezember 2026, jeweils etwa 16 Uhr, wurde über die Shopseiten Schadcode
+    ausgeliefert: Besuchern konnte ein gefälschtes Captcha angezeigt werden,
+    das zum Ausführen eines Befehls aufforderte. Das Unternehmen nahm den Shop
+    am 8. Dezember 2026 vom Netz; er soll in der bisherigen Form nicht
+    zurückkehren. Hagemeyer bereitet nach eigenen Angaben eine Meldung an die
+    Datenschutzaufsichtsbehörde und die Benachrichtigung der Betroffenen vor.
+  en: >-
+    The fashion retailer Hagemeyer from Minden announced in a notice dated 9
+    December 2026 that attackers had exploited a security flaw in the software
+    of its online shop. According to the company, customer and order data was
+    accessed without authorization on 24 November 2026, at least names, email
+    addresses and customer numbers. From 7 December to 8 December 2026, about
+    4 p.m. in each case, malicious code was served through the shop pages:
+    visitors could be shown a fake captcha asking them to run a command. The
+    company took the shop offline on 8 December 2026; it is not to return in
+    its previous form. According to Hagemeyer, it is preparing a report to the
+    data protection supervisory authority and notifications to the people
+    affected.
+disclosedOn: "2026-12-09"
+occurred:
+  from: "2026-11-24"
+  to: "2026-12-08"
+attackTypes: [data-breach, malware, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden und Besucher nennt das Unternehmen
+      nicht. Ob auch Adressen, Passwort-Prüfwerte oder Zahlungsdaten betroffen
+      sind, wird nach Angaben von Hagemeyer noch untersucht. Auf
+      Windows-Geräten konnte das Ausführen des Befehls laut Unternehmen
+      Schadsoftware installieren, die Passwörter und persönliche Daten
+      ausliest; ob und bei wie vielen Besuchern das geschehen ist, ist nicht
+      bekannt.
+    en: >-
+      The company does not state the number of affected customers and
+      visitors. According to Hagemeyer, it is still being investigated whether
+      addresses, password check values or payment data are also affected.
+      According to the company, running the command on Windows devices could
+      install malware that reads passwords and personal data; whether and for
+      how many visitors this happened is not known.
+sources:
+  - title: "Hagemeyer - Das Modehaus in Minden und Stadthagen"
+    publisher: Hagemeyer Retail GmbH & Co. KG
+    url: https://info.hagemeyer.de/
+    kind: organization
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-13"
+  - title: "Hagemeyer: Shop nach mutmaßlichem Angriff dauerhaft offline"
+    publisher: Radio Westfalica
+    url: https://www.radiowestfalica.de/nachrichten/muehlenkreis/hagemeyer-shop-nach-mutmasslichem-angriff-dauerhaft-offline.html
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "Modehaus Hagemeyer: Kundendaten aus Onlineshop abgerufen, Shop dauerhaft vom Netz"
+    publisher: MVC Computertechnik
+    url: https://www.mvc-computertechnik.de/cyberradar/modehaus-hagemeyer-onlineshop-2026-12/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

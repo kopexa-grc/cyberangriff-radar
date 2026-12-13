@@ -1,0 +1,77 @@
+id: 2025-12-22-la-poste
+organization: la-poste
+title:
+  de: DDoS-Angriff auf Online-Dienste von La Poste und La Banque Postale
+  en: DDoS attack on online services of La Poste and La Banque Postale
+summary:
+  de: >-
+    Die französische La Poste meldete am 22. Dezember 2025 einen größeren
+    Netzwerkvorfall, der nach ihren Angaben alle Informationssysteme störte.
+    Die Website laposte.fr, die App, die digitale Identität und Digiposte
+    sowie das Online-Banking und die App von La Banque Postale waren laut
+    Medienberichten zeitweise nicht erreichbar. Laut CERT-EU gab La Poste an,
+    Opfer eines DDoS-Angriffs geworden zu sein. Kartenzahlungen,
+    Bargeldabhebungen und Online-Zahlungen mit SMS-Authentifizierung blieben
+    demnach möglich, die Schalter blieben geöffnet. Am 23. Dezember bekannte
+    sich laut CERT-EU die prorussische Gruppe NoName057(16) zu dem Angriff;
+    laut Security Affairs übernahm der Inlandsgeheimdienst DGSI die
+    Ermittlungen.
+  en: >-
+    The French postal service La Poste reported a major network incident on 22
+    December 2025 which, according to the company, disrupted all of its
+    information systems. According to media reports, the website laposte.fr,
+    the app, the digital identity service and Digiposte as well as online
+    banking and the app of La Banque Postale were temporarily unavailable.
+    According to CERT-EU, La Poste said it was the victim of a DDoS attack.
+    Card payments, cash withdrawals and online payments with SMS
+    authentication remained possible, and counter services remained available.
+    According to CERT-EU, the pro-Russia group NoName057(16) claimed
+    responsibility for the attack on 23 December; according to Security
+    Affairs, the domestic intelligence agency DGSI took over the
+    investigation.
+disclosedOn: "2025-12-22"
+occurred:
+  from: "2025-12-22"
+attackTypes: [ddos]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Dauer der Störung nennen die Quellen nicht. Laut Security Affairs
+      gab es in einigen Postfilialen vorübergehende Störungen. Die Zuordnung
+      zu NoName057(16) beruht allein auf der Selbstbezichtigung der Gruppe;
+      TechCrunch schrieb am 23. Dezember, es sei noch nicht klar, wer hinter
+      dem Angriff steht. Die Mitteilung von La Poste selbst konnte nicht
+      geprüft werden; ihre Angaben sind über CERT-EU und Medienberichte
+      belegt.
+    en: >-
+      The sources do not state the duration of the disruption. According to
+      Security Affairs, some post offices had temporary disruptions. The
+      attribution to NoName057(16) rests solely on the group's own claim;
+      TechCrunch wrote on 23 December that it was not yet clear who was behind
+      the attack. La Poste's own notice could not be checked; its statements
+      are documented through CERT-EU and media reports.
+actor:
+  name: "NoName057(16)"
+  attributedBy: NoName057(16) (own claim), as reported by CERT-EU and Security Affairs
+sources:
+  - title: "Cyber Brief 26-01 - December 2025"
+    publisher: CERT-EU
+    url: https://www.cert.europa.eu/publications/threat-intelligence/cb26-01/
+    kind: authority
+    publishedOn: "2026-01-05"
+    accessedOn: "2026-12-13"
+  - title: "France's postal and banking services disrupted by suspected DDoS attack"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2025/12/23/frances-postal-and-banking-services-disrupted-by-suspected-ddos-attack/
+    kind: media
+    publishedOn: "2025-12-23"
+    accessedOn: "2026-12-13"
+  - title: "Pro-Russian group Noname057 claims cyberattack on La Poste services"
+    publisher: Security Affairs
+    url: https://securityaffairs.com/186157/hacktivism/pro-russian-group-noname057-claims-cyberattack-on-la-poste-services.html
+    kind: media
+    publishedOn: "2025-12-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

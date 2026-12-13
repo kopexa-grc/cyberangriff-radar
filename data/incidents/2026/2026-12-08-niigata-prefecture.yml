@@ -1,0 +1,66 @@
+id: 2026-12-08-niigata-prefecture
+organization: niigata-prefecture
+title:
+  de: Unbefugter Zugriff auf Partnervermittlungssystem und Abfluss von 6.529 Mitgliederdatensätzen
+  en: Unauthorized access to matchmaking system and leak of 6,529 member records
+summary:
+  de: >-
+    Die japanische Präfektur Niigata teilte am 8. Dezember 2026 mit, dass es
+    einen unbefugten Zugriff auf das von ihr betriebene
+    Partnervermittlungssystem „Heart Match Niigata“ gab und
+    Registrierungsdaten von Mitgliedern nach außen gelangt sind. Nach Angaben
+    der Präfektur bemerkte der mit der Systemwartung beauftragte Dienstleister
+    Ehime Densan den Zugriff auf den Systemserver am 7. Dezember 2026 gegen
+    18:30 Uhr und meldete am 8. Dezember den Datenabfluss. Betroffen sind 6.529
+    Mitgliederdatensätze einschließlich ausgetretener Mitglieder, unter anderem
+    mit Namen, Geburtsdaten, Adressen, E-Mail-Adressen, Telefonnummern, Beruf,
+    Arbeitgeber, Familienstand und Jahreseinkommen. Profilfotos und andere
+    Bilddaten sind nicht betroffen. Der Dienst wurde vorübergehend
+    abgeschaltet; die Ursache wurde noch untersucht.
+  en: >-
+    The Japanese prefecture of Niigata announced on 8 December 2026 that there
+    had been unauthorized access to the matchmaking system "Heart Match
+    Niigata", which it operates, and that registration data of members had
+    been leaked. According to the prefecture, Ehime Densan, the contractor
+    responsible for system maintenance, noticed the access to the system
+    server at around 6:30 p.m. on 7 December 2026 and reported the leak on 8
+    December. 6,529 member records including former members are affected,
+    among them names, dates of birth, addresses, email addresses, telephone
+    numbers, occupation, employer, marital history and annual income. Profile
+    photos and other image data are not affected. The service was temporarily
+    suspended; the cause was still under investigation.
+disclosedOn: "2026-12-08"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  recordsAffected: 6529
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Präfektur nennt 6.529 Mitgliederdatensätze einschließlich
+      ausgetretener Mitglieder. Den Zeitpunkt und die Ursache des Zugriffs
+      nennt die erste Mitteilung nicht; genannt ist nur die Entdeckung am 7.
+      Dezember 2026. Der Dienst wurde vorübergehend abgeschaltet.
+    en: >-
+      The prefecture states 6,529 member records including former members. The
+      first report does not give the time or cause of the access; it only
+      states the detection on 7 December 2026. The service was temporarily
+      suspended.
+related:
+  - organization: ehime-densan
+    role: supplier
+sources:
+  - title: "県が運営する婚活マッチングシステムへの不正アクセスによる個人情報の漏えいについて（第1報）"
+    publisher: Niigata Prefecture
+    url: https://www.pref.niigata.lg.jp/sec/kodomokatei/0873307.html
+    kind: organization
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+  - title: "県が運営する婚活マッチングシステムへの不正アクセスによる個人情報の漏えいについて（第１報）（報道発表資料）"
+    publisher: Niigata Prefecture
+    url: https://www.pref.niigata.lg.jp/uploaded/life/873884_2853842_misc.pdf
+    kind: organization
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

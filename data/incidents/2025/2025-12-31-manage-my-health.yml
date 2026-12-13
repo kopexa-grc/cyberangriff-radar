@@ -1,0 +1,87 @@
+id: 2025-12-31-manage-my-health
+organization: manage-my-health
+title:
+  de: Unbefugter Zugriff auf Gesundheitsdokumente im Patientenportal
+  en: Unauthorized access to health documents in the patient portal
+summary:
+  de: >-
+    Das neuseeländische Patientenportal Manage My Health bestätigte laut RNZ
+    am 31. Dezember 2025 einen unbefugten Zugriff auf seine Systeme. Nach
+    Angaben des Unternehmens stellte es den Vorfall am 30. Dezember 2025 fest;
+    betroffen waren Dokumente im Bereich „My Health Documents“, nicht aber
+    die Praxissysteme, Rezepte, Nachrichten oder Terminfunktionen. Der
+    Geschäftsführer erklärte gegenüber RNZ, die Angreifer hätten ein gültiges
+    Benutzerpasswort verwendet. Laut RNZ forderten die Angreifer, die sich
+    „Kazu“ nennen, ein Lösegeld von 60.000 US-Dollar. Der High Court erließ
+    laut RNZ eine einstweilige Verfügung gegen unbekannte Beklagte, die den
+    Zugriff auf die entwendeten Dokumente untersagt. Das Unternehmen
+    informierte den Privacy Commissioner und die Polizei.
+  en: >-
+    According to RNZ, the New Zealand patient portal Manage My Health
+    confirmed unauthorized access to its systems on 31 December 2025.
+    According to the company, it identified the incident on 30 December 2025;
+    documents in the "My Health Documents" section were affected, but not GP
+    clinical systems, prescriptions, messaging or appointment functions. The
+    chief executive told RNZ that the attackers had used a valid user
+    password. According to RNZ, the attackers, who call themselves "Kazu",
+    demanded a ransom of 60,000 US dollars. According to RNZ, the High Court
+    issued an injunction against unknown defendants that prohibits access to
+    the stolen documents. The company notified the Privacy Commissioner and
+    the police.
+disclosedOn: "2025-12-31"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Angaben zum Umfang weichen voneinander ab: Das Unternehmen nannte am
+      1. Januar 2026 laut RNZ 6 bis 7 Prozent von etwa 1,8 Millionen
+      registrierten Nutzern, seine FAQ-Seite nennt etwa 5 bis 6 Prozent der
+      Nutzer. Der Geschäftsführer sprach laut RNZ von mehr als 120.000
+      Patienten; die Verfügung des High Court bezieht sich laut RNZ auf
+      127.000 Patienten und etwa 430.000 Dokumente. Ob das Lösegeld gezahlt
+      wurde, nennen die Quellen nicht.
+    en: >-
+      The figures on the scope differ: according to RNZ, the company stated on
+      1 January 2026 that 6 to 7 percent of about 1.8 million registered users
+      were affected, while its FAQ page states about 5 to 6 percent of users.
+      According to RNZ, the chief executive spoke of more than 120,000
+      patients; according to RNZ, the High Court injunction refers to 127,000
+      patients and about 430,000 documents. The sources do not state whether
+      the ransom was paid.
+actor:
+  name: Kazu
+  attributedBy: Kazu (own claim), as reported by RNZ
+sources:
+  - title: "FAQs - Cyber Breach"
+    publisher: Manage My Health
+    url: https://managemyhealth.co.nz/faqs-cyber-breach/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "ManageMyHealth confirms cyber breach"
+    publisher: RNZ
+    url: https://www.rnz.co.nz/news/national/582969/managemyhealth-confirms-cyber-breach
+    kind: media
+    publishedOn: "2025-12-31"
+    accessedOn: "2026-12-13"
+  - title: "ManageMyHealth reveals scope of data breach"
+    publisher: RNZ
+    url: https://www.rnz.co.nz/news/national/583030/managemyhealth-reveals-scope-of-data-breach
+    kind: media
+    publishedOn: "2026-01-01"
+    accessedOn: "2026-12-13"
+  - title: "Deadline for Manage My Health ransom moves to Friday - reports"
+    publisher: RNZ
+    url: https://www.rnz.co.nz/news/national/583309/deadline-for-manage-my-health-ransom-moves-to-friday-reports
+    kind: media
+    publishedOn: "2026-01-06"
+    accessedOn: "2026-12-13"
+  - title: "Manage My Health CEO: Trust us 'even though we have dropped the ball'"
+    publisher: RNZ
+    url: https://www.rnz.co.nz/news/national/583319/manage-my-health-ceo-trust-us-even-though-we-have-dropped-the-ball
+    kind: media
+    publishedOn: "2026-01-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

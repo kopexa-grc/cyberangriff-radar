@@ -1,0 +1,51 @@
+id: 2026-12-10-biopath
+organization: biopath
+title:
+  de: Unbefugter Zugriff auf Patientendaten von Biopath Laboratoires über einen Dienstleister
+  en: Unauthorized access to patient data of Biopath Laboratoires via a service provider
+summary:
+  de: >-
+    Der französische Laborverbund Biopath Laboratoires informierte Patienten
+    per E-Mail, dass ein IT-Sicherheitsvorfall bei einem seiner Dienstleister
+    zu einem unbefugten Zugriff auf personenbezogene Daten geführt hat. Nach
+    Angaben des Unternehmens können Namen, Anschriften, Geburtsdaten,
+    E-Mail-Adressen, Telefonnummern und die Sozialversicherungsnummer
+    betroffen sein; Gesundheitsdaten sind nicht betroffen. Biopath erklärte,
+    gemeinsam mit dem IT-Dienstleister die betroffenen Systeme gesichert und
+    die zuständigen Behörden informiert zu haben.
+  en: >-
+    The French laboratory group Biopath Laboratoires informed patients by
+    email that an IT security incident at one of its service providers had
+    led to unauthorized access to personal data. According to the company,
+    names, addresses, dates of birth, email addresses, phone numbers and the
+    social security number may be affected; no health data is affected.
+    Biopath said it had secured the affected systems together with the IT
+    service provider and notified the competent authorities.
+disclosedOn: "2026-12-10"
+attackTypes: [unauthorized-access, data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl der Betroffenen, den Namen des Dienstleisters und den Zeitpunkt
+      des Vorfalls nennt die E-Mail nicht. Sie trägt kein Datum; der Tag der
+      Bekanntgabe folgt Bonjour la fuite. Eine eigene Veröffentlichung des
+      Unternehmens war bei der Prüfung nicht auffindbar.
+    en: >-
+      The email does not state the number of people affected, the name of the
+      service provider or the time of the incident. It carries no date; the
+      day of disclosure follows Bonjour la fuite. A publication by the
+      company itself could not be found during the review.
+sources:
+  - title: "Biopath Laboratoires: E-Mail an Patienten (Bildschirmfoto)"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/biopath.jpg
+    kind: researcher
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

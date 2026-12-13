@@ -1,0 +1,80 @@
+id: 2026-12-02-pal
+organization: pal
+title:
+  de: Unbefugter Zugriff auf den Onlineshop PAL CLOSET mit Abfluss von Mitgliederdaten
+  en: Unauthorized access to the PAL CLOSET online shop with leak of member data
+summary:
+  de: >-
+    Der japanische Modehändler PAL stellte am 1. Dezember 2026 einen
+    unbefugten Zugriff Dritter auf das System seines Onlineshops PAL CLOSET
+    fest und machte den Vorfall laut Impress Watch am 2. Dezember 2026
+    öffentlich. Am 8. Dezember 2026 teilte die Muttergesellschaft PAL Group
+    Holdings mit, dass nach ihrer Einschätzung rund 9,6 Millionen
+    Mitgliederkonten nach außen abgeflossen sind, darunter rund 4,08 Millionen
+    Bestelldatensätze und Daten ausgetretener Mitglieder. Betroffen sind unter
+    anderem Namen, E-Mail-Adressen, gehashte Passwörter, Geburtsdaten,
+    Lieferadressen und Telefonnummern; Kreditkartendaten speichert PAL nach
+    eigenen Angaben nicht. Nach Angaben des Unternehmens wurde eine
+    Schwachstelle in einem Teil des Systems ausgenutzt. Der Shop wurde
+    vorübergehend abgeschaltet und am 2. Dezember 2026 um 21:35 Uhr wieder
+    in Betrieb genommen; PAL wandte sich an die Polizei und meldete den
+    Vorfall der japanischen Datenschutzbehörde.
+  en: >-
+    The Japanese fashion retailer PAL detected unauthorized third-party access
+    to the system of its online shop PAL CLOSET on 1 December 2026 and,
+    according to Impress Watch, made the incident public on 2 December 2026.
+    On 8 December 2026, the parent company PAL Group Holdings stated that, in
+    its assessment, about 9.6 million member accounts had leaked, including
+    about 4.08 million order records and data of former members. Among other
+    things, names, email addresses, hashed passwords, dates of birth, delivery
+    addresses and telephone numbers are affected; according to the company,
+    PAL does not store credit card data. According to the company, a
+    vulnerability in part of the system was exploited. The shop was
+    temporarily shut down and resumed operation on 2 December 2026 at 21:35;
+    PAL consulted the police and reported the incident to the Japanese
+    Personal Information Protection Commission.
+disclosedOn: "2026-12-02"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt rund 9,6 Millionen Mitgliederdatensätze (Zahl der
+      Konten), darin enthalten rund 4,08 Millionen Bestelldatensätze; beide
+      Zahlen sind gerundet und können sich nach Angaben des Unternehmens durch
+      weitere Untersuchungen ändern. Den Zeitpunkt des Angriffs nennt die
+      Mitteilung nicht, nur die Feststellung am 1. Dezember 2026. Eine
+      missbräuchliche Nutzung der Daten war bis zum 8. Dezember 2026 nicht
+      bekannt. Die Auswirkungen auf das Konzernergebnis des Geschäftsjahres
+      bis Februar 2027 schätzt die Muttergesellschaft als gering ein.
+    en: >-
+      The company states about 9.6 million member records (number of
+      accounts), including about 4.08 million order records; both figures are
+      rounded and, according to the company, may change as the investigation
+      continues. The notice does not give the time of the attack, only its
+      detection on 1 December 2026. No misuse of the data was known as of
+      8 December 2026. The parent company expects the effect on consolidated
+      results for the fiscal year ending February 2027 to be minor.
+sources:
+  - title: "当社連結子会社のシステムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ"
+    publisher: PAL Group Holdings
+    url: https://www.palgroup.holdings/wp/wp-content/uploads/2026/12/9135dcaa02a132a5d949d1a7686a9acf.pdf
+    kind: organization
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+  - title: "「3COINS」展開のパル、約960万件の個人情報漏えい"
+    publisher: Impress Watch
+    url: https://www.watch.impress.co.jp/docs/news/2162925.html
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+  - title: "不正アクセス被害の「PAL CLOSET」、安全性を確認し再開。脆弱性の改修+外部連携の安全対策実施+再発防止へ監視体制を強化"
+    publisher: ネットショップ担当者フォーラム
+    url: https://netshop.impress.co.jp/n/2026/12/10/17176
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

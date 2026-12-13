@@ -1,0 +1,72 @@
+id: 2026-12-07-rockhouse-salzburg
+organization: rockhouse-salzburg
+title:
+  de: Unbefugte Zugriffe auf Kundendaten der früheren Website
+  en: Unauthorized access to customer data of the former website
+summary:
+  de: >-
+    Das Rockhouse Salzburg informierte am 7. Dezember 2026 laut Medienberichten
+    Betroffene per E-Mail und in einer Aussendung, dass Unbekannte über
+    Sicherheitslücken in seiner früheren Website personenbezogene Daten aus dem
+    bisherigen System kopiert haben. Belegt sind laut ORF drei Vorfälle am 27.
+    Mai 2024, am 12. und 13. Juni 2025 sowie am 13. Mai 2026; entdeckt wurden
+    sie am 2. Dezember 2026 bei technischen Überprüfungen. Nach Angaben des
+    Rockhouse wurden E-Mail-Adressen kopiert; ein Zugriff auf weitere Daten wie
+    Namen, Postadressen, Telefonnummern und Geburtsdaten ist nicht belegt,
+    lässt sich aber nicht ausschließen. Der alte Server wurde am 4. Dezember
+    2026 abgeschaltet, am selben Tag meldete das Rockhouse die Vorfälle der
+    Datenschutzbehörde. Die aktuelle Website und das Ticketing-System sind nach
+    Angaben des Rockhouse nicht betroffen.
+  en: >-
+    According to media reports, Rockhouse Salzburg informed affected persons by
+    email and in a press statement on 7 December 2026 that unknown persons had
+    copied personal data from its previous system through security gaps in its
+    former website. According to ORF, three incidents are documented, on 27 May
+    2024, on 12 and 13 June 2025 and on 13 May 2026; they were discovered on 2
+    December 2026 during technical checks. According to Rockhouse, email
+    addresses were copied; access to further data such as names, postal
+    addresses, telephone numbers and dates of birth is not documented but
+    cannot be ruled out. The old server was shut down on 4 December 2026, and
+    on the same day Rockhouse reported the incidents to the data protection
+    authority. According to Rockhouse, the current website and the ticketing
+    system are not affected.
+disclosedOn: "2026-12-07"
+occurred:
+  from: "2024-05-27"
+  to: "2026-05-13"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind laut ORF nach Angaben des Rockhouse bis zu 29.000 Kunden.
+      Einen weiteren Zugriff vor dem 13. Mai 2026 bezeichnet das Rockhouse als
+      sehr wahrscheinlich. Bei Käufern im früheren Online-Shop könnten auch
+      Bestellkennungen betroffen sein; Kreditkartennummern wurden in der
+      Datenbank nicht gefunden.
+    en: >-
+      According to ORF, Rockhouse states that up to 29,000 customers are
+      affected. Rockhouse describes a further access before 13 May 2026 as
+      very likely. For buyers in the former online shop, order identifiers may
+      also be affected; no credit card numbers were found in the database.
+sources:
+  - title: "Rockhouse Salzburg: Kundendaten erbeutet"
+    publisher: ORF Salzburg
+    url: https://salzburg.orf.at/stories/3382771/
+    kind: media
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+  - title: "Salzburger Rockhouse: Hacker stehlen Kundendaten"
+    publisher: Salzburger Nachrichten
+    url: https://www.sn.at/salzburg/chronik/salzburger-rockhouse-hacker-stehlen-kundendaten-art-688146
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+  - title: "Kundendaten bei Hackerangriff auf Salzburger Rockhouse gestohlen"
+    publisher: Der Standard
+    url: https://www.derstandard.at/story/3000000353091/hackerangriff-auf-salzburger-rockhouse-kundendaten-gestohlen
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

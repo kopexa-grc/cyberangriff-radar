@@ -1,0 +1,61 @@
+id: 2026-11-30-bodo
+organization: bodo
+title:
+  de: Schadcode auf der Website des Verkehrsverbunds bodo
+  en: Malicious code on the website of the bodo transport association
+summary:
+  de: >-
+    Unbekannte schleusten nach Angaben des Verkehrsverbunds
+    Bodensee-Oberschwaben (bodo) in der Nacht vom 29. auf den 30. November 2026
+    Schadcode auf die bodo-Website ein, um die Rechenleistung der Server für
+    sich zu nutzen. Laut SWR erklärte der Verbund, die Sicherheitssysteme
+    hätten dies bemerkt und der Schadcode sei schnell beseitigt worden. Am
+    Nachmittag des 30. November korrigierte der Verbund seine erste Angabe,
+    Kundendaten seien nicht betroffen: Angegriffen worden seien auch
+    Systembereiche mit Namen, E-Mail-Adressen, Telefonnummern und Inhalten von
+    Kundenanliegen aus den vergangenen sechs Monaten. Einen direkten Hinweis
+    auf einen Zugriff auf diese Daten gibt es nach Angaben des Verbunds nicht,
+    er sei aber grundsätzlich denkbar.
+  en: >-
+    According to the Bodensee-Oberschwaben transport association (bodo),
+    unknown attackers injected malicious code into the bodo website in the
+    night from 29 to 30 November 2026 in order to use the computing power of
+    the servers for themselves. According to SWR, the association said its
+    security systems had noticed this and the malicious code had been removed
+    quickly. On the afternoon of 30 November, the association corrected its
+    first statement that customer data was not affected: system areas
+    containing names, email addresses, telephone numbers and the contents of
+    customer enquiries from the past six months had also been attacked.
+    According to the association, there is no direct indication that this data
+    was accessed, but it is conceivable in principle.
+disclosedOn: "2026-11-30"
+occurred:
+  from: "2026-11-29"
+  to: "2026-11-30"
+attackTypes: [malware, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Ob auf Kundendaten zugegriffen wurde, steht laut SWR nicht fest. Die Zahl
+      der betroffenen Kunden und den Weg, auf dem der Schadcode eingeschleust
+      wurde, nennt der Bericht nicht. Die Angaben des Verbunds sind nur über
+      den Bericht des SWR belegt.
+    en: >-
+      According to SWR, it has not been established whether customer data was
+      accessed. The report does not state the number of affected customers or
+      how the malicious code was injected. The association's statements are
+      documented only through the SWR report.
+sources:
+  - title: "Cyber-Attacke auf Messe Friedrichshafen und Verkehrsverbund: Was Kunden jetzt tun sollten"
+    publisher: SWR Aktuell
+    url: https://www.swr.de/swraktuell/baden-wuerttemberg/friedrichshafen/cyber-attacke-messe-friedrichshafen-und-verkehrsverbund-bodo-102.html
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+  - title: "CyberRadar"
+    publisher: MVC Computertechnik
+    url: https://www.mvc-computertechnik.de/cyberradar/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,70 @@
+id: 2025-07-02-c-m-software
+organization: c-m-software
+title:
+  de: Unbefugter Zugriff auf Reservekonten brasilianischer Finanzinstitute
+  en: Unauthorized access to reserve accounts of Brazilian financial institutions
+summary:
+  de: >-
+    Die brasilianische Zentralbank teilte laut Reuters am 2. Juli 2025 mit,
+    dass der IT-Dienstleister C&M Software einen Cyberangriff auf seine
+    Systeme gemeldet hat. C&M Software bindet Finanzinstitute ohne eigene
+    Anbindung an die Infrastruktur der Zentralbank an. Laut Reuters wurde bei
+    dem Angriff am 30. Juni 2025 unbefugt auf die Reservekonten des Instituts
+    BMP und fünf weiterer Institute zugegriffen; die Zentralbank ordnete an,
+    den Zugang der Institute zu der von C&M betriebenen Infrastruktur zu
+    sperren. Nach Angaben des Unternehmens wurden Zugangsdaten von Kunden
+    missbräuchlich verwendet, die kritischen Systeme seien intakt. Laut Kaseya
+    wurden rund 140 Millionen US-Dollar gestohlen und ein Beschäftigter des
+    Unternehmens festgenommen, der Zugangsdaten verkauft haben soll.
+  en: >-
+    According to Reuters, the Brazilian central bank said on 2 July 2025 that
+    the IT service provider C&M Software had reported a cyberattack on its
+    systems. C&M Software connects financial institutions without their own
+    connectivity to the central bank's infrastructure. According to Reuters,
+    the reserve accounts of the institution BMP and five other institutions
+    were accessed without authorization during the attack on 30 June 2025; the
+    central bank ordered that the institutions' access to the infrastructure
+    operated by C&M be blocked. According to the company, client credentials
+    were used fraudulently and its critical systems are intact. According to
+    Kaseya, about 140 million US dollars were stolen and an employee of the
+    company was arrested who is alleged to have sold login credentials.
+disclosedOn: "2025-07-02"
+occurred:
+  from: "2025-06-30"
+attackTypes: [unauthorized-access, fraud]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      Kaseya nennt rund 140 Millionen US-Dollar Schaden. Reuters zitierte am
+      2. Juli 2025 einen namentlich nicht genannten Beamten, wonach die
+      Beträge nicht in die Milliarden Reais reichen, und lokale Medien mit
+      Angaben in Höhe von mehreren hundert Millionen bis über einer Milliarde
+      Reais; bestätigt waren diese Zahlen nicht. Laut BMP sind Kundenkonten
+      nicht betroffen.
+    en: >-
+      Kaseya states a loss of about 140 million US dollars. On 2 July 2025
+      Reuters quoted an unnamed official as saying the amounts do not reach
+      billions of reais, and local media with figures from several hundred
+      million to more than one billion reais; these figures were not
+      confirmed. According to BMP, customer accounts are not affected.
+sources:
+  - title: "Ataque cibernético a provedora de serviços de tecnologia no Brasil afeta contas reserva de algumas instituições financeiras"
+    publisher: Reuters (via Terra)
+    url: https://www.terra.com.br/economia/ataque-cibernetico-a-provedora-de-servicos-de-tecnologia-no-brasil-afeta-contas-reserva-de-algumas-instituicoes-financeiras,e06459321b261e4f48b6ae685740210b2gdam8a6.html
+    kind: media
+    publishedOn: "2025-07-02"
+    accessedOn: "2026-12-13"
+  - title: "The Week in Breach News: July 9, 2025"
+    publisher: Kaseya
+    url: https://www.kaseya.com/blog/the-week-in-breach-news-07-09-25/
+    kind: media
+    accessedOn: "2026-12-13"
+  - title: "Cyberhebdo du 4 juillet 2025 : Qantas victime d'une cyberattaque majeure"
+    publisher: LeMagIT
+    url: https://www.lemagit.fr/actualites/366627140/Cyberhebdo-du-4-juillet-2025-Qantas-victime-dune-cyberattaque-majeure
+    kind: media
+    publishedOn: "2025-07-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,72 @@
+id: 2025-01-09-ugkk-sr
+organization: ugkk-sr
+title:
+  de: Ransomware-Angriff auf die slowakische Katasterbehörde ÚGKK
+  en: Ransomware attack on Slovakia's land registry office ÚGKK
+summary:
+  de: >-
+    Das slowakische Amt für Geodäsie, Kartografie und Kataster (ÚGKK SR) wurde
+    Anfang Januar 2025 Ziel eines Cyberangriffs, über den laut CERT-EU am 9.
+    Januar 2025 berichtet wurde. Laut CERT-EU handelte es sich um einen
+    großangelegten Ransomware-Angriff, durch den Systeme und Dienste der
+    Behörde nicht verfügbar waren; The Record spricht von einem mutmaßlichen
+    Ransomware-Angriff. Laut The Record wurden die Systeme abgeschaltet und
+    die Dienststellen geschlossen. Landwirtschaftsminister Richard Takáč
+    erklärte am 10. Januar 2025 auf einer Pressekonferenz, die Systeme würden
+    aus Sicherungskopien wiederhergestellt. Das ÚGKK SR sprach später selbst
+    von einem Cybervorfall, nach dem es seine Dienste schrittweise wieder in
+    Betrieb nahm.
+  en: >-
+    Slovakia's Geodesy, Cartography and Cadastre Authority (ÚGKK SR) was the
+    target of a cyberattack in early January 2025, which according to CERT-EU
+    was reported on 9 January 2025. According to CERT-EU, it was a large-scale
+    ransomware attack that made the authority's systems and services
+    unavailable; The Record refers to an alleged ransomware attack. According
+    to The Record, the systems were shut down and the offices closed.
+    Agriculture Minister Richard Takáč said at a press conference on 10
+    January 2025 that the systems would be restored from backups. ÚGKK SR
+    itself later spoke of a cyber incident after which it gradually brought
+    its services back into operation.
+disclosedOn: "2025-01-09"
+occurred:
+  from: "2025-01"
+attackTypes: [ransomware]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut The Record konnten Bürger keine Eigentumsnachweise erhalten, und
+      laufende Katasterverfahren waren ausgesetzt. Medienberichten zufolge
+      forderten die Angreifer mehrere Millionen Euro; eine Zahlung nennt keine
+      Quelle. Nach Angaben des Ministers bestand keine Gefahr veränderter
+      Eigentumsdaten. Die eigene Mitteilung des ÚGKK SR vom August 2025 nennt
+      weder Datum noch Art des Vorfalls; einzelne Dienste wurden erst im
+      August 2025 wieder bereitgestellt.
+    en: >-
+      According to The Record, citizens could not obtain proof of ownership
+      and pending cadastral proceedings were suspended. According to media
+      reports, the attackers demanded several million euros; no source
+      mentions a payment. According to the minister, there was no risk of
+      altered ownership data. ÚGKK SR's own notice of August 2025 states
+      neither the date nor the type of the incident; some services were only
+      made available again in August 2025.
+sources:
+  - title: "Obnovenie vybraných služieb ÚGKK SR"
+    publisher: ÚGKK SR
+    url: https://www.skgeodesy.sk/sk/novinky/clanky/obnovenie-vybranych-sluzieb-ugkk-sr.html
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Slovakia's land registry hit by biggest cyberattack in country's history, minister says"
+    publisher: The Record
+    url: https://therecord.media/slovakia-registry-cyberattack-land-agriculture
+    kind: media
+    publishedOn: "2025-01-10"
+    accessedOn: "2026-12-13"
+  - title: "Cyber Brief 25-02 - January 2025"
+    publisher: CERT-EU
+    url: https://www.cert.europa.eu/publications/threat-intelligence/cb25-02/
+    kind: authority
+    publishedOn: "2025-02-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

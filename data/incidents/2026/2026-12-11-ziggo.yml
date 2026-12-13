@@ -1,0 +1,56 @@
+id: 2026-12-11-ziggo
+organization: ziggo
+title:
+  de: Angriff auf Modems von Geschäftskunden von Ziggo
+  en: Attack on modems of Ziggo business customers
+summary:
+  de: >-
+    Der niederländische Internetanbieter Ziggo hat nach einem Cyberangriff im
+    Jahr 2026 11.000 Modems von Geschäftskunden ausgetauscht. Das berichtete
+    Security.NL am 11. Dezember 2026 unter Berufung auf De Telegraaf. Demnach
+    nutzten Angreifer eine Schwachstelle aus, mit der sie die Geräte aus der
+    Ferne unbrauchbar machen konnten. Ein Sprecher von VodafoneZiggo erklärte
+    laut dem Bericht, zum Zeitpunkt des Ausfalls habe es keine Hinweise auf
+    einen Cyberangriff gegeben; die forensische Untersuchung habe eine
+    vorsätzliche Handlung ergeben. Nach Angaben von Ziggo wurden keine
+    Kundendaten gestohlen.
+  en: >-
+    The Dutch internet provider Ziggo replaced 11,000 modems of business
+    customers after a cyberattack in 2026. Security.NL reported this on 11
+    December 2026, citing De Telegraaf. According to the report, attackers
+    exploited a vulnerability that allowed them to render the devices unusable
+    remotely. According to the report, a VodafoneZiggo spokesperson said there
+    had been no indication of a cyberattack at the time of the outage; the
+    forensic investigation showed that it was a deliberate act. According to
+    Ziggo, no customer data was stolen.
+disclosedOn: "2026-12-11"
+occurred:
+  from: "2026"
+attackTypes: [other]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: false
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut Security.NL ließen sich die Modems nicht aus der Ferne reparieren
+      und mussten ausgetauscht werden; einige Kunden waren mehr als eine Woche
+      ohne Internet. Betroffen waren unter anderem Schulen, Hausarztpraxen,
+      Gemeinden und Kassensysteme. Den Zeitpunkt des Ausfalls gibt der Bericht
+      nur mit „früher in diesem Jahr“ an. Einzelheiten zur Schwachstelle
+      wurden nicht veröffentlicht.
+    en: >-
+      According to Security.NL, the modems could not be repaired remotely and
+      had to be replaced; some customers were without internet for more than a
+      week. Schools, general practitioners, municipalities and point-of-sale
+      systems were among those affected. The report dates the outage only as
+      "earlier this year". Details of the vulnerability were not published.
+sources:
+  - title: "Ziggo verving wegens cyberaanval 11.000 modems van zakelijke klanten"
+    publisher: Security.NL
+    url: https://www.security.nl/posting/965443/Ziggo+verving+wegens+cyberaanval+11_000+modems+van+zakelijke+klanten
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

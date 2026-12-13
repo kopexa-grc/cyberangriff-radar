@@ -1,0 +1,108 @@
+id: 2026-11-23-chu-de-bordeaux
+organization: chu-de-bordeaux
+title:
+  de: Unbefugter Zugriff auf IT-Systeme und Abfluss von Patientendaten
+  en: Unauthorized access to IT systems and exfiltration of patient data
+summary:
+  de: >-
+    Das Universitätsklinikum CHU de Bordeaux meldete am 23. November 2026 die
+    missbräuchliche Nutzung von zwei E-Mail-Adressen für Massennachrichten an
+    Beschäftigte und bestätigte am 24. November eine Kompromittierung seines
+    Informationssystems. Am 29. November teilte das Klinikum mit, dass rund
+    30 GB Daten eingesehen und abgezogen wurden, davon rund 28 GB von einem
+    Server mit Verwaltungs-, Vertrags- und Rechtsdokumenten und rund 2 GB aus
+    der elektronischen Patientenakte. Am 4. Dezember 2026 bestätigte es die
+    Veröffentlichung von Daten aus der Patientenakte im Darknet; die
+    Veröffentlichung betrifft nach Angaben des Klinikums Identitäts- und
+    Gesundheitsdaten von fast vier Millionen Personen. Nach Angaben des
+    Klinikums nutzten die Angreifer eine Schwachstelle in einer extern
+    bezogenen Software aus. Die Behörden ANSSI und CNIL wurden informiert,
+    Anzeige wurde erstattet; die Patientenversorgung lief nach Angaben des
+    Klinikums weiter.
+  en: >-
+    The university hospital CHU de Bordeaux reported on 23 November 2026 the
+    fraudulent use of two email addresses for bulk messages to staff and
+    confirmed on 24 November that its information system had been compromised.
+    On 29 November, the hospital said that about 30 GB of data had been
+    accessed and exfiltrated, about 28 GB of it from a server holding
+    administrative, contractual and legal documents and about 2 GB from the
+    electronic patient record. On 4 December 2026, it confirmed the publication
+    of data from the patient record on the dark web; according to the hospital,
+    the publication concerns identity and health data of nearly four million
+    people. According to the hospital, the attackers exploited a vulnerability
+    in external software it uses. The authorities ANSSI and CNIL were informed
+    and a criminal complaint was filed; according to the hospital, patient care
+    continued.
+disclosedOn: "2026-11-23"
+occurred:
+  from: "2026-11-23"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Das Klinikum nennt fast vier Millionen Personen, deren Identitäts- und
+      Gesundheitsdaten von der Veröffentlichung betroffen sind, und ein
+      Volumen von rund 30 GB; beide Angaben sind gerundet. Der Dienstleister
+      des Klinikums hatte seine ersten Schätzungen nach oben korrigiert, sein
+      Abschlussbericht lag am 4. Dezember 2026 noch nicht vor. Betroffen sind
+      laut Klinikum Personenstandsdaten, Sozialversicherungsnummern,
+      Kontaktdaten und Gesundheitsdaten von Patienten sowie berufliche
+      Kontaktdaten und Vertragsdaten von Partnern. Laut Le Quotidien du
+      Médecin nennt das Portal FrenchBreaches ein Volumen von 747 GB; diese
+      Angabe ist nicht bestätigt. Einige Verbindungen zu externen Partnern
+      wurden vorsorglich getrennt.
+    en: >-
+      The hospital states nearly four million people whose identity and health
+      data are concerned by the publication, and a volume of about 30 GB; both
+      figures are rounded. The hospital's service provider had revised its
+      first estimates upwards, and its final report was not yet available on
+      4 December 2026. According to the hospital, civil status data, social
+      security numbers, contact details and health data of patients as well as
+      professional contact details and contract data of partners are affected.
+      According to Le Quotidien du Médecin, the portal FrenchBreaches states a
+      volume of 747 GB; this figure is not confirmed. Some connections to
+      external partners were suspended as a precaution.
+actor:
+  name: Scarlettgroup
+  attributedBy: CHU de Bordeaux
+sources:
+  - title: "Information – Sécurité informatique – point de situation 23/11/26 à 11h00"
+    publisher: CHU de Bordeaux
+    url: https://www.chu-bordeaux.fr/Espace-média/Actualités/Information-–-Sécurité-informatique-–-point-de-situation-23-11-26-à-11h00/
+    kind: organization
+    publishedOn: "2026-11-23"
+    accessedOn: "2026-12-13"
+  - title: "INFORMATION - CYBERINCIDENT – POINT DE SITUATION DU MARDI 24 NOVEMBRE À 9H30"
+    publisher: CHU de Bordeaux
+    url: https://www.chu-bordeaux.fr/Espace-média/Actualités/INFORMATION-CYBERINCIDENT-–-POINT-DE-SITUATION-DU-MARDI-24-NOVEMBRE-À-9H30/
+    kind: organization
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+  - title: "INFORMATION - CYBERINCIDENT - POINT DE SITUATION DU 29 NOVEMBRE 2026 20h00"
+    publisher: CHU de Bordeaux
+    url: https://www.chu-bordeaux.fr/Espace-média/Actualités/INFORMATION-CYBERINCIDENT-POINT-DE-SITUATION-DU-29-NOVEMBRE-2026-20h00/
+    kind: organization
+    publishedOn: "2026-11-29"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattaque contre le CHU de Bordeaux - point de situation du 4 décembre 2026"
+    publisher: CHU de Bordeaux
+    url: https://www.chu-bordeaux.fr/Espace-média/Actualités/Cyberattaque-contre-le-CHU-de-Bordeaux-point-de-situation-du-4-décembre-2026/
+    kind: organization
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+  - title: "Information des personnes concernées Cyberattaque du 23 Novembre 2026"
+    publisher: CHU de Bordeaux
+    url: https://www.chu-bordeaux.fr/Espace-média/Actualités/Information-des-personnes-concernées-Cyberattaque-du-23-Novembre-2026/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Le CHU de Bordeaux victime d'une cyberattaque, des données médicales exfiltrées"
+    publisher: Le Quotidien du Médecin
+    url: https://www.lequotidiendumedecin.fr/hopital/le-chu-de-bordeaux-victime-dune-cyberattaque-des-donnees-medicales-exfiltrees
+    kind: media
+    publishedOn: "2026-11-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

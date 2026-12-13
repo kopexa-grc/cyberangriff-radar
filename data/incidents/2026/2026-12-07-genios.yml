@@ -1,0 +1,67 @@
+id: 2026-12-07-genios
+organization: genios
+title:
+  de: Unbefugter Zugriff auf Systeme der Wirtschaftsdatenbank GENIOS
+  en: Unauthorized access to systems of the business database GENIOS
+summary:
+  de: >-
+    Die GBI-Genios Deutsche Wirtschaftsdatenbank GmbH informierte ihre Kunden
+    laut Borns IT- und Windows-Blog vom 7. Dezember 2026 über einen
+    Sicherheitsvorfall: Am 4. Dezember 2026 habe das Unternehmen einen
+    unbefugten Zugriff auf seine Systeme festgestellt, ihn gestoppt und die
+    Sicherheitslücke geschlossen. Es könne nicht vollständig ausschließen, dass
+    Benutzerdaten einschließlich verschlüsselter Passwörter abgezogen wurden.
+    Die Frankfurter Allgemeine Zeitung GmbH teilte Kunden des F.A.Z.-Archivs
+    mit, bei ihrem Dienstleister GBI-Genios sei es Anfang Dezember zu einem
+    Cyberangriff gekommen, bei dem offenbar auch Daten des F.A.Z.-Archivs
+    extrahiert wurden. Möglicherweise betroffen sind danach Kontaktdaten, Bank-
+    und Zahlungsdaten sowie Zugangsdaten; die Zugangsdaten wurden
+    zurückgesetzt.
+  en: >-
+    According to Borns IT- und Windows-Blog of 7 December 2026, GBI-Genios
+    Deutsche Wirtschaftsdatenbank GmbH informed its customers of a security
+    incident: on 4 December 2026 the company detected unauthorized access to
+    its systems, stopped it and closed the vulnerability. It could not fully
+    rule out that user data including encrypted passwords was taken.
+    Frankfurter Allgemeine Zeitung GmbH told customers of the F.A.Z. archive
+    that a cyberattack had occurred at its service provider GBI-Genios at the
+    beginning of December, in which data of the F.A.Z. archive was apparently
+    also extracted. According to that notice, contact details, bank and payment
+    data and login credentials may be affected; the login credentials were
+    reset.
+disclosedOn: "2026-12-07"
+occurred:
+  from: "2026-12"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Eine Zahl betroffener Personen oder Datensätze nennt keine Quelle. Der
+      Datenbestand des F.A.Z.-Archivs war nach Angaben der F.A.Z. verschlüsselt.
+      Betroffen sind danach die Angebote faz-archiv.de, faz-biblionet.de und
+      faz-corporate.de. Die Mitteilung der F.A.Z. ist auf der Website der TU
+      Ilmenau ohne Datum wiedergegeben.
+    en: >-
+      No source gives a number of affected persons or records. According to
+      F.A.Z., the data set of the F.A.Z. archive was encrypted. According to
+      the notice, the services faz-archiv.de, faz-biblionet.de and
+      faz-corporate.de are affected. The F.A.Z. notice is reproduced on the
+      website of TU Ilmenau without a date.
+related:
+  - organization: frankfurter-allgemeine-zeitung
+    role: customer
+sources:
+  - title: "Cybervorfall bei Wirtschaftsdatenbank GENIOS, Nestlé und beim Händlerbund (3./4.12.2026)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/07/cybervorfall-bei-wirtschaftsdatenbank-genios-und-beim-haendlerbund-3-4-12-2026/
+    kind: media
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+  - title: "Cyber-Angriff auf das F.A.Z. Archiv"
+    publisher: Technische Universität Ilmenau
+    url: https://www.tu-ilmenau.de/aktuelles/cyber-angriff-auf-das-faz-archiv
+    kind: related-party
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,75 @@
+id: 2025-08-12-morgenstern
+organization: morgenstern
+title:
+  de: Ransomware-Angriff auf die Morgenstern-Gruppe
+  en: Ransomware attack on the Morgenstern group
+summary:
+  de: >-
+    Die Morgenstern AG, ein Anbieter von Druck- und Dokumentenlösungen mit
+    Sitz in Reutlingen, teilte am 12. August 2025 auf ihrer Website und per
+    E-Mail an Kunden mit, am 7. August 2025 einen versuchten Cyberangriff
+    gestoppt zu haben. Die IT-Systeme der Gruppe wurden nach Angaben des
+    Unternehmens aus Sicherheitsgründen heruntergefahren, der Betrieb lief im
+    Notbetrieb weiter. Externe IT-Dienstleister, Forensiker und die
+    Kriminalpolizei Esslingen wurden hinzugezogen. In einer späteren
+    Kundeninformation mit Stand 19. August 2025 erklärte das Unternehmen, am
+    7. August 2025 sei ein unautorisierter Zugriff auf die IT-Systeme
+    festgestellt worden und es handle sich nach aktuellem Stand um einen
+    Ransomware-Angriff.
+  en: >-
+    Morgenstern AG, a provider of print and document solutions based in
+    Reutlingen, announced on 12 August 2025 on its website and by email to
+    customers that it had stopped an attempted cyberattack on 7 August 2025.
+    According to the company, the group's IT systems were shut down for
+    security reasons and operations continued in emergency mode. External IT
+    service providers, forensic specialists and the Esslingen criminal police
+    were called in. In a later customer notice with the status of 19 August
+    2025, the company stated that unauthorized access to its IT systems had
+    been detected on 7 August 2025 and that, as things stood, it was a
+    ransomware attack.
+disclosedOn: "2025-08-12"
+occurred:
+  from: "2025-08-07"
+attackTypes: [ransomware, unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Mit Stand 19. August 2025 konnte das Unternehmen einen Datenabfluss
+      nicht ausschließen, weil die forensische Untersuchung noch lief. Am 24.
+      September 2025 teilte es mit, die forensische Analyse sei abgeschlossen;
+      ob Daten abgeflossen sind, sagt diese Mitteilung nicht ausdrücklich. Ob
+      Systeme verschlüsselt wurden, wie die Angreifer eindrangen und wann der
+      Normalbetrieb wieder erreicht war, nennen die Quellen nicht. Laut Born's
+      IT- und Windows-Blog hatte die Website bereits am 8. August 2025 auf
+      eine Störung hingewiesen, ohne einen Angriff zu nennen.
+    en: >-
+      As of 19 August 2025, the company could not rule out data exfiltration
+      because the forensic investigation was still under way. On 24 September
+      2025 it stated that the forensic analysis had been completed; that
+      notice does not explicitly say whether data was exfiltrated. The sources
+      do not state whether systems were encrypted, how the attackers got in or
+      when normal operations were restored. According to Born's IT- und
+      Windows-Blog, the website had already pointed to a disruption on 8
+      August 2025 without mentioning an attack.
+sources:
+  - title: "Wichtige Kundeninformation"
+    publisher: Morgenstern AG
+    url: https://www.morgenstern.de/index/warum-morgenstern/morgenstern-aktuell/wichtige-kundeninformation-2.html
+    kind: organization
+    publishedOn: "2025-08-13"
+    accessedOn: "2026-12-13"
+  - title: "Wichtige Kundeninformation zum Cyberangriff"
+    publisher: Morgenstern AG
+    url: https://www.morgenstern.de/index/warum-morgenstern/morgenstern-aktuell/wichtige-kundeninformation.html
+    kind: organization
+    publishedOn: "2025-09-24"
+    accessedOn: "2026-12-13"
+  - title: "Morgenstern AG Opfer eines Cyberangriffs (7. August 2025)"
+    publisher: Born's IT- und Windows-Blog
+    url: https://www.borncity.com/blog/2025/08/12/morgenstern-ag-opfer-eines-cyberangriffs/
+    kind: media
+    publishedOn: "2025-08-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

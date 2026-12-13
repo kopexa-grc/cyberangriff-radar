@@ -1,0 +1,57 @@
+id: 2026-12-10-monclub
+organization: monclub
+title:
+  de: Unbefugter Zugriff auf Mitgliederdaten beim Vereinssoftware-Anbieter MonClub
+  en: Unauthorized access to member data at the club software provider MonClub
+summary:
+  de: >-
+    Der Pariser Schwimmverein Cercle du Marais informierte seine Mitglieder
+    über einen Sicherheitsvorfall bei seinem Dienstleister MonClub, dessen
+    Software er für die Verwaltung von Mitgliedschaften und Anmeldungen nutzt.
+    Nach Angaben des Vereins teilte MonClub ihm am 10. Dezember 2026 mit, dass
+    seine IT-Systeme Ziel eines Cyberangriffs waren, der zu einem unbefugten
+    Zugriff auf bestimmte personenbezogene Daten von Mitgliedern führte.
+    Möglicherweise betroffen sind Name und Vorname, E-Mail-Adresse,
+    Geburtsdatum, Telefonnummer, Postanschrift und bei der Anmeldung gemachte
+    Angaben. Bankdaten, Passwörter und über die Anwendung übermittelte
+    Dokumente sind laut MonClub nicht betroffen. Das Register Bonjour la fuite
+    gibt die Mitteilung wieder und führt sie unter dem 10. Dezember 2026.
+  en: >-
+    The Paris swimming club Cercle du Marais informed its members about a
+    security incident at its service provider MonClub, whose software it uses
+    to manage memberships and registrations. According to the club, MonClub
+    informed it on 10 December 2026 that its IT systems had been the target of
+    a cyberattack that led to unauthorized access to certain personal data of
+    members. Surname and first name, email address, date of birth, telephone
+    number, postal address and information provided at registration are
+    potentially affected. According to MonClub, bank data, passwords and
+    documents transmitted via the application are not affected. The Bonjour la
+    fuite register reproduces the notice and lists it under 10 December 2026.
+disclosedOn: "2026-12-10"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Einzige Quelle ist die von Bonjour la fuite wiedergegebene Mitteilung
+      des Kunden Cercle du Marais; eine eigene Stellungnahme von MonClub war
+      bei der Prüfung nicht auffindbar. Den Zeitpunkt des Angriffs, die Zahl
+      der Betroffenen und ob weitere Vereine betroffen sind, nennt die
+      Mitteilung nicht.
+    en: >-
+      The only source is the notice by the customer Cercle du Marais
+      reproduced by Bonjour la fuite; a statement by MonClub itself could not
+      be found during the review. The notice does not state the time of the
+      attack, the number of people affected or whether other clubs are
+      affected.
+related:
+  - organization: cercle-du-marais
+    role: customer
+sources:
+  - title: "Bonjour la fuite: Cercle du Marais (via Mon Club)"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/cercle-marais.png
+    kind: researcher
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

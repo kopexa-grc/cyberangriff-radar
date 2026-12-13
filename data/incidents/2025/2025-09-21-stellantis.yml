@@ -1,0 +1,65 @@
+id: 2025-09-21-stellantis
+organization: stellantis
+title:
+  de: Unbefugter Zugriff auf Kundendaten über die Plattform eines Dienstleisters
+  en: Unauthorized access to customer data via a service provider's platform
+summary:
+  de: >-
+    Der Autokonzern Stellantis erklärte laut TechCrunch in einer am 21.
+    September 2025 veröffentlichten Mitteilung, dass Angreifer Zugriff auf die
+    Plattform eines externen Dienstleisters erlangt haben, die den
+    Kundenservice des Konzerns in Nordamerika unterstützt. Nach Angaben des
+    Unternehmens wurden dabei Kontaktinformationen von Kunden entwendet.
+    Welche Daten genau betroffen sind und wie viele Kunden benachrichtigt
+    werden, teilte eine Sprecherin gegenüber TechCrunch nicht mit. Laut
+    Medienberichten steht der Vorfall im Zusammenhang mit einem Zugriff auf
+    die Salesforce-Datenbank des Konzerns, zu dem sich die Gruppe ShinyHunters
+    bekannte.
+  en: >-
+    According to TechCrunch, the car maker Stellantis said in a statement
+    published on 21 September 2025 that attackers had gained access to the
+    platform of a third-party service provider that supports the group's
+    customer service operations in North America. According to the company,
+    customer contact information was taken. A spokesperson did not tell
+    TechCrunch which data exactly is affected or how many customers are being
+    notified. According to media reports, the incident is linked to access to
+    the group's Salesforce database, for which the ShinyHunters group claimed
+    responsibility.
+disclosedOn: "2025-09-21"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung von Stellantis ließ sich am 13. Dezember 2026 nicht
+      abrufen; ihr Inhalt ist über TechCrunch und borncity.com belegt. Eine
+      Zahl der Betroffenen nennt das Unternehmen nicht. Die Angreifer
+      behaupten laut Medienberichten, 18 Millionen Kundendatensätze entwendet
+      zu haben; das ist eine Angabe der Angreifer. Den Zeitpunkt des Zugriffs
+      nennen die Quellen nicht.
+    en: >-
+      The Stellantis statement could not be retrieved on 13 December 2026; its
+      content is documented via TechCrunch and borncity.com. The company does
+      not state a number of people affected. According to media reports, the
+      attackers claim to have stolen 18 million customer records; this is a
+      statement by the attackers. The sources do not state the time of the
+      access.
+actor:
+  name: ShinyHunters
+  attributedBy: ShinyHunters (own claim), as reported by BleepingComputer according to TechCrunch
+sources:
+  - title: "Automaker giant Stellantis says customers’ personal data stolen during breach"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2025/09/22/automaker-giant-stellantis-says-customers-personal-data-stolen-during-breach/
+    kind: media
+    publishedOn: "2025-09-22"
+    accessedOn: "2026-12-13"
+  - title: "Datenabfluss bei Stellantis; Cyberangriff auf Jaguar Land Rover; KFZ-Cyber-Sicherheit"
+    publisher: borncity.com
+    url: https://borncity.com/blog/2025/09/24/datenabfluss-bei-stellantis-cyberangriff-auf-jaguar-land-rover-kfz-cyber-sicherheit/
+    kind: media
+    publishedOn: "2025-09-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,57 @@
+id: 2025-12-18-outfittery
+organization: outfittery
+title:
+  de: Phishing-E-Mails über die Versandinfrastruktur von Outfittery
+  en: Phishing emails sent via Outfittery's mailing infrastructure
+summary:
+  de: >-
+    Heise online berichtete am 18. Dezember 2025 über Phishing-E-Mails, die
+    Kunden des Berliner Bekleidungsversenders Outfittery Anfang Dezember 2025
+    erhielten. Die E-Mails forderten zur Aktualisierung von Zahlungsdaten auf,
+    trugen laut heise online gültige DKIM-Signaturen und führten über eine
+    Tracking-Domain von Outfittery auf eine Phishing-Seite. Die Berliner
+    Datenschutzbehörde erklärte gegenüber heise online, sie habe am 7. Dezember
+    2025 die Meldung einer Datenpanne von der Outfittery GmbH erhalten und
+    prüfe diese. Das Unternehmen beantwortete die Anfragen von heise online
+    nicht.
+  en: >-
+    Heise online reported on 18 December 2025 on phishing emails that
+    customers of the Berlin clothing retailer Outfittery received in early
+    December 2025. The emails asked recipients to update their payment
+    details, carried valid DKIM signatures according to heise online and led
+    via an Outfittery tracking domain to a phishing page. The Berlin data
+    protection authority told heise online that it had received a data breach
+    notification from Outfittery GmbH on 7 December 2025 and was reviewing it.
+    The company did not answer heise online's inquiries.
+disclosedOn: "2025-12-18"
+occurred:
+  from: "2025-12"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Welche Daten betroffen sind und wie viele Kunden die E-Mails erhielten,
+      nennt die Quelle nicht. Der Autor von heise online erhielt die E-Mail am
+      5. Dezember 2025; die Phishing-Domain wurde laut heise online am 2.
+      Dezember registriert. Dass Angreifer Zugriff auf das System für die
+      Tracking-Links hatten, ist eine Schlussfolgerung von heise online. Die
+      Angabe der Datenschutzbehörde ist nur über den Medienbericht belegt; laut
+      Behörde sollen die Betroffenen benachrichtigt worden sein.
+    en: >-
+      The source does not state which data is affected or how many customers
+      received the emails. The heise online author received the email on 5
+      December 2025; according to heise online, the phishing domain was
+      registered on 2 December. That attackers had access to the system for
+      the tracking links is a conclusion drawn by heise online. The statement
+      of the data protection authority is documented only through the media
+      report; according to the authority, the affected persons are said to
+      have been notified.
+sources:
+  - title: "Was ist los bei Outfittery? Phishingversuch per Kunden-Mailing"
+    publisher: heise online
+    url: https://www.heise.de/news/Phishingversuch-bei-Outfittery-Datenleck-beim-Kleiderversand-11119889.html
+    kind: media
+    publishedOn: "2025-12-18"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,93 @@
+id: 2026-12-02-intersolve
+organization: intersolve
+title:
+  de: Unbefugter Zugriff auf Datensätze des Geschenkkarten-Plattformanbieters Intersolve
+  en: Unauthorized access to datasets of gift card platform provider Intersolve
+summary:
+  de: >-
+    Der niederländische Plattformanbieter für Geschenkkarten Intersolve nahm
+    seine Plattform am 2. Dezember 2026 gegen 22 Uhr wegen eines
+    Sicherheitsvorfalls vom Netz. Geschenkkarten sowie Loyalty-, Promotion-
+    und Wallet-Dienste, die über Intersolve laufen, konnten seitdem weder
+    verkauft noch eingelöst werden; laut Security.NL sind unter anderem Karten
+    von H&M, Wehkamp, Foot Locker, VVV, HEMA und bol betroffen. Am 4. Dezember
+    2026 teilte Intersolve mit, dass Unbefugte Datensätze aus seiner Umgebung
+    erlangt haben, die Daten nicht manipuliert wurden und die Guthaben sicher
+    sind. Das Unternehmen meldete den Vorfall der niederländischen
+    Datenschutzbehörde und der Polizei. Die Visa-Einkaufskarten des Roten
+    Kreuzes und die Pässe für pflegende Angehörige der Stadt Amsterdam waren
+    nach Angaben des Unternehmens ab dem 11. Dezember 2026 wieder nutzbar, die
+    übrigen Dienste am 12. Dezember 2026 noch nicht.
+  en: >-
+    The Dutch gift card platform provider Intersolve took its platform offline
+    at around 10 p.m. on 2 December 2026 because of a security incident. Gift
+    cards as well as loyalty, promotion and wallet services running via
+    Intersolve could no longer be sold or redeemed; according to Security.NL,
+    cards of H&M, Wehkamp, Foot Locker, VVV, HEMA and bol are among those
+    affected. On 4 December 2026, Intersolve said that unauthorized parties
+    had obtained datasets from its environment, that the data had not been
+    manipulated and that balances were safe. The company reported the incident
+    to the Dutch Data Protection Authority and the police. According to the
+    company, the Red Cross Visa grocery cards and the City of Amsterdam's
+    passes for informal carers were usable again from 11 December 2026, while
+    the remaining services were not yet available on 12 December 2026.
+disclosedOn: "2026-12-02"
+occurred:
+  from: "2026-12-02"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt keine Quelle. Laut Security.NL sind nach
+      Angaben von Intersolve die Geschenkkartenprogramme von mehr als 800
+      Marken an die Plattform angebunden. Intersolve spricht von Kartendaten
+      und informierte Kunden, bei denen ein Abfluss personenbezogener Daten
+      nachgewiesen ist, direkt. Der 2. Dezember 2026 ist der Tag der
+      Entdeckung; wie der Angriff ablief, nennen die Quellen nicht. Am 12.
+      Dezember 2026 war die Plattform noch nicht vollständig wiederhergestellt.
+    en: >-
+      No source gives a number of people affected. According to Security.NL,
+      Intersolve says the gift card programmes of more than 800 brands are
+      connected to the platform. Intersolve speaks of card data and directly
+      informed customers for whom a leak of personal data has been
+      established. 2 December 2026 is the day of discovery; the sources do not
+      state how the attack was carried out. On 12 December 2026, the platform
+      had not yet been fully restored.
+related:
+  - organization: bol
+    role: customer
+sources:
+  - title: "Intersolve Status"
+    publisher: Intersolve
+    url: https://www.status.intersolve.com/
+    kind: organization
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-13"
+  - title: "Veel cadeaukaarten in Nederland door hack bij Intersolve niet te gebruiken"
+    publisher: Security.NL
+    url: https://www.security.nl/posting/964223
+    kind: media
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+  - title: "Problemen met cadeaukaarten en loyaliteitsprogramma's na securityincident"
+    publisher: Dutch IT Channel
+    url: https://www.dutchitchannel.nl/news/766623/securityincident-leidt-tot-problemen-met-cadeaukaarten-en-loyaliteitsprogrammas
+    kind: media
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+  - title: "Boodschappenkaart Rode Kruis is week na cyberaanval weer te gebruiken"
+    publisher: Security.NL
+    url: https://www.security.nl/posting/965288/Boodschappenkaart+Rode+Kruis+is+week+na+cyberaanval+weer+te+gebruiken
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattaque : HEMA, Bol et H&M sans cartes-cadeaux jusqu'au 13 décembre"
+    publisher: Selectra
+    url: https://selectra.info/telecom/actualites/marche/cartes-cadeaux-2026-cyberattaque-intersolve
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

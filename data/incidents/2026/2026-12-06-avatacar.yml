@@ -1,0 +1,60 @@
+id: 2026-12-06-avatacar
+organization: avatacar
+title:
+  de: Unbefugter Zugriff auf Kundendaten des Autoteilehändlers Avatacar
+  en: Unauthorized access to customer data of the car parts retailer Avatacar
+summary:
+  de: >-
+    Der französische Online-Händler für Autowartung und Zubehör Avatacar
+    informierte Kunden per E-Mail über einen Sicherheitsvorfall in seiner
+    IT-Umgebung; das Register Bonjour la fuite gibt die E-Mail wieder und
+    führt den Vorfall unter dem 6. Dezember 2026. Nach Angaben des
+    Unternehmens konnte eine unbefugte Person auf personenbezogene Daten von
+    Kunden zugreifen und Kopien davon extrahieren. Betroffen sind Vor- und
+    Nachnamen, Postanschriften, E-Mail-Adressen, Festnetz- und
+    Mobilfunknummern sowie Angaben zu Käufen und zum Fahrzeug. Bankkartendaten
+    sind laut der E-Mail nicht betroffen. Das Unternehmen zog nach eigenen
+    Angaben Cybersicherheitsexperten hinzu und stellte Schwachstellen fest,
+    die zu beheben sind.
+  en: >-
+    The French online retailer for car maintenance and accessories Avatacar
+    informed customers by email about a security incident in its IT
+    environment; the Bonjour la fuite register reproduces the email and lists
+    the incident under 6 December 2026. According to the company, an
+    unauthorized person was able to access personal data of customers and
+    extract copies of it. First and last names, postal addresses, email
+    addresses, landline and mobile phone numbers as well as information on
+    purchases and the vehicle are affected. According to the email, bank card
+    data is not affected. By its own account, the company called in
+    cybersecurity experts and identified vulnerabilities that need to be
+    fixed.
+disclosedOn: "2026-12-06"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen und den Zeitpunkt des Zugriffs nennt die E-Mail
+      im wiedergegebenen Ausschnitt nicht. Die E-Mail trägt dort kein Datum;
+      der Tag der Bekanntgabe folgt Bonjour la fuite. Eine eigene
+      Veröffentlichung des Unternehmens war bei der Prüfung auf dessen Website
+      nicht auffindbar.
+    en: >-
+      The email, in the reproduced excerpt, states neither the number of
+      people affected nor the time of the access. The email carries no date
+      there; the day of disclosure follows Bonjour la fuite. A publication by
+      the company itself could not be found on its website during the review.
+sources:
+  - title: "Bonjour la fuite: Avatacar"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/avatacar.png
+    kind: researcher
+    publishedOn: "2026-12-06"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

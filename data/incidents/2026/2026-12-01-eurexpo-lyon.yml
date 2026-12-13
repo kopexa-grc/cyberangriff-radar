@@ -1,0 +1,59 @@
+id: 2026-12-01-eurexpo-lyon
+organization: eurexpo-lyon
+title:
+  de: Unbefugter Zugriff auf Daten der Zugangsverwaltung von Eurexpo Lyon
+  en: Unauthorized access to data of Eurexpo Lyon's access management platform
+summary:
+  de: >-
+    Das Messegelände Eurexpo Lyon informierte Kunden per E-Mail über einen
+    Sicherheitsvorfall, von dem es nach eigenen Angaben am 26. November 2026
+    Kenntnis erhielt; der Tracker Bonjour la fuite gibt die E-Mail wieder und
+    führt den Vorfall unter dem 1. Dezember 2026. Nach Angaben von Eurexpo
+    Lyon verschaffte sich ein Angreifer über eine Schwachstelle in der
+    Onlineshop-Anwendung Zugriff auf Server eines Dienstleisters für
+    Ticketing und Zugangsverwaltung und konnte Daten aus einer zugehörigen
+    Datenbank abziehen. Betroffen sind Vor- und Nachname, E-Mail-Adresse,
+    Unternehmen, Passwort im Klartext, Sprache und, sofern angegeben, das
+    Kfz-Kennzeichen. Bankdaten sind laut Eurexpo Lyon nicht betroffen.
+  en: >-
+    The exhibition venue Eurexpo Lyon informed customers by email about a
+    security incident of which, by its own account, it became aware on 26
+    November 2026; the tracker Bonjour la fuite reproduces the email and lists
+    the incident under 1 December 2026. According to Eurexpo Lyon, an attacker
+    gained access to servers of a ticketing and access management service
+    provider through a vulnerability in the online shop application and was
+    able to extract data from an associated database. First and last name,
+    email address, company, password in plain text, language and, where
+    provided, the vehicle licence plate number are affected. According to
+    Eurexpo Lyon, no bank details are affected.
+disclosedOn: "2026-12-01"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die E-Mail nennt weder den Dienstleister noch den Zeitpunkt des Angriffs
+      noch die Zahl der Betroffenen. Das Versanddatum der E-Mail ist nicht
+      erkennbar; der 1. Dezember 2026 ist das Datum des Eintrags bei Bonjour
+      la fuite. Eine eigene Veröffentlichung von Eurexpo Lyon war bei der
+      Prüfung nicht auffindbar.
+    en: >-
+      The email names neither the service provider nor the time of the attack
+      nor the number of people affected. The date on which the email was sent
+      is not visible; 1 December 2026 is the date of the entry at Bonjour la
+      fuite. A publication by Eurexpo Lyon itself could not be found during
+      the review.
+sources:
+  - title: "Eurexpo Lyon (Wiedergabe der Kunden-E-Mail)"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/eurexpo-lyon.jpeg
+    kind: researcher
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

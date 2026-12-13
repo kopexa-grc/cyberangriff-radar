@@ -1,0 +1,61 @@
+id: 2026-12-05-interac
+organization: interac
+title:
+  de: Unbefugter Zugriff auf administrative Reporting-Werkzeuge
+  en: Unauthorized access to administrative reporting tools
+summary:
+  de: >-
+    Der kanadische Zahlungsdienstleister Interac teilte am 5. Dezember 2026
+    mit, am 23. November 2026 einen Datensicherheitsvorfall entdeckt zu haben.
+    Nach Angaben des Unternehmens verschaffte sich eine unbefugte Partei mit
+    KI-gestützten Methoden Zugang zu nicht kritischen administrativen
+    Reporting-Werkzeugen, die einige Finanzinstitute für Routineberichte
+    nutzen. Abgerufen wurden Namen und E-Mail-Adressen von Beschäftigten und
+    Kunden von Finanzinstituten sowie eine begrenzte Zahl von
+    Zahlungskartennummern, die laut Interac nicht mit Namen oder anderen
+    persönlichen Angaben verknüpft waren. Der Vorfall wurde nach Angaben des
+    Unternehmens innerhalb von 24 Stunden nach der Entdeckung eingedämmt.
+    Zahlungs- und Verifizierungsdienste wie Interac Debit, Interac e-Transfer
+    und Interac Verified waren nicht betroffen.
+  en: >-
+    The Canadian payment provider Interac announced on 5 December 2026 that it
+    had detected a data security incident on 23 November 2026. According to
+    the company, an unauthorized party used AI-assisted methods to gain access
+    to non-critical administrative reporting tools that some financial
+    institutions use for routine reporting. Names and email addresses of
+    employees and customers of financial institutions were accessed, as well
+    as a limited number of payment card numbers that, according to Interac,
+    were not linked to names or other personal details. According to the
+    company, the incident was contained within 24 hours of detection. Payment
+    and verification services such as Interac Debit, Interac e-Transfer and
+    Interac Verified were not affected.
+disclosedOn: "2026-12-05"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Interac nennt weniger als 3.600 Kunden von Finanzinstituten und weniger
+      als 4.300 Beschäftigte von Finanzinstituten; genaue Zahlen nennt die
+      Mitteilung nicht. Wann der Zugriff begann, wie er technisch erfolgte und
+      welche KI-Werkzeuge eingesetzt wurden, nennt Interac nicht.
+    en: >-
+      Interac states fewer than 3,600 customers of financial institutions and
+      fewer than 4,300 employees of financial institutions; the statement
+      gives no exact figures. Interac does not say when the access began, how
+      it was carried out technically or which AI tools were used.
+sources:
+  - title: "Interac statement on data security incident: payment and verification services not affected"
+    publisher: Interac
+    url: https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/
+    kind: organization
+    publishedOn: "2026-12-05"
+    accessedOn: "2026-12-13"
+  - title: "Interac confirms AI-assisted data security incident"
+    publisher: CTV News
+    url: https://www.ctvnews.ca/business/article/interac-confirms-ai-assisted-data-security-incident/
+    kind: media
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

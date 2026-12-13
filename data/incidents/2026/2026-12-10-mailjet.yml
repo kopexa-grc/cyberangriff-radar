@@ -1,0 +1,61 @@
+id: 2026-12-10-mailjet
+organization: mailjet
+title:
+  de: Abfluss von E-Mail-Adressen beim E-Mail-Dienstleister Mailjet
+  en: Exposure of email addresses at the email service provider Mailjet
+summary:
+  de: >-
+    Der französische Gemeindeverband Clermont Auvergne Métropole informierte
+    Nutzer seines Wertstoffhof-Passes über einen Sicherheitsvorfall bei seinem
+    Dienstleister Mailjet, der den Versand der E-Mails zu diesen Vorgängen
+    übernimmt. Nach Angaben des Verbands handelt es sich um eine böswillige
+    Handlung einer nicht autorisierten Person; betroffen sind nach bisherigem
+    Stand der Untersuchungen ausschließlich E-Mail-Adressen. Mailjet habe
+    erklärt, Maßnahmen zur Eindämmung des Vorfalls und zur Stärkung der
+    Sicherheit seiner Systeme ergriffen und die zuständigen Behörden
+    benachrichtigt zu haben. Das Register Bonjour la fuite führt die
+    Benachrichtigung unter dem 10. Dezember 2026, der Verband veröffentlichte
+    den Hinweis am 11. Dezember 2026 auf seiner Website.
+  en: >-
+    The French intermunicipal authority Clermont Auvergne Métropole informed
+    users of its recycling centre pass about a security incident at its
+    service provider Mailjet, which handles the sending of emails for these
+    procedures. According to the authority, the incident was a malicious act
+    by an unauthorized person; based on the investigations so far, only email
+    addresses are affected. Mailjet is said to have stated that it took
+    measures to contain the incident and strengthen the security of its
+    systems and notified the competent authorities. The Bonjour la fuite
+    register lists the notification under 10 December 2026, and the authority
+    published the notice on its website on 11 December 2026.
+disclosedOn: "2026-12-10"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Eine eigene Stellungnahme von Mailjet war bei der Prüfung nicht
+      auffindbar; alle Angaben stammen vom Kunden Clermont Auvergne Métropole.
+      Den Zeitpunkt des Vorfalls, die Zahl der Betroffenen und ob weitere
+      Kunden von Mailjet betroffen sind, nennen die Quellen nicht.
+    en: >-
+      A statement by Mailjet itself could not be found during the review; all
+      information comes from the customer Clermont Auvergne Métropole. The
+      sources do not state the time of the incident, the number of people
+      affected or whether other Mailjet customers are affected.
+related:
+  - organization: clermont-auvergne-metropole
+    role: customer
+sources:
+  - title: "Pass déchetterie : incident de sécurité concernant votre adresse e-mail"
+    publisher: Clermont Auvergne Métropole
+    url: https://www.clermontmetropole.eu/no-cache/actualites-et-agendas/toute-lactualite/detail/actualites/pass-dechetterie-incident-de-securite-concernant-votre-adresse-e-mail/
+    kind: related-party
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: Clermont Métropole (via Mailjet)"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/clermont-metropole.png
+    kind: researcher
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

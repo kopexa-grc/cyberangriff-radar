@@ -1,0 +1,67 @@
+id: 2025-07-25-post-luxembourg
+organization: post-luxembourg
+title:
+  de: Cyberangriff legt Mobilfunk, Festnetz und Internet von POST Luxembourg landesweit lahm
+  en: Cyberattack causes nationwide outage of POST Luxembourg's mobile, fixed-line and internet services
+summary:
+  de: >-
+    Am 23. Juli 2025 fielen bei POST Luxembourg landesweit Mobilfunk, Festnetz
+    und Internet für mehrere Stunden aus; auch Notrufnummern waren laut
+    CERT-EU betroffen. Am 25. Juli 2025 bezeichnete POST den Vorfall laut
+    Paperjam als gezielten Cyberangriff, der eine Software-Schwachstelle in
+    einer standardisierten Komponente ausnutzte. Nach Angaben von POST wurden
+    interne Systeme und Daten nicht kompromittiert. Die luxemburgische
+    Regierung kündigte laut The Record am 31. Juli 2025 eine förmliche
+    Untersuchung an; der Angriff habe darauf gezielt, den Dienst zu stören.
+  en: >-
+    On 23 July 2025, mobile, fixed-line and internet services of POST
+    Luxembourg failed nationwide for several hours; according to CERT-EU,
+    emergency numbers were also affected. On 25 July 2025, according to
+    Paperjam, POST described the incident as a targeted cyberattack that
+    exploited a software vulnerability in a standardised component. According
+    to POST, internal systems and data were not compromised. According to The
+    Record, the Luxembourg government announced a formal investigation on 31
+    July 2025 and said the attack had been intended to disrupt the service.
+disclosedOn: "2025-07-25"
+occurred:
+  from: "2025-07-23"
+  to: "2025-07-23"
+attackTypes: [other]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: false
+  operationsDisrupted: true
+  note:
+    de: >-
+      CERT-EU nennt einen landesweiten Ausfall von vier Stunden, The Record
+      mehr als drei Stunden ohne 4G- und 5G-Netz. Den Hersteller der
+      betroffenen Komponente nannten POST und die Regierung nicht; Paperjam
+      berichtete unter Berufung auf ungenannte Quellen, Ziel seien Router von
+      Huawei gewesen. Der Ausfall selbst war am 23. Juli 2025 öffentlich, als
+      Cyberangriff wurde er am 25. Juli 2025 benannt.
+    en: >-
+      CERT-EU states a nationwide outage of four hours, The Record more than
+      three hours without 4G and 5G networks. POST and the government did not
+      name the vendor of the affected component; Paperjam reported, citing
+      unnamed sources, that Huawei routers were the target. The outage itself
+      was public on 23 July 2025; it was named a cyberattack on 25 July 2025.
+sources:
+  - title: "Cyber Brief 25-08 - July 2025"
+    publisher: CERT-EU
+    url: https://cert.europa.eu/publications/threat-intelligence/cb25-08
+    kind: authority
+    publishedOn: "2025-08-04"
+    accessedOn: "2026-12-13"
+  - title: "Luxembourg probes reported attack on Huawei tech that caused nationwide telecoms outage"
+    publisher: The Record
+    url: https://therecord.media/luxembourg-telecom-outage-reported-cyberattack-huawei-tech
+    kind: media
+    publishedOn: "2025-08-01"
+    accessedOn: "2026-12-13"
+  - title: "Huawei, at the heart of the Post outage"
+    publisher: Paperjam
+    url: https://en.paperjam.lu/article/huawei-at-the-heart-of-the-post-outage
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

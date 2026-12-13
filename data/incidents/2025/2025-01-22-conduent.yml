@@ -1,0 +1,80 @@
+id: 2025-01-22-conduent
+organization: conduent
+title:
+  de: Unbefugter Zugriff auf Systeme von Conduent mit Betriebsstörung und Datenabfluss
+  en: Unauthorized access to Conduent systems with operational disruption and data exfiltration
+summary:
+  de: >-
+    Der US-Dienstleister Conduent bestätigte am 22. Januar 2025 gegenüber
+    BleepingComputer, dass eine Betriebsstörung der Vorwoche auf einen
+    Cybersicherheitsvorfall zurückging; der Vorfall sei eingedämmt und alle
+    Systeme seien wiederhergestellt. Die Störung hatte laut Medienberichten
+    Behörden in mehreren US-Bundesstaaten betroffen, darunter die
+    Zahlungsabwicklung des Wisconsin Department of Children and Families. In
+    einer Mitteilung an die US-Börsenaufsicht SEC vom 14. April 2025 erklärte
+    das Unternehmen, am 13. Januar 2025 habe sich ein Angreifer unbefugt
+    Zugriff auf einen begrenzten Teil seiner Umgebung verschafft. Nach Angaben
+    des Unternehmens entwendete der Angreifer Dateien einer begrenzten Zahl von
+    Kunden, die personenbezogene Daten einer erheblichen Zahl von Endnutzern
+    dieser Kunden enthielten. Conduent informierte nach eigenen Angaben die
+    Strafverfolgungsbehörden des Bundes.
+  en: >-
+    The US business services provider Conduent confirmed to BleepingComputer
+    on 22 January 2025 that an operational disruption in the previous week was
+    caused by a cyber security incident; it said the incident had been
+    contained and all systems had been restored. According to media reports,
+    the disruption had affected agencies in several US states, including
+    payment processing for the Wisconsin Department of Children and Families.
+    In a filing with the US Securities and Exchange Commission dated 14 April
+    2025, the company stated that on 13 January 2025 a threat actor had gained
+    unauthorized access to a limited portion of its environment. According to
+    the company, the threat actor exfiltrated files of a limited number of
+    clients that contained personal information of a significant number of
+    these clients' end-users. Conduent said it had notified federal law
+    enforcement authorities.
+disclosedOn: "2025-01-22"
+occurred:
+  from: "2025-01-13"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Zahlen zu betroffenen Kunden oder Personen nennen die geöffneten Quellen
+      nicht. Laut der SEC-Mitteilung stellte Conduent die betroffenen Systeme
+      innerhalb von Tagen, teils innerhalb von Stunden wieder her; die Störung
+      habe keine wesentlichen Auswirkungen auf den Geschäftsbetrieb gehabt. Die
+      Daten seien nach Kenntnis des Unternehmens nicht im Darknet oder
+      anderweitig veröffentlicht worden. Die Mitteilung nennt nicht, wann der
+      unbefugte Zugriff begann. Die Art des Angriffs nennt das Unternehmen
+      nicht.
+    en: >-
+      The sources opened give no figures for affected clients or individuals.
+      According to the SEC filing, Conduent restored the affected systems
+      within days, and in some cases hours; it said the disruption had no
+      material impact on its operations. To the company's knowledge, the data
+      has not been released on the dark web or otherwise made public. The
+      filing does not state when the unauthorized access began. The company
+      does not state the type of attack.
+sources:
+  - title: "Form 8-K, Item 1.05 Material Cybersecurity Incidents"
+    publisher: Conduent (filing with the U.S. Securities and Exchange Commission)
+    url: https://www.sec.gov/Archives/edgar/data/1677703/000167770325000067/cndt-20250409.htm
+    kind: organization
+    publishedOn: "2025-04-14"
+    accessedOn: "2026-12-13"
+  - title: "Conduent confirms cybersecurity incident behind recent outage"
+    publisher: BleepingComputer
+    url: https://www.bleepingcomputer.com/news/security/conduent-confirms-cybersecurity-incident-behind-recent-outage/
+    kind: media
+    publishedOn: "2025-01-22"
+    accessedOn: "2026-12-13"
+  - title: "Conduent Confirms Cyberattack After Government Agencies Report Outages"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/conduent-confirms-cyberattack-after-government-agencies-report-outages/
+    kind: media
+    publishedOn: "2025-01-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

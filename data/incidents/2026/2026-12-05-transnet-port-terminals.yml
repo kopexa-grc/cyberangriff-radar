@@ -1,0 +1,72 @@
+id: 2026-12-05-transnet-port-terminals
+organization: transnet-port-terminals
+title:
+  de: Schadsoftware im Terminalbetriebssystem der Containerterminals
+  en: Malware in the terminal operating system of the container terminals
+summary:
+  de: >-
+    Transnet Port Terminals teilte am 5. Dezember 2026 mit, am Freitagnachmittag
+    Schadsoftware in einem Betriebssystem der Containerterminals entdeckt und
+    die Server unter Quarantäne gestellt zu haben. Am 6. Dezember 2026 erklärte
+    das Unternehmen höhere Gewalt, nachdem das Terminalbetriebssystem NAVIS
+    vorsorglich isoliert worden war; betroffen war der Betrieb der fünf
+    Containerterminals des Unternehmens in Südafrika. Das eigenständig
+    betriebene Durban Gateway Terminal war nach Angaben des Unternehmens nicht
+    betroffen. Am 7. Dezember 2026 meldete Transnet Port Terminals den
+    Abschluss der Wiederherstellung und die schrittweise Wiederinbetriebnahme
+    der Terminals, beginnend mit Durban Container Terminal Pier 1. Nach Angaben
+    des Unternehmens wurden nach vorläufiger Bewertung keine Daten
+    kompromittiert.
+  en: >-
+    Transnet Port Terminals announced on 5 December 2026 that it had detected
+    malicious software in one of the operating systems of its container
+    terminals on Friday afternoon and had quarantined the servers. On 6
+    December 2026, the company declared force majeure after the terminal
+    operating system NAVIS had been isolated as a precaution; the operations of
+    the company's five container terminals in South Africa were affected.
+    According to the company, the independently operated Durban Gateway
+    Terminal was not affected. On 7 December 2026, Transnet Port Terminals
+    reported that recovery had been completed and that the terminals were being
+    brought back online in stages, beginning with Durban Container Terminal
+    Pier 1. According to the company, preliminary assessments indicate that no
+    data was compromised.
+disclosedOn: "2026-12-05"
+occurred:
+  from: "2026-12-04"
+attackTypes: [malware]
+status: confirmed
+impact:
+  dataExfiltrated: false
+  operationsDisrupted: true
+  note:
+    de: >-
+      Dass keine Daten kompromittiert wurden, ist die vorläufige Bewertung des
+      Unternehmens. Die Dauer des Ausfalls beziffern die Mitteilungen nicht;
+      die Mitteilung vom 6. Dezember spricht von einer längeren
+      Systemausfallzeit. Art und Herkunft der Schadsoftware nennen die Quellen
+      nicht.
+    en: >-
+      That no data was compromised is the company's preliminary assessment.
+      The statements do not quantify the duration of the outage; the statement
+      of 6 December speaks of extended system downtime. The sources do not
+      state the type or origin of the malicious software.
+sources:
+  - title: "Transnet Port Terminals' proactive systems detect and neutralise cyber threat"
+    publisher: Transnet
+    url: https://www.transnet.net/getFile.ashx?id=36152
+    kind: organization
+    publishedOn: "2026-12-05"
+    accessedOn: "2026-12-13"
+  - title: "Transnet Port Terminals declares force majeure following cybersecurity incident"
+    publisher: Transnet Port Terminals
+    url: https://www.transnet.net/getFile.ashx?id=36220
+    kind: organization
+    publishedOn: "2026-12-06"
+    accessedOn: "2026-12-13"
+  - title: "Transnet Port Terminals commences phased restoration of NAVIS system following successful recovery"
+    publisher: Transnet Port Terminals
+    url: https://www.transnet.net/getFile.ashx?id=36243
+    kind: organization
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,55 @@
+id: 2025-02-26-telekom-slovenije
+organization: telekom-slovenije
+title:
+  de: Unbefugter Zugriff auf ein Unterstützungssystem von Telekom Slovenije
+  en: Unauthorized access to a support system of Telekom Slovenije
+summary:
+  de: >-
+    Telekom Slovenije teilte laut RTV SLO am 26. Februar 2025 über die Website
+    der Börse Ljubljana mit, einen Cyberangriff festgestellt zu haben, bei dem
+    einige interne Geschäftsdaten offengelegt wurden. Nach Angaben des
+    Unternehmens drangen die Angreifer in das Unterstützungssystem für
+    Incident-Management und Störungsbehebung ein; in die Datenbanken mit
+    Abonnentendaten sei nicht eingedrungen worden. Das Unternehmen arbeitet
+    nach eigenen Angaben mit den zuständigen Behörden und
+    Cybersicherheitsexperten zusammen. Die Zeitung Finance berichtete laut RTV
+    SLO, dass Unbekannte ein Paket mit 385 Dateien zum Herunterladen anbieten.
+  en: >-
+    According to RTV SLO, Telekom Slovenije announced on 26 February 2025 via
+    the website of the Ljubljana Stock Exchange that it had detected a
+    cyberattack in which some internal business data was disclosed. According
+    to the company, the attackers broke into the support system for incident
+    management and fault resolution; the databases with subscriber data were
+    not breached. The company says it is working with the competent
+    authorities and cybersecurity experts. According to RTV SLO, the newspaper
+    Finance reported that unknown persons are offering a package of 385 files
+    for download.
+disclosedOn: "2025-02-26"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Den Zeitpunkt des Angriffs nennt die Quelle nicht. Laut Finance,
+      wiedergegeben von RTV SLO, enthalten die 385 angebotenen Dateien unter
+      anderem personenbezogene Daten von Abonnenten sowie Daten von Kunden und
+      Vertragspartnern, ein grosser Teil betrifft die kosovarische
+      Tochtergesellschaft IPKO; das Unternehmen selbst spricht nur von
+      internen Geschäftsdaten. Eine Lösegeldforderung war zum Zeitpunkt des
+      Berichts nicht veröffentlicht.
+    en: >-
+      The source does not state when the attack took place. According to
+      Finance, as quoted by RTV SLO, the 385 files on offer include personal
+      data of subscribers and data of customers and contract partners, and a
+      large part concerns the Kosovo subsidiary IPKO; the company itself
+      speaks only of internal business data. No ransom demand had been
+      published at the time of the report.
+sources:
+  - title: "V Telekomu kibernetski napad. Se podatki že prodajajo na temnem spletu?"
+    publisher: RTV SLO
+    url: https://www.rtvslo.si/crna-kronika/v-telekomu-kibernetski-napad-se-podatki-ze-prodajajo-na-temnem-spletu/737795
+    kind: media
+    publishedOn: "2025-02-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

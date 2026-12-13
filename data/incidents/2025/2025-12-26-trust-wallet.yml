@@ -1,0 +1,79 @@
+id: 2025-12-26-trust-wallet
+organization: trust-wallet
+title:
+  de: Manipulierte Version der Browser-Erweiterung von Trust Wallet
+  en: Tampered version of the Trust Wallet browser extension
+summary:
+  de: >-
+    Trust Wallet bestätigte laut Security Affairs vom 26. Dezember 2025 einen
+    Sicherheitsvorfall in Version 2.68 seiner Chrome-Erweiterung und rief
+    Nutzer zum Update auf Version 2.69 auf. Nach Angaben des Unternehmens
+    wurde am 24. Dezember 2025 eine schädliche Version 2.68 außerhalb des
+    üblichen Freigabeprozesses im Chrome Web Store veröffentlicht; sie konnte
+    auf sensible Wallet-Daten zugreifen. Betroffen sind Nutzer, die sich
+    zwischen dem 24. und dem 26. Dezember 2025 in dieser Version angemeldet
+    haben. Der Angreifer nutzte laut Trust Wallet einen offengelegten
+    API-Schlüssel für den Chrome Web Store; das Unternehmen sieht mit hoher
+    Wahrscheinlichkeit einen Zusammenhang mit dem Lieferkettenangriff
+    Sha1-Hulud vom November 2025. Trust Wallet nennt 2.520 betroffene
+    Wallet-Adressen und kündigte an, die Betroffenen freiwillig zu
+    entschädigen.
+  en: >-
+    According to Security Affairs of 26 December 2025, Trust Wallet confirmed
+    a security incident in version 2.68 of its Chrome extension and urged users
+    to update to version 2.69. According to the company, a malicious version
+    2.68 was published to the Chrome Web Store on 24 December 2025 outside the
+    standard release process; it could access sensitive wallet data. Users who
+    logged in to this version between 24 and 26 December 2025 are affected.
+    According to Trust Wallet, the attacker used an exposed API key for the
+    Chrome Web Store; the company sees, with high confidence, a link to the
+    Sha1-Hulud supply chain attack of November 2025. Trust Wallet states that
+    2,520 wallet addresses were affected and announced that it would
+    voluntarily reimburse those affected.
+disclosedOn: "2025-12-26"
+occurred:
+  from: "2025-12-24"
+  to: "2025-12-26"
+attackTypes: [supply-chain, malware]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Trust Wallet nannte zunächst rund 7 Millionen US-Dollar Schaden und
+      später 2.520 betroffene Wallet-Adressen sowie rund 8,5 Millionen
+      US-Dollar an Vermögenswerten, die 17 Adressen des Angreifers zugeordnet
+      werden. Nach Angaben des Unternehmens wurden über den Angriff
+      Entwickler-Zugangsdaten für GitHub offengelegt, die Zugriff auf den
+      Quellcode der Erweiterung und den API-Schlüssel gaben; die Untersuchung
+      dauerte an. Laut der von Security Affairs wiedergegebenen Analyse von
+      SlowMist übertrug der Schadcode die Wiederherstellungsphrasen der
+      Wallets an einen Server des Angreifers; dessen Domain wurde am 8.
+      Dezember 2025 registriert, mit Aktivität ab dem 21. Dezember. Mobile
+      Apps und andere Versionen der Erweiterung waren nicht betroffen.
+    en: >-
+      Trust Wallet initially stated a loss of about 7 million US dollars and
+      later 2,520 affected wallet addresses and about 8.5 million US dollars in
+      assets associated with 17 addresses of the attacker. According to the
+      company, developer secrets for GitHub were exposed through the attack,
+      which gave access to the extension's source code and the API key; the
+      investigation was ongoing. According to the analysis by SlowMist as
+      reported by Security Affairs, the malicious code sent the wallets'
+      recovery phrases to a server of the attacker; its domain was registered
+      on 8 December 2025, with activity from 21 December. Mobile apps and other
+      versions of the extension were not affected.
+sources:
+  - title: "Trust Wallet Browser Extension v2.68 Incident: An Update to Our Community"
+    publisher: Trust Wallet
+    url: https://trustwallet.com/blog/announcements/trust-wallet-browser-extension-v268-incident-community-update
+    kind: organization
+    publishedOn: "2025-12-30"
+    accessedOn: "2026-12-13"
+  - title: "Trust Wallet warns users to update Chrome extension after $7M security loss"
+    publisher: Security Affairs
+    url: https://securityaffairs.com/186163/cyber-crime/trust-wallet-warns-users-to-update-chrome-extension-after-7m-security-loss.html
+    kind: media
+    publishedOn: "2025-12-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

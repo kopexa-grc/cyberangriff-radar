@@ -1,0 +1,54 @@
+id: 2025-04-04-europcar
+organization: europcar
+title:
+  de: Unbefugter Zugriff auf GitLab-Repositories der Europcar Mobility Group
+  en: Unauthorized access to GitLab repositories of Europcar Mobility Group
+summary:
+  de: >-
+    Ein Angreifer behauptete Anfang April 2025, in die GitLab-Repositories der
+    Europcar Mobility Group eingedrungen zu sein, und bot in einem
+    Untergrundforum Quellcode der Android- und iOS-Apps sowie Kundendaten an.
+    Laut Borns IT- und Windows-Blog vom 6. April 2025 liegt BleepingComputer
+    eine Bestätigung vor, dass das GitLab-Repository kompromittiert wurde.
+    Demnach enthält das Leak Namen und E-Mail-Adressen von Nutzern der Marken
+    Goldcar und Ubeeqo, aber keine Bank- oder Kartendaten und keine
+    Passwörter. Das Unternehmen bewertete dem Bericht zufolge das Ausmaß,
+    benachrichtigte betroffene Kunden und informierte die
+    Datenschutzbehörde.
+  en: >-
+    In early April 2025, an attacker claimed to have broken into the GitLab
+    repositories of Europcar Mobility Group and offered source code of the
+    Android and iOS apps as well as customer data on an underground forum.
+    According to Borns IT- und Windows-Blog of 6 April 2025, BleepingComputer
+    has confirmation that the GitLab repository was compromised. According to
+    the report, the leak contains names and email addresses of users of the
+    Goldcar and Ubeeqo brands, but no bank or card data and no passwords. The
+    report says the company was assessing the extent, was notifying affected
+    customers and had informed the data protection authority.
+disclosedOn: "2025-04-04"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Der Angreifer spricht von bis zu 200.000 Kunden und 37 GB Daten und
+      drohte mit der Veröffentlichung, falls das Unternehmen nicht zahlt.
+      BleepingComputer schätzt laut Borns IT- und Windows-Blog 50.000 bis
+      200.000 Betroffene. Der Blog nennt den 4. April 2025 als Tag, an dem ihm
+      die Information bekannt wurde; den Zeitpunkt des Zugriffs nennt er
+      nicht.
+    en: >-
+      The attacker speaks of up to 200,000 customers and 37 GB of data and
+      threatened to publish it if the company did not pay. According to Borns
+      IT- und Windows-Blog, BleepingComputer estimates 50,000 to 200,000
+      people affected. The blog names 4 April 2025 as the day it became aware
+      of the information; it does not state the time of the access.
+sources:
+  - title: "Europcar-Hack: 200.000 Benutzerdaten mutmaßlich abgeflossen"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/04/06/europcar-hack/
+    kind: media
+    publishedOn: "2025-04-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

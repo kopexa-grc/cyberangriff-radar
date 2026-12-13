@@ -1,0 +1,71 @@
+id: 2025-12-27-ubisoft
+organization: ubisoft
+title:
+  de: Unbefugter Zugriff auf Systeme des Spiels Rainbow Six Siege
+  en: Unauthorized access to systems of the game Rainbow Six Siege
+summary:
+  de: >-
+    Ubisoft teilte laut Medienberichten am 27. Dezember 2025 auf X mit, von
+    einem Vorfall beim Online-Spiel Rainbow Six Siege zu wissen, und schaltete
+    wenige Stunden später das Spiel und den zugehörigen Marktplatz ab. Zuvor
+    hatten Spieler berichtet, dass Konten große Mengen der Spielwährung R6
+    Credits und seltene Gegenstände erhalten hatten und Konten gesperrt oder
+    entsperrt worden waren. Ubisoft kündigte laut Engadget an, alle
+    Transaktionen seit dem Morgen des 27. Dezember zurückzusetzen und Spieler
+    für das Ausgeben der erhaltenen Credits nicht zu sperren. Am Abend des 28.
+    Dezember 2025 öffnete das Unternehmen das Spiel wieder; der Marktplatz
+    blieb zunächst geschlossen. Zur Ursache äußerte sich Ubisoft laut den
+    Berichten nicht.
+  en: >-
+    According to media reports, Ubisoft said on X on 27 December 2025 that it
+    was aware of an incident affecting the online game Rainbow Six Siege and,
+    a few hours later, shut down the game and its marketplace. Before that,
+    players had reported that accounts had received large amounts of the
+    in-game currency R6 Credits and rare items and that accounts had been
+    banned or unbanned. According to Engadget, Ubisoft announced that it would
+    roll back all transactions since the morning of 27 December and would not
+    ban players for spending the credits they had received. On the evening of
+    28 December 2025 the company reopened the game; the marketplace remained
+    closed for the time being. According to the reports, Ubisoft did not
+    comment on the cause.
+disclosedOn: "2025-12-27"
+occurred:
+  from: "2025-12-27"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Medien nennen rund zwei Milliarden verteilte R6 Credits; die Zahl stammt
+      aus Berichten von Spielern, nicht von Ubisoft. Behauptungen, eine
+      Schwachstelle in MongoDB (CVE-2025-14847) sei ausgenutzt und es seien
+      Quellcode oder Nutzerdaten entwendet worden, sind laut Bitdefender nicht
+      belegt. Die Mitteilungen von Ubisoft auf X konnten nicht direkt
+      abgerufen werden und sind hier nach Medienberichten wiedergegeben.
+    en: >-
+      Media mention about two billion R6 Credits handed out; the figure comes
+      from player reports, not from Ubisoft. Claims that a MongoDB
+      vulnerability (CVE-2025-14847) was exploited and that source code or user
+      data was stolen are unproven according to Bitdefender. Ubisoft's posts
+      on X could not be retrieved directly and are given here as relayed by
+      media reports.
+sources:
+  - title: "Rainbow Six Siege servers are back online after shutting down in response to Marketplace hacks"
+    publisher: Engadget
+    url: https://www.engadget.com/gaming/ubisoft-is-rolling-back-rainbow-six-siege-servers-after-being-forced-to-shut-them-down-191049440.html
+    kind: media
+    accessedOn: "2026-12-13"
+  - title: "Rainbow Six Siege Servers Offline After Massive Breach Floods Accounts with Billions of R6 Credits"
+    publisher: Bitdefender
+    url: https://www.bitdefender.com/en-us/blog/hotforsecurity/rainbow-six-siege-servers-offline-after-massive-breach-floods-accounts-with-billions-of-r6-credits
+    kind: media
+    publishedOn: "2025-12-29"
+    accessedOn: "2026-12-13"
+  - title: "Ubisoft Rainbow Six Siege-Server gehackt; Server offline genommen"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/12/28/rainbow-six-siege-server-gehackt-server-offline-genommen/
+    kind: media
+    publishedOn: "2025-12-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

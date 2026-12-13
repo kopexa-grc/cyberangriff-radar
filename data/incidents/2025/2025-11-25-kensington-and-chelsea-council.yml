@@ -1,0 +1,78 @@
+id: 2025-11-25-kensington-and-chelsea-council
+organization: kensington-and-chelsea-council
+title:
+  de: Cyberangriff auf den Londoner Bezirk Kensington and Chelsea mit Datenabfluss
+  en: Cyberattack on the London borough of Kensington and Chelsea with data taken
+summary:
+  de: >-
+    Der Royal Borough of Kensington and Chelsea machte am 25. November 2025
+    einen Cyberangriff vom 24. November 2025 öffentlich. Laut TechCrunch fuhren
+    mindestens drei Londoner Bezirksverwaltungen ihre Netzwerke und
+    Telefonleitungen herunter; Kensington and Chelsea und Westminster City
+    Council teilen sich IT-Systeme, auch Hammersmith and Fulham war betroffen.
+    Nach Angaben der Verwaltung von Kensington and Chelsea handelte es sich um
+    einen Angriff mit krimineller Absicht, bei dem Daten kopiert und
+    entwendet wurden; ein Teil der Daten von Einwohnern enthält
+    wahrscheinlich sensible und personenbezogene Angaben. Die Verwaltung
+    meldete die Datenschutzverletzung dem Information Commissioner's Office und
+    arbeitet mit Strafverfolgungsbehörden und dem National Cyber Security
+    Centre zusammen.
+  en: >-
+    The Royal Borough of Kensington and Chelsea made public on 25 November
+    2025 a cyberattack of 24 November 2025. According to TechCrunch, at least
+    three London councils shut down their networks and phone lines; Kensington
+    and Chelsea and Westminster City Council share IT systems, and Hammersmith
+    and Fulham was also affected. According to the council of Kensington and
+    Chelsea, it was an attack with criminal intent in which data was copied
+    and taken away; some of the resident data is likely to contain sensitive
+    and personal information. The council reported the data breach to the
+    Information Commissioner's Office and is working with law enforcement
+    agencies and the National Cyber Security Centre.
+disclosedOn: "2025-11-25"
+occurred:
+  from: "2025-11-24"
+attackTypes: [data-breach, other]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Angaben zum Datenabfluss stammen aus der Mitteilung der Verwaltung in
+      der Fassung vom 11. März 2026; zu diesem Zeitpunkt waren einige Systeme
+      weiterhin gestört oder liefen über Übergangslösungen. Die Art des
+      Angriffs, den Umfang der Daten und eine Zahl betroffener Personen nennen
+      die Quellen nicht. Laut heise online war offen, ob der IT-Dienstleister
+      oder die drei Bezirksverwaltungen das eigentliche Ziel waren.
+    en: >-
+      The information on the data taken comes from the council's notice as
+      updated on 11 March 2026; at that time, some systems were still
+      disrupted or operating under temporary arrangements. The sources do not
+      state the type of attack, the volume of data or a number of people
+      affected. According to heise online, it was unclear whether the IT
+      service provider or the three councils were the actual target.
+related:
+  - organization: westminster-city-council
+    role: partner
+  - organization: hammersmith-and-fulham-council
+    role: partner
+sources:
+  - title: "We are responding to a cybersecurity issue"
+    publisher: Royal Borough of Kensington and Chelsea
+    url: https://www.rbkc.gov.uk/newsroom/we-are-responding-cyber-security-issue
+    kind: organization
+    publishedOn: "2025-11-25"
+    accessedOn: "2026-12-13"
+  - title: "Multiple London councils report disruption amid ongoing cyberattack"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2025/11/26/multiple-london-councils-report-disruption-amid-ongoing-cyberattack/
+    kind: media
+    publishedOn: "2025-11-26"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriffe auf Londoner Bürgerbüros beeinträchtigen lokale Behördendienste"
+    publisher: heise online
+    url: https://www.heise.de/news/Cyberangriffe-auf-Londoner-Buergerbueros-beeintraechtigen-lokale-Behoerdendienste-11093645.html
+    kind: media
+    publishedOn: "2025-11-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

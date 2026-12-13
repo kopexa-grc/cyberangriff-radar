@@ -1,0 +1,81 @@
+id: 2026-12-09-cgi
+organization: cgi
+title:
+  de: Cybersicherheitsvorfall in gehosteten Advantage-Umgebungen
+  en: Cybersecurity incident in hosted Advantage environments
+summary:
+  de: >-
+    Der IT-Dienstleister CGI nahm im Dezember 2026 alle gehosteten Umgebungen
+    seiner Software CGI Advantage vom Netz, nachdem das Unternehmen laut
+    FOX 32 Chicago an einem Dienstag verdächtige Aktivitäten auf einem Server
+    in einem Rechenzentrum in Phoenix festgestellt hatte. Nach ersten
+    Erkenntnissen des Unternehmens versuchte ein unbefugter Akteur, auf
+    Advantage-Datenbanken zuzugreifen. CGI erklärte laut dem Bericht, einen
+    Cybersicherheitsvorfall zu untersuchen, der bestimmte Advantage-Kunden in
+    den USA betrifft, und keine Hinweise auf einen Abfluss von Kundendaten zu
+    haben. In Illinois fiel dadurch das Buchhaltungssystem SAMS aus, über das
+    Gehälter und Lieferantenzahlungen des Bundesstaats laufen. Iowa meldete
+    am 10. Dezember 2026 den Ausfall seines Zahlungssystems und am
+    11. Dezember 2026 dessen Wiederherstellung.
+  en: >-
+    The IT services provider CGI took all hosted environments of its CGI
+    Advantage software offline in December 2026 after, according to FOX 32
+    Chicago, the company detected suspicious activity on a server in a data
+    center in Phoenix on a Tuesday. According to the company's initial
+    findings, an unauthorized actor attempted to access Advantage databases.
+    According to the report, CGI said it was investigating a cybersecurity
+    incident impacting certain Advantage clients in the United States and had
+    no evidence that client data was taken. In Illinois, this took the SAMS
+    accounting system offline, which processes the state's payroll and vendor
+    payments. Iowa reported the outage of its payment processing system on
+    10 December 2026 and its restoration on 11 December 2026.
+disclosedOn: "2026-12-09"
+attackTypes: [other]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine eigene Veröffentlichung von CGI konnte nicht geöffnet werden; die
+      Aussagen des Unternehmens stammen aus dem Bericht von FOX 32 Chicago.
+      Laut dem Bericht gab die Rechnungsprüferin von Illinois den Ausfall an
+      einem Mittwoch bekannt. Das Büro der Gouverneurin von Iowa spricht von
+      verdächtigen Aktivitäten in den Serverumgebungen von CGI und von
+      Auswirkungen auf Bundesstaaten im ganzen Land; Hinweise auf eine
+      Kompromittierung von Systemen oder Daten des Bundesstaats Iowa gab es
+      danach nicht. Die Zahl der betroffenen Kunden und einen Zeitpunkt für
+      die vollständige Wiederherstellung nennen die Quellen nicht.
+    en: >-
+      No publication by CGI itself could be opened; the company's statements
+      are taken from the report by FOX 32 Chicago. According to the report,
+      the Illinois Comptroller announced the outage on a Wednesday. The office
+      of the Governor of Iowa speaks of suspicious activity in the CGI server
+      environments and of an impact on states across the country; according to
+      it, there was no indication that systems or data of the State of Iowa
+      were compromised. The sources do not state the number of affected
+      clients or a time of full restoration.
+related:
+  - organization: state-of-illinois
+    role: customer
+  - organization: state-of-iowa
+    role: customer
+sources:
+  - title: "Illinois payment system offline as vendor investigates security concern"
+    publisher: FOX 32 Chicago
+    url: https://www.fox32chicago.com/news/illinois-sams-outage-cgi-security-investigation
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "State of Iowa payment processing system taken offline by CGI out of abundance of caution"
+    publisher: Office of the Governor of Iowa
+    url: https://governor.iowa.gov/press-release/2026-12-10/state-iowa-payment-processing-system-taken-offline-cgi-out-abundance-caution
+    kind: related-party
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "State of Iowa payment processing restored; payroll processed on time"
+    publisher: Office of the Governor of Iowa
+    url: https://governor.iowa.gov/press-release/2026-12-11/state-iowa-payment-processing-restored-payroll-processed-time
+    kind: related-party
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

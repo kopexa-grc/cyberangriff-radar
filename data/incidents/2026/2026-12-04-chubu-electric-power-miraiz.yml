@@ -1,0 +1,69 @@
+id: 2026-12-04-chubu-electric-power-miraiz
+organization: chubu-electric-power-miraiz
+title:
+  de: Unbefugter Zugriff auf Webdienste von Chubu Electric Power Miraiz
+  en: Unauthorized access to web services of Chubu Electric Power Miraiz
+summary:
+  de: >-
+    Der japanische Energieversorger Chubu Electric Power Miraiz teilte am 4.
+    Dezember 2026 mit, dass er am 3. Dezember 2026 verdächtige ausgehende
+    Verbindungen von einigen Servern seiner Webdienste festgestellt hat,
+    darunter Systeme des Mitgliederdienstes KatEne. Das Unternehmen trennte
+    die betroffenen Server vom Netz und setzte einen Teil der Webdienste aus;
+    nach einem weiteren unbefugten Zugriff am 4. Dezember weitete es die
+    Abschaltung aus. Nach Angaben des Unternehmens wurden Daten von einigen
+    Servern nach außen übertragen, möglicherweise betroffen sind 14 bei
+    KatEne registrierte E-Mail-Adressen. Die Strom- und Gasversorgung ist
+    nicht beeinträchtigt. Die Muttergesellschaft Chubu Electric Power setzte
+    am 7. Dezember 2026 zur Sicherheitsprüfung ihrer eigenen Website unter
+    anderem das Kontaktformular aus.
+  en: >-
+    The Japanese energy supplier Chubu Electric Power Miraiz announced on 4
+    December 2026 that on 3 December 2026 it had detected suspicious outbound
+    connections from some servers of its web services, including systems of
+    the KatEne member service. The company disconnected the affected servers
+    from the network and suspended part of its web services; after a further
+    unauthorized access on 4 December it extended the suspension. According
+    to the company, data was transmitted to the outside from some servers,
+    and 14 email addresses registered with KatEne may be affected. The supply
+    of electricity and gas is not affected. On 7 December 2026 the parent
+    company Chubu Electric Power suspended, among other things, its inquiry
+    form for a safety check of its own website.
+disclosedOn: "2026-12-04"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Ausgesetzt sind die Abfrage von Verbrauch und Rechnungen in den
+      Mitgliederdiensten KatEne und BizEne, die Neuregistrierung sowie
+      Online-Anträge für Strom und Gas; einen Termin für die
+      Wiederinbetriebnahme nennt das Unternehmen nicht. Möglicherweise
+      abgeflossen sind nach Angaben des Unternehmens 14 E-Mail-Adressen;
+      Umfang und Einzelheiten werden noch untersucht. Beginn und Weg des
+      Zugriffs nennt die Mitteilung nicht. Das Unternehmen informierte die
+      zuständigen Behörden und die japanische Datenschutzbehörde.
+    en: >-
+      Suspended are the usage and billing views in the KatEne and BizEne
+      member services, new registrations and online applications for
+      electricity and gas; the company gives no date for the restart.
+      According to the company, 14 email addresses may have been leaked; the
+      scope and details are still being investigated. The notice does not
+      state the start or the route of the access. The company informed the
+      competent authorities and the Japanese Personal Information Protection
+      Commission.
+sources:
+  - title: "当社Webサービスへの不正アクセスによる情報漏えいの可能性および一部サービスの停止について"
+    publisher: Chubu Electric Power Miraiz
+    url: https://miraiz.chuden.co.jp/info/press/1218795_1938.html
+    kind: organization
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+  - title: "お問い合わせフォームなど一部サービスの停止について"
+    publisher: Chubu Electric Power
+    url: https://www.chuden.co.jp/publicity/topics/1218808_3285.html
+    kind: organization
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

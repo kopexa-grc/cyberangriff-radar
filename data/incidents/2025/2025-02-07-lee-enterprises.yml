@@ -1,0 +1,88 @@
+id: 2025-02-07-lee-enterprises
+organization: lee-enterprises
+title:
+  de: Ransomware-Angriff auf den Zeitungsverlag Lee Enterprises
+  en: Ransomware attack on the newspaper publisher Lee Enterprises
+summary:
+  de: >-
+    Der US-Zeitungsverlag Lee Enterprises meldete der Börsenaufsicht SEC im
+    Quartalsbericht vom 7. Februar 2025 einen Technologieausfall infolge eines
+    Cybervorfalls, der Geschäftsanwendungen und den Betrieb beeinträchtigte.
+    In einer weiteren Meldung an die SEC erklärte das Unternehmen, der Ausfall
+    sei am 3. Februar 2025 eingetreten; Angreifer hätten nach vorläufigen
+    Erkenntnissen auf das Netzwerk zugegriffen, kritische Anwendungen
+    verschlüsselt und bestimmte Dateien abgezogen. Betroffen waren nach
+    Angaben des Unternehmens der Vertrieb der Produkte, die Abrechnung, das
+    Inkasso und Zahlungen an Lieferanten. Laut dem U.S. Press Freedom Tracker
+    meldeten mindestens 79 Zeitungen Störungen. Das Unternehmen
+    benachrichtigte die Strafverfolgungsbehörden.
+  en: >-
+    The US newspaper publisher Lee Enterprises reported to the securities
+    regulator SEC in its quarterly report of 7 February 2025 a technology
+    outage due to a cyber incident that affected business applications and
+    operations. In a further filing with the SEC, the company stated that the
+    outage occurred on 3 February 2025; according to preliminary findings,
+    attackers accessed the network, encrypted critical applications and
+    exfiltrated certain files. According to the company, product distribution,
+    billing, collections and vendor payments were affected. According to the
+    U.S. Press Freedom Tracker, at least 79 newspapers reported disruptions.
+    The company notified law enforcement.
+disclosedOn: "2025-02-07"
+occurred:
+  from: "2025-02-03"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen verwendet das Wort Ransomware nicht und nennt keine
+      Lösegeldforderung. Zum 12. Februar 2025 wurden die Kernprodukte wieder
+      im normalen Rhythmus ausgeliefert; wöchentliche und ergänzende Produkte,
+      die fünf Prozent des operativen Umsatzes ausmachen, waren noch nicht
+      wiederhergestellt. Ob personenbezogene Daten betroffen sind, stand laut
+      der Meldung noch nicht fest. Laut dem U.S. Press Freedom Tracker
+      bekannte sich am 27. Februar 2025 die Gruppe Qilin zu dem Angriff und
+      gab an, 350 GB Daten gestohlen zu haben; das Unternehmen erklärte, die
+      Behauptung zu prüfen.
+    en: >-
+      The company does not use the word ransomware and mentions no ransom
+      demand. As of 12 February 2025, core products were being distributed in
+      the normal cadence again; weekly and ancillary products, which account
+      for five percent of operating revenue, had not yet been restored.
+      According to the filing, it had not yet been determined whether personal
+      data was affected. According to the U.S. Press Freedom Tracker, the
+      group Qilin claimed the attack on 27 February 2025 and said it had
+      stolen 350 GB of data; the company said it was investigating the claim.
+sources:
+  - title: "Form 10-Q for the quarter ended December 29, 2024"
+    publisher: Lee Enterprises
+    url: https://www.sec.gov/Archives/edgar/data/58361/000162828025004469/lee-20241229.htm
+    kind: organization
+    publishedOn: "2025-02-07"
+    accessedOn: "2026-12-13"
+  - title: "Form 8-K, Item 1.05 Material Cybersecurity Incident"
+    publisher: Lee Enterprises
+    url: https://www.sec.gov/Archives/edgar/data/58361/000162828025005855/lee-20250212.htm
+    kind: organization
+    publishedOn: "2025-02-18"
+    accessedOn: "2026-12-13"
+  - title: "More than 75 Lee Enterprises newspapers affected by cyberattack"
+    publisher: U.S. Press Freedom Tracker
+    url: https://pressfreedomtracker.us/all-incidents/more-than-75-lee-enterprises-newspapers-affected-by-cyberattack/
+    kind: media
+    accessedOn: "2026-12-13"
+  - title: "Lee Enterprises Newspaper Disruptions Caused by Ransomware"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/lee-enterprises-newspaper-disruptions-caused-by-ransomware/
+    kind: media
+    publishedOn: "2025-02-19"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattack on Lee Enterprises Causes Disruptions at Dozens of Newspapers"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/cyberattack-on-lee-enterprises-causes-disruptions-at-dozens-of-newspapers/
+    kind: media
+    publishedOn: "2025-02-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

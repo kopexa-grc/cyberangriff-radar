@@ -1,0 +1,59 @@
+id: 2025-10-17-alert-alarm
+organization: alert-alarm
+title:
+  de: Unbefugter Zugriff auf Kundendaten von Alert Alarm bei einem Abrechnungsdienstleister
+  en: Unauthorized access to Alert Alarm customer data at a billing partner
+summary:
+  de: >-
+    Der Sicherheitsdienstleister Verisure teilte am 17. Oktober 2025 mit, dass
+    ein unbefugter Dritter auf Daten seiner schwedischen Marke Alert Alarm
+    zugegriffen hat, die im System eines externen Abrechnungsdienstleisters in
+    Schweden lagen. Nach Angaben des Unternehmens sind Namen, Adressen,
+    E-Mail-Adressen und Personennummern von etwa 35.000 aktuellen und
+    ehemaligen Kunden von Alert Alarm in Schweden betroffen. Die forensische
+    Analyse ergab laut Verisure bislang keine Anzeichen für ein Eindringen in
+    das eigene Netzwerk oder die eigenen Systeme. Verisure informierte die
+    Polizei und die zuständige Behörde. Laut The Record ermittelt die
+    schwedische Polizei wegen des Verdachts der Erpressung und des schweren
+    Datendiebstahls.
+  en: >-
+    The security services provider Verisure announced on 17 October 2025 that
+    an unauthorized third party had accessed data of its Swedish brand Alert
+    Alarm held in the system of an external billing partner in Sweden.
+    According to the company, names, addresses, email addresses and social
+    security numbers of about 35,000 current and former Alert Alarm customers
+    in Sweden are affected. According to Verisure, forensic analysis has so far
+    found no signs of intrusion into its own network or systems. Verisure
+    notified the police and the relevant authority. According to The Record,
+    Swedish police are investigating suspected blackmail and aggravated data
+    breach.
+disclosedOn: "2025-10-17"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Verisure nennt etwa 35.000 aktuelle und ehemalige Kunden; die Zahl ist
+      gerundet. Alert Alarm hat nach Angaben des Unternehmens weniger als 6.000
+      aktuelle Kunden. Den Abrechnungsdienstleister und den Zeitpunkt des
+      Zugriffs nennen die Quellen nicht.
+    en: >-
+      Verisure states about 35,000 current and former customers; the figure is
+      rounded. According to the company, Alert Alarm has fewer than 6,000
+      current customers. The sources do not name the billing partner or state
+      when the access took place.
+sources:
+  - title: "Statement on unauthorised third-party access to Alert Alarm's external billing partner's system in Sweden"
+    publisher: Verisure
+    url: https://news.cision.com/verisure/r/statement-on-unauthorised-third-party-access-to-alert-alarm-s-external-billing-partner-s-system-in-s,c4252106
+    kind: organization
+    publishedOn: "2025-10-17"
+    accessedOn: "2026-12-13"
+  - title: "Home security firm Verisure reports data breach at Swedish subsidiary"
+    publisher: The Record
+    url: https://therecord.media/verisure-data-breach-sweden-alert-alarm-subsidiary
+    kind: media
+    publishedOn: "2025-10-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

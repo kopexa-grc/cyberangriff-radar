@@ -1,0 +1,63 @@
+id: 2025-02-11-stadtgemeinde-tulln
+organization: stadtgemeinde-tulln
+title:
+  de: Verschlüsselung der Server der Stadtgemeinde Tulln
+  en: Encryption of the servers of the municipality of Tulln
+summary:
+  de: >-
+    Die Stadtgemeinde Tulln teilte am 11. Februar 2025 mit, in der Nacht vom
+    10. auf den 11. Februar 2025 Opfer eines Hackerangriffs geworden zu sein
+    und nicht mehr auf die eigenen Server zugreifen zu können. Nach Angaben
+    der Stadt war die gesamte Serverinfrastruktur betroffen, die dort
+    gespeicherten Daten wurden verschlüsselt; viele Leistungen der Verwaltung
+    standen vorübergehend nicht zur Verfügung. Die Infrastruktur für Wasser
+    und Kanal war laut Stadt nicht betroffen. Die Server wurden aus
+    Sicherungen wiederhergestellt, seit dem 20. Februar 2025 waren nach
+    Angaben der Stadt wieder alle Leistungen verfügbar. Hinweise auf einen
+    Datenabfluss fanden die Forensiker nicht, ausschließen ließ er sich laut
+    Stadt aber nicht.
+  en: >-
+    The municipality of Tulln announced on 11 February 2025 that it had become
+    the victim of a hacker attack in the night from 10 to 11 February 2025 and
+    could no longer access its own servers. According to the municipality, the
+    entire server infrastructure was affected and the data stored there was
+    encrypted; many administrative services were temporarily unavailable.
+    According to the municipality, the water and sewer infrastructure was not
+    affected. The servers were restored from backups, and according to the
+    municipality all services were available again from 20 February 2025. The
+    forensic investigators found no evidence of data exfiltration, but
+    according to the municipality it could not be ruled out.
+disclosedOn: "2025-02-11"
+occurred:
+  from: "2025-02-10"
+  to: "2025-02-11"
+attackTypes: [ransomware]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Stadt spricht von verschlüsselten Daten, das Wort Ransomware
+      verwendet sie nicht. Eine Lösegeldforderung nennt sie nicht; sie nahm
+      nach eigenen Angaben Kontakt zu den Tätern auf und erhielt keine Antwort.
+      Rund 200 Arbeitsplatzgeräte sollten überprüft werden. Laut Der Standard
+      war die Verleihsoftware der Stadtbücherei nach dem 20. Februar noch nicht
+      verfügbar.
+    en: >-
+      The municipality speaks of encrypted data and does not use the word
+      ransomware. It does not mention a ransom demand; by its own account it
+      contacted the perpetrators and received no reply. About 200 workstations
+      were to be checked. According to Der Standard, the lending software of
+      the municipal library was still unavailable after 20 February.
+sources:
+  - title: "Nach Hacker-Angriff: Systeme und Leistungen der Stadt wieder verfügbar"
+    publisher: Stadtgemeinde Tulln
+    url: https://www.tulln.at/aktuelles/news/news-details/page?tx_news_pi1%5Bnews%5D=607&cHash=50f5508552367158e40092d6f1c1ab01
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Nach Hackerangriff auf Stadtgemeinde Tulln: Systeme wieder verfügbar"
+    publisher: Der Standard
+    url: https://www.derstandard.at/story/3000000258352/nach-hackerangriff-auf-stadtgemeinde-tulln-systeme-wieder-verf252gbar
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

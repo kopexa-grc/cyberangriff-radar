@@ -1,0 +1,76 @@
+id: 2025-08-14-colt-technology-services
+organization: colt-technology-services
+title:
+  de: Cyberangriff auf Geschäftssysteme mit Ausfall mehrerer Kundendienste
+  en: Cyberattack on business systems with outage of several customer services
+summary:
+  de: >-
+    Der Telekommunikationsanbieter Colt Technology Services wurde laut CERT-EU
+    am 12. August 2025 angegriffen; betroffen waren die Dienste Hosting,
+    Rufnummernportierung, Colt Online und Voice API. Nach Angaben des
+    Unternehmens betraf der Vorfall Unterstützungssysteme und nicht das
+    Kernnetz. Am 14. August 2025 wurde der Vorfall laut Borns IT- und
+    Windows-Blog über ein Supportforum des Colt-Kunden Starface öffentlich.
+    Colt trennte demnach Verbindungen zur Kundeninfrastruktur, informierte
+    Behörden und stellte später fest, dass Daten entwendet wurden. Laut
+    CERT-EU reklamierte die Gruppe WarLock den Angriff für sich und bot
+    mutmaßlich gestohlene Daten zum Verkauf an.
+  en: >-
+    According to CERT-EU, the telecommunications provider Colt Technology
+    Services was attacked on 12 August 2025; the hosting, number porting,
+    Colt Online and Voice API services were affected. According to the
+    company, the incident concerned support systems and not its core network.
+    According to Borns IT- und Windows-Blog, the incident became public on 14
+    August 2025 through a support forum of Colt's customer Starface. Colt
+    then cut connections to customer infrastructure, informed authorities and
+    later found that data had been stolen, the blog reports. According to
+    CERT-EU, the WarLock group claimed the attack and offered allegedly
+    stolen data for sale.
+disclosedOn: "2025-08-14"
+occurred:
+  from: "2025-08-12"
+attackTypes: [data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Art und Umfang der entwendeten Daten nennt Colt nach den Quellen nicht.
+      Laut Kaseya bot ein Mitglied von WarLock rund eine Million mutmaßlich
+      gestohlene Dokumente für 200.000 US-Dollar an; die Angabe stammt von
+      den Angreifern. Laut CERT-EU vermuten Sicherheitsforscher eine
+      SharePoint-Schwachstelle (CVE-2025-53770) als Einfallstor; Colt hat das
+      nach den Quellen nicht bestätigt. Die eigene Vorfallseite von Colt
+      konnte nicht ausgewertet werden; die Angaben des Unternehmens sind über
+      CERT-EU und Medien belegt. Die Dauer der Störung nennen die Quellen
+      nicht.
+    en: >-
+      According to the sources, Colt does not state the type and volume of
+      the stolen data. According to Kaseya, a WarLock member offered about
+      one million allegedly stolen documents for 200,000 US dollars; this
+      figure comes from the attackers. According to CERT-EU, security
+      researchers suspect a SharePoint vulnerability (CVE-2025-53770) as the
+      point of entry; according to the sources, Colt has not confirmed this.
+      Colt's own incident page could not be evaluated; the company's
+      statements are evidenced through CERT-EU and media. The sources do not
+      state how long the disruption lasted.
+sources:
+  - title: "Cyber Brief 25-09 - August 2025"
+    publisher: CERT-EU
+    url: https://www.cert.europa.eu/publications/threat-intelligence/cb25-09/
+    kind: authority
+    publishedOn: "2025-09-02"
+    accessedOn: "2026-12-13"
+  - title: "Cyber-Vorfall bei SIP-Trunk-Anbieter Colt (ab 14. August 2025)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/08/19/cyber-vorfall-bei-sip-trunk-anbieter-colt/
+    kind: media
+    publishedOn: "2025-08-19"
+    accessedOn: "2026-12-13"
+  - title: "Die Woche in den Nachrichten zu Datenschutzverletzungen"
+    publisher: Kaseya
+    url: https://www.kaseya.com/de/blog/the-week-in-breach-news-08-20-25/
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

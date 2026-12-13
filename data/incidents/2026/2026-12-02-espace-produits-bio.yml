@@ -1,0 +1,62 @@
+id: 2026-12-02-espace-produits-bio
+organization: espace-produits-bio
+title:
+  de: Abfluss von Kundendaten nach Einbruch beim Hosting-Dienstleister von Espace Produits Bio
+  en: Customer data copied after intrusion at the hosting provider of Espace Produits Bio
+summary:
+  de: >-
+    Der französische Onlinehändler Espace Produits Bio informierte Kunden per
+    E-Mail über einen Sicherheitsvorfall; der Tracker Bonjour la fuite gibt
+    die E-Mail wieder und führt den Vorfall unter dem 2. Dezember 2026. Nach
+    Angaben des Händlers drang am 30. November 2026 ein Dritter in die Systeme
+    des technischen Dienstleisters ein, der den Onlineshop hostet, und
+    kopierte einen Teil der Daten, darunter Informationen über Kunden.
+    Betroffen sind Vor- und Nachname, E-Mail-Adresse, Telefonnummer,
+    Postanschrift und die Bestellhistorie; Bankdaten werden nach Angaben des
+    Händlers nicht im Shop gespeichert. Der Dienstleister sperrte laut der
+    E-Mail den Zugang des Angreifers und behob die ausgenutzten Schwachstellen.
+    Es wurde Anzeige erstattet und der Vorfall der Datenschutzbehörde CNIL
+    gemeldet.
+  en: >-
+    The French online retailer Espace Produits Bio informed customers by email
+    about a security incident; the tracker Bonjour la fuite reproduces the
+    email and lists the incident under 2 December 2026. According to the
+    retailer, on 30 November 2026 a third party broke into the systems of the
+    technical service provider that hosts the online shop and copied part of
+    the data, including information about customers. First and last name,
+    email address, telephone number, postal address and the order history are
+    affected; according to the retailer, bank details are not stored in the
+    shop. According to the email, the provider cut off the attacker's access
+    and fixed the vulnerabilities that were used. A criminal complaint was
+    filed and the incident was reported to the data protection authority CNIL.
+disclosedOn: "2026-12-02"
+occurred:
+  from: "2026-11-30"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die E-Mail nennt weder den Dienstleister noch die Zahl der Betroffenen.
+      Das Versanddatum der E-Mail ist nicht erkennbar; der 2. Dezember 2026
+      ist das Datum des Eintrags bei Bonjour la fuite. Auf der Website des
+      Händlers war bei der Prüfung kein Hinweis auf den Vorfall zu finden.
+    en: >-
+      The email names neither the service provider nor the number of people
+      affected. The date on which the email was sent is not visible; 2
+      December 2026 is the date of the entry at Bonjour la fuite. No notice of
+      the incident was found on the retailer's website during the review.
+sources:
+  - title: "Espace Produits Bio (Wiedergabe der Kunden-E-Mail)"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/espace-produits-bio.png
+    kind: researcher
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

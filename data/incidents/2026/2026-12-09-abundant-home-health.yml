@@ -1,0 +1,65 @@
+id: 2026-12-09-abundant-home-health
+organization: abundant-home-health
+title:
+  de: Unbefugter Zugriff auf Dateien mit Patientendaten
+  en: Unauthorized access to files containing patient data
+summary:
+  de: >-
+    Der Pflegedienst Abundant Home Health stellte nach eigenen Angaben am
+    7. Oktober 2026 unbefugte Aktivitäten in seinem Computernetzwerk fest. Die
+    Untersuchung ergab, dass ein unbefugter Dritter zwischen dem 30. September
+    und dem 5. Oktober 2026 Zugriff auf bestimmte Dateien hatte. Betroffen
+    sein können Namen von Patienten, Sozialversicherungsnummern, Angaben zur
+    medizinischen Behandlung, Krankenversicherungsdaten und Geburtsdaten. Das
+    Unternehmen meldete den Vorfall den Strafverfolgungsbehörden. Laut
+    BreachTally ging die Meldung am 9. Dezember 2026 beim Generalstaatsanwalt
+    von Texas ein und nennt 17.701 Betroffene.
+  en: >-
+    The home health provider Abundant Home Health states that it identified
+    unauthorized activity within its computer network on 7 October 2026. The
+    investigation determined that an unauthorized third party gained access
+    to certain files between 30 September and 5 October 2026. Patient names,
+    Social Security numbers, medical treatment information, health insurance
+    information and dates of birth may be involved. The company reported the
+    incident to law enforcement. According to BreachTally, the report was
+    filed with the Texas Attorney General on 9 December 2026 and states
+    17,701 affected people.
+disclosedOn: "2026-12-09"
+occurred:
+  from: "2026-09-30"
+  to: "2026-10-05"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  peopleAffected: 17701
+  note:
+    de: >-
+      Die Zahlen stammen aus dem von BreachTally wiedergegebenen Eintrag des
+      Generalstaatsanwalts von Texas: 17.701 Betroffene insgesamt, davon
+      15.411 in Texas. Die Mitteilung des Unternehmens nennt keine Zahl und
+      kein Datum; sie lag als Kopie bei ClassAction.org vor. Ob Daten
+      abgeflossen sind, nennt die Mitteilung nicht.
+    en: >-
+      The figures come from the Texas Attorney General entry as reproduced by
+      BreachTally: 17,701 people affected in total, 15,411 of them in Texas.
+      The company's notice gives no figure and no date; it was available as a
+      copy at ClassAction.org. The notice does not state whether data was
+      exfiltrated.
+sources:
+  - title: "Notice to Our Patients of Data Security Incident"
+    publisher: Abundant Home Health (copy at ClassAction.org)
+    url: https://www.classaction.org/media/abundant-home-health-data-breach-web-notice-2026.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Abundant Home Health LLC"
+    publisher: BreachTally
+    url: https://breachtally.com/notice/tx-ag/BR-0005597
+    kind: researcher
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-13"
+  - title: "Abundant Home Health notifies patients after file access"
+    publisher: Attack Brief
+    url: https://www.attackbrief.com/incident/scan-abundant-home-health-patient-data-2026-09
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

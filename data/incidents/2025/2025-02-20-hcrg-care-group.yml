@@ -1,0 +1,61 @@
+id: 2025-02-20-hcrg-care-group
+organization: hcrg-care-group
+title:
+  de: IT-Sicherheitsvorfall bei der HCRG Care Group
+  en: IT security incident at HCRG Care Group
+summary:
+  de: >-
+    Der britische Gesundheitsdienstleister HCRG Care Group bestätigte am 20.
+    Februar 2025 gegenüber TechCrunch, einen IT-Sicherheitsvorfall zu
+    untersuchen. Zuvor hatte die Ransomware-Gruppe Medusa das Unternehmen
+    laut TechCrunch auf ihrer Leak-Seite aufgeführt, den Diebstahl von mehr
+    als zwei Terabyte an Daten behauptet und zwei Millionen US-Dollar
+    gefordert. Nach Angaben des Unternehmens wurden seit den sofortigen
+    Eindämmungsmaßnahmen keine verdächtigen Aktivitäten mehr beobachtet;
+    externe Forensiker sind eingebunden. HCRG informierte die
+    Datenschutzaufsicht ICO und weitere Aufsichtsbehörden. Die Versorgung der
+    Patienten lief nach Angaben des Unternehmens weiter.
+  en: >-
+    The UK healthcare provider HCRG Care Group confirmed to TechCrunch on 20
+    February 2025 that it was investigating an IT security incident. According
+    to TechCrunch, the Medusa ransomware group had previously listed the
+    company on its leak site, claimed the theft of more than two terabytes of
+    data and demanded two million US dollars. According to the company, no
+    suspicious activity has been observed since immediate containment measures
+    were taken; external forensic specialists are involved. HCRG informed the
+    data protection regulator ICO and other regulators. According to the
+    company, its services continued to operate and to see patients.
+disclosedOn: "2025-02-20"
+attackTypes: [other]
+status: reported
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Art des Angriffs nennt HCRG nicht. Datendiebstahl, Datenmenge (mehr
+      als zwei Terabyte) und die Forderung von zwei Millionen US-Dollar
+      stammen aus der Selbstbezichtigung von Medusa; die von der Gruppe
+      gezeigten Proben scheinen laut TechCrunch Personaldaten, medizinische
+      Unterlagen, Finanzunterlagen und Ausweisdokumente zu enthalten. HCRG
+      äußerte sich nicht dazu, welche Daten betroffen sind und wie viele
+      Personen, und bestritt die Behauptungen nicht. Ob Systeme verschlüsselt
+      wurden oder gezahlt wurde, nennt die Quelle nicht.
+    en: >-
+      HCRG does not state the type of attack. The data theft, the volume (more
+      than two terabytes) and the demand of two million US dollars come from
+      Medusa's own claim; according to TechCrunch, the samples shown by the
+      group appear to include employee data, medical records, financial
+      records and identity documents. HCRG did not say which data is affected
+      or how many people, and did not dispute the claims. The source does not
+      say whether systems were encrypted or whether a payment was made.
+actor:
+  name: Medusa
+  attributedBy: Medusa (own claim on its leak site), as reported by TechCrunch
+sources:
+  - title: "UK healthcare giant HCRG confirms hack after ransomware gang claims theft of sensitive data"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2025/02/20/uk-healthcare-giant-hcrg-confirms-hack-after-ransomware-gang-claims-theft-of-sensitive-data/
+    kind: media
+    publishedOn: "2025-02-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,65 @@
+id: 2025-11-06-rtv-noord
+organization: rtv-noord
+title:
+  de: Ransomware-Angriff auf den Regionalsender RTV Noord
+  en: Ransomware attack on the regional broadcaster RTV Noord
+summary:
+  de: >-
+    Der niederländische Regionalsender RTV Noord meldete am 6. November 2025
+    einen Cyberangriff. Beschäftigte der Radiosendung De Ochtendploeg hatten
+    am frühen Morgen festgestellt, dass sie nicht mehr auf die Systeme
+    zugreifen konnten. Radio und Fernsehen blieben nach Angaben des Senders
+    auf Sendung; Nachrichten auf Website und App erschienen wieder ab dem
+    Morgen des 7. November. Am 14. November 2025 teilte RTV Noord mit, dass es
+    sich um Ransomware handelte: Interne Systeme wurden verschlüsselt, Daten
+    gestohlen und deren Veröffentlichung angedroht. Der Sender erklärte, als
+    öffentliche Organisation kein Geld an Kriminelle zahlen zu wollen.
+  en: >-
+    The Dutch regional broadcaster RTV Noord reported a cyberattack on 6
+    November 2025. Staff of the radio show De Ochtendploeg had found early in
+    the morning that they could no longer access the systems. According to
+    the broadcaster, radio and television stayed on air; news on the website
+    and app was published again from the morning of 7 November. On 14 November
+    2025, RTV Noord stated that the attack was ransomware: internal systems
+    were encrypted, data was stolen and its publication was threatened. The
+    broadcaster said that, as a public organization, it does not want to pay
+    money to criminals.
+disclosedOn: "2025-11-06"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Angreifer nennt der Sender nicht; er beschreibt sie als
+      Ransomware-Angreifer, der weltweit wahllos Organisationen angreift. In
+      den Systemen wurde eine Nachricht hinterlassen, zu deren Inhalt der
+      Sender keine Angaben macht. Umfang und Art der gestohlenen Daten sowie
+      die Höhe der Forderung nennen die Quellen nicht. RTV Noord nahm Kontakt
+      zu Beschäftigten auf, deren sensible Informationen möglicherweise
+      erbeutet wurden. Der Sender erklärte, nicht zahlen zu wollen. Die
+      Wiederherstellung der Systeme dauerte am 14. November 2025 noch an.
+    en: >-
+      The broadcaster does not name the attackers; it describes them as a
+      ransomware attacker that targets organizations worldwide at random. A
+      message was left in the systems; the broadcaster does not disclose its
+      content. The sources do not state the volume and type of the stolen data
+      or the amount demanded. RTV Noord contacted employees whose sensitive
+      information may have been taken. The broadcaster said it does not want
+      to pay. The restoration of the systems was still ongoing on 14 November
+      2025.
+sources:
+  - title: "RTV Noord heeft nog steeds last van cyberaanval, nieuwsvoorziening online weer opgestart"
+    publisher: RTV Noord
+    url: https://www.rtvnoord.nl/nieuws/RX-231/rtv-noord-heeft-nog-steeds-last-van-cyberaanval-nieuwsvoorziening-online-weer-opgestart
+    kind: organization
+    publishedOn: "2025-11-06"
+    accessedOn: "2026-12-13"
+  - title: "RTV Noord geeft medewerkers openheid over hack: 'Iedereen moet weten waar hij aan toe is'"
+    publisher: RTV Noord
+    url: https://www.rtvnoord.nl/nieuws/RX-376/rtv-noord-geeft-medewerkers-openheid-over-hack-iedereen-moet-weten-waar-hij-aan-toe-is
+    kind: organization
+    publishedOn: "2025-11-14"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

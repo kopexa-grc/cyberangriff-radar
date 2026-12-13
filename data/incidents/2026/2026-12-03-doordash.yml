@@ -1,0 +1,91 @@
+id: 2026-12-03-doordash
+organization: doordash
+title:
+  de: Unbefugter Zugriff auf Kontaktdaten und Lieferadressen von Nutzern
+  en: Unauthorized access to contact details and delivery addresses of users
+summary:
+  de: >-
+    Der Lieferdienst DoorDash machte am 3. Dezember 2026 einen
+    Sicherheitsvorfall bekannt, den das Unternehmen nach eigenen Angaben im
+    November entdeckt hatte. Unbefugte verschafften sich danach mit
+    KI-Werkzeugen Zugriff auf Informationen über Nutzer; DoorDash beendete den
+    Zugriff und schloss die Schwachstelle. Betroffen sind nach Angaben des
+    Unternehmens überwiegend Kontaktdaten wie Namen, E-Mail-Adressen,
+    Telefonnummern und Lieferadressen, nicht aber vollständige
+    Bankverbindungen, Zahlungskartendaten oder Passwörter. Eine Zahl der
+    Betroffenen nannte DoorDash nicht. Have I Been Pwned nahm am 7. Dezember
+    2026 einen Datensatz mit 273,9 Millionen E-Mail-Adressen aus dem Vorfall
+    auf; diese Zahl hat DoorDash laut TechCrunch nicht bestätigt.
+  en: >-
+    The delivery service DoorDash disclosed a security incident on 3 December
+    2026 that, according to the company, it had discovered in November.
+    According to DoorDash, unauthorized actors used AI tools to gain access to
+    information about users; DoorDash shut down the access and closed the
+    vulnerability. According to the company, mostly contact information such
+    as names, email addresses, phone numbers and delivery addresses is
+    affected, but not full bank account information, payment card information
+    or passwords. DoorDash did not state how many people are affected. On 7
+    December 2026, Have I Been Pwned added a data set with 273.9 million email
+    addresses from the incident; according to TechCrunch, DoorDash has not
+    confirmed this figure.
+disclosedOn: "2026-12-03"
+occurred:
+  from: "2026-10"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      DoorDash nennt keine Zahl der Betroffenen. Have I Been Pwned führt 273,9
+      Millionen betroffene E-Mail-Adressen; DoorDash hat die Zahl laut
+      TechCrunch nicht bestätigt. Laut Have I Been Pwned begann der Angriff
+      vermutlich im Oktober 2026; laut Privacy Guides suchten die Angreifer
+      zwischen dem 22. Oktober und dem 25. November 2026 nach Schwachstellen.
+      Die Gruppe The Cabal veröffentlichte laut Have I Been Pwned eine Probe
+      mit 6,9 Millionen Zeilen. DoorDash hat nach eigenen Angaben keine
+      Erkenntnisse zur Identität der Angreifer.
+    en: >-
+      DoorDash gives no number of people affected. Have I Been Pwned lists
+      273.9 million affected email addresses; according to TechCrunch,
+      DoorDash has not confirmed the figure. According to Have I Been Pwned,
+      the attack is believed to have begun in October 2026; according to
+      Privacy Guides, the attackers probed for vulnerabilities between 22
+      October and 25 November 2026. According to Have I Been Pwned, the group
+      The Cabal published a sample of 6.9 million rows. DoorDash says it has
+      no evidence of the attackers' identity.
+actor:
+  name: "The Cabal"
+  attributedBy: The Cabal (own claim), as reported by Have I Been Pwned
+sources:
+  - title: "November 2026 Security Incident"
+    publisher: DoorDash
+    url: https://help.doordash.com/en-us/consumers/article/november-2026-security-incident
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "DoorDash"
+    publisher: Have I Been Pwned
+    url: https://haveibeenpwned.com/Breach/DoorDash2026
+    kind: researcher
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+  - title: "DoorDash data breach leaks over 273M users' addresses"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/
+    kind: media
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+  - title: "Data Breach Roundup (Nov 27 - Dec 3, 2026)"
+    publisher: Privacy Guides
+    url: https://www.privacyguides.org/news/2026/12/04/data-breach-roundup-nov-27-dec-3-2026/
+    kind: media
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+  - title: "Data Breach Roundup (Dec 4 - 10, 2026)"
+    publisher: Privacy Guides
+    url: https://www.privacyguides.org/news/2026/12/11/data-breach-roundup-dec-4-10-2026/
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

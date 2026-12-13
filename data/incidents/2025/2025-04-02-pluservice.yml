@@ -1,0 +1,81 @@
+id: 2025-04-02-pluservice
+organization: pluservice
+title:
+  de: Angriff auf die Ticketing-Plattform myCicero von Pluservice
+  en: Attack on Pluservice's ticketing platform myCicero
+summary:
+  de: >-
+    Ein Angriff auf die Server des Ticketing-Dienstleisters Pluservice aus
+    Senigallia blockierte laut La Tribuna di Treviso vom 2. April 2025 zwei
+    Tage lang den elektronischen Fahrkartenverkauf des Verkehrsunternehmens
+    Mobilità di Marca. Das Verkehrsunternehmen Autoguidovie teilte am 10. April
+    2025 mit, bei seinem Mobile-Ticketing-Anbieter myCicero habe es zwischen
+    dem 29. und 30. März einen Angriff gegeben; am 4. April habe der Anbieter
+    über einen unbefugten Abfluss von Daten in eine entfernte Cloud informiert.
+    Betroffen sein können laut Autoguidovie Namen, Geburtsdaten,
+    Steuernummern und Kontaktdaten von App-Nutzern, nicht aber
+    Kreditkartendaten. Der Cloud-Anbieter WIIT, der die Infrastruktur der von
+    Pluservice betriebenen Plattform stellt, erklärte laut Data Manager, seine
+    Dienste seien nicht angegriffen worden.
+  en: >-
+    According to La Tribuna di Treviso of 2 April 2025, an attack on the
+    servers of the Senigallia-based ticketing provider Pluservice blocked the
+    electronic ticket sales of the transport operator Mobilità di Marca for two
+    days. The transport operator Autoguidovie announced on 10 April 2025 that
+    its mobile ticketing provider myCicero had been attacked between 29 and 30
+    March; on 4 April the provider informed it of an unauthorized exfiltration
+    of data to a remote cloud. According to Autoguidovie, names, dates of
+    birth, tax codes and contact details of app users may be affected, but not
+    credit card data. According to Data Manager, the cloud provider WIIT, which
+    supplies the infrastructure for the platform operated by Pluservice, said
+    its services had not been attacked.
+disclosedOn: "2025-04-02"
+occurred:
+  from: "2025-03-29"
+  to: "2025-03-30"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine eigene Mitteilung von Pluservice lag nicht vor. Den Datenabfluss
+      nennt Autoguidovie unter Berufung auf den Anbieter. La Tribuna di Treviso
+      schreibt den Firmennamen „Plus Service“ und nennt das System Telemaco;
+      die Störung begann demnach an einem Sonntag und dauerte zwei Tage. Eine
+      Zahl der Betroffenen und die Art des Angriffs nennen die Quellen nicht.
+    en: >-
+      No statement by Pluservice itself was available. Autoguidovie states the
+      data exfiltration with reference to the provider. La Tribuna di Treviso
+      spells the company name "Plus Service" and calls the system Telemaco;
+      according to it, the disruption began on a Sunday and lasted two days.
+      The sources do not state a number of people affected or the kind of
+      attack.
+related:
+  - organization: mobilita-di-marca
+    role: customer
+  - organization: autoguidovie
+    role: customer
+  - organization: atm-milano
+    role: customer
+sources:
+  - title: "Comunicazione agli utilizzatori della nostra App"
+    publisher: Autoguidovie
+    url: https://autoguidovie.it/it/news/comunicazione-agli-utilizzatori-della-nostra-app/601
+    kind: related-party
+    publishedOn: "2025-04-10"
+    accessedOn: "2026-12-13"
+  - title: "Attacco hacker blocca i biglietti Mom: due giorni di caos per pendolari e studenti"
+    publisher: La Tribuna di Treviso
+    url: https://www.tribunatreviso.it/cronaca/mon-hacker-attacco-biglietti-xueo4que
+    kind: media
+    publishedOn: "2025-04-02"
+    accessedOn: "2026-12-13"
+  - title: "WIIT e l'attacco hacker che ha coinvolto la piattaforma MyCicero e i suoi utilizzatori"
+    publisher: Data Manager
+    url: https://www.datamanager.it/2025/04/wiit-e-lattacco-hacker-che-ha-coinvolto-la-piattaforma-mycicero-e-i-suoi-utilizzatori/
+    kind: media
+    publishedOn: "2025-04-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

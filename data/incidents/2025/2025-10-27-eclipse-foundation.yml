@@ -1,0 +1,65 @@
+id: 2025-10-27-eclipse-foundation
+organization: eclipse-foundation
+title:
+  de: Schädliche Erweiterungen in der Open VSX Registry über offengelegte Zugriffstoken
+  en: Malicious extensions in the Open VSX Registry via exposed access tokens
+summary:
+  de: >-
+    Die Eclipse Foundation teilte am 27. Oktober 2025 mit, dass
+    Veröffentlichungstoken von Konten der von ihr betriebenen Open VSX Registry
+    offengelegt und teilweise missbraucht wurden. Nach Angaben der Stiftung
+    hatten Entwickler die Token versehentlich in öffentlichen Repositorys
+    preisgegeben; das Unternehmen Wiz meldete sie. Koi Security berichtete über
+    eine als GlassWorm bezeichnete Schadsoftware-Kampagne, die einige dieser
+    Token nutzte, um schädliche Erweiterungen zu veröffentlichen, die
+    Zugangsdaten von Entwicklern stehlen sollten. Die Infrastruktur von Open
+    VSX wurde nach Angaben der Stiftung nicht kompromittiert. Die betroffenen
+    Token wurden widerrufen und die bekannten schädlichen Erweiterungen
+    entfernt; seit dem 21. Oktober 2025 gilt der Vorfall der Stiftung zufolge
+    als eingedämmt und abgeschlossen.
+  en: >-
+    The Eclipse Foundation announced on 27 October 2025 that publishing tokens
+    of accounts on the Open VSX Registry, which it operates, had been exposed
+    and in part misused. According to the foundation, developers had
+    inadvertently exposed the tokens in public repositories; the company Wiz
+    reported them. Koi Security reported a malware campaign referred to as
+    GlassWorm that used some of these tokens to publish malicious extensions
+    designed to steal developer credentials. According to the foundation, the
+    Open VSX infrastructure was not compromised. The affected tokens were
+    revoked and the known malicious extensions removed; according to the
+    foundation, the incident has been considered contained and closed since 21
+    October 2025.
+disclosedOn: "2025-10-27"
+attackTypes: [supply-chain, malware]
+vector: stolen-credentials
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl der Token und der schädlichen Erweiterungen nennt die Stiftung
+      nicht; sie spricht von einer kleinen Zahl offengelegter Token. Die
+      berichteten rund 35.800 Downloads überzeichnen nach Angaben der Stiftung
+      die Zahl der tatsächlich betroffenen Nutzer, weil Bots und Maßnahmen zur
+      Steigerung der Sichtbarkeit die Zahl erhöht hätten. Die Stiftung
+      widerspricht der Einordnung als sich selbst verbreitender Wurm.
+    en: >-
+      The foundation does not state the number of tokens or of malicious
+      extensions; it speaks of a small number of exposed tokens. According to
+      the foundation, the reported figure of about 35,800 downloads overstates
+      the number of users actually affected because bots and
+      visibility-boosting measures inflated it. The foundation disputes the
+      classification as a self-propagating worm.
+sources:
+  - title: "Open VSX security update, October 2025"
+    publisher: Eclipse Foundation
+    url: https://blogs.eclipse.org/post/mika%C3%ABl-barbero/open-vsx-security-update-october-2025
+    kind: organization
+    publishedOn: "2025-10-27"
+    accessedOn: "2026-12-13"
+  - title: "Open VSX: Eclipse Foundation zieht Konsequenzen aus GlassWorm-Attacke"
+    publisher: heise online
+    url: https://www.heise.de/news/Open-VSX-Eclipse-Foundation-zieht-Konsequenzen-aus-GlassWorm-Attacke-10965423.html
+    kind: media
+    publishedOn: "2025-10-31"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

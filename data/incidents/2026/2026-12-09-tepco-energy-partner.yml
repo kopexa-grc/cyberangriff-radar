@@ -1,0 +1,67 @@
+id: 2026-12-09-tepco-energy-partner
+organization: tepco-energy-partner
+title:
+  de: Unbefugter Zugriff auf einen externen Dienst der Kundenplattform von TEPCO Energy Partner
+  en: Unauthorized access to an external service of TEPCO Energy Partner's customer platform
+summary:
+  de: >-
+    TEPCO Energy Partner gab laut Business+IT am 9. Dezember 2026 bekannt,
+    dass ein externer Dienst, den die „Kurashi Support Site“ des Unternehmens
+    nutzt, unbefugt von Dritten aufgerufen wurde. Das Unternehmen bestätigte
+    demnach den Abfluss von 1.257 Kundendatensätzen mit Kunden-ID, Service-ID,
+    Angaben zu installierten Geräten und Installationsanschrift. Die
+    Auffälligkeit wurde laut dem Bericht am 6. Dezember 2026 entdeckt;
+    daraufhin wurden Server vom Netz getrennt und die Website abgeschaltet.
+    Am 8. Dezember 2026 meldete das Unternehmen den Vorfall der japanischen
+    Datenschutzkommission. Ursache und Umfang werden weiter untersucht.
+  en: >-
+    According to Business+IT, TEPCO Energy Partner announced on 9 December
+    2026 that an external service used by the company's "Kurashi Support Site"
+    had been accessed by a third party without authorization. According to the
+    report, the company confirmed the leak of 1,257 customer records
+    containing customer ID, service ID, information on installed equipment and
+    installation address. According to the report, the anomaly was detected on
+    6 December 2026; servers were then isolated from the network and the site
+    was shut down. On 8 December 2026, the company reported the incident to
+    Japan's Personal Information Protection Commission. Cause and scope remain
+    under investigation.
+disclosedOn: "2026-12-09"
+occurred:
+  from: "2026-12-06"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  recordsAffected: 1257
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Bestätigt sind laut Business+IT 1.257 Kundendatensätze (Stand 9.
+      Dezember 2026); möglicherweise betroffen sind bis zu 915.976 Datensätze,
+      darunter Login-ID, Name, E-Mail-Adresse und Telefonnummer.
+      Kreditkarten- und Kontodaten lagen auf dem betroffenen Server nicht. Den
+      Anbieter des externen Dienstes nennen die Quellen nicht. Der 6. Dezember
+      2026 ist der Tag der Entdeckung. Die Mitteilung des Unternehmens war
+      nicht abrufbar.
+    en: >-
+      According to Business+IT, 1,257 customer records are confirmed (as of
+      9 December 2026); up to 915,976 records may be affected, including login
+      ID, name, email address and phone number. The affected server held no
+      credit card or bank account data. The sources do not name the provider
+      of the external service. 6 December 2026 is the day of detection. The
+      company's own notice could not be retrieved.
+sources:
+  - title: "東京電力エナジーパートナーに不正アクセス、最大91万件超の顧客情報に漏えいの可能性"
+    publisher: Business+IT
+    url: https://www.sbbit.jp/article/cont1/189170
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "東京電力EP「くらしサポートサイト」不正アクセス、最大約91万件"
+    publisher: Cyber Security Information Center
+    url: https://security-info.org/articles/2026-12-09-tepco-ep-kurashi-support-leak/
+    kind: media
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,108 @@
+id: 2025-09-20-collins-aerospace
+organization: collins-aerospace
+title:
+  de: Ransomware-Angriff auf Check-in-Software stört europäische Flughäfen
+  en: Ransomware attack on check-in software disrupts European airports
+summary:
+  de: >-
+    Ein Cyberangriff auf Systeme des Dienstleisters Collins Aerospace legte am
+    Abend des 19. September 2025 die Software für Check-in und Boarding an
+    mehreren europäischen Flughäfen lahm. Betroffen waren laut Medienberichten
+    unter anderem die Flughäfen Berlin Brandenburg, Brüssel, London Heathrow
+    und Dublin, die auf manuelle Abfertigung umstellten; es kam zu
+    Verspätungen und Flugausfällen. Die EU-Cybersicherheitsbehörde ENISA
+    bestätigte am 22. September 2025 laut Medienberichten einen
+    Ransomware-Vorfall bei einem Drittanbieter. Der Mutterkonzern RTX erklärte
+    in einer Mitteilung an die US-Börsenaufsicht vom 24. September 2025, am
+    19. September von einem Ransomware-Vorfall bei Systemen der
+    Passagierabfertigungssoftware MUSE erfahren zu haben. Die britische
+    National Crime Agency gab laut The Record am 24. September 2025 die
+    Festnahme eines Mannes bekannt, der gegen Auflagen wieder freikam.
+  en: >-
+    A cyberattack on systems of the service provider Collins Aerospace took
+    down the software for check-in and boarding at several European airports
+    on the evening of 19 September 2025. According to media reports, the
+    airports affected included Berlin Brandenburg, Brussels, London Heathrow
+    and Dublin, which switched to manual processing; there were delays and
+    flight cancellations. According to media reports, the EU cybersecurity
+    agency ENISA confirmed a ransomware incident at a third party on 22
+    September 2025. The parent company RTX stated in a filing with the US
+    Securities and Exchange Commission dated 24 September 2025 that it had
+    become aware on 19 September of a ransomware incident involving systems
+    of the passenger processing software MUSE. According to The Record, the
+    UK National Crime Agency announced the arrest of a man on 24 September
+    2025, who was released on conditional bail.
+disclosedOn: "2025-09-20"
+occurred:
+  from: "2025-09-19"
+attackTypes: [ransomware, supply-chain]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine Gesamtzahl ausgefallener Flüge nennt keine Quelle. Laut The Record
+      bat der Flughafen Brüssel die Fluggesellschaften, fast die Hälfte der
+      Abflüge am Montag, 22. September 2025, zu streichen. Laut heise online
+      war auch der Flughafen Münster/Osnabrück betroffen, trennte seine
+      Systeme aber rasch vom Dienstleister. Nach Angaben von RTX laufen die
+      MUSE-Systeme außerhalb des Unternehmensnetzes in kundenspezifischen
+      Netzen; der Konzern erwartet keine wesentlichen Auswirkungen auf seine
+      Finanzlage. Die Art der Ransomware und die Täter nennen die Quellen
+      nicht.
+    en: >-
+      No source gives a total number of cancelled flights. According to The
+      Record, Brussels Airport asked airlines to cancel nearly half of the
+      departures on Monday, 22 September 2025. According to heise online,
+      Münster/Osnabrück airport was also affected but quickly disconnected its
+      systems from the provider. According to RTX, the MUSE systems run
+      outside the company's enterprise network on customer-specific networks;
+      the group does not expect a material impact on its financial condition.
+      The sources do not name the type of ransomware or the perpetrators.
+related:
+  - organization: flughafen-berlin-brandenburg
+    role: customer
+  - organization: brussels-airport
+    role: customer
+  - organization: heathrow-airport
+    role: customer
+  - organization: dublin-airport
+    role: customer
+sources:
+  - title: "Form 8-K (Current Report), Item 8.01"
+    publisher: RTX
+    url: https://www.sec.gov/Archives/edgar/data/101829/000010182925000036/rtx-20250919.htm
+    kind: organization
+    publishedOn: "2025-09-24"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattacke auf Dienstleister behindert Flughäfen in Europa"
+    publisher: heise online
+    url: https://www.heise.de/news/Cyberangriff-behindert-europaeische-Flughaefen-auch-BER-betroffen-10663553.html
+    kind: media
+    publishedOn: "2025-09-20"
+    accessedOn: "2026-12-13"
+  - title: "EU-Cyberbehörde bestätigt Ransomware-Attacke auf Flughafen-Software"
+    publisher: heise online
+    url: https://www.heise.de/news/EU-Cyberbehoerde-bestaetigt-Ransomware-Attacke-auf-Flughafen-Software-10666160.html
+    kind: media
+    publishedOn: "2025-09-22"
+    accessedOn: "2026-12-13"
+  - title: "Major European airports work to restore services after cyberattack on check-in systems"
+    publisher: The Record
+    url: https://therecord.media/europe-airports-delays-ransomware-attack-checkin-systems
+    kind: media
+    publishedOn: "2025-09-22"
+    accessedOn: "2026-12-13"
+  - title: "UK authorities announce arrest in cyberattack that disrupted European airports"
+    publisher: The Record
+    url: https://therecord.media/uk-arrest-cyberattack-disruption-european-airports
+    kind: media
+    publishedOn: "2025-09-24"
+    accessedOn: "2026-12-13"
+  - title: "RTX confirms hack of passenger boarding software involved ransomware"
+    publisher: Cybersecurity Dive
+    url: https://www.cybersecuritydive.com/news/rtx-hack-passenger-boarding-software-ransomware/761265/
+    kind: media
+    publishedOn: "2025-09-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

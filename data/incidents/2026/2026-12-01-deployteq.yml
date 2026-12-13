@@ -1,0 +1,78 @@
+id: 2026-12-01-deployteq
+organization: deployteq
+title:
+  de: Cyberangriff auf die Marketing-Automation-Plattform Deployteq
+  en: Cyberattack on the marketing automation platform Deployteq
+summary:
+  de: >-
+    Der Anbieter der Marketing-Automation-Plattform Deployteq meldete am 1.
+    Dezember 2026 auf seiner Statusseite einen Cyberangriff und sperrte um
+    17:30 Uhr den gesamten Datenverkehr von und zur Plattform. Kampagnen,
+    automatisierte und transaktionale E-Mails sowie Schnittstellen standen
+    seitdem nicht zur Verfügung. Laut Security.NL und Luchtvaartnieuws konnten
+    die Fluggesellschaft Transavia und der Flughafen Schiphol deshalb unter
+    anderem Buchungsbestätigungen, Check-in-E-Mails, Bordkarten per E-Mail,
+    Push-Nachrichten und Bestätigungen für reservierte Zeitfenster an der
+    Sicherheitskontrolle nicht versenden. Deployteq untersucht nach eigenen
+    Angaben mit externen Forensikern, welche Daten möglicherweise eingesehen
+    wurden, und riet Kunden, Passwörter, Tokens und andere Zugangsdaten zu
+    erneuern. Am 11. Dezember 2026 begann das Unternehmen, die Portale
+    schrittweise wieder in Betrieb zu nehmen.
+  en: >-
+    The provider of the marketing automation platform Deployteq reported a
+    cyberattack on its status page on 1 December 2026 and blocked all traffic
+    to and from the platform at 5:30 p.m. Campaigns, automated and
+    transactional emails and interfaces have been unavailable since then.
+    According to Security.NL and Luchtvaartnieuws, the airline Transavia and
+    Schiphol airport were therefore unable to send, among other things,
+    booking confirmations, check-in emails, boarding passes by email, push
+    notifications and confirmations for reserved security time slots.
+    Deployteq says it is investigating with external forensic specialists
+    which data may have been viewed and advised customers to renew passwords,
+    tokens and other credentials. On 11 December 2026, the company began
+    bringing the portals back online step by step.
+disclosedOn: "2026-12-01"
+occurred:
+  from: "2026-12-01"
+attackTypes: [other]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Art des Angriffs nennt keine Quelle. Ob Daten eingesehen oder
+      entwendet wurden, war nach Angaben von Deployteq noch in Untersuchung.
+      Die Wiederherstellung erfolgt aus einer Sicherung vom 28. November 2026;
+      spätere Änderungen sind darin nicht enthalten. Am 11. Dezember 2026 war
+      die Plattform noch nicht vollständig wiederhergestellt.
+    en: >-
+      No source states the type of attack. According to Deployteq, whether
+      data was viewed or taken was still under investigation. The platform is
+      being restored from a backup of 28 November 2026; later changes are not
+      included. On 11 December 2026, the platform had not yet been fully
+      restored.
+related:
+  - organization: transavia
+    role: customer
+  - organization: schiphol
+    role: customer
+sources:
+  - title: "Status"
+    publisher: Deployteq
+    url: https://deployteq.com/nl/status/
+    kind: organization
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+  - title: "Transavia en Schiphol kunnen door cyberaanval geen mails versturen"
+    publisher: Security.NL
+    url: https://www.security.nl/posting/964324
+    kind: media
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+  - title: "Emailplatforms Transavia en Schiphol kampen met zware cyberaanval"
+    publisher: Luchtvaartnieuws
+    url: https://www.luchtvaartnieuws.nl/airlines/2026/12/03/emailplatform-transavia-kampt-met-zware-cyberaanval/
+    kind: media
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

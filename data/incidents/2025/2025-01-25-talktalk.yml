@@ -1,0 +1,69 @@
+id: 2025-01-25-talktalk
+organization: talktalk
+title:
+  de: Unbefugter Zugriff auf das System eines Dienstleisters von TalkTalk
+  en: Unauthorized access to a system of a TalkTalk supplier
+summary:
+  de: >-
+    Der britische Telekommunikationsanbieter TalkTalk erklärte am 25. Januar
+    2025 gegenüber BleepingComputer, er sei auf einen unerwarteten Zugriff auf
+    ein System eines seiner Dienstleister und dessen Missbrauch aufmerksam
+    geworden. Zuvor hatte ein Akteur mit dem Namen „b0nd“ in einem
+    Hackerforum angebliche Daten von 18.839.551 heutigen und früheren
+    TalkTalk-Kunden zum Verkauf angeboten. Nach Angaben des Unternehmens waren
+    auf dem System keine Abrechnungs- oder Finanzdaten gespeichert; die in den
+    Beiträgen genannte Kundenzahl sei völlig unzutreffend und sehr deutlich
+    überhöht. Den Dienstleister nannte TalkTalk nicht. Der Softwareanbieter
+    CSG teilte BleepingComputer mit, er habe am 21. Januar 2025 erfahren, dass
+    sich ein Dritter unbefugt Zugriff auf die Daten eines einzelnen Kunden auf
+    einer CSG-Plattform verschafft habe; Hinweise auf eine Kompromittierung
+    der eigenen Systeme gebe es nicht.
+  en: >-
+    The British telecommunications provider TalkTalk told BleepingComputer on
+    25 January 2025 that it had been made aware of unexpected access to, and
+    misuse of, a system of one of its third-party suppliers. Before that, an
+    actor using the name "b0nd" had offered alleged data of 18,839,551 current
+    and previous TalkTalk customers for sale on a hacking forum. According to
+    the company, no billing or financial information was stored on the system,
+    and the number of customers given in the posts is wholly inaccurate and
+    very significantly overstated. TalkTalk did not name the supplier. The
+    software provider CSG told BleepingComputer that it had learned on
+    21 January 2025 that an external party had gained unauthorized access to a
+    single provider's data residing on a CSG platform; it said there was no
+    evidence that its own systems had been compromised.
+disclosedOn: "2025-01-25"
+attackTypes: [unauthorized-access, data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl von 18.839.551 Kunden stammt vom Anbieter der Daten und wird von
+      TalkTalk bestritten; eine eigene Zahl nannte das Unternehmen nicht. Laut
+      Angebot enthält eine Stichprobe Namen, E-Mail-Adressen, zuletzt genutzte
+      IP-Adressen und Telefonnummern; der Akteur gibt an, die Daten stammten
+      aus dem Januar 2025. Ob Kundendaten abgeflossen sind, bestätigte TalkTalk
+      in den geöffneten Quellen nicht ausdrücklich. Laut BleepingComputer
+      deuten Screenshots des Akteurs auf die Plattform Ascendon von CSG hin.
+    en: >-
+      The figure of 18,839,551 customers comes from the seller of the data and
+      is disputed by TalkTalk; the company gave no figure of its own. According
+      to the listing, a sample contains names, email addresses, last-used IP
+      addresses and phone numbers; the actor states that the data dates from
+      January 2025. In the sources opened, TalkTalk did not expressly confirm
+      that customer data was taken. According to BleepingComputer, screenshots
+      shared by the actor point to CSG's Ascendon platform.
+sources:
+  - title: "TalkTalk investigates breach after data for sale on hacking forum"
+    publisher: BleepingComputer
+    url: https://www.bleepingcomputer.com/news/security/talktalk-investigates-breach-after-data-for-sale-on-hacking-forum/
+    kind: media
+    publishedOn: "2025-01-25"
+    accessedOn: "2026-12-13"
+  - title: "TalkTalk Confirms Data Breach, Downplays Impact"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/talktalk-confirms-data-breach-downplays-impact/
+    kind: media
+    publishedOn: "2025-01-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

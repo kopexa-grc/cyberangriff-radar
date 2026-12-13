@@ -1,0 +1,56 @@
+id: 2026-12-09-hokuriku-electric-power-transmission-distribution
+organization: hokuriku-electric-power-transmission-distribution
+title:
+  de: Unbefugter Zugriff auf Antragssystem und Abfluss von Ausweiskopien von 339 Kunden
+  en: Unauthorized access to application system and leak of identity document copies of 339 customers
+summary:
+  de: >-
+    Der japanische Netzbetreiber Hokuriku Electric Power Transmission &
+    Distribution teilte am 9. Dezember 2026 mit, dass es einen unbefugten
+    Zugriff auf das Antragssystem seines Dienstes zur Übermittlung von
+    Stromzählerdaten („B-Route-Service“) gab. Nach Angaben des Unternehmens
+    gelangten dabei Ausweisdokumente von 339 Kunden nach außen, die den Dienst
+    seit dem 1. Juli 2025 beantragt hatten, darunter Kopien von Führerscheinen
+    und My-Number-Karten. Am 3. Dezember 2026 war ein missbräuchlicher Antrag
+    im System eingegangen, am 4. Dezember wurde es abgeschaltet, am 8. Dezember
+    stand der Datenabfluss nach Auswertung der Protokolle fest. Auswirkungen
+    auf andere Systeme wurden nach Angaben des Unternehmens nicht festgestellt,
+    die Stromversorgung ist nicht beeinträchtigt.
+  en: >-
+    The Japanese grid operator Hokuriku Electric Power Transmission &
+    Distribution announced on 9 December 2026 that there had been unauthorized
+    access to the application system of its service for transmitting
+    electricity meter data ("B-route service"). According to the company,
+    identity documents of 339 customers who had applied for the service since
+    1 July 2025 were leaked, including copies of driving licences and My
+    Number cards. On 3 December 2026 a fraudulent application was received in
+    the system, on 4 December it was shut down, and on 8 December the leak was
+    established after analysis of the logs. According to the company, no
+    effects on other systems were found and the power supply is not affected.
+disclosedOn: "2026-12-09"
+occurred:
+  from: "2026-12-03"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  peopleAffected: 339
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Antragssystem ist seit dem 4. Dezember 2026 abgeschaltet; neue
+      Anträge können darüber nicht gestellt werden. Die Untersuchung des
+      Umfangs lief zum Zeitpunkt der Mitteilung noch. Wie der Zugriff erfolgte,
+      nennt die Mitteilung nicht.
+    en: >-
+      The application system has been shut down since 4 December 2026; new
+      applications cannot be submitted through it. The investigation of the
+      scope was still ongoing at the time of the announcement. The announcement
+      does not state how the access took place.
+sources:
+  - title: "電力メーター情報発信サービス申込システムへの不正アクセスおよび本人確認書類の情報漏洩について"
+    publisher: Hokuriku Electric Power Transmission & Distribution
+    url: https://www.rikuden.co.jp/nw_press/attach/26120901.pdf
+    kind: organization
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

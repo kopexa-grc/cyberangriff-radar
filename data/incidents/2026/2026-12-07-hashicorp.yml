@@ -1,0 +1,80 @@
+id: 2026-12-07-hashicorp
+organization: hashicorp
+title:
+  de: Unbefugter Zugriff auf CI-Systeme und die Umgebung von HCP Terraform
+  en: Unauthorized access to CI systems and the HCP Terraform environment
+summary:
+  de: >-
+    HashiCorp teilte am 7. Dezember 2026 in einem Sicherheitshinweis mit, am 5.
+    Dezember 2026 möglicherweise bösartige Aktivitäten in seinen
+    CI-Systemen festgestellt zu haben. Die Untersuchung umfasst nach Angaben
+    des Unternehmens einen möglichen unbefugten Zugriff auf Zugangsdaten für
+    Build, Signierung und Verteilung der Software. Am 9. Dezember 2026 meldete
+    HashiCorp einen unbefugten Zugriff innerhalb der Umgebung von HCP Terraform
+    und setzte den Dienst aus. Selbst betriebene Produkte sind nach Angaben
+    des Unternehmens nicht betroffen. Am 11. Dezember 2026 erklärte HashiCorp,
+    eine kleine Teilmenge der Kunden sei betroffen und direkt benachrichtigt
+    worden; der Dienst blieb ausgesetzt.
+  en: >-
+    HashiCorp announced in a security bulletin on 7 December 2026 that it had
+    identified potentially malicious activity involving its CI systems on 5
+    December 2026. According to the company, the investigation includes
+    potential unauthorized access to credentials used for building, signing
+    and distributing its software. On 9 December 2026, HashiCorp reported
+    unauthorized access within the HCP Terraform environment and suspended the
+    service. According to the company, self-managed products are not affected.
+    On 11 December 2026, HashiCorp stated that a small subset of customers had
+    been impacted and notified directly; the service remained suspended.
+disclosedOn: "2026-12-07"
+occurred:
+  from: "2026-12-05"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      HashiCorp nennt weder die Zahl der betroffenen Kunden noch die Art der
+      betroffenen Daten und hat laut Aikido nicht erklärt, ob der Vorfall in
+      den CI-Systemen und der Zugriff auf HCP Terraform zusammenhängen. Laut
+      Aikido und CSO Online schoben zwei Bot-Konten von HashiCorp am 5.
+      Dezember 2026 Workflows zum Abgreifen von Geheimnissen in zwölf
+      Repositories. HashiCorp fand nach eigenen Angaben keine Hinweise auf
+      kompromittierte veröffentlichte Versionen oder einen kompromittierten
+      Signaturschlüssel. Stand 11. Dezember 2026 war HCP Terraform weiter
+      ausgesetzt.
+    en: >-
+      HashiCorp states neither the number of affected customers nor the kind
+      of data affected and, according to Aikido, has not said whether the
+      incident in the CI systems and the access to HCP Terraform are
+      connected. According to Aikido and CSO Online, two HashiCorp bot
+      accounts pushed secret-stealing workflows to twelve repositories on 5
+      December 2026. HashiCorp says it found no evidence of compromised
+      published releases or of a compromised signing key. As of 11 December
+      2026, HCP Terraform was still suspended.
+sources:
+  - title: "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems (Updated: December 11, 2026)"
+    publisher: HashiCorp
+    url: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844
+    kind: organization
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+  - title: "HashiCorp suspends HCP Terraform after finding unauthorized access"
+    publisher: Aikido
+    url: https://aikido.dev/blog/hcp-terraform-unauthorized-access
+    kind: researcher
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-13"
+  - title: "Why the HashiCorp breach is more dangerous than a source-code compromise"
+    publisher: CSO Online
+    url: https://www.csoonline.com/article/4257890/why-the-hashicorp-breach-is-more-dangerous-than-a-source-code-compromise.html
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+  - title: "HashiCorp Suspends HCP Terraform After Cloud Environment Breach"
+    publisher: Daily Security Review
+    url: https://dailysecurityreview.com/cyber-security/hashicorp-suspends-hcp-terraform-after-cloud-environment-breach/
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

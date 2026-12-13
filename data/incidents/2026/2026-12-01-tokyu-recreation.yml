@@ -1,0 +1,89 @@
+id: 2026-12-01-tokyu-recreation
+organization: tokyu-recreation
+title:
+  de: Unbefugter Zugriff auf die Website der Kinokette 109 Cinemas
+  en: Unauthorized access to the website of the cinema chain 109 Cinemas
+summary:
+  de: >-
+    Der japanische Kinobetreiber Tokyu Recreation teilte am 1. Dezember 2026
+    mit, dass das System seiner Kinokette 109 Cinemas möglicherweise von
+    Dritten unbefugt aufgerufen wurde. Nach Angaben des Unternehmens wurde der
+    Zugriff in den frühen Morgenstunden des 1. Dezember 2026 erkannt; am selben
+    Tag wurden alle Webdienste einschließlich des Ticketverkaufs abgeschaltet.
+    Am 2. Dezember 2026 nannte das Unternehmen bis zu 91.364 möglicherweise
+    abgeflossene Datensätze von Teilnehmern an Web-Kampagnen aus der Zeit vom
+    3. August 2014 bis zum 22. Februar 2024. Am 5. Dezember 2026 erklärte es,
+    dass sehr wahrscheinlich auch rund 1,7 Millionen Datensätze von Mitgliedern
+    des Programms Cinema Point abgeflossen sind, darunter Namen, Adressen,
+    E-Mail-Adressen und Passwörter; am 10. Dezember 2026 kamen rund 15.000
+    Datensätze ausgetretener Mitglieder hinzu. Kreditkarten- und Zahlungsdaten
+    sind nach Angaben des Unternehmens nicht betroffen.
+  en: >-
+    The Japanese cinema operator Tokyu Recreation announced on 1 December 2026
+    that the system of its cinema chain 109 Cinemas may have been accessed by
+    third parties without authorization. According to the company, the access
+    was detected in the early hours of 1 December 2026; on the same day, all
+    web services including ticket sales were shut down. On 2 December 2026,
+    the company stated that up to 91,364 records of participants in web
+    campaigns from the period from 3 August 2014 to 22 February 2024 may have
+    leaked. On 5 December 2026, it said that about 1.7 million records of
+    members of the Cinema Point programme had very likely leaked as well,
+    including names, addresses, email addresses and passwords; on 10 December
+    2026, about 15,000 records of former members were added. According to the
+    company, credit card and payment data are not affected.
+disclosedOn: "2026-12-01"
+occurred:
+  from: "2026-12-01"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt keine Gesamtzahl, sondern drei Gruppen: bis zu
+      91.364 Datensätze von Kampagnenteilnehmern, rund 1,7 Millionen
+      Datensätze von Cinema-Point-Mitgliedern und rund 15.000 Datensätze
+      ausgetretener Mitglieder. Es spricht von einem möglichen
+      beziehungsweise sehr wahrscheinlichen Abfluss. Ursache und Zugangsweg
+      nennen die Mitteilungen nicht. Der Online-Ticketverkauf sollte nach
+      Angaben des Unternehmens ab dem 11. Dezember 2026 schrittweise wieder
+      aufgenommen werden.
+    en: >-
+      The company gives no total but three groups: up to 91,364 records of
+      campaign participants, about 1.7 million records of Cinema Point members
+      and about 15,000 records of former members. It speaks of a possible or
+      very likely leak. The notices do not state the cause or the point of
+      entry. According to the company, online ticket sales were to resume in
+      stages from 11 December 2026.
+sources:
+  - title: "【１０９シネマズ】システムへの不正アクセスの可能性に関するお知らせ"
+    publisher: Tokyu Recreation
+    url: https://www.tokyu-rec.co.jp/news/6051/
+    kind: organization
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+  - title: "１０９シネマズ公式ウェブサイトへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ"
+    publisher: Tokyu Recreation
+    url: https://www.tokyu-rec.co.jp/news/6065/
+    kind: organization
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-13"
+  - title: "１０９シネマズ公式ウェブサイトへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第２報）"
+    publisher: Tokyu Recreation
+    url: https://www.tokyu-rec.co.jp/news/6102/
+    kind: organization
+    publishedOn: "2026-12-05"
+    accessedOn: "2026-12-13"
+  - title: "１０９シネマズ公式ウェブサイトへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第3報）"
+    publisher: Tokyu Recreation
+    url: https://www.tokyu-rec.co.jp/news/6135/
+    kind: organization
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "【１０９シネマズ】12月11日（金）以降の上映回のオンラインチケット販売のスケジュールについて"
+    publisher: Tokyu Recreation
+    url: https://www.tokyu-rec.co.jp/news/6147/
+    kind: organization
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,50 @@
+id: 2025-12-21-rolladen-planet
+organization: rolladen-planet
+title:
+  de: Unbefugter Zugriff auf Kundendaten des Onlineshops Rolladen Planet
+  en: Unauthorized access to customer data of the online shop Rolladen Planet
+summary:
+  de: >-
+    Der Onlineshop Rolladen Planet informierte Kunden darüber, dass ein
+    unbefugter Dritter auf seine IT-Systeme zugegriffen hat. Das geht aus
+    einer Kundeninformation hervor, über die Borns IT- und Windows-Blog am 21.
+    Dezember 2025 berichtete; ein Leser hatte sie dem Blog am 19. Dezember
+    2025 gemeldet. Nach Angaben des Unternehmens wurden Stammdaten (Name,
+    Anschrift, E-Mail-Adresse) und als Hashwerte gespeicherte Passwörter
+    entwendet; Zahlungs- und Bankdaten seien nicht betroffen. Das Unternehmen
+    setzte die Passwörter aller Shop-Nutzer zurück und meldete den Vorfall der
+    Polizei und den Datenschutzaufsichtsbehörden.
+  en: >-
+    The online shop Rolladen Planet informed customers that an unauthorized
+    third party had accessed its IT systems. This is stated in a customer
+    notice that Borns IT- und Windows-Blog reported on 21 December 2025; a
+    reader had brought it to the blog's attention on 19 December 2025.
+    According to the company, master data (name, address, email address) and
+    passwords stored as hashes were taken; payment and bank data are said not
+    to be affected. The company reset the passwords of all shop users and
+    reported the incident to the police and the data protection supervisory
+    authorities.
+disclosedOn: "2025-12-21"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden nennt der Blogbeitrag nicht. Laut der
+      Kundeninformation wurde der Zugriff „in der vergangenen Woche“
+      festgestellt; ein Datum nennt sie nicht. Auf der Startseite des Shops war
+      am 13. Dezember 2026 kein Hinweis auf den Vorfall zu finden.
+    en: >-
+      The blog post does not state the number of affected customers. According
+      to the customer notice, the access was discovered "last week"; it gives
+      no date. On 13 December 2026 the shop's home page showed no notice about
+      the incident.
+sources:
+  - title: "Sicherheitsvorfälle: Hack bei Rolladen-Planet, Bio-Zentrale Naturprodukte etc."
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/12/21/sicherheitsvorfaelle-hack-bei-rolladen-planet-bio-zentrale-naturprodukte-etc/
+    kind: media
+    publishedOn: "2025-12-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"
