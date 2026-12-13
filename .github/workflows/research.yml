@@ -1,8 +1,11 @@
 name: Daily research
 
 # Searches for newly disclosed incidents and proposes them as a pull request.
-# Needs the repository secret ANTHROPIC_API_KEY. Nothing reaches main, and so
-# the website, before a person merges the pull request.
+# Signs in to Anthropic through workload identity federation: the run's GitHub
+# OIDC token is exchanged for a short-lived token of a service account, so no
+# API key is stored. Needs the repository variables ANTHROPIC_ORGANIZATION_ID,
+# ANTHROPIC_FEDERATION_RULE_ID and ANTHROPIC_SERVICE_ACCOUNT_ID. Nothing reaches
+# main, and so the website, before a person merges the pull request.
 
 on:
   schedule:
@@ -26,6 +29,7 @@ jobs:
     timeout-minutes: 90
     permissions:
       contents: read
+      id-token: write # exchanged for the service account's token
     outputs:
       changed: ${{ steps.patch.outputs.changed }}
     steps:
@@ -55,7 +59,9 @@ jobs:
           } >> "$GITHUB_OUTPUT"
       - uses: anthropics/claude-code-action@v1
         with:
-          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          anthropic_organization_id: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+          anthropic_federation_rule_id: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+          anthropic_service_account_id: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
           github_token: ${{ github.token }}
           prompt: ${{ steps.brief.outputs.prompt }}
           claude_args: |

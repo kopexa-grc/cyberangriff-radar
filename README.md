@@ -61,4 +61,8 @@ npm test
 follows `automation/daily-research.md`, searches for newly disclosed incidents
 and writes records. A second job applies its changes to `data/` only, validates
 the whole dataset and opens a pull request. Nothing is published before a
-person merges it. The workflow needs the repository secret `ANTHROPIC_API_KEY`.
+person merges it. The workflow stores no API key: it signs in to Anthropic
+through workload identity federation as a service account. It needs the
+repository variables `ANTHROPIC_ORGANIZATION_ID`, `ANTHROPIC_FEDERATION_RULE_ID`
+and `ANTHROPIC_SERVICE_ACCOUNT_ID`, and a federation rule limited to the subject
+`repo:kopexa-grc/cyberangriff-radar:ref:refs/heads/main`.
