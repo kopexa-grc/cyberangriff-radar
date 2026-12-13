@@ -4,6 +4,7 @@ import { readFile } from "node:fs/promises";
 import { parse } from "yaml";
 import { z } from "zod";
 import { loadDataset, SCHEMA_VERSION } from "./dataset.mjs";
+import { publicationFiles } from "./publish.mjs";
 import { incidentSchema, organizationSchema } from "./schema.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
@@ -34,11 +35,11 @@ try {
   const dataset = await loadDataset(path.join(root, "data"));
   if (command === "build") {
     const directory = path.join(root, "dist", `v${SCHEMA_VERSION}`);
-    await mkdir(directory, { recursive: true });
-    await writeFile(
-      path.join(directory, "radar.json"),
-      `${JSON.stringify(dataset)}\n`,
-    );
+    for (const [file, content] of publicationFiles(dataset)) {
+      const target = path.join(directory, file);
+      await mkdir(path.dirname(target), { recursive: true });
+      await writeFile(target, content);
+    }
   } else if (command !== "validate") {
     throw new Error("Usage: node src/cli.mjs <validate|build|check file...>");
   }

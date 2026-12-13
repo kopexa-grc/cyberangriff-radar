@@ -7,6 +7,7 @@ import {
   monthlyStats,
   regionalStats,
 } from "../src/dataset.mjs";
+import { publicationFiles } from "../src/publish.mjs";
 import { incidentSchema } from "../src/schema.mjs";
 
 const root = path.resolve(import.meta.dirname, "..", "data");
@@ -142,4 +143,27 @@ test("regional statistics count only organizations headquartered in DACH", () =>
   assert.deepEqual(stats.dach.months, [
     { month: "2026-02", total: 1, attackTypes: { ddos: 1 } },
   ]);
+});
+
+test("the published parts add up to the dataset and are addressed by content", async () => {
+  const dataset = await loadDataset(root);
+  const files = new Map(publicationFiles(dataset));
+  const index = JSON.parse(files.get("index.json"));
+  assert.equal(index.totals.incidents, dataset.incidents.length);
+  assert.equal(index.incidents, undefined);
+  const months = index.months.map((part) => part.month);
+  assert.deepEqual(months, [...months].sort().reverse());
+  const incidents = index.months.flatMap((part) => {
+    const list = JSON.parse(files.get(part.path));
+    assert.equal(list.length, part.count);
+    assert.ok(list.every((item) => item.disclosedOn.startsWith(part.month)));
+    return list;
+  });
+  assert.deepEqual(incidents, dataset.incidents);
+  assert.deepEqual(
+    JSON.parse(files.get(index.organizations.path)),
+    dataset.organizations,
+  );
+  assert.match(index.organizations.hash, /^[0-9a-f]{12}$/);
+  assert.deepEqual(JSON.parse(files.get("radar.json")), dataset);
 });

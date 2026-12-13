@@ -22,21 +22,31 @@ record is a smaller problem than a wrong one.
 | `src/dataset.mjs` | Validation across records and assembly of the published file |
 | `CONTRIBUTING.md` | Inclusion and editorial rules |
 
-## Published file
+## Published files
 
-Every push to `main` validates all records and publishes one JSON file:
+Every push to `main` validates all records and publishes them under
 
 ```
-https://kopexa-grc.github.io/cyberangriff-radar/v1/radar.json
+https://kopexa-grc.github.io/cyberangriff-radar/v1/
 ```
 
-It contains `schemaVersion`, `generatedAt`, the vocabularies, all organizations
-all incidents (newest disclosure first) and `stats.months`, the precomputed
-number of incidents per month of disclosure and attack type. `stats.dach.months`
-holds the same for organizations headquartered in Germany, Austria, Switzerland
-or Liechtenstein. The website reads this file and
-refreshes itself; adding a record needs no website deployment. Breaking changes
-to the format get a new version folder.
+| File | Content |
+| --- | --- |
+| `index.json` | Entry point: `schemaVersion`, `generatedAt`, the vocabularies, totals, statistics and the list of parts |
+| `organizations.json` | All organizations |
+| `incidents/<YYYY-MM>.json` | The incidents disclosed in that month, newest first |
+| `radar.json` | Everything in one file, for consumers that want a single download |
+
+`index.json` lists each part with its `path`, a `hash` of its content and, for
+months, the `count`. Append the hash as `?v=<hash>` when fetching a part, so a
+cached part is never combined with a newer index. `stats.months` is the
+precomputed number of incidents per month of disclosure and attack type;
+`stats.dach.months` holds the same for organizations headquartered in Germany,
+Austria, Switzerland or Liechtenstein.
+
+The website reads the index and the parts and refreshes itself; adding a record
+needs no website deployment. Breaking changes to the format get a new version
+folder.
 
 ## Working on the data
 
@@ -46,7 +56,7 @@ npm run validate
 npm test
 ```
 
-`npm run build` writes `dist/v1/radar.json` locally.
+`npm run build` writes the published files to `dist/v1/` locally.
 
 ## Counting rules
 
