@@ -1,0 +1,65 @@
+id: 2025-01-07-powerschool
+organization: powerschool
+title:
+  de: Unbefugter Zugriff auf Schüler- und Lehrerdaten im Schulinformationssystem
+  en: Unauthorized access to student and teacher data in the student information system
+summary:
+  de: >-
+    Der Bildungssoftware-Anbieter PowerSchool informierte am 7. Januar 2025
+    betroffene Kunden in einem Schreiben über einen Sicherheitsvorfall. Laut
+    TechCrunch stellte das Unternehmen am 28. Dezember 2024 fest, dass
+    Angreifer in sein Kundensupport-Portal PowerSource eingedrungen waren und
+    von dort auf das Schulinformationssystem PowerSchool SIS zugriffen. Nach
+    Angaben des Unternehmens nutzten sie dafür kompromittierte Zugangsdaten.
+    Eine Sprecherin bestätigte den Vorfall gegenüber TechCrunch und erklärte,
+    er sei eingedämmt. Welche Daten betroffen sind und wie viele Personen,
+    teilte PowerSchool laut TechCrunch zunächst nicht mit.
+  en: >-
+    The education software provider PowerSchool informed affected customers
+    about a security incident in a letter on 7 January 2025. According to
+    TechCrunch, the company identified on 28 December 2024 that attackers had
+    breached its customer support portal PowerSource and from there accessed
+    the student information system PowerSchool SIS. According to the company,
+    they used a compromised credential to do so. A spokesperson confirmed the
+    incident to TechCrunch and said it was contained. According to TechCrunch,
+    PowerSchool initially did not say which data was affected or how many
+    people.
+disclosedOn: "2025-01-07"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine bestätigte Zahl der Betroffenen nennen die Quellen nicht. Laut Cyber
+      Management Alliance behauptete der Angreifer, Daten von 62,4 Millionen
+      Schülern und 9,5 Millionen Lehrkräften gestohlen zu haben. Laut
+      PowerSchool enthalten die gestohlenen Daten überwiegend Kontaktdaten, bei
+      einigen Schulbezirken möglicherweise auch Sozialversicherungsnummern und
+      medizinische Angaben. TechCrunch berichtet unter Berufung auf Bleeping
+      Computer, PowerSchool habe eine Summe in nicht genannter Höhe gezahlt,
+      um eine Veröffentlichung der Daten zu verhindern; Ransomware wurde nach
+      Angaben des Unternehmens nicht eingesetzt.
+    en: >-
+      The sources give no confirmed number of people affected. According to
+      Cyber Management Alliance, the attacker claimed to have stolen data on
+      62.4 million students and 9.5 million teachers. According to
+      PowerSchool, the stolen data mainly contains contact details and, for
+      some school districts, possibly also Social Security numbers and medical
+      information. TechCrunch reports, citing Bleeping Computer, that
+      PowerSchool paid an undisclosed sum to prevent the data from being
+      leaked; according to the company, no ransomware was used.
+sources:
+  - title: "Edtech giant PowerSchool says hackers accessed personal data of students and teachers"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2025/01/08/edtech-giant-powerschool-says-hackers-accessed-personal-data-of-students-and-teachers/
+    kind: media
+    publishedOn: "2025-01-08"
+    accessedOn: "2026-12-13"
+  - title: "January 2025: Recent Cyber Attacks, Data Breaches, Ransomware Attacks"
+    publisher: Cyber Management Alliance
+    url: https://www.cm-alliance.com/cybersecurity-blog/january-2025-recent-cyber-attacks-data-breaches-ransomware-attacks
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

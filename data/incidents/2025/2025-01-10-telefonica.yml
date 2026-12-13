@@ -1,0 +1,58 @@
+id: 2025-01-10-telefonica
+organization: telefonica
+title:
+  de: Unbefugter Zugriff auf das interne Ticketsystem
+  en: Unauthorized access to the internal ticketing system
+summary:
+  de: >-
+    Telefónica bestätigte am 10. Januar 2025 nach Angaben von CERT-EU einen
+    unbefugten Zugriff auf sein internes Ticketsystem, nachdem gestohlene Daten
+    in einem Hackerforum aufgetaucht waren. Das Unternehmen untersuchte den
+    Vorfall und ergriff laut CERT-EU Maßnahmen, um weitere unbefugte Zugriffe
+    zu unterbinden. Nach einer Monatsübersicht von CM-Alliance, die sich auf
+    SecurityWeek beruft, wurden Zugangsdaten mehrerer Beschäftigter durch
+    Infostealer-Schadsoftware kompromittiert. Mitglieder der Gruppe Hellcat
+    gaben demnach im Forum BreachForums an, Kundendaten, Ticketdaten und
+    Tausende Dateien entwendet zu haben.
+  en: >-
+    According to CERT-EU, Telefónica confirmed on 10 January 2025 unauthorized
+    access to its internal ticketing system after stolen data had appeared on a
+    hacking forum. The company investigated the incident and, according to
+    CERT-EU, took steps to block further unauthorized access. According to a
+    monthly overview by CM-Alliance, which cites SecurityWeek, the credentials
+    of several employees were compromised by infostealer malware. Members of
+    the Hellcat group reportedly stated on the BreachForums forum that they had
+    stolen customer data, ticket data and thousands of files.
+disclosedOn: "2025-01-10"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl betroffener Personen oder Datensätze nennen die Quellen nicht.
+      Die Angabe, es seien Kundendaten, Ticketdaten und Tausende Dateien
+      entwendet worden, stammt von den Angreifern. Den Zeitpunkt des Zugriffs
+      nennen die Quellen nicht.
+    en: >-
+      The sources give no number of affected people or records. The statement
+      that customer data, ticket data and thousands of files were stolen comes
+      from the attackers. The sources do not state when the access took place.
+actor:
+  name: Hellcat
+  attributedBy: Hellcat (own claim on BreachForums), as reported by CM-Alliance citing SecurityWeek
+sources:
+  - title: "Cyber Brief 25-02 - January 2025"
+    publisher: CERT-EU
+    url: https://www.cert.europa.eu/publications/threat-intelligence/cb25-02/
+    kind: authority
+    publishedOn: "2025-02-03"
+    accessedOn: "2026-12-13"
+  - title: "January 2025: Recent Cyber Attacks, Data Breaches, Ransomware Attacks"
+    publisher: CM-Alliance
+    url: https://www.cm-alliance.com/cybersecurity-blog/january-2025-recent-cyber-attacks-data-breaches-ransomware-attacks
+    kind: media
+    publishedOn: "2025-02-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

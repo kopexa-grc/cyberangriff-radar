@@ -1,0 +1,78 @@
+id: 2025-06-25-glasgow-city-council
+organization: glasgow-city-council
+title:
+  de: Cybervorfall auf Servern eines Dienstleisters des Glasgow City Council
+  en: Cyber incident on servers of a supplier of Glasgow City Council
+summary:
+  de: >-
+    Der Glasgow City Council machte am 25. Juni 2025 einen Cybervorfall
+    öffentlich. Nach Angaben der Stadtverwaltung stellte ihr IT-Dienstleister
+    CGI am 19. Juni 2025 schädliche Aktivitäten auf Servern fest, die ein
+    Drittanbieter betreibt. Die Stadtverwaltung nahm die betroffenen Server
+    vom Netz, wodurch mehrere Online-Dienste ausfielen, darunter
+    Bauanträge, die Zahlung von Park- und Busspur-Bußgeldern und die
+    Bestellung von Urkunden. Sie erklärte, sie gehe vorsorglich davon aus,
+    dass Kundendaten entwendet worden sein könnten; Finanzsysteme seien nicht
+    betroffen. Am 4. Juli 2025 teilte sie laut STV News mit, die Untersuchungen
+    hätten bislang keine Hinweise auf verschlüsselte oder gestohlene Daten
+    ergeben.
+  en: >-
+    Glasgow City Council made a cyber incident public on 25 June 2025.
+    According to the council, its IT supplier CGI found malicious activity on
+    19 June 2025 on servers run by a third-party supplier. The council took
+    the affected servers offline, which made several online services
+    unavailable, including planning applications, the payment of parking and
+    bus lane fines and the ordering of certificates. It said it was assuming
+    as a precaution that customer data might have been taken; financial
+    systems were not affected. On 4 July 2025 it said, according to STV News,
+    that the investigations had so far found no evidence of data being
+    encrypted or stolen.
+disclosedOn: "2025-06-25"
+attackTypes: [other]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Art des Angriffs nennen die Quellen nicht. Die Ausfälle entstanden
+      laut The Record dadurch, dass die Stadtverwaltung die betroffenen Server
+      vom Netz nahm. Ein Datendiebstahl ist nicht belegt: Die Stadtverwaltung
+      behandelte Daten bis zum Abschluss der forensischen Untersuchung als
+      möglicherweise verloren. Laut Holyrood waren Police Scotland, das
+      Scottish Cyber Coordination Centre, das National Cyber Security Centre
+      und das Information Commissioner's Office eingebunden. Den Namen des
+      Drittanbieters nennen die Quellen nicht.
+    en: >-
+      The sources do not state the type of attack. According to The Record,
+      the outages resulted from the council taking the affected servers
+      offline. Data theft is not established: the council treated data as
+      possibly lost until the forensic examination was complete. According to
+      Holyrood, Police Scotland, the Scottish Cyber Coordination Centre, the
+      National Cyber Security Centre and the Information Commissioner's Office
+      were involved. The sources do not name the third-party supplier.
+sources:
+  - title: "Glasgow City Council impacted by 'cyber incident'"
+    publisher: The Record
+    url: https://therecord.media/glasgow-city-council-cyber-incident
+    kind: media
+    publishedOn: "2025-06-25"
+    accessedOn: "2026-12-13"
+  - title: "Data possibly stolen and council services offline after Glasgow cyber attack"
+    publisher: STV News
+    url: https://news.stv.tv/west-central/data-possibly-stolen-and-council-services-offline-after-glasgow-cyber-attack
+    kind: media
+    publishedOn: "2025-06-25"
+    accessedOn: "2026-12-13"
+  - title: "Glasgow City Council hit by cyber-attack"
+    publisher: Holyrood
+    url: https://www.holyrood.com/news/view,glasgow-city-council-hit-by-cyberattack-
+    kind: media
+    publishedOn: "2025-06-25"
+    accessedOn: "2026-12-13"
+  - title: "No evidence that data stolen in cyber attack on council"
+    publisher: STV News
+    url: https://news.stv.tv/west-central/no-evidence-that-data-stolen-in-cyber-attack-on-glasgow-city-council
+    kind: media
+    publishedOn: "2025-07-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

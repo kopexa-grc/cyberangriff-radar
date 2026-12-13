@@ -1,0 +1,72 @@
+id: 2025-06-19-villars-sur-glane
+organization: villars-sur-glane
+title:
+  de: Unbefugter Zugriff auf Server der Gemeinde Villars-sur-Glâne
+  en: Unauthorized access to servers of the municipality of Villars-sur-Glâne
+summary:
+  de: >-
+    Die Freiburger Gemeinde Villars-sur-Glâne teilte am 19. Juni 2025 mit,
+    dass ihre IT-Systeme Ziel eines Cyberangriffs wurden. Nach ersten
+    Erkenntnissen gab es am Vormittag des 18. Juni 2025 nicht autorisierte
+    Verbindungen auf bestimmte Server zur Verwaltung des kommunalen
+    IT-Bestands. Die Gemeinde nahm ihre IT-Systeme vom Netz; der Zugang zu den
+    kommunalen und interkommunalen Portalen war nach ihren Angaben nicht
+    gewährleistet. Sie informierte die Kantonspolizei, das Bundesamt für
+    Cybersicherheit und die kantonale Datenschutzbehörde. Am 26. Juni 2025
+    erklärte die Gemeinde, die Systeme seien schrittweise wiederhergestellt
+    worden und nach der Analyse deute nichts darauf hin, dass Daten gestohlen
+    oder kompromittiert wurden.
+  en: >-
+    The municipality of Villars-sur-Glâne in the canton of Fribourg announced
+    on 19 June 2025 that its IT systems had been the target of a cyberattack.
+    According to initial findings, there were unauthorized connections to
+    certain servers used to manage the municipal IT estate on the morning of
+    18 June 2025. The municipality took its IT systems off the network;
+    according to the municipality, access to the municipal and intermunicipal
+    portals was not guaranteed. It informed the cantonal police, the Federal
+    Office for Cybersecurity and the cantonal data protection authority. On 26
+    June 2025, the municipality stated that the systems had been restored
+    step by step and that, after analysis, nothing indicated that data had
+    been stolen or compromised.
+disclosedOn: "2025-06-19"
+occurred:
+  from: "2025-06-18"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Gemeinde nennt keine Dauer des Ausfalls in Tagen. Nach ihrer
+      Mitteilung vom 26. Juni 2025 wurden Systeme und Zugänge zwischen
+      Dienstag und Mittwoch schrittweise wiederhergestellt; die Verwaltung
+      sollte am 26. Juni 2025 wieder voll arbeitsfähig sein. Hinweise auf
+      einen Datenabfluss gab es nach Angaben der Gemeinde nicht. Die Art des
+      Angriffs und die Täter nennen die Quellen nicht.
+    en: >-
+      The municipality does not state the duration of the outage in days.
+      According to its notice of 26 June 2025, systems and access were
+      restored step by step between Tuesday and Wednesday; the administration
+      was expected to be fully operational again on 26 June 2025. According to
+      the municipality, there was no indication of data exfiltration. The
+      sources do not state the type of attack or the perpetrators.
+sources:
+  - title: "Incident de cybersécurité"
+    publisher: Commune de Villars-sur-Glâne
+    url: https://www.villars-sur-glane.ch/2025/06/incident-de-cybersecurite/
+    kind: organization
+    publishedOn: "2025-06-19"
+    accessedOn: "2026-12-13"
+  - title: "Incident de cybersécurité – rétablissement des systèmes"
+    publisher: Commune de Villars-sur-Glâne
+    url: https://www.villars-sur-glane.ch/2025/06/incident-de-cybersecurite-2/
+    kind: organization
+    publishedOn: "2025-06-26"
+    accessedOn: "2026-12-13"
+  - title: "Gemeinde Villars-sur-Glâne ist Opfer eines Cyberangriffs"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2025-06-24/gemeinde-villars-sur-glane-ist-opfer-eines-cyberangriffs
+    kind: media
+    publishedOn: "2025-06-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

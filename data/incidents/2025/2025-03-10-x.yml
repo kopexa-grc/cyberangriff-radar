@@ -1,0 +1,69 @@
+id: 2025-03-10-x
+organization: x
+title:
+  de: DDoS-Angriff auf die Plattform X
+  en: DDoS attack on the platform X
+summary:
+  de: >-
+    Die Social-Media-Plattform X wurde am 10. März 2025 Ziel eines
+    DDoS-Angriffs, der ihre Dienste nach Angaben von CERT-EU dreimal
+    vorübergehend störte. Laut Check Point Research war der Zugang zur
+    Plattform für Nutzer weltweit beeinträchtigt. Nach einer Monatsübersicht
+    von CM-Alliance, die sich auf The Record beruft, führte Elon Musk die
+    Ausfälle auf einen Cyberangriff zurück. Die Gruppe Dark Storm, die Check
+    Point Research als pro-palästinensische Hacktivisten beschreibt,
+    reklamierte den Angriff auf ihrem Telegram-Kanal für sich.
+  en: >-
+    The social media platform X was the target of a DDoS attack on 10 March
+    2025 which, according to CERT-EU, temporarily disrupted its services three
+    times. According to Check Point Research, access to the platform was
+    impaired for users worldwide. According to a monthly roundup by
+    CM-Alliance, which refers to The Record, Elon Musk attributed the outages
+    to a cyberattack. The group Dark Storm, which Check Point Research
+    describes as pro-Palestinian hacktivists, claimed the attack on its
+    Telegram channel.
+disclosedOn: "2025-03-10"
+occurred:
+  from: "2025-03-10"
+attackTypes: [ddos]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Dauer der Störungen und die Zahl der betroffenen Nutzer nennen die
+      Quellen nicht. Die Urheberschaft beruht allein auf der Selbstbezichtigung
+      von Dark Storm; laut Check Point Research kann nur X Art und Herkunft des
+      Vorfalls vollständig beurteilen. Eine eigene Mitteilung von X oder Elon
+      Musk konnte nicht geöffnet werden.
+    en: >-
+      The sources do not state the duration of the disruptions or the number
+      of affected users. The attribution rests solely on Dark Storm's own
+      claim; according to Check Point Research, only X can fully assess the
+      nature and origin of the incident. A statement by X or Elon Musk itself
+      could not be opened.
+sources:
+  - title: "Cyber Brief 25-04 - March 2025"
+    publisher: CERT-EU
+    url: https://cert.europa.eu/publications/threat-intelligence/cb25-04/
+    kind: authority
+    publishedOn: "2025-04-02"
+    accessedOn: "2026-12-13"
+  - title: "Dark Storm Team Claims Responsibility for Cyber Attack on X Platform – What It Means for the Future of Digital Security"
+    publisher: Check Point
+    url: https://blog.checkpoint.com/security/dark-storm-team-claims-responsibility-for-cyber-attack-on-x-platform-what-it-means-for-the-future-of-digital-security/
+    kind: researcher
+    publishedOn: "2025-03-11"
+    accessedOn: "2026-12-13"
+  - title: "17th March – Threat Intelligence Report"
+    publisher: Check Point Research
+    url: https://research.checkpoint.com/2025/17th-march-threat-intelligence-report/
+    kind: researcher
+    publishedOn: "2025-03-17"
+    accessedOn: "2026-12-13"
+  - title: "Biggest Cyber Attacks, Ransomware Attacks, Data Breaches of March 2025"
+    publisher: CM-Alliance
+    url: https://www.cm-alliance.com/cybersecurity-blog/biggest-cyber-attacks-ransomware-attacks-data-breaches-of-march-2025
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

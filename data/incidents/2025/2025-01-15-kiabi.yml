@@ -1,0 +1,53 @@
+id: 2025-01-15-kiabi
+organization: kiabi
+title:
+  de: Credential-Stuffing-Angriff auf die Secondhand-Plattform von Kiabi
+  en: Credential stuffing attack on Kiabi's second-hand platform
+summary:
+  de: >-
+    Die französische Modekette Kiabi bestätigte gegenüber der
+    Nachrichtenagentur AFP einen Cyberangriff auf ihre Secondhand-Plattform
+    „seconde main by Kiabi“, wie MoneyVox am 15. Januar 2025 berichtete. Nach
+    Angaben des Unternehmens wurde am 7. Januar 2025 ein
+    Credential-Stuffing-Angriff entdeckt, bei dem Zugangsdaten aus Datenlecks
+    anderer Websites verwendet werden. Die Angreifer hatten Zugriff auf Namen,
+    Vornamen, Geburtsdaten und Kontaktdaten von 20.000 Kunden sowie auf deren
+    IBAN, sofern sie hinterlegt war. Die Website Kiabi.com war nach Angaben des
+    Unternehmens nicht betroffen. Kiabi setzte die Passwörter zurück, führte
+    eine Maskierung der IBAN ein und informierte die betroffenen Kunden.
+  en: >-
+    The French fashion chain Kiabi confirmed to the news agency AFP a
+    cyberattack on its second-hand platform "seconde main by Kiabi", as
+    MoneyVox reported on 15 January 2025. According to the company, a
+    credential stuffing attack, which uses login credentials from data leaks
+    at other websites, was detected on 7 January 2025. The attackers had access
+    to the surnames, first names, dates of birth and contact details of 20,000
+    customers and to their IBAN where one was stored. According to the company,
+    the website Kiabi.com was not affected. Kiabi reset the passwords,
+    introduced masking of the IBAN and informed the affected customers.
+disclosedOn: "2025-01-15"
+attackTypes: [account-takeover, data-breach]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      MoneyVox nennt mit Verweis auf AFP 20.000 betroffene Kunden; die Zahl
+      ist gerundet. Wie viele von ihnen eine IBAN hinterlegt hatten, nennt die
+      Quelle nicht. Kiabi äußerte sich laut MoneyVox am Dienstag, dem 14.
+      Januar 2025, gegenüber AFP; eine eigene Mitteilung des Unternehmens lag
+      nicht vor.
+    en: >-
+      Citing AFP, MoneyVox states 20,000 affected customers; the figure is
+      rounded. The source does not say how many of them had stored an IBAN.
+      According to MoneyVox, Kiabi made its statement to AFP on Tuesday, 14
+      January 2025; a statement published by the company itself was not
+      available.
+sources:
+  - title: "Des IBAN volés suite à une cyberattaque sur un site web de Kiabi"
+    publisher: MoneyVox
+    url: https://www.moneyvox.fr/actu/101612/des-iban-voles-suite-a-une-cyberattaque-sur-un-site-web-de-kiabi
+    kind: media
+    publishedOn: "2025-01-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

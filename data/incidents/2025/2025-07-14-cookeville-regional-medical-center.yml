@@ -1,0 +1,79 @@
+id: 2025-07-14-cookeville-regional-medical-center
+organization: cookeville-regional-medical-center
+title:
+  de: Ransomware-Angriff auf das Cookeville Regional Medical Center
+  en: Ransomware attack on Cookeville Regional Medical Center
+summary:
+  de: >-
+    Das Cookeville Regional Medical Center im US-Bundesstaat Tennessee meldete
+    einen Netzwerk-Sicherheitsvorfall, über den das Upper Cumberland Business
+    Journal am 14. Juli 2025 berichtete: Eine unbefugte Partei hatte Zugriff
+    auf das Netzwerk des Krankenhauses erlangt, das Internet wurde aus
+    Sicherheitsgründen abgeschaltet. Das Krankenhaus blieb nach eigenen Angaben
+    vollständig geöffnet und nahm weiter Patienten auf. Auf seiner Website
+    erklärte es später, am 13. Juli 2025 Opfer eines Ransomware-Angriffs
+    geworden zu sein, und informierte die Strafverfolgungsbehörden. Laut HIPAA
+    Journal ergab die forensische Untersuchung einen Zugriff auf das Netzwerk
+    vom 11. bis 14. Juli 2025; das Krankenhaus bestätigte demnach 337.917
+    betroffene Personen.
+  en: >-
+    Cookeville Regional Medical Center in the US state of Tennessee reported a
+    network security incident, which the Upper Cumberland Business Journal
+    covered on 14 July 2025: an unauthorized party had gained access to the
+    hospital's network, and the internet was taken down for safety reasons.
+    According to the hospital, it remained fully open and continued to accept
+    patients. On its website it later stated that it had been the victim of a
+    ransomware attack on 13 July 2025 and that it had notified law
+    enforcement. According to HIPAA Journal, the forensic investigation found
+    access to the network from 11 to 14 July 2025, and the hospital confirmed
+    337,917 affected individuals.
+disclosedOn: "2025-07-14"
+occurred:
+  from: "2025-07-11"
+  to: "2025-07-14"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  peopleAffected: 337917
+  note:
+    de: >-
+      Die Zahl von 337.917 Personen und den Zugriffszeitraum nennt HIPAA
+      Journal unter Berufung auf das Krankenhaus; dessen eigene Webseite nennt
+      den 13. Juli 2025 als Tag des Angriffs und keine Zahl. Betroffen sind
+      laut HIPAA Journal Namen zusammen mit je nach Person unterschiedlichen
+      Angaben wie Adresse, Geburtsdatum, Sozialversicherungsnummer,
+      Führerscheinnummer, Kontonummer, Behandlungsdaten, Patientenaktennummer
+      und Krankenversicherungsdaten. Die Gruppe Rhysida beanspruchte den
+      Angriff laut HIPAA Journal für sich und gab an, 538 GB Daten gestohlen
+      zu haben. Das Krankenhaus berichtet von einem technischen Ausfall von
+      Computersystemen in der gesamten Organisation.
+    en: >-
+      The figure of 337,917 individuals and the period of access are given by
+      HIPAA Journal with reference to the hospital; the hospital's own web
+      page states 13 July 2025 as the day of the attack and gives no figure.
+      According to HIPAA Journal, names are affected together with details
+      that vary by individual, such as address, date of birth, Social Security
+      number, driver's license number, financial account number, medical
+      treatment information, medical record number and health insurance
+      information. According to HIPAA Journal, the Rhysida group claimed the
+      attack and said it had stolen 538 GB of data. The hospital reports a
+      technical outage of computer systems throughout the organization.
+sources:
+  - title: "CRMC Experiencing A Network Security Incident"
+    publisher: Cookeville Regional Medical Center
+    url: https://crmchealth.org/crmc-experiencing-a-network-security-incident/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "CRMC experiencing a network security incident"
+    publisher: Upper Cumberland Business Journal
+    url: https://www.ucbjournal.com/crmc-experiencing-a-network-security-incident/
+    kind: media
+    publishedOn: "2025-07-14"
+    accessedOn: "2026-12-13"
+  - title: "Ransomware Attack on Cookeville Regional Medical Center Affected 338K Individuals"
+    publisher: HIPAA Journal
+    url: https://www.hipaajournal.com/cookeville-regional-medical-center-data-breach/
+    kind: media
+    publishedOn: "2026-04-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

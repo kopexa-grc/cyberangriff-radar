@@ -1,0 +1,96 @@
+id: 2025-06-16-chain-iq
+organization: chain-iq
+title:
+  de: Datendiebstahl beim Beschaffungsdienstleister Chain IQ mit Daten von UBS und Pictet
+  en: Data theft at procurement service provider Chain IQ involving data of UBS and Pictet
+summary:
+  de: >-
+    Der Schweizer Beschaffungsdienstleister Chain IQ wurde nach eigenen Angaben
+    am 12. Juni 2025 zusammen mit 19 weiteren Unternehmen Ziel eines
+    Cyberangriffs, bei dem Daten gestohlen wurden. Inside IT berichtete am 16.
+    Juni 2025, dass das Unternehmen einen Angriff mit Datenabfluss bestätigt.
+    Nach Angaben von Chain IQ wurden Daten einiger Kunden am 12. Juni 2025 im
+    Darknet veröffentlicht, darunter geschäftliche Kontaktdaten von
+    Beschäftigten ausgewählter Kunden; Daten von Bankkunden seien nicht
+    betroffen. Der Zugriff der Angreifer wurde laut Unternehmen nach 8 Stunden
+    und 45 Minuten unterbunden, die Strafverfolgungsbehörden wurden
+    eingeschaltet. UBS bestätigte gegenüber SecurityWeek, dass durch den
+    Angriff auf einen externen Lieferanten Informationen über UBS gestohlen
+    wurden und keine Kundendaten betroffen sind.
+  en: >-
+    According to its own statement, the Swiss procurement service provider
+    Chain IQ was the target of a cyberattack on 12 June 2025, along with 19
+    other companies, in which data was stolen. Inside IT reported on 16 June
+    2025 that the company confirms an attack with data exfiltration. According
+    to Chain IQ, data of some customers was published on the dark web on 12
+    June 2025, including business contact details of employees of selected
+    clients; data of bank customers is said not to be affected. According to
+    the company, the attackers' access was revoked after 8 hours and 45
+    minutes, and law enforcement authorities were involved. UBS confirmed to
+    SecurityWeek that information about UBS was stolen through the attack on
+    an external supplier and that no client data is affected.
+disclosedOn: "2025-06-16"
+occurred:
+  from: "2025-06-12"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Gesamtzahl betroffener Personen nennt keine Quelle. Laut Netzwoche,
+      die sich auf Le Temps und Inside IT stützt, enthält eine veröffentlichte
+      Datei 137.192 Beschäftigte der UBS mit Namen, E-Mail-Adressen,
+      Telefonnummern und Standorten sowie eine Tabelle mit 230.050
+      Rechnungszeilen von Pictet aus den Jahren 2020 bis 2025. Pictet erklärte
+      laut Le Temps, es seien keine Kundendaten kompromittiert worden. Die
+      Gruppe World Leaks gibt laut SecurityWeek rund 910 Gigabyte Daten an;
+      das ist eine Angabe der Angreifer. Inside IT bezeichnet die Gruppe als
+      neues Projekt der Ransomware-Bande Hunters International. Von einer
+      Verschlüsselung oder einer Lösegeldforderung berichten die Quellen
+      nicht.
+    en: >-
+      No source gives a total number of people affected. According to
+      Netzwoche, which relies on Le Temps and Inside IT, one published file
+      contains 137,192 UBS employees with names, email addresses, phone
+      numbers and locations, and a table contains 230,050 invoice rows of
+      Pictet from 2020 to 2025. According to Le Temps, Pictet stated that no
+      client data had been compromised. According to SecurityWeek, the group
+      World Leaks states about 910 gigabytes of data; this is a figure given
+      by the attackers. Inside IT describes the group as a new project of the
+      ransomware gang Hunters International. The sources do not report
+      encryption or a ransom demand.
+actor:
+  name: World Leaks
+  attributedBy: Netzwoche und SecurityWeek (Eintrag auf der Leak-Seite der Gruppe)
+related:
+  - organization: ubs
+    role: customer
+  - organization: pictet
+    role: customer
+sources:
+  - title: "Cyber-Attack Chain IQ Group AG"
+    publisher: Chain IQ
+    url: https://chainiq.com/news/cyber-attack-chain-iq-group-ag/
+    kind: organization
+    publishedOn: "2025-06-19"
+    accessedOn: "2026-12-13"
+  - title: "Wer hinter dem Cyberangriff auf Chain IQ steckt"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/wer-hinter-dem-cyberangriff-auf-chain-iq-steckt-20250616
+    kind: media
+    publishedOn: "2025-06-16"
+    accessedOn: "2026-12-13"
+  - title: "Hacker stellen Daten von 130'000 UBS-Angestellten ins Darknet"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2025-06-19/hacker-stellen-daten-von-130000-ubs-angestellten-ins-darknet
+    kind: media
+    publishedOn: "2025-06-19"
+    accessedOn: "2026-12-13"
+  - title: "Chain IQ, UBS Data Stolen in Ransomware Attack"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/chain-iq-ubs-data-stolen-in-ransomware-attack/
+    kind: media
+    publishedOn: "2025-06-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

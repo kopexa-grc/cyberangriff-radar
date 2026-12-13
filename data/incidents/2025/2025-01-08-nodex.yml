@@ -1,0 +1,69 @@
+id: 2025-01-08-nodex
+organization: nodex
+title:
+  de: Zerstörung der Netzinfrastruktur des Internetanbieters Nodex
+  en: Destruction of the network infrastructure of the internet provider Nodex
+summary:
+  de: >-
+    Der russische Internetanbieter Nodex bestätigte laut CERT-EU am 8. Januar
+    2025, dass sein Netz bei einem Angriff zerstört wurde. Laut SecurityAffairs
+    sprach das Unternehmen im Netzwerk VKontakte von einem geplanten Angriff
+    auf seine Netzinfrastruktur in der Nacht, der vermutlich aus der Ukraine
+    kam. Die Dienste des Anbieters fielen aus; Nodex erklärte, die Systeme aus
+    Sicherungskopien wiederherzustellen, und meldete später, der Netzkern sei
+    wiederhergestellt. Die Gruppe Ukrainian Cyber Alliance bekannte sich zu
+    dem Angriff und erklärte, Daten entwendet und Systeme gelöscht zu haben.
+  en: >-
+    According to CERT-EU, the Russian internet provider Nodex confirmed on 8
+    January 2025 that its network had been destroyed in an attack. According
+    to SecurityAffairs, the company spoke on the network VKontakte of a
+    planned overnight attack on its network infrastructure that presumably
+    came from Ukraine. The provider's services failed; Nodex said it was
+    restoring systems from backups and later reported that the network core
+    had been restored. The group Ukrainian Cyber Alliance claimed
+    responsibility for the attack and said it had taken data and wiped
+    systems.
+disclosedOn: "2025-01-08"
+occurred:
+  from: "2025-01-07"
+attackTypes: [other, unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der Angriff fand laut SecurityAffairs unter Berufung auf NetBlocks in der
+      Nacht des 7. Januar 2025 statt; betroffen waren Festnetz- und
+      Mobilfunkdienste. Den Diebstahl von Daten behauptet nur die Gruppe; eine
+      Bestätigung durch Nodex nennen die Quellen nicht. Die Dauer des Ausfalls
+      nennen die Quellen nicht. Cyber Management Alliance datiert den Vorfall
+      auf den 7. Januar 2025.
+    en: >-
+      According to SecurityAffairs, citing NetBlocks, the attack took place on
+      the night of 7 January 2025; fixed-line and mobile services were
+      affected. The theft of data is claimed only by the group; the sources do
+      not mention a confirmation by Nodex. The sources do not state how long
+      the outage lasted. Cyber Management Alliance dates the incident to 7
+      January 2025.
+actor:
+  name: Ukrainian Cyber Alliance
+  attributedBy: Ukrainian Cyber Alliance (own claim), as reported by CERT-EU
+sources:
+  - title: "Ukrainian Cyber Alliance destroyed the connectivity of Russian ISP Nodex"
+    publisher: SecurityAffairs
+    url: https://securityaffairs.com/172846/hacktivism/ukrainian-cyber-alliance-destroyed-russian-isp-nodex.html
+    kind: media
+    publishedOn: "2025-01-09"
+    accessedOn: "2026-12-13"
+  - title: "Cyber Brief 25-02 - January 2025"
+    publisher: CERT-EU
+    url: https://www.cert.europa.eu/publications/threat-intelligence/cb25-02/
+    kind: authority
+    publishedOn: "2025-02-03"
+    accessedOn: "2026-12-13"
+  - title: "January 2025: Recent Cyber Attacks, Data Breaches, Ransomware Attacks"
+    publisher: Cyber Management Alliance
+    url: https://www.cm-alliance.com/cybersecurity-blog/january-2025-recent-cyber-attacks-data-breaches-ransomware-attacks
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

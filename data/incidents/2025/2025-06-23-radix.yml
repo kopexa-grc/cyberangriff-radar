@@ -1,0 +1,82 @@
+id: 2025-06-23-radix
+organization: radix
+title:
+  de: Ransomware-Angriff auf die Gesundheitsstiftung Radix
+  en: Ransomware attack on the health foundation Radix
+summary:
+  de: >-
+    Die Schweizerische Gesundheitsstiftung Radix mit Hauptsitz in Zürich
+    bestätigte einen Cyberangriff vom 16. Juni 2025; Netzwoche berichtete
+    darüber am 23. Juni 2025. Nach Angaben der Stiftung wurde ein Abfluss von
+    Daten festgestellt und diverse Daten wurden verschlüsselt; alle Daten
+    liegen unbeschädigt auf Backups vor. Der Weg des Angriffs war nach Angaben
+    von Radix Gegenstand der Ermittlungen. Die Bundesverwaltung teilte am 30.
+    Juni 2025 mit, dass die gestohlenen Daten im Darknet veröffentlicht wurden
+    und dass zu den Kunden von Radix verschiedene Verwaltungseinheiten des
+    Bundes gehören. Auf Systeme der Bundesverwaltung hatten die Angreifer nach
+    Angaben des Bundes zu keinem Zeitpunkt Zugriff.
+  en: >-
+    The Swiss health foundation Radix, headquartered in Zurich, confirmed a
+    cyberattack of 16 June 2025; Netzwoche reported on it on 23 June 2025.
+    According to the foundation, an exfiltration of data was detected and
+    various data was encrypted; all data is available undamaged on backups.
+    According to Radix, the way the attack was carried out was under
+    investigation. The Federal Administration announced on 30 June 2025 that
+    the stolen data had been published on the dark web and that Radix's
+    customers include various administrative units of the Confederation.
+    According to the federal government, the attackers did not have access to
+    systems of the Federal Administration at any time.
+disclosedOn: "2025-06-23"
+occurred:
+  from: "2025-06-16"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Art und Umfang der betroffenen Daten nennen die Quellen nicht. Die
+      Gruppe Sarcoma gab laut Netzwoche und The Record an, 2 Terabyte Daten
+      entwendet zu haben; das ist eine Angabe der Angreifer. Welche
+      Bundesstellen und welche Daten betroffen sind, wurde laut Mitteilung des
+      Bundes vom 30. Juni 2025 noch abgeklärt. Ob Radix über ein Lösegeld
+      verhandelt hat, ist laut The Record nicht bekannt. Die vorliegende
+      Fassung der Mitteilung von Radix ist auf den 24. Juni 2025 datiert.
+    en: >-
+      The sources do not state the type and volume of the affected data.
+      According to Netzwoche and The Record, the Sarcoma group claimed to have
+      stolen 2 terabytes of data; this is a figure given by the attackers.
+      According to the federal government's release of 30 June 2025, it was
+      still being clarified which federal units and which data are affected.
+      According to The Record, it is not known whether Radix negotiated over a
+      ransom. The available version of Radix's statement is dated 24 June
+      2025.
+actor:
+  name: Sarcoma
+  attributedBy: Bundesamt für Cybersicherheit laut Netzwoche; Radix laut The Record
+sources:
+  - title: "Informationen zum Cyberangriff auf RADIX vom 16. Juni 2025"
+    publisher: RADIX Schweizerische Gesundheitsstiftung
+    url: https://www.radix.ch/media/0ehilxsq/informationen-zum-cyberangriff-auf-radix-20250624.pdf
+    kind: organization
+    publishedOn: "2025-06-24"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattack on Radix: Federal Administration data also affected"
+    publisher: Schweizerische Bundesverwaltung
+    url: https://www.admin.ch/en/newnsb/T5AZeWNEPFGe
+    kind: authority
+    publishedOn: "2025-06-30"
+    accessedOn: "2026-12-13"
+  - title: "Update: Hacker stellen Daten der Stiftung Radix ins Darknet"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2025-06-23/radix-bestaetigt-cyberangriff-mit-schwerwiegenden-folgen
+    kind: media
+    publishedOn: "2025-06-23"
+    accessedOn: "2026-12-13"
+  - title: "Swiss nonprofit health organization breached by Sarcoma ransomware group"
+    publisher: The Record
+    url: https://therecord.media/sarcoma-ransomware-breach-swiss-healthcare-nonprofit-radix
+    kind: media
+    publishedOn: "2025-06-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

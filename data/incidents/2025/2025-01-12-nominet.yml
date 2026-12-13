@@ -1,0 +1,62 @@
+id: 2025-01-12-nominet
+organization: nominet
+title:
+  de: Eindringen in das Netzwerk über eine Zero-Day-Lücke in Ivanti-VPN-Software
+  en: Network intrusion through a zero-day vulnerability in Ivanti VPN software
+summary:
+  de: >-
+    Die britische Domain-Registry Nominet informierte ihre Kunden im Januar
+    2025 über ein unbefugtes Eindringen in ihr Netzwerk, wie Help Net Security
+    am 13. Januar 2025 unter Berufung auf ISPreview berichtete. Laut der
+    Kundenmitteilung nutzten die Angreifer eine Zero-Day-Schwachstelle in
+    VPN-Software von Ivanti aus, über die Beschäftigte aus der Ferne auf
+    Systeme zugreifen; Help Net Security nennt die Schwachstelle
+    CVE-2025-0282. Nominet bemerkte die verdächtige Aktivität demnach in der
+    ersten Januarwoche 2025. Nach Angaben des Unternehmens gab es bis dahin
+    keine Hinweise auf einen Datenabfluss und keine Hintertüren im Netzwerk;
+    die Untersuchung dauerte an. Nominet spielte die Patches von Ivanti ein
+    und richtete zusätzliche Schutzmaßnahmen ein.
+  en: >-
+    The UK domain registry Nominet informed its customers in January 2025 of
+    an unauthorized intrusion into its network, as Help Net Security reported
+    on 13 January 2025, citing ISPreview. According to the customer notice,
+    the attackers exploited a zero-day vulnerability in VPN software from
+    Ivanti that employees use to access systems remotely; Help Net Security
+    names the vulnerability as CVE-2025-0282. According to the report, Nominet
+    noticed the suspicious activity in the first week of January 2025.
+    According to the company, there was no evidence of a data leak and no
+    backdoors on the network up to that point; the investigation was ongoing.
+    Nominet applied the patches from Ivanti and put additional safeguards in
+    place.
+disclosedOn: "2025-01-12"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Nach Angaben von Nominet gab es zum Zeitpunkt der Kundenmitteilung keine
+      Hinweise auf einen Datenabfluss. Die Kundenmitteilung selbst lag nicht
+      vor; ihr Inhalt ist nach Help Net Security wiedergegeben. CM-Alliance
+      führt den Vorfall unter dem 12. Januar 2025; Help Net Security zufolge
+      ging die Mitteilung Ende der Vorwoche an die Kunden.
+    en: >-
+      According to Nominet, there was no evidence of a data leak at the time of
+      the customer notice. The customer notice itself was not available; its
+      content is given as reported by Help Net Security. CM-Alliance lists the
+      incident under 12 January 2025; according to Help Net Security, the
+      notice was sent to customers late in the preceding week.
+sources:
+  - title: "UK domain registry Nominet breached via Ivanti zero-day"
+    publisher: Help Net Security
+    url: https://www.helpnetsecurity.com/2025/01/13/uk-domain-registry-nominet-breached-via-ivanti-zero-day/
+    kind: media
+    publishedOn: "2025-01-13"
+    accessedOn: "2026-12-13"
+  - title: "January 2025: Recent Cyber Attacks, Data Breaches, Ransomware Attacks"
+    publisher: CM-Alliance
+    url: https://www.cm-alliance.com/cybersecurity-blog/january-2025-recent-cyber-attacks-data-breaches-ransomware-attacks
+    kind: media
+    publishedOn: "2025-02-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

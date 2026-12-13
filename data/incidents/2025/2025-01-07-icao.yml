@@ -1,0 +1,64 @@
+id: 2025-01-07-icao
+organization: icao
+title:
+  de: Diebstahl von Bewerberdaten aus der Recruiting-Datenbank
+  en: Theft of applicant data from the recruitment database
+summary:
+  de: >-
+    Die Internationale Zivilluftfahrtorganisation (ICAO) meldete laut CERT-EU
+    am 7. Januar 2025 einen möglichen Sicherheitsvorfall, nachdem ein Akteur
+    namens Natohub den Diebstahl von Bewerberdaten behauptet hatte. Laut The
+    Register bestätigte die ICAO am 8. Januar 2025, dass 42.000 Datensätze aus
+    ihrer Recruiting-Datenbank gestohlen wurden. Betroffen sind nach Angaben
+    der Organisation Bewerbungsdaten aus dem Zeitraum von April 2016 bis Juli
+    2024, darunter Namen, E-Mail-Adressen, Geburtsdaten und Angaben zum
+    beruflichen Werdegang. Finanzdaten, Passwörter, Passdaten und hochgeladene
+    Dokumente sind laut ICAO nicht betroffen, ebenso keine weiteren Systeme.
+  en: >-
+    According to CERT-EU, the International Civil Aviation Organization (ICAO)
+    reported a potential security incident on 7 January 2025 after an actor
+    calling itself Natohub had claimed the theft of applicant data. According
+    to The Register, ICAO confirmed on 8 January 2025 that 42,000 records were
+    stolen from its recruitment database. According to the organization,
+    application data from the period from April 2016 to July 2024 is affected,
+    including names, email addresses, dates of birth and employment history.
+    According to ICAO, financial information, passwords, passport details and
+    uploaded documents are not affected, nor are any other systems.
+disclosedOn: "2025-01-07"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      The Register und CERT-EU nennen 42.000 Datensätze aus den Jahren 2016 bis
+      2024; die Zahl der betroffenen Personen nennen die Quellen nicht. Die
+      ICAO wollte die Betroffenen nach deren Identifizierung direkt
+      benachrichtigen. Den Zeitpunkt des Zugriffs nennen die Quellen nicht.
+    en: >-
+      The Register and CERT-EU state 42,000 records from the years 2016 to
+      2024; the sources do not give the number of people affected. ICAO
+      intended to notify those affected directly once they were identified.
+      The sources do not state when the access took place.
+actor:
+  name: Natohub
+  attributedBy: Natohub (own claim), as reported by CERT-EU
+sources:
+  - title: "UN's aviation agency confirms attack on recruitment database"
+    publisher: The Register
+    url: https://www.theregister.com/2025/01/08/uns_aviation_agency_confirms_attack/
+    kind: media
+    publishedOn: "2025-01-08"
+    accessedOn: "2026-12-13"
+  - title: "Cyber Brief 25-02 - January 2025"
+    publisher: CERT-EU
+    url: https://www.cert.europa.eu/publications/threat-intelligence/cb25-02/
+    kind: authority
+    publishedOn: "2025-02-03"
+    accessedOn: "2026-12-13"
+  - title: "January 2025: Recent Cyber Attacks, Data Breaches, Ransomware Attacks"
+    publisher: Cyber Management Alliance
+    url: https://www.cm-alliance.com/cybersecurity-blog/january-2025-recent-cyber-attacks-data-breaches-ransomware-attacks
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

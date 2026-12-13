@@ -1,0 +1,63 @@
+id: 2025-06-18-viasat
+organization: viasat
+title:
+  de: Unbefugter Zugriff auf Systeme von Viasat
+  en: Unauthorized access to Viasat systems
+summary:
+  de: >-
+    Das Satellitenkommunikationsunternehmen Viasat bestätigte am 18. Juni 2025
+    einen unbefugten Zugriff über ein kompromittiertes Gerät. Zuvor hatte
+    Bloomberg berichtet, Viasat gehöre zu den Opfern der China zugeschriebenen
+    Spionagekampagne Salt Typhoon gegen Telekommunikationsanbieter. Nach
+    Angaben des Unternehmens ergab die Untersuchung mit einem externen
+    Sicherheitsdienstleister keine Hinweise auf Auswirkungen auf Kunden; der
+    Vorfall gilt aus Sicht des Unternehmens als behoben. Viasat arbeitet nach
+    eigenen Angaben mit Regierungsstellen zusammen und nannte keine weiteren
+    Einzelheiten.
+  en: >-
+    The satellite communications company Viasat confirmed on 18 June 2025
+    unauthorized access through a compromised device. Bloomberg had previously
+    reported that Viasat was among the victims of the Salt Typhoon espionage
+    campaign against telecommunications providers, which is attributed to
+    China. According to the company, the investigation with an external
+    cybersecurity partner found no evidence of any impact on customers; the
+    company believes the incident has been remediated. Viasat says it is
+    working with government partners and gave no further details.
+disclosedOn: "2025-06-18"
+attackTypes: [unauthorized-access, espionage]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Zeitpunkt des Zugriffs, betroffene Systeme und Daten nennen die Quellen
+      nicht. Die Zuordnung zu Salt Typhoon stammt aus dem Bloomberg-Bericht;
+      laut Via Satellite hat Viasat selbst den Zugriff bestätigt, die
+      Zuordnung aber nicht.
+    en: >-
+      The sources do not state the time of the access or the systems and data
+      affected. The attribution to Salt Typhoon comes from the Bloomberg
+      report; according to Via Satellite, Viasat itself confirmed the access
+      but not the attribution.
+actor:
+  name: Salt Typhoon
+  attributedBy: Bloomberg, as reported by Via Satellite; CERT-EU
+sources:
+  - title: "Cyber Brief 25-07 - June 2025"
+    publisher: CERT-EU
+    url: https://cert.europa.eu/publications/threat-intelligence/cb25-07/
+    kind: authority
+    publishedOn: "2025-07-01"
+    accessedOn: "2026-12-13"
+  - title: "Viasat Confirms 'Unauthorized Access' After Bloomberg Report of Salt Typhoon Impact"
+    publisher: Via Satellite
+    url: https://www.satellitetoday.com/cybersecurity/2025/06/18/viasat-confirms-unauthorized-access-after-bloomberg-report-of-salt-typhoon-impact/
+    kind: media
+    publishedOn: "2025-06-18"
+    accessedOn: "2026-12-13"
+  - title: "23rd June – Threat Intelligence Report"
+    publisher: Check Point Research
+    url: https://research.checkpoint.com/2025/23rd-june-threat-intelligence-report/
+    kind: researcher
+    publishedOn: "2025-06-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"
