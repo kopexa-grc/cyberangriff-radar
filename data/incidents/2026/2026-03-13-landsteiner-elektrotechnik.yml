@@ -1,0 +1,64 @@
+id: 2026-03-13-landsteiner-elektrotechnik
+organization: landsteiner-elektrotechnik
+title:
+  de: Unbefugter Zugriff auf einen Server von Landsteiner Elektrotechnik
+  en: Unauthorized access to a server of Landsteiner Elektrotechnik
+summary:
+  de: >-
+    Die Landsteiner Elektrotechnik GmbH aus Klaus in Vorarlberg informiert auf
+    ihrer Website über einen Sicherheitsvorfall: Am 22. Februar 2026 wurde
+    festgestellt, dass sich Unbefugte Zugriff auf den Server des Unternehmens
+    verschafft haben. Nach Angaben des Unternehmens sind möglicherweise Namen,
+    E-Mail-Adressen, Anschriften und Telefonnummern betroffen;
+    Kreditkartendaten oder Passwörter flossen nicht ab. Das Unternehmen
+    erklärte, die Lücke geschlossen, die Datenschutzbehörde informiert und
+    Anzeige bei der Polizei erstattet zu haben. Laut dem Dienst Dexpose
+    behauptete die Ransomware-Gruppe LockBit 5.0 am 13. März 2026 einen
+    Angriff auf das Unternehmen.
+  en: >-
+    Landsteiner Elektrotechnik GmbH, based in Klaus in Vorarlberg, informs on
+    its website about a security incident: on 22 February 2026 it was found
+    that unauthorized persons had gained access to the company's server.
+    According to the company, names, email addresses, postal addresses and
+    telephone numbers may be affected; no credit card data or passwords were
+    exfiltrated. The company said it had closed the gap, informed the data
+    protection authority and filed a report with the police. According to the
+    service Dexpose, the ransomware group LockBit 5.0 claimed an attack on the
+    company on 13 March 2026.
+disclosedOn: "2026-03-13"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Mitteilung des Unternehmens trägt kein Veröffentlichungsdatum; sie
+      nennt nur den 22. Februar 2026 als Tag der Feststellung. Als Tag des
+      Bekanntwerdens ist deshalb der früheste belegte öffentliche Hinweis
+      eingetragen, die von Dexpose berichtete Behauptung der Gruppe LockBit
+      5.0 vom 13. März 2026. Das Unternehmen selbst nennt weder eine
+      Tätergruppe noch Ransomware oder eine Verschlüsselung; dass die
+      Behauptung denselben Vorfall betrifft, ist nicht bestätigt. Ob Daten
+      tatsächlich abgeflossen sind und wie viele Personen betroffen sind,
+      nennt die Mitteilung nicht.
+    en: >-
+      The company's notice carries no publication date; it only gives 22
+      February 2026 as the day of discovery. The day of disclosure entered is
+      therefore the earliest evidenced public reference, the claim by the
+      group LockBit 5.0 of 13 March 2026 as reported by Dexpose. The company
+      itself names neither a group nor ransomware or encryption; that the
+      claim concerns the same incident has not been confirmed. The notice does
+      not say whether data was actually exfiltrated or how many people are
+      affected.
+sources:
+  - title: "Wichtige Sicherheitsinformation von Landsteiner Elektrotechnik GmbH"
+    publisher: Landsteiner Elektrotechnik
+    url: https://www.landsteiner.net/index.php
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "LockBit 5.0 Strikes Landsteiner Electrotechnik in Austria"
+    publisher: Dexpose
+    url: https://www.dexpose.io/lockbit-5-0-strikes-landsteiner-electrotechnik-in-austria/
+    kind: researcher
+    publishedOn: "2026-03-14"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"
