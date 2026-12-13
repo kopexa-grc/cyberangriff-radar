@@ -12,7 +12,9 @@ summary:
     von Tamedia und Ringier, die ihre Inhalte vorübergehend frei zugänglich
     machten. Nach Angaben von OneLog verwaltet die Plattform nur Login-Daten,
     weitere Daten waren nach damaligem Kenntnisstand nicht betroffen. OneLog
-    stand mit den Behörden in der Schweiz und der EU in Kontakt.
+    stand mit den Behörden in der Schweiz und der EU in Kontakt. Laut OneLog vom
+    23. Dezember 2024 verschafften sich die Täter trotz Multi-Faktor-Authentifizierung
+    Zugang zur Cloud-Infrastruktur; OneLog geht von einem Sabotageakt aus.
   en: >-
     From 24 October 2024, logging in and registering via OneLog, the shared
     login platform of Swiss media companies, was not possible because of a
@@ -21,11 +23,13 @@ summary:
     temporarily made their content freely accessible. According to OneLog, the
     platform manages only login data, and no other data was affected as far as
     was known at the time. OneLog was in contact with the authorities in
-    Switzerland and the EU.
+    Switzerland and the EU. According to OneLog's update of 23 December 2024,
+    the perpetrators gained access to the cloud infrastructure despite
+    multi-factor authentication; OneLog assumes an act of cyber sabotage.
 disclosedOn: "2024-10-25"
 occurred:
   from: "2024-10-24"
-attackTypes: [other]
+attackTypes: [unauthorized-access]
 status: confirmed
 impact:
   operationsDisrupted: true
@@ -54,5 +58,11 @@ sources:
     url: https://www.srf.ch/news/schweiz/anmeldung-nicht-mehr-moeglich-hackerangriff-verursacht-login-probleme-bei-schweizer-medien
     kind: media
     publishedOn: "2024-10-25"
+    accessedOn: "2026-12-13"
+  - title: "OneLog provides further information after security incident"
+    publisher: OneLog (published by TX Group)
+    url: https://tx.group/news-events/detail/onelog-provides-further-information-after-the-security-incident/
+    kind: organization
+    publishedOn: "2024-12-23"
     accessedOn: "2026-12-13"
 reviewedAt: "2026-12-13"

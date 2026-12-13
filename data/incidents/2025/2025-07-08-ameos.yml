@@ -13,7 +13,9 @@ summary:
     Angriff identifiziert und vorsorglich alle digitalen Systeme abgeschaltet.
     Die Versorgung der Patienten und Bewohner war nach Angaben des
     Unternehmens zu jeder Zeit sichergestellt. Die digitalen medizinischen
-    Anwendungen waren laut der Mitteilung bereits wieder in Betrieb.
+    Anwendungen waren laut der Mitteilung bereits wieder in Betrieb. Laut
+    Ärzteblatt vom 27. August 2025 erklärte Ameos später, die Angreifer hätten
+    auch Daten von Patienten und Beschäftigten erlangt.
   en: >-
     On 8 July 2025, an IT outage at facilities of the hospital group Ameos in
     Germany became known; according to Lübecker Nachrichten, a spokesperson
@@ -23,11 +25,12 @@ summary:
     shut down all digital systems as a precaution. According to the company,
     the care of patients and residents was ensured at all times. According to
     the release, the digital medical applications were already back in
-    operation.
+    operation. According to Ärzteblatt of 27 August 2025, Ameos later stated
+    that the attackers had also obtained data of patients and employees.
 disclosedOn: "2025-07-08"
 occurred:
   from: "2025-07"
-attackTypes: [other]
+attackTypes: [data-breach]
 status: reported
 impact:
   operationsDisrupted: true
@@ -68,5 +71,11 @@ sources:
     url: https://www.lemagit.fr/actualites/366627554/Cyberhebdo-du-11-juillet-2025-la-France-en-premiere-ligne
     kind: media
     publishedOn: "2025-07-11"
+    accessedOn: "2026-12-13"
+  - title: "Auch Patientendaten bei Hackerangriff auf Ameos betroffen"
+    publisher: Deutsches Ärzteblatt
+    url: https://www.aerzteblatt.de/news/auch-patientendaten-bei-hackerangriff-auf-ameos-betroffen-1f05eba8-8bf0-40f4-92e4-632c908c19fc
+    kind: media
+    publishedOn: "2025-08-27"
     accessedOn: "2026-12-13"
 reviewedAt: "2026-12-13"
