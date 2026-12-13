@@ -1,0 +1,126 @@
+name: Daily research
+
+# Searches for newly disclosed incidents and proposes them as a pull request.
+# Needs the repository secret ANTHROPIC_API_KEY. Nothing reaches main, and so
+# the website, before a person merges the pull request.
+
+on:
+  schedule:
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: Days to look back, counted from today
+        default: "3"
+
+permissions: {}
+
+concurrency:
+  group: research
+  cancel-in-progress: false
+
+jobs:
+  # Runs the agent with a read-only token. Its only output is a patch.
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: read
+    outputs:
+      changed: ${{ steps.patch.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - id: brief
+        env:
+          DAYS: ${{ inputs.days || '3' }}
+        run: |
+          case "$DAYS" in ''|*[!0-9]*) echo "days must be a number"; exit 1;; esac
+          today=$(date -u +%F)
+          from=$(date -u -d "$today -$DAYS days" +%F)
+          {
+            echo "prompt<<BRIEF_END_7f3a"
+            cat automation/daily-research.md
+            echo
+            echo "## This run"
+            echo
+            echo "Today is $today. Research window: $from to $today (inclusive)."
+            echo "BRIEF_END_7f3a"
+          } >> "$GITHUB_OUTPUT"
+      - uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ github.token }}
+          prompt: ${{ steps.brief.outputs.prompt }}
+          claude_args: |
+            --model claude-sonnet-5-5
+            --max-turns 300
+            --permission-mode default
+            --allowedTools "WebSearch,WebFetch,Read,Glob,Grep,Write,Edit,Bash(node src/cli.mjs:*),Bash(ls:*)"
+      - id: patch
+        run: |
+          git add -A data
+          if git diff --cached --quiet -- data; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git diff --cached --binary -- data > radar.patch
+            cp automation/run-report.md run-report.md 2>/dev/null || echo "No report written." > run-report.md
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.patch.outputs.changed == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: research
+          path: |
+            radar.patch
+            run-report.md
+          retention-days: 14
+
+  # Applies the patch to data/ only, validates the whole dataset and opens the
+  # pull request. The agent never holds a token that can write.
+  propose:
+    needs: research
+    if: needs.research.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/download-artifact@v4
+        with:
+          name: research
+          path: ${{ runner.temp }}/research
+      - name: Apply changes to data/ only
+        run: |
+          git apply --index --include='data/*' "$RUNNER_TEMP/research/radar.patch"
+          if git diff --cached --name-only | grep -qv '^data/'; then
+            echo "The patch touches files outside data/"; exit 1
+          fi
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - name: Open pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branch="research/$(date -u +%F)-${GITHUB_RUN_ID}"
+          count=$(git diff --cached --name-only -- data/incidents | wc -l)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git commit -q -m "data: add incidents found by the daily research"
+          git push -q origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "Daily research $(date -u +%F): $count incident file(s)" \
+            --body-file "$RUNNER_TEMP/research/run-report.md"

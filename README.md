@@ -54,3 +54,11 @@ npm test
 - Subsidiaries are separate organizations with a `parent`, so counts stay
   separate and can still be totalled per group.
 - The year of an incident is the year it became public (`disclosedOn`).
+
+## Daily research
+
+`.github/workflows/research.yml` runs once a day (and on demand). An agent
+follows `automation/daily-research.md`, searches for newly disclosed incidents
+and writes records. A second job applies its changes to `data/` only, validates
+the whole dataset and opens a pull request. Nothing is published before a
+person merges it. The workflow needs the repository secret `ANTHROPIC_API_KEY`.
