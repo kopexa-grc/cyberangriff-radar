@@ -94,6 +94,24 @@ export function crossCheck(organizations, incidents) {
   return problems;
 }
 
+/**
+ * Incidents per month of disclosure, oldest first, with the count per attack
+ * type. An incident with several attack types counts once in `total` and once
+ * under each type. Precomputed so consumers need not derive it.
+ */
+export function monthlyStats(incidents) {
+  const months = new Map();
+  for (const incident of incidents) {
+    const month = incident.disclosedOn.slice(0, 7);
+    const entry = months.get(month) ?? { month, total: 0, attackTypes: {} };
+    entry.total += 1;
+    for (const type of incident.attackTypes)
+      entry.attackTypes[type] = (entry.attackTypes[type] ?? 0) + 1;
+    months.set(month, entry);
+  }
+  return [...months.values()].sort((a, b) => a.month.localeCompare(b.month));
+}
+
 /** Load, validate and assemble the whole dataset. Throws with every problem found. */
 export async function loadDataset(root, now = new Date()) {
   const problems = [];
@@ -130,6 +148,7 @@ export async function loadDataset(root, now = new Date()) {
       sourceKinds: taxonomy.SOURCE_KINDS,
       relatedRoles: taxonomy.RELATED_ROLES,
     },
+    stats: { months: monthlyStats(incidents.map(({ record }) => record)) },
     organizations: organizations
       .map(({ record }) => record)
       .sort((a, b) => a.slug.localeCompare(b.slug)),

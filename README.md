@@ -31,7 +31,8 @@ https://kopexa-grc.github.io/cyberangriff-radar/v1/radar.json
 ```
 
 It contains `schemaVersion`, `generatedAt`, the vocabularies, all organizations
-and all incidents (newest disclosure first). The website reads this file and
+all incidents (newest disclosure first) and `stats.months`, the precomputed
+number of incidents per month of disclosure and attack type. The website reads this file and
 refreshes itself; adding a record needs no website deployment. Breaking changes
 to the format get a new version folder.
 

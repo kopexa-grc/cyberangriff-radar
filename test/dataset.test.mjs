@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import path from "node:path";
 import { test } from "node:test";
-import { crossCheck, loadDataset } from "../src/dataset.mjs";
+import { crossCheck, loadDataset, monthlyStats } from "../src/dataset.mjs";
 import { incidentSchema } from "../src/schema.mjs";
 
 const root = path.resolve(import.meta.dirname, "..", "data");
@@ -98,4 +98,26 @@ test("references and double counting are checked across records", () => {
     "duplicate source",
   ])
     assert.match(problems, new RegExp(expected));
+});
+
+test("monthly statistics count an incident once per month and once per attack type", () => {
+  const stats = monthlyStats([
+    { disclosedOn: "2026-02-03", attackTypes: ["ransomware", "data-breach"] },
+    { disclosedOn: "2026-02-20", attackTypes: ["ransomware"] },
+    { disclosedOn: "2025-12-31", attackTypes: ["ddos"] },
+  ]);
+  assert.deepEqual(stats, [
+    { month: "2025-12", total: 1, attackTypes: { ddos: 1 } },
+    {
+      month: "2026-02",
+      total: 2,
+      attackTypes: { ransomware: 2, "data-breach": 1 },
+    },
+  ]);
+});
+
+test("the published statistics add up to the incidents", async () => {
+  const dataset = await loadDataset(root);
+  const total = dataset.stats.months.reduce((sum, m) => sum + m.total, 0);
+  assert.equal(total, dataset.incidents.length);
 });
