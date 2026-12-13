@@ -1,0 +1,95 @@
+id: 2026-10-28-bithumb
+organization: bithumb
+title:
+  de: Unbefugter Zugriff auf das interne Groupware-System von Bithumb
+  en: Unauthorized access to Bithumb's internal groupware system
+summary:
+  de: >-
+    Am 28. Oktober 2026 wurde bekannt, dass ein Unbefugter von außen auf das
+    interne mobile Groupware-System der südkoreanischen Kryptobörse Bithumb
+    zugegriffen hat. Das Unternehmen bemerkte den Zugriff laut Medienberichten
+    am 27. Oktober 2026 und meldete ihn am selben Tag der Korea Internet &
+    Security Agency und der Datenschutzbehörde PIPC. Am 29. Oktober 2026
+    nannte Bithumb laut SBS in einer Mitteilung auf seiner Website 6.444
+    betroffene Kunden, davon 844 mit offen einsehbaren Daten wie Namen,
+    Mobilfunknummern, E-Mail-Adressen, Einwohnerregistrierungsnummern,
+    Führerscheinnummern, Kontonummern und Ausweiskopien, sowie 715 betroffene
+    Führungskräfte und Beschäftigte. Laut SecurityWeek vom 27. November 2026
+    erklärte Bithumb später, es seien mehr Personen und mehr Datenarten
+    betroffen als zunächst gemeldet und die Angreifer hätten mehr als zwei
+    Wochen Zugriff gehabt. Nach Angaben des Unternehmens ist das System vom
+    Handelssystem und von den Kundenvermögen getrennt.
+  en: >-
+    On 28 October 2026 it became public that an unauthorized external party
+    had accessed the internal mobile groupware system of the South Korean
+    cryptocurrency exchange Bithumb. According to media reports, the company
+    noticed the access on 27 October 2026 and reported it on the same day to
+    the Korea Internet & Security Agency and the Personal Information
+    Protection Commission. On 29 October 2026, according to SBS, Bithumb
+    stated in a notice on its website that 6,444 customers were affected, 844
+    of them with openly readable data such as names, mobile numbers, email
+    addresses, resident registration numbers, driver's licence numbers,
+    account numbers and copies of ID cards, as well as 715 affected executives
+    and employees. According to SecurityWeek of 27 November 2026, Bithumb
+    later said that more people and more types of data were affected than
+    first reported and that the attackers had access for more than two weeks.
+    According to the company, the system is separate from the trading system
+    and from customer assets.
+disclosedOn: "2026-10-28"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Stand 29. Oktober 2026 laut SBS und ForkLog: 6.444 Kunden, davon 5.600
+      mit verschlüsselt abgeflossenen und 844 mit offen einsehbaren Daten,
+      sowie 715 Führungskräfte, Beschäftigte und Mitarbeiter von
+      Partnerunternehmen. Die später von Bithumb genannten höheren Zahlen
+      geben die geöffneten Quellen nicht wieder. Zunächst hieß es, der Zugriff
+      habe am 27. Oktober 2026 rund eine Stunde gedauert; laut SecurityWeek
+      waren es nach späterer Angabe von Bithumb mehr als zwei Wochen, ein
+      Anfangsdatum nennt die Quelle nicht. Betroffen war laut ForkLog die
+      Anwendung DaouOffice des Herstellers Daou Technology.
+    en: >-
+      As of 29 October 2026 according to SBS and ForkLog: 6,444 customers,
+      5,600 of them with data taken in encrypted form and 844 with openly
+      readable data, as well as 715 executives, employees and staff of partner
+      companies. The opened sources do not give the higher figures Bithumb
+      stated later. At first the access was said to have lasted about one hour
+      on 27 October 2026; according to SecurityWeek, Bithumb later said it was
+      more than two weeks, and the source gives no start date. According to
+      ForkLog, the affected application was DaouOffice by the vendor Daou
+      Technology.
+sources:
+  - title: "Bithumb internal mobile system hacked, probing personal data leak scope"
+    publisher: Digital Today
+    url: https://www.digitaltoday.co.kr/en/view/120428/bithumb-internal-mobile-system-hacked-probing-personal-data-leak-scope
+    kind: media
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+  - title: "Bithumb discloses data leak after internal system breach: Report"
+    publisher: Cointelegraph
+    url: https://cointelegraph.com/news/bithumb-discloses-data-leak-after-internal-system-breach-report
+    kind: media
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+  - title: "Bithumb Hack Compromises Customer Account Numbers and ID Copies"
+    publisher: SBS News
+    url: https://news.sbs.co.kr/english/endPagePrintPopup.do?news_id=N1008821954
+    kind: media
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "Bithumb Confirms Data Breach Affecting 844 Customers"
+    publisher: ForkLog
+    url: https://forklog.com/en/bithumb-confirms-data-breach-affecting-844-customers/
+    kind: media
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/
+    kind: media
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

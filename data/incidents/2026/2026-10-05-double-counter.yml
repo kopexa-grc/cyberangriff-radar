@@ -1,0 +1,95 @@
+id: 2026-10-05-double-counter
+organization: double-counter
+title:
+  de: Unbefugter Zugriff auf Cloud-Systeme und Datenbanken von Double Counter
+  en: Unauthorized access to cloud systems and databases of Double Counter
+summary:
+  de: >-
+    Der Betreiber des Discord-Sicherheitsbots Double Counter, Tellter SAS,
+    veröffentlichte am 5. Oktober 2026 einen Bericht über einen Angriff vom 4.
+    Oktober 2026. Nach Angaben des Unternehmens gelangte der Angreifer über
+    eine Schwachstelle in einem Analysewerkzeug auf einem stillgelegten Server
+    an eine Administratorsitzung und an den Schlüssel eines Dienstkontos mit
+    Administratorrechten. Er kopierte etwa 12 GB aus einer Datenbank und
+    veröffentlichte mit dem Token des Bots auf rund 50 großen Discord-Servern
+    Einladungen zu einem eigenen Server. Betroffen sind laut Bericht unter
+    anderem Discord-Nutzerkennungen, IP-Adressen, E-Mail-Adressen und
+    Kundendatensätze eines Zahlungsdienstleisters; Discord-Passwörter und
+    vollständige Kartennummern sind nicht betroffen. Das Unternehmen meldete
+    den Vorfall am 5. Oktober 2026 der französischen Datenschutzbehörde CNIL
+    und erstattete am 21. Oktober 2026 Strafanzeige bei der Staatsanwaltschaft
+    Paris.
+  en: >-
+    Tellter SAS, the operator of the Discord security bot Double Counter,
+    published a report on 5 October 2026 about an attack on 4 October 2026.
+    According to the company, the attacker used a vulnerability in an
+    analytics tool on a retired server to obtain an administrator session and
+    the key of a service account with administrator rights. The attacker
+    copied about 12 GB from a database and used the bot's token to post
+    invitations to a server of their own in about 50 large Discord servers.
+    According to the report, Discord user IDs, IP addresses, email addresses
+    and customer records of a payment provider are among the affected data;
+    Discord passwords and full card numbers are not affected. The company
+    notified the French data protection authority CNIL on 5 October 2026 and
+    filed a criminal complaint with the Paris public prosecutor on 21 October
+    2026.
+disclosedOn: "2026-10-05"
+occurred:
+  from: "2026-10-04"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt nur gerundete Angaben: Discord-Nutzerkennungen und
+      Nutzernamen von etwa 28 Millionen Konten sowie IP-Adressen und grobe
+      Standortdaten von etwa 27 Millionen Konten (jeweils teilweise kopiert und
+      als offengelegt behandelt), Hashwerte des User-Agents von etwa 25
+      Millionen Konten und E-Mail-Adressen von etwa 1,0 Millionen Konten
+      (kopiert) sowie Datensätze von etwa 5.000 Kunden beim
+      Zahlungsdienstleister (kopiert und teilweise veröffentlicht). Ein
+      vollständiger Datenbankexport von 5,0 GB wurde erstellt, aber nicht
+      heruntergeladen. Der Bot war am 4. Oktober 2026 mehrfach zeitweise
+      außer Betrieb und wurde um 19:19 Uhr mit neuen Zugangsdaten
+      wiederhergestellt. Laut Bericht sondierte der Angreifer die Systeme
+      bereits ab dem 3. Oktober 2026. Laut Cyber Security News gab es über
+      einen gestohlenen Stripe-Schlüssel betrügerische Abbuchungen von 7.316
+      US-Dollar, und Have I Been Pwned führt rund 275.000 E-Mail-Adressen aus
+      veröffentlichten Daten.
+    en: >-
+      The company gives rounded figures only: Discord user IDs and usernames
+      of about 28 million accounts and IP addresses and coarse geolocation of
+      about 27 million accounts (each partly copied and treated as exposed),
+      user-agent hashes of about 25 million accounts and email addresses of
+      about 1.0 million accounts (copied), and records of about 5,000
+      customers at the payment provider (copied and partly published). A full
+      database export of 5.0 GB was created but not downloaded. The bot was
+      temporarily out of service several times on 4 October 2026 and was
+      restored with new credentials at 19:19. According to the report, the
+      attacker had probed the systems from 3 October 2026. According to Cyber
+      Security News, a stolen Stripe key enabled fraudulent charges of 7,316
+      US dollars, and Have I Been Pwned lists roughly 275,000 email addresses
+      from published data.
+sources:
+  - title: "Security Incident Report — 4 October 2026"
+    publisher: Double Counter
+    url: https://doublecounter.gg/blog/security-incident-october-2026
+    kind: organization
+    publishedOn: "2026-10-05"
+    accessedOn: "2026-12-13"
+  - title: "Discord Users' Data Exposed in Security Bot Double Counter Security Breach"
+    publisher: Cyber Security News
+    url: https://cybersecuritynews.com/discord-users-data-exposed/
+    kind: media
+    publishedOn: "2026-10-07"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheitssplitter: Atlassian CVE-2026-21589, NiUS-Leak, ccTLD-Registry-Hacks etc."
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/10/08/sicherheitssplitter-atlassian-cve-2026-21589-nius-leak-cctld-registry-hacks-etc/
+    kind: media
+    publishedOn: "2026-10-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

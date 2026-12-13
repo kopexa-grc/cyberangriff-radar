@@ -1,0 +1,97 @@
+id: 2026-10-15-aomei
+organization: aomei
+title:
+  de: Manipulation der Update-Server von AOMEI Backupper zur Verteilung von Schadsoftware
+  en: Tampering with the update servers of AOMEI Backupper to distribute malware
+summary:
+  de: >-
+    Die Google Threat Intelligence Group und Mandiant berichteten am 15.
+    Oktober 2026, dass Angreifer zwischen April und Juli 2026 die
+    Update-Infrastruktur des Softwareherstellers AOMEI Technology manipuliert
+    haben. Konfigurationsdateien auf dem Update-Server wurden jeweils für
+    etwa fünf bis zehn Minuten so verändert, dass die Backup-Software AOMEI
+    Backupper ein Paket mit Schadsoftware nachlud; beobachtet wurden
+    Zeitfenster am 28. Mai, 16. Juli und 20. Juli 2026. Verteilt wurden laut
+    Google der Downloader CROSSROAD, die Backdoor SHINYROAD und eine
+    veränderte Fassung des Fernwartungsprogramms Radmin. AOMEI bestätigte die
+    Manipulation in einer Stellungnahme vom 19. Oktober 2026 und erklärte, den
+    Update-Dienst auf einen neuen Server verlegt und mit Version 8.5.1 die
+    Updates von Werbehinweisen getrennt zu haben. Google ordnet die Aktivität
+    einer als UNC7017 geführten Gruppe zu.
+  en: >-
+    The Google Threat Intelligence Group and Mandiant reported on 15 October
+    2026 that attackers tampered with the update infrastructure of the
+    software vendor AOMEI Technology between April and July 2026.
+    Configuration files on the update server were altered for about five to
+    ten minutes at a time so that the backup software AOMEI Backupper
+    downloaded a package containing malware; windows were observed on 28 May,
+    16 July and 20 July 2026. According to Google, the downloader CROSSROAD,
+    the backdoor SHINYROAD and a modified version of the remote administration
+    tool Radmin were distributed. AOMEI confirmed the tampering in a statement
+    of 19 October 2026 and said it had moved the update service to a new
+    server and, with version 8.5.1, separated updates from marketing
+    notifications. Google attributes the activity to a cluster it tracks as
+    UNC7017.
+disclosedOn: "2026-10-15"
+occurred:
+  from: "2026-04"
+  to: "2026-07"
+attackTypes: [supply-chain, malware]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Eine Zahl betroffener Nutzer nennt keine Quelle; AOMEI prüft nach
+      eigenen Angaben noch, welche Nutzer gefährdet sind. Google nennt
+      betroffene Organisationen aus IT-Dienstleistung, Telekommunikation und
+      Hochschulen in elf Ländern, darunter Portugal, Spanien und die Schweiz,
+      und hält weitere Betroffene für wahrscheinlich. Laut Google war auch
+      das Fernzugriffsprogramm AnyViewer von dem manipulierten Update-Ablauf
+      betroffen; die Stellungnahme von AOMEI nennt nur AOMEI Backupper.
+      ManageEngine entdeckte die Aktivität am 28. Mai 2026 und informierte
+      AOMEI am 7. Juni 2026, Mandiant am 17. Juli 2026.
+    en: >-
+      No source gives a number of affected users; AOMEI says it is still
+      assessing which users are at risk. Google names affected organizations
+      in IT services, telecommunications and higher education in eleven
+      countries, including Portugal, Spain and Switzerland, and considers
+      further victims likely. According to Google, the remote access tool
+      AnyViewer was also affected by the tampered update flow; AOMEI's
+      statement names only AOMEI Backupper. ManageEngine detected the activity
+      on 28 May 2026 and notified AOMEI on 7 June 2026, Mandiant on 17 July
+      2026.
+actor:
+  name: UNC7017
+  attributedBy: Google Threat Intelligence Group
+sources:
+  - title: "Statement on Ephemeral Tampering with the AOMEI Backupper Update Server"
+    publisher: AOMEI
+    url: https://www.aomeitech.com/company/investigating-ephemeral-tampering.html
+    kind: organization
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+  - title: "Investigating Ephemeral Supply Chain Tampering"
+    publisher: Google Threat Intelligence Group
+    url: https://cloud.google.com/blog/topics/threat-intelligence/investigating-ephemeral-supply-chain-tampering?hl=en
+    kind: researcher
+    publishedOn: "2026-10-15"
+    accessedOn: "2026-12-13"
+  - title: "AOMEI Backupper supply-chain compromise: Investigation and analysis"
+    publisher: ManageEngine
+    url: https://www.manageengine.com/threat-analysis-lab/aomei-backupper-supply-chain-compromise.html
+    kind: researcher
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+  - title: "Attackers Tampered with AOMEI Backupper's Update Servers for Minutes to Deliver a Backdoor"
+    publisher: The Hacker News
+    url: https://thehackernews.com/2026/10/attackers-tampered-with-aomei.html
+    kind: media
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+  - title: "Kompromittierte AOMEI Update-Server lieferten von Mai bis Juni 2026 Malware"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/10/22/kompromittierte-aomei-update-server-lieferten-von-mai-bis-juni-2026-malware/
+    kind: media
+    publishedOn: "2026-10-22"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

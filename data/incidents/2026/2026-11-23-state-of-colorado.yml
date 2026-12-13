@@ -1,0 +1,79 @@
+id: 2026-11-23-state-of-colorado
+organization: state-of-colorado
+title:
+  de: Unbefugter Zugriff auf Dokumente in der App myColorado
+  en: Unauthorized access to documents in the myColorado app
+summary:
+  de: >-
+    Das Office of Information Technology (OIT) des Gouverneurs von Colorado
+    teilte laut StateScoop und Government Technology am 23. November 2026 mit,
+    dass ein unbefugter Nutzer auf Daten der staatlichen App myColorado
+    zugreifen konnte. Nach Angaben des Bundesstaats zeigte die App am späten
+    Abend des 18. November 2026 ungewöhnliche Nutzungsmuster; daraufhin wurde
+    sie vollständig abgeschaltet. Betroffen sind vor allem Dokumente im Bereich
+    „myCards and Documents“, darunter PDFs und Fotos von Fahrzeugzulassungen,
+    Reisepässen und Versicherungskarten; Zahlungsdaten waren nach Angaben des
+    Bundesstaats nicht betroffen. Betroffene werden per Post benachrichtigt.
+    Nach dem Stand vom 7. Dezember 2026 steht der digitale Ausweis für
+    bestehende Nutzer wieder zur Verfügung, weitere Funktionen blieben
+    abgeschaltet.
+  en: >-
+    According to StateScoop and Government Technology, the Colorado Governor's
+    Office of Information Technology (OIT) announced on 23 November 2026 that
+    an unauthorized user had been able to access data of the state's myColorado
+    app. According to the state, the app showed unusual usage patterns late in
+    the evening of 18 November 2026, whereupon it was taken down entirely. The
+    incident primarily involves documents in the "myCards and Documents"
+    section, including PDFs and photos of vehicle registrations, passports and
+    insurance cards; according to the state, payment information was not
+    involved. Affected individuals are notified by mail. As of 7 December 2026
+    the digital ID was available again for existing users, while further
+    features remained switched off.
+disclosedOn: "2026-11-23"
+occurred:
+  from: "2026-11-18"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der Bundesstaat schätzt, dass Daten von rund 100.000 Nutzern betroffen
+      sind, und kündigt an, die Zahl gegebenenfalls zu präzisieren; die App hat
+      etwa 2,1 Millionen Nutzer. Am 23. November 2026 hatte das OIT laut
+      StateScoop und Government Technology noch 50.000 bis 150.000 Personen
+      genannt. Ob Dokumente heruntergeladen wurden, wie der Zugriff gelang und
+      wer dahintersteht, nennen die Quellen nicht.
+    en: >-
+      The state estimates that the data of roughly 100,000 users was involved
+      and says the figure may be refined; the app has about 2.1 million users.
+      On 23 November 2026, according to StateScoop and Government Technology,
+      OIT had still stated 50,000 to 150,000 individuals. The sources do not
+      say whether documents were downloaded, how the access was gained or who
+      is behind it.
+sources:
+  - title: "myColorado: Latest Outage Update"
+    publisher: State of Colorado
+    url: https://mycolorado.gov/
+    kind: organization
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+  - title: "Colorado mobile ID app hacked, app shut down amid investigation"
+    publisher: StateScoop
+    url: https://statescoop.com/colorado-mobile-id-app-hacked-app-shut-down-amid-investigation/
+    kind: media
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+  - title: "Colorado Takes myColorado App Offline After Cyber Incident"
+    publisher: Government Technology
+    url: https://www.govtech.com/security/colorado-takes-mycolorado-app-offline-after-cyber-incident
+    kind: media
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+  - title: "Colorado Working to Notify 100K Users After App Breach"
+    publisher: Government Technology
+    url: https://www.govtech.com/security/colorado-working-to-notify-100k-users-after-app-breach
+    kind: media
+    publishedOn: "2026-11-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

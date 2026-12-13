@@ -1,0 +1,68 @@
+id: 2026-11-19-old-dominion-university
+organization: old-dominion-university
+title:
+  de: Unbefugter Zugriff auf Daten in einem Umfrage- und Anmeldewerkzeug
+  en: Unauthorized access to data in a survey and registration tool
+summary:
+  de: >-
+    Die Old Dominion University in Norfolk im US-Bundesstaat Virginia
+    informierte laut Class Action U mit einem auf den 19. November 2026
+    datierten Schreiben Betroffene über einen Datenschutzvorfall. Nach Angaben
+    der Universität wurde sie um den 24. Oktober 2026 auf einen möglichen
+    Datendiebstahl aufmerksam; Kriminelle hätten eine nicht dokumentierte
+    Schwachstelle in einer Anwendung ausgenutzt, mit der Online-Umfragen
+    erstellt und Rückmeldungen zu Veranstaltungen entgegengenommen werden.
+    Betroffen sein können Namen, Adressen, Geburtsdaten und weitere Angaben
+    aus Antworten und Anhängen. Wann der Zugriff begann, nennt das Schreiben
+    laut Class Action U nicht.
+  en: >-
+    According to Class Action U, Old Dominion University in Norfolk in the US
+    state of Virginia notified affected individuals of a data breach in a
+    letter dated 19 November 2026. According to the university, it was alerted
+    to potential data theft on or about 24 October 2026; criminals had
+    exploited an undocumented vulnerability in an application used to create
+    online surveys and receive RSVPs. Names, addresses, dates of birth and
+    further information from responses and attachments may be affected.
+    According to Class Action U, the letter does not say when the access
+    began.
+disclosedOn: "2026-11-19"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  peopleAffected: 1855
+  note:
+    de: >-
+      Die Zahl von 1.855 Betroffenen stammt laut Class Action U aus dem
+      Bericht des Generalstaatsanwalts von Indiana, der als Datum des Vorfalls
+      den 24. Oktober 2026 führt. Die Ransomware-Gruppe Qilin führte die
+      Universität laut BreachNews ab dem 23. November 2026 auf ihrer
+      Leak-Seite; ob diese Behauptung mit dem gemeldeten Vorfall
+      zusammenhängt, ist nach den Quellen nicht bestätigt, und die Universität
+      hat sich dazu nicht geäußert.
+    en: >-
+      According to Class Action U, the figure of 1,855 affected individuals
+      comes from the report of the Indiana Attorney General, which lists 24
+      October 2026 as the breach date. According to BreachNews, the ransomware
+      group Qilin listed the university on its leak site from 23 November
+      2026; according to the sources it is not confirmed whether this claim
+      is connected to the notified incident, and the university has not
+      commented on it.
+sources:
+  - title: "Old Dominion University Data Breach"
+    publisher: Class Action U
+    url: https://classactionu.org/current-data-breaches/old-dominion-university/
+    kind: media
+    accessedOn: "2026-12-13"
+  - title: "Qilin Ransomware Gang Claims Old Dominion University Attack and Sets Data Leak Countdown"
+    publisher: BreachNews
+    url: https://breachnews.com/ransomware/qilin-ransomware-old-dominion-university-claim/
+    kind: media
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+  - title: "Old Dominion University: data in a survey and event registration tool accessed"
+    publisher: now-hacked.com
+    url: https://now-hacked.com/en/incidents/40896
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

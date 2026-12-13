@@ -1,0 +1,75 @@
+id: 2026-09-24-bromcom
+organization: bromcom
+title:
+  de: Unbefugter Zugriff auf SSO-Registrierungsdaten von Schulen
+  en: Unauthorized access to SSO registration data of schools
+summary:
+  de: >-
+    Der britische Anbieter von Schulsoftware Bromcom stellte nach eigenen
+    Angaben am 6. September 2026 nach Meldungen über Anmeldeprobleme einen
+    Vorfall fest, bei dem ein unbefugter Dritter vorübergehend auf einen
+    begrenzten Teil des Netzwerks zugriff und per Skript Daten aus einer
+    älteren Komponente zur Registrierung für Single Sign-on abrief. Betroffen
+    sind nach Angaben des Unternehmens E-Mail-Adressen von Konten von
+    Beschäftigten und Schülern; Passwörter und Authentifizierungstoken waren
+    nicht betroffen, das Schulverwaltungssystem blieb unberührt. Laut The
+    Register wurde der Vorfall erstmals am 24. September 2026 durch einen
+    Forenbeitrag eines Bromcom-Kontos öffentlich. Have I Been Pwned nahm am
+    23. November 2026 rund 355.000 E-Mail-Adressen aus dem Vorfall auf.
+  en: >-
+    According to its own statement, the UK school software provider Bromcom
+    identified an incident on 6 September 2026 following reports of sign-in
+    problems, in which an unauthorized third party temporarily accessed a
+    limited part of its network and used a script to retrieve data from a
+    legacy component for single sign-on registration. According to the
+    company, email addresses of staff and pupil accounts are affected;
+    passwords and authentication tokens were not affected, and the school
+    management information system was not touched. According to The Register,
+    the incident first became public on 24 September 2026 through a forum post
+    by a Bromcom account. Have I Been Pwned added about 355,000 email addresses
+    from the incident on 23 November 2026.
+disclosedOn: "2026-09-24"
+occurred:
+  from: "2026-09"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Bromcom nennt keine Zahl betroffener Personen oder Schulen. Have I Been
+      Pwned nennt rund 355.000 eindeutige E-Mail-Adressen (355,1 Tsd.) und
+      zusätzlich Referenznummern der SSO-Registrierung. Laut The Register
+      umfassen die Daten außerdem den genutzten SSO-Anbieter sowie
+      Registrierungs- und letzte Anmeldedaten. Den Zeitpunkt des Zugriffs
+      nennt Bromcom nicht; Have I Been Pwned datiert den Vorfall auf September
+      2026. Die britische Datenschutzbehörde ICO hat Bromcom nach eigenen
+      Angaben als Auftragsverarbeiter nicht selbst informiert.
+    en: >-
+      Bromcom gives no number of affected people or schools. Have I Been Pwned
+      states about 355,000 unique email addresses (355.1k) and additionally
+      SSO registration reference numbers. According to The Register, the data
+      also includes the SSO provider used as well as registration and last
+      sign-in dates. Bromcom does not state when the access took place; Have I
+      Been Pwned dates the incident to September 2026. According to its own
+      statement, Bromcom as a data processor did not itself notify the UK data
+      protection authority ICO.
+sources:
+  - title: "SSO Personal Data Breach FAQs"
+    publisher: Bromcom
+    url: https://docs.bromcom.com/knowledge-base/sso-personal-data-breach-faqs/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Legacy sign-on service comes back to bite school software provider Bromcom"
+    publisher: The Register
+    url: https://www.theregister.com/security/2026/10/06/legacy-sign-on-service-comes-back-to-bite-school-software-provider-bromcom/5301156
+    kind: media
+    publishedOn: "2026-10-06"
+    accessedOn: "2026-12-13"
+  - title: "Bromcom Data Breach"
+    publisher: Have I Been Pwned
+    url: https://haveibeenpwned.com/Breach/Bromcom
+    kind: researcher
+    publishedOn: "2026-11-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

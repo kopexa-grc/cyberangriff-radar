@@ -1,0 +1,75 @@
+id: 2026-12-09-la-bonne-app
+organization: la-bonne-app
+title:
+  de: Zugriff auf Mitgliederdaten des Treueprogramms La Bonne App bei einem Dienstleister
+  en: Access to member data of the loyalty programme La Bonne App at a service provider
+summary:
+  de: >-
+    Das französische Restaurant-Treueprogramm La Bonne App informierte seine
+    Mitglieder per E-Mail über eine Datenschutzverletzung vom 29. Oktober
+    2026; Cyberattaque.org berichtete darüber am 9. Dezember 2026. Nach
+    Angaben des Unternehmens ermöglichte ein IT-Vorfall bei einem seiner
+    Dienstleister den Zugriff auf bestimmte personenbezogene Daten der
+    Mitgliedskonten. Eingesehen worden sein können Vor- und Nachname,
+    Geburtsdatum, Telefonnummer, E-Mail-Adresse, Angaben zum Treuekonto
+    (Punktestand, Vorteile, bevorzugtes Restaurant) und, soweit angegeben,
+    die Postanschrift. Bankdaten und Passwörter sind nach Angaben des
+    Unternehmens nicht betroffen. Das Unternehmen meldete den Vorfall am 4.
+    November 2026 der Datenschutzbehörde CNIL.
+  en: >-
+    The French restaurant loyalty programme La Bonne App informed its members
+    by email about a data breach of 29 October 2026; Cyberattaque.org
+    reported on it on 9 December 2026. According to the company, an IT
+    incident at one of its service providers allowed access to certain
+    personal data of the member accounts. First and last name, date of birth,
+    phone number, email address, loyalty account information (points balance,
+    benefits, preferred restaurant) and, where provided, the postal address
+    may have been viewed. According to the company, bank data and passwords
+    are not affected. The company reported the incident to the data
+    protection authority CNIL on 4 November 2026.
+disclosedOn: "2026-12-09"
+occurred:
+  from: "2026-10-29"
+attackTypes: [data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl der Betroffenen und den Namen des Dienstleisters nennen die
+      Quellen nicht. Die E-Mail trägt kein Datum und nennt die Meldung an die
+      CNIL vom 4. November 2026; wann sie verschickt wurde, ist laut
+      Cyberattaque.org unbekannt. Der Tag der Bekanntgabe folgt daher dem
+      Bericht vom 9. Dezember 2026. Bonjour la fuite führt den Vorfall als
+      bestätigt unter dem 29. Oktober 2026, dem Tag des Vorfalls. Laut
+      Cyberattaque.org ist La Bonne App das Treueprogramm von Bertrand
+      Franchise für die Marken Au Bureau, Hippopotamus, Léon, Le Paradis du
+      Fruit und Volfoni.
+    en: >-
+      The sources do not state the number of people affected or the name of
+      the service provider. The email carries no date and mentions the report
+      to the CNIL of 4 November 2026; according to Cyberattaque.org it is
+      unknown when it was sent. The day of disclosure therefore follows the
+      report of 9 December 2026. Bonjour la fuite lists the incident as
+      confirmed under 29 October 2026, the day of the incident. According to
+      Cyberattaque.org, La Bonne App is the loyalty programme of Bertrand
+      Franchise for the brands Au Bureau, Hippopotamus, Léon, Le Paradis du
+      Fruit and Volfoni.
+sources:
+  - title: "La Bonne App: Benachrichtigung der Mitglieder (Bildschirmfoto)"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/bonne-app.png
+    kind: researcher
+    accessedOn: "2026-12-13"
+  - title: "La Bonne App piratée : les données des clients d’Au Bureau, Hippopotamus et Léon exposées"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/cyberattaque-la-bonne-app-piratee-les-donnees-des-clients-dau-bureau-hippopotamus-et-leon-exposees/
+    kind: media
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

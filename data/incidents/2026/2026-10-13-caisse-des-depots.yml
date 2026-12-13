@@ -1,0 +1,71 @@
+id: 2026-10-13-caisse-des-depots
+organization: caisse-des-depots
+title:
+  de: Unbefugter Zugriff auf Arbeitgeberkonten der Plattform PEP's der Caisse des Dépôts
+  en: Unauthorized access to employer accounts on the Caisse des Dépôts platform PEP's
+summary:
+  de: >-
+    Die Plattform PEP's der Caisse des Dépôts für öffentliche Arbeitgeber wurde
+    laut Cyberattaque.org am 13. Oktober 2026 aus Sicherheitsgründen
+    vorübergehend geschlossen. Als Grund nannte die Mitteilung auf der Website
+    der Rentenkasse CNRACL vom 19. Oktober 2026 einen unrechtmäßigen Zugriff
+    auf die PEP's-Konten einiger Arbeitgeber, der durch Social Engineering
+    möglich wurde. Die Unterbrechung diente demnach den nötigen Prüfungen und
+    der Verstärkung der Sicherheitsmaßnahmen. Die Plattform ist seit dem 19.
+    Oktober 2026 wieder erreichbar; der Zugang über Net-entreprises und die
+    Neuregistrierung blieben vorübergehend geschlossen.
+  en: >-
+    According to Cyberattaque.org, the Caisse des Dépôts platform PEP's for
+    public employers was temporarily closed for security reasons on 13 October
+    2026. The notice on the website of the pension fund CNRACL of 19 October
+    2026 gave as the reason illegitimate access to the PEP's accounts of a few
+    employers, made possible by social engineering. According to the notice,
+    the interruption served to carry out the necessary checks and to reinforce
+    security measures. The platform has been accessible again since 19 October
+    2026; access via Net-entreprises and new registrations remained temporarily
+    closed.
+disclosedOn: "2026-10-13"
+attackTypes: [account-takeover, unauthorized-access]
+vector: social-engineering
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Arbeitgeber, den Zeitpunkt des Zugriffs und die
+      einsehbaren Daten nennt die Mitteilung nicht; einen Datenabfluss hat die
+      Caisse des Dépôts laut Cyberattaque.org nicht bestätigt. Den Tag der
+      Schließung (13. Oktober 2026) nennt nur Cyberattaque.org; die Ursache
+      wurde demnach drei Tage später genannt. Am 22. Oktober 2026 wurde laut
+      Cyberattaque.org eine der Rentenkasse Ircantec zugeschriebene Datenbank
+      zum Verkauf angeboten; ein Zusammenhang mit den PEP's-Konten ist laut dem
+      Portal nicht belegt.
+    en: >-
+      The notice does not state the number of employers affected, the time of
+      the access or the data that could be viewed; according to
+      Cyberattaque.org, the Caisse des Dépôts has not confirmed any data
+      exfiltration. The day of the closure (13 October 2026) is given only by
+      Cyberattaque.org; according to it, the cause was stated three days
+      later. On 22 October 2026, according to Cyberattaque.org, a database
+      attributed to the pension fund Ircantec was offered for sale; according
+      to the outlet, there is no evidence of a link to the PEP's accounts.
+sources:
+  - title: "Incident de sécurité : PEP's est à nouveau accessible"
+    publisher: CNRACL (Caisse des Dépôts)
+    url: https://www.cnracl.retraites.fr/employeur/actualites/incident-de-securite-peps-est-nouveau-accessible
+    kind: organization
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+  - title: "Caisse des Dépôts : des comptes PEP's d'employeurs publics compromis"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/cyberattaque-caisse-des-depots-des-comptes-peps-demployeurs-publics-compromis/
+    kind: media
+    publishedOn: "2026-10-23"
+    accessedOn: "2026-12-13"
+  - title: "Ircantec : les données de plus de 450 000 affiliés revendiquées après une cyberattaque"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/cyberattaque-ircantec-une-nouvelle-fuite/
+    kind: media
+    publishedOn: "2026-10-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

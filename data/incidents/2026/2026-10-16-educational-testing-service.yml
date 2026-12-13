@@ -1,0 +1,66 @@
+id: 2026-10-16-educational-testing-service
+organization: educational-testing-service
+title:
+  de: Abfluss von Schülerdaten kalifornischer öffentlicher Schulen über einen SFTP-Server
+  en: Student data of California public schools copied through an SFTP site
+summary:
+  de: >-
+    Das kalifornische Bildungsministerium (California Department of Education)
+    begann laut The Record am 16. Oktober 2026, Familien über einen
+    Datenabfluss bei seinem Prüfungsdienstleister Educational Testing Service
+    (ETS) zu informieren. Nach Angaben von ETS kopierten Angreifer vom 22. Mai
+    bis zum 18. September 2026 Schülerdaten über einen SFTP-Server; ETS
+    entdeckte den Vorfall am 25. September 2026, sperrte das verwendete Konto
+    und nahm den Server vom Netz. Betroffen sind laut The Record derzeitige
+    und ehemalige Schüler, die seit 2023 an öffentlichen Schulen in
+    Kalifornien eingeschrieben waren, mit Namen, Geburtsdaten, Adressen,
+    Schule, Klassenstufe, Schülerkennungen, Angaben zu Behinderungen und
+    Testergebnissen. Nach Angaben des Ministeriums fand ETS bislang keine
+    Hinweise auf eine Veröffentlichung der Daten.
+  en: >-
+    According to The Record, the California Department of Education began
+    notifying families on 16 October 2026 about a data breach at its
+    assessment contractor Educational Testing Service (ETS). According to ETS,
+    attackers copied student data through an SFTP site from 22 May to 18
+    September 2026; ETS discovered the incident on 25 September 2026, disabled
+    the account used and took the site offline. According to The Record,
+    current and former students enrolled in California public schools since
+    2023 are affected, with names, dates of birth, addresses, school, grade
+    level, student identifiers, disability status and test results. According
+    to the department, ETS has so far found no evidence that the data was made
+    public.
+disclosedOn: "2026-10-16"
+occurred:
+  from: "2026-05-22"
+  to: "2026-09-18"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt The Record nicht. Der Bericht verweist
+      darauf, dass an öffentlichen Schulen in Kalifornien im Schuljahr 2025
+      mehr als 5,7 Millionen Schüler eingeschrieben waren; das ist eine
+      Einschreibungszahl, keine Angabe zum Vorfall. Betroffen sind außerdem
+      Schüler, die seit 2006 eine kalifornische Schule ohne bestätigten
+      Schulwechsel verlassen haben. Bis zur Veröffentlichung des Berichts
+      hatte sich keine Gruppe zu dem Angriff bekannt.
+    en: >-
+      The Record gives no number of affected people. The report notes that
+      California public schools enrolled more than 5.7 million students in the
+      2025 school year; this is an enrollment figure, not a figure for the
+      incident. Students who left a California school since 2006 without a
+      confirmed transfer are also affected. No group had claimed
+      responsibility by the time the report was published.
+related:
+  - organization: california-department-of-education
+    role: customer
+sources:
+  - title: "California warns all public school students of data stolen in contractor breach"
+    publisher: The Record
+    url: https://therecord.media/california-warns-all-public-school-students-of-data-breach
+    kind: media
+    publishedOn: "2026-10-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

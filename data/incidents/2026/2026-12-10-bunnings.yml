@@ -1,0 +1,66 @@
+id: 2026-12-10-bunnings
+organization: bunnings
+title:
+  de: Unbefugter Zugriff auf Datenbank mit Kunden- und Lieferantendaten
+  en: Unauthorized access to a database with customer and supplier data
+summary:
+  de: >-
+    Der Mutterkonzern Wesfarmers teilte am 10. Dezember 2026 der australischen
+    Börse ASX mit, dass Bunnings einen unbefugten Zugriff eines Dritten auf
+    eine Datenbank des Unternehmens festgestellt hat. Nach ersten
+    Untersuchungen wurde laut Wesfarmers auf rund 70.000 Datensätze von Kunden
+    und Lieferanten zugegriffen. Betroffen sind Namen, E-Mail-Adressen und in
+    einigen Fällen Telefonnummern. Kreditkartendaten, Geburtsdaten,
+    Transaktionsverläufe und Passwörter wurden nach Angaben von Wesfarmers
+    nicht abgerufen, der Geschäftsbetrieb war nicht beeinträchtigt. Bunnings
+    erklärte laut ABC News, die Schwachstelle sei behoben und betroffene Kunden
+    und Lieferanten würden direkt informiert.
+  en: >-
+    The parent company Wesfarmers informed the Australian stock exchange ASX on
+    10 December 2026 that Bunnings had identified unauthorized access by a
+    third party to a company database. According to Wesfarmers, initial
+    investigations indicate that about 70,000 customer and supplier records
+    were accessed. Names, email addresses and in some cases phone numbers are
+    affected. According to Wesfarmers, credit card information, dates of birth,
+    transaction history and passwords were not accessed, and business
+    operations were not disrupted. According to ABC News, Bunnings said the
+    vulnerability had been remediated and affected customers and suppliers
+    were being contacted directly.
+disclosedOn: "2026-12-10"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Wesfarmers nennt nach ersten Untersuchungen rund 70.000 Datensätze von
+      Kunden und Lieferanten; die Zahl ist gerundet und vorläufig. Den
+      Zeitpunkt des Zugriffs nennen die Quellen nicht. Die Mitteilungen von
+      Wesfarmers und Bunnings selbst konnten nicht geöffnet werden; die Angaben
+      stammen aus Medienberichten, die sie zitieren.
+    en: >-
+      Wesfarmers states about 70,000 customer and supplier records based on
+      initial investigations; the figure is rounded and preliminary. The
+      sources do not state when the access took place. The statements by
+      Wesfarmers and Bunnings themselves could not be opened; the information
+      comes from media reports quoting them.
+sources:
+  - title: "Bunnings reveals cyber attack to ASX in latest Aussie company targeted: 'Remain alert'"
+    publisher: Yahoo Finance Australia
+    url: https://au.finance.yahoo.com/news/bunnings-reveals-cyber-attack-to-asx-in-latest-aussie-company-targeted-remain-alert-084821768.html
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "Australia cyber attacks: Vulnerability found in Microsoft — as it happened"
+    publisher: ABC News
+    url: https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "What you need to know today about the hacks on Australian businesses"
+    publisher: ABC News
+    url: https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

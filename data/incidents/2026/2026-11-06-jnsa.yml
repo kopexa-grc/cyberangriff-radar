@@ -1,0 +1,59 @@
+id: 2026-11-06-jnsa
+organization: jnsa
+title:
+  de: Unbefugter Zugriff auf einen Online-Dienst zur Prüfung von Sicherheitswissen
+  en: Unauthorized access to an online security awareness check service
+summary:
+  de: >-
+    Die Japan Network Security Association (JNSA) teilte am 6. November 2026 in
+    einer ersten Meldung mit, dass sie am 4. November 2026 einen unbefugten
+    Zugriff Dritter auf ihren „Information Security Understanding Check
+    Service“ festgestellt hat. Nach Angaben des Verbands könnten dabei
+    personenbezogene Daten von Nutzern abgeflossen sein, darunter Namen,
+    Unternehmensnamen und E-Mail-Adressen der registrierten Administratoren
+    sowie Kennungen und gehashte Passwörter der Nutzer. Der Zugriff könnte nach
+    bisherigem Stand am Abend des 30. Oktober 2026 begonnen haben. Der Verband
+    stellte den Dienst ein und untersucht den Vorfall mit einem externen
+    Dienstleister; der Einbruchsweg ist noch nicht geklärt.
+  en: >-
+    The Japan Network Security Association (JNSA) announced in a first report
+    on 6 November 2026 that on 4 November 2026 it had detected unauthorized
+    access by a third party to its "Information Security Understanding Check
+    Service". According to the association, personal data of users may have
+    been leaked, including names, company names and email addresses of
+    registered administrators as well as IDs and hashed passwords of users.
+    Based on the investigation so far, the access may have begun on the evening
+    of 30 October 2026. The association suspended the service and is
+    investigating the incident with an external specialist; the intrusion
+    route has not yet been determined.
+disclosedOn: "2026-11-06"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der Verband rechnet mit bis zu 15.128 betroffenen Datensätzen; Zahl und
+      Umfang können sich nach seinen Angaben noch ändern. Ein Abfluss ist nicht
+      bestätigt, sondern gilt als möglich. Der Beginn am Abend des 30. Oktober
+      2026 ist ebenfalls als Möglichkeit angegeben. Die Meldung an die
+      Datenschutzkommission war für den 6. November 2026 vorgesehen.
+    en: >-
+      The association expects up to 15,128 affected records; according to it,
+      the number and scope may still change. A leak is not confirmed but
+      considered possible. The start on the evening of 30 October 2026 is
+      likewise stated as a possibility. The report to the Personal Information
+      Protection Commission was planned for 6 November 2026.
+sources:
+  - title: "不正アクセスによる「情報セキュリティ理解度チェックサービス」からの利用者個人情報漏えいの恐れに関するお知らせ（第一報）"
+    publisher: Japan Network Security Association
+    url: https://www.jnsa.org/dl/annual/20261106.pdf
+    kind: organization
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+  - title: "Japan data breaches, early November 2026"
+    publisher: DIGI DINOS
+    url: https://digidinos.com/introduction/24/japan-data-breaches-early-november-2026
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

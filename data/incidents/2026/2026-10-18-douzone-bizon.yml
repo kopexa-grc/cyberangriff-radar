@@ -1,0 +1,82 @@
+id: 2026-10-18-douzone-bizon
+organization: douzone-bizon
+title:
+  de: Unbefugter Zugriff auf einen Entwicklungsserver von Douzone Bizon
+  en: Unauthorized access to a development server of Douzone Bizon
+summary:
+  de: >-
+    Der südkoreanische Softwarehersteller Douzone Bizon gab am 18. Oktober
+    2026 auf seiner Website einen Sicherheitsvorfall auf einem
+    Entwicklungsserver bekannt. Nach Angaben des Unternehmens griff eine
+    unbekannte Person am 15. Oktober 2026 über das VPN-Konto eines
+    Beschäftigten unbefugt auf interne Systeme zu und rief Daten ab. Möglich
+    ist demnach ein Abfluss personenbezogener Daten, die Kunden der
+    Buchhaltungs- und Steuersoftware Smart A 10 dem Unternehmen anvertraut
+    haben: Namen, die letzten sechs Ziffern der Einwohnerregistrierungsnummer
+    und Kontonummern (jeweils verschlüsselt), Adressen, Mobilfunknummern und
+    E-Mail-Adressen. Das Unternehmen sperrte das VPN-Konto und die verwendete
+    ausländische IP-Adresse und meldete den Vorfall der Korea Internet and
+    Security Agency und der Datenschutzkommission.
+  en: >-
+    The South Korean software vendor Douzone Bizon announced a security
+    incident on a development server on its website on 18 October 2026.
+    According to the company, an unidentified person used an employee's VPN
+    account on 15 October 2026 to access internal systems without
+    authorization and to retrieve data. According to the notice, personal data
+    that customers of the accounting and tax software Smart A 10 entrusted to
+    the company may have been leaked: names, the last six digits of the
+    resident registration number and account numbers (both encrypted),
+    addresses, mobile phone numbers and email addresses. The company blocked
+    the VPN account and the overseas IP address used and reported the incident
+    to the Korea Internet and Security Agency and the Personal Information
+    Protection Commission.
+disclosedOn: "2026-10-18"
+occurred:
+  from: "2026-10-15"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Das Unternehmen spricht von einem möglichen, nicht von einem bestätigten
+      Datenabfluss; den genauen Zeitpunkt eines Abflusses, die betroffenen
+      Kunden und die Zahl der betroffenen Personen nennt es nicht. Ob der
+      Vorfall mit dem am 23. Oktober 2026 bekannt gegebenen Vorfall beim
+      APO-Backup-Dienst zusammenhängt, prüfte das Unternehmen nach eigenen
+      Angaben noch. Das Wissenschafts- und IKT-Ministerium kündigte laut
+      Dailysecu am 26. Oktober 2026 eine Untersuchung durch ein gemeinsames
+      Team aus Behörden und Privatwirtschaft an.
+    en: >-
+      The company speaks of a possible, not a confirmed data leak; it does not
+      state the exact time of a leak, the affected customers or the number of
+      people affected. According to the company, it was still checking whether
+      the incident is related to the incident at the APO backup service
+      announced on 23 October 2026. According to Dailysecu, the Ministry of
+      Science and ICT announced on 26 October 2026 an investigation by a joint
+      public-private team.
+sources:
+  - title: "개인정보 유출 가능성 및 침해사고 공지"
+    publisher: Douzone Bizon
+    url: https://www.douzone.com/board/read.jsp?id=3494&code=notice
+    kind: organization
+    publishedOn: "2026-10-18"
+    accessedOn: "2026-12-13"
+  - title: "고객 여러분께 진심으로 사과드립니다."
+    publisher: Douzone Bizon
+    url: https://www.douzone.com/board/read.jsp?id=3511&code=notice
+    kind: organization
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+  - title: "더존비즈온 해킹 사고에 기업 고객 '촉각' … ERP 업무 차질에 고객 이탈 생길까"
+    publisher: New Daily
+    url: https://biz.newdaily.co.kr/site/data/html/2026/10/28/2026102800158.html
+    kind: media
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+  - title: "[이슈 진단] 해킹은 더존비즈온이 당했는데…사고 대응과 언론 노출 부담 떠안은 고객사들"
+    publisher: Dailysecu
+    url: https://www.dailysecu.com/news/articleView.html?idxno=209918
+    kind: media
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

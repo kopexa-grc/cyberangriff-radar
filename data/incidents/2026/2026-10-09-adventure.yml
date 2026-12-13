@@ -1,0 +1,90 @@
+id: 2026-10-09-adventure
+organization: adventure
+title:
+  de: Unbefugter Zugriff auf Server des Reiseportals skyticket und Abfluss von Kundendaten
+  en: Unauthorized access to servers of the travel portal skyticket and leak of customer data
+summary:
+  de: >-
+    Das japanische Unternehmen Adventure, Betreiber des Reisebuchungsportals
+    skyticket, gab am 9. Oktober 2026 unbefugte Zugriffe bekannt. Laut
+    INTERNET Watch können bei einem Zugriff auf Server des Unternehmens vom 2.
+    bis 4. Oktober 2026 rund 14,64 Millionen Kundendatensätze abgeflossen
+    sein, darunter Namen, Geburtsdaten, E-Mail-Adressen, Telefonnummern,
+    Adressen und in rund 4,13 Millionen Fällen gehashte Passwörter. Nach
+    Angaben des Unternehmens im dritten Bericht wurden dabei unrechtmäßig
+    erlangte Zugangsdaten missbraucht, um Teile einer Datenbankkopie zu lesen,
+    die nach Wegfall des Bedarfs nicht gelöscht, sondern in der Cloud
+    aufbewahrt worden war. Der Abfluss von 32.341 Datensätzen mit Bankkonten
+    für Rückerstattungen ist bestätigt; bei Teilen von Kreditkartendaten und
+    Daten aus Reiseversicherungsanträgen schließt das Unternehmen einen
+    Abfluss nicht aus. Adventure meldete den Vorfall der japanischen
+    Datenschutzkommission.
+  en: >-
+    The Japanese company Adventure, operator of the travel booking portal
+    skyticket, announced unauthorized access on 9 October 2026. According to
+    INTERNET Watch, about 14.64 million customer records may have been leaked
+    in an access to the company's servers from 2 to 4 October 2026, including
+    names, dates of birth, email addresses, phone numbers, addresses and in
+    about 4.13 million cases hashed passwords. According to the company's
+    third report, unlawfully obtained credentials were misused to read parts
+    of a database copy that had not been deleted when it was no longer needed
+    but kept in the cloud. The leak of 32,341 records with bank accounts for
+    refunds is confirmed; for parts of credit card data and data from travel
+    insurance applications the company does not rule out a leak. Adventure
+    reported the incident to the Japanese Personal Information Protection
+    Commission.
+disclosedOn: "2026-10-09"
+occurred:
+  from: "2026-10-02"
+  to: "2026-10-04"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von rund 14,64 Millionen Datensätzen stammt aus der ersten
+      Mitteilung vom 9. Oktober 2026 laut INTERNET Watch. Der dritte Bericht
+      des Unternehmens nennt 32.341 Datensätze mit Rückerstattungskonten
+      (Abfluss bestätigt), rund 936.000 Datensätze mit Teilen von
+      Kreditkartendaten (rund 414.000 Personen, davon 12 Datensätze mit
+      vollständiger Kartennummer) und rund 118.000 Datensätze aus
+      Reiseversicherungsanträgen (rund 119.000 Personen), bei denen ein
+      Abfluss möglich ist. Die Mitteilung vom 9. Oktober nannte laut INTERNET
+      Watch zwei weitere unbefugte Zugriffe: auf das Geschäftsverwaltungssystem
+      über eine Schwachstelle (17.780 Datensätze einschließlich Dubletten)
+      sowie auf Buchungsbestätigungen des Busbuchungsdienstes, die vom 3.
+      August bis 1. Oktober 2026 ohne Anmeldung einsehbar waren (rund 12.000
+      Buchungen).
+    en: >-
+      The figure of about 14.64 million records comes from the first notice of
+      9 October 2026 according to INTERNET Watch. The company's third report
+      states 32,341 records with refund bank accounts (leak confirmed), about
+      936,000 records with parts of credit card data (about 414,000 people, 12
+      of these records with a full card number) and about 118,000 records from
+      travel insurance applications (about 119,000 people) for which a leak is
+      possible. According to INTERNET Watch, the notice of 9 October named two
+      further cases of unauthorized access: to the business management system
+      via a vulnerability (17,780 records including duplicates) and to booking
+      confirmations of the bus booking service, which could be viewed without
+      logging in from 3 August to 1 October 2026 (about 12,000 bookings).
+sources:
+  - title: "不正アクセスによるお客様情報の流出に関するお詫びとお知らせ（第3報）"
+    publisher: Adventure
+    url: https://jp.adventurekk.com/news/security-incident-update-3/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "格安航空券比較・予約サイト「skyticket」で3件の不正アクセス、1400万件超の個人情報が流出し、1件の悪用も確認"
+    publisher: INTERNET Watch
+    url: https://internet.watch.impress.co.jp/docs/news/2147116.html
+    kind: media
+    publishedOn: "2026-10-09"
+    accessedOn: "2026-12-13"
+  - title: "旅行予約「スカイチケット」に不正アクセス、約1464万件の個人情報流出か　パスワード・返金先口座情報も対象"
+    publisher: サイバーセキュリティ総研
+    url: https://cybersecurity-info.com/news/skyticket-adventure-data-breach/
+    kind: media
+    publishedOn: "2026-10-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

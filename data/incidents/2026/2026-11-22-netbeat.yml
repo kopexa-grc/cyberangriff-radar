@@ -1,0 +1,60 @@
+id: 2026-11-22-netbeat
+organization: netbeat
+title:
+  de: Unbefugter Zugriff auf Teile der Hosting-Infrastruktur
+  en: Unauthorized access to parts of the hosting infrastructure
+summary:
+  de: >-
+    Der Regensburger Webhosting-Anbieter netbeat informierte Kunden laut
+    Medienberichten vom 22. November 2026 per E-Mail über einen Cyberangriff
+    auf Teile seiner Hosting-Infrastruktur mit unbefugtem Zugriff auf seine
+    Systeme. Nach Angaben des Unternehmens können personenbezogene Daten
+    betroffen sein, insbesondere Kunden- und Abrechnungsdaten sowie
+    möglicherweise Zugangsdaten zu gehosteten Webseiten. Die betroffenen
+    Webserver wurden vorübergehend offline genommen. Das Unternehmen kündigte
+    an, die Passwörter für die gehosteten Webseiten und das Kundencenter
+    zurückzusetzen.
+  en: >-
+    According to media reports of 22 November 2026, the Regensburg-based web
+    hosting provider netbeat informed customers by email about a cyberattack
+    on parts of its hosting infrastructure involving unauthorized access to
+    its systems. According to the company, personal data may be affected, in
+    particular customer and billing data and possibly login credentials for
+    hosted websites. The affected web servers were temporarily taken offline.
+    The company announced that it would reset the passwords for the hosted
+    websites and the customer center.
+disclosedOn: "2026-11-22"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die E-Mail an die Kunden liegt nur in der Wiedergabe der Medien vor;
+      eine öffentliche Mitteilung des Unternehmens war nicht auffindbar. Den
+      Zeitpunkt des Angriffs und die Zahl der betroffenen Kunden nennt sie
+      nicht. Laut Borns IT- und Windows-Blog können nach einer weiteren
+      E-Mail auch auf Webseiten hinterlegte API-Schlüssel und Zugangsdaten zu
+      externen Diensten betroffen sein; ein Missbrauch der Daten könne nicht
+      ausgeschlossen werden.
+    en: >-
+      The email to customers is available only as reproduced by the media; no
+      public statement by the company could be found. It states neither the
+      time of the attack nor the number of affected customers. According to
+      Borns IT- und Windows-Blog, a further email says that API keys stored
+      on websites and credentials for external services may also be affected
+      and that misuse of the data cannot be ruled out.
+sources:
+  - title: "netbeat: Cyberangriff auf Hosting-Infrastruktur, Passwörter werden zurückgesetzt"
+    publisher: Caschys Blog
+    url: https://stadt-bremerhaven.de/netbeat-cyberangriff-auf-hosting-infrastruktur-passwoerter-werden-zurueckgesetzt/
+    kind: media
+    publishedOn: "2026-11-22"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf Hoster netbeat (22.11.2026)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/22/cyberangriff-auf-hoster-netbeat-22-11-2026/
+    kind: media
+    publishedOn: "2026-11-22"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

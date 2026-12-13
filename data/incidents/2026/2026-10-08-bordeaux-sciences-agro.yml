@@ -1,0 +1,58 @@
+id: 2026-10-08-bordeaux-sciences-agro
+organization: bordeaux-sciences-agro
+title:
+  de: Unbefugter Zugriff auf die Anwendung für Praktikumsvereinbarungen von Bordeaux Sciences Agro
+  en: Unauthorized access to the internship agreement application of Bordeaux Sciences Agro
+summary:
+  de: >-
+    Die französische Agrarhochschule Bordeaux Sciences Agro bestätigte laut
+    einem Bericht von Cyberattaque.org vom 8. Oktober 2026 eine
+    Datenschutzverletzung in ihrer internen Anwendung zur Verwaltung von
+    Praktikumsvereinbarungen. Der unbefugte Zugriff wurde dem Bericht zufolge
+    am 8. September 2026 entdeckt und am 10. September der Datenschutzbehörde
+    CNIL gemeldet. Betroffen sind Daten aus Praktikumsvereinbarungen der
+    Studienjahre 2020-2021 bis 2026-2027 zu Studierenden sowie zu Betreuern
+    und Ansprechpartnern in den aufnehmenden Unternehmen. Passwörter,
+    Zugangskennungen und Bankdaten sind nach Angaben der Hochschule nicht
+    betroffen. Die Anwendung wurde abgeschaltet und ihr Server vom Netz
+    getrennt; die Betroffenen werden einzeln benachrichtigt.
+  en: >-
+    According to a report by Cyberattaque.org of 8 October 2026, the French
+    agricultural school Bordeaux Sciences Agro confirmed a data breach in its
+    internal application for managing internship agreements. According to the
+    report, the unauthorized access was detected on 8 September 2026 and
+    reported to the data protection authority CNIL on 10 September. Data from
+    internship agreements of the academic years 2020-2021 to 2026-2027 on
+    students as well as on tutors and contacts at the host companies is
+    affected. According to the school, passwords, login identifiers and bank
+    details are not affected. The application was shut down and its server
+    disconnected from the network; those affected are being notified
+    individually.
+disclosedOn: "2026-10-08"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Vereinbarungen und Personen sowie den
+      Angriffsweg nennt die Quelle nicht; welche Felder im Einzelnen extrahiert
+      wurden, ist nicht veröffentlicht. Der Bericht nennt den 8. September
+      2026 als Tag der Entdeckung, nicht den Zeitpunkt des Zugriffs. Die
+      Mitteilung der Hochschule lag bei der Prüfung nicht im Original vor; auf
+      der Startseite ihrer Website fand sich kein Hinweis.
+    en: >-
+      The source does not state the number of agreements and people affected
+      or the method of intrusion; which fields exactly were extracted has not
+      been published. The report gives 8 September 2026 as the day of
+      detection, not the time of the access. The school's notice was not
+      available in the original at the time of review; the home page of its
+      website carried no notice.
+sources:
+  - title: "Cyberattaque contre Bordeaux Sciences Agro : les données de conventions de stage extraites"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/cyberattaque-contre-bordeaux-sciences-agro-les-donnees-de-conventions-de-stage-extraites/
+    kind: media
+    publishedOn: "2026-10-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

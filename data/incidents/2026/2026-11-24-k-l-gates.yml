@@ -1,0 +1,59 @@
+id: 2026-11-24-k-l-gates
+organization: k-l-gates
+title:
+  de: Unbefugter Zugriff auf einen Arbeitsplatzrechner der Kanzlei K&L Gates
+  en: Unauthorized access to a workstation at the law firm K&L Gates
+summary:
+  de: >-
+    Die Anwaltskanzlei K&L Gates teilte in einem Hinweis auf ihrer Website
+    mit, dass ein Unbefugter Fernzugriff auf einen einzelnen
+    Arbeitsplatzrechner erlangt hat, der dem Konto eines einzelnen
+    Beschäftigten zugeordnet war, und darüber am 27. April 2026 bestimmte
+    Dateien an sich gebracht hat. Nach Angaben der Kanzlei können Namen,
+    Geburtsdaten, Sozialversicherungsnummern, Führerscheinnummern,
+    Finanzinformationen und medizinische Informationen betroffen sein. Die
+    Auswertung der möglicherweise betroffenen Daten wurde am 22. September
+    2026 abgeschlossen; die Kanzlei benachrichtigt Betroffene im Namen
+    bestimmter Mandanten. Identitätsdiebstahl oder Betrug im Zusammenhang mit
+    dem Vorfall sind K&L Gates nach eigenen Angaben nicht bekannt.
+  en: >-
+    The law firm K&L Gates stated in a notice on its website that an
+    unauthorized actor gained remote access to a single workstation tied to a
+    single employee's account and used it to acquire certain files on 27 April
+    2026. According to the firm, names, dates of birth, Social Security
+    numbers, driver's license numbers, financial information and medical
+    information may be affected. The review of the potentially affected data
+    was completed on 22 September 2026; the firm is notifying affected
+    individuals on behalf of certain clients. K&L Gates says it is not aware
+    of any identity theft or fraud in relation to the incident.
+disclosedOn: "2026-11-24"
+occurred:
+  from: "2026-04-27"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt keine Quelle. Der Hinweis der Kanzlei
+      trägt kein Datum; der 24. November 2026 als Tag des Bekanntwerdens
+      stammt aus der Monatsübersicht von CM-Alliance. Wie der Zugriff gelang
+      und wann er entdeckt wurde, nennt der Hinweis nicht.
+    en: >-
+      No source gives a number of people affected. The firm's notice is
+      undated; 24 November 2026 as the day of disclosure is taken from the
+      monthly overview by CM-Alliance. The notice does not state how the
+      access was gained or when it was discovered.
+sources:
+  - title: "Notice of Data Event"
+    publisher: K&L Gates
+    url: https://www.klgates.com/Notice-of-Data-Event
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "November 2026: Major Cyber Attacks, Data Breaches, Ransomware Attacks"
+    publisher: CM-Alliance
+    url: https://www.cm-alliance.com/cybersecurity-blog/cyber-attacks-breaches-ransomware-november-2026
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,67 @@
+id: 2026-11-21-viato
+organization: viato
+title:
+  de: Unbefugter Zugriff auf Buchungsdaten von Hotelgästen
+  en: Unauthorized access to booking data of hotel guests
+summary:
+  de: >-
+    Der Anbieter von Buchungssoftware für Hotels Viato erhielt nach eigenen
+    Angaben ab dem 20. November 2026 Meldungen von Hotelpartnern, dass Gäste
+    über WhatsApp betrügerische Nachrichten mit echten Buchungsdaten bekamen.
+    Am 21. November 2026 informierte Viato seine Hotelpartner und deaktivierte
+    ein Zusatzmodul für Preisvergleiche; am 26. November veröffentlichte das
+    Unternehmen eine Mitteilung. Nach Angaben des Unternehmens verschafften
+    sich Angreifer über dieses Zusatzmodul unbefugten Zugriff auf
+    Buchungsdaten, was eine forensische Untersuchung bestätigte. Betroffen
+    sind unter anderem Namen, E-Mail-Adressen, Telefonnummern, Unterkunft,
+    Reisedaten und Gesamtpreis; Zugangsdaten und Zahlungsdaten sind laut Viato
+    nicht betroffen. Viato erstattete Strafanzeige.
+  en: >-
+    According to Viato, a provider of booking software for hotels, hotel
+    partners reported from 20 November 2026 that guests were receiving
+    fraudulent WhatsApp messages containing real booking data. On 21 November
+    2026, Viato informed its hotel partners and deactivated an add-on module
+    for price comparisons; on 26 November the company published a notice.
+    According to the company, attackers gained unauthorized access to booking
+    data through this add-on module, which a forensic investigation confirmed.
+    Names, email addresses, phone numbers, accommodation, travel dates and
+    total price are among the data affected; according to Viato, login
+    credentials and payment data are not affected. Viato filed a criminal
+    complaint.
+disclosedOn: "2026-11-21"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Betriebe, Buchungen und Gäste nennt Viato nicht;
+      sie wurde laut Mitteilung noch ermittelt. Den Beginn des Zugriffs nennt
+      die Mitteilung nicht. Laut dem Stand vom 2. Dezember 2026 sind Buchungen
+      betroffen, die vor dem 21. November 2026 erstellt wurden und deren
+      Aufenthalt nach dem 19. November 2026 liegt; an anderer Stelle nennt die
+      Seite den 18. November. Einzelne Funktionen wurden vorsorglich
+      eingeschränkt, eine vollständige Wiederherstellung war am 2. Dezember
+      2026 noch nicht terminiert.
+    en: >-
+      Viato does not state the number of affected businesses, bookings and
+      guests; according to the notice, it was still being determined. The
+      notice does not state when the access began. According to the update of
+      2 December 2026, bookings created before 21 November 2026 with a stay
+      after 19 November 2026 are affected; elsewhere the page gives 18
+      November. Individual functions were restricted as a precaution, and a
+      full restoration had not yet been scheduled on 2 December 2026.
+sources:
+  - title: "Information zum Sicherheitsvorfall"
+    publisher: Viato
+    url: https://www.viato.net/neuigkeiten/information-sicherheitsvorfall/
+    kind: organization
+    publishedOn: "2026-11-26"
+    accessedOn: "2026-12-13"
+  - title: "Nach orderando auch Cyberangriff auf netaffinity / smarthotel; Viato derzeit unklar"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/23/nach-orderando-auch-cyberangriff-auf-netaffinity-smarthotel/
+    kind: media
+    publishedOn: "2026-11-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

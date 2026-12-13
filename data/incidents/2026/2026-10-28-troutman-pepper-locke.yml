@@ -1,0 +1,63 @@
+id: 2026-10-28-troutman-pepper-locke
+organization: troutman-pepper-locke
+title:
+  de: "Social-Engineering-Angriff auf einen Beschäftigten der Kanzlei Troutman Pepper Locke"
+  en: "Social engineering attack on an employee of the law firm Troutman Pepper Locke"
+summary:
+  de: >-
+    Die Kanzlei Troutman Pepper Locke meldete dem Generalstaatsanwalt von
+    Kalifornien am 28. Oktober 2026 einen Datenvorfall. Nach Angaben der
+    Kanzlei wurde am 7. August 2026 ein Beschäftigter Ziel eines
+    Social-Engineering-Angriffs und sandte irrtümlich Dokumente an eine
+    unbefugte Person. Die Dokumente enthielten personenbezogene Daten. Nach
+    Angaben der Kanzlei erlangte die unbefugte Person keinen Zugriff auf ihre
+    Systeme, und der Betrieb war nicht beeinträchtigt; die Kanzlei informierte
+    das FBI.
+  en: >-
+    The law firm Troutman Pepper Locke reported a data incident to the
+    California Attorney General on 28 October 2026. According to the firm, on
+    7 August 2026 an employee was targeted by a social engineering attack and
+    mistakenly sent documents to an unauthorized person. The documents
+    contained personal information. According to the firm, the unauthorized
+    person did not gain access to its systems and operations were not
+    affected; the firm notified the FBI.
+disclosedOn: "2026-10-28"
+occurred:
+  from: "2026-08-07"
+attackTypes: [data-breach]
+vector: social-engineering
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt das beim Generalstaatsanwalt von
+      Kalifornien eingereichte Musterschreiben nicht. Laut ComplexDiscovery
+      weist die Meldung in Texas 4.194 Einwohner aus; eine Sammelklage
+      behauptet demnach rund 37.000 Betroffene, was keine Angabe der Kanzlei
+      ist.
+    en: >-
+      The sample notice filed with the California Attorney General does not
+      state the number of people affected. According to ComplexDiscovery, the
+      Texas filing lists 4,194 residents; a proposed class action alleges
+      about 37,000 people affected, which is not a figure from the firm.
+sources:
+  - title: "Submitted Breach Notification Sample: Troutman Pepper Locke LLP"
+    publisher: "California Department of Justice, Office of the Attorney General"
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-632020
+    kind: authority
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+  - title: "Troutman - California Notification"
+    publisher: "Troutman Pepper Locke"
+    url: https://oag.ca.gov/system/files/Troutman%20-%20California%20Notification.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "A cluster of law firm breach notices on California's register points mostly to deceived staff"
+    publisher: "ComplexDiscovery"
+    url: https://complexdiscovery.com/a-cluster-of-law-firm-breach-notices-on-californias-register-points-mostly-to-deceived-staff/
+    kind: media
+    publishedOn: "2026-11-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

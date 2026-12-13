@@ -1,0 +1,68 @@
+id: 2026-10-01-japan-atomic-energy-agency
+organization: japan-atomic-energy-agency
+title:
+  de: Unbefugter Zugriff auf eine Forschungsplattform und Abfluss personenbezogener Daten
+  en: Unauthorized access to a research support site and leak of personal data
+summary:
+  de: >-
+    Die japanische Atomenergiebehörde JAEA teilte am 1. Oktober 2026 mit, dass
+    sie am 25. September 2026 einen unbefugten Zugriff auf eine
+    Forschungsplattform für externe Nutzer des Forschungsreaktors JRR-3
+    festgestellt hat. Nach Angaben der Behörde wurden an diesem Tag 2.419
+    Dateien unbefugt heruntergeladen; am 29. September 2026 stellte sie fest,
+    dass ein Teil davon personenbezogene Daten enthält. Betroffen sind von
+    Nutzern hochgeladene Ausweiskopien, Ergebnisse von Gesundheitsuntersuchungen
+    für Strahlenarbeit und Bescheinigungen für Strahlenschutzpersonal.
+    Kontoinformationen sind nach Angaben der JAEA nicht abgeflossen. Die
+    Behörde sperrte den externen Zugang zur Plattform am Tag der Feststellung
+    und informierte die Datenschutzkommission, zuständige Ministerien und die
+    Polizei.
+  en: >-
+    The Japan Atomic Energy Agency (JAEA) announced on 1 October 2026 that on
+    25 September 2026 it had detected unauthorized access to a research
+    support site for external users of the JRR-3 research reactor. According
+    to the agency, 2,419 files were downloaded without authorization on that
+    day; on 29 September 2026 it established that some of them contain
+    personal data. Copies of identity documents uploaded by users, results of
+    health examinations for radiation work and radiation worker certificates
+    are affected. According to JAEA, account information was not leaked. The
+    agency blocked external access to the site on the day of detection and
+    informed the Personal Information Protection Commission, the competent
+    ministries and the police.
+disclosedOn: "2026-10-01"
+occurred:
+  from: "2026-09-25"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die JAEA nannte am 1. Oktober 2026 367 von Nutzern registrierte Dateien
+      mit personenbezogenen Daten von 175 Personen, darunter sechs Personen
+      mit My-Number-Karte. Am 30. Oktober 2026 korrigierte sie die Angaben auf
+      369 Dateien und sieben Personen mit My Number; eine aktualisierte
+      Gesamtzahl der Personen nennt der Nachtrag nicht. Die Plattform läuft
+      auf einer Cloud-Umgebung getrennt vom internen Netz. Die Ursache nennt
+      die Mitteilung nicht.
+    en: >-
+      On 1 October 2026, JAEA stated 367 files registered by users with
+      personal data of 175 people, including six people with a My Number
+      card. On 30 October 2026 it corrected the figures to 369 files and seven
+      people with My Number; the addendum does not give an updated total
+      number of people. The site runs on a cloud environment separate from the
+      internal network. The announcement does not state the cause.
+sources:
+  - title: "不正アクセスによる情報漏えいについて"
+    publisher: Japan Atomic Energy Agency
+    url: https://www.jaea.go.jp/02/press2026/p26100105/
+    kind: organization
+    publishedOn: "2026-10-01"
+    accessedOn: "2026-12-13"
+  - title: "2026年10月のサイバー攻撃・情報漏えい事案まとめ"
+    publisher: サイバーセキュリティ総研
+    url: https://cybersecurity-info.com/column/cyber-incidents-2026-10-summary/
+    kind: media
+    publishedOn: "2026-11-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

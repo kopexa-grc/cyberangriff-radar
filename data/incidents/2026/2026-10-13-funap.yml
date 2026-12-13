@@ -1,0 +1,57 @@
+id: 2026-10-13-funap
+organization: funap
+title:
+  de: Unbefugter Zugriff auf Informationen und Systeme der FUNAP
+  en: Unauthorized access to information and systems of FUNAP
+summary:
+  de: >-
+    Die brasilianische Stiftung FUNAP teilte am 13. Oktober 2026 mit, dass sie
+    Ziel eines Cybersicherheitsvorfalls geworden ist, der ihre IT-Umgebung
+    betrifft. Nach Angaben der Stiftung gibt es Hinweise auf einen unbefugten
+    Zugriff auf Informationen und Systeme der Einrichtung. Ob auf vertrauliche
+    Informationen zugegriffen wurde oder personenbezogene Daten abgeflossen
+    sind, wurde nach Angaben der Stiftung noch untersucht. Die FUNAP warnte
+    vor Betrugsversuchen mit unerwarteten Zahlungsaufforderungen in ihrem
+    Namen. Comparitech führt den Vorfall als Ransomware-Angriff, den die
+    Gruppe Booba Project für sich beansprucht.
+  en: >-
+    The Brazilian foundation FUNAP announced on 13 October 2026 that it had
+    been the target of a cybersecurity incident affecting its IT environment.
+    According to the foundation, there are indications of unauthorized access
+    to the institution's information and systems. According to the foundation,
+    it was still being investigated whether restricted information was
+    accessed or personal data was leaked. FUNAP warned of fraud attempts
+    involving unexpected payment requests in its name. Comparitech lists the
+    incident as a ransomware attack claimed by the group Booba Project.
+disclosedOn: "2026-10-13"
+attackTypes: [unauthorized-access, ransomware]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Mitteilung nennt weder den Zeitpunkt des Vorfalls noch dessen
+      technische Art. Die Einordnung als Ransomware-Angriff und die Angabe,
+      die Gruppe Booba Project beanspruche den Diebstahl von 26 GB Daten,
+      stammen von Comparitech; die Stiftung hat einen Datenabfluss nicht
+      bestätigt.
+    en: >-
+      The notice states neither the time of the incident nor its technical
+      nature. The classification as a ransomware attack and the statement
+      that the group Booba Project claims to have stolen 26 GB of data come
+      from Comparitech; the foundation has not confirmed a data leak.
+actor:
+  name: Booba Project
+  attributedBy: Booba Project (own claim), as reported by Comparitech
+sources:
+  - title: "Esclarecimento sobre Incidente de Segurança Cibernética"
+    publisher: FUNAP
+    url: https://www.funap.sp.gov.br/funap/institucional/Noticias/nota+oficial
+    kind: organization
+    publishedOn: "2026-10-13"
+    accessedOn: "2026-12-13"
+  - title: "Ransomware roundup: October 2026"
+    publisher: Comparitech
+    url: https://www.comparitech.com/news/ransomware-roundup-october-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

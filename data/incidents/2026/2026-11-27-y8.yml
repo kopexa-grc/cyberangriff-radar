@@ -1,0 +1,74 @@
+id: 2026-11-27-y8
+organization: y8
+title:
+  de: Unbefugter Zugriff auf Systeme mit Kontodaten der Spieleplattform Y8
+  en: Unauthorized access to systems holding account data of the games platform Y8
+summary:
+  de: >-
+    Die Spieleplattform Y8 teilte in einem Sicherheitshinweis mit, dass ein
+    Angreifer am 2. November 2026 Zugriff auf Systeme mit Kontoinformationen
+    erlangt hat; im Forum der Plattform wurde der Hinweis am 27. November 2026
+    bekannt gemacht. Nach Angaben des Unternehmens wurde der Zugriff am 5.
+    November 2026 entdeckt. Möglicherweise offengelegt sind E-Mail-Adresse,
+    Pseudonym, IP-Adressen und Passwort-Hash sowie, sofern im Konto
+    hinterlegt, Name, Geburtsdatum, Geschlecht und Profilbild. In einer von
+    Bonjour la fuite wiedergegebenen E-Mail an Nutzer heißt es zudem, der
+    Angreifer habe am 16. Oktober 2026 mit einem Skript etwa 11.000 Passwörter
+    ausprobiert und Zugriff auf drei Spielerkonten erlangt. Hinweise auf ein
+    Kopieren der Kontodaten fand das Unternehmen nach eigenen Angaben nicht,
+    kann es wegen Lücken in den Protokollen aber nicht ausschließen.
+  en: >-
+    The games platform Y8 stated in a security notice that an attacker gained
+    access to systems holding account information on 2 November 2026; the
+    notice was announced in the platform's forum on 27 November 2026.
+    According to the company, the access was detected on 5 November 2026.
+    Email address, nickname, IP addresses and password hash may have been
+    exposed, as well as name, date of birth, gender and profile picture where
+    added to the account. An email to users reproduced by Bonjour la fuite
+    also says that on 16 October 2026 the attacker used a script to try about
+    11,000 passwords and gained access to three player accounts. By its own
+    account, the company found no evidence that account data was copied but
+    cannot rule it out because of gaps in its logs.
+disclosedOn: "2026-11-27"
+occurred:
+  from: "2026-10-16"
+attackTypes: [unauthorized-access, account-takeover]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen Konten nennt das Unternehmen nicht. Der
+      Sicherheitshinweis auf y8.com trägt kein Datum; der 27. November 2026
+      ist der Tag des frühesten auffindbaren öffentlichen Hinweises im
+      Y8-Forum. Laut der E-Mail an Nutzer bestätigte das Unternehmen am 6.
+      November 2026 den Zugriff auf die Kontodatenbanken. Bonjour la fuite
+      führt den Vorfall unter dem 16. Oktober 2026. Das Unternehmen hat nach
+      eigenen Angaben Sicherheitsschlüssel geändert und fordert zum
+      Zurücksetzen des Passworts auf; die Untersuchung dauert an.
+    en: >-
+      The company does not state the number of affected accounts. The
+      security notice on y8.com is undated; 27 November 2026 is the day of
+      the earliest public announcement that could be found, in the Y8 forum.
+      According to the email to users, the company confirmed on 6 November
+      2026 that the account databases had been accessed. Bonjour la fuite
+      lists the incident under 16 October 2026. By its own account, the
+      company has changed security keys and asks users to reset their
+      password; the investigation is ongoing.
+sources:
+  - title: "Y8 Account security notice"
+    publisher: Y8
+    url: https://www.y8.com/security-notice
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Y8 Account security notice"
+    publisher: Y8 Forum
+    url: https://forum.y8.com/t/y8-account-security-notice/65141
+    kind: organization
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: Y8"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/y8.png
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

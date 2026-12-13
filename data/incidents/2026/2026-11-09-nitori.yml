@@ -1,0 +1,73 @@
+id: 2026-11-09-nitori
+organization: nitori
+title:
+  de: Unbefugter Zugriff auf ein System von Nitori mit möglichem Abfluss von Kundendaten
+  en: Unauthorized access to a Nitori system with possible leak of customer data
+summary:
+  de: >-
+    Der japanische Möbelhändler Nitori Holdings teilte am 9. November 2026 mit,
+    dass er am 6. November 2026 einen unbefugten Zugriff Dritter auf ein von ihm
+    verwaltetes System festgestellt und unterbunden hat. Nach Angaben des
+    Unternehmens sind möglicherweise bis zu 37,62 Millionen Datensätze mit
+    personenbezogenen Daten abgeflossen, darunter Daten von Privat- und
+    Firmenmitgliedern, von Käufern sowie Bestelldaten aus dem Onlineshop Nitori
+    Net und aus offiziellen Nitori-Shops auf Online-Marktplätzen.
+    Anmeldepasswörter und Kreditkartendaten gehören nicht dazu. Die Auswertung
+    der Protokolle ergab, dass es möglicherweise bereits Mitte bis Ende Oktober
+    Zugriffe Dritter gab. Nitori leitete Meldungen an die japanische
+    Datenschutzbehörde und die Polizei ein.
+  en: >-
+    The Japanese furniture retailer Nitori Holdings announced on 9 November 2026
+    that on 6 November 2026 it had detected and blocked unauthorized third-party
+    access to a system it manages. According to the company, up to 37.62 million
+    records of personal data may have leaked, including data of individual and
+    corporate members, of purchasers, and order data from the online shop Nitori
+    Net and from official Nitori shops on online marketplaces. Login passwords
+    and credit card data are not among them. Log analysis showed that third
+    parties may already have accessed the system in mid to late October. Nitori
+    began reporting to the Japanese Personal Information Protection Commission
+    and the police.
+disclosedOn: "2026-11-09"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Nitori nennt höchstens 37,62 Millionen möglicherweise abgeflossene
+      Datensätze; die Zahl ist eine Obergrenze und kann sich nach Angaben des
+      Unternehmens durch die laufende Untersuchung ändern. Möglicherweise
+      betroffen sind Mitgliedsnummer, Name, E-Mail-Adresse, Anschrift,
+      Telefonnummer, Geburtsdatum und Geschlecht, bei Firmenmitgliedern
+      Firmenangaben und Ansprechpartner. Ein tatsächlicher Abfluss ist nicht
+      bestätigt. Die Zugriffe Mitte bis Ende Oktober 2026 bezeichnet das
+      Unternehmen als möglich. Ursache und Zugangsweg nennt die Mitteilung
+      nicht.
+    en: >-
+      Nitori states at most 37.62 million records that may have leaked; the
+      figure is an upper limit and, according to the company, may change as the
+      investigation continues. Possibly affected are member number, name, email
+      address, address, telephone number, date of birth and gender, and for
+      corporate members company details and contact persons. An actual leak has
+      not been confirmed. The company describes the access in mid to late
+      October 2026 as possible. The notice does not state the cause or the entry
+      route.
+sources:
+  - title: "当社システムへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ"
+    publisher: Nitori Holdings
+    url: https://www.nitori-net.jp/ec/notices/info261109/
+    kind: organization
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-13"
+  - title: "ニトリ、最大3762万件の個人情報流出の恐れ　不正アクセス"
+    publisher: Impress Watch
+    url: https://www.watch.impress.co.jp/docs/news/2154952.html
+    kind: media
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-13"
+  - title: "ニトリホールディングスに不正アクセス、最大3,762万件の個人情報が漏えい"
+    publisher: ScanNetSecurity
+    url: https://scan.netsecurity.ne.jp/article/2026/11/24/56874.html
+    kind: media
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

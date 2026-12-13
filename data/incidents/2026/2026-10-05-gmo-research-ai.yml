@@ -1,0 +1,82 @@
+id: 2026-10-05-gmo-research-ai
+organization: gmo-research-ai
+title:
+  de: Unbefugter Zugriff auf die Umfrageplattform infoQ und Abfluss von 894.082 Datensätzen
+  en: Unauthorized access to the survey platform infoQ and leak of 894,082 records
+summary:
+  de: >-
+    Das japanische Unternehmen GMO Research & AI teilte am 5. Oktober 2026 mit,
+    dass Dritte sich ab dem 2. Oktober 2026 unbefugt Zugriff auf seine
+    Umfrageplattform infoQ verschafft und persönliche Daten von Mitgliedern
+    nach außen gebracht haben. Nach Angaben des Unternehmens nutzten die
+    Angreifer eine Schwachstelle in einer auf der Seite eingesetzten Software
+    aus. Am 14. Oktober 2026 bezifferte das Unternehmen die Zahl der
+    abgeflossenen Datensätze auf 894.082; betroffen sind unter anderem Name,
+    Geschlecht, Geburtsdatum, E-Mail-Adresse, Anschrift, Telefonnummer,
+    verschlüsselte Passwörter und Mitglieds-ID. Außerdem wurden Punkte von
+    Mitgliedern ohne deren Zutun in Geschenkcodes umgetauscht. Das Unternehmen
+    schaltete infoQ am 3. Oktober 2026 ab, meldete den Vorfall am 5. Oktober
+    2026 der japanischen Datenschutzkommission und wandte sich am 6. Oktober
+    2026 an die Polizei.
+  en: >-
+    The Japanese company GMO Research & AI announced on 5 October 2026 that
+    third parties had gained unauthorized access to its survey platform infoQ
+    from 2 October 2026 and had taken personal data of members out. According
+    to the company, the attackers exploited a vulnerability in software used
+    on the site. On 14 October 2026, the company put the number of leaked
+    records at 894,082; affected data includes name, gender, date of birth,
+    email address, postal address, telephone number, encrypted passwords and
+    member ID. In addition, members' points were exchanged for gift codes
+    without their involvement. The company shut down infoQ on 3 October 2026,
+    reported the incident to the Japanese Personal Information Protection
+    Commission on 5 October 2026 and consulted the police on 6 October 2026.
+disclosedOn: "2026-10-05"
+occurred:
+  from: "2026-10-02"
+attackTypes: [data-breach, unauthorized-access, fraud]
+vector: vulnerability
+status: confirmed
+impact:
+  recordsAffected: 894082
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die erste Mitteilung vom 5. Oktober 2026 nannte bis zu 948.498
+      Datensätze, also alle vom Unternehmen gespeicherten; am 14. Oktober 2026
+      legte das Unternehmen die Zahl auf 894.082 fest. Die unberechtigt
+      umgetauschten Punkte bezifferte es zunächst auf 611 Fälle im Wert von
+      2.869.500 Yen, im Abschlussbericht vom 11. November 2026 auf 643 Fälle
+      im Wert von 2.955.000 Yen bei 453 Mitgliedern; das Unternehmen ersetzt
+      die Beträge. Kreditkartendaten speichert das Unternehmen nach eigenen
+      Angaben nicht. Welche Software betroffen war, nennt es nicht. Die
+      Wiederaufnahme des Dienstes war für den 18. November 2026 angekündigt.
+    en: >-
+      The first notice of 5 October 2026 stated up to 948,498 records, i.e. all
+      records held by the company; on 14 October 2026 the company fixed the
+      number at 894,082. It initially put the fraudulently exchanged points at
+      611 cases worth 2,869,500 yen, and in its final report of 11 November
+      2026 at 643 cases worth 2,955,000 yen affecting 453 members; the company
+      reimburses the amounts. According to the company, it does not hold
+      credit card data. It does not name the affected software. The service
+      was announced to resume on 18 November 2026.
+sources:
+  - title: "当社が運営するアンケートサイト「infoQ」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ"
+    publisher: GMO Research & AI
+    url: https://gmo-research.ai/pressroom/notice/notice-20261005
+    kind: organization
+    publishedOn: "2026-10-05"
+    accessedOn: "2026-12-13"
+  - title: "当社が運営するアンケートサイト「infoQ」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第2報）"
+    publisher: GMO Research & AI
+    url: https://gmo-research.ai/pressroom/notice/notice-20261014
+    kind: organization
+    publishedOn: "2026-10-14"
+    accessedOn: "2026-12-13"
+  - title: "当社が運営するアンケートサイト「infoQ」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（最終報）"
+    publisher: GMO Research & AI
+    url: https://gmo-research.ai/pressroom/notice/notice-20261111
+    kind: organization
+    publishedOn: "2026-11-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

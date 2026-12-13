@@ -1,0 +1,66 @@
+id: 2026-11-16-meetsmore
+organization: meetsmore
+title:
+  de: Unbefugter Zugriff auf die Vermittlungsplattform Meetsmore
+  en: Unauthorized access to the service marketplace Meetsmore
+summary:
+  de: >-
+    Das japanische Unternehmen MeetsMore teilte am 16. November 2026 mit, dass
+    ein Dritter unbefugt auf seinen Dienst Meetsmore zugegriffen und eine
+    Schwachstelle in einer Funktion zur Anzeige der Verfügbarkeit von Anbietern
+    ausgenutzt hat. Nach Angaben des Unternehmens meldete sich der Angreifer am
+    11. November 2026 mit außerhalb des Unternehmens erlangten Zugangsdaten bei
+    201 Konten an und rief bis zum 12. November Daten aus den Terminplänen von
+    Anbietern ab. Betroffen sind Anschriften und Telefonnummern von Kunden,
+    interne Kennnummern, Links zu Online-Besprechungen und Titel von
+    Kalendereinträgen; Namen, E-Mail-Adressen, Passwörter und
+    Kreditkartendaten gehören laut Mitteilung nicht dazu. Das Unternehmen
+    entdeckte den Vorfall am 12. November, behob die Schwachstelle am selben
+    Tag und meldete ihn am 13. November der japanischen Datenschutzkommission
+    und dem Ministerium für Inneres und Kommunikation.
+  en: >-
+    The Japanese company MeetsMore announced on 16 November 2026 that a third
+    party had gained unauthorized access to its service Meetsmore and exploited
+    a vulnerability in a function for displaying the availability of providers.
+    According to the company, the attacker logged in to 201 accounts on 11
+    November 2026 using credentials obtained outside the company and retrieved
+    data from providers' schedules until 12 November. Addresses and phone
+    numbers of customers, internal identification numbers, links to online
+    meetings and titles of calendar entries are affected; according to the
+    notice, names, email addresses, passwords and credit card data are not
+    included. The company discovered the incident on 12 November, fixed the
+    vulnerability on the same day and reported it to the Japanese Personal
+    Information Protection Commission and the Ministry of Internal Affairs and
+    Communications on 13 November.
+disclosedOn: "2026-11-16"
+occurred:
+  from: "2026-11-11"
+  to: "2026-11-12"
+attackTypes: [data-breach, unauthorized-access, account-takeover]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen nennt bis zu 366.850 Datensätze, die abgeflossen sein
+      können, und 812 Anmeldeversuche, die zum Zugriff auf 201 Konten führten.
+      Laut einem Nachtrag vom 19. November 2026 sind auch Nachnamen einiger
+      Kunden enthalten, die im Adressfeld von Terminen eingetragen waren. Ein
+      Missbrauch der Daten war dem Unternehmen zum Zeitpunkt der Mitteilung
+      nicht bekannt.
+    en: >-
+      The company states up to 366,850 records that may have leaked and 812
+      login attempts that led to access to 201 accounts. According to an
+      addendum of 19 November 2026, surnames of some customers that had been
+      entered in the address field of appointments are also included. The
+      company was not aware of any misuse of the data at the time of the
+      notice.
+sources:
+  - title: "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ"
+    publisher: MeetsMore
+    url: https://company.meetsmore.com/page/notice-20261116
+    kind: organization
+    publishedOn: "2026-11-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

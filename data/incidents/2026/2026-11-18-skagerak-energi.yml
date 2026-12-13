@@ -1,0 +1,75 @@
+id: 2026-11-18-skagerak-energi
+organization: skagerak-energi
+title:
+  de: Versuchter Cyberangriff auf IT-Systeme
+  en: Attempted cyberattack on IT systems
+summary:
+  de: >-
+    Skagerak Energi teilte am 18. November 2026 mit, Aktivitäten an einigen
+    seiner IT-Systeme festgestellt zu haben, die ein versuchter Cyberangriff
+    sein könnten. Nach Angaben des Unternehmens waren Betrieb und Produktion
+    nicht beeinträchtigt, und es gab keine Hinweise darauf, dass Informationen
+    abgeflossen sind. Die zuständigen Behörden wurden informiert. Die
+    norwegische Sicherheitsbehörde NSM erklärte am 20. November 2026, eine
+    Schwachstelle in Azure API Management habe mehrere norwegische
+    Organisationen getroffen, darunter Equinor und Skagerak Energi; ein
+    unbekannter Akteur habe gezielt Zugriffstoken und Geheimnisse in dem Dienst
+    gesucht.
+  en: >-
+    Skagerak Energi announced on 18 November 2026 that it had detected activity
+    on some of its IT systems that could be an attempted cyberattack. According
+    to the company, operations and production were not affected and there were
+    no indications that information had been compromised. The relevant
+    authorities were informed. The Norwegian National Security Authority (NSM)
+    stated on 20 November 2026 that a vulnerability in Azure API Management had
+    hit several Norwegian organizations, among them Equinor and Skagerak
+    Energi; an unknown actor had actively gone after access tokens and secrets
+    in the service.
+disclosedOn: "2026-11-18"
+attackTypes: [other]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Das Unternehmen spricht von einem versuchten Cyberangriff und nennt weder
+      Zeitpunkt noch Angriffsweg. Die Verbindung zur Schwachstelle in Azure API
+      Management stammt von der Sicherheitsbehörde NSM. Laut NSM ist der Umfang
+      der Ausnutzung noch unklar.
+    en: >-
+      The company speaks of an attempted cyberattack and states neither the
+      time nor the attack path. The link to the vulnerability in Azure API
+      Management comes from the security authority NSM. According to NSM, the
+      extent of the exploitation is still unclear.
+sources:
+  - title: "Skagerak Energi utsatt for forsøk på cyberangrep"
+    publisher: Skagerak Energi
+    url: https://www.skagerakenergi.no/presse/pressemeldinger/skagerak-energi-utsatt-for-forsok-pa-cyberangrep
+    kind: organization
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+  - title: "Oppdatering på forsøk på cyberangrep"
+    publisher: Skagerak Energi
+    url: https://www.skagerakenergi.no/presse/pressemeldinger/oppdatering-pa-forsok-pa-cyberangrep
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "NSM deler tiltak mot sårbarhet i Azure API Management"
+    publisher: Nasjonal sikkerhetsmyndighet (NSM)
+    url: https://nsm.no/aktuelt/nsm-deler-tiltak-mot-sarbarhet-i-azure-api-management
+    kind: authority
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+  - title: "Norway says hackers exploited Microsoft security flaw to attack energy firms Equinor, Skagerak Energi"
+    publisher: The Record
+    url: https://therecord.media/norway-microsoft-cyberattack-equinor
+    kind: media
+    publishedOn: "2026-11-23"
+    accessedOn: "2026-12-13"
+  - title: "Azure Flaw Exploited to Target Secrets at Norwegian Energy Firms"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/
+    kind: media
+    publishedOn: "2026-11-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

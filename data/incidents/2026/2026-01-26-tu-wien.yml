@@ -1,0 +1,60 @@
+id: 2026-01-26-tu-wien
+organization: tu-wien
+title:
+  de: Unbefugter Zugriff auf administrative Active-Directory-Konten der TU Wien
+  en: Unauthorized access to administrative Active Directory accounts at TU Wien
+summary:
+  de: >-
+    Die Technische Universität Wien stellte am 23. Januar 2026 einen
+    IT-Sicherheitsvorfall in ihrem Netzwerk fest. Nach Angaben der Universität
+    ergab die Untersuchung mit einem spezialisierten
+    Cybersicherheitsunternehmen, dass ein Angreifer spätestens seit dem 21.
+    Januar 2026 unbefugten Zugriff auf administrative Konten im Active
+    Directory hatte. Als möglicherweise betroffene Daten nennt die Universität
+    Namen, Benutzernamen, E-Mail-Adressen und Passwort-Hashes. Die Universität
+    meldete den Vorfall am 26. Januar 2026 der Datenschutzbehörde und setzte am
+    30. Januar 2026 alle zentralen Passwörter von Beschäftigten und
+    Studierenden zurück. Der Universitätsbetrieb war nach ihren Angaben
+    weitgehend nicht beeinträchtigt.
+  en: >-
+    Technische Universität Wien detected an IT security incident in its network
+    on 23 January 2026. According to the university, the investigation with a
+    specialized cybersecurity company showed that an attacker had had
+    unauthorized access to administrative accounts in Active Directory since
+    21 January 2026 at the latest. The university names names, usernames, email
+    addresses and password hashes as data that may be affected. The university
+    reported the incident to the data protection authority on 26 January 2026
+    and reset all central passwords of staff and students on 30 January 2026.
+    According to the university, its operations were largely unaffected.
+disclosedOn: "2026-01-26"
+occurred:
+  from: "2026-01-21"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Ein Datenabfluss ist nicht bestätigt: Nach Abschluss der Untersuchung am
+      23. Februar 2026 gibt es laut Universität keine Hinweise auf einen
+      umfangreichen Datenzugriff oder eine Datenveränderung; ein Zugriff auf
+      Daten lässt sich aber nicht ausschließen. Bei Beschäftigten kommen
+      Funktion, Organisationseinheit, Vorgesetzte, Dienstadresse und
+      Telefonnummer hinzu. Der Angreifer hatte Zugriff spätestens seit dem 21.
+      Januar 2026; den Angriffsweg nennt die Universität nicht. Einzelne
+      Dienste wie TU-VPN und TUFiles waren zeitweise deaktiviert.
+    en: >-
+      An outflow of data is not confirmed: after completion of the
+      investigation on 23 February 2026 there are, according to the university,
+      no indications of extensive data access or data corruption; however,
+      access to data cannot be ruled out. For staff, job title, organizational
+      unit, manager, work address and phone number are also named. The attacker
+      had access since 21 January 2026 at the latest; the university does not
+      state how the attacker got in. Individual services such as TU-VPN and
+      TUFiles were temporarily deactivated.
+sources:
+  - title: "Security Incident - January 2026"
+    publisher: Technische Universität Wien
+    url: https://www.tuwien.at/en/tu-wien/organisation/central-divisions/information-security/security-incident-jaenner-2026
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

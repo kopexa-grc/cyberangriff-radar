@@ -1,0 +1,57 @@
+id: 2026-11-16-reka
+organization: reka
+title:
+  de: Diebstahl von Buchungsdaten von Reka-Ferien
+  en: Theft of booking data of Reka-Ferien
+summary:
+  de: >-
+    Der Direktor des Schweizer Ferienanbieters Reka bestätigte am 16. November
+    2026 gegenüber SRF, dass bei einem Hackerangriff Buchungsdaten gestohlen
+    wurden. Betrüger nutzen die Daten laut SRF für Nachrichten per SMS,
+    WhatsApp und E-Mail, in denen Gäste aufgefordert werden, ihre Buchung über
+    einen Link zu bestätigen. Nach Angaben von Reka konnten unbefugte Dritte
+    wegen einer Sicherheitslücke bei einem externen Softwareanbieter auf
+    Kundendaten von Reka-Ferien zugreifen; die Lücke sei inzwischen
+    geschlossen. Reka informierte die betroffenen Kunden persönlich und
+    veröffentlichte einen Hinweis auf seiner Website. Das Reka-Geld-System ist
+    laut Direktor nicht betroffen.
+  en: >-
+    The director of the Swiss holiday provider Reka confirmed to SRF on 16
+    November 2026 that booking data was stolen in a hacker attack. According
+    to SRF, fraudsters use the data for messages by SMS, WhatsApp and email
+    asking guests to confirm their booking via a link. According to Reka,
+    unauthorized third parties were able to access customer data of
+    Reka-Ferien because of a security vulnerability at an external software
+    provider; the vulnerability has since been closed. Reka informed the
+    affected customers personally and published a notice on its website.
+    According to the director, the Reka money system is not affected.
+disclosedOn: "2026-11-16"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut SRF sind rund 8.000 Buchungen für Winter- und Sommerferien in
+      Reka-Feriendörfern möglicherweise betroffen. Den Zeitpunkt des Angriffs
+      und den Namen des externen Softwareanbieters nennen die Quellen nicht.
+      Der Hinweis auf der Website von Reka trägt kein Datum.
+    en: >-
+      According to SRF, about 8,000 bookings for winter and summer holidays in
+      Reka holiday villages may be affected. The sources do not state the time
+      of the attack or the name of the external software provider. The notice
+      on Reka's website is undated.
+sources:
+  - title: "Verhalten bei verdächtigen Nachrichten"
+    publisher: Reka
+    url: https://reka.ch/de/rekageld/ueber-uns/verhalten-bei-verdaechtigen-nachrichten
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Ferienanbieter gehackt – Vorsicht vor Phishing im Namen von Reka"
+    publisher: SRF
+    url: https://www.srf.ch/sendungen/kassensturz-espresso/espresso/ferienanbieter-gehackt-vorsicht-vor-phishing-im-namen-von-reka
+    kind: media
+    publishedOn: "2026-11-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

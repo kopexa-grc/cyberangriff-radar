@@ -1,0 +1,62 @@
+id: 2026-10-20-hakuhodo
+organization: hakuhodo
+title:
+  de: Unbefugter Zugriff auf das Antragssystem einer japanischen Förderkampagne
+  en: Unauthorized access to the application system of a Japanese subsidy campaign
+summary:
+  de: >-
+    Das japanische Ministerium für Land, Infrastruktur, Verkehr und Tourismus
+    (MLIT) teilte am 20. Oktober 2026 mit, dass Daten registrierter Betriebe
+    der Förderkampagne „Housing Energy Saving 2024“ möglicherweise abgeflossen
+    sind. Nach Angaben des Ministeriums meldete das mit der Geschäftsstelle
+    beauftragte Unternehmen Hakuhodo, dass das System zur Annahme von
+    Förderanträgen von außen unbefugt bedient wurde. Betroffen sind nach
+    vorläufigen Zahlen 23.918 Personen aus 16.950 Betrieben, darunter Namen
+    und Funktionen von Unternehmensvertretern sowie Kontaktdaten der
+    zuständigen Ansprechpartner. Alle Funktionen des Systems wurden
+    abgeschaltet; Ursache und Umfang werden noch untersucht. Ein Abfluss
+    personenbezogener Daten von Verbrauchern ist nach Angaben des Ministeriums
+    nicht festgestellt.
+  en: >-
+    Japan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT)
+    announced on 20 October 2026 that data of registered businesses of the
+    "Housing Energy Saving 2024" subsidy campaign may have been leaked.
+    According to the ministry, Hakuhodo, the company commissioned to run the
+    secretariat, reported that the system for accepting subsidy applications
+    had been operated from outside without authorization. According to
+    preliminary figures, 23,918 people from 16,950 businesses are affected,
+    including names and titles of company representatives and contact details
+    of the persons in charge. All functions of the system were shut down; the
+    cause and the scope are still being investigated. According to the
+    ministry, no leak of consumers' personal data has been found.
+disclosedOn: "2026-10-20"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Ministerium nennt 23.918 Personen aus 16.950 Betrieben als vorläufige
+      Zahl; ein Abfluss ist nicht bestätigt. Den Zeitpunkt des Zugriffs und
+      die Art des Angriffs nennt die Mitteilung nicht. Für die Kampagnen
+      anderer Jahre ist nach Angaben des Ministeriums kein Abfluss von Daten
+      registrierter Betriebe festgestellt. Eine eigene Mitteilung von Hakuhodo
+      lag bei der Prüfung nicht vor.
+    en: >-
+      The ministry states 23,918 people from 16,950 businesses as a
+      preliminary figure; a leak is not confirmed. The notice does not state
+      when the access took place or what kind of attack it was. For the
+      campaigns of other years, according to the ministry, no leak of
+      registered business data has been found. No statement by Hakuhodo itself
+      was available during the review.
+related:
+  - organization: mlit
+    role: customer
+sources:
+  - title: "「住宅省エネ2024キャンペーン」の事務局における登録事業者情報の漏洩の可能性について"
+    publisher: Ministry of Land, Infrastructure, Transport and Tourism
+    url: https://www.mlit.go.jp/report/press/house04_hh_001366.html
+    kind: related-party
+    publishedOn: "2026-10-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,57 @@
+id: 2026-11-11-smbc-nikko-securities
+organization: smbc-nikko-securities
+title:
+  de: Unbefugter Zugriff auf das Verwaltungssystem für Mitarbeiteraktienvereine
+  en: Unauthorized access to the management system for employee shareholding associations
+summary:
+  de: >-
+    SMBC Nikko Securities teilte am 11. November 2026 mit, dass Dritte
+    unbefugt auf ein System zugegriffen haben, das das Unternehmen für die
+    Verwaltung von Mitarbeiteraktienvereinen (Mochikabukai) im Auftrag von
+    Kunden einsetzt, und dass dabei personenbezogene Daten von Mitgliedern
+    abgeflossen sind. Nach Angaben des Unternehmens wurde der Zugriff am 9.
+    November 2026 festgestellt; am selben Tag wurde der Zugang zum System
+    gesperrt und der Dienst vorübergehend eingestellt. Betroffen sein können
+    Name des Aktienvereins, Angaben zu den Wertpapieren, Mitgliedsnummer,
+    Name, Anschrift, Dividenden und Steuern, Anteilsbestand und Angaben zum
+    Zielkonto. Telefonnummern und E-Mail-Adressen sind laut Unternehmen nicht
+    abgeflossen. Ursache und Umfang werden noch untersucht.
+  en: >-
+    SMBC Nikko Securities announced on 11 November 2026 that third parties
+    had gained unauthorized access to a system the company uses to administer
+    employee shareholding associations (mochikabukai) on behalf of clients,
+    and that personal data of members was leaked. According to the company,
+    the access was detected on 9 November 2026; on the same day, access to
+    the system was blocked and the service was temporarily suspended. The
+    name of the association, information on the securities, member number,
+    name, address, dividends and taxes, holdings and details of the transfer
+    account may be affected. According to the company, phone numbers and
+    email addresses were not leaked. The cause and scope are still under
+    investigation.
+disclosedOn: "2026-11-11"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt bis zu 56.487 Mitglieder, deren Daten abgeflossen
+      oder möglicherweise abgeflossen sind. Die betroffenen Datenarten
+      unterscheiden sich je Mitglied. Folgeschäden waren zum Zeitpunkt der
+      Mitteilung nicht bekannt. Den Angriffsweg und den Zeitpunkt der
+      Wiederaufnahme des Dienstes nennt die Mitteilung nicht.
+    en: >-
+      The company states up to 56,487 members whose data was leaked or may
+      have been leaked. The types of data affected differ from member to
+      member. No secondary damage was known at the time of the notice. The
+      notice does not state how the attackers got in or when the service
+      resumes.
+sources:
+  - title: "当社持株会管理システムへの不正アクセスによる個人情報の漏えいについて"
+    publisher: SMBC Nikko Securities
+    url: https://www.smbcnikko.co.jp/news/release/2026/pdf/261111_01.pdf
+    kind: organization
+    publishedOn: "2026-11-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

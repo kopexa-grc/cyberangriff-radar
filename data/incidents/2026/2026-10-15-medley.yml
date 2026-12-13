@@ -1,0 +1,72 @@
+id: 2026-10-15-medley
+organization: medley
+title:
+  de: Unbefugter Zugriff auf das Praxissystem @link
+  en: Unauthorized access to the clinic system @link
+summary:
+  de: >-
+    Medley, Betreiber des Systems @link für medizinische Einrichtungen und der
+    zugehörigen Patienten-App, meldete am 15. Oktober 2026 einen unbefugten
+    Zugriff durch Dritte. Nach Angaben des Unternehmens wies eine externe
+    Fachstelle am 11. Oktober 2026 auf einen möglichen unbefugten Zugriff hin;
+    am 14. Oktober stellte Medley @link und verbundene Dienste vorübergehend
+    ein. Laut der Mitteilung vom 23. Oktober 2026 installierte ein Dritter ein
+    unzulässiges Programm, griff darüber von Ende September bis Mitte Oktober
+    2026 auf die Datenbank zu und rief Daten ab. Betroffen sind unter anderem
+    Namen, Geburtsmonat und -tag, E-Mail-Adressen, Login-IDs und Passwörter
+    sowie Name der genutzten Einrichtung und Datum des letzten Besuchs. Das
+    Unternehmen meldete den Vorfall der japanischen Datenschutzkommission und
+    dem Gesundheitsministerium.
+  en: >-
+    Medley, operator of the @link system for medical facilities and the
+    related patient app, reported unauthorized access by a third party on
+    15 October 2026. According to the company, an external specialist
+    organization pointed out possible unauthorized access on 11 October 2026;
+    on 14 October, Medley temporarily suspended @link and related services.
+    According to the notice of 23 October 2026, a third party installed an
+    unauthorized program, used it to access the database from late September
+    to mid-October 2026 and retrieved data. Among other things, names, month
+    and day of birth, email addresses, login IDs and passwords as well as the
+    name of the facility used and the date of the last visit are affected. The
+    company reported the incident to the Japanese Personal Information
+    Protection Commission and the Ministry of Health, Labour and Welfare.
+disclosedOn: "2026-10-15"
+occurred:
+  from: "2026-09"
+  to: "2026-10"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine Zahl der betroffenen Personen oder Einrichtungen nennt das
+      Unternehmen nicht. Bei Nutzern, die in der App online bezahlt haben, ist
+      auch die Zahlungshistorie (Datum und Betrag) betroffen; Kartennummern
+      speichert das Unternehmen nach eigenen Angaben nicht. Der Dienst wird
+      neu entwickelt und seit dem 28. Oktober 2026 schrittweise wieder
+      bereitgestellt; am 4. Dezember 2026 waren viele Funktionen weiterhin
+      ausgesetzt. Den genauen Angriffsweg legt das Unternehmen nicht offen.
+    en: >-
+      The company does not state a number of affected people or facilities.
+      For users who paid online in the app, the payment history (date and
+      amount) is also affected; according to the company, it does not store
+      card numbers. The service is being redeveloped and has been restored
+      step by step since 28 October 2026; on 4 December 2026 many functions
+      were still suspended. The company does not disclose the exact method of
+      the attack.
+sources:
+  - title: "アットリンクへの不正アクセスおよびサービスの提供再開に関する最新情報"
+    publisher: Medley
+    url: https://at-link.net/information/%e3%82%a2%e3%83%83%e3%83%88%e3%83%aa%e3%83%b3%e3%82%af%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%8a%e3%82%88%e3%81%b3%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9%e3%81%ae/
+    kind: organization
+    publishedOn: "2026-10-15"
+    accessedOn: "2026-12-13"
+  - title: "アットリンクへの不正アクセスに関する調査状況について"
+    publisher: Medley
+    url: https://at-link.net/information/%e3%82%a2%e3%83%83%e3%83%88%e3%83%aa%e3%83%b3%e3%82%af%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e8%aa%bf%e6%9f%bb%e7%8a%b6%e6%b3%81/
+    kind: organization
+    publishedOn: "2026-10-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

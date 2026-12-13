@@ -1,0 +1,96 @@
+id: 2026-10-21-rakus-light-cloud
+organization: rakus-light-cloud
+title:
+  de: Unbefugter Zugriff auf den E-Mail-Versanddienst Blastmail
+  en: Unauthorized access to the email delivery service Blastmail
+summary:
+  de: >-
+    Der japanische Softwareanbieter Rakus teilte am 21. Oktober 2026 mit,
+    dass seine Tochter Rakus Light Cloud den E-Mail-Versanddienst Blastmail
+    nach verdächtigen Zugriffen in der Nacht abgeschaltet hat. Noch am selben
+    Tag bestätigte das Unternehmen, dass ein Dritter in zwei API-Server
+    eingedrungen war und Daten einschließlich personenbezogener Daten von
+    Kunden entwendet hatte. Nach dem Bericht von Rakus Light Cloud vom 18.
+    November 2026 dauerte der Angriff vom 20. Oktober 18:52 Uhr bis zum 21.
+    Oktober 0:21 Uhr; ein externer Dienstleister geht mit hoher Sicherheit
+    davon aus, dass eine Schwachstelle im Programm der API ausgenutzt wurde.
+    Aus dem Vertriebssystem wurden Daten zu allen 33.382 Verträgen entwendet,
+    bei 421 Verträgen zusätzlich in Blastmail gespeicherte Daten wie
+    Empfängerlisten und Inhalte versandter E-Mails. Der Dienst ging am 11.
+    November 2026 in einer neuen Umgebung wieder in Betrieb.
+  en: >-
+    The Japanese software vendor Rakus announced on 21 October 2026 that its
+    subsidiary Rakus Light Cloud had shut down the email delivery service
+    Blastmail during the night after detecting suspicious access. On the same
+    day, the company confirmed that a third party had broken into two API
+    servers and taken data including personal data of customers. According to
+    the report by Rakus Light Cloud of 18 November 2026, the attack lasted
+    from 18:52 on 20 October to 0:21 on 21 October; an external specialist
+    firm assesses with high confidence that a vulnerability in the API
+    program was exploited. Data on all 33,382 contracts was taken from the
+    sales management system, and for 421 contracts additionally data stored
+    in Blastmail such as recipient lists and the content of sent emails. The
+    service resumed in a new environment on 11 November 2026.
+disclosedOn: "2026-10-21"
+occurred:
+  from: "2026-10-20"
+  to: "2026-10-21"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen zählt Verträge, nicht Personen: 33.382 Verträge im
+      Vertriebssystem (laufende, gekündigte und nicht zustande gekommene
+      Verträge sowie eigene Testverträge) mit Firmennamen, Namen,
+      Telefonnummern und E-Mail-Adressen der Ansprechpartner,
+      Rechnungsempfängern sowie Vertrags- und Zahlungshistorie; die 421
+      Verträge mit Daten aus Blastmail sind darin enthalten. Die Zahl der
+      betroffenen Empfängeradressen nennt der Bericht nicht.
+      Kreditkartennummern speichert das Unternehmen nach eigenen Angaben
+      nicht. Der Dienst war vom 21. Oktober bis zum 11. November 2026
+      abgeschaltet. Das Unternehmen meldete den Vorfall der
+      Datenschutzbehörde, JIPDEC und dem Kanto-Telekommunikationsbüro des
+      Innenministeriums und erstattete Anzeige bei der Polizei in Tokio.
+    en: >-
+      The company counts contracts, not people: 33,382 contracts in the sales
+      management system (active, terminated and non-concluded contracts as
+      well as the company's own test contracts) with company names, names,
+      phone numbers and email addresses of contact persons, billing
+      recipients, and contract and payment history; the 421 contracts with
+      data from Blastmail are included in that figure. The report does not
+      state the number of affected recipient addresses. According to the
+      company, it does not store credit card numbers. The service was shut
+      down from 21 October to 11 November 2026. The company reported the
+      incident to the data protection authority, JIPDEC and the Kanto Bureau
+      of Telecommunications of the Ministry of Internal Affairs and
+      Communications, and reported it to the Tokyo police.
+sources:
+  - title: "【第1報】当社子会社が提供する「ブラストメール」における不審なアクセスの検知およびサービス停止について"
+    publisher: Rakus
+    url: https://www.rakus.co.jp/news/2026/1021-2.html
+    kind: organization
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+  - title: "【第2報】当社子会社が提供する「ブラストメール」における不正アクセスによる情報漏えいおよびサービス停止について"
+    publisher: Rakus
+    url: https://www.rakus.co.jp/news/2026/1021-3.html
+    kind: organization
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+  - title: "【第3報】当社子会社が提供する「ブラストメール」における不正アクセスによる情報漏えいおよびサービス再開について"
+    publisher: Rakus
+    url: https://www.rakus.co.jp/news/2026/1111.html
+    kind: organization
+    publishedOn: "2026-11-11"
+    accessedOn: "2026-12-13"
+  - title: "「blastmail」不正アクセスによる情報漏洩に関するお詫びとご報告"
+    publisher: Rakus Light Cloud
+    url: https://info.blastmail.jp/blastmail_report.pdf
+    kind: organization
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

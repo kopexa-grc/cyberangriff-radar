@@ -1,0 +1,73 @@
+id: 2026-10-02-fitnessboutique
+organization: fitnessboutique
+title:
+  de: Unbefugter Zugriff auf die Kundendatei von FitnessBoutique
+  en: Unauthorized access to the customer file of FitnessBoutique
+summary:
+  de: >-
+    Cyberattaque.org berichtete am 2. Oktober 2026, dass ein Akteur namens
+    Syrv4x eine dem französischen Händler für Fitnessgeräte und Sporternährung FitnessBoutique
+    zugeschriebene Kundendatenbank zum Verkauf anbietet. Laut Cyberattaque.org
+    bestätigte FitnessBoutique den Vorfall am 4. Oktober 2026 in einer E-Mail
+    an Kunden. Nach Angaben des Unternehmens kann ein Sicherheitsvorfall zu
+    einem unbefugten Zugriff auf Daten der Kundendatei geführt haben, nämlich
+    Name und Vorname, E-Mail-Adresse, Telefonnummer, Lieferadresse,
+    Geburtsdatum und Treuestatus. Passwörter, Bankkartennummern und
+    Bankverbindungen sind laut der E-Mail nicht betroffen. Das Unternehmen
+    erklärte, die Datenschutzbehörde CNIL informiert und Anzeige erstattet zu
+    haben.
+  en: >-
+    Cyberattaque.org reported on 2 October 2026 that an actor called Syrv4x
+    was offering for sale a customer database attributed to the French
+    retailer of fitness equipment and sports nutrition FitnessBoutique.
+    According to
+    Cyberattaque.org, FitnessBoutique confirmed the incident on 4 October
+    2026 in an email to customers. According to the company, a security
+    incident may have led to unauthorized access to data in its customer
+    file, namely surname and first name, email address, telephone number,
+    delivery address, date of birth and loyalty status. According to the
+    email, passwords, bank card numbers and bank details are not affected.
+    The company said it had notified the data protection authority CNIL and
+    filed a criminal complaint.
+disclosedOn: "2026-10-02"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      FitnessBoutique nennt weder die Zahl der Betroffenen noch den Zeitpunkt
+      des Vorfalls und bezeichnet den unbefugten Zugriff als möglich. Die
+      folgenden Zahlen sind Angaben des Akteurs laut Cyberattaque.org: eine
+      Datenbank mit 1.960.466 Zeilen und 1.809.656 eindeutigen
+      E-Mail-Adressen, angeboten für 750 US-Dollar. Bonjour la fuite führt
+      die Kunden-E-Mail unter dem 8. Oktober 2026. Die Website des
+      Unternehmens konnte bei der Prüfung nicht abgerufen werden.
+    en: >-
+      FitnessBoutique states neither the number of people affected nor the
+      time of the incident and describes the unauthorized access as possible.
+      The following figures are the actor's claims according to
+      Cyberattaque.org: a database of 1,960,466 rows and 1,809,656 unique
+      email addresses, offered for 750 US dollars. Bonjour la fuite lists the
+      customer email under 8 October 2026. The company's website could not be
+      retrieved during the review.
+actor:
+  name: Syrv4x
+  attributedBy: Syrv4x (own claim), as reported by Cyberattaque.org
+sources:
+  - title: "FitnessBoutique : près de 2 millions de fiches clients en vente sur le darkweb"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/fitnessboutique-cyberattaque/
+    kind: media
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+  - title: "FitnessBoutique: Information importante concernant vos données personnelles (Bildschirmfoto)"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/fitnessboutique.jpg
+    kind: researcher
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,87 @@
+id: 2026-10-21-gmo-internet
+organization: gmo-internet
+title:
+  de: Unbefugter Zugriff auf den Dienst „Onamae.com Desktop Cloud“ mit Erpressung und Veröffentlichung von Kundendaten
+  en: Unauthorized access to the service "Onamae.com Desktop Cloud" with extortion and publication of customer data
+summary:
+  de: >-
+    Der japanische Internetdienstleister GMO Internet stoppte am 21. Oktober
+    2026 seinen Cloud-Server-Dienst „Onamae.com Desktop Cloud“ und
+    veröffentlichte eine erste Mitteilung über einen unbefugten Zugriff. Nach
+    Angaben des Unternehmens begann die Untersuchung am 19. Oktober 2026 nach
+    Kundenanfragen; am 20. Oktober 2026 stellte es fest, dass in
+    Serverumgebungen von Kunden unbefugte Programme installiert worden waren.
+    Am 21. Oktober 2026 erhielt das Unternehmen eine Erpresser-E-Mail mit einer
+    Forderung von rund 8 Milliarden Yen; es erklärte, den Forderungen nicht
+    nachzukommen. Am 24. Oktober 2026 bestätigte GMO, dass Kundendaten nach
+    außen gebracht wurden, und am 27. Oktober 2026 teilte es mit, dass der
+    Täter Informationen veröffentlicht hat. Das Unternehmen schaltete am 22.
+    Oktober 2026 die Polizei ein.
+  en: >-
+    The Japanese internet services provider GMO Internet shut down its cloud
+    server service "Onamae.com Desktop Cloud" on 21 October 2026 and published
+    a first notice about unauthorized access. According to the company, the
+    investigation began on 19 October 2026 after customer inquiries; on 20
+    October 2026 it found that unauthorized programs had been installed in
+    customers' server environments. On 21 October 2026 the company received an
+    extortion email demanding about 8 billion yen; it stated that it would not
+    comply with the demands. On 24 October 2026 GMO confirmed that customer
+    data had been taken out, and on 27 October 2026 it announced that the
+    perpetrator had published information. The company consulted the police on
+    22 October 2026.
+disclosedOn: "2026-10-21"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut der zweiten Mitteilung vom 22. Oktober 2026 können bis zu 26.739
+      Server betroffen sein; eine Zahl betroffener Kunden nennt das
+      Unternehmen nicht. Auf den Servern können unter anderem in
+      Handelsprogrammen gespeicherte Zugangsdaten zu Handelskonten gelegen
+      haben; ein Kunde stellte nach Angaben des Unternehmens unbefugte
+      Handelsgeschäfte fest. Die Forderung beziffert GMO auf rund 8 Milliarden
+      Yen. Den Zeitpunkt des ersten Zugriffs und den Eintrittsweg nennen die
+      Mitteilungen nicht; die vierte Mitteilung spricht von einem
+      Sicherheitsproblem im System des Dienstes. Die bisherige Infrastruktur
+      wird laut Unternehmen nicht wiederhergestellt, Kunden erhalten einen
+      Ersatzdienst.
+    en: >-
+      According to the second notice of 22 October 2026, up to 26,739 servers
+      may be affected; the company does not state a number of affected
+      customers. The servers may have held, among other things, login
+      credentials for trading accounts stored in trading tools; according to
+      the company, one customer found unauthorized trades. GMO puts the demand
+      at about 8 billion yen. The notices do not state when the access first
+      occurred or how the attackers got in; the fourth notice speaks of a
+      security problem in the system of the service. According to the company,
+      the previous infrastructure will not be restored and customers are
+      offered a replacement service.
+sources:
+  - title: "【重要】「お名前.com デスクトップクラウド」への不正アクセスに関するお詫びとお知らせ（第2報）"
+    publisher: GMO Internet Group
+    url: https://group.gmo/info/alert/20261022/
+    kind: organization
+    publishedOn: "2026-10-22"
+    accessedOn: "2026-12-13"
+  - title: "【重要】「お名前.com デスクトップクラウド」への不正アクセスに関するお詫びとお知らせ（第4報）"
+    publisher: GMO Internet Group
+    url: https://group.gmo/info/alert/20261024/
+    kind: organization
+    publishedOn: "2026-10-24"
+    accessedOn: "2026-12-13"
+  - title: "「お名前.com デスクトップクラウド」への不正アクセスに関するお客様へのご案内"
+    publisher: GMO Internet
+    url: https://internet.gmo/news/article/263/
+    kind: organization
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+  - title: "「お名前.com デスクトップクラウド」への不正アクセスに関するお客様へのご案内"
+    publisher: GMO Internet
+    url: https://internet.gmo/news/article/264/
+    kind: organization
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

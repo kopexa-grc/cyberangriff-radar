@@ -1,0 +1,86 @@
+id: 2026-10-09-bookoff
+organization: bookoff
+title:
+  de: Unbefugter Zugriff auf das Mitgliederverwaltungssystem von Bookoff
+  en: Unauthorized access to Bookoff's member management system
+summary:
+  de: >-
+    Bookoff Group Holdings teilte am 9. Oktober 2026 mit, dass Dritte unbefugt
+    auf das Mitgliederverwaltungssystem der Tochtergesellschaft Bookoff
+    Corporation zugegriffen haben und Mitgliederdaten nach außen gelangt sind.
+    Nach Angaben des Unternehmens wurde der Zugriff am 6. Oktober 2026
+    festgestellt; die Daten wurden vom 4. bis 6. Oktober 2026 abgerufen. Am 13.
+    Oktober 2026 bezifferte das Unternehmen den Umfang auf 6.427.735
+    Mitgliederdatensätze und 6.383.279 betroffene Personen. Betroffen sind
+    Namen, Geburtsdaten, Geschlecht, Beruf, Spitznamen, E-Mail-Adressen,
+    Telefonnummern, Anschriften, gehashte Passwörter sowie Punktekarten- und
+    Mitgliedsnummern. Laut Mitteilung vom 6. November 2026 nutzten die
+    Angreifer ein Problem der Zugriffskontrolle in einer Funktion des Systems
+    aus; das Unternehmen meldete den Vorfall der japanischen
+    Datenschutzkommission und wandte sich an die Polizei.
+  en: >-
+    Bookoff Group Holdings announced on 9 October 2026 that third parties had
+    gained unauthorized access to the member management system of its
+    subsidiary Bookoff Corporation and that member data had been leaked.
+    According to the company, the access was detected on 6 October 2026; the
+    data was retrieved from 4 to 6 October 2026. On 13 October 2026, the
+    company put the scope at 6,427,735 member records and 6,383,279 affected
+    people. Names, dates of birth, gender, occupation, nicknames, email
+    addresses, phone numbers, addresses, hashed passwords as well as point
+    card and member numbers are affected. According to the notice of 6
+    November 2026, the attackers exploited an access control problem in a
+    function of the system; the company reported the incident to Japan's
+    Personal Information Protection Commission and contacted the police.
+disclosedOn: "2026-10-09"
+occurred:
+  from: "2026-10-04"
+  to: "2026-10-06"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  peopleAffected: 6383279
+  recordsAffected: 6427735
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Am 9. Oktober 2026 nannte das Unternehmen zunächst bis zu rund 6,43
+      Millionen Mitgliederdatensätze. Die Zahl der Datensätze zählt
+      Mitgliedsnummern, deren Übertragung nach außen in den Systemprotokollen
+      belegt ist; die Zahl der Personen fasst mehrere Datensätze mit derselben
+      E-Mail-Adresse zusammen (6.170.908 aktive und 212.371 ausgetretene
+      Mitglieder). Zahlungs- und Bankdaten wurden in dem System nicht
+      verwaltet. Eine Veröffentlichung der Daten, eine missbräuchliche Nutzung
+      von Punkten oder Folgeschäden hat das Unternehmen bis zum 6. November
+      2026 nicht festgestellt. Technische Einzelheiten zum Angriffsweg nennt
+      das Unternehmen nicht.
+    en: >-
+      On 9 October 2026, the company initially stated up to about 6.43 million
+      member records. The number of records counts member numbers whose
+      transmission to the outside is documented in the system logs; the number
+      of people combines several records registered with the same email
+      address (6,170,908 active and 212,371 withdrawn members). Payment and
+      bank data was not managed in the system. By 6 November 2026, the company
+      had not found any publication of the data, misuse of points or secondary
+      damage. The company does not give technical details of the attack path.
+sources:
+  - title: "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ"
+    publisher: Bookoff Group Holdings
+    url: https://ssl4.eir-parts.net/doc/9278/tdnet/2893077/00.pdf
+    kind: organization
+    publishedOn: "2026-10-09"
+    accessedOn: "2026-12-13"
+  - title: "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ(第2報)"
+    publisher: Bookoff Group Holdings
+    url: https://ssl4.eir-parts.net/doc/9278/tdnet/2894129/00.pdf
+    kind: organization
+    publishedOn: "2026-10-13"
+    accessedOn: "2026-12-13"
+  - title: "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第3報）"
+    publisher: Bookoff Group Holdings
+    url: https://ssl4.eir-parts.net/doc/9278/tdnet/2906882/00.pdf
+    kind: organization
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,104 @@
+id: 2026-10-06-malgeunsoft
+organization: malgeunsoft
+title:
+  de: Unbefugter Zugriff auf Server des Lernplattform-Betreibers Malgeunsoft
+  en: Unauthorized access to servers of the learning platform operator Malgeunsoft
+summary:
+  de: >-
+    Die südkoreanische Antikorruptionsbehörde ACRC teilte laut Financial News
+    am 6. Oktober 2026 mit, dass ein Server ihres Dienstleisters Malgeunsoft
+    gehackt wurde und Daten von rund 100.000 Nutzern ihrer
+    Online-Schulungsplattform abgeflossen sind. Malgeunsoft betreibt
+    Lernplattformen für Unternehmen und Behörden. Nach einem Bericht von
+    Yonhap vom 13. Oktober 2026 griff ein externer Angreifer am 19. September
+    2026 erstmals auf den Server zu und entnahm am 20. September 2026
+    personenbezogene Daten; das Unternehmen erfuhr am 22. September 2026
+    davon. Malgeunsoft meldete der Datenschutzbehörde PIPC den Berichten
+    zufolge rund 2,37 Millionen betroffene Datensätze von Mitgliedern seiner
+    Kunden; betroffen sind mehr als 20 Einrichtungen, darunter das
+    Verteidigungsministerium. Die PIPC begann am 30. September 2026 mit der
+    Untersuchung.
+  en: >-
+    According to Financial News, the South Korean Anti-Corruption and Civil
+    Rights Commission (ACRC) said on 6 October 2026 that a server of its
+    contractor Malgeunsoft had been hacked and that data of about 100,000
+    users of its online training platform had been leaked. Malgeunsoft
+    operates learning platforms for companies and public institutions.
+    According to a Yonhap report of 13 October 2026, an external attacker
+    first accessed the server on 19 September 2026 and extracted personal data
+    on 20 September 2026; the company learned of it on 22 September 2026.
+    According to the reports, Malgeunsoft reported about 2.37 million affected
+    records of its clients' members to the Personal Information Protection
+    Commission (PIPC); more than 20 institutions are affected, among them the
+    Ministry of National Defense. The PIPC began its investigation on 30
+    September 2026.
+disclosedOn: "2026-10-06"
+occurred:
+  from: "2026-09-19"
+  to: "2026-09-20"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von rund 2,37 Millionen Datensätzen stammt aus der Meldung des
+      Unternehmens an die PIPC und wurde über das Büro eines Abgeordneten
+      bekannt; die Behörde prüft den Umfang noch. Angaben je Einrichtung laut
+      den Berichten: rund 100.000 Nutzer der Schulungsplattform der ACRC (laut
+      Kyunghyang Shinmun 104.139 Mitglieder), rund 40.000 Nutzer des Korea
+      Institute of Educational Facilities Safety und rund 5.000 Mitglieder der
+      Gewerkschaft im Kia-Werk Gwangmyeong. Zu den Daten gehören Kennungen,
+      verschlüsselte Passwörter, Telefonnummern, E-Mail-Adressen, Anschriften,
+      Geburtsdaten sowie die Identifikationswerte CI und DI. Die Daten der ACRC
+      lagen laut den Berichten auf einem alten Server, den Malgeunsoft nach
+      einem Systemwechsel nicht gelöscht hatte.
+    en: >-
+      The figure of about 2.37 million records comes from the company's report
+      to the PIPC and became known through the office of a member of
+      parliament; the authority is still verifying the scale. Figures per
+      institution according to the reports: about 100,000 users of the ACRC
+      training platform (104,139 members according to the Kyunghyang Shinmun),
+      about 40,000 users of the Korea Institute of Educational Facilities
+      Safety and about 5,000 members of the union at Kia's Gwangmyeong plant.
+      The data includes login IDs, encrypted passwords, phone numbers, email
+      addresses, addresses, dates of birth and the identity verification
+      values CI and DI. According to the reports, the ACRC data was stored on
+      an old server that Malgeunsoft had not deleted after a system change.
+related:
+  - organization: anti-corruption-and-civil-rights-commission
+    role: customer
+  - organization: ministry-of-national-defense-korea
+    role: customer
+sources:
+  - title: "권익위도 '해킹'.. 산하기관 10만명 개인정보 유출…'시스템 교체 후 미파기' 원인"
+    publisher: Financial News
+    url: https://www.fnnews.com/news/202610062331193253
+    kind: media
+    publishedOn: "2026-10-06"
+    accessedOn: "2026-12-13"
+  - title: "맑은소프트 해킹에 개인정보 237만건 유출신고…피해기관 20여곳"
+    publisher: Financial News (Yonhap)
+    url: https://fnnews.com/news/202610130601397826
+    kind: media
+    publishedOn: "2026-10-13"
+    accessedOn: "2026-12-13"
+  - title: "'맑은소프트' 237만건 유출신고…개인정보위 '중요사건' 분류"
+    publisher: SBS Biz
+    url: https://biz.sbs.co.kr/amp/article/20000339565
+    kind: media
+    publishedOn: "2026-10-13"
+    accessedOn: "2026-12-13"
+  - title: "Data on 100,000 public officials leaked: contractor filed false reports for a year and a half"
+    publisher: The Kyunghyang Shinmun
+    url: https://www.khan.co.kr/en/article/202610211122007
+    kind: media
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+  - title: "From Banks to Cafes and Schools... 5.34 Million Pieces of Personal Data Leaked in October"
+    publisher: JKN
+    url: https://news.jkn.co.kr/editions/english/post/1061878
+    kind: media
+    publishedOn: "2026-11-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

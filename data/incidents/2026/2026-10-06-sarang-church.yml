@@ -1,0 +1,60 @@
+id: 2026-10-06-sarang-church
+organization: sarang-church
+title:
+  de: Unbefugter Zugriff auf Mitglieder- und Personaldaten der SaRang Church
+  en: Unauthorized access to member and staff data of SaRang Church
+summary:
+  de: >-
+    Das Sicherheitsunternehmen Oasis Security berichtete am 6. Oktober 2026,
+    auf einem Server eines Angreifers im Ausland Daten der SaRang Church in
+    Seoul gefunden zu haben. Nach Angaben von Oasis Security stammen sie
+    mutmaßlich aus dem Personalsystem der Kirche und umfassen 286 Datensätze
+    zu Beschäftigten und Amtsträgern sowie Angaben zu mehr als 89.000
+    Mitgliedern. Laut Financial News drang der Angreifer nach Darstellung von
+    Oasis Security mit zuvor erlangten Kontodaten in den Groupware-Server ein
+    und gelangte über eine Schwachstelle und die einmalige Anmeldung in das
+    ERP-System. Die Kirche erklärte laut Korea JoongAng Daily, sie habe
+    Anzeichen für einen möglichen Abfluss personenbezogener Daten
+    festgestellt, einen Krisenstab gebildet und den Vorfall den zuständigen
+    Behörden gemeldet.
+  en: >-
+    The security firm Oasis Security reported on 6 October 2026 that it had
+    found data of SaRang Church in Seoul on an attacker's server abroad.
+    According to Oasis Security, the data is believed to come from the
+    church's human resources system and comprises 286 records on employees and
+    officials as well as information on more than 89,000 members. According to
+    Financial News, Oasis Security says the attacker entered the groupware
+    server with account information obtained in advance and reached the ERP
+    system through a vulnerability and single sign-on. According to the Korea
+    JoongAng Daily, the church said it had found signs of a possible leak of
+    personal data, formed an emergency task force and reported the incident to
+    the relevant authorities.
+disclosedOn: "2026-10-06"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahlen stammen aus der Auswertung des Angreiferservers durch Oasis
+      Security; die Kirche hat den Umfang in den Berichten nicht bestätigt.
+      Laut Financial News umfassen die Daten Namen, Anschriften und
+      Telefonnummern. Den Zeitpunkt des Angriffs nennen die Quellen nicht.
+    en: >-
+      The figures come from Oasis Security's analysis of the attacker's
+      server; the church has not confirmed the scale in the reports. According
+      to Financial News, the data includes names, addresses and phone numbers.
+      The sources do not state when the attack took place.
+sources:
+  - title: "Cyberattacks expose member data, donation records at two Seoul megachurches, report says"
+    publisher: Korea JoongAng Daily
+    url: https://www.koreajoongangdaily.com/korea/cyberattacks-expose-member-data-donation-records-at-two-seoul-megachurches-report-says/12908689
+    kind: media
+    publishedOn: "2026-10-07"
+    accessedOn: "2026-12-13"
+  - title: "Yoido Full Gospel and Sarang Church hacked: member information and donation records leaked (Korean original)"
+    publisher: Financial News
+    url: https://www.fnnews.com/news/202610062216108512
+    kind: media
+    publishedOn: "2026-10-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

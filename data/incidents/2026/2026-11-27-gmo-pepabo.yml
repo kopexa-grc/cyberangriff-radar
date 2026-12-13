@@ -1,0 +1,64 @@
+id: 2026-11-27-gmo-pepabo
+organization: gmo-pepabo
+title:
+  de: Unbefugter Zugriff auf interne Systeme und Abfluss von Kundendaten des Hosting-Dienstes Lolipop
+  en: Unauthorized access to internal systems and leak of customer data of the hosting service Lolipop
+summary:
+  de: >-
+    Der japanische Hosting-Anbieter GMO Pepabo teilte am 27. November 2026 mit,
+    dass er am 24. November 2026 einen unbefugten Zugriff auf seine internen
+    Systeme festgestellt hat. Nach Angaben des Unternehmens wurden über seine
+    Datenanalyse-Plattform Daten mit Kundeninformationen nach außen gebracht;
+    betroffen sind 516.564 Datensätze von Kunden des Dienstes „Lolipop! Rental
+    Server“ und verwandter Dienste. Abgeflossen sind Name, Postleitzahl,
+    Präfektur, E-Mail-Adresse und teilweise das Geburtsdatum, bei einem Teil
+    der Kunden außerdem im Klartext gespeicherte Passwörter.
+    Kreditkarten- und Kontodaten sind nach Angaben des Unternehmens nicht
+    betroffen. GMO Pepabo sperrte die für den Zugriff verwendeten Zugangsdaten,
+    setzte die betroffenen Passwörter zurück und meldete den Vorfall am 25.
+    November 2026 dem japanischen Innenministerium.
+  en: >-
+    The Japanese hosting provider GMO Pepabo announced on 27 November 2026 that
+    it had detected unauthorized access to its internal systems on 24 November
+    2026. According to the company, data containing customer information was
+    taken out via its data analytics platform; 516,564 records of customers of
+    the service "Lolipop! Rental Server" and related services are affected.
+    Names, postal codes, prefectures, email addresses and in some cases dates
+    of birth were leaked, and for some customers also passwords stored in
+    plain text. According to the company, credit card and bank account data is
+    not affected. GMO Pepabo invalidated the credentials used for the access,
+    reset the affected passwords and reported the incident to the Japanese
+    Ministry of Internal Affairs and Communications on 25 November 2026.
+disclosedOn: "2026-11-27"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  recordsAffected: 516564
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen nennt 516.564 betroffene Datensätze, ohne anzugeben, ob
+      damit Personen oder Einträge gezählt sind. Darunter sind 8.322 vom
+      Unternehmen vergebene Anfangspasswörter für FTP und WebDAV, 4.170
+      Anfangspasswörter für die Nutzerseite und 105.608 von Kunden gesetzte
+      Paare aus Kennung und Passwort für die Basic-Authentifizierung. Den
+      Zeitpunkt des Eindringens und den Angriffsweg nennt die Mitteilung
+      nicht; festgestellt wurde der Zugriff am 24. November 2026. Ein
+      Missbrauch oder eine Veröffentlichung der Daten war dem Unternehmen
+      nicht bekannt.
+    en: >-
+      The company states 516,564 affected records without saying whether this
+      counts people or entries. These include 8,322 initial passwords for FTP
+      and WebDAV set by the company, 4,170 initial passwords for the user page
+      and 105,608 pairs of ID and password for Basic authentication set by
+      customers. The notice does not state when the intrusion took place or
+      how the attackers got in; the access was detected on 24 November 2026.
+      The company was not aware of any misuse or publication of the data.
+sources:
+  - title: "「ロリポップ！レンタルサーバー」および関連サービスに対する不正アクセスによるお客様情報の漏えいについて"
+    publisher: GMO Pepabo
+    url: https://lolipop.jp/info/news/8279/
+    kind: organization
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

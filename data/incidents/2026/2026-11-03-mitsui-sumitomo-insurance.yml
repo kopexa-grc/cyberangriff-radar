@@ -1,0 +1,81 @@
+id: 2026-11-03-mitsui-sumitomo-insurance
+organization: mitsui-sumitomo-insurance
+title:
+  de: Unbefugter Zugriff auf das Kundenportal für Versicherungsnehmer
+  en: Unauthorized access to the policyholder portal
+summary:
+  de: >-
+    Der japanische Versicherer Mitsui Sumitomo Insurance stellte nach eigenen
+    Angaben in der Nacht des 2. November 2026 einen unbefugten Zugriff auf
+    seine Seite für Versicherungsnehmer fest und schaltete die zugehörigen
+    Dienste am 3. November ab. Am 6. November 2026 bestätigte das Unternehmen,
+    dass dabei Kundendaten abgeflossen sind, nach dem Stand vom 6. November,
+    9 Uhr, rund 37.000 Datensätze. Betroffen sind unter anderem
+    Versicherungsscheinnummern, Namen, Adressen, Telefonnummern und
+    E-Mail-Adressen; Kreditkarten- und Kontodaten sind nach Angaben des
+    Unternehmens nicht enthalten. Eine missbräuchliche Verwendung der Daten
+    ist nicht festgestellt worden; Ursache und Umfang untersucht ein externer
+    Forensik-Dienstleister.
+  en: >-
+    According to the Japanese insurer Mitsui Sumitomo Insurance, it detected
+    unauthorized access to its page for policyholders on the night of
+    2 November 2026 and shut down the related services on 3 November. On
+    6 November 2026, the company confirmed that customer data had been leaked,
+    about 37,000 records as of 6 November, 9 a.m. Among other things, policy
+    numbers, names, addresses, telephone numbers and email addresses are
+    affected; according to the company, credit card and account data are not
+    included. No misuse of the data has been found; an external forensics
+    provider is investigating the cause and the extent.
+disclosedOn: "2026-11-03"
+occurred:
+  from: "2026-11-02"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt rund 37.000 abgeflossene Datensätze (Stand
+      6. November 2026, 9 Uhr); die Zahl ist gerundet und vorläufig. Neben der
+      Seite für Versicherungsnehmer wurden weitere Online-Dienste
+      vorübergehend abgeschaltet; am 26. November 2026 waren sie laut
+      Mitteilung weiterhin außer Betrieb. Die Pressemitteilung nennt den
+      4. November als Tag der ersten Bekanntgabe, die Mitteilung auf der
+      Website trägt das Datum 3. November 2026. Die späteren Mitteilungen des
+      Unternehmens vom 9. November 2026 zu einem Dienstleister und zur Seite
+      MS Compass sind hier nicht erfasst.
+    en: >-
+      The company states about 37,000 leaked records (as of 6 November 2026,
+      9 a.m.); the figure is rounded and preliminary. Besides the page for
+      policyholders, further online services were temporarily shut down;
+      according to the notice, they were still out of operation on
+      26 November 2026. The press release names 4 November as the day of the
+      first announcement, while the notice on the website is dated
+      3 November 2026. The company's later announcements of 9 November 2026
+      about a contractor and about the MS Compass site are not covered here.
+sources:
+  - title: "不正アクセス検知に伴う一部サービスの一時停止について【更新】"
+    publisher: Mitsui Sumitomo Insurance
+    url: https://www.ms-ins.com/information/2026/information_1103_1.pdf
+    kind: organization
+    publishedOn: "2026-11-03"
+    accessedOn: "2026-12-13"
+  - title: "当社システムへの不正アクセスに伴う情報漏えいについて"
+    publisher: Mitsui Sumitomo Insurance
+    url: https://www.ms-ins.com/news/fy2026/pdf/1106_1.pdf
+    kind: organization
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+  - title: "Japan Data Breaches, Early November 2026: A Summary"
+    publisher: Digi Dinos
+    url: https://digidinos.com/introduction/24/japan-data-breaches-early-november-2026
+    kind: media
+    publishedOn: "2026-11-08"
+    accessedOn: "2026-12-13"
+  - title: "Japan Data Breach, Data Leak and Unauthorized Access Company List [Since September 2026]"
+    publisher: SmartScope
+    url: https://smartscope.blog/en/blog/japan-data-breach-list-tier-2026-09-10/
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

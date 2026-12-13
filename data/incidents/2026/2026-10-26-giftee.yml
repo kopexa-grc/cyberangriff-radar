@@ -1,0 +1,70 @@
+id: 2026-10-26-giftee
+organization: giftee
+title:
+  de: Unbefugte Ausgabe von E-Gutscheinen über ein System von Giftee
+  en: Fraudulent issuance of e-gifts through a system of Giftee
+summary:
+  de: >-
+    Die Giftee Group teilte am 26. Oktober 2026 mit, dass Dritte am 25.
+    Oktober 2026 unter Ausnutzung einer Schwachstelle unbefugt auf einen Teil
+    der Systeme ihrer Tochtergesellschaft Giftee zugegriffen und darüber
+    E-Gutscheine unrechtmäßig neu ausgegeben haben. Nach Angaben des
+    Unternehmens wurden keine E-Gutscheine von Kunden missbräuchlich
+    verwendet, und ein Abfluss personenbezogener Daten wurde nicht
+    festgestellt. Giftee ermittelte die Schwachstelle, schaltete das
+    betroffene System am 25. Oktober ab und will es nicht wieder in Betrieb
+    nehmen. Die Giftee Group erwartet einen Verlust von rund 550 Millionen
+    Yen, den sie im vierten Quartal des Geschäftsjahres 2026 als
+    außerordentlichen Verlust verbuchen will.
+  en: >-
+    Giftee Group announced on 26 October 2026 that third parties had, on 25
+    October 2026, exploited a vulnerability to gain unauthorized access to
+    part of the systems of its subsidiary Giftee and used it to fraudulently
+    issue new e-gifts. According to the company, no e-gifts held by customers
+    were misused, and no leak of personal data was identified. Giftee
+    identified the vulnerability, shut down the affected system on 25 October
+    and does not intend to put it back into operation. Giftee Group expects a
+    loss of about 550 million yen, which it plans to record as an
+    extraordinary loss in the fourth quarter of fiscal year 2026.
+disclosedOn: "2026-10-26"
+occurred:
+  from: "2026-10-25"
+attackTypes: [unauthorized-access, fraud]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Giftee Group nennt einen erwarteten Verlust von rund 550 Millionen
+      Yen nach Stand der Mitteilung; die Zahl ist gerundet und in Yen
+      angegeben. Bei einem Teil der Einlösedienste für E-Gutscheine kam es
+      vorübergehend zu Einschränkungen; die übrigen Hauptdienste liefen nach
+      Angaben des Unternehmens normal. Die Zahl der unrechtmäßig ausgegebenen
+      E-Gutscheine nennt die Mitteilung nicht.
+    en: >-
+      Giftee Group states an expected loss of about 550 million yen as of the
+      notice; the figure is rounded and given in yen. Some e-gift exchange
+      services were temporarily impaired; according to the company, the other
+      main services operated normally. The notice does not state the number of
+      fraudulently issued e-gifts.
+sources:
+  - title: "当社連結子会社の一部システムへの不正アクセスに伴うeギフトの不正発行および特別損失計上見込みに関するお知らせ"
+    publisher: Giftee Group
+    url: https://contents.xj-storage.jp/xcontents/AS04721/9cd22cba/ef69/4403/bd9a/59025ae1c745/20261026193119181s.pdf
+    kind: organization
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+  - title: "不正アクセスで電子ギフトが不正発行 - ギフティ"
+    publisher: Security NEXT
+    url: https://www.security-next.com/191987
+    kind: media
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "ギフティへの不正アクセスによるeギフトの不正発行、約5.5億円の損失見込み"
+    publisher: ScanNetSecurity
+    url: https://scan.netsecurity.ne.jp/article/2026/11/05/56674.html
+    kind: media
+    publishedOn: "2026-11-05"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

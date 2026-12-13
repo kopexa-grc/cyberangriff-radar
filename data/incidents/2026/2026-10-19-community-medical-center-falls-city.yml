@@ -1,0 +1,66 @@
+id: 2026-10-19-community-medical-center-falls-city
+organization: community-medical-center-falls-city
+title:
+  de: Unbefugter Zugriff auf das Netzwerk des Krankenhauses in Falls City
+  en: Unauthorized access to the network of the hospital in Falls City
+summary:
+  de: >-
+    Das Community Medical Center in Falls City im US-Bundesstaat Nebraska
+    wurde laut einem Bericht von MSC News vom 19. Oktober 2026 am
+    vorangegangenen Wochenende Ziel eines Cyberangriffs. Nach Angaben des
+    Geschäftsführers gelang der Gruppe Qilin der Zugriff auf Teile des
+    Computernetzwerks, darunter offenbar Geschäftsdateien. Das Krankenhaus
+    sperrte seine Computersysteme und arbeitete vorübergehend mit Stift und
+    Papier; einige Termine wurden abgesagt oder verschoben, und Rettungsdienste
+    brachten kritische Patienten in andere Häuser. Die Notaufnahme blieb
+    geöffnet. Patientendaten waren nach Angaben des Geschäftsführers offenbar
+    nicht betroffen; externe Fachleute sollten das prüfen.
+  en: >-
+    According to a report by MSC News of 19 October 2026, Community Medical
+    Center in Falls City in the US state of Nebraska was the target of a
+    cyberattack over the preceding weekend. According to the chief executive
+    officer, the Qilin group was able to access parts of the computer network,
+    apparently including business files. The hospital locked down its computer
+    systems and temporarily worked with pen and paper; some appointments were
+    canceled or delayed, and ambulance services took critical patients
+    elsewhere. The emergency room remained open. According to the chief
+    executive officer, patient information was apparently not compromised;
+    outside experts were to verify this.
+disclosedOn: "2026-10-19"
+occurred:
+  from: "2026-10"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das volle Ausmaß des Schadens war am 19. Oktober 2026 nicht bekannt. Der
+      Geschäftsführer rechnete damit, dass einige Leistungen den größten Teil
+      der Woche eingeschränkt bleiben. Das Krankenhaus kündigte an, Computer
+      zu ersetzen und ein neues Netzwerk aufzubauen. Ob Daten verschlüsselt
+      oder abgezogen wurden, nennt MSC News nicht; Comparitech führt den
+      Vorfall als bestätigten Ransomware-Angriff.
+    en: >-
+      The full extent of the damage was not known on 19 October 2026. The
+      chief executive officer expected a slowdown in some services to last
+      most of the week. The hospital announced that it would replace computers
+      and deploy a new network. MSC News does not state whether data was
+      encrypted or exfiltrated; Comparitech lists the incident as a confirmed
+      ransomware attack.
+actor:
+  name: Qilin
+  attributedBy: Chief executive officer of Community Medical Center, as reported by MSC News
+sources:
+  - title: "CMC in Falls City targeted by Cyber Attack"
+    publisher: MSC News
+    url: https://mscnews.net/local-news/936628
+    kind: media
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+  - title: "Ransomware roundup: October 2026"
+    publisher: Comparitech
+    url: https://www.comparitech.com/news/ransomware-roundup-october-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

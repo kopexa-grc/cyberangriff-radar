@@ -1,0 +1,73 @@
+id: 2026-11-20-the-container-store
+organization: the-container-store
+title:
+  de: Cyberangriff auf The Container Store unterbricht Online-Bestellungen
+  en: Cyberattack on The Container Store interrupts online ordering
+summary:
+  de: >-
+    Der US-Einzelhändler The Container Store und sein Mutterkonzern
+    Neighborhood Intelligence erklärten laut Retail Dive am 20. November 2026,
+    Website und Systeme nach einem Cybersicherheitsvorfall wiederhergestellt
+    zu haben. Nach Angaben des Unternehmens wurden nach der Entdeckung
+    verdächtiger Aktivitäten die Online-Bestellungen vorsorglich ausgesetzt
+    und externe Sicherheitsfachleute hinzugezogen; die Filialen blieben
+    geöffnet. Das Unternehmen geht nicht davon aus, dass Finanzdaten von
+    Kunden betroffen sind, weil es solche Daten nicht speichert. Der Vorfall
+    war nach Angaben von Neighborhood Intelligence auf The Container Store
+    beschränkt. Laut SecurityWeek führte die Gruppe n0n das Unternehmen im
+    November auf ihrer Leak-Seite; das Unternehmen äußerte sich dazu nicht.
+  en: >-
+    According to Retail Dive, the US retailer The Container Store and its
+    parent company Neighborhood Intelligence said on 20 November 2026 that the
+    website and systems had been restored following a cybersecurity incident.
+    According to the company, online ordering was suspended as a precaution
+    after suspicious activity was detected, and external security experts
+    were engaged; the stores remained open. The company does not believe that
+    customers' financial information is affected because it does not store
+    such data. According to Neighborhood Intelligence, the incident was
+    limited to The Container Store. According to SecurityWeek, the group n0n
+    listed the company on its leak site in November; the company has not
+    commented on this.
+disclosedOn: "2026-11-20"
+occurred:
+  from: "2026-11"
+attackTypes: [other]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Art des Angriffs, seinen Beginn und die Dauer des Ausfalls nennt das
+      Unternehmen laut Retail Dive nicht. Nach der Behauptung von n0n umfassen
+      die Daten laut BlackFog 46.013 Chatnachrichten von Kunden, 9.305
+      E-Mail-Adressen von Kunden, Suchauswertungen, Umsatzdaten und ein
+      internes Mitarbeiterverzeichnis; einen Datendiebstahl hat das
+      Unternehmen nicht bestätigt.
+    en: >-
+      According to Retail Dive, the company does not state the type of attack,
+      when it began or how long the outage lasted. According to BlackFog,
+      n0n claims the data comprises 46,013 customer chat messages, 9,305
+      customer email addresses, search analytics, revenue data and an internal
+      staff directory; the company has not confirmed a data theft.
+actor:
+  name: n0n
+  attributedBy: n0n (own claim on its leak site), as reported by SecurityWeek and BlackFog
+sources:
+  - title: "The Container Store is back online after cybersecurity incident"
+    publisher: Retail Dive
+    url: https://www.retaildive.com/news/container-store-neighborhood-intelligence-cybersecurity-incident/875342/
+    kind: media
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+  - title: "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/
+    kind: media
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: November 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-november-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

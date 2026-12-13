@@ -1,0 +1,59 @@
+id: 2026-10-06-rakuten-drive
+organization: rakuten-drive
+title:
+  de: Unbefugter Zugriff auf Kontodaten und gespeicherte Dateien bei Rakuten Drive
+  en: Unauthorized access to account data and stored files at Rakuten Drive
+summary:
+  de: >-
+    Der Cloud-Speicherdienst Rakuten Drive teilte am 6. Oktober 2026 mit, dass
+    Dritte unbefugt auf einen Teil der von ihm genutzten Systeme zugegriffen
+    haben. Nach Angaben des Dienstes verschafften sich die Angreifer
+    Zugangsdaten eines Administrationskontos. Am 27. August 2026 wurden
+    Kontodaten von 687 Konten sowie Kontodaten einschließlich verschlüsselter
+    Passwörter von 313 Konten abgerufen. Zwischen dem 29. Januar und dem 17.
+    September 2026 wurden auf Rakuten Drive gespeicherte Daten von 15.382
+    Konten abgerufen oder eingesehen. Der Dienst sperrte den Zugriffsweg,
+    schränkte App-Downloads und Neuregistrierungen ein und informierte die
+    zuständigen Behörden.
+  en: >-
+    The cloud storage service Rakuten Drive announced on 6 October 2026 that
+    third parties had gained unauthorized access to part of the systems it
+    uses. According to the service, the attackers obtained the credentials of
+    an administrative account. On 27 August 2026, account data of 687 accounts
+    and account data including encrypted passwords of 313 accounts were
+    obtained. Between 29 January and 17 September 2026, data stored on Rakuten
+    Drive belonging to 15,382 accounts was obtained or viewed. The service
+    blocked the access path, restricted app downloads and new registrations
+    and informed the relevant authorities.
+disclosedOn: "2026-10-06"
+occurred:
+  from: "2026-01-29"
+  to: "2026-09-17"
+attackTypes: [unauthorized-access, data-breach]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung nennt drei Vorgänge in der Einheit Konten: 687 Konten
+      (Kontoname, Anzeigename, URL des Profilbilds), 313 Konten (zusätzlich
+      verschlüsseltes Passwort und Salt) und 15.382 Konten mit gespeicherten
+      Daten wie Fotos und Dokumenten. Eine Gesamtzahl und mögliche
+      Überschneidungen nennt sie nicht. Folgeschäden waren nach Angaben des
+      Dienstes zum Zeitpunkt der Mitteilung nicht bekannt.
+    en: >-
+      The notice lists three events counted in accounts: 687 accounts (account
+      name, display name, profile image URL), 313 accounts (additionally
+      encrypted password and salt) and 15,382 accounts with stored data such as
+      photos and documents. It gives no total and does not say whether the
+      groups overlap. According to the service, no secondary damage was known
+      at the time of the notice.
+sources:
+  - title: "【重要】「楽天ドライブ」における不正アクセスの発生について"
+    publisher: Rakuten Drive
+    url: https://support.rakuten-drive.com/hc/ja/articles/62934949147929
+    kind: organization
+    publishedOn: "2026-10-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

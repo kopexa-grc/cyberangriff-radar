@@ -1,0 +1,62 @@
+id: 2026-10-09-dip
+organization: dip
+title:
+  de: Unbefugter Zugriff auf die Jobportale Baitoru und Baitoru NEXT
+  en: Unauthorized access to the job portals Baitoru and Baitoru NEXT
+summary:
+  de: >-
+    Dip teilte am 9. Oktober 2026 mit, dass durch einen unbefugten Zugriff
+    eines Dritten ein Teil der E-Mail-Adressen registrierter Mitglieder der
+    Jobportale „Baitoru“ und „Baitoru NEXT“ abgeflossen ist. Nach Angaben des
+    Unternehmens stellte es den Zugriff auf einen Teil der Funktionen der
+    Website am 6. Oktober 2026 fest; er erfolgte aus dem Ausland und nutzte
+    einen Mangel in der Spezifikation aus. Betroffen sind ausschließlich
+    E-Mail-Adressen; Namen, Telefonnummern, Passwörter und Kreditkartendaten
+    sind nach Angaben des Unternehmens nicht enthalten. Dip sperrte Zugriffe
+    aus dem Ausland und überarbeitete das Programm der betroffenen Funktion.
+  en: >-
+    Dip announced on 9 October 2026 that some email addresses of registered
+    members of its job portals "Baitoru" and "Baitoru NEXT" had leaked through
+    unauthorized access by a third party. According to the company, it
+    identified the access to some functions of the website on 6 October 2026;
+    it came from abroad and exploited a flaw in the specification. Only email
+    addresses are affected; according to the company, names, phone numbers,
+    passwords and credit card data are not included. Dip blocked access from
+    abroad and revised the program of the affected function.
+disclosedOn: "2026-10-09"
+occurred:
+  from: "2026-10-06"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen nennt höchstens 3.885.771 möglicherweise abgeflossene
+      E-Mail-Adressen. Eine Veröffentlichung im Internet oder ein Missbrauch
+      der Daten war nach Angaben des Unternehmens nicht festgestellt. Die
+      Meldung an die japanische Datenschutzkommission und das zuständige
+      Telekommunikationsbüro sowie die Abstimmung mit der Polizei waren laut
+      Mitteilung im Gange.
+    en: >-
+      The company states a maximum of 3,885,771 email addresses that may have
+      leaked. According to the company, no publication on the internet and no
+      misuse of the data had been identified. According to the notice,
+      reporting to Japan's Personal Information Protection Commission and the
+      competent telecommunications bureau and consultation with the police
+      were under way.
+sources:
+  - title: "「バイトル」「バイトルNEXT」不正アクセスによる一部メールアドレス漏えいに関するお知らせとお詫び"
+    publisher: Dip
+    url: https://www.dip-net.co.jp/news/2192
+    kind: organization
+    publishedOn: "2026-10-09"
+    accessedOn: "2026-12-13"
+  - title: "ディップ「バイトル」に不正アクセス、最大388万件のメールアドレス漏えいか"
+    publisher: サイバーセキュリティ総研
+    url: https://cybersecurity-info.com/news/dip-baitoru-data-breach-388man/
+    kind: media
+    publishedOn: "2026-10-13"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

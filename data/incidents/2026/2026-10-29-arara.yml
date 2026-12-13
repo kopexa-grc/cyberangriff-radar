@@ -1,0 +1,107 @@
+id: 2026-10-29-arara
+organization: arara
+title:
+  de: Unbefugter Zugriff auf den E-Mail-Versanddienst Arara Message
+  en: Unauthorized access to the email delivery service Arara Message
+summary:
+  de: >-
+    Der japanische Anbieter Arara teilte am 29. Oktober 2026 mit, dass ein
+    Dritter unbefugt auf ein System seines E-Mail-Versanddienstes Arara Message
+    zugegriffen und rund 3,01 Millionen E-Mail-Adressen von Kundenunternehmen
+    abgezogen hat. Nach der zweiten Mitteilung vom 2. November 2026 drang der
+    Angreifer vom 27. bis 31. Oktober 2026 in weitere Server des Dienstes ein
+    und zog Datenbankinhalte ab, darunter E-Mail-Adressen und je nach
+    Kundenunternehmen weitere Mitgliederdaten wie Namen. Zudem wurden über den
+    Dienst vom 28. bis 30. Oktober 2026 Phishing-Mails im Namen von
+    Kreditkartenunternehmen versandt. Arara stellte den Dienst am 31. Oktober
+    2026 vollständig ein. In der dritten Mitteilung vom 6. November 2026
+    nannten Arara und die Muttergesellschaft Paycloud Holdings 81.329.467
+    E-Mail-Adressen und bis zu etwa 380 betroffene Kundenunternehmen.
+  en: >-
+    The Japanese provider Arara announced on 29 October 2026 that a third party
+    had gained unauthorized access to a system of its email delivery service
+    Arara Message and taken about 3.01 million email addresses of client
+    companies. According to the second notice of 2 November 2026, the attacker
+    broke into further servers of the service from 27 to 31 October 2026 and
+    took database contents, including email addresses and, depending on the
+    client company, further member data such as names. In addition, phishing
+    emails impersonating credit card companies were sent through the service
+    from 28 to 30 October 2026. Arara shut the service down completely on 31
+    October 2026. In the third notice of 6 November 2026, Arara and its parent
+    company Paycloud Holdings stated 81,329,467 email addresses and up to
+    about 380 affected client companies.
+disclosedOn: "2026-10-29"
+occurred:
+  from: "2026-10-27"
+  to: "2026-10-31"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl von 81.329.467 E-Mail-Adressen (ohne Dubletten) schließt nach
+      Angaben des Unternehmens Adressen ein, die möglicherweise abgezogen
+      wurden, und ist keine Zahl betroffener Personen; die zweite Mitteilung
+      nannte rund 77 Millionen, die erste rund 3,01 Millionen. Die Zahl der
+      Kundenunternehmen (bis zu etwa 380) wird noch geprüft. Über den Dienst
+      wurden bis zu etwa 7,13 Millionen Phishing-Mails versandt.
+      Kreditkartennummern speichert der Dienst nach Angaben des Unternehmens
+      nicht. Als Ursache nannte Arara in den ersten beiden Mitteilungen eine
+      Schwachstelle eines Webservers, in der zweiten zusätzlich Probleme der
+      Systemumgebung; Beginn und Weg des Eindringens wurden weiter untersucht.
+      Arara meldete den Vorfall der Polizei und der japanischen
+      Datenschutzkommission. Angaben einzelner Kunden: Sega 2.196.044
+      E-Mail-Adressen, TKC bis zu 2.230.812 E-Mail-Adressen.
+    en: >-
+      According to the company, the figure of 81,329,467 email addresses
+      (duplicates removed) includes addresses that may have been taken and is
+      not a number of affected people; the second notice stated about 77
+      million, the first about 3.01 million. The number of client companies (up
+      to about 380) is still being verified. Up to about 7.13 million phishing
+      emails were sent through the service. According to the company, the
+      service does not store credit card numbers. As the cause, Arara named a
+      web server vulnerability in its first two notices and, in the second,
+      additionally problems in the system environment; the start and route of
+      the intrusion were still under investigation. Arara reported the incident
+      to the police and to the Japanese Personal Information Protection
+      Commission. Figures from individual customers: Sega 2,196,044 email
+      addresses, TKC up to 2,230,812 email addresses.
+related:
+  - organization: sega
+    role: customer
+  - organization: tkc
+    role: customer
+sources:
+  - title: "当社が提供する「アララメッセ－ジ」への不正アクセスによる情報流出およびサービス停止について"
+    publisher: Arara
+    url: https://www.arara.com/news/info/20261029_arara
+    kind: organization
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "当社が提供する「アララメッセ－ジ」への不正アクセスによる情報流出およびサービス停止について（第２報）"
+    publisher: Arara
+    url: https://www.arara.com/dcms_media/other/arara_20261102__.pdf
+    kind: organization
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+  - title: "「アララメッセージ」への不正アクセスに関するお詫びと今後の対応について"
+    publisher: Arara
+    url: https://www.arara.com/news/info/20261106_arara
+    kind: organization
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+  - title: "業務委託企業への不正アクセスによる個人情報流出に関するお詫びとお知らせ"
+    publisher: Sega
+    url: https://www.sega.co.jp/release/261109_1.html
+    kind: related-party
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-13"
+  - title: "アララ株式会社の「アララメッセージ」への不正アクセスによる情報漏えいの可能性に関するご報告（第2報）"
+    publisher: TKC
+    url: https://www.tkc.jp/news/2026/20261102_2/
+    kind: related-party
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

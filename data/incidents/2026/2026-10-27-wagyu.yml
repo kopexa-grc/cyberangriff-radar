@@ -1,0 +1,75 @@
+id: 2026-10-27-wagyu
+organization: wagyu
+title:
+  de: Veröffentlichung von Auftragsdaten des Krypto-Tauschdienstes Wagyu
+  en: Publication of order data of the crypto swap service Wagyu
+summary:
+  de: >-
+    Am 27. Oktober 2026 erschien laut Medienberichten ein Eintrag der Gruppe
+    WhiteArmor zu dem Krypto-Tauschdienst Wagyu.xyz, verbunden mit einer
+    Forderung von 5 Millionen US-Dollar. Nach einer Auswertung von Hudson Rock
+    umfasst der Datensatz 38.628 Auftragsdatensätze und 10.139 eindeutige
+    IP-Adressen aus der Zeit vom 18. Juli bis zum 26. Oktober 2026; in 4.580
+    abgeschlossenen Monero-Tauschvorgängen stehen Einzahlungstransaktion,
+    Monero-Empfangsadresse und IP-Adresse des Kunden in derselben Zeile. Laut
+    ForkLog bestätigte ein dem Dienst zugeordnetes Konto auf X am 28. Oktober
+    2026, dass Daten der letzten drei Monate offengelegt wurden; Gelder seien
+    nicht verloren gegangen und der Tauschbetrieb laufe weiter. Hudson Rock
+    hat die Herkunft der Dateien nicht unabhängig geprüft.
+  en: >-
+    According to media reports, a listing by the group WhiteArmor on the
+    crypto swap service Wagyu.xyz appeared on 27 October 2026, together with a
+    demand for 5 million US dollars. According to an analysis by Hudson Rock,
+    the dataset comprises 38,628 order records and 10,139 unique IP addresses
+    from the period from 18 July to 26 October 2026; in 4,580 completed Monero
+    swaps, the deposit transaction, the Monero receiving address and the
+    customer's IP address appear in the same row. According to ForkLog, an
+    account on X associated with the service confirmed on 28 October 2026 that
+    data of the last three months had been leaked; no funds were lost and
+    swaps continued. Hudson Rock has not independently verified the origin of
+    the files.
+disclosedOn: "2026-10-27"
+attackTypes: [data-breach]
+status: reported
+impact:
+  recordsAffected: 38628
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Auftragsdatensätze stammt aus der Auswertung von Hudson
+      Rock und entspricht nicht der Zahl der betroffenen Personen. Wie die
+      Daten erlangt wurden, nennt keine Quelle. Die Zuordnung zu WhiteArmor
+      beruht auf deren eigenem Eintrag. Die Bestätigung stammt von einem
+      Konto, das ForkLog dem Dienst zuordnet; die Erklärung selbst wurde nicht
+      eingesehen.
+    en: >-
+      The number of order records comes from the analysis by Hudson Rock and
+      does not equal the number of people affected. No source states how the
+      data was obtained. The attribution to WhiteArmor is based on the group's
+      own listing. The confirmation comes from an account that ForkLog
+      associates with the service; the statement itself was not viewed.
+sources:
+  - title: "Wagyu Confirms Data Leak Affecting Monero Swaps"
+    publisher: ForkLog
+    url: https://forklog.com/en/wagyu-confirms-data-leak-affecting-monero-swaps/
+    kind: media
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "Monero swap service Wagyu confirms data leak: 4,580 XMR orders exposed with IP addresses"
+    publisher: CryptoTicker
+    url: https://cryptoticker.io/en/monero-wagyu-data-leak-xmr-orders/
+    kind: media
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+  - title: "38,628 Crypto Orders. 10,139 IPs. What Wagyu's Alleged Leak Means for Monero Privacy."
+    publisher: Hudson Rock
+    url: https://www.infostealers.com/article/38628-crypto-orders-10139-ips-what-wagyus-alleged-leak-means-for-monero-privacy/
+    kind: researcher
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+  - title: "Data leak at a cryptocurrency swap service in Iceland"
+    publisher: KonBriefing
+    url: https://konbriefing.com/en-topics/cyber-attacks.html
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

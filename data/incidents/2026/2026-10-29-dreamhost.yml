@@ -1,0 +1,71 @@
+id: 2026-10-29-dreamhost
+organization: dreamhost
+title:
+  de: Unbefugter Zugriff auf den File-Manager-Server von DreamHost
+  en: Unauthorized access to DreamHost's File Manager server
+summary:
+  de: >-
+    Der Webhoster DreamHost teilte in einer auf den 29. Oktober 2026 datierten
+    Mitteilung mit, am 23. Oktober 2026 entdeckt zu haben, dass ein
+    unbefugter Dritter auf den Server seines webbasierten File Managers
+    zugegriffen hatte. Nach Angaben des Unternehmens nutzte der Angreifer eine
+    Schwachstelle in einer vom File Manager verwendeten Software eines
+    Drittanbieters aus und konnte auch bestimmte Webmail-Systeme erreichen.
+    Betroffen sind FTP- und SFTP-Benutzernamen und -Passwörter von Nutzern,
+    die sich zwischen etwa August 2026 und dem 23. Oktober 2026 im File
+    Manager angemeldet hatten, sowie Zugangsdaten einer begrenzten Zahl von
+    Webmail-Nutzern; in wenigen Fällen wurden damit möglicherweise
+    Postfachinhalte eingesehen. DreamHost setzte die Passwörter zurück, nahm
+    die File-Manager-Server vom Netz und informiert die zuständigen
+    Aufsichtsbehörden.
+  en: >-
+    The web host DreamHost stated in a notice dated 29 October 2026 that on
+    23 October 2026 it had discovered that an unauthorized third party had
+    accessed the server running its web-based File Manager. According to the
+    company, the attacker exploited a vulnerability in third-party software
+    used by File Manager and could also reach certain webmail systems.
+    Affected are FTP and SFTP usernames and passwords of users who logged
+    into File Manager between approximately August 2026 and 23 October 2026,
+    as well as login credentials of a limited number of webmail users; in a
+    small number of cases these may have been used to view mailbox contents.
+    DreamHost reset the passwords, took the File Manager servers offline and
+    is notifying the applicable regulators.
+disclosedOn: "2026-10-29"
+occurred:
+  from: "2026-08"
+  to: "2026-10-23"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Eine absolute Zahl nennt das Unternehmen nicht; betroffen sei ein
+      Bruchteil der E-Mail- sowie FTP-/SFTP-Konten, „deutlich unter etwa 10
+      %“. Für einen Zugriff auf Control-Panel-Logins oder Abrechnungsdaten
+      gibt es nach Angaben des Unternehmens keine Hinweise. Websites und
+      E-Mail blieben verfügbar. Kontoinhaber wurden laut Mitteilung bereits
+      ab dem Abend des 23. Oktober 2026 per E-Mail über Passwort-Resets
+      informiert. Die betroffene Software nennt das Unternehmen nicht.
+    en: >-
+      The company gives no absolute number; a fraction of email and FTP/SFTP
+      accounts is affected, "well under approximately 10%". According to the
+      company, there is no evidence that control panel logins or billing
+      details were accessed. Websites and email remained available. According
+      to the notice, account owners were emailed about password resets from
+      the evening of 23 October 2026. The company does not name the affected
+      software.
+sources:
+  - title: "October Security Incident"
+    publisher: DreamHost
+    url: https://www.dreamhost.com/news/announcements/october-security-incident/
+    kind: organization
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "Weekly Cybersecurity Intelligence Report: Cyber Threats and Breaches, 02 Nov to 08 Nov 2026"
+    publisher: FireCompass
+    url: https://firecompass.com/weekly-cybersecurity-intelligence-report-cyber-threats-and-breaches-02-nov-to-08-nov-2026/
+    kind: researcher
+    publishedOn: "2026-11-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

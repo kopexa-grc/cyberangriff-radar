@@ -1,0 +1,59 @@
+id: 2026-11-24-weleda-japan
+organization: weleda-japan
+title:
+  de: Unbefugter Zugriff auf den offiziellen Weleda-Onlineshop in Japan
+  en: Unauthorized access to the official Weleda online shop in Japan
+summary:
+  de: >-
+    Der Betreiber des offiziellen Weleda-Onlineshops in Japan teilte am 24.
+    November 2026 mit, dass nach einem unbefugten Zugriff Dritter
+    möglicherweise 198.792 Datensätze mit personenbezogenen Daten und
+    Kreditkartendaten von 45.689 Kunden abgeflossen sind. Nach Angaben des
+    Unternehmens nutzten die Angreifer eine Schwachstelle in einem Teil des
+    Shopsystems aus und nahmen Manipulationen vor. Die Polizei in Tokio wies
+    das Unternehmen am 30. Juni 2026 auf einen möglichen unbefugten Zugriff
+    hin; am 3. Juli 2026 wurde die Kartenzahlung ausgesetzt, am 19. August
+    2026 der Shop vorübergehend geschlossen. Das Unternehmen meldete den
+    Vorfall der japanischen Datenschutzbehörde und arbeitet mit der Polizei
+    zusammen.
+  en: >-
+    The operator of the official Weleda online shop in Japan announced on 24
+    November 2026 that, following unauthorized access by a third party,
+    198,792 records of personal data and the credit card data of 45,689
+    customers may have been leaked. According to the company, the attackers
+    exploited a vulnerability in part of the shop system and tampered with it.
+    The Tokyo police notified the company of possible unauthorized access on
+    30 June 2026; card payment was suspended on 3 July 2026 and the shop was
+    temporarily closed on 19 August 2026. The company reported the incident to
+    the Japanese data protection authority and is cooperating with the police.
+disclosedOn: "2026-11-24"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  recordsAffected: 198792
+  note:
+    de: >-
+      Das Unternehmen spricht von einem möglichen Abfluss, nicht von einem
+      bestätigten. Betroffen sind Kunden, die sich zwischen dem 1. Oktober
+      2021 und dem 30. Juni 2026 im Shop registriert haben (198.792
+      Datensätze: Name, Anschrift, E-Mail-Adresse, Telefonnummer, Geschlecht,
+      Geburtstag, Lieferadressen), sowie 45.689 Kunden, die in diesem Zeitraum
+      mit Kreditkarte bezahlt haben (Karteninhaber, Kartennummer,
+      Ablaufdatum, Sicherheitscode). Den Zeitpunkt des Angriffs nennt die
+      Mitteilung nicht.
+    en: >-
+      The company speaks of a possible leak, not a confirmed one. Affected are
+      customers who registered in the shop between 1 October 2021 and 30 June
+      2026 (198,792 records: name, address, email address, phone number,
+      gender, birthday, delivery addresses) and 45,689 customers who paid by
+      credit card during that period (cardholder name, card number, expiry
+      date, security code). The notice does not give the time of the attack.
+sources:
+  - title: "弊社が運営する「ヴェレダ 公式オンラインショップ」への不正アクセスによる情報漏えいに関するお詫びとお知らせ"
+    publisher: Weleda Japan
+    url: https://weleda-notice-static-apne1.s3.ap-northeast-1.amazonaws.com/news/20261116.html
+    kind: organization
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

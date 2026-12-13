@@ -1,0 +1,58 @@
+id: 2026-11-20-mcdonalds-japan
+organization: mcdonalds-japan
+title:
+  de: Unbefugter Zugriff auf die Datenbank der App von McDonald's Japan
+  en: Unauthorized access to the database of the McDonald's Japan app
+summary:
+  de: >-
+    McDonald's Japan teilte am 20. November 2026 mit, dass Dritte unbefugt auf
+    einen Teil der kundenbezogenen Informationen in der Datenbank der
+    offiziellen McDonald's-App zugegriffen haben. Betroffen sind nach Angaben
+    des Unternehmens Kaufhistorien, interne Kundenkennungen, IP-Adressen und
+    Standortdaten der bei der Nutzung verwendeten Mobilgeräte. Namen,
+    E-Mail-Adressen, Telefonnummern, Adressen und Kreditkartendaten sind
+    nicht enthalten. Das Unternehmen erklärte, die für den Zugriff
+    verwendeten Zugangsdaten gesperrt zu haben, die betroffenen Systeme zu
+    untersuchen und den Vorfall der japanischen Datenschutzkommission zu
+    melden. Ein Missbrauch der App oder der Dienste wurde nach Angaben des
+    Unternehmens nicht festgestellt.
+  en: >-
+    McDonald's Japan announced on 20 November 2026 that third parties had
+    gained unauthorized access to part of the customer-related information in
+    the database of the official McDonald's app. According to the company,
+    purchase histories, internal customer identifiers, IP addresses and
+    location data of the mobile devices used with the service are affected.
+    Names, email addresses, phone numbers, addresses and credit card data are
+    not included. The company said it had invalidated the credentials used
+    for the access, was investigating the related systems and was reporting
+    the incident to Japan's Personal Information Protection Commission.
+    According to the company, no misuse of the app or the services was found.
+disclosedOn: "2026-11-20"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden und den Zeitpunkt des Zugriffs nennt das
+      Unternehmen nicht. Die Kundenkennung allein lässt nach Angaben des
+      Unternehmens keine Identifizierung zu. Wie die verwendeten Zugangsdaten
+      erlangt wurden, sagt die Mitteilung nicht.
+    en: >-
+      The company does not state the number of affected customers or the time
+      of the access. According to the company, the customer identifier alone
+      does not allow identification. The notice does not say how the
+      credentials used were obtained.
+sources:
+  - title: "マクドナルド公式アプリのデータベースへの不正アクセスに関するお知らせとお詫び"
+    publisher: McDonald's Japan
+    url: https://www.mcdonalds.co.jp/company/info/261120a/
+    kind: organization
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+  - title: "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/
+    kind: media
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

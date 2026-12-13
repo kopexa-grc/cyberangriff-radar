@@ -1,0 +1,60 @@
+id: 2026-10-08-eau-coeur-d-essonne
+organization: eau-coeur-d-essonne
+title:
+  de: Veröffentlichung von Vertragsdaten des Wasserversorgers Eau Cœur d'Essonne
+  en: Publication of contract data of the water utility Eau Cœur d'Essonne
+summary:
+  de: >-
+    Cyberattaque.org berichtete am 8. Oktober 2026, dass ein Nutzer mit dem
+    Pseudonym „mica“ eine Datei mit Vertragsdaten des öffentlichen
+    Wasserversorgers Eau Cœur d'Essonne kostenlos zum Herunterladen
+    bereitgestellt hat. Der Versorger, der 21 Gemeinden im Département Essonne
+    mit Trinkwasser beliefert, bestätigte den Datenabfluss dem Bericht zufolge
+    in einer E-Mail an die Betroffenen. Die veröffentlichte Stichprobe enthält
+    laut Cyberattaque.org Vertrags-, Zähler- und Anschlussnummern, die
+    Anschrift, Namen von Bewohnern und Zahlern, die Zahlungsart sowie Ein-
+    und Auszugsdaten, aber keine IBAN oder Kartennummern. Wie die Daten
+    erlangt wurden, ist nicht bekannt.
+  en: >-
+    Cyberattaque.org reported on 8 October 2026 that a user with the
+    pseudonym "mica" had made a file with contract data of the public water
+    utility Eau Cœur d'Essonne available for free download. According to the
+    report, the utility, which supplies drinking water to 21 municipalities
+    in the Essonne department, confirmed the data leak in an email to the
+    people concerned. According to Cyberattaque.org, the published sample
+    contains contract, meter and connection numbers, the address, names of
+    occupants and payers, the payment method and move-in and move-out dates,
+    but no IBANs or card numbers. How the data was obtained is not known.
+disclosedOn: "2026-10-08"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Datei soll nach Angaben des Anbieters 55.099 Datensätze umfassen;
+      die Stichprobe zeigt laut Cyberattaque.org 55.096 Zeilen. Ein Datensatz
+      entspricht offenbar einem Vertrag, eine Person kann mehrfach vorkommen.
+      Die E-Mail des Versorgers lag bei der Prüfung nicht im Original vor;
+      auf seiner Website fand sich kein Hinweis. Bonjour la fuite führt den
+      Vorfall als bestätigt unter dem 9. Oktober 2026.
+    en: >-
+      According to the person offering it, the file comprises 55,099 records;
+      according to Cyberattaque.org, the sample shows 55,096 lines. A record
+      apparently corresponds to a contract, and one person can appear several
+      times. The utility's email was not available in the original at the
+      time of review; its website carried no notice. Bonjour la fuite lists
+      the incident as confirmed under 9 October 2026.
+sources:
+  - title: "Eau Cœur d'Essonne : 55 000 contrats d'eau en fuite après une cyberattaque"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/eau-coeur-dessonne-55-000-contrats-deau-en-fuite-apres-une-cyberattaque/
+    kind: media
+    publishedOn: "2026-10-08"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: Eau Cœur d'Essonne"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

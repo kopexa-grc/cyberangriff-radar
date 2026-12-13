@@ -1,0 +1,74 @@
+id: 2026-01-09-instagram
+organization: instagram
+title:
+  de: Angebot eines Datensatzes mit Daten von Instagram-Konten
+  en: Dataset with data of Instagram accounts offered for sale
+summary:
+  de: >-
+    Das Sicherheitsunternehmen Malwarebytes berichtete am 9. Januar 2026,
+    Angreifer hätten Daten von 17,5 Millionen Instagram-Konten erbeutet,
+    darunter Benutzernamen, Anschriften, Telefonnummern und E-Mail-Adressen;
+    die Daten würden im Darknet angeboten. Laut heise online wurde ein
+    Datensatz mit 17 Millionen Einträgen in einem Untergrundforum angeboten und
+    in die Datenbank von Have I Been Pwned aufgenommen; demnach stammen die
+    Daten aus dem Jahr 2024 und wurden über Schnittstellen (APIs) von Instagram
+    per Scraping abgegriffen. Zur selben Zeit erhielten Nutzer E-Mails zum
+    Zurücksetzen ihres Passworts. Instagram erklärte auf X, ein Problem behoben
+    zu haben, durch das Dritte solche E-Mails für bestimmte Personen anfordern
+    konnten, und bestritt einen Einbruch in die eigenen Systeme.
+  en: >-
+    The security company Malwarebytes reported on 9 January 2026 that attackers
+    had stolen data of 17.5 million Instagram accounts, including usernames,
+    physical addresses, phone numbers and email addresses, and that the data
+    was being offered on the darknet. According to heise online, a dataset of
+    17 million entries was offered in an underground forum and added to the
+    Have I Been Pwned database; according to that report, the data dates from
+    2024 and was scraped through Instagram interfaces (APIs). At the same time,
+    users received password reset emails. Instagram stated on X that it had
+    fixed an issue that let external parties request such emails for certain
+    people, and denied a breach of its own systems.
+disclosedOn: "2026-01-09"
+attackTypes: [data-breach]
+status: denied
+impact:
+  note:
+    de: >-
+      Malwarebytes nennt 17,5 Millionen Konten. Laut heise online umfasst der
+      Datensatz 17 Millionen Einträge mit Nutzernamen, Anzeigenamen, Konto-IDs
+      und teils geografischen Daten; 6,2 Millionen Einträge enthalten eine
+      E-Mail-Adresse, einige auch eine Telefonnummer. Hinweise auf
+      kompromittierte Passwörter gibt es demnach nicht. Laut Netzwoche gibt der
+      Anbieter im Forum an, die Daten stammten aus einem nicht bestätigten
+      API-Leck von 2024; andere Sicherheitsforscher bringen sie mit einem
+      Vorfall von 2022 in Verbindung. Die E-Mails zum Zurücksetzen des
+      Passworts hängen laut heise online nicht mit dem Datensatz zusammen.
+    en: >-
+      Malwarebytes states 17.5 million accounts. According to heise online, the
+      dataset comprises 17 million entries with usernames, display names,
+      account IDs and in some cases geographic data; 6.2 million entries
+      contain an email address, some also a phone number. According to that
+      report, there is no evidence of compromised passwords. According to
+      Netzwoche, the seller in the forum says the data comes from an
+      unconfirmed API leak from 2024; other security researchers link it to an
+      incident from 2022. According to heise online, the password reset emails
+      are not related to the dataset.
+sources:
+  - title: "Instagram-Datenleck: Daten von 6,2 Millionen Konten bei Have-I-Been-Pwned"
+    publisher: heise online
+    url: https://www.heise.de/news/Instagram-6-2-Millionen-Nutzerdaten-mittels-Scraping-abgegriffen-11137222.html
+    kind: media
+    publishedOn: "2026-01-12"
+    accessedOn: "2026-12-13"
+  - title: "Instagram streitet Datenabfluss ab"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-01-13/instagram-streitet-datenabfluss-ab
+    kind: media
+    publishedOn: "2026-01-13"
+    accessedOn: "2026-12-13"
+  - title: "Berichte über Instagram Datenleck (Jan. 2026)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/01/10/berichte-ueber-instagram-datenleck-jan-2026/
+    kind: media
+    publishedOn: "2026-01-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

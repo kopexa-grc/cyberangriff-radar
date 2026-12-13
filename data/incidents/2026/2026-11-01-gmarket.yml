@@ -1,0 +1,78 @@
+id: 2026-11-01-gmarket
+organization: gmarket
+title:
+  de: Unbefugter Zugriff auf Kundendaten und E-Coupon-PINs bei Gmarket
+  en: Unauthorized access to customer data and e-coupon PINs at Gmarket
+summary:
+  de: >-
+    Der südkoreanische Onlinehändler Gmarket veröffentlichte laut
+    Medienberichten am 1. November 2026 eine Entschuldigung auf seiner Website
+    und informierte betroffene Kunden über einen Abfluss personenbezogener
+    Daten. Nach Angaben des Unternehmens kam es am 28. und 29. Oktober 2026 zu
+    unbefugten Zugriffen, bei denen eine Schwachstelle in der
+    Programmierschnittstelle (API) eines externen Dienstes ausgenutzt wurde;
+    Gmarket stellte den Abfluss am 30. Oktober 2026 fest. Betroffen sind
+    Namen, Benutzerkennungen, PINs von E-Coupons, Telefonnummern,
+    E-Mail-Adressen und Anschriften, Anmeldepasswörter nicht. Der Vorfall fiel
+    auf, weil bei Gmarket gekaufte E-Coupon-PINs ohne Zustimmung der Kunden
+    von Dritten eingelöst wurden. Gmarket meldete den Vorfall am 30. Oktober
+    2026 der Korea Internet & Security Agency und am 1. November 2026 der
+    Datenschutzbehörde PIPC.
+  en: >-
+    According to media reports, the South Korean online retailer Gmarket
+    posted an apology on its website on 1 November 2026 and notified affected
+    customers of a leak of personal data. According to the company,
+    unauthorized access exploiting a vulnerability in the application
+    programming interface (API) of an external service took place on 28 and
+    29 October 2026; Gmarket confirmed the leak on 30 October 2026. Names,
+    user IDs, e-coupon PINs, phone numbers, email addresses and addresses are
+    affected, login passwords are not. The incident came to light because
+    e-coupon PINs bought on Gmarket were redeemed by third parties without
+    the customers' consent. Gmarket reported the incident to the Korea
+    Internet & Security Agency on 30 October 2026 and to the Personal
+    Information Protection Commission on 1 November 2026.
+disclosedOn: "2026-11-01"
+occurred:
+  from: "2026-10-28"
+  to: "2026-10-29"
+attackTypes: [data-breach, unauthorized-access, fraud]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Gmarket nannte laut SBS Biz und Newstomato am 2. November 2026 keine
+      Zahl der betroffenen Kunden. Economic Review schreibt am 8. Dezember
+      2026 von mehr als 900.000 Betroffenen, ohne Quelle für die Zahl. Kunden
+      mit eingelösten E-Coupons erhielten nach Angaben des Unternehmens den
+      vollen Nennwert erstattet, die übrigen Betroffenen 10.000 Won
+      Guthaben; die Höhe des Gesamtschadens nennen die Quellen nicht.
+    en: >-
+      According to SBS Biz and Newstomato, Gmarket did not state the number
+      of affected customers on 2 November 2026. Economic Review writes on 8
+      December 2026 of more than 900,000 people affected, without a source
+      for the figure. According to the company, customers whose e-coupons had
+      been redeemed were refunded the full face value and the other affected
+      customers received a credit of 10,000 won; the sources do not state the
+      total loss.
+sources:
+  - title: "G마켓, 개인정보 유출 고객에 1만원…e쿠폰 피해는 전액 배상"
+    publisher: SBS Biz
+    url: https://biz.sbs.co.kr/amp/article/20000343532
+    kind: media
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+  - title: "G마켓, 개인정보 유출 고객에 1만원 보상…e쿠폰 피해 전액 배상"
+    publisher: Newstomato
+    url: https://newstomato.com/ReadNews.aspx?no=1318867
+    kind: media
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+  - title: "AI 해킹에 뚫린 한국 \"은행·공장·쇼핑몰 가리지 않았다\""
+    publisher: Economic Review
+    url: https://www.econovill.com/news/articleView.html?idxno=759913
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,63 @@
+id: 2026-11-09-sharefull
+organization: sharefull
+title:
+  de: Unbefugter Zugriff auf ein internes Verwaltungssystem von Sharefull
+  en: Unauthorized access to an internal management system of Sharefull
+summary:
+  de: >-
+    Das japanische Unternehmen Sharefull, Betreiber einer App zur Vermittlung
+    kurzfristiger Jobs, teilte am 9. November 2026 mit, dass ein Dritter
+    unbefugt auf sein internes Verwaltungssystem zugegriffen hat und
+    Informationen möglicherweise abgeflossen sind. Nach Angaben des Unternehmens
+    begann der Zugriff am 4. November 2026 gegen 23:30 Uhr, wurde am 5. November
+    gegen 9:45 Uhr entdeckt und bis 14 Uhr unterbunden. Möglicherweise betroffen
+    sind bis zu rund 7,5 Millionen Konten von Privatnutzern und bis zu rund
+    7.500 Kundenunternehmen. Passwörter und PINs gehören nach Angaben des
+    Unternehmens nicht dazu. Sharefull erstattete Anzeige bei der Polizei und
+    bereitet die Meldung an die japanische Datenschutzbehörde vor.
+  en: >-
+    The Japanese company Sharefull, operator of an app for short-term jobs,
+    announced on 9 November 2026 that a third party had accessed its internal
+    management system without authorization and that information may have
+    leaked. According to the company, the access began at around 11:30 p.m. on 4
+    November 2026, was detected at around 9:45 a.m. on 5 November and was
+    blocked by 2 p.m. Up to about 7.5 million accounts of individual users and
+    up to about 7,500 client companies may be affected. According to the
+    company, passwords and PINs are not among the data. Sharefull reported the
+    incident to the police and is preparing its report to the Japanese Personal
+    Information Protection Commission.
+disclosedOn: "2026-11-09"
+occurred:
+  from: "2026-11-04"
+  to: "2026-11-05"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Sharefull nennt höchstens rund 7,5 Millionen Konten von Privatnutzern und
+      höchstens rund 7.500 Kundenunternehmen; beide Angaben sind gerundete
+      Obergrenzen, ein tatsächlicher Abfluss ist nicht bestätigt. Möglicherweise
+      betroffen sind bei Privatnutzern unter anderem Name, Telefonnummer,
+      E-Mail-Adresse, Anschrift, Geburtsdatum, Bankverbindung für
+      Lohnzahlungen, Notfallkontakte und Angaben zum Aufenthaltsstatus. Nicht
+      betroffen sind nach Angaben des Unternehmens Lohn- und Punktedaten,
+      Vertrags- und Arbeitsnachweise sowie Bilder von Ausweisdokumenten. Die
+      Ursache nennt die Mitteilung nicht.
+    en: >-
+      Sharefull states at most about 7.5 million accounts of individual users
+      and at most about 7,500 client companies; both figures are rounded upper
+      limits, and an actual leak has not been confirmed. For individual users,
+      the data possibly affected includes name, telephone number, email address,
+      address, date of birth, bank account details for wage payments, emergency
+      contacts and information on residence status. According to the company,
+      wage and points data, contract and work records and images of identity
+      documents are not affected. The notice does not state the cause.
+sources:
+  - title: "社内管理システムへの不正アクセスによる個人情報および法人情報流出の可能性に関するお詫びとお知らせ"
+    publisher: Sharefull
+    url: https://sharefull.com/information/9480/
+    kind: organization
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

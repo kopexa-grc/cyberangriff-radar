@@ -1,0 +1,77 @@
+id: 2026-11-18-sbc-medical-group
+organization: sbc-medical-group
+title:
+  de: Abgriff von Kundendaten aus einer Website-Datenbank der SBC Medical Group in Japan
+  en: Extraction of customer data from a website database of SBC Medical Group in Japan
+summary:
+  de: >-
+    Die SBC Medical Group Holdings meldete am 18. November 2026 zwei
+    Cybersicherheitsvorfälle in Japan. Nach Angaben des Unternehmens griff am
+    16. November 2026 ein unbefugter Dritter auf Datenbanken eines
+    Website-Systems der japanischen Tochtergesellschaft zu und entwendete
+    Kundendaten; die Mitteilung nennt 1.624.000 Personen mit Basisdaten wie
+    Namen, Kontaktdaten, Geburtsdaten, Passwörtern und Patientenkartennummern.
+    Betroffen sind außerdem Kontodaten von Beschäftigten. Gesondert wurde das
+    Unternehmen am 16. November über unbefugte Zugriffe auf
+    Klinik-Administratorkonten der Reservierungsplattform Tribeau eines
+    Drittanbieters informiert. Einen Abfluss elektronischer Patientenakten hat
+    das Unternehmen nicht festgestellt. Es meldete den Datenbankvorfall am
+    16. November der japanischen Datenschutzbehörde.
+  en: >-
+    SBC Medical Group Holdings reported two cybersecurity incidents in Japan
+    on 18 November 2026. According to the company, an unauthorized third party
+    accessed databases of a website system of the Japanese subsidiary on
+    16 November 2026 and extracted customer information; the release lists
+    1,624,000 individuals with basic data such as names, contact details,
+    dates of birth, passwords and patient card numbers. Account information of
+    employees is also affected. Separately, the company was notified on
+    16 November of unauthorized access to clinic administrator accounts on the
+    third-party reservation platform Tribeau. The company has not confirmed
+    any acquisition of electronic medical records. It reported the database
+    incident to Japan's Personal Information Protection Commission on
+    16 November.
+disclosedOn: "2026-11-18"
+occurred:
+  from: "2026-11-16"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  peopleAffected: 1624000
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl 1.624.000 bezieht sich auf Personen mit Basisdaten aus den
+      Jahren 2010 bis 2023. Die Mitteilung nennt weitere Kategorien, ohne eine
+      Gesamtzahl oder Überschneidungen anzugeben: 255.416 Personen mit
+      Reservierungsanfragen, 217.769 mit Formularanfragen, 4.513 mit Angaben
+      zu Behandlungsmonitoren, 15.007 mit Bewertungen sowie rund 20.000
+      Kontodatensätze von Beschäftigten, davon 459 mit Einstellungsunterlagen
+      einschließlich Bankdaten. Bei Tribeau nennt der Plattformbetreiber
+      12.641 Personen mit Reservierungsdaten und 6.804 mit Behandlungsdaten;
+      Tribeau wird von 56 betreuten Kliniken genutzt. Die Art des Eindringens
+      und ein Zusammenhang der beiden Vorfälle sind nicht genannt.
+    en: >-
+      The figure of 1,624,000 refers to individuals with basic data from the
+      years 2010 to 2023. The release lists further categories without giving
+      a total or stating overlaps: 255,416 individuals with reservation
+      requests, 217,769 with form inquiries, 4,513 with treatment-monitor
+      information, 15,007 with reviews, and about 20,000 account records of
+      employees, 459 of them with onboarding information including bank
+      details. For Tribeau, the platform operator states 12,641 individuals
+      with reservation data and 6,804 with treatment data; Tribeau is used by
+      56 clinics managed by the company. The method of intrusion and any
+      connection between the two incidents are not stated.
+sources:
+  - title: "SBC Medical Group Reports Cybersecurity Incidents in Japan"
+    publisher: SBC Medical Group Holdings (U.S. Securities and Exchange Commission, EDGAR)
+    url: https://www.sec.gov/Archives/edgar/data/1930313/000149315226053135/ex99-1.htm
+    kind: organization
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+  - title: "Form 8-K (Item 8.01 Other Events)"
+    publisher: SBC Medical Group Holdings (U.S. Securities and Exchange Commission, EDGAR)
+    url: https://www.sec.gov/Archives/edgar/data/0001930313/000149315226053135/form8-k.htm
+    kind: organization
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

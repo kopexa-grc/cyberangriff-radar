@@ -1,0 +1,65 @@
+id: 2026-11-19-chargemap
+organization: chargemap
+title:
+  de: Unbefugter Zugriff auf Daten von Nutzerkonten bei Chargemap
+  en: Unauthorized access to user account data at Chargemap
+summary:
+  de: >-
+    Der Straßburger E-Mobilitäts-Anbieter Chargemap informierte Nutzer über
+    einen Sicherheitsvorfall, wie Borns IT- und Windows-Blog am 19. November
+    2026 berichtete. Nach der dort wiedergegebenen Mitteilung des Unternehmens
+    ereignete sich der Vorfall am 8. November 2026; am 10. November 2026 wurde
+    festgestellt, dass unbefugte Dritte Zugriff auf Daten von Nutzerkonten
+    hatten, und am 12. November 2026 wurde die Sicherheitslücke geschlossen.
+    Abgerufen wurden demnach mindestens E-Mail-Adresse, Benutzername und
+    App-Sprache, je nach Angaben bei der Registrierung auch weitere Profildaten
+    sowie gehashte oder verschlüsselte Passwörter. Zahlungsmittel,
+    Postanschrift, Ladehistorie, Rechnungen, RFID-Kartennummern und Passwörter
+    im Klartext sind laut der Mitteilung nicht betroffen. Chargemap hat nach
+    eigenen Angaben eine Strafanzeige eingeleitet.
+  en: >-
+    The Strasbourg-based e-mobility provider Chargemap informed users about a
+    security incident, as Borns IT- und Windows-Blog reported on 19 November
+    2026. According to the company's notice reproduced there, the incident
+    occurred on 8 November 2026; on 10 November 2026 it was found that
+    unauthorized third parties had access to user account data, and on 12
+    November 2026 the vulnerability was closed. According to the notice, at
+    least email address, username and app language were accessed and, depending
+    on the details given at registration, further profile data as well as
+    hashed or encrypted passwords. Payment methods, postal address, charging
+    history, invoices, RFID card numbers and plaintext passwords are not
+    affected according to the notice. Chargemap says it has initiated a
+    criminal complaint.
+disclosedOn: "2026-11-19"
+occurred:
+  from: "2026-11-08"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Angaben stammen aus dem Bericht von Borns IT- und Windows-Blog über
+      die Mitteilung von Chargemap; die Mitteilung im Hilfe-Center des
+      Unternehmens war am 13. Dezember 2026 nicht abrufbar. Als möglicherweise
+      zusätzlich betroffen nennt der Bericht Name, Telefonnummer, Geburtsdatum,
+      Stadt und Land, GPS-Koordinaten der angegebenen Stadt, Profilbild,
+      Profiltext, Website, Datum der letzten Anmeldung, Kennung von
+      Social-Login-Konten, interne technische Kennungen und Abostatus. Eine
+      Zahl betroffener Nutzer nennt die Quelle nicht.
+    en: >-
+      The information comes from the report by Borns IT- und Windows-Blog on
+      Chargemap's notice; the notice in the company's help centre could not be
+      retrieved on 13 December 2026. As possibly also affected, the report
+      lists name, phone number, date of birth, city and country, GPS
+      coordinates of the stated city, profile picture, bio, website, date of
+      last login, identifier of social login accounts, internal technical
+      identifiers and subscription status. The source gives no number of
+      affected users.
+sources:
+  - title: "Cybervorfälle bei orderando GmbH (Tourismus), EU-Kommission, Chargemap (Mobilität) und italienische Spedition (Alpiworld) – Teil 2"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/19/cybervorfaelle-bei-orderando-gmbh-tourismus-und-moeglicherweise-slack/
+    kind: media
+    publishedOn: "2026-11-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

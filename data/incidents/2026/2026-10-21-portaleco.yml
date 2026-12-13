@@ -1,0 +1,71 @@
+id: 2026-10-21-portaleco
+organization: portaleco
+title:
+  de: Abgriff einer Datei mit Namen und Postanschriften über eine Schwachstelle
+  en: Retrieval of a file with names and postal addresses through a vulnerability
+summary:
+  de: >-
+    Der französische Anbieter von Toren, Pergolen und Zäunen aus Aluminium
+    Portaleco bestätigte am 21. Oktober 2026 gegenüber cyberattaque.org einen
+    Sicherheitsvorfall, nachdem rund 103.000 Datensätze mit Namen und
+    Postanschriften verbreitet worden waren. Nach Angaben des Unternehmens
+    nutzte eine außenstehende Person eine Sicherheitslücke aus und gelangte so
+    an eine alte Datei mit Namen, Vornamen und Postanschriften; der Vorfall
+    wurde am 20. Oktober 2026 festgestellt. Bankdaten, Passwörter,
+    E-Mail-Adressen und Telefonnummern enthielt die Datei laut Portaleco
+    nicht. Das Unternehmen erklärte, die Lücke geschlossen und den Vorfall am
+    21. Oktober 2026 der Datenschutzbehörde CNIL gemeldet zu haben, und
+    kündigte an, die Betroffenen zu informieren.
+  en: >-
+    Portaleco, a French supplier of aluminium gates, pergolas and fences,
+    confirmed a security incident to cyberattaque.org on 21 October 2026 after
+    about 103,000 records with names and postal addresses had been
+    circulated. According to the company, a person from outside exploited a
+    security flaw and thereby obtained an old file with last names, first
+    names and postal addresses; the incident was detected on 20 October 2026.
+    According to Portaleco, the file contained no bank data, passwords, email
+    addresses or telephone numbers. The company said it had closed the flaw
+    and reported the incident to the data protection authority CNIL on 21
+    October 2026, and announced that it would inform those affected.
+disclosedOn: "2026-10-21"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die eigene Mitteilung von Portaleco nennt keine Zahl. Die Angabe von
+      rund 103.000 Datensätzen stammt aus dem Bericht von cyberattaque.org;
+      laut dem Bericht entspricht die Datei nach Angaben der Geschäftsleitung
+      nicht dem Bestand von rund 6.000 aktiven Kunden, sondern enthält
+      überwiegend alte Angebotsanfragen und frühere Interessenten. Die
+      Mitteilung des Unternehmens spricht von einer alten Datei mit Kunden,
+      die vor Januar 2026 bestellt haben. Laut cyberattaque.org bestätigte das
+      Unternehmen eine IDOR-Schwachstelle; die Daten wurden demnach von einem
+      Akteur mit dem Pseudonym „Alduin“ kostenlos veröffentlicht. Den
+      Zeitpunkt des Zugriffs nennen die Quellen nicht.
+    en: >-
+      Portaleco's own notice gives no figure. The figure of about 103,000
+      records comes from the report by cyberattaque.org; according to the
+      report, the management said the file does not correspond to its base of
+      about 6,000 active customers but mostly contains old quote requests and
+      former prospects. The company's notice speaks of an old file of
+      customers who ordered before January 2026. According to cyberattaque.org,
+      the company confirmed an IDOR vulnerability; the data was published free
+      of charge by an actor using the pseudonym "Alduin". The sources do not
+      state when the access took place.
+sources:
+  - title: "Information sur la sécurité de vos données"
+    publisher: Portaleco
+    url: https://www.portaleco.fr/information-securite-de-vos-donnees/
+    kind: organization
+    publishedOn: "2026-10-22"
+    accessedOn: "2026-12-13"
+  - title: "Portaleco : plus de 100 000 fiches avec noms et adresses en fuite"
+    publisher: cyberattaque.org
+    url: https://www.cyberattaque.org/portaleco-plus-de-100-000-fiches-avec-noms-et-adresses-en-fuite/
+    kind: media
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

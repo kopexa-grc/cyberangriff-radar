@@ -1,0 +1,64 @@
+id: 2026-11-08-teket
+organization: teket
+title:
+  de: Unbefugter Zugriff auf den Ticketdienst teket und Abfluss von Kundendaten
+  en: Unauthorized access to the ticketing service teket and leak of customer data
+summary:
+  de: >-
+    Der japanische Ticketdienst teket veröffentlichte am 8. November 2026 eine
+    erste Mitteilung über einen Informationsabfluss durch unbefugten Zugriff.
+    Nach Angaben des Unternehmens wurde der Dienst am 5. November 2026
+    abgeschaltet und der Zugriff unterbunden. Mit Stand vom 19. November 2026
+    bestätigte teket den Abfluss von 3.092.473 E-Mail-Adressen und 2.249.280
+    Namen; bei einem Teil der Kunden sind zudem Geburtsdatum oder Alter,
+    Geschlecht, Anschrift, Telefonnummer und von Veranstaltern ausgegebene
+    Seriencodes betroffen. Am 10. Dezember 2026 war der Dienst weiterhin
+    abgeschaltet; die Wiederaufnahme erwartete das Unternehmen für Ende
+    Dezember.
+  en: >-
+    The Japanese ticketing service teket published a first notice on 8 November
+    2026 about a leak of information caused by unauthorized access. According to
+    the company, the service was shut down on 5 November 2026 and the access was
+    blocked. As of 19 November 2026, teket confirmed the leak of 3,092,473 email
+    addresses and 2,249,280 names; for some customers, date of birth or age,
+    gender, address, telephone number and serial codes issued by organizers are
+    also affected. On 10 December 2026 the service was still shut down; the
+    company expected to resume it in late December.
+disclosedOn: "2026-11-08"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  recordsAffected: 3092473
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der Datensätze entspricht den 3.092.473 abgeflossenen
+      E-Mail-Adressen; eine Zahl betroffener Personen nennt teket nicht. Weitere
+      Angaben mit Stand vom 19. November 2026: Namen 2.249.280, Geburtsdatum
+      oder Alter 339.521, Geschlecht 344.918, Anschrift 17.301, Telefonnummer
+      170.982, Seriencodes von Veranstaltern 11.501. Die betroffenen Angaben
+      unterscheiden sich je Kunde. Der Dienst ist seit dem 5. November 2026
+      abgeschaltet; ein Datum der Wiederaufnahme stand am 10. Dezember 2026 noch
+      nicht fest. Die Ursache nennt die Mitteilung nicht.
+    en: >-
+      The number of records corresponds to the 3,092,473 leaked email addresses;
+      teket does not state a number of affected people. Further figures as of 19
+      November 2026: names 2,249,280, date of birth or age 339,521, gender
+      344,918, address 17,301, telephone number 170,982, serial codes from
+      organizers 11,501. The affected items differ from customer to customer.
+      The service has been shut down since 5 November 2026; a date for resuming
+      it had not been set on 10 December 2026. The notice does not state the
+      cause.
+sources:
+  - title: "teket(テケト)における不正アクセスに関するご案内"
+    publisher: teket
+    url: https://corporate.teket.jp/news/2026-11-incident
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "お知らせ"
+    publisher: teket
+    url: https://corporate.teket.jp/news
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

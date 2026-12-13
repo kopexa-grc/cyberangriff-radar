@@ -1,0 +1,55 @@
+id: 2026-11-06-doctor-anywhere
+organization: doctor-anywhere
+title:
+  de: Unbefugter Zugriff auf Systeme von Doctor Anywhere
+  en: Unauthorized access to systems of Doctor Anywhere
+summary:
+  de: >-
+    Die Doctor Anywhere Group teilte laut Mothership am 6. November 2026 mit,
+    dass ein unbekannter Dritter unbefugt auf ihre Systeme zugegriffen hat und
+    personenbezogene Daten von Nutzern abgeflossen sind. Nach der forensischen
+    Untersuchung durch Ensign InfoSecurity waren klinische Aufzeichnungen
+    demnach nicht betroffen. Das Gesundheitsministerium von Singapur nannte
+    das Unternehmen am 12. November 2026 als eine von sechs Einrichtungen des
+    Gesundheitswesens mit Cybersicherheitsvorfällen. Nach Angaben des
+    Ministeriums wurde die Patientenversorgung nicht gestört, und es gibt
+    keine Hinweise auf einen unbefugten Zugriff auf Patientenakten.
+  en: >-
+    According to Mothership, Doctor Anywhere Group stated on 6 November 2026
+    that an unknown third party had gained unauthorized access to its systems
+    and that users' personal data had been leaked. According to the report,
+    the forensic investigation by Ensign InfoSecurity indicated that clinical
+    records were not affected. On 12 November 2026, Singapore's Ministry of
+    Health named the company as one of six healthcare entities with
+    cybersecurity incidents. According to the ministry, patient care was not
+    disrupted and there is no evidence of unauthorized access to patient
+    health records.
+disclosedOn: "2026-11-06"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Zahl der betroffenen Personen und den Zeitpunkt des Zugriffs nennen
+      die Quellen nicht. Die Aussagen des Ministeriums zu Patientenversorgung
+      und Patientenakten beziehen sich auf alle sechs Vorfälle gemeinsam.
+    en: >-
+      The sources do not state the number of people affected or when the
+      access took place. The ministry's statements on patient care and patient
+      records refer to all six incidents together.
+sources:
+  - title: "Statement on recent cybersecurity incidents in healthcare sector"
+    publisher: Ministry of Health Singapore
+    url: https://www.moh.gov.sg/newsroom/statement-on-recent-cybersecurity-incidents-in-healthcare-sector/
+    kind: authority
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+  - title: "No evidence that patient safety & care compromised: MOH on cybersecurity incidents involving 6 healthcare entities"
+    publisher: Mothership
+    url: https://mothership.sg/2026/11/moh-cybersecurity-incidents-6-entities/
+    kind: media
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

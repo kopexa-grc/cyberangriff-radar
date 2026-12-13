@@ -1,0 +1,70 @@
+id: 2026-10-20-central-ohio-primary-care-physicians
+organization: central-ohio-primary-care-physicians
+title:
+  de: Diebstahl von Patientendaten nach Voice-Phishing-Angriff
+  en: Theft of patient data after voice phishing attack
+summary:
+  de: >-
+    Die Ärztegruppe Central Ohio Primary Care Physicians (COPC) aus
+    Westerville, Ohio, wurde nach einem Bericht des HIPAA Journal vom
+    20. Oktober 2026 im August 2026 Ziel eines Voice-Phishing-Angriffs, bei
+    dem der Angreifer Zugangsdaten erlangte und damit auf interne Systeme
+    zugriff. Der unbefugte Zugriff wurde am 25. August 2026 entdeckt und
+    gesperrt. Die Untersuchung bestätigte laut dem Bericht, dass Dateien mit
+    Patientendaten abgezogen wurden, darunter Namen, Adressen,
+    Sozialversicherungsnummern, Finanzdaten und Gesundheitsdaten. Das
+    Meldeportal des US-Gesundheitsministeriums führt den Vorfall als
+    Hacking-/IT-Vorfall mit 1.351.650 Betroffenen, gemeldet am 16. Oktober
+    2026.
+  en: >-
+    According to a report by The HIPAA Journal of 20 October 2026, the
+    physician group Central Ohio Primary Care Physicians (COPC), based in
+    Westerville, Ohio, was the target of a voice phishing attack in August
+    2026 in which the attacker obtained credentials and used them to access
+    internal systems. The unauthorized access was detected and blocked on
+    25 August 2026. According to the report, the investigation confirmed that
+    files containing patient information were exfiltrated, including names,
+    addresses, Social Security numbers, financial information and health
+    information. The breach portal of the U.S. Department of Health and Human
+    Services lists the incident as a hacking/IT incident affecting 1,351,650
+    individuals, submitted on 16 October 2026.
+disclosedOn: "2026-10-20"
+occurred:
+  from: "2026-08"
+  to: "2026-08-25"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: confirmed
+impact:
+  peopleAffected: 1351650
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von 1.351.650 Betroffenen stammt aus dem Meldeportal des
+      US-Gesundheitsministeriums; zuvor war laut HIPAA Journal von rund
+      1,4 Millionen aktuellen und früheren Patienten die Rede. Die
+      Benachrichtigungen nennen keine Tätergruppe. Laut HIPAA Journal führte
+      die Ransomware-Gruppe Chaos die Organisation auf ihrer Leak-Seite und
+      drohte mit der Veröffentlichung der Daten; der Eintrag ist dort nicht
+      mehr vorhanden. Eine Zahlung nennt keine Quelle.
+    en: >-
+      The figure of 1,351,650 individuals comes from the breach portal of the
+      U.S. Department of Health and Human Services; according to The HIPAA
+      Journal, approximately 1.4 million current and former patients had been
+      stated before. The notification letters do not name a threat group.
+      According to The HIPAA Journal, the Chaos ransomware group listed the
+      organization on its leak site and threatened to publish the data; the
+      listing is no longer there. No source states a payment.
+sources:
+  - title: "Breach Portal: Notice to the Secretary of HHS Breach of Unsecured Protected Health Information"
+    publisher: U.S. Department of Health and Human Services, Office for Civil Rights
+    url: https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf
+    kind: authority
+    accessedOn: "2026-12-13"
+  - title: "Central Ohio Primary Care Physicians Data Breach"
+    publisher: The HIPAA Journal
+    url: https://www.hipaajournal.com/central-ohio-primary-care-physicians-data-breach/
+    kind: media
+    publishedOn: "2026-10-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

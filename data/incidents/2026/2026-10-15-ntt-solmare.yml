@@ -1,0 +1,84 @@
+id: 2026-10-15-ntt-solmare
+organization: ntt-solmare
+title:
+  de: Unbefugter Zugriff auf den E-Book-Shop Comic Cmoa und Abfluss von Mitgliederdaten
+  en: Unauthorized access to the e-book store Comic Cmoa and leak of member data
+summary:
+  de: >-
+    NTT Solmare stellte am 15. Oktober 2026 seinen E-Book-Shop Comic Cmoa
+    (Comic Seymour) ab, weil nach Einschätzung des Unternehmens sehr
+    wahrscheinlich von außen unbefugt auf den Server zugegriffen worden war. Am
+    16. Oktober 2026 bestätigte das Unternehmen einen unbefugten Zugriff Dritter
+    auf das System zur Verwaltung der Mitgliederdaten und den Abfluss von
+    Mitgliederdaten. Betroffen sind E-Mail-Adressen, gehashte Passwörter,
+    Geburtsdaten, Geschlecht und Nicknames; Kreditkartendaten werden in dem
+    betroffenen System nach Angaben des Unternehmens nicht gespeichert. Am 18.
+    Oktober teilte NTT Solmare mit, dass auch Systemprotokolldateien eingesehen
+    und abgerufen wurden. Der Dienst ging ab dem 29. Oktober 2026 schrittweise
+    wieder in Betrieb.
+  en: >-
+    On 15 October 2026, NTT Solmare shut down its e-book store Comic Cmoa
+    (Comic Seymour) because, in the company's assessment, the server had very
+    likely been accessed from outside without authorization. On 16 October
+    2026, the company confirmed unauthorized third-party access to the system
+    managing member information and a leak of member data. Email addresses,
+    hashed passwords, dates of birth, gender and nicknames are affected;
+    according to the company, credit card data is not stored in the affected
+    system. On 18 October, NTT Solmare said that system log files had also been
+    viewed and retrieved. The service resumed in stages from 29 October 2026.
+disclosedOn: "2026-10-15"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut vierter Mitteilung vom 21. Oktober 2026 sind 319 Datensätze aus der
+      Mitgliederdatenbank betroffen sowie bis zu rund 4,2 Millionen Datensätze
+      aus Systemprotokolldateien, die Dubletten enthalten können; die
+      Protokolldateien enthalten keine Passwörter. Den Zeitpunkt des Angriffs
+      und die Angriffsmethode nennt das Unternehmen nicht. Der Dienst war ab
+      dem 15. Oktober 2026 abgeschaltet; am 29. Oktober wurden erste
+      Funktionen wieder freigegeben, Käufe und Neuregistrierungen am 20.
+      November 2026.
+    en: >-
+      According to the fourth notice of 21 October 2026, 319 records from the
+      member database are affected, plus up to about 4.2 million records from
+      system log files, which may contain duplicates; the log files contain no
+      passwords. The company does not state the time of the attack or the
+      attack method. The service was shut down from 15 October 2026; first
+      functions were restored on 29 October, purchases and new registrations
+      on 20 November 2026.
+sources:
+  - title: "『コミックシーモア』の緊急メンテナンスについて (初報)"
+    publisher: NTT Solmare
+    url: https://www.nttsolmare.com/press/2026/0616-1.html
+    kind: organization
+    publishedOn: "2026-10-15"
+    accessedOn: "2026-12-13"
+  - title: "『コミックシーモア』会員情報の流出に関するお詫びとお願い (第2報)"
+    publisher: NTT Solmare
+    url: https://www.nttsolmare.com/press/2026/1016.html
+    kind: organization
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+  - title: "『コミックシーモア』会員情報の流出に関するご報告（第3報）"
+    publisher: NTT Solmare
+    url: https://www.nttsolmare.com/press/2026/1016-1.html
+    kind: organization
+    publishedOn: "2026-10-18"
+    accessedOn: "2026-12-13"
+  - title: "『コミックシーモア』お客様の情報流出に関するご報告（第4報）"
+    publisher: NTT Solmare
+    url: https://www.nttsolmare.com/press/2026/1021.html
+    kind: organization
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+  - title: "『コミックシーモア』サービスの一部再開のお知らせ（第6報）"
+    publisher: NTT Solmare
+    url: https://www.nttsolmare.com/press/2026/1120.html
+    kind: organization
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,62 @@
+id: 2026-10-20-loof
+organization: loof
+title:
+  de: Unbefugter Zugriff auf Daten von Katzenhaltern beim Zuchtbuch LOOF
+  en: Unauthorized access to data of cat owners at the stud book LOOF
+summary:
+  de: >-
+    Der LOOF, die in Frankreich für das Livre Officiel des Origines Félines
+    zuständige Organisation, bestätigte laut cyberattaque.org in einer
+    Mitteilung vom 20. Oktober 2026, Opfer eines Cyberangriffs geworden zu
+    sein. Die Abrufe der Angreifer betrafen nach Angaben des LOOF vor allem
+    Namen, Vornamen, E-Mail- und Postanschriften, Tiernamen,
+    Identifikationsnummern, Geburtsdaten der Katzen und Verweise auf Dateien;
+    sensible Daten seien bislang nicht festgestellt worden. Der LOOF sperrte
+    laut dem Bericht vorsorglich den Zugang zu mehreren Systemen, darunter
+    das Portal MyLOOF. Ein Akteur mit dem Pseudonym „ChimeraZ“ beansprucht
+    laut cyberattaque.org Daten von rund 40.000 Personen und 330.000 Tieren.
+  en: >-
+    According to cyberattaque.org, the LOOF, the body responsible in France
+    for the Livre Officiel des Origines Félines, confirmed in a statement of
+    20 October 2026 that it had been the victim of a cyberattack. According to
+    the LOOF, the attackers' retrievals mainly concerned last names, first
+    names, email and postal addresses, animal names, identification numbers,
+    dates of birth of the cats and references to files; no sensitive data has
+    been identified so far. According to the report, the LOOF blocked access
+    to several systems as a precaution, including the MyLOOF portal.
+    According to cyberattaque.org, an actor using the pseudonym "ChimeraZ"
+    claims data of about 40,000 people and 330,000 animals.
+disclosedOn: "2026-10-20"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine eigene Zahl der Betroffenen nennt der LOOF laut dem Bericht nicht.
+      Die Angaben von rund 654.000 Zeilen, 330.000 Tieren, 40.000 Personen und
+      90.555 Dateien (48 GB komprimiert) sind Behauptungen des Akteurs; der
+      vom LOOF bestätigte Umfang ist laut cyberattaque.org enger, vor allem
+      bei den Dokumenten. Der LOOF erklärte laut dem Bericht, die Quelle des
+      Angriffs ermittelt zu haben, ohne die Schwachstelle oder das genutzte
+      Konto zu nennen, und verwies auf gleichartige Angriffe auf andere
+      Organisationen, darunter I-CAD. Zeitpunkt des Angriffs und Dauer der
+      Sperrung nennt die Quelle nicht.
+    en: >-
+      According to the report, the LOOF gives no figure of its own for those
+      affected. The figures of about 654,000 lines, 330,000 animals, 40,000
+      people and 90,555 files (48 GB compressed) are claims by the actor;
+      according to cyberattaque.org, the scope confirmed by the LOOF is
+      narrower, especially regarding the documents. According to the report,
+      the LOOF said it had identified the source of the attack without naming
+      the vulnerability or the account used, and referred to attacks of the
+      same kind on other organizations, including I-CAD. The source does not
+      state the time of the attack or the duration of the blocking.
+sources:
+  - title: "Cyberattaque contre le LOOF : les données de 40 000 propriétaires de chats en fuite"
+    publisher: cyberattaque.org
+    url: https://www.cyberattaque.org/cyberattaque-contre-le-loof-les-donnees-de-40-000-proprietaires-de-chats-en-fuite/
+    kind: media
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

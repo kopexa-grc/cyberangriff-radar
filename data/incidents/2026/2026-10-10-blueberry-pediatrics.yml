@@ -1,0 +1,70 @@
+id: 2026-10-10-blueberry-pediatrics
+organization: blueberry-pediatrics
+title:
+  de: "Diebstahl von Patientendaten bei Blueberry Pediatrics über eine Metabase-Schwachstelle"
+  en: "Theft of patient data at Blueberry Pediatrics through a Metabase vulnerability"
+summary:
+  de: >-
+    Blueberry Pediatrics (Blueberry Medical) meldete dem Generalstaatsanwalt
+    von Kalifornien am 10. Oktober 2026 einen Datenvorfall. Nach Angaben des
+    Unternehmens führte die Ausnutzung einer bis dahin unbekannten
+    Schwachstelle in der Analysesoftware Metabase zu einem unbefugten Zugriff
+    auf seine Metabase-Umgebung und zum Diebstahl einer Kopie bestimmter
+    Patientendaten. Betroffen sein können Namen, Krankenversicherung und
+    Versichertennummer, Geburtsdaten sowie Gesundheitsdaten wie
+    Behandlungsunterlagen, Behandlungsdaten, medizinische Codes und
+    Abrechnungsbeträge. Sozialversicherungsnummern und Zahlungsdaten sind nach
+    Angaben des Unternehmens nicht betroffen. Das Unternehmen sperrte den
+    Angreifer aus, spielte den Patch ein und wandte sich an die
+    Strafverfolgungsbehörden.
+  en: >-
+    Blueberry Pediatrics (Blueberry Medical) reported a data incident to the
+    California Attorney General on 10 October 2026. According to the company,
+    the exploitation of a previously unknown vulnerability in the analytics
+    software Metabase resulted in unauthorized access to its Metabase
+    environment and the theft of a copy of certain patient data. Names, health
+    plan name and policy number, dates of birth and health care information
+    such as medical records, dates of service, medical codes and charges for
+    services may be affected. According to the company, Social Security
+    numbers and payment information are not affected. The company locked the
+    attacker out, applied the patch and reached out to law enforcement.
+disclosedOn: "2026-10-10"
+occurred:
+  from: "2026-08"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt das Musterschreiben nicht. Das Register
+      des Generalstaatsanwalts nennt den 10. August 2026 als Tag des Vorfalls.
+      Eine zweite Meldung vom selben Tag betrifft Patientendaten von Blueberry
+      beim Dienstleister Photon Health, der über dieselbe Schwachstelle
+      angegriffen wurde; dieser Vorfall ist ein eigener Eintrag. Ein
+      Rechercheverzeichnis nennt für eine Meldung an das
+      US-Gesundheitsministerium 305.389 Betroffene; der Eintrag im Portal der
+      Behörde ließ sich nicht öffnen und ist hier nicht belegt.
+    en: >-
+      The sample notice does not state the number of people affected. The
+      Attorney General's register gives 10 August 2026 as the date of the
+      incident. A second filing of the same day concerns Blueberry patient
+      data at the service provider Photon Health, which was attacked through
+      the same vulnerability; that incident is a record of its own. A research
+      tracker lists 305,389 people for a report to the US Department of Health
+      and Human Services; the entry in the authority's portal could not be
+      opened and is not evidenced here.
+sources:
+  - title: "Submitted Breach Notification Sample: Blueberry Pediatrics"
+    publisher: "California Department of Justice, Office of the Attorney General"
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-631134
+    kind: authority
+    publishedOn: "2026-10-10"
+    accessedOn: "2026-12-13"
+  - title: "Blueberry Template Consumer Notices"
+    publisher: "Blueberry Pediatrics"
+    url: https://oag.ca.gov/system/files/Blueberry%20Template%20Consumer%20Notices.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

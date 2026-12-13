@@ -1,0 +1,101 @@
+id: 2026-10-23-douzone-bizon
+organization: douzone-bizon
+title:
+  de: Unbefugter Zugriff auf Backup-Server des APO-Backup-Dienstes von Douzone Bizon
+  en: Unauthorized access to backup servers of Douzone Bizon's APO backup service
+summary:
+  de: >-
+    Der südkoreanische Softwarehersteller Douzone Bizon gab am 23. Oktober
+    2026 auf seiner Website bekannt, dass auf Backup-Servern seines
+    APO-Backup-Dienstes gespeicherte personenbezogene Daten durch unbefugten
+    Zugriff von außen abgeflossen sein könnten. Nach Angaben des Unternehmens
+    fielen bei einer Überprüfung des Dienstes Auffälligkeiten auf; der
+    Hersteller der Backup-Lösung bestätigte auf Nachfrage eine Schwachstelle.
+    Die interne Untersuchung ergab demnach Anzeichen dafür, dass über diese
+    Schwachstelle ein Teil der verschlüsselten Daten nach außen gelangte. Die
+    Daten auf dem Backup-Server waren laut Unternehmen vollständig
+    verschlüsselt, Hinweise auf einen Abfluss der Schlüssel gibt es nicht.
+    Douzone Bizon schaltete den betroffenen Server ab, sperrte Zugriffe von
+    ausländischen IP-Adressen und meldete den Vorfall der Korea Internet and
+    Security Agency.
+  en: >-
+    The South Korean software vendor Douzone Bizon announced on its website on
+    23 October 2026 that personal data stored on backup servers of its APO
+    backup service may have been leaked through unauthorized external access.
+    According to the company, anomalies were noticed during an inspection of
+    the service; the vendor of the backup solution confirmed a vulnerability
+    on request. According to the notice, the internal investigation found
+    indications that part of the encrypted data was taken outside through this
+    vulnerability. According to the company, the data on the backup server was
+    fully encrypted, and there is no evidence that the keys were leaked.
+    Douzone Bizon shut down the affected server, blocked access from overseas
+    IP addresses and reported the incident to the Korea Internet and Security
+    Agency.
+disclosedOn: "2026-10-23"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Das Unternehmen spricht von einem möglichen Abfluss personenbezogener
+      Daten; den Zeitpunkt, die betroffenen Kunden und die Zahl der
+      betroffenen Personen nennt es nicht. Laut einer von Hankyung
+      veröffentlichten Pressemitteilung des Unternehmens handelt es sich um
+      eine Zero-Day-Schwachstelle in der Lösung des Herstellers Ahsay. Laut
+      Dailysecu meldete Douzone Bizon den Vorfall am 21. Oktober 2026; das
+      Wissenschafts- und IKT-Ministerium stufte ihn als schwerwiegend ein und
+      kündigte am 26. Oktober 2026 eine Untersuchung durch ein gemeinsames
+      Team aus Behörden und Privatwirtschaft an. Mehrere Kunden gaben laut
+      Dailysecu mögliche Datenabflüsse bekannt, darunter die Kulturstiftung
+      des Landkreises Damyang am 20. November 2026; die Gesamtzahl der
+      betroffenen Kunden war am 3. Dezember 2026 nicht öffentlich bekannt. Ob
+      der Vorfall mit dem am 18. Oktober 2026 bekannt gegebenen Zugriff auf
+      einen Entwicklungsserver zusammenhängt, prüfte das Unternehmen nach
+      eigenen Angaben noch.
+    en: >-
+      The company speaks of a possible leak of personal data; it does not
+      state the time, the affected customers or the number of people affected.
+      According to a company press release published by Hankyung, the cause is
+      a zero-day vulnerability in the solution of the vendor Ahsay. According
+      to Dailysecu, Douzone Bizon reported the incident on 21 October 2026;
+      the Ministry of Science and ICT classified it as serious and announced
+      on 26 October 2026 an investigation by a joint public-private team.
+      According to Dailysecu, several customers disclosed possible data leaks,
+      among them the Damyang County Culture Foundation on 20 November 2026;
+      the total number of affected customers was not publicly known on 3
+      December 2026. According to the company, it was still checking whether
+      the incident is related to the access to a development server announced
+      on 18 October 2026.
+sources:
+  - title: "개인정보 유출 가능성 및 침해사고 공지"
+    publisher: Douzone Bizon
+    url: https://www.douzone.com/board/read.jsp?id=3508&code=notice
+    kind: organization
+    publishedOn: "2026-10-23"
+    accessedOn: "2026-12-13"
+  - title: "고객 여러분께 진심으로 사과드립니다."
+    publisher: Douzone Bizon
+    url: https://www.douzone.com/board/read.jsp?id=3511&code=notice
+    kind: organization
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+  - title: "더존비즈온, 서버 불법 접근 확인… 관계기관 신고 및 고객 안내, 민관합동조사단 조사에 성실하게 협조"
+    publisher: Hankyung
+    url: https://www.hankyung.com/article/202610264915P
+    kind: media
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+  - title: "담양군문화재단, 개인정보 유출 가능성 공지…더존비즈온 해킹 여파"
+    publisher: Dailysecu
+    url: https://www.dailysecu.com/news/articleView.html?idxno=209711
+    kind: media
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-13"
+  - title: "[이슈 진단] 해킹은 더존비즈온이 당했는데…사고 대응과 언론 노출 부담 떠안은 고객사들"
+    publisher: Dailysecu
+    url: https://www.dailysecu.com/news/articleView.html?idxno=209918
+    kind: media
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,67 @@
+id: 2026-10-30-la-halle-au-sommeil
+organization: la-halle-au-sommeil
+title:
+  de: Unbefugter Zugriff auf Kundendaten des Onlineshops von La Halle au Sommeil
+  en: Unauthorized access to customer data of the online shop of La Halle au Sommeil
+summary:
+  de: >-
+    Am 30. Oktober 2026 berichtete Cyberattaque.org über eine Benachrichtigung,
+    mit der der französische Bettwarenhändler La Halle au Sommeil Kunden über
+    einen Cyberangriff auf seine Website halleausommeil.fr informierte. Demnach
+    drang ein Angreifer spätestens am 22. Oktober 2026 ein; das Unternehmen
+    entdeckte den Zugriff am 27. Oktober 2026 und stellte fest, dass
+    Kundendaten kopiert wurden. Betroffen sind Namen, E-Mail- und
+    Postadressen, Telefonnummern, Bestellhistorien, Geburtsdaten, der
+    Austausch mit dem Kundendienst sowie die ersten und letzten Ziffern und das
+    Ablaufdatum von Bankkarten. Die bisherigen Passwörter betrachtet das
+    Unternehmen als kompromittiert und hat sie deaktiviert. Nach Angaben des
+    Unternehmens wurde der Vorfall der Datenschutzbehörde CNIL gemeldet.
+  en: >-
+    On 30 October 2026, Cyberattaque.org reported on a notification in which
+    the French bedding retailer La Halle au Sommeil informed customers about a
+    cyberattack on its website halleausommeil.fr. According to it, an attacker
+    gained access on 22 October 2026 at the latest; the company discovered the
+    access on 27 October 2026 and established that customer data was copied.
+    Names, email and postal addresses, phone numbers, order histories, dates
+    of birth, exchanges with customer service and the first and last digits
+    and the expiry date of bank cards are affected. The company considers the
+    previous passwords compromised and has deactivated them. According to the
+    company, the incident was reported to the data protection authority CNIL.
+disclosedOn: "2026-10-30"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Konten nennen die Quellen nicht. Der Zugriff
+      begann laut der Benachrichtigung spätestens am 22. Oktober 2026; einen
+      genauen Beginn nennt sie nicht. Vollständige Kartennummern und
+      Prüfziffern werden laut Unternehmen nicht auf der Website gespeichert;
+      die Passwörter lagen nicht im Klartext vor. Wie der Angreifer eindrang
+      und wann die Benachrichtigung verschickt wurde, nennen die Quellen
+      nicht. Eine eigene Veröffentlichung des Unternehmens lag nicht vor; die
+      Angaben stammen aus der Benachrichtigung, von der Cyberattaque.org eine
+      Kopie erhielt.
+    en: >-
+      The sources do not state the number of accounts affected. According to
+      the notification, the access began on 22 October 2026 at the latest; it
+      gives no exact start. According to the company, full card numbers and
+      security codes are not stored on the website; the passwords were not
+      stored in plain text. The sources do not state how the attacker gained
+      access or when the notification was sent. No publication by the company
+      itself was available; the information comes from the notification, of
+      which Cyberattaque.org obtained a copy.
+sources:
+  - title: "La Halle au Sommeil : des données bancaires et des mots de passe clients compromis après une cyberattaque"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/la-halle-au-sommeil-des-donnees-bancaires-et-des-mots-de-passe-clients-compromis-apres-une-cyberattaque/
+    kind: media
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: La halle du sommeil"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

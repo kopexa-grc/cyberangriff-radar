@@ -1,0 +1,53 @@
+id: 2026-10-29-polymarket
+organization: polymarket
+title:
+  de: Abfluss von mehr als 2,6 Millionen US-Dollar bei Polymarket nach Kompromittierung eines Drittanbieters
+  en: Loss of more than 2.6 million US dollars at Polymarket after compromise of a third-party provider
+summary:
+  de: >-
+    Auf der Prognosemarkt-Plattform Polymarket gingen laut The Block am 29.
+    Oktober 2026 innerhalb weniger Minuten mehr als 2,6 Millionen US-Dollar
+    verloren. Polymarket versetzte die Börse in einen Modus, in dem nur
+    Stornierungen möglich waren und keine neuen Aufträge oder Geschäfte
+    verarbeitet wurden. Nach Angaben des Unternehmens wurde einer seiner
+    Drittanbieter kompromittiert; der Fall wurde an Strafverfolgungsbehörden
+    übergeben. Später erklärte Polymarket, die Ursache gefunden und behoben zu
+    haben, wieder online zu sein und betroffene Händler vollständig
+    entschädigen zu wollen.
+  en: >-
+    According to The Block, more than 2.6 million US dollars was lost within
+    minutes on the prediction market platform Polymarket on 29 October 2026.
+    Polymarket placed the exchange in a cancel-only mode in which no new
+    orders or trades were processed. According to the company, one of its
+    third-party providers was compromised; the matter was referred to law
+    enforcement. Polymarket later said it had found and fixed the cause, was
+    back online and planned to fully reimburse affected traders.
+disclosedOn: "2026-10-29"
+attackTypes: [supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      The Block nennt in der Überschrift 2,65 Millionen US-Dollar, im Text
+      „über 2,6 Millionen“ und in der Kurzfassung „über 2,5 Millionen“; laut
+      Arkham-Daten hielt eine mutmaßliche Angreifer-Adresse rund 2,65
+      Millionen US-Dollar in POL. Den Namen des Drittanbieters, die Zahl der
+      betroffenen Händler und die Dauer der Handelsunterbrechung nennt die
+      Quelle nicht.
+    en: >-
+      The Block gives 2.65 million US dollars in the headline, "over 2.6
+      million" in the text and "over 2.5 million" in the summary; according
+      to Arkham data, a suspected attacker address held about 2.65 million US
+      dollars in POL. The source does not state the name of the third-party
+      provider, the number of affected traders or the duration of the trading
+      halt.
+sources:
+  - title: "Polymarket resumes trading after $2.65 million exploit, says third-party provider was compromised"
+    publisher: The Block
+    url: https://theblock.co/news/defi/2026-10-29-polymarket-exploit-2-5-million-cancel-only-mode-432158
+    kind: media
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

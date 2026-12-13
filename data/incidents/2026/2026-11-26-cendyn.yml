@@ -1,0 +1,83 @@
+id: 2026-11-26-cendyn
+organization: cendyn
+title:
+  de: Unbefugter Zugriff auf Reservierungsdaten mehrerer Hotels im CRM-System von Cendyn
+  en: Unauthorized access to reservation data of several hotels in Cendyn's CRM system
+summary:
+  de: >-
+    Das Palace Hotel Tokyo und das Hotel Zentis Osaka teilten am 26. November
+    2026 mit, dass Dritte zwischen dem 20. und 23. November 2026 unbefugt auf
+    das Kundenmanagementsystem „eInsight CRM“ des US-Anbieters Cendyn
+    zugegriffen haben und Reservierungsdaten mehrerer Hotels abgeflossen sein
+    können. Die Rosewood Hotel Group erklärte, Cendyn habe sie am 25. November
+    2026 informiert; nach Angaben von Cendyn habe eine Schwachstelle in einer
+    seiner Anwendungsschnittstellen den Zugriff ermöglicht. Betroffen sein
+    können laut den Hotels Namen, Kontaktdaten und Angaben zur Reservierung,
+    nicht aber Kreditkartendaten, Passwörter oder Ausweisnummern. Die eigenen
+    Reservierungssysteme der beiden japanischen Hotels waren nach deren
+    Angaben nicht betroffen. Eine eigene Stellungnahme von Cendyn lag bei der
+    Prüfung nicht vor.
+  en: >-
+    Palace Hotel Tokyo and the hotel Zentis Osaka announced on 26 November
+    2026 that third parties had gained unauthorized access to the customer
+    management system "eInsight CRM" of the US provider Cendyn between 20 and
+    23 November 2026 and that reservation data of several hotels may have been
+    leaked. Rosewood Hotel Group stated that Cendyn had informed it on 25
+    November 2026; according to Cendyn, a vulnerability in one of its
+    application interfaces had allowed the access. According to the hotels,
+    names, contact details and reservation details may be affected, but not
+    credit card data, passwords or ID numbers. According to the two Japanese
+    hotels, their own reservation systems were not affected. A statement by
+    Cendyn itself was not available at the time of review.
+disclosedOn: "2026-11-26"
+occurred:
+  from: "2026-11-20"
+  to: "2026-11-23"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Eine Gesamtzahl nennt keine Quelle. Angaben je Hotel, jeweils möglicher
+      Abfluss: Palace Hotel Tokyo 5.569 Reservierungen (zunächst bis zu
+      14.304), Zentis Osaka 2.686 Reservierungen (zunächst bis zu 8.163); beide
+      Hotels grenzten den Kreis am 3. Dezember 2026 auf Reservierungen mit
+      Anreise ab dem 24. November 2026 ein. Die Rosewood Hotel Group nennt
+      keine Zahl. Bei einem Teil der Gäste können auch Geburtsdatum,
+      Geschlecht, Nationalität, bevorzugte Sprache und Firmenname betroffen
+      sein.
+    en: >-
+      No source gives a total. Figures per hotel, each a possible leak: Palace
+      Hotel Tokyo 5,569 reservations (initially up to 14,304), Zentis Osaka
+      2,686 reservations (initially up to 8,163); on 3 December 2026 both
+      hotels narrowed the scope to reservations arriving on or after 24
+      November 2026. Rosewood Hotel Group gives no figure. For some guests,
+      date of birth, gender, nationality, preferred language and company name
+      may also be affected.
+related:
+  - organization: palace-hotel-tokyo
+    role: customer
+  - organization: zentis-osaka
+    role: customer
+  - organization: rosewood-hotel-group
+    role: customer
+sources:
+  - title: "外部システムへの不正アクセスに関するお知らせ"
+    publisher: Palace Hotel Tokyo
+    url: https://www.palacehoteltokyo.com/news20261126/
+    kind: related-party
+    publishedOn: "2026-11-26"
+    accessedOn: "2026-12-13"
+  - title: "外部システムへの不正アクセスに関するお知らせ"
+    publisher: Zentis Osaka
+    url: https://zentishotels.com/ja/osaka/news-detail/2026120310086/
+    kind: related-party
+    publishedOn: "2026-11-26"
+    accessedOn: "2026-12-13"
+  - title: "Cendyn Data Security Incident"
+    publisher: Rosewood Hotel Group
+    url: https://www.rosewoodhotels.com/en/cendyn-data-security-incident
+    kind: related-party
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

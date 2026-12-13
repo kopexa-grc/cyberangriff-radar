@@ -1,0 +1,67 @@
+id: 2026-11-19-transport-for-london
+organization: transport-for-london
+title:
+  de: Unbefugter Zugriff auf Kundenkonten der Oyster-Photocard-Website
+  en: Unauthorized access to customer accounts of the Oyster photocard website
+summary:
+  de: >-
+    The Register berichtete am 19. November 2026, dass Angreifer Kundenkonten
+    der Photocard-Website von Transport for London (TfL) kompromittiert haben.
+    Laut dem Bericht bemerkte TfL den Vorfall am 16. November 2026, als Kunden
+    E-Mails mit der Aufforderung erhielten, bereits bestehende Konten
+    anzulegen, und nahm die Website daraufhin vom Netz. Nach Angaben von TfL
+    sind Kontodaten möglicherweise betroffen, nicht aber Passwörter, Bank-
+    oder Zahlungskartendaten und Fahrtdaten. TfL informierte laut dem Bericht
+    die möglicherweise Betroffenen und die Datenschutzbehörde ICO und hat
+    keine Hinweise auf eine Verwendung der Daten. Wie die Angreifer vorgingen,
+    wurde nicht mitgeteilt.
+  en: >-
+    The Register reported on 19 November 2026 that attackers had compromised
+    customer accounts of the photocard website of Transport for London (TfL).
+    According to the report, TfL noticed the incident on 16 November 2026,
+    when customers received emails asking them to create accounts they already
+    had, and then took the website offline. According to TfL, account details
+    may be affected, but not passwords, bank or payment card details or
+    journey data. According to the report, TfL informed those potentially
+    affected and the data protection authority ICO and has found no evidence
+    that the data has been used. How the attackers proceeded was not
+    disclosed.
+disclosedOn: "2026-11-19"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      The Register nennt rund 265.000 möglicherweise betroffene Kunden mit
+      Oyster-Photocard; die Zahl ist gerundet. Zu den möglicherweise
+      Betroffenen zählen laut dem Bericht Inhaber von Zip-Oyster-Karten,
+      Studierende, Auszubildende, Care Leaver, Veteranen und Londoner ab 60
+      Jahren. Bestehende Photocards funktionierten weiter; Verlängerungen und
+      die Abfrage der Fahrthistorie waren nur über den Kundendienst möglich.
+      TfL will alle Photocard-Kunden auffordern, Passwörter und
+      Sicherheitsfragen zu ändern. Eine eigene Mitteilung von TfL wurde nicht
+      eingesehen.
+    en: >-
+      The Register states about 265,000 potentially affected Oyster photocard
+      customers; the figure is rounded. According to the report, those
+      potentially affected include holders of Zip Oyster cards, students,
+      apprentices, care leavers, veterans and Londoners aged 60 and over.
+      Existing photocards continued to work; renewals and journey history
+      checks were only possible via customer services. TfL intends to ask all
+      photocard customers to change passwords and security questions. No
+      statement published by TfL itself was viewed.
+sources:
+  - title: "TfL takes Oyster photocard website offline after attackers compromise customer accounts"
+    publisher: The Register
+    url: https://www.theregister.com/security/2026/11/19/tfl-takes-oyster-photocard-website-offline-after-attackers-compromise-customer-accounts/5310985
+    kind: media
+    publishedOn: "2026-11-19"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheit-News zum 21. Nov. 2026: Zattoo, KI-Agenten etc."
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/21/sicherheit-news-zum-21-nov-2026-zattoo-ki-agenten-etc/
+    kind: media
+    publishedOn: "2026-11-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

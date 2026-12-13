@@ -1,0 +1,53 @@
+id: 2026-10-01-lawson
+organization: lawson
+title:
+  de: Missbrauch des Mailservers zum Versand von rund 700.000 E-Mails
+  en: Misuse of the mail server to send about 700,000 emails
+summary:
+  de: >-
+    Die japanische Convenience-Store-Kette Lawson teilte am 1. Oktober 2026
+    mit, dass ihr Mailserver von einem Dritten missbraucht wurde, um
+    unerwünschte englischsprachige E-Mails an externe Adressen zu versenden.
+    Nach Angaben des Unternehmens geschah dies vom 25. September 2026 gegen
+    15:00 Uhr bis zum 27. September 2026 gegen 17:15 Uhr; Lawson schätzt die
+    Zahl der E-Mails auf rund 700.000, überwiegend an Empfänger im Ausland.
+    Am 27. September änderte das Unternehmen die Einstellungen des Mailservers
+    und beschränkte die Kommunikation. Einen Abfluss von Daten, ein Eindringen
+    in das Rechenzentrum, eine Manipulation von Daten oder eine Infektion mit
+    Schadsoftware hat Lawson nach eigenen Angaben nicht festgestellt.
+  en: >-
+    The Japanese convenience store chain Lawson announced on 1 October 2026
+    that its mail server had been misused by a third party to send unsolicited
+    English-language emails to external addresses. According to the company,
+    this took place from about 3:00 p.m. on 25 September 2026 to about 5:15
+    p.m. on 27 September 2026; Lawson estimates the number of emails at about
+    700,000, most of them to recipients abroad. On 27 September, the company
+    changed the mail server settings and restricted communications. According
+    to Lawson, no leak of data, no intrusion into the data center, no
+    alteration of data and no malware infection have been detected.
+disclosedOn: "2026-10-01"
+occurred:
+  from: "2026-09-25"
+  to: "2026-09-27"
+attackTypes: [other]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl von rund 700.000 E-Mails ist eine Schätzung des Unternehmens.
+      Die bekannten E-Mails tragen den Betreff „Mutual Benefit“ oder „RE“ und
+      stellen einen finanziellen Vorteil in Aussicht. Die Ursache wurde zum
+      Zeitpunkt der Mitteilung noch untersucht.
+    en: >-
+      The figure of about 700,000 emails is an estimate by the company. The
+      known emails carry the subject "Mutual Benefit" or "RE" and hold out the
+      prospect of a financial gain. The cause was still under investigation at
+      the time of the notice.
+sources:
+  - title: "当社メールサーバーの不正利用による不審メール送信について"
+    publisher: Lawson
+    url: https://www.lawson.co.jp/contents/cont07/1532969_3310.html
+    kind: organization
+    publishedOn: "2026-10-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

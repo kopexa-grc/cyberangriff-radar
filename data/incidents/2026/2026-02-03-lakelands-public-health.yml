@@ -1,0 +1,70 @@
+id: 2026-02-03-lakelands-public-health
+organization: lakelands-public-health
+title:
+  de: Ransomware-Angriff auf Lakelands Public Health mit Abfluss von Gesundheitsdaten
+  en: Ransomware attack on Lakelands Public Health with exfiltration of health data
+summary:
+  de: >-
+    Die kanadische Gesundheitsbehörde Lakelands Public Health teilte am 3.
+    Februar 2026 mit, dass sie am 29. Januar 2026 einen Cybersicherheitsvorfall
+    in einem Teil ihrer internen Systeme entdeckt hat. Am 30. Juni 2026
+    erklärte die Behörde, ein unbefugter Dritter habe sich Fernzugriff auf
+    einen begrenzten Teil des Netzwerks verschafft und auf dem Server des
+    Standorts Peterborough Dateien mit personenbezogenen Daten und
+    Gesundheitsdaten eingesehen, entwendet und verschlüsselt. Nach Angaben der
+    Behörde könnten rund 60.000 aktuelle oder frühere Einwohner des County
+    und der Stadt Peterborough betroffen sein. Alle Dateien wurden nach
+    Angaben der Behörde aus Sicherungen wiederhergestellt; der Vorfall wurde
+    dem Information and Privacy Commissioner of Ontario und den
+    Strafverfolgungsbehörden gemeldet.
+  en: >-
+    The Canadian health agency Lakelands Public Health announced on 3 February
+    2026 that it had discovered a cybersecurity incident affecting some of its
+    internal systems on 29 January 2026. On 30 June 2026, the agency stated
+    that an unauthorized third party had gained remote access to a limited
+    portion of the network and had accessed, extracted and encrypted files
+    containing personal information and personal health information on the
+    server of the Peterborough office. According to the agency, about 60,000
+    current or former residents of the County and the City of Peterborough may
+    have been affected. According to the agency, all files were restored from
+    backups; the incident was reported to the Information and Privacy
+    Commissioner of Ontario and to law enforcement.
+disclosedOn: "2026-02-03"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Behörde nennt rund 60.000 möglicherweise betroffene Personen; die
+      Zahl ist gerundet und keine bestätigte Betroffenenzahl. Betroffen sein
+      können Namen, Geburtsdaten, Anschriften, Telefonnummern und Nummern der
+      Krankenversicherung (OHIP) sowie Diagnosen, Medikamente,
+      Behandlungsangaben und Impfdaten aus dem Zeitraum von 1996 bis Januar
+      2026; nicht bei jeder Person sind alle Kategorien betroffen. Eine
+      Lösegeldforderung oder Zahlung nennen die Mitteilungen nicht. Die
+      Mitteilung vom 3. Februar 2026 kündigte mögliche vorübergehende
+      Einschränkungen einzelner Programme an.
+    en: >-
+      The agency states about 60,000 people who may have been affected; the
+      figure is rounded and not a confirmed number of affected people. Names,
+      dates of birth, addresses, phone numbers and health insurance (OHIP)
+      numbers as well as diagnoses, medications, treatment details and
+      vaccination records from the period from 1996 to January 2026 may be
+      involved; not every person had all categories affected. The notices do
+      not mention a ransom demand or payment. The notice of 3 February 2026
+      announced possible temporary disruption of some programs.
+sources:
+  - title: "Lakelands Public Health Provides Update on Cybersecurity Incident"
+    publisher: Lakelands Public Health
+    url: https://www.lakelandsph.ca/news-and-alerts/posts/lakelands-public-health-provides-update-on-cybersecurity-incident/
+    kind: organization
+    publishedOn: "2026-02-03"
+    accessedOn: "2026-12-13"
+  - title: "Lakelands Public Health Provides Notice of Cybersecurity Incident"
+    publisher: Lakelands Public Health
+    url: https://www.lakelandsph.ca/news-and-alerts/posts/lakelands-public-health-provides-notice-of-cybersecurity-incident/
+    kind: organization
+    publishedOn: "2026-06-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

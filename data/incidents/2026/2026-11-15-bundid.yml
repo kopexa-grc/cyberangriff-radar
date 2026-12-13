@@ -1,0 +1,68 @@
+id: 2026-11-15-bundid
+organization: bundid
+title:
+  de: Massenhafte automatisierte Anmeldeversuche auf BundID-Konten
+  en: Mass automated login attempts on BundID accounts
+summary:
+  de: >-
+    Am 15. November 2026 berichtete Borns IT- und Windows-Blog über
+    Anmeldeversuche auf BundID-Konten am 13. und 14. November 2026, nach denen
+    Nutzer E-Mails über die Sperrung ihres Kontos erhielten. Ein Sprecher des
+    Bundesamts für Sicherheit in der Informationstechnik (BSI) bestätigte
+    gegenüber heise security am 16. November einen IT-Sicherheitsvorfall mit
+    automatisierten, massenhaften Login-Versuchen, durch die Konten gesperrt
+    wurden. Laut BSI wurde der Angriff abgewehrt; Hinweise auf eine
+    Kompromittierung von BundID-Konten liegen ihm nicht vor. Nach einem Hinweis
+    auf der BundID-Seite, den heise zitiert, wurde die Anmeldung mit
+    Benutzername und Passwort deaktiviert. Der Kreis Paderborn teilte am 16.
+    November mit, für alle BundID-Konten sei eine Zwei-Faktor-Authentifizierung
+    mit Sicherheitscode per E-Mail aktiviert worden.
+  en: >-
+    On 15 November 2026, Borns IT- und Windows-Blog reported login attempts on
+    BundID accounts on 13 and 14 November 2026, after which users received
+    emails saying their account had been locked. On 16 November, a spokesperson
+    for the Federal Office for Information Security (BSI) confirmed to heise
+    security an IT security incident involving automated mass login attempts
+    that caused accounts to be locked. According to the BSI, the attack was
+    repelled; it has no indications that BundID accounts were compromised.
+    According to a notice on the BundID site quoted by heise, login with
+    username and password was deactivated. The district of Paderborn announced
+    on 16 November that two-factor authentication with a security code sent by
+    email had been activated for all BundID accounts.
+disclosedOn: "2026-11-15"
+occurred:
+  from: "2026-11-13"
+attackTypes: [other]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der gesperrten Konten und der Anmeldeversuche nennen die Quellen
+      nicht. Dem BSI liegen laut heise keine Hinweise auf kompromittierte
+      Konten vor. Die Tage 13. und 14. November stammen aus Nutzerberichten im
+      Blog.
+    en: >-
+      The sources do not state the number of locked accounts or login attempts.
+      According to heise, the BSI has no indications of compromised accounts.
+      The days 13 and 14 November come from user reports in the blog.
+sources:
+  - title: "BundID: Massenhafte Angriffe führen zu Kontosperrungen"
+    publisher: heise online
+    url: https://www.heise.de/news/BundID-Massenhafte-Angriffe-fuehren-zu-Kontosperrungen-11526376.html
+    kind: media
+    publishedOn: "2026-11-16"
+    accessedOn: "2026-12-13"
+  - title: "Anmeldung per BundID eingeschränkt"
+    publisher: Kreis Paderborn
+    url: https://www.kreis-paderborn.de/kreis_paderborn/aktuelles/pressemitteilungen/BundID-Anmeldung-eingeschraenkt.php
+    kind: related-party
+    publishedOn: "2026-11-16"
+    accessedOn: "2026-12-13"
+  - title: "Angriffe auf BundID-Konten (14.11.2026)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/15/angriffe-auf-bundid-konten-14-11-2026/
+    kind: media
+    publishedOn: "2026-11-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

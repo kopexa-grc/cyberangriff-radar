@@ -1,0 +1,63 @@
+id: 2026-11-20-nagashima-ohno-tsunematsu
+organization: nagashima-ohno-tsunematsu
+title:
+  de: Unbefugter Zugriff auf Mitgliederportale und ein Massenmail-System
+  en: Unauthorized access to member sites and a mass email system
+summary:
+  de: >-
+    Die Anwaltskanzlei Nagashima Ohno & Tsunematsu teilte am 20. November 2026
+    mit, dass bei einem unbefugten Zugriff von außen auf vier Webanwendungen
+    personenbezogene Daten abgeflossen sind. Nach Angaben der Kanzlei beruhen
+    die Anwendungen auf einer gemeinsamen Plattform eines externen Anbieters,
+    und der Zugriff ging auf eine Schwachstelle des Systems zurück. Er
+    ereignete sich in der Nacht vom 9. auf den 10. November 2026; die Kanzlei
+    schaltete die Systeme am 10. November ab. Betroffen sind die
+    Mitgliederportale „Legal Lounge“ und „NO&T ALUMNI“, das
+    Bewerberportal „NO&T Careers Site“ und ein System für den
+    Massenversand von E-Mails. Die für die Mandatsbearbeitung genutzten
+    Systeme sind nach Angaben der Kanzlei nicht betroffen.
+  en: >-
+    The law firm Nagashima Ohno & Tsunematsu announced on 20 November 2026 that
+    personal data had been leaked through unauthorized external access to four
+    web applications. According to the firm, the applications are built on a
+    common platform supplied by an external vendor, and the access resulted
+    from a vulnerability in the system. It took place during the night of 9 to
+    10 November 2026; the firm shut the systems down on 10 November. Affected
+    are the member sites "Legal Lounge" and "NO&T ALUMNI", the recruitment
+    site "NO&T Careers Site" and a system for mass email distribution.
+    According to the firm, the systems used for handling client matters are
+    not affected.
+disclosedOn: "2026-11-20"
+occurred:
+  from: "2026-11-09"
+  to: "2026-11-10"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung ist ein erster Bericht; die Zahl der Betroffenen und den
+      Namen des Anbieters nennt sie nicht. Abgeflossen sind je nach Portal
+      Namen, Zugehörigkeit, E-Mail-Adressen, Anschriften, Telefonnummern,
+      Geburtsdaten, Angaben zu Ausbildung und Qualifikationen sowie
+      Hashwerte von Passwörtern. Beim Massenmail-System sind
+      Empfängerangaben betroffen, darunter die von sechs Mandaten; die
+      Inhalte der E-Mails sind nach Angaben der Kanzlei nicht abgeflossen.
+    en: >-
+      The notice is a first report; it states neither the number of people
+      affected nor the name of the vendor. Depending on the site, names,
+      affiliations, email addresses, postal addresses, phone numbers, dates of
+      birth, information on education and qualifications and password hashes
+      were leaked. For the mass email system, recipient details are affected,
+      including those of six client matters; according to the firm, the
+      contents of the emails were not leaked.
+sources:
+  - title: "会員制サイトおよび一斉メール配信システムに対する不正アクセスによる個人情報の漏えいに関するお知らせとお詫び（第一報）"
+    publisher: Nagashima Ohno & Tsunematsu
+    url: https://www.nagashima.com/topics/topic20261120/
+    kind: organization
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

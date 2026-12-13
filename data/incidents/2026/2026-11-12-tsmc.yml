@@ -1,0 +1,68 @@
+id: 2026-11-12-tsmc
+organization: tsmc
+title:
+  de: Unbefugte Veröffentlichung von Beschäftigtendaten aus Systemen eines Cloud-Dienstleisters
+  en: Unauthorized publication of employee data from systems of a cloud service provider
+summary:
+  de: >-
+    TSMC teilte am 12. November 2026 in einer Mitteilung an die
+    US-Börsenaufsicht SEC mit, dass Daten einiger derzeitiger und ehemaliger
+    Beschäftigter ohne Genehmigung auf einer externen Website veröffentlicht
+    wurden. Nach Angaben des Unternehmens gibt es keine Hinweise auf eine
+    Kompromittierung eigener Systeme; die Daten stimmen mit Daten überein, die
+    in Systemdiensten eines Cloud-Dienstleisters gespeichert sind, und
+    betreffen weder den Betrieb noch Kunden. TSMC informiert die Betroffenen
+    und hat den Cloud-Dienstleister, die Ermittlungsbehörden und ein externes
+    Sicherheitsunternehmen eingeschaltet. Laut The Record hatte ein Hacker am
+    8. November 2026 in einem Forum 6,9 Gigabyte Beschäftigtendaten für 3
+    Bitcoin angeboten.
+  en: >-
+    TSMC stated on 12 November 2026 in a notice filed with the US Securities
+    and Exchange Commission that data of some current and former employees
+    had been posted to an external website without authorization. According
+    to the company, there is no evidence that its own systems were
+    compromised; the data matches data stored in the system services of a
+    cloud service provider and is unrelated to its operations or customers.
+    TSMC is informing the affected personnel and has engaged the cloud
+    service vendor, the investigating authorities and a third-party
+    cybersecurity firm. According to The Record, a hacker had offered 6.9
+    gigabytes of employee data for 3 bitcoin on a forum on 8 November 2026.
+disclosedOn: "2026-11-12"
+attackTypes: [data-breach]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      TSMC nennt weder die Zahl der Betroffenen noch den Cloud-Dienstleister
+      oder den Zeitpunkt des Zugriffs. Das Angebot umfasst laut The Record
+      Kontaktdaten, Ausweisangaben und Bankdaten; der geforderte Preis von 3
+      Bitcoin entspricht laut The Record etwa 200.000 US-Dollar. Die Übersicht
+      von GRC Solutions nennt 46.000 Datensätze als Behauptung des Angreifers.
+    en: >-
+      TSMC states neither the number of people affected nor the cloud service
+      provider or the time of the access. According to The Record, the offer
+      includes contact information, identification details and banking
+      information; the demanded price of 3 bitcoin corresponds to about
+      200,000 US dollars according to The Record. The overview by GRC
+      Solutions lists 46,000 records as a claim by the attacker.
+sources:
+  - title: "Statement Regarding the Unauthorized Access of Employee Personal Data (Form 6-K)"
+    publisher: TSMC, veröffentlicht bei der U.S. Securities and Exchange Commission
+    url: https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm
+    kind: organization
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+  - title: "TSMC confirms employee data breach tied to cloud service provider"
+    publisher: The Record
+    url: https://therecord.media/tsmc-confirms-employee-data-breach-cloud-provider
+    kind: media
+    publishedOn: "2026-11-13"
+    accessedOn: "2026-12-13"
+  - title: "Global Data Breaches and Cyber Attacks in November 2026"
+    publisher: GRC Solutions
+    url: https://grcsolutions.io/global-data-breaches-and-cyber-attacks-in-november-2026/
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

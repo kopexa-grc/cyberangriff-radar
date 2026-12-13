@@ -1,0 +1,65 @@
+id: 2026-10-06-arizona-courts
+organization: arizona-courts
+title:
+  de: Diebstahl personenbezogener Daten aus dem Gerichtssystem von Arizona
+  en: Theft of personal data from Arizona's court system
+summary:
+  de: >-
+    Bei einem Cyberangriff auf das Gerichtssystem des US-Bundesstaats Arizona
+    wurden laut einem Bericht der Associated Press vom 6. Oktober 2026 Daten
+    von 1,3 Millionen Menschen kopiert. Nach Angaben des Arizona Supreme Court
+    handelt es sich um Personen mit offenen Gerichtsgebühren, Geldstrafen und
+    Entschädigungszahlungen aus Verkehrs- und Strafsachen der vergangenen bis
+    zu 30 Jahre. Kopiert wurden außerdem knapp 30.000 Schutzanordnungen und
+    150.000 Berichte eines Gremiums für Pflegekinderfälle seit 2010. Die
+    IT-Mitarbeiter des Gerichts bemerkten den Angriff am 24. September 2026
+    und stoppten ihn rund zwei Stunden später auf einem Backup-Server. Der
+    Angriff begann dem Bericht zufolge vermutlich damit, dass ein
+    Gerichtsmitarbeiter auf einen schädlichen Link in einer E-Mail klickte.
+    Laut einem Gerichtssprecher gibt es keine Hinweise darauf, dass die Daten
+    verwendet oder weitergegeben wurden.
+  en: >-
+    According to an Associated Press report of 6 October 2026, data on 1.3
+    million people was copied in a cyberattack on the court system of the US
+    state of Arizona. According to the Arizona Supreme Court, these are people
+    with unpaid court fees, fines and restitution for traffic and criminal
+    violations dating back up to 30 years. Nearly 30,000 orders of protection
+    and 150,000 reports of a foster care board dating back to 2010 were also
+    copied. Court technology staff spotted the attack on 24 September 2026 and
+    shut it down on a backup server about two hours later. According to the
+    report, the attack is believed to have started when a court employee
+    clicked a malicious link in an email. According to a court spokesperson,
+    there is no evidence that the data has been used or shared.
+disclosedOn: "2026-10-06"
+occurred:
+  from: "2026-09-24"
+attackTypes: [data-breach, unauthorized-access]
+vector: phishing
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Zahl von 1,3 Millionen Betroffenen ist gerundet. Dazu kommen knapp
+      30.000 aktive und inaktive Schutzanordnungen und 150.000 Berichte eines
+      Gremiums für Pflegekinderfälle. Daten zu Geschworenen, Zeugen und
+      Gerichtsmitarbeitern wurden dem Bericht zufolge nicht gestohlen, und es
+      wurden keine Datensätze verändert oder gelöscht. Laut dem
+      Gerichtssprecher wurden keine Verfahren beeinträchtigt oder verzögert.
+      Einen Angreifer nennt der Bericht nicht.
+    en: >-
+      The figure of 1.3 million affected people is rounded. In addition, there
+      are nearly 30,000 active and inactive orders of protection and 150,000
+      reports of a foster care board. According to the report, no information
+      about jurors, witnesses or court employees was stolen, and no records
+      were altered or deleted. According to the court spokesperson, no court
+      cases were affected or delayed. The report does not name an attacker.
+sources:
+  - title: "Personal Information for Over 1 Million People Stolen in a Cyberattack on Arizona's Court System"
+    publisher: SecurityWeek (Associated Press)
+    url: https://www.securityweek.com/personal-information-for-over-1-million-people-stolen-in-a-cyberattack-on-arizonas-court-system/
+    kind: media
+    publishedOn: "2026-10-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

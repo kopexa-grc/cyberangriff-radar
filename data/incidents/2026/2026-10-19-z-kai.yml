@@ -1,0 +1,78 @@
+id: 2026-10-19-z-kai
+organization: z-kai
+title:
+  de: Unbefugte Passwortänderungen bei 13 Konten des Z-ID-Systems von Z-kai
+  en: Unauthorized password changes on 13 accounts of Z-kai's Z-ID system
+summary:
+  de: >-
+    Der japanische Bildungsanbieter Z-kai teilte am 19. Oktober 2026 mit, dass
+    Dritte sich unbefugt am Z-ID-System angemeldet haben, das als gemeinsame
+    Anmeldung für Dienste der Unternehmensgruppe dient. Am 15. Oktober 2026
+    stellte das Unternehmen fest, dass die Passwörter von 13 Konten über die
+    Funktion zum Zurücksetzen des Passworts unbefugt geändert worden waren.
+    Nach dem Abschlussbericht vom 9. November 2026 nutzten die Angreifer
+    zwischen dem 14. und dem 15. Oktober 2026 mit automatisierten Zugriffen
+    eine Schwachstelle der Authentifizierungsplattform aus und verwendeten
+    Benutzernamen aus einem unbefugten Zugriff auf ein System des Unternehmens
+    Eikoh. Name, Z-ID und E-Mail-Adresse der 13 Betroffenen können eingesehen
+    worden sein. Nach Angaben des Unternehmens gibt es keine Hinweise auf ein
+    Eindringen in seine Server oder Datenbanken; die Schwachstelle wurde am
+    20. Oktober 2026 mit einem Update behoben.
+  en: >-
+    The Japanese education provider Z-kai announced on 19 October 2026 that
+    third parties had logged in without authorization to the Z-ID system,
+    which serves as the shared login for services of the group. On 15 October
+    2026, the company found that the passwords of 13 accounts had been changed
+    without authorization through the password reset function. According to
+    the final report of 9 November 2026, the attackers exploited a
+    vulnerability in the authentication platform with automated access between
+    14 and 15 October 2026 and used usernames from unauthorized access to a
+    system of the company Eikoh. Name, Z-ID and email address of the 13
+    affected people may have been viewed. According to the company, there is
+    no evidence of an intrusion into its servers or databases; the
+    vulnerability was fixed with an update on 20 October 2026.
+disclosedOn: "2026-10-19"
+occurred:
+  from: "2026-10-14"
+  to: "2026-10-15"
+attackTypes: [account-takeover, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  peopleAffected: 13
+  note:
+    de: >-
+      Die erste Mitteilung nennt 13 Konten. Der Abschlussbericht nennt
+      insgesamt 953 automatisierte Zugriffe auf die Funktion zum Zurücksetzen
+      des Passworts. Bei Teilnehmern der Z-kai-Kurse kann zusätzlich das
+      Anmeldedatum eingesehen worden sein. Passwörter, Kreditkarten- und
+      Bankdaten sowie Noten und Lernverläufe sind nach Angaben des
+      Unternehmens nicht betroffen; Missbrauch der Daten wurde nicht
+      festgestellt.
+    en: >-
+      The first notice states 13 accounts. The final report states a total of
+      953 automated accesses to the password reset function. For participants
+      in Z-kai courses, the application date may also have been viewed.
+      According to the company, passwords, credit card and bank data as well
+      as grades and learning histories are not affected; no misuse of the data
+      was found.
+sources:
+  - title: "Z-IDシステムへの不正ログインについて（第一報）"
+    publisher: Z会
+    url: https://www.zkai.co.jp/post-120678/
+    kind: organization
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+  - title: "【重要なお知らせ・Ｚ会】「Z-IDシステム」への不正アクセスに関する最終報告とお詫び"
+    publisher: Z会
+    url: https://www.zkai.co.jp/post-121607/
+    kind: organization
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-13"
+  - title: "2026年10月のサイバー攻撃・情報漏えい事案まとめ――国内130件を一覧化、目立ったのは「アプリ会員」「委託先経由」「盗まれた認証情報」"
+    publisher: サイバーセキュリティ総研
+    url: https://cybersecurity-info.com/column/cyber-incidents-2026-10-summary/
+    kind: media
+    publishedOn: "2026-11-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

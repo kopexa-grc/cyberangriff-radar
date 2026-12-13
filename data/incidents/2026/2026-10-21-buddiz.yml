@@ -1,0 +1,71 @@
+id: 2026-10-21-buddiz
+organization: buddiz
+title:
+  de: Abfluss von 2.307 Nutzerprofilen der Sportpartner-App Buddiz
+  en: Leak of 2,307 user profiles of the sports partner app Buddiz
+summary:
+  de: >-
+    Cyberattaque.org berichtete am 21. Oktober 2026, dass Buddiz, eine App aus
+    der Normandie zur Suche nach Sportpartnern, einen Datenabfluss bestätigt
+    hat, der 2.307 Nutzer betrifft. Ein Angreifer mit dem Namen Opek0xx hatte
+    die Daten am 20. Oktober 2026 veröffentlicht und sie der Website
+    padel-normandie.fr zugeschrieben. Nach Angaben von Buddiz gab es kein
+    Eindringen in die Infrastruktur; ein Konfigurationsfehler machte die
+    Tabelle mit den Profilen ohne Authentifizierung abrufbar und wurde am 1.
+    August 2026 behoben. Betroffen sind unter anderem Vor- und Nachnamen,
+    E-Mail-Adressen, Telefonnummern, Geburtsdaten, Wohnort und im Profil
+    gespeicherte Position sowie Angaben zu Sportarten und Spielniveau;
+    Passwörter und Bankdaten sind laut Buddiz nicht betroffen. Buddiz meldete
+    den Vorfall nach eigenen Angaben am 20. Oktober 2026 der
+    Datenschutzbehörde CNIL.
+  en: >-
+    Cyberattaque.org reported on 21 October 2026 that Buddiz, an app from
+    Normandy for finding sports partners, has confirmed a data leak affecting
+    2,307 users. An attacker calling himself Opek0xx had published the data on
+    20 October 2026 and attributed it to the website padel-normandie.fr.
+    According to Buddiz, there was no intrusion into its infrastructure; a
+    configuration error made the table containing the profiles retrievable
+    without authentication and was fixed on 1 August 2026. Among other things,
+    first and last names, email addresses, telephone numbers, dates of birth,
+    city and the position stored in the profile as well as sports preferences
+    and level are affected; according to Buddiz, passwords and bank details
+    are not affected. Buddiz says it notified the data protection authority
+    CNIL on 20 October 2026.
+disclosedOn: "2026-10-21"
+attackTypes: [data-breach, unauthorized-access]
+vector: misconfiguration
+status: reported
+impact:
+  peopleAffected: 2307
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die veröffentlichten Daten entsprechen laut Buddiz dem Stand der
+      Datenbank von Anfang Juli 2026; den Zeitpunkt des Abrufs nennt der
+      Bericht nicht. Nach Zählung des Angreifers enthalten die Daten 2.307
+      E-Mail-Adressen, 1.703 Telefonnummern und 1.245 Geburtsdaten. Bei 187
+      Konten war ein Abdruck der Gesichtszertifizierung gespeichert, den
+      Buddiz nach eigenen Angaben am 10. Oktober 2026 löschte. Die Bestätigung
+      von Buddiz ist nur über den Bericht von Cyberattaque.org belegt; eine
+      eigene Veröffentlichung des Unternehmens wurde bei der Prüfung nicht
+      geöffnet.
+    en: >-
+      According to Buddiz, the published data corresponds to the state of the
+      database in early July 2026; the report does not state when the data was
+      retrieved. By the attacker's count, the data contains 2,307 email
+      addresses, 1,703 telephone numbers and 1,245 dates of birth. For 187
+      accounts a facial certification fingerprint was stored, which Buddiz
+      says it deleted on 10 October 2026. Buddiz's confirmation is documented
+      only through the report by Cyberattaque.org; no publication by the
+      company itself was opened during the review.
+actor:
+  name: Opek0xx
+  attributedBy: Opek0xx (own claim), as reported by Cyberattaque.org
+sources:
+  - title: "Buddiz : 2 307 profils de sportifs en fuite après une cyberattaque"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/buddiz-2-307-profils-de-sportifs-en-fuite-apres-une-cyberattaque/
+    kind: media
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

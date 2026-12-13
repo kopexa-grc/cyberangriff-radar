@@ -1,0 +1,57 @@
+id: 2026-11-06-shiseido
+organization: shiseido
+title:
+  de: Unbefugter Zugriff auf ein Online-System zur Hautanalyse
+  en: Unauthorized access to an online skin measurement system
+summary:
+  de: >-
+    Shiseido teilte am 6. November 2026 mit, dass Dritte unbefugt auf das in
+    der Unternehmensgruppe eingesetzte Online-System zur Hautanalyse „Facial
+    Condition Analyzer“ zugegriffen haben. Nach Angaben des Unternehmens wurde
+    der Zugriff am 27. Oktober 2026 festgestellt; Informationen im System
+    wurden verändert und Daten nach außen gebracht. Bestätigt ist der Abfluss
+    von 2.515 Datensätzen mit Namen, E-Mail-Adressen, Alter, Geschlecht,
+    Mitgliedsnummern, Angaben aus Fragebögen und Ergebnissen der Hautmessung.
+    Gesichtsaufnahmen und Kreditkartendaten sind nicht betroffen. Shiseido
+    setzte mehrere Dienste zur Hautanalyse aus und informierte die
+    Datenschutzkommission und die Polizei; die Ursache wird noch untersucht.
+  en: >-
+    Shiseido announced on 6 November 2026 that third parties had gained
+    unauthorized access to the online skin measurement system "Facial
+    Condition Analyzer" used within the group. According to the company, the
+    access was detected on 27 October 2026; information in the system was
+    altered and data was taken outside. The leak of 2,515 records containing
+    names, email addresses, age, gender, member IDs, questionnaire answers and
+    skin measurement results has been confirmed. Facial images and credit card
+    data are not affected. Shiseido suspended several skin measurement
+    services and informed the Personal Information Protection Commission and
+    the police; the cause is still under investigation.
+disclosedOn: "2026-11-06"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  recordsAffected: 2515
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Shiseido nennt insgesamt 2.515 abgeflossene Datensätze; die Zahl der
+      betroffenen Personen nennt die Mitteilung nicht. Den Zeitpunkt des
+      Zugriffs nennt sie ebenfalls nicht, nur die Feststellung am 27. Oktober
+      2026. Weitere Dienste zur Hautanalyse, bei denen kein Abfluss
+      festgestellt wurde, setzte das Unternehmen vorsorglich aus; ein Termin
+      für die Wiederaufnahme steht nicht fest.
+    en: >-
+      Shiseido states a total of 2,515 leaked records; the notice does not
+      give the number of people affected. It also does not state when the
+      access took place, only that it was detected on 27 October 2026. The
+      company suspended further skin measurement services, for which no leak
+      was found, as a precaution; no date for resumption has been set.
+sources:
+  - title: "当社肌測定システムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ"
+    publisher: Shiseido
+    url: https://corp.shiseido.com/jp/notice/20261106.html
+    kind: organization
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

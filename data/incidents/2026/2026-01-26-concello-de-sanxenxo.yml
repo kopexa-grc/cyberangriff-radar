@@ -1,0 +1,73 @@
+id: 2026-01-26-concello-de-sanxenxo
+organization: concello-de-sanxenxo
+title:
+  de: Ransomware-Angriff auf die Gemeindeverwaltung von Sanxenxo
+  en: Ransomware attack on the municipal administration of Sanxenxo
+summary:
+  de: >-
+    Am 26. Januar 2026 wurden laut Medienberichten die internen Systeme der
+    Gemeindeverwaltung von Sanxenxo (Galicien) durch Schadsoftware blockiert
+    und Tausende Verwaltungsdokumente verschlüsselt. Die Angreifer verlangten
+    eine Zahlung in Bitcoin. Die Gemeinde lehnte die Zahlung nach diesen
+    Berichten ab, erstattete Anzeige bei der Guardia Civil und stellte die
+    Systeme aus Sicherungskopien wieder her. Die elektronische Verwaltung
+    (Sede electrónica) blieb laut Escudo Digital erreichbar. Ob Daten
+    abgeflossen sind und wer hinter dem Angriff steht, ist laut Escudo Digital
+    nicht bekannt.
+  en: >-
+    On 26 January 2026, according to media reports, the internal systems of
+    the municipal administration of Sanxenxo (Galicia) were locked by malware
+    and thousands of administrative documents were encrypted. The attackers
+    demanded a payment in Bitcoin. According to these reports, the
+    municipality refused to pay, filed a complaint with the Guardia Civil and
+    restored the systems from backups. According to Escudo Digital, the
+    electronic administration portal (sede electrónica) remained available.
+    Whether data was exfiltrated and who is behind the attack is not known,
+    according to Escudo Digital.
+disclosedOn: "2026-01-26"
+occurred:
+  from: "2026-01-26"
+attackTypes: [ransomware]
+status: reported
+impact:
+  operationsDisrupted: true
+  ransomPaid: false
+  note:
+    de: >-
+      CriptoNoticias und Cryptopolitan nennen eine Forderung von 5.000
+      US-Dollar in Bitcoin; Escudo Digital führt diesen Betrag auf X-Konten
+      zurück, ein bei CriptoNoticias eingebetteter Beitrag nennt 4.200 Euro.
+      Laut CriptoNoticias fiel der Gemeindeserver vollständig aus; am 27.
+      Januar 2026 war der Betrieb teilweise wiederhergestellt. Escudo Digital
+      berichtet von einer Wiederherstellung binnen weniger Stunden. Die
+      Gemeinde äußerte sich laut Escudo Digital auf Facebook; diese Mitteilung
+      lag bei der Erfassung nicht vor.
+    en: >-
+      CriptoNoticias and Cryptopolitan state a demand of 5,000 US dollars in
+      Bitcoin; Escudo Digital attributes this amount to X accounts, and a post
+      embedded by CriptoNoticias states 4,200 euros. According to
+      CriptoNoticias, the municipal server failed completely; on 27 January
+      2026 operations were partially restored. Escudo Digital reports a
+      restoration within a few hours. According to Escudo Digital, the
+      municipality commented on Facebook; that statement was not available
+      when this record was created.
+sources:
+  - title: "Las copias de seguridad salvan al Concello de Sanxenxo de un ataque de ransomware"
+    publisher: Escudo Digital
+    url: https://www.escudodigital.com/ciberseguridad/las-copias-de-seguridad-salvan-al-concello-de-sanxenxo-de-un-ataque-de-ransomware.html
+    kind: media
+    publishedOn: "2026-01-28"
+    accessedOn: "2026-12-13"
+  - title: "Hackers exigen USD 5.000 en bitcoin tras secuestrar datos en España"
+    publisher: CriptoNoticias
+    url: https://www.criptonoticias.com/sucesos/hackers-bitcoin-secuestro-datos-ayuntamiento-espana/
+    kind: media
+    publishedOn: "2026-01-27"
+    accessedOn: "2026-12-13"
+  - title: "Spanish municipality Sanxenxo City Council calls hackers bluff as malware takes over network"
+    publisher: Cryptopolitan
+    url: https://www.cryptopolitan.com/sanxenxo-city-council-malware-takes-over/
+    kind: media
+    publishedOn: "2026-01-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

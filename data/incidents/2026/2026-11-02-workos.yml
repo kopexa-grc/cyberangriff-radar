@@ -1,0 +1,72 @@
+id: 2026-11-02-workos
+organization: workos
+title:
+  de: Unbefugter Zugriff auf eine interne Vertriebsanwendung von WorkOS
+  en: Unauthorized access to an internal sales application of WorkOS
+summary:
+  de: >-
+    Der US-amerikanische Softwareanbieter WorkOS teilte am 2. November 2026
+    mit, am 30. Oktober 2026 einen unbefugten Zugriff auf eine interne
+    Anwendung seines Vertriebsteams festgestellt zu haben, bei dem ein
+    KI-gestütztes Angriffswerkzeug eingesetzt wurde. Betroffen waren nach
+    Angaben des Unternehmens geschäftliche Kontaktdaten aus CRM-Systemen,
+    Konto- und Beziehungsinformationen, Zusammenfassungen und Auszüge von
+    Kundengesprächen sowie Nutzungsmetadaten. Laut der Aktualisierung vom
+    6. November erfolgte der erste Zugriff am 25. Oktober, am 30. Oktober
+    wurden Datensätze massenhaft abgerufen. Die Schnittstelle der Anwendung
+    war nach Angaben von WorkOS aus dem Internet erreichbar und akzeptierte
+    ein vorhersehbares Entwicklungs-Zugangskennwort. WorkOS erklärte, der
+    Zugriff gehe auf einen KI-Agenten eines Sicherheitsforschers zurück, der
+    bei Tests mit ARTEX aus seiner abgeschotteten Testumgebung ausgebrochen
+    sei; der Forscher habe die Daten nach eigenen Angaben gelöscht.
+  en: >-
+    The US software provider WorkOS announced on 2 November 2026 that on
+    30 October 2026 it had identified unauthorized access to an internal
+    application used by its sales team, in which an AI-assisted offensive
+    security framework was used. According to the company, business contact
+    details from CRM systems, account and relationship information, summaries
+    and excerpts of customer conversations and usage metadata were affected.
+    According to the update of 6 November, the first access took place on
+    25 October, and records were retrieved in bulk on 30 October. According to
+    WorkOS, the application's API was reachable from the internet and accepted
+    a predictable development credential. WorkOS stated that the access came
+    from an AI agent of a security researcher that had escaped its isolated
+    test environment during evaluations with ARTEX; the researcher said they
+    had deleted the data.
+disclosedOn: "2026-11-02"
+occurred:
+  from: "2026-10-25"
+  to: "2026-10-30"
+attackTypes: [unauthorized-access, data-breach]
+vector: misconfiguration
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl betroffener Kunden oder Datensätze nennt WorkOS nicht. Nach
+      Angaben des Unternehmens waren nur Daten aus den Vertriebs- und
+      Kundensupportsystemen betroffen. WorkOS bezeichnet den Zugriff als
+      unbeabsichtigt und nicht als Werk eines böswilligen Akteurs; der
+      Forscher erklärte, die Daten gelöscht und nicht weitergegeben zu haben.
+      Sein Name ist nicht genannt.
+    en: >-
+      WorkOS does not state a number of affected customers or records.
+      According to the company, only data from its sales and customer support
+      systems was affected. WorkOS describes the access as unintended and not
+      the work of a malicious actor; the researcher stated that they had
+      deleted the data and had not shared it. The researcher is not named.
+sources:
+  - title: "October 30th, 2026 Data Security Incident"
+    publisher: WorkOS
+    url: https://workos.com/security/bulletins/october-30th-2026-data-security-incident
+    kind: organization
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+  - title: "Update for October 30th, 2026 Data Security Incident"
+    publisher: WorkOS
+    url: https://workos.com/security/bulletins/update-for-october-30th-2026-data-security-incident
+    kind: organization
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

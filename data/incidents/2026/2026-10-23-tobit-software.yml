@@ -1,0 +1,69 @@
+id: 2026-10-23-tobit-software
+organization: tobit-software
+title:
+  de: Unbefugter Zugriff auf nicht öffentliche KI-Agenten in SideKick-Installationen von Kunden
+  en: Unauthorized access to non-public AI agents in customers' SideKick installations
+summary:
+  de: >-
+    Der Softwarehersteller Tobit.Software aus Ahaus informierte Kunden am
+    Abend des 22. Oktober 2026 per E-Mail darüber, dass Nutzer kurzzeitig
+    nicht öffentliche Agenten auf SideKick-Servern von Kunden ansprechen
+    konnten; Borns IT- und Windows-Blog berichtete darüber am 23. Oktober
+    2026. In einer Stellungnahme bestätigte das Unternehmen, dass unbefugte
+    Nutzer auf einigen SideKick-Installationen Chats mit Agenten starten
+    konnten; Ursache war eine Suchfunktion in chayns, über die Agenten
+    vorübergehend auffindbar waren. Gegenüber dem Blog sprach Tobit von
+    externen Angreifern und von rund 100 betroffenen unter rund 10.000
+    Installationen von TeamDavid und SideKick. Nach
+    Angaben des Unternehmens hatten die externen Nutzer keinen Zugang zu den
+    Systemen oder Daten der Kunden, sondern chatteten lediglich mit einer KI;
+    die Möglichkeit wurde unterbunden, die unbefugten Nutzer wurden entfernt
+    und verbrauchte Credits gutgeschrieben.
+  en: >-
+    The software vendor Tobit.Software from Ahaus informed customers by email
+    on the evening of 22 October 2026 that users had briefly been able to
+    address non-public agents on customers' SideKick servers; Borns IT- und
+    Windows-Blog reported on this on 23 October 2026. In a statement, the
+    company confirmed that unauthorized users had been able to start chats
+    with agents on some SideKick installations; the cause was a search
+    function in chayns through which agents were temporarily discoverable.
+    To the blog, Tobit spoke of external attackers and of about 100 affected
+    installations out of about 10,000 installations of TeamDavid and
+    SideKick. According to
+    the company, the external users had no access to customers' systems or
+    data but merely chatted with an AI; the possibility has been blocked, the
+    unauthorized users have been removed and consumed credits have been
+    refunded.
+disclosedOn: "2026-10-23"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: false
+  note:
+    de: >-
+      Die Zahlen von rund 100 betroffenen und rund 10.000 Installationen sind
+      gerundete Angaben von Tobit gegenüber Borns IT- und Windows-Blog. Den
+      Die Stellungnahme des Unternehmens trägt kein Datum und nennt nur
+      „einige“ Installationen. Den Zeitpunkt und die Dauer der Zugriffe
+      nennen die Quellen nicht. Nach Angaben von Tobit wurden nach aktuellem
+      Stand weder persönliche Daten abgegriffen noch Systeme beschädigt.
+    en: >-
+      The figures of about 100 affected and about 10,000 installations are
+      rounded statements by Tobit to Borns IT- und Windows-Blog. The company's
+      statement is undated and mentions only "some" installations. The
+      sources do not state when the access took place or how long it lasted.
+      According to Tobit, as things stand neither personal data was obtained
+      nor systems damaged.
+sources:
+  - title: "Erhöhte Cyberangriffe auf digitale Infrastrukturen"
+    publisher: Tobit.Software
+    url: https://tobit.com/zugriffsversuche
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Tobit David: eMail über \"missbräuchliche\" Verwendung der SideKick (KI)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/10/23/david-tobit-email-ueber-missbraeuchliche-verwendung-interner-ki-agenten/
+    kind: media
+    publishedOn: "2026-10-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

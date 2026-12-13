@@ -1,0 +1,64 @@
+id: 2026-11-05-kyushu-electric-power-transmission-and-distribution
+organization: kyushu-electric-power-transmission-and-distribution
+title:
+  de: Unbefugter Zugriff auf Systeme mit Verbrauchs- und Mitgliederdaten
+  en: Unauthorized access to systems holding electricity usage and member data
+summary:
+  de: >-
+    Der japanische Netzbetreiber Kyushu Electric Power Transmission and
+    Distribution teilte am 5. November 2026 mit, dass durch einen unbefugten
+    Zugriff auf einen Teil seiner Systeme 4.139 Datensätze mit
+    Stromverbrauchsdaten möglicherweise abgeflossen sind, und stellte einige
+    Dienste ein. Nach Angaben des Unternehmens war am 30. Oktober 2026 ein
+    ungewöhnlicher Fehler im System aufgefallen. Am 20. November 2026 gab das
+    Unternehmen bekannt, dass zusätzlich 29.506 Datensätze mit
+    Registrierungsdaten von Mitgliedern seines Auskunftsdienstes zu Strommengen
+    und Entgelten möglicherweise abgeflossen sind. Das Unternehmen meldete den
+    Vorfall der japanischen Datenschutzbehörde und den Aufsichtsbehörden.
+  en: >-
+    The Japanese grid operator Kyushu Electric Power Transmission and
+    Distribution announced on 5 November 2026 that 4,139 records of
+    electricity usage data may have been leaked through unauthorized access to
+    some of its systems, and suspended some services. According to the
+    company, an unusual error in the system had been noticed on 30 October
+    2026. On 20 November 2026, the company announced that a further 29,506
+    records of registration data of members of its electricity usage and
+    charge inquiry service may have been leaked. The company reported the
+    incident to the Japanese data protection authority and the supervisory
+    authorities.
+disclosedOn: "2026-11-05"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Das Unternehmen spricht in beiden Mitteilungen von einem möglichen,
+      nicht von einem bestätigten Abfluss. Die 4.139 Datensätze enthalten
+      Verbrauchs- und Einspeisemengen sowie Kennnummern von Liefer- und
+      Abnahmestellen, aber keine Namen, Anschriften oder Kontodaten. Die
+      29.506 Mitgliederdatensätze enthalten Login-ID, verschlüsseltes
+      Passwort, Name, Anschrift, Telefonnummer, E-Mail-Adresse, Geschlecht und
+      Geburtsdatum; 997 davon zusätzlich Teile der Kontonummer und die
+      Kundennummer.
+    en: >-
+      In both notices the company speaks of a possible, not a confirmed leak.
+      The 4,139 records contain usage and feed-in volumes and identification
+      numbers of supply and receiving points, but no names, addresses or
+      account data. The 29,506 member records contain login ID, encrypted
+      password, name, address, phone number, email address, gender and date of
+      birth; 997 of them additionally contain part of the account number and
+      the customer number.
+sources:
+  - title: "当社システムへの不正アクセスによる電力量情報の漏えいの可能性及び一部サービスの停止について"
+    publisher: Kyushu Electric Power Transmission and Distribution
+    url: https://www.kyuden.co.jp/td/press/2026/261105.html
+    kind: organization
+    publishedOn: "2026-11-05"
+    accessedOn: "2026-12-13"
+  - title: "当社システムへの不正アクセスによる会員登録情報の漏えいの可能性について"
+    publisher: Kyushu Electric Power Transmission and Distribution
+    url: https://www.kyuden.co.jp/td/press/2026/261120.html
+    kind: organization
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

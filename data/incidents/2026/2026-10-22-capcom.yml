@@ -1,0 +1,76 @@
+id: 2026-10-22-capcom
+organization: capcom
+title:
+  de: Unbefugter Zugriff auf den Mitgliederdienst CAPCOM ID
+  en: Unauthorized access to the membership service CAPCOM ID
+summary:
+  de: >-
+    Der japanische Spielehersteller Capcom machte laut Bright Defense am 22.
+    Oktober 2026 einen unbefugten Zugriff auf seinen Mitgliederdienst CAPCOM
+    ID bekannt. Das Unternehmen hatte laut Medienberichten am 19. Oktober 2026
+    verdächtige Aktivitäten festgestellt und am 21. Oktober 2026 die Polizei
+    und die japanische Datenschutzbehörde informiert. Betroffen sind demnach
+    weltweit 11.774.247 Konten mit E-Mail-Adresse, Erstellungsdatum, Zeitpunkt
+    der letzten Anmeldung, Zahl der Anmeldungen und zuletzt verwendeter
+    IP-Adresse. Bei 196 Konten änderten die Angreifer das Passwort; Capcom
+    setzte diese Passwörter zurück. In einem zweiten Bericht vom 23. Oktober
+    2026 nannte Capcom laut Medienberichten 19 Konten in Japan, über die Dritte
+    auf Profilseiten des Onlineshops e-Capcom zugriffen.
+  en: >-
+    According to Bright Defense, the Japanese game maker Capcom disclosed
+    unauthorized access to its membership service CAPCOM ID on 22 October
+    2026. According to media reports, the company had detected suspicious
+    activity on 19 October 2026 and informed the police and the Japanese data
+    protection authority on 21 October 2026. According to these reports,
+    11,774,247 accounts worldwide are affected, with email address, creation
+    date, time of last login, number of logins and the IP address last used.
+    The attackers changed the password of 196 accounts; Capcom reset these
+    passwords. In a second report of 23 October 2026, Capcom named, according
+    to media reports, 19 accounts in Japan through which third parties
+    accessed profile pages of the online shop e-Capcom.
+disclosedOn: "2026-10-22"
+attackTypes: [data-breach, unauthorized-access, account-takeover]
+status: reported
+impact:
+  recordsAffected: 11774247
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilungen von Capcom waren bei der Prüfung nicht abrufbar; die
+      Angaben stammen aus Berichten, die sie wiedergeben. Bei 43 Konten können
+      zusätzlich Geburtsdatum, Geschlecht, Spitzname und Land oder Region
+      betroffen sein. Bei den 19 Konten des Onlineshops e-Capcom geht es um
+      Namen, Anschriften, Telefonnummern, Geburtsdaten, Kaufhistorie,
+      Anfragen und Adressbuch. Ein Abfluss der Passwörter der übrigen
+      Mitglieder wurde nach Angaben des Unternehmens nicht festgestellt,
+      Kreditkartendaten sind nicht betroffen. Zeitpunkt des Eindringens und
+      Vorgehensweise nennen die Quellen nicht.
+    en: >-
+      Capcom's notices could not be retrieved during the review; the details
+      come from reports that reproduce them. For 43 accounts, date of birth,
+      gender, nickname and country or region may also be affected. For the 19
+      accounts of the online shop e-Capcom, names, postal addresses, phone
+      numbers, dates of birth, purchase history, inquiries and address book
+      are concerned. According to the company, no leak of the passwords of
+      the remaining members was found, and credit card data is not affected.
+      The sources do not state when the intrusion took place or how it was
+      carried out.
+sources:
+  - title: "カプコン、1,170万件超のCAPCOM IDに関する情報漏えいを確認：中小企業が学ぶべきポイント"
+    publisher: サイバーセキュリティ総研
+    url: https://cybersecurity-info.com/news/capcom-breach-account-impact/
+    kind: media
+    publishedOn: "2026-10-23"
+    accessedOn: "2026-12-13"
+  - title: "Recent Data Breaches"
+    publisher: Bright Defense
+    url: https://www.brightdefense.com/resources/recent-data-breaches/
+    kind: researcher
+    accessedOn: "2026-12-13"
+  - title: "Japan Airlines warns of data breach as country grapples with multiple cyber incidents"
+    publisher: The Record
+    url: https://therecord.media/japan-airlines-warns-of-breach-country-grapples-with-incidents
+    kind: media
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

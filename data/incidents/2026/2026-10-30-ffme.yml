@@ -1,0 +1,64 @@
+id: 2026-10-30-ffme
+organization: ffme
+title:
+  de: Unbefugter Zugriff auf Mitgliederdaten in der Anwendung myFFME
+  en: Unauthorized access to member data in the myFFME application
+summary:
+  de: >-
+    Der französische Berg- und Kletterverband FFME teilte in einem auf den 30.
+    Oktober 2026 datierten Kommuniqué mit, am 28. Oktober 2026 Opfer eines
+    Cyberangriffs auf die Anwendung myFFME geworden zu sein. Nach Angaben des
+    Verbands wurde ein Benutzerkonto missbräuchlich verwendet und so ein
+    unberechtigter Zugriff auf personenbezogene Daten möglich. Betroffen sind
+    Mitglieder mit einem Verbandsbrevet oder einem Niveaupass sowie Nutzer,
+    die eine Änderung ihrer persönlichen Daten beantragt hatten. Eingesehen
+    worden sein können Name, Vorname, Geschlecht, Geburtsdatum,
+    E-Mail-Adresse, Lizenznummer und Ausbildungsnachweis. Passwörter, Zahlungs-
+    und Bankdaten, Postadressen, Telefonnummern und hochgeladene Dokumente
+    sind nach Angaben des Verbands nicht betroffen.
+  en: >-
+    The French mountaineering and climbing federation FFME stated in a
+    communiqué dated 30 October 2026 that it had been the victim of a
+    cyberattack on the myFFME application on 28 October 2026. According to the
+    federation, a user account was used fraudulently, which allowed
+    illegitimate access to personal data. Members holding a federal
+    certificate or a level passport and users who had requested a change to
+    their personal data are affected. Last name, first name, gender, date of
+    birth, email address, licence number and training record may have been
+    viewed. According to the federation, passwords, payment and bank details,
+    postal addresses, phone numbers and uploaded documents are not affected.
+disclosedOn: "2026-10-30"
+occurred:
+  from: "2026-10-28"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen Personen nennen die Quellen nicht. Das
+      Kommuniqué lag als Bildschirmfoto bei Bonjour la fuite vor; auf der
+      Website des Verbands war es am 13. Dezember 2026 nicht auffindbar. Laut
+      Cyberattaque.org hatte die FFME bereits am 15. Januar 2026 einen
+      unbefugten Zugriff auf ihre Verwaltungsplattform mitgeteilt; ein
+      Zusammenhang ist nicht belegt.
+    en: >-
+      The sources do not state the number of people affected. The communiqué
+      was available as a screenshot at Bonjour la fuite; it could not be found
+      on the federation's website on 13 December 2026. According to
+      Cyberattaque.org, the FFME had already announced unauthorized access to
+      its management platform on 15 January 2026; a connection is not
+      established.
+sources:
+  - title: "Bonjour la fuite: Fédération Française de Montagne Escalade, Communiqué du 30/10/2026 (Bildschirmfoto)"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/ffme-2.png
+    kind: researcher
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+  - title: "La Fédération française de la montagne et de l'escalade confirme une nouvelle cyberattaque"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/ffme-cyberattaque/
+    kind: media
+    publishedOn: "2026-10-31"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

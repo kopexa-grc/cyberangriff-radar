@@ -1,0 +1,84 @@
+id: 2026-10-23-camping-care
+organization: camping-care
+title:
+  de: Diebstahl von Kunden- und Buchungsdaten beim Buchungssystem-Anbieter Camping.care
+  en: Theft of customer and booking data at the booking system provider Camping.care
+summary:
+  de: >-
+    Der Campingplatz Hüttenberg im Thurgau informierte am 23. Oktober 2026
+    über einen Sicherheitsvorfall bei seinem Buchungssystem Camping.care:
+    Gäste mehrerer Campingplätze erhielten WhatsApp-Nachrichten mit echten
+    Buchungsdetails und einem Link, und es sei davon auszugehen, dass
+    Buchungsdaten unbefugt verwendet wurden. TCS Camping, das dasselbe
+    Buchungssystem nutzt, bestätigte am 26. Oktober 2026 gegenüber SRF den
+    Diebstahl von Kunden- und Buchungsdaten und warnte vorsorglich rund
+    15.000 Kundinnen und Kunden. Laut SRF verschafften sich die Angreifer die
+    Daten über eine Sicherheitslücke in der Programmiersprache PHP; nach
+    Angaben des TCS ist die Lücke geschlossen. Kontoangaben und IBAN waren
+    laut TCS nicht betroffen. Camping.care untersucht nach Angaben des
+    Campingplatzes Hüttenberg die Ursache.
+  en: >-
+    The Hüttenberg campsite in Thurgau informed on 23 October 2026 about a
+    security incident at its booking system Camping.care: guests of several
+    campsites received WhatsApp messages containing real booking details and
+    a link, and it had to be assumed that booking data was used without
+    authorization. TCS Camping, which uses the same booking system, confirmed
+    the theft of customer and booking data to SRF on 26 October 2026 and
+    warned about 15,000 customers as a precaution. According to SRF, the
+    attackers obtained the data through a security flaw in the programming
+    language PHP; according to TCS, the flaw has been closed. According to
+    TCS, account details and IBANs were not affected. According to the
+    Hüttenberg campsite, Camping.care is investigating the cause.
+disclosedOn: "2026-10-23"
+attackTypes: [data-breach]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      TCS Camping warnte nach eigenen Angaben vorsorglich rund 15.000
+      Kundinnen und Kunden; eine Gesamtzahl der Betroffenen über alle
+      Campingplätze nennt keine Quelle. Für die betrügerischen
+      WhatsApp-Nachrichten wurden laut Medienberichten Namen, Telefonnummern
+      und Reservationsnummern verwendet. Eine eigene Stellungnahme von
+      Camping.care liegt nicht vor; den Zeitpunkt des Angriffs nennen die
+      Quellen nicht.
+    en: >-
+      TCS Camping says it warned about 15,000 customers as a precaution; no
+      source gives a total of affected people across all campsites. According
+      to media reports, names, phone numbers and reservation numbers were
+      used for the fraudulent WhatsApp messages. There is no statement by
+      Camping.care itself; the sources do not state when the attack took
+      place.
+related:
+  - organization: tcs-camping
+    role: customer
+  - organization: camping-huettenberg
+    role: customer
+sources:
+  - title: "Sicherheitsvorfall bei unserem Buchungssystem"
+    publisher: Camping Hüttenberg
+    url: https://www.camping-huettenberg.ch/erreichbarkeit-ueber-die-herbst-und-winterzeit-2/
+    kind: related-party
+    publishedOn: "2026-10-23"
+    accessedOn: "2026-12-13"
+  - title: "PHP-Sicherheitslücke - Betrugsversuche nach Datenleck im Buchungssystem für TCS-Camping"
+    publisher: SRF
+    url: https://www.srf.ch/sendungen/kassensturz-espresso/espresso/php-sicherheitsluecke-betrugsversuche-nach-datenleck-im-buchungssystem-fuer-tcs-camping
+    kind: media
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+  - title: "TCS Camping meldet Datenleck nach PHP-Sicherheitslücke"
+    publisher: Watson
+    url: https://www.watson.ch/schweiz/digital/154077128-tcs-camping-meldet-datenleck-nach-php-sicherheitsluecke
+    kind: media
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+  - title: "Nach Angriff über PHP-Sicherheitslücke nehmen Betrüger Camper ins Visier"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-10-27/nach-angriff-ueber-php-sicherheitsluecke-nehmen-betrueger-camper-ins-visier
+    kind: media
+    publishedOn: "2026-10-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

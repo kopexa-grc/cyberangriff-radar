@@ -1,0 +1,67 @@
+id: 2026-11-25-radware
+organization: radware
+title:
+  de: Unbefugter Zugriff auf eine Verwaltungs-API des Cloud-WAF-Dienstes
+  en: Unauthorized access to a management API of the cloud WAF service
+summary:
+  de: >-
+    Borns IT- und Windows-Blog berichtete am 25. November 2026 unter Berufung
+    auf BleepingComputer, dass am 19. November 2026 eine unbefugte Person auf
+    eine nur für den internen Gebrauch bestimmte Verwaltungs-API des
+    Cloud-WAF-Dienstes des Sicherheitsanbieters Radware zugegriffen hat.
+    Grundlage ist ein interner Bericht von Radware, der BleepingComputer
+    vorliegt; danach war die API ohne Authentifizierung aus dem Internet
+    erreichbar. Laut dem Bericht wurde möglicherweise auf Kundenkontaktdaten
+    und bei einem Teil der Kunden auf Zugangsdaten für den Log-Export in
+    eigene Speicher zugegriffen. Radware sperrte den Zugang demnach etwa zehn
+    Stunden nach der ersten Feststellung und tauschte alle internen
+    Zugangsdaten aus. Eine öffentliche Stellungnahme von Radware lag zum
+    Zeitpunkt des Berichts nicht vor.
+  en: >-
+    Borns IT- und Windows-Blog reported on 25 November 2026, citing
+    BleepingComputer, that on 19 November 2026 an unauthorized person accessed
+    a management API of the cloud WAF service of the security vendor Radware
+    that was intended for internal use only. The report is based on an
+    internal Radware report obtained by BleepingComputer; according to it,
+    the API was reachable from the internet without authentication. According
+    to the report, customer contact data and, for a subset of customers,
+    credentials for log export to their own storage may have been accessed.
+    Radware accordingly blocked the access about ten hours after first
+    detecting it and replaced all internal credentials. There was no public
+    statement from Radware at the time of the report.
+disclosedOn: "2026-11-25"
+occurred:
+  from: "2026-11-19"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen sind laut dem Bericht Zugangsdaten für den Log-Export nach
+      AWS S3, Azure Blob Storage oder SFTP; eine Zahl betroffener Kunden nennt
+      die Quelle nicht. Nicht offengelegt wurden demnach
+      WAF-Verkehrsprüfung, Zertifikate, Endnutzerdaten, der Datenverkehr von
+      Kundenanwendungen und die Cloud-DDoS-Dienste. Einige Kunden erhielten
+      laut dem Bericht AWS-Warnungen über Zugriffsversuche einer unbekannten
+      IP-Adresse auf ihre Log-Export-Speicher. Ob offengelegte Daten
+      missbraucht wurden, untersuchte Radware noch. Der Bericht von
+      BleepingComputer selbst war nicht abrufbar; sein Erscheinungstag ist
+      nicht geprüft.
+    en: >-
+      According to the report, credentials for log export to AWS S3, Azure
+      Blob Storage or SFTP are affected; the source gives no number of
+      affected customers. Accordingly, WAF traffic inspection, certificates,
+      end-user data, customer application traffic and the cloud DDoS services
+      were not exposed. According to the report, some customers received AWS
+      alerts about attempts by an unknown IP address to access their log
+      export storage. Radware was still investigating whether exposed data
+      had been misused. The BleepingComputer report itself could not be
+      retrieved; its publication day has not been checked.
+sources:
+  - title: "Radware gesteht Cybervorfall ein (Nov. 2026)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/25/radware-gesteht-cybervorfall-ein-nov-2026/
+    kind: media
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

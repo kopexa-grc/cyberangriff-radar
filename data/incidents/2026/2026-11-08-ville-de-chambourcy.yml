@@ -1,0 +1,71 @@
+id: 2026-11-08-ville-de-chambourcy
+organization: ville-de-chambourcy
+title:
+  de: Cyberangriff auf das Netzwerk der Stadtverwaltung Chambourcy
+  en: Cyberattack on the network of the Chambourcy town hall
+summary:
+  de: >-
+    Die Stadtverwaltung von Chambourcy teilte am 8. November 2026 mit, am
+    Wochenende Ziel eines Cyberangriffs geworden zu sein, und schaltete ihr
+    IT-Netzwerk vorsorglich ab. Nach Angaben der Verwaltung arbeiteten die
+    Dienste überwiegend auf Papier weiter, was die Bearbeitung verlangsamte;
+    Telefon, Website und soziale Medien funktionierten normal. Die Verwaltung
+    erstattete Anzeige und informierte die Datenschutzbehörde CNIL. Laut ZATAZ
+    bekannte sich die Gruppe INC Ransom am 19. November 2026 zu dem Angriff
+    und veröffentlichte Auszüge von Dokumenten, die aus den Systemen der
+    Gemeinde stammen sollen.
+  en: >-
+    The town hall of Chambourcy announced on 8 November 2026 that it had been
+    the target of a cyberattack over the weekend and shut down its IT network
+    as a precaution. According to the administration, its services continued
+    to work mostly on paper, which slowed processing; telephone, website and
+    social media worked normally. The administration filed a complaint and
+    informed the data protection authority CNIL. According to ZATAZ, the group
+    INC Ransom claimed the attack on 19 November 2026 and published samples of
+    documents said to come from the municipality's systems.
+disclosedOn: "2026-11-08"
+occurred:
+  from: "2026-11-07"
+  to: "2026-11-08"
+attackTypes: [other]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Mitteilung der Stadtverwaltung nennt weder die Art des Angriffs noch
+      eine Verschlüsselung, eine Lösegeldforderung oder einen Datenabfluss.
+      Einen Datenabfluss behauptet nur die Gruppe INC Ransom; laut ZATAZ
+      zeigen die veröffentlichten Auszüge unter anderem Unterlagen der
+      Gemeindepolizei, ein von den Angreifern angebotener Speicherort war bei
+      der Prüfung durch ZATAZ leer. Eine Stellungnahme der Gemeinde zu der
+      Bekennung nennen die Quellen nicht.
+    en: >-
+      The town hall's notice states neither the type of attack nor any
+      encryption, ransom demand or data exfiltration. Data exfiltration is
+      claimed only by the group INC Ransom; according to ZATAZ, the published
+      samples include files of the municipal police, and a storage location
+      offered by the attackers was empty when ZATAZ examined it. The sources
+      do not mention any statement by the municipality on the claim.
+actor:
+  name: INC Ransom
+  attributedBy: INC Ransom (own claim), as reported by ZATAZ
+sources:
+  - title: "Cyberattaque à la mairie de Chambourcy"
+    publisher: Ville de Chambourcy
+    url: https://www.chambourcy.fr/13-218/actualites/fiche/cyberattaque-a-la-mairie-de-chambourcy.htm
+    kind: organization
+    publishedOn: "2026-11-08"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattaque à Chambourcy : la mairie paralysée, retour forcé au papier et au crayon"
+    publisher: infosyvelines.fr
+    url: https://www.infosyvelines.fr/articles/chambourcy-mairie-victime-cyberattaque-services-mode
+    kind: media
+    publishedOn: "2026-11-10"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattaque à Chambourcy : INC Ransom revendique l'attaque"
+    publisher: ZATAZ
+    url: https://www.zataz.com/cyberattaque-a-chambourcy-inc-ransom-revendique-lattaque/
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

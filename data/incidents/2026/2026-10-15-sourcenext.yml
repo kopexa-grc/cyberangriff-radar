@@ -1,0 +1,73 @@
+id: 2026-10-15-sourcenext
+organization: sourcenext
+title:
+  de: Unbefugter Zugriff auf das Mitgliederverwaltungssystem von Sourcenext
+  en: Unauthorized access to the member management system of Sourcenext
+summary:
+  de: >-
+    Der japanische Softwareanbieter Sourcenext gab laut Medienberichten am 15.
+    Oktober 2026 bekannt, dass Dritte ab dem 9. Oktober 2026 unbefugt auf sein
+    System zur Verwaltung von Mitgliederdaten zugegriffen und über eine
+    Schnittstelle zum Abruf von Mitgliederdaten Kundendaten abgerufen haben.
+    Das Unternehmen stellte den Zugriff am 13. Oktober 2026 fest und
+    unterband ihn am selben Tag. Demnach können 22.519.960 Datensätze
+    abgeflossen sein, darunter E-Mail-Adressen und Passwörter sowie je nach
+    Registrierung Anschrift, Telefonnummer, Geburtsdatum und Firmenname.
+    Kreditkartendaten sind nach Angaben des Unternehmens in dem betroffenen
+    System nicht gespeichert. Das Unternehmen forderte die Kunden auf, ihr
+    Passwort neu zu setzen.
+  en: >-
+    According to media reports, the Japanese software vendor Sourcenext
+    announced on 15 October 2026 that third parties had gained unauthorized
+    access to its member data management system from 9 October 2026 and had
+    retrieved customer data through an interface for retrieving member
+    information. The company detected the access on 13 October 2026 and
+    stopped it on the same day. According to these reports, 22,519,960 records
+    may have been leaked, including email addresses and passwords and,
+    depending on the registration, postal address, phone number, date of birth
+    and company name. According to the company, credit card data is not stored
+    in the affected system. The company asked customers to reset their
+    passwords.
+disclosedOn: "2026-10-15"
+occurred:
+  from: "2026-10-09"
+  to: "2026-10-13"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Mitteilung des Unternehmens war bei der Prüfung nicht abrufbar; die
+      Angaben stammen aus Berichten, die sie wiedergeben. Die Berichte nennen
+      22.519.960 Datensätze, die abgeflossen sein können; es handelt sich um
+      eine Höchstzahl. Laut Cyber Security Soken bestätigte das Unternehmen
+      später, dass verschlüsselt gespeicherte Passwörter in entschlüsselter
+      Form abgeflossen sind. Eindringweg und Angreifer nennen die Quellen
+      nicht.
+    en: >-
+      The company's notice could not be retrieved during the review; the
+      details come from reports that reproduce it. The reports state
+      22,519,960 records that may have been leaked; this is a maximum figure.
+      According to Cyber Security Soken, the company later confirmed that
+      passwords stored in encrypted form were leaked in decrypted form. The
+      sources do not state the point of entry or the attackers.
+sources:
+  - title: "ソースネクストで2251万件超の情報流出 退会者含めたユーザーパスワードも漏えい"
+    publisher: "@IT"
+    url: https://atmarkit.itmedia.co.jp/ait/articles/2610/17/news010.html
+    kind: media
+    publishedOn: "2026-10-17"
+    accessedOn: "2026-12-13"
+  - title: "ソースネクストに不正アクセス、2,251万9,960件の会員情報が流出した可能性"
+    publisher: ScanNetSecurity
+    url: https://scan.netsecurity.ne.jp/article/2026/10/20/56515.html
+    kind: media
+    publishedOn: "2026-10-20"
+    accessedOn: "2026-12-13"
+  - title: "ソースネクスト、暗号化していたパスワードが復号状態で流出 鍵にアクセス可能なAPIに不正アクセス"
+    publisher: サイバーセキュリティ総研
+    url: https://cybersecurity-info.com/news/plaintext-password-leak-key-access-breach/
+    kind: media
+    publishedOn: "2026-10-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

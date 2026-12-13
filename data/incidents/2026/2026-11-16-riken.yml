@@ -1,0 +1,89 @@
+id: 2026-11-16-riken
+organization: riken
+title:
+  de: Unbefugter Zugriff auf die Supercomputer Fugaku und RIKYU
+  en: Unauthorized access to the supercomputers Fugaku and RIKYU
+summary:
+  de: >-
+    Das japanische Forschungsinstitut RIKEN teilte am 16. November 2026 mit,
+    dass Dritte vom 10. bis 13. November 2026 unbefugt auf Systeme für den
+    Betrieb des Supercomputers Fugaku zugegriffen haben. Nach Angaben von
+    RIKEN diente eine öffentlich erreichbare Webseite zur Anzeige des
+    Betriebsstatus (Dashboard) als Ausgangspunkt für das Eindringen in das
+    interne Betriebsnetz; die genaue Methode wurde noch untersucht. RIKEN
+    stellte den Betrieb von Fugaku am 14. November 2026 ein und sperrte den
+    Zugang von außen. Namen, E-Mail-Adressen und Benutzerkennungen von Nutzern
+    von Fugaku und RIKYU sowie in Home-Verzeichnissen gespeicherte Zugangsdaten
+    wie private SSH-Schlüssel können abgeflossen sein. Im zweiten Bericht vom
+    20. November 2026 erklärte RIKEN, Zugriffsspuren auf die betroffenen Daten
+    festgestellt zu haben und den Vorfall als Datenabfluss zu behandeln. RIKEN
+    informierte die Datenschutzkommission, das Wissenschaftsministerium und die
+    Polizei.
+  en: >-
+    The Japanese research institute RIKEN announced on 16 November 2026 that
+    third parties had gained unauthorized access to systems used to operate
+    the supercomputer Fugaku from 10 to 13 November 2026. According to RIKEN,
+    a publicly accessible web page showing the operational status (dashboard)
+    served as the starting point for the intrusion into the internal
+    operations network; the exact method was still under investigation. RIKEN
+    suspended the operation of Fugaku on 14 November 2026 and blocked external
+    access. Names, email addresses and user IDs of users of Fugaku and RIKYU
+    as well as credentials stored in home directories, such as SSH private
+    keys, may have been leaked. In its second report of 20 November 2026,
+    RIKEN stated that it had found traces of access to the affected data and
+    was treating the incident as a data leak. RIKEN informed the Personal
+    Information Protection Commission, the Ministry of Education, Culture,
+    Sports, Science and Technology and the police.
+disclosedOn: "2026-11-16"
+occurred:
+  from: "2026-11-10"
+  to: "2026-11-13"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      RIKEN nennt bis zu 4.597 betroffene Personen (Fugaku bis zu 4.222, RIKYU
+      bis zu 375). Laut zweitem Bericht wurden 430 Zugangsdaten für externe
+      Systeme wie private SSH-Schlüssel aus Home-Verzeichnissen gesammelt,
+      davon 233 Schlüssel ohne und 197 mit Passphrase; zusätzlich sind bei der
+      Kontoregistrierung angegebene Daten wie Anschrift, Zugehörigkeit und
+      Telefonnummer betroffen. Ein Missbrauch außerhalb des Systems war laut
+      RIKEN nicht bestätigt. Einen Termin für die Wiederaufnahme des Betriebs
+      nannte RIKEN bis zum 20. November 2026 nicht.
+    en: >-
+      RIKEN states up to 4,597 affected persons (Fugaku up to 4,222, RIKYU up
+      to 375). According to the second report, 430 credentials for external
+      systems such as SSH private keys were collected from home directories,
+      233 of the keys without and 197 with a passphrase; data entered at
+      account registration such as address, affiliation and phone number is
+      also affected. According to RIKEN, no misuse outside the system had been
+      confirmed. RIKEN had not given a date for resuming operation by
+      20 November 2026.
+sources:
+  - title: "スーパーコンピュータ「富岳」および「理究（りきゅう）」への不正アクセスによる個人情報漏えいの可能性について"
+    publisher: RIKEN
+    url: https://www.riken.jp/pr/news/2026/20261116_2/index.html
+    kind: organization
+    publishedOn: "2026-11-16"
+    accessedOn: "2026-12-13"
+  - title: "Notice regarding a possible personal information leak affecting Fugaku and RIKYU users following unauthorized access to the supercomputer Fugaku"
+    publisher: RIKEN
+    url: https://www.riken.jp/en/news_pubs/news/2026/20261116_2/index.html
+    kind: organization
+    publishedOn: "2026-11-17"
+    accessedOn: "2026-12-13"
+  - title: "スーパーコンピュータ「富岳」および「理究（りきゅう）」への不正アクセスに関する調査状況について（第2報）"
+    publisher: RIKEN
+    url: https://www.riken.jp/pr/news/2026/20261120_1/index.html
+    kind: organization
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+  - title: "In Other News: Norwegian Energy Firm Cyberattacks, Supercomputer Hack, New Nightmare Eclipse Exploit"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit/
+    kind: media
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

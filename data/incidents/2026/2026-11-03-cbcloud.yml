@@ -1,0 +1,69 @@
+id: 2026-11-03-cbcloud
+organization: cbcloud
+title:
+  de: Unbefugter Zugriff auf die Lieferplattform PickGo
+  en: Unauthorized access to the delivery platform PickGo
+summary:
+  de: >-
+    Seven-Eleven Japan teilte am 3. November 2026 mit, dass Dritte unbefugt
+    auf die Plattform PickGo des Dienstleisters CBcloud zugegriffen und dabei
+    Daten von Kunden des Lieferdienstes 7NOW erlangt haben. CBcloud übernimmt
+    einen Teil der Auslieferungen für 7NOW. Nach Angaben von Seven-Eleven
+    Japan stellte CBcloud den Zugriff am 1. November 2026 bei einer
+    Untersuchung fest; betroffen sind 169.151 Datensätze mit Namen der
+    Besteller, zum Teil auch Adressen, Telefonnummern und Postleitzahlen.
+    Kreditkartendaten, Kennungen und Passwörter sind nach Angaben von
+    Seven-Eleven Japan nicht abgeflossen. Der Vorfall wurde der japanischen
+    Datenschutzbehörde gemeldet.
+  en: >-
+    Seven-Eleven Japan announced on 3 November 2026 that third parties had
+    gained unauthorized access to the PickGo platform of the contractor
+    CBcloud and obtained data of customers of the 7NOW delivery service.
+    CBcloud handles part of the deliveries for 7NOW. According to Seven-Eleven
+    Japan, CBcloud found the access during an investigation on
+    1 November 2026; 169,151 records with names of the persons ordering,
+    partly also addresses, telephone numbers and postal codes, are affected.
+    According to Seven-Eleven Japan, credit card data, IDs and passwords were
+    not leaked. The incident was reported to the Japanese data protection
+    authority.
+disclosedOn: "2026-11-03"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  recordsAffected: 169151
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahlen betreffen nur Kunden von 7NOW und stammen von Seven-Eleven
+      Japan: 164.180 Datensätze nur mit Namen (Kana), 4.762 mit Namen und
+      Adresse, 209 mit Namen, Adresse, Telefonnummer und Postleitzahl; zum
+      Teil auch Bestelldatum, Filiale und bestellte Waren. Die Summe von
+      169.151 nennt SmartScope. Laut Seven-Eleven Japan hat CBcloud einen bei
+      dem Zugriff ausgenutzten Fehler behoben. Eine eigene Mitteilung von
+      CBcloud lag bei der Prüfung nicht vor; ob weitere Kunden von CBcloud
+      betroffen sind, nennen die Quellen nicht.
+    en: >-
+      The figures cover only customers of 7NOW and come from Seven-Eleven
+      Japan: 164,180 records with name (kana) only, 4,762 with name and
+      address, 209 with name, address, telephone number and postal code;
+      partly also order date, store and ordered goods. The total of 169,151 is
+      stated by SmartScope. According to Seven-Eleven Japan, CBcloud fixed a
+      defect exploited in the access. No statement by CBcloud itself was
+      available at the time of review; the sources do not say whether further
+      customers of CBcloud are affected.
+related:
+  - organization: seven-eleven-japan
+    role: customer
+sources:
+  - title: "当社デリバリーサービス「7NOW」の委託先への不正アクセスに伴う、お客様情報の漏えいについてのお知らせとお詫び"
+    publisher: Seven-Eleven Japan
+    url: https://www.sej.co.jp/company/important/185116.html
+    kind: related-party
+    publishedOn: "2026-11-03"
+    accessedOn: "2026-12-13"
+  - title: "Japan Data Breach, Data Leak and Unauthorized Access Company List [Since September 2026]"
+    publisher: SmartScope
+    url: https://smartscope.blog/en/blog/japan-data-breach-list-tier-2026-09-10/
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

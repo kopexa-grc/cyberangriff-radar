@@ -1,0 +1,59 @@
+id: 2026-10-15-the-money-store
+organization: the-money-store
+title:
+  de: "Unbefugter Zugriff auf Hypothekenakten von MLD Mortgage (The Money Store)"
+  en: "Unauthorized access to mortgage loan files of MLD Mortgage (The Money Store)"
+summary:
+  de: >-
+    Der Hypothekenfinanzierer MLD Mortgage, der als The Money Store auftritt,
+    meldete dem Generalstaatsanwalt von Kalifornien am 15. Oktober 2026 einen
+    Datenvorfall. Nach Angaben des Unternehmens bemerkte es am 9. September
+    2026 ungewöhnliche Aktivität in Teilen seiner IT-Umgebung. Ein Unbefugter
+    hatte ab etwa dem 8. September 2026 über eine Fernwartungsplattform eines
+    externen Dienstleisters Zugriff auf einen Teil der Umgebung und erlangte
+    Informationen aus den betroffenen Systemen. Betroffen sind Akten zu
+    Wohnbaudarlehen mit Antrags-, Prüfungs- und Abschlussunterlagen. Das
+    Unternehmen nahm die betroffenen Systeme vom Netz und informierte die
+    Bundesstrafverfolgungsbehörden.
+  en: >-
+    The mortgage lender MLD Mortgage, doing business as The Money Store,
+    reported a data security incident to the California Attorney General on 15
+    October 2026. According to the company, it identified unusual activity
+    within portions of its IT environment on 9 September 2026. Beginning on or
+    about 8 September 2026, an unauthorized third party accessed a portion of
+    the environment through a remote monitoring and management platform used
+    by a third-party service provider and acquired information from the
+    affected systems. Residential mortgage loan files with origination,
+    underwriting and closing documentation are affected. The company took the
+    affected systems offline and notified federal law enforcement.
+disclosedOn: "2026-10-15"
+occurred:
+  from: "2026-09-08"
+  to: "2026-09-09"
+attackTypes: [unauthorized-access, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt das beim Generalstaatsanwalt von
+      Kalifornien eingereichte Musterschreiben nicht. Den Dienstleister nennt
+      das Schreiben nicht.
+    en: >-
+      The sample notice filed with the California Attorney General does not
+      state the number of people affected. The letter does not name the
+      service provider.
+sources:
+  - title: "Submitted Breach Notification Sample: MLD Mortgage Inc. dba The Money Store"
+    publisher: "California Department of Justice, Office of the Attorney General"
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-631398
+    kind: authority
+    publishedOn: "2026-10-15"
+    accessedOn: "2026-12-13"
+  - title: "MLD - Sample Individual Notification Letter"
+    publisher: "MLD Mortgage"
+    url: https://oag.ca.gov/system/files/MLD%20-%20Sample%20Individual%20Notification%20Letter.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

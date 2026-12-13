@@ -1,0 +1,87 @@
+id: 2026-03-18-navigate360
+organization: navigate360
+title:
+  de: Unbefugter Zugriff auf die Hinweisplattform P3 von Navigate360
+  en: Unauthorized access to Navigate360's tip platform P3
+summary:
+  de: >-
+    Navigate360 teilte mit, am oder um den 18. März 2026 verdächtige
+    Aktivität auf einem seiner Systeme bemerkt zu haben; ein unbefugter
+    Dritter habe zwischen dem 21. November 2025 und dem 5. März 2026 auf das
+    System zugegriffen und Kopien von Daten erlangt. Nach Angaben von Toronto
+    Crime Stoppers, das die Hinweis-Software P3 von Navigate360 seit 2018
+    nutzt, wurden am 18. und 19. März 2026 Berichte über einen Hack von P3
+    bekannt; am 25. März bestätigte Navigate360 demnach, dass jemand mit den
+    gestohlenen Zugangsdaten eines Kundenkontos auf P3 zugegriffen hat. Laut
+    Toronto Crime Stoppers nannte Navigate360 am 6. Juli 176.859 Hinweise aus
+    Toronto aus der Zeit von Januar 2022 bis November 2025 in den gestohlenen
+    Daten sowie 14.973 Namen in diesen Hinweisen. Toronto Crime Stoppers
+    setzte die Annahme von Hinweisen am 21. Oktober 2026 aus. Navigate360
+    meldete den Vorfall den Strafverfolgungsbehörden und Aufsichtsbehörden.
+  en: >-
+    Navigate360 stated that on or about 18 March 2026 it became aware of
+    suspicious activity on one of its systems; an unauthorized third party
+    had accessed the system between 21 November 2025 and 5 March 2026 and
+    obtained copies of data. According to Toronto Crime Stoppers, which has
+    used Navigate360's tip software P3 since 2018, reports that P3 had been
+    hacked surfaced on 18 and 19 March 2026; on 25 March Navigate360
+    confirmed, by that account, that someone had accessed P3 using the stolen
+    login of a customer account. According to Toronto Crime Stoppers,
+    Navigate360 on 6 July identified 176,859 Toronto tips from January 2022
+    to November 2025 in the stolen data and 14,973 names in those tips.
+    Toronto Crime Stoppers paused tip intake on 21 October 2026. Navigate360
+    reported the incident to law enforcement and notified regulatory bodies.
+disclosedOn: "2026-03-18"
+occurred:
+  from: "2025-11-21"
+  to: "2026-03-05"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Gesamtzahl der betroffenen Hinweise oder Personen nennt keine
+      Quelle. Die Zahlen von 176.859 Hinweisen und 14.973 Namen betreffen
+      nur Toronto Crime Stoppers; 12.392 dieser Hinweise enthielten laut
+      Navigate360 „möglicherweise“ personenbezogene Daten. Ob die Namen zu
+      Hinweisgebern oder zu in Hinweisen genannten Personen gehören, ließ
+      Navigate360 nach Angaben von Toronto Crime Stoppers offen. Die
+      Mitteilung von Navigate360 nennt das betroffene System nicht beim
+      Namen und trägt kein Datum; sie nennt als möglicherweise betroffene
+      Daten Namen, Adressen, Geburtsdaten, Sozialversicherungsnummern,
+      Telefonnummern und E-Mail-Adressen. Dass P3 betroffen ist und der
+      Zugriff über gestohlene Zugangsdaten eines Kundenkontos erfolgte, geht
+      aus der Erklärung von Toronto Crime Stoppers hervor. Laut dieser
+      Erklärung waren auch Daten weiterer kanadischer Programme betroffen,
+      die sie nicht benennt.
+    en: >-
+      No source gives a total number of affected tips or people. The figures
+      of 176,859 tips and 14,973 names concern Toronto Crime Stoppers only;
+      according to Navigate360, 12,392 of these tips "potentially" contained
+      personal information. According to Toronto Crime Stoppers, Navigate360
+      has not said whether the names belong to tipsters or to people named in
+      tips. Navigate360's notice does not name the affected system and
+      carries no date; it lists names, addresses, dates of birth, social
+      security numbers, telephone numbers and email addresses as potentially
+      affected data. That P3 is affected and that access was gained with the
+      stolen login of a customer account follows from the statement by
+      Toronto Crime Stoppers. According to that statement, data of further
+      Canadian programs, which it does not name, was also affected.
+related:
+  - organization: toronto-crime-stoppers
+    role: customer
+sources:
+  - title: "Navigate360 Notice of Data Breach"
+    publisher: Navigate360
+    url: https://navigate360.com/blog/navigate360-notice-of-data-breach/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Statement from Toronto Crime Stoppers on the P3 data breach"
+    publisher: Toronto Crime Stoppers
+    url: https://www.222tips.com/
+    kind: related-party
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

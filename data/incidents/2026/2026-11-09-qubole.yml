@@ -1,0 +1,64 @@
+id: 2026-11-09-qubole
+organization: qubole
+title:
+  de: Missbrauch des AWS-Zugangs von Qubole für Zugriffe auf Kundenumgebungen
+  en: Abuse of Qubole's AWS access to reach customer environments
+summary:
+  de: >-
+    Das Sicherheitsunternehmen Wiz berichtete am 9. November 2026, dass ein
+    Angreifer zwischen dem 14. und dem 26. Oktober 2026 IAM-Zugangsdaten eines
+    mit Qubole verbundenen AWS-Kontos nutzte, um in AWS-Umgebungen mehrerer
+    Qubole-Kunden Rollen zu übernehmen, die diese für Qubole eingerichtet
+    hatten. Nach Angaben von Wiz las der Angreifer Konfigurationen und
+    Secrets aus, prüfte gefundene Zugangsdaten und kopierte Daten aus
+    S3-Speichern. Wie der Angreifer an die Zugangsdaten gelangte, ist nicht
+    bekannt. Qubole hatte laut The Hacker News bis zum 9. November 2026 keine
+    Stellungnahme veröffentlicht.
+  en: >-
+    The security company Wiz reported on 9 November 2026 that, between 14 and
+    26 October 2026, an attacker used IAM credentials of an AWS account
+    associated with Qubole to assume roles in the AWS environments of several
+    Qubole customers that these had set up for Qubole. According to Wiz, the
+    attacker read configurations and secrets, tested credentials it found and
+    copied data from S3 storage. How the attacker obtained the credentials is
+    not known. According to The Hacker News, Qubole had not published a
+    statement by 9 November 2026.
+disclosedOn: "2026-11-09"
+occurred:
+  from: "2026-10-14"
+  to: "2026-10-26"
+attackTypes: [supply-chain, unauthorized-access, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Wiz nennt weder die Zahl noch die Namen der betroffenen Kunden. Laut Wiz
+      nutzte vom 8. bis zum 11. Oktober 2026 außerdem ein Akteur
+      kundeneigene AWS-Schlüssel, die vermutlich für Qubole angelegt worden
+      waren; ein Zusammenhang mit den Rollenübernahmen ist nicht belegt. Wiz
+      ordnet die Angriffe keinem bekannten Akteur zu; laut einer Ergänzung
+      vom 11. November 2026 berichtete Risky Business, ein Akteur namens
+      „n0n“ habe sich zu dem Angriff bekannt.
+    en: >-
+      Wiz gives neither the number nor the names of the affected customers.
+      According to Wiz, from 8 to 11 October 2026 an actor also used
+      customer-owned AWS keys that had probably been created for Qubole; a
+      link to the role assumptions has not been established. Wiz does not
+      attribute the attacks to any known actor; according to an update of
+      11 November 2026, Risky Business reported that an actor calling
+      themselves "n0n" had claimed responsibility for the intrusion.
+sources:
+  - title: "Trusted by Default: Qubole Cross-Account Access Abused in the Wild"
+    publisher: Wiz
+    url: https://www.wiz.io/blog/qubole-cross-account-access-abused-in-the-wild
+    kind: researcher
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-13"
+  - title: "Hackers Exploit Qubole's Trusted AWS Access to Breach Customer Accounts and Steal Data"
+    publisher: The Hacker News
+    url: https://thehackernews.com/2026/11/hackers-exploit-quboles-trusted-aws.html
+    kind: media
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

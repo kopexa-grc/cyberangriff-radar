@@ -1,0 +1,56 @@
+id: 2026-10-13-cdu-itzehoe
+organization: cdu-itzehoe
+title:
+  de: Unbefugter Zugriff auf die Nextcloud des CDU-Ortsverbands Itzehoe
+  en: Unauthorized access to the Nextcloud of the CDU local association of Itzehoe
+summary:
+  de: >-
+    Die CDU Itzehoe veröffentlichte am 13. Oktober 2026 eine Information nach
+    Artikel 34 DSGVO über einen Sicherheitsvorfall. Betroffen ist eine
+    Managed Nextcloud, die der Ortsverband nutzt. Nach Angaben der CDU nutzten
+    Unbefugte eine vorübergehende Sicherheitslücke in der Nextcloud-Software
+    beziehungsweise in der technischen Betriebsumgebung des Providers aus und
+    konnten auf sämtliche in der Cloud gespeicherten Dateien zugreifen und
+    diese herunterladen. Darunter können Kontaktdaten, Angaben zur
+    Mitgliedschaft und zu Parteifunktionen, interne Unterlagen sowie
+    möglicherweise Beitrags- und Bankdaten sein. Verantwortliche Stelle ist
+    der CDU-Kreisverband Steinburg; der Vorfall wurde bei der Polizei
+    angezeigt und das Unabhängige Landeszentrum für Datenschutz
+    Schleswig-Holstein informiert.
+  en: >-
+    The CDU Itzehoe published a notice under Article 34 GDPR about a security
+    incident on 13 October 2026. A managed Nextcloud used by the local
+    association is affected. According to the CDU, unauthorized persons
+    exploited a temporary security gap in the Nextcloud software or in the
+    provider's technical operating environment and were able to access and
+    download all files stored in the cloud. These may include contact
+    details, information on membership and party functions, internal
+    documents and possibly contribution and bank data. The controller is the
+    CDU district association of Steinburg; the incident was reported to the
+    police and the Independent Centre for Privacy Protection
+    Schleswig-Holstein was informed.
+disclosedOn: "2026-10-13"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Mitteilung nennt weder den Zeitpunkt des Zugriffs noch den Provider
+      noch eine Zahl betroffener Personen. Sie stellt fest, dass die
+      Angreifer die Dateien herunterladen konnten, nicht, dass sie es getan
+      haben. Ein Missbrauch der Daten war nach Angaben der CDU nicht bekannt,
+      aber nicht auszuschließen.
+    en: >-
+      The notice names neither the time of the access nor the provider nor a
+      number of affected persons. It states that the attackers were able to
+      download the files, not that they did. According to the CDU, no misuse
+      of the data was known, but it could not be ruled out.
+sources:
+  - title: "Information nach Artikel 34 DSGVO: Sicherheitsvorfall bei der CDU Itzehoe"
+    publisher: CDU Itzehoe
+    url: https://www.cdu-itzehoe.de/artikel/information-nach-artikel-34-dsgvo-sicherheitsvorfall-bei-der-cdu-itzehoe
+    kind: organization
+    publishedOn: "2026-10-13"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

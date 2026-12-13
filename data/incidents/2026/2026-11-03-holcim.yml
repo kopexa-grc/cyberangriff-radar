@@ -1,0 +1,72 @@
+id: 2026-11-03-holcim
+organization: holcim
+title:
+  de: Unbefugter Zugriff auf Daten des Baustoffkonzerns Holcim
+  en: Unauthorized access to data of the building materials group Holcim
+summary:
+  de: >-
+    Das Fachmagazin Inside IT berichtete am 3. November 2026, dass die
+    Ransomware-Gruppe Emperador einen Angriff auf den Baustoffkonzern Holcim
+    für sich beansprucht, nach eigenen Angaben ein Datenpaket von rund 360 GB
+    erbeutet hat und mit dessen Veröffentlichung droht. Holcim bestätigte
+    gegenüber Inside IT laut Keystone-SDA, einen „begrenzten, unbefugten
+    Zugriff auf Daten sowie deren Entwendung“ festgestellt zu haben. Nach
+    Angaben des Unternehmens sind industrielle Steuerungssysteme,
+    Produktionsstandorte und Logistiknetzwerke nicht betroffen, der
+    Geschäftsbetrieb und die Belieferung der Kunden laufen uneingeschränkt
+    weiter. Welche Daten betroffen sind, gab Holcim nicht bekannt.
+  en: >-
+    The trade magazine Inside IT reported on 3 November 2026 that the
+    ransomware group Emperador claims an attack on the building materials
+    group Holcim, says it obtained a data package of about 360 GB and
+    threatens to publish it. According to Keystone-SDA, Holcim confirmed to
+    Inside IT that it had identified "limited, unauthorized access to data and
+    its theft". According to the company, industrial control systems,
+    production sites and logistics networks are not affected, and business
+    operations and deliveries to customers continue without restriction.
+    Holcim did not disclose which data is affected.
+disclosedOn: "2026-11-03"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Datenmenge von rund 360 GB ist eine Angabe der Angreifer; Holcim
+      nennt weder Umfang noch Art der Daten. Den Zeitpunkt des Angriffs nennen
+      die Quellen nicht; laut Inside IT bekannte sich die Gruppe Ende Oktober
+      dazu. Ob Holcim eine Lösegeldforderung erhalten hat, ist laut
+      Keystone-SDA nicht bekannt. Eine eigene Mitteilung von Holcim liegt
+      nicht vor, die Bestätigung ist nur über Medien belegt.
+    en: >-
+      The data volume of about 360 GB is a figure given by the attackers;
+      Holcim states neither the volume nor the type of data. The sources do
+      not state the time of the attack; according to Inside IT, the group
+      claimed it at the end of October. According to Keystone-SDA, it is not
+      known whether Holcim received a ransom demand. There is no statement
+      published by Holcim itself; the confirmation is documented only through
+      media.
+actor:
+  name: Emperador
+  attributedBy: Emperador (own claim), as reported by Inside IT
+sources:
+  - title: "Holcim bestätigt Cyberangriff"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/holcim-bestaetigt-cyberangriff-20261103
+    kind: media
+    publishedOn: "2026-11-03"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf Holcim – Hacker erbeuten grosse Datenmenge"
+    publisher: Swissinfo (Keystone-SDA)
+    url: https://www.swissinfo.ch/ger/cyberangriff-auf-holcim-hacker-erbeuten-grosse-datenmenge/92322383
+    kind: media
+    publishedOn: "2026-11-03"
+    accessedOn: "2026-12-13"
+  - title: "Hacker erbeuten 360 Gigabyte Daten von Holcim"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-11-04/hacker-erbeuten-360-gigabyte-daten-von-holcim
+    kind: media
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

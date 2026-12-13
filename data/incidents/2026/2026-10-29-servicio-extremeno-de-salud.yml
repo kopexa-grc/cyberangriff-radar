@@ -1,0 +1,68 @@
+id: 2026-10-29-servicio-extremeno-de-salud
+organization: servicio-extremeno-de-salud
+title:
+  de: Unbefugter Zugriff auf klinische Daten von 18.416 Nutzern des Servicio Extremeño de Salud
+  en: Unauthorized access to clinical data of 18,416 users of the Servicio Extremeño de Salud
+summary:
+  de: >-
+    Die Junta de Extremadura teilte am 29. Oktober 2026 mit, dass der
+    Servicio Extremeño de Salud (SES) am 5. Oktober 2026 einen Cyberangriff
+    festgestellt hat, der die Vertraulichkeit von Informationen in der
+    Anwendung Centro de Salud Online betraf. Nach Angaben der Junta wurde
+    unbefugt auf klinische Informationen von 18.416 Nutzern des
+    Gesundheitsdienstes zugegriffen, etwa 1 Prozent aller Nutzer. Der Vorfall
+    wurde bei der Policía Nacional angezeigt und der Datenschutzbehörde AEPD
+    gemeldet; der mutmaßliche Täter wurde festgenommen. Laut INCIBE-CERT
+    handelte es sich um automatisierte, massenhafte Zugriffe, die Festnahme
+    erfolgte in Mérida, und die Polizei stellte die Kopien der Daten sicher.
+    Die Versorgungssysteme waren nach Angaben der Junta nicht ausgefallen.
+  en: >-
+    The Junta de Extremadura announced on 29 October 2026 that the Servicio
+    Extremeño de Salud (SES) had detected a cyberattack on 5 October 2026
+    that affected the confidentiality of information in the Centro de Salud
+    Online application. According to the Junta, clinical information of
+    18,416 users of the health service, about 1 percent of all users, was
+    accessed without authorization. The incident was reported to the Policía
+    Nacional and notified to the data protection authority AEPD; the alleged
+    perpetrator was arrested. According to INCIBE-CERT, the access was
+    automated and large-scale, the arrest took place in Mérida, and the
+    police recovered the copies of the data. According to the Junta, the
+    care systems were not unavailable.
+disclosedOn: "2026-10-29"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  peopleAffected: 18416
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      INCIBE-CERT nennt mehr als 334.000 Gesundheitsdatensätze, darunter
+      Patientenakten, Dokumente, Erkrankungen, Diagnosen und Behandlungen. Der
+      5. Oktober 2026 ist der Tag der Entdeckung; den Beginn der Zugriffe
+      nennen die Quellen nicht. Die Zugriffe kamen laut INCIBE-CERT von einem
+      anonymen virtuellen Server im Ausland. Nach Angaben der Junta stellte
+      die Policía Nacional fest, dass auch andere öffentliche Verwaltungen
+      betroffen waren; Namen nennt sie nicht.
+    en: >-
+      INCIBE-CERT states more than 334,000 health records, including patient
+      files, documents, illnesses, diagnoses and treatments. 5 October 2026 is
+      the day of detection; the sources do not state when the access began.
+      According to INCIBE-CERT, the connections came from an anonymous virtual
+      server hosted abroad. According to the Junta, the Policía Nacional found
+      that other public administrations were affected as well; it does not
+      name them.
+sources:
+  - title: "El SES detecta un ciberataque que da lugar a una investigación de la Policía Nacional"
+    publisher: Junta de Extremadura
+    url: https://www.juntaex.es/w/ciberataque-ses
+    kind: organization
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "Unauthorized Access to Clinical Information Held by the Extremadura Health Service"
+    publisher: INCIBE-CERT
+    url: https://www.incibe.es/en/incibe-cert/publications/cybersecurity-highlights/unauthorized-access-clinical-information-held-extremadura-health-service
+    kind: authority
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

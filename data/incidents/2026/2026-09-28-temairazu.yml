@@ -1,0 +1,83 @@
+id: 2026-09-28-temairazu
+organization: temairazu
+title:
+  de: Unbefugter Zugriff auf das Buchungsverwaltungssystem TEMAIRAZU
+  en: Unauthorized access to the TEMAIRAZU reservation management system
+summary:
+  de: >-
+    Temairazu gab am 28. September 2026 einen unbefugten Zugriff Dritter auf
+    sein Buchungsverwaltungssystem „TEMAIRAZU“ für Beherbergungsbetriebe
+    bekannt. Nach Angaben des Unternehmens meldeten mehrere Betriebe am 21.
+    September 2026, dass Buchende verdächtige Nachrichten zu ihren Buchungen
+    erhielten; laut Abschlussbericht vom 20. November 2026 drangen die
+    Angreifer am 21. September 2026 ein, indem sie eine Funktion der Anwendung
+    missbrauchten. Möglicherweise eingesehen oder abgerufen wurden
+    Buchungsdaten mit Namen, Telefonnummern, E-Mail-Adressen, Name der
+    Unterkunft, An- und Abreisetag und Übernachtungspreis sowie Zugangsdaten
+    einiger Betriebe zur Verwaltungsoberfläche. Am 9. Oktober 2026 nannte das
+    Unternehmen bis zu rund 4,45 Millionen betroffene Personen, im
+    Abschlussbericht bis zu rund 1 Million. Temairazu meldete den Vorfall der
+    japanischen Datenschutzkommission und wandte sich an die Polizei.
+  en: >-
+    Temairazu announced on 28 September 2026 unauthorized third-party access
+    to its "TEMAIRAZU" reservation management system for accommodation
+    providers. According to the company, several providers reported on 21
+    September 2026 that guests were receiving suspicious messages about their
+    bookings; according to the final report of 20 November 2026, the attackers
+    intruded on 21 September 2026 by abusing a function of the application.
+    Booking data with names, phone numbers, email addresses, name of the
+    accommodation, check-in and check-out dates and room rates may have been
+    viewed or obtained, as well as credentials of some providers for the
+    administration interface. On 9 October 2026, the company stated up to
+    about 4.45 million affected people, and in the final report up to about 1
+    million. Temairazu reported the incident to Japan's Personal Information
+    Protection Commission and contacted the police.
+disclosedOn: "2026-09-28"
+occurred:
+  from: "2026-09-21"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahlen sind Höchstwerte für Personen, deren Daten möglicherweise
+      eingesehen oder abgerufen wurden: bis zu rund 4,45 Millionen laut
+      Mitteilung vom 9. Oktober 2026, bis zu rund 1 Million laut
+      Abschlussbericht vom 20. November 2026. Ein tatsächlicher Abruf aller
+      dieser Daten ist nicht bestätigt. Ein Teil der Funktionen des Systems
+      war am 24. September 2026 von etwa 10:58 Uhr bis etwa 21:48 Uhr
+      abgeschaltet. Kreditkartendaten und Zugangsdaten zu Buchungsportalen
+      hält das Unternehmen nach eigenen Angaben nicht vor. Die forensische
+      Untersuchung stellte einen Zugriffsversuch am 26. August 2026 fest.
+      Technische Einzelheiten zum Angriffsweg nennt das Unternehmen nicht.
+    en: >-
+      The figures are maximum values for people whose data may have been
+      viewed or obtained: up to about 4.45 million according to the notice of
+      9 October 2026, up to about 1 million according to the final report of
+      20 November 2026. Actual retrieval of all of this data is not confirmed.
+      Some functions of the system were switched off on 24 September 2026 from
+      about 10:58 to about 21:48. According to the company, it does not hold
+      credit card data or login data for booking sites. The forensic
+      investigation found an access attempt on 26 August 2026. The company
+      does not give technical details of the attack path.
+sources:
+  - title: "当社システムへの不正アクセスに関する経過および対応について（第二報）"
+    publisher: Temairazu
+    url: https://www.temairazu.co.jp/pdf/1210/news-update
+    kind: organization
+    publishedOn: "2026-10-07"
+    accessedOn: "2026-12-13"
+  - title: "当社システムへの不正アクセスに関する調査状況および対応について"
+    publisher: Temairazu
+    url: https://www.temairazu.co.jp/pdf/1212/ir-news
+    kind: organization
+    publishedOn: "2026-10-09"
+    accessedOn: "2026-12-13"
+  - title: "当社システムへの不正アクセスに関する調査結果のご報告（最終報告）"
+    publisher: Temairazu
+    url: https://www.temairazu.co.jp/pdf/1220/news-update
+    kind: organization
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

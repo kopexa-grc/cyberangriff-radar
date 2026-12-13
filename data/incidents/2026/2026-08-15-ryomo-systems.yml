@@ -1,0 +1,90 @@
+id: 2026-08-15-ryomo-systems
+organization: ryomo-systems
+title:
+  de: Ransomware-Angriff auf interne Systeme von Ryomo Systems
+  en: Ransomware attack on internal systems of Ryomo Systems
+summary:
+  de: >-
+    Der japanische IT-Dienstleister Ryomo Systems teilte am 15. August 2026
+    mit, am 14. August 2026 einen unbefugten Zugriff auf seine internen Systeme
+    festgestellt zu haben. Nach Angaben des Unternehmens handelte es sich um
+    einen Ransomware-Angriff: Dritte drangen am 12. August 2026 über ein
+    missbrauchtes Konto eines VPN-Geräts in das interne Netz ein, griffen auf
+    den Authentifizierungsserver (Active Directory) zu und erlangten
+    Zugangsdaten eines Administratorkontos. Im vierten Bericht vom Oktober 2026
+    erklärte das Unternehmen, dass Geschäfts-, Transaktions- und
+    personenbezogene Daten abgeflossen sein können, darunter Daten von Kunden
+    seiner Geschäftspartner, von Bewerbern und von Beschäftigten. Der Kunde
+    Hiroshima Gas teilte am 13. November 2026 mit, dass rund 3.200 Datensätze
+    seiner Stromkunden betroffen sein können. Ryomo Systems meldete den
+    Vorfall den zuständigen Behörden.
+  en: >-
+    The Japanese IT service provider Ryomo Systems announced on 15 August 2026
+    that it had detected unauthorized access to its internal systems on
+    14 August 2026. According to the company, it was a ransomware attack:
+    third parties entered the internal network on 12 August 2026 through a
+    misused account of a VPN device, accessed the authentication server
+    (Active Directory) and obtained credentials of an administrator account.
+    In its fourth report of October 2026, the company stated that business,
+    transaction and personal data may have been leaked, including data of
+    customers of its business partners, of job applicants and of employees.
+    The customer Hiroshima Gas announced on 13 November 2026 that about 3,200
+    records of its electricity customers may be affected. Ryomo Systems
+    reported the incident to the competent authorities.
+disclosedOn: "2026-08-15"
+occurred:
+  from: "2026-08-12"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Eine Gesamtzahl betroffener Personen nennt Ryomo Systems nicht; ein
+      Abfluss wird als möglich bezeichnet, nicht als bestätigt. Hiroshima Gas
+      nennt rund 3.200 möglicherweise betroffene Datensätze von Stromkunden
+      (Verbrauchsadresse, monatlicher Verbrauch und Rechnungsbetrag,
+      Vertragsbeginn, Vertragsnummer; keine Namen, Telefonnummern,
+      E-Mail-Adressen, Bank- oder Kreditkartendaten). Bei Beschäftigten können
+      laut Ryomo Systems auch Personal- und Gehaltsdaten einschließlich der
+      individuellen Nummer (My Number) betroffen sein. Am 14. August 2026
+      trennte das Unternehmen das Netzwerk; Angaben zu Betriebsausfällen und
+      zu einer Lösegeldforderung machen die Quellen nicht.
+    en: >-
+      Ryomo Systems does not give a total number of affected persons; a leak
+      is described as possible, not as confirmed. Hiroshima Gas states about
+      3,200 possibly affected records of electricity customers (service
+      address, monthly usage and charge, contract start date, contract number;
+      no names, phone numbers, email addresses, bank or credit card data).
+      According to Ryomo Systems, HR and payroll data of employees including
+      the individual number (My Number) may also be affected. The company
+      disconnected the network on 14 August 2026; the sources say nothing
+      about operational outages or a ransom demand.
+related:
+  - organization: hiroshima-gas
+    role: customer
+sources:
+  - title: "当社社内システムへの不正アクセスに関するお知らせ"
+    publisher: Ryomo Systems
+    url: https://www.ryomo.co.jp/news/202608_02.html
+    kind: organization
+    publishedOn: "2026-08-15"
+    accessedOn: "2026-12-13"
+  - title: "当社社内システムへの不正アクセスに関するお知らせ（第3報）"
+    publisher: Ryomo Systems
+    url: https://www.ryomo.co.jp/news/202609_02.html
+    kind: organization
+    publishedOn: "2026-09-25"
+    accessedOn: "2026-12-13"
+  - title: "当社社内システムへの不正アクセスに関するお知らせ（第4報）"
+    publisher: Ryomo Systems
+    url: https://www.ryomo.co.jp/news/202610_02.html
+    kind: organization
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+  - title: "不正アクセスによる個人情報漏えいの可能性（電気関連）に関するお詫びとお知らせ"
+    publisher: Hiroshima Gas
+    url: https://www.hiroshima-gas.co.jp/com/w_new/info/2026/fusei1113.htm
+    kind: related-party
+    publishedOn: "2026-11-13"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

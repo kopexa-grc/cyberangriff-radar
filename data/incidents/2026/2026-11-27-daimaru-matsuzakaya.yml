@@ -1,0 +1,53 @@
+id: 2026-11-27-daimaru-matsuzakaya
+organization: daimaru-matsuzakaya
+title:
+  de: Unbefugter Zugriff auf die Adressbuch-Funktion des Onlineshops von Daimaru Matsuzakaya
+  en: Unauthorized access to the address book function of the Daimaru Matsuzakaya online store
+summary:
+  de: >-
+    Die japanische Kaufhauskette Daimaru Matsuzakaya teilte am 27. November
+    2026 mit, dass Dritte unbefugt auf die Download-Funktion des Adressbuchs
+    ihres Onlineshops zugegriffen haben. Nach Angaben des Unternehmens sind
+    882.519 Einträge mit Angaben zu Auftraggebern und Lieferempfängern
+    abgeflossen, darunter Firmenname, Name, Anschrift, Telefonnummer und
+    Notizen. Betroffen sind auch Daten von Kunden, die ihr Konto bereits
+    gekündigt haben. Mitgliedsdaten der Kunden selbst, Login-Passwörter,
+    Kreditkarten- und Zahlungsdaten sind laut der Mitteilung nicht betroffen.
+    Das Unternehmen schloss den Onlineshop vorübergehend.
+  en: >-
+    The Japanese department store chain Daimaru Matsuzakaya announced on 27
+    November 2026 that third parties had gained unauthorized access to the
+    address book download function of its online store. According to the
+    company, 882,519 entries with details of senders and delivery recipients
+    were leaked, including company name, name, address, phone number and
+    notes. Data of customers who have already closed their account is also
+    affected. According to the notice, the customers' own member data, login
+    passwords, credit card data and payment data are not affected. The company
+    temporarily closed the online store.
+disclosedOn: "2026-11-27"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  recordsAffected: 882519
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt 882.519 betroffene Einträge («対象件数»), nicht die
+      Zahl der betroffenen Personen. Zeitpunkt und Weg des Angriffs nennt die
+      Mitteilung nicht. Der Daimaru Matsuzakaya Onlineshop und der Dienst
+      Sumashopi wurden vorübergehend geschlossen; die Dauer nennt die
+      Mitteilung nicht.
+    en: >-
+      The company states 882,519 affected entries («対象件数»), not the number
+      of affected people. The notice does not state when or how the attack took
+      place. The Daimaru Matsuzakaya online store and the Sumashopi service
+      were temporarily closed; the notice does not state for how long.
+sources:
+  - title: "大丸松坂屋オンラインストアにおけるアドレス帳にご登録の個人情報漏えいに関するお詫びとお知らせ"
+    publisher: Daimaru Matsuzakaya Department Stores
+    url: https://www.daimaru-matsuzakaya.com/assets/news/news_87.pdf
+    kind: organization
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

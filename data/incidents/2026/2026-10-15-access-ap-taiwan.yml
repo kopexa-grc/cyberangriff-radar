@@ -1,0 +1,63 @@
+id: 2026-10-15-access-ap-taiwan
+organization: access-ap-taiwan
+title:
+  de: Unbefugter Zugriff auf den E-Commerce-Dienst CROS von ACCESS AP Taiwan
+  en: Unauthorized access to the e-commerce service CROS of ACCESS AP Taiwan
+summary:
+  de: >-
+    Das japanische Unternehmen ACCESS teilte am 15. Oktober 2026 mit, dass es
+    bei seiner Tochtergesellschaft ACCESS AP Taiwan einen unbefugten Zugriff
+    auf den Dienst CROS gegeben hat, der Online-Händler beim Auslandsgeschäft
+    unterstützt. Anzeichen des Zugriffs auf einen Server wurden nach Angaben
+    des Unternehmens am 11. September 2026 erkannt; der Server wurde
+    abgeschaltet und isoliert. Abgeflossen sind Daten zu 155.280 Kunden-IDs
+    und 231.998 Bestell-IDs mit Namen, Telefonnummern, Adressen und
+    E-Mail-Adressen von Kunden aus Taiwan, Hongkong, Macau und Singapur sowie
+    Kreditkartendaten zu 1.305 Konten. Ausgangspunkt war laut ACCESS ein
+    BI-Werkzeug, das nur einem einzelnen Geschäftskunden bereitgestellt wurde.
+    Mit Schlüsseln eines E-Mail-Versanddienstes, die vom Server gestohlen
+    wurden, wurden außerdem 11.441 E-Mails unbefugt verschickt.
+  en: >-
+    The Japanese company ACCESS announced on 15 October 2026 that its
+    subsidiary ACCESS AP Taiwan had suffered unauthorized access to CROS, a
+    service that supports online retailers in cross-border business. According
+    to the company, signs of access to a server were detected on 11 September
+    2026; the server was shut down and isolated. Data on 155,280 customer IDs
+    and 231,998 order IDs was leaked, with names, telephone numbers, addresses
+    and email addresses of customers from Taiwan, Hong Kong, Macau and
+    Singapore, as well as credit card data for 1,305 accounts. According to
+    ACCESS, the starting point was a BI tool provided to only one business
+    customer. In addition, 11,441 emails were sent without authorization using
+    keys of an email delivery service that were stolen from the server.
+disclosedOn: "2026-10-15"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  recordsAffected: 155280
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl 155.280 bezieht sich auf Kunden-IDs; daneben nennt ACCESS
+      231.998 Bestell-IDs. Eine Personenzahl nennt die Mitteilung nicht. Bei
+      den Kreditkartendaten sind es 1.671 Einträge zu 1.305 Konten; in 4
+      Fällen ist auch der Sicherheitscode betroffen, in 1.301 Fällen die
+      übrigen Kartendaten ohne Sicherheitscode. Betroffen sind nur Bestellungen
+      mit nicht abgeschlossener Kartenzahlung. Auch Kontoinformationen genutzter
+      Zahlungsdienste sind betroffen. Wann der Zugriff begann, nennt die
+      Mitteilung nicht.
+    en: >-
+      The figure of 155,280 refers to customer IDs; ACCESS also states 231,998
+      order IDs. The notice gives no number of persons. The credit card data
+      comprises 1,671 entries for 1,305 accounts; in 4 cases the security code
+      is also affected, in 1,301 cases the other card data without the security
+      code. Only orders with uncompleted card payment are affected. Account
+      information of payment services in use is also affected. The notice does
+      not say when the access began.
+sources:
+  - title: "連結子会社における不正アクセスの発生及び個人情報漏洩に関するお知らせ"
+    publisher: ACCESS
+    url: https://www.access-company.com/wp-content/blogs.dir/3/files/2026/10/n261015.pdf
+    kind: organization
+    publishedOn: "2026-10-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

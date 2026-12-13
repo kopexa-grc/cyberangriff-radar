@@ -1,0 +1,64 @@
+id: 2026-10-06-mr-max
+organization: mr-max
+title:
+  de: Unbefugter Zugriff auf Server von App und Onlineshop
+  en: Unauthorized access to servers of the app and online store
+summary:
+  de: >-
+    Die japanische Discount-Kette Mr Max teilte am 6. Oktober 2026 mit, dass
+    ein Dritter in den Server ihrer App und ihres Onlineshops eingedrungen ist
+    und Daten von Mitgliedern abgeflossen sind. Nach Angaben des Unternehmens
+    wurde am Abend des 3. Oktober 2026 ein verdächtiger Zugriff festgestellt;
+    der Dienst wurde angehalten und der Zugriff von außen noch am selben Tag
+    gesperrt. Der Angreifer nutzte laut Mitteilung Funktionen einer Software,
+    aus der der Dienst besteht. Betroffen sein können Mitgliedsnummer, Name,
+    E-Mail-Adresse und Telefonnummer von bis zu 1.735.154 Mitgliedern;
+    Adressen, Geburtsdaten, Kreditkartendaten, Passwörter und Kaufhistorien
+    sind laut Unternehmen nicht abgeflossen. Mr Max meldete den Vorfall der
+    japanischen Datenschutzkommission und wandte sich an die Polizei.
+  en: >-
+    The Japanese discount chain Mr Max announced on 6 October 2026 that a
+    third party had broken into the server of its app and online store and
+    that member data had been leaked. According to the company, suspicious
+    access was detected on the evening of 3 October 2026; the service was
+    halted and external access was blocked the same day. According to the
+    notice, the attacker used functions of software that makes up the service.
+    Member ID, name, email address and phone number of up to 1,735,154 members
+    may be affected; according to the company, addresses, dates of birth,
+    credit card data, passwords and purchase histories were not leaked. Mr Max
+    reported the incident to Japan's Personal Information Protection
+    Commission and consulted the police.
+disclosedOn: "2026-10-06"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt höchstens 1.735.154 Personen; das ist die Zahl der
+      am 3. Oktober 2026 registrierten Mitglieder von App und Onlineshop und
+      eine Obergrenze. Welche Angaben betroffen sind, hängt vom jeweiligen
+      Registrierungsstand ab. Einen Missbrauch der Daten hat das Unternehmen
+      nach eigenen Angaben nicht festgestellt. Wann der Zugriff begann, nennt
+      die Mitteilung nicht.
+    en: >-
+      The company states a maximum of 1,735,154 people; this is the number of
+      members of the app and online store registered on 3 October 2026 and an
+      upper limit. Which details are affected depends on each member's
+      registration. According to the company, no misuse of the data has been
+      detected. The notice does not say when the access began.
+sources:
+  - title: "不正アクセスによる情報流出に関するお詫びとお知らせ"
+    publisher: Mr Max
+    url: https://mrmax.co.jp/info/incident_20261006/
+    kind: organization
+    publishedOn: "2026-10-06"
+    accessedOn: "2026-12-13"
+  - title: "ミスターマックス、最大173万人分の会員情報流出　不正アクセスで"
+    publisher: ITmedia NEWS
+    url: https://www.itmedia.co.jp/news/article/2610/06/2000002030/
+    kind: media
+    publishedOn: "2026-10-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

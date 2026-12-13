@@ -1,0 +1,69 @@
+id: 2026-10-27-luanti
+organization: luanti
+title:
+  de: Unbefugter Zugriff auf Server und Daten der Plattform ContentDB
+  en: Unauthorized access to servers and data of the ContentDB platform
+summary:
+  de: >-
+    Das Open-Source-Projekt Luanti teilte am 27. Oktober 2026 mit, dass sich
+    ein Angreifer unbefugt Zugriff auf Server und Daten seiner
+    Inhalteplattform ContentDB verschafft hat. Nach Angaben des Projekts
+    erlangte der Angreifer am 22. Oktober 2026 Zugriff auf die interne
+    Konfiguration, meldete sich damit an einem Mitarbeiterkonto an und konnte
+    ab dem 26. Oktober Befehle auf einem Server ausführen; ausgenutzt wurden
+    zwei Schwachstellen, eine davon in einer Komponente eines Dritten. Der
+    Einbruch wurde am 26. Oktober entdeckt und ContentDB vom Netz genommen.
+    Zugänglich waren Benutzernamen, E-Mail-Adressen, mit bcrypt gehashte
+    Passwörter, IP-Adressen von Besuchern der letzten zwei Wochen,
+    hochgeladene Pakete sowie Geheimnisse der Anwendung. Luanti widerrief alle
+    Sitzungen und Token und forderte die Nutzer auf, Passwörter zu ändern.
+  en: >-
+    The open-source project Luanti announced on 27 October 2026 that an
+    attacker had gained unauthorized access to servers and data of its content
+    platform ContentDB. According to the project, the attacker gained access
+    to the internal configuration on 22 October 2026, used it to sign in to a
+    staff account and was able to run commands on a server from 26 October;
+    two vulnerabilities were exploited, one of them in a third-party
+    component. The break-in was discovered on 26 October and ContentDB was
+    taken offline. Usernames, email addresses, bcrypt-hashed passwords, IP
+    addresses of visitors of the previous two weeks, uploaded packages and
+    application secrets were accessible. Luanti revoked all sessions and
+    tokens and asked users to change their passwords.
+disclosedOn: "2026-10-27"
+occurred:
+  from: "2026-10-22"
+  to: "2026-10-26"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Konten nennt die Mitteilung nicht. Sie spricht
+      von vollem Zugriff auf Datenbank und Geheimnisse, bestätigt aber nicht
+      ausdrücklich, dass Daten kopiert wurden. Ein Abgleich aller Uploads mit
+      Sicherungen ergab keine Änderungen; Luanti schließt aber nicht aus, dass
+      zwischen dem 22. und 26. Oktober manipulierte Dateien ausgeliefert
+      wurden. Die Wiederinbetriebnahme sollte laut Mitteilung eine Woche oder
+      länger dauern.
+    en: >-
+      The notice does not state the number of affected accounts. It speaks of
+      full access to the database and secrets but does not explicitly confirm
+      that data was copied. A comparison of all uploads with backups showed no
+      changes; however, Luanti does not rule out that manipulated files were
+      served between 22 and 26 October. According to the notice, bringing the
+      site back was expected to take a week or more.
+sources:
+  - title: "URGENT: ContentDB security incident: 22–26 October 2026"
+    publisher: Luanti
+    url: https://blog.luanti.org/2026/10/27/contentdb-security-incident/
+    kind: organization
+    publishedOn: "2026-10-27"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: Luanti"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

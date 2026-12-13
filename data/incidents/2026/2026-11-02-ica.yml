@@ -1,0 +1,92 @@
+id: 2026-11-02-ica
+organization: ica
+title:
+  de: Manipulierte Kühl- und Gefrieranlagen in mehreren ICA-Märkten
+  en: Manipulated refrigeration and freezer systems in several ICA stores
+summary:
+  de: >-
+    Die schwedische Handelsgruppe ICA bestätigte am 2. November 2026 gegenüber
+    TV4, dass in der Nacht eine kleinere Zahl von Märkten von einem Vorfall an
+    den Kühl- und Gefrieranlagen betroffen war. Der Leiter des ICA-Marktes in
+    Sjöbo erklärte laut TV4, die Gefriergeräte seien auf plus 50 Grad gestellt
+    worden und sämtliche Kühl- und Tiefkühlware müsse entsorgt werden. Nach
+    Angaben von ICA waren die betroffenen Märkte außerhalb des zentralen
+    ICA-Netzes angebunden, die eigenen Systeme waren nicht betroffen; laut AFP
+    nutzten alle ein externes Kälteregelsystem des Herstellers Danfoss.
+    Gegenüber Cybersecurity Dive sprach ICA am 3. November 2026 von einem
+    mutmaßlichen Cyberangriff auf 23 Märkte, von denen acht Kühl- und
+    Tiefkühlware entsorgen mussten.
+  en: >-
+    The Swedish retail group ICA confirmed to TV4 on 2 November 2026 that a
+    small number of stores were affected during the night by an incident
+    involving their refrigeration and freezer systems. According to TV4, the
+    manager of the ICA store in Sjöbo said the freezers had been set to plus
+    50 degrees and all chilled and frozen goods had to be discarded.
+    According to ICA, the affected stores were connected outside ICA's central
+    network and its own systems were not affected; according to AFP, all of
+    them used an external refrigeration control system made by Danfoss. On
+    3 November 2026, ICA told Cybersecurity Dive that a suspected cyberattack
+    had affected 23 stores, eight of which had to dispose of chilled and
+    frozen products.
+disclosedOn: "2026-11-02"
+occurred:
+  from: "2026-11-01"
+  to: "2026-11-02"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Zahl der Märkte laut Cybersecurity Dive: 23, davon acht mit entsorgter
+      Ware; am 2. November sprach ICA nur von einer kleineren Zahl. Laut AFP
+      bestätigte ICA am 2. November keinen Cyberangriff und verwies an
+      Danfoss. Der Marktleiter in Sjöbo bezifferte den Wert der entsorgten
+      Ware laut TV4 auf mehrere hunderttausend Kronen; nach seinen Angaben
+      war auch der ICA-Markt in Tomelilla betroffen, der laut TV4 wegen des
+      Ausfalls geschlossen blieb. Die Mitteilung des schwedischen Nationalen
+      Cybersicherheitszentrums vom 2. November 2026 nennt keine betroffenen
+      Unternehmen. Eine von ICA selbst veröffentlichte Mitteilung lag bei der
+      Prüfung nicht vor.
+    en: >-
+      Number of stores according to Cybersecurity Dive: 23, eight of them with
+      discarded goods; on 2 November ICA spoke only of a small number.
+      According to AFP, ICA did not confirm a cyberattack on 2 November and
+      referred queries to Danfoss. According to TV4, the store manager in
+      Sjöbo put the value of the discarded goods at several hundred thousand
+      kronor; according to him, the ICA store in Tomelilla was also affected,
+      which according to TV4 remained closed because of the failure. The
+      notice of the Swedish National Cybersecurity Centre of 2 November 2026
+      does not name affected companies. No statement published by ICA itself
+      was available at the time of review.
+sources:
+  - title: "Kylar och frysar utslagna i flera matbutiker: \"Det blåser värme\""
+    publisher: TV4
+    url: https://www.tv4.se/artikel/2hn4kfNV7MvZgcIBhSX8BI/kylar-och-frysar-utslagna-i-flera-ica-butiker-vi-har-blivit-hackade
+    kind: media
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+  - title: "European authorities probe ongoing attacks targeting grocery refrigerators"
+    publisher: Cybersecurity Dive
+    url: https://www.cybersecuritydive.com/news/european-authorities-probe-attacks-grocery-refrigerators/873598/
+    kind: media
+    publishedOn: "2026-11-03"
+    accessedOn: "2026-12-13"
+  - title: "Supermarkets across Europe hit by new fridge cyberattacks"
+    publisher: NBC News
+    url: https://www.nbcnews.com/world/europe/european-supermarkets-hit-new-fridge-cyberattack-rcna606972
+    kind: media
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+  - title: "Fridge cyberattack hits supermarkets across Europe"
+    publisher: VnExpress International (AFP)
+    url: https://e.vnexpress.net/news/tech/tech-news/fridge-cyberattack-hits-supermarkets-across-europe-5139981.html
+    kind: media
+    accessedOn: "2026-12-13"
+  - title: "Cyberangrepp mot uppkopplade frys- och kylsystem"
+    publisher: Nationellt cybersäkerhetscenter (NCSC-SE)
+    url: https://www.ncsc.se/sv/aktuellt/cyberangrepp-mot-kylsystem/
+    kind: authority
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

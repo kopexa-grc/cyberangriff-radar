@@ -1,0 +1,50 @@
+id: 2026-11-11-gemeinde-hoeflein
+organization: gemeinde-hoeflein
+title:
+  de: Unbefugter Zugriff auf IT-Systeme der Gemeinde nach Phishing-Mail
+  en: Unauthorized access to the municipality's IT systems after a phishing email
+summary:
+  de: >-
+    Der Bürgermeister der Gemeinde Höflein im Bezirk Bruck an der Leitha warnte
+    laut Heute am 11. November 2026 auf Facebook vor einem Hackerangriff. Dem
+    Bericht zufolge gaben Mitarbeiter nach einer Phishing-Mail, die als
+    Nachricht der Donau Niederösterreich Tourismus GmbH auftrat, ihre
+    Zugangsdaten ein, woraufhin Angreifer in die IT-Systeme der Gemeinde
+    eindrangen. Nach bisherigem Informationsstand wurden E-Mail-Adressen und
+    Passwörter der Gemeindeverwaltung abgegriffen. Hinweise auf einen Diebstahl
+    persönlicher Daten von Bürgern gab es laut Heute zunächst nicht.
+  en: >-
+    According to Heute, the mayor of the municipality of Höflein in the
+    district of Bruck an der Leitha warned of a hacker attack on Facebook on 11
+    November 2026. According to the report, employees entered their login
+    credentials after a phishing email posing as a message from Donau
+    Niederösterreich Tourismus GmbH, whereupon attackers entered the
+    municipality's IT systems. According to the information available so far,
+    email addresses and passwords of the municipal administration were
+    obtained. According to Heute, there were initially no indications that
+    personal data of citizens had been stolen.
+disclosedOn: "2026-11-11"
+attackTypes: [unauthorized-access, data-breach]
+vector: phishing
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Heute beschreibt den Ablauf für Höflein und Prellenkirchen gemeinsam und
+      beruft sich dabei auf die NÖN. Den Zeitpunkt des Eindringens und die Zahl
+      der betroffenen Konten nennt der Bericht nicht. Eine eigene Mitteilung
+      der Gemeinde lag bei der Prüfung nicht vor.
+    en: >-
+      Heute describes the course of events for Höflein and Prellenkirchen
+      together, citing NÖN. The report does not state when the intrusion took
+      place or how many accounts are affected. No statement by the municipality
+      itself was available when the record was checked.
+sources:
+  - title: "Hacker-Alarm! Gleich mehrere Gemeinden betroffen"
+    publisher: Heute
+    url: https://www.heute.at/s/hacker-alarm-gleich-mehrere-gemeinden-betroffen-120283988
+    kind: media
+    publishedOn: "2026-11-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

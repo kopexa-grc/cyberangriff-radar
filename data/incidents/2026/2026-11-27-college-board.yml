@@ -1,0 +1,74 @@
+id: 2026-11-27-college-board
+organization: college-board
+title:
+  de: Unbefugter Zugriff auf Systeme zur Kontoerstellung und Kontodaten von Nutzern
+  en: Unauthorized access to account creation systems and account data of users
+summary:
+  de: >-
+    Das College Board, das unter anderem den Hochschulzugangstest SAT
+    ausrichtet, teilte am 27. November 2026 mit, unbefugte Aktivitäten
+    festgestellt zu haben, die bestimmte Nutzerkonten und Produkte betreffen.
+    Nach Angaben der Organisation verschafften sich die Angreifer Zugriff auf
+    die Systeme, über die Schüler und Fachkräfte neue Konten anlegen, konnten
+    grundlegende Kontodaten eines Teils der Nutzer einsehen und in einigen
+    Fällen das Zurücksetzen von Passwörtern auslösen. Nach vorläufiger
+    Einschätzung des College Board kamen dabei KI-Werkzeuge zum Einsatz. Neue
+    Konten konnten zunächst nicht angelegt werden, und der Dienst CSS Profile
+    für Anträge auf Studienfinanzierung war nicht verfügbar. Hinweise auf
+    einen Zugriff auf den Bestand an Testergebnissen und Testinhalten gibt es
+    nach Angaben der Organisation nicht; sie informierte die
+    Bundesstrafverfolgungsbehörden.
+  en: >-
+    The College Board, which among other things administers the SAT college
+    admission test, announced on 27 November 2026 that it had identified
+    unauthorized activity affecting certain user accounts and products.
+    According to the organization, the attackers gained access to the systems
+    that students and professionals use to create new accounts, were able to
+    view basic account information of a subset of users and in some cases
+    initiated password resets. According to the College Board's preliminary
+    assessment, AI tools were used. New accounts could initially not be
+    created, and the CSS Profile service for financial aid applications was
+    unavailable. According to the organization, there is no evidence of access
+    to its repository of test scores and content; it notified federal law
+    enforcement authorities.
+disclosedOn: "2026-11-27"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen und den Zeitpunkt des Angriffs nennt das
+      College Board nicht; die Untersuchung, auch zu den Auswirkungen auf
+      personenbezogene Daten, lief am 10. Dezember 2026 noch. Die
+      Kontoerstellung für Schüler war nach Angaben der Organisation ab dem 11.
+      Dezember 2026 wieder möglich; CSS Profile und der Dienst IDOC waren zu
+      diesem Zeitpunkt noch nicht wiederhergestellt. Laut Privacy Guides
+      fanden die Angreifer mit KI-Werkzeugen eine Schwachstelle in der
+      Anmeldeseite für Fachkräfte-Konten, betroffen seien Angaben wie Namen
+      und E-Mail-Adressen, und Schüler hätten an Thanksgiving unerwartete
+      Passwortänderungen gemeldet.
+    en: >-
+      The College Board does not state a number of people affected or the time
+      of the attack; the investigation, including into the impact on personal
+      information, was still ongoing on 10 December 2026. According to the
+      organization, students were able to create accounts again from 11
+      December 2026; CSS Profile and the IDOC service had not yet been
+      restored at that time. According to Privacy Guides, the attackers used
+      AI tools to find a vulnerability in the signup page for professional
+      accounts, information such as names and email addresses is affected, and
+      students reported unexpected password changes on Thanksgiving.
+sources:
+  - title: "College Board Security Incident: Latest Updates"
+    publisher: College Board
+    url: https://newsroom.collegeboard.org/securityupdate
+    kind: organization
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+  - title: "Data Breach Roundup (Nov 27 - Dec 3, 2026)"
+    publisher: Privacy Guides
+    url: https://www.privacyguides.org/news/2026/12/04/data-breach-roundup-nov-27-dec-3-2026/
+    kind: media
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

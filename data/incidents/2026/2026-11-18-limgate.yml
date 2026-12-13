@@ -1,0 +1,84 @@
+id: 2026-11-18-limgate
+organization: limgate
+title:
+  de: Schadsoftware-Befall eines Entwicklungsrechners mit Einwohnerdaten japanischer Kommunen
+  en: Malware infection of a development computer holding resident data of Japanese municipalities
+summary:
+  de: >-
+    Die Gemeinde Shintoku auf Hokkaido teilte am 18. November 2026 mit, dass
+    auf einem Rechner des Unternehmens Limgate, eines Partnerunternehmens
+    ihres Auftragnehmers GIS Hokkaido, Spuren der Schadsoftware K2F gefunden
+    wurden und Einwohnerdaten abgeflossen sein können. Nach Angaben der Stadt
+    Rumoi wurde ein Entwicklungsrechner von Limgate zwischen der Nacht des
+    2. November und dem 3. November 2026 mit der datenstehlenden Schadsoftware
+    K2F infiziert; Limgate entdeckte die Spuren am 4. November 2026 und
+    trennte den Rechner vom Netz. Nach Angaben der Stadt Rumoi waren auf
+    dem Rechner auch nach Vertragsende noch personenbezogene Daten aus ihrem
+    Auftrag an GIS Hokkaido gespeichert. Beide Kommunen
+    erklärten, dass ein Abfluss oder Missbrauch der Daten bislang nicht
+    festgestellt wurde; die Untersuchung dauerte an.
+  en: >-
+    The town of Shintoku in Hokkaido announced on 18 November 2026 that
+    traces of the K2F malware had been found on a computer of the company
+    Limgate, a partner company of its contractor GIS Hokkaido, and that
+    resident data may have been leaked. According to the city of Rumoi, a
+    development computer of Limgate was infected with the information-stealing
+    malware K2F between the night of 2 November and 3 November 2026; Limgate
+    discovered the traces on 4 November 2026 and disconnected the computer
+    from the network. According to the city of Rumoi, personal data from
+    its contract with GIS Hokkaido was still stored on the computer after the
+    contract had ended.
+    Both municipalities stated that no leak or misuse of the data had been
+    found so far; the investigation was continuing.
+disclosedOn: "2026-11-18"
+occurred:
+  from: "2026-11-02"
+  to: "2026-11-03"
+attackTypes: [malware]
+status: reported
+impact:
+  note:
+    de: >-
+      Ein Abfluss ist nicht bestätigt. Möglicherweise betroffen laut Stadt
+      Rumoi: bis zu 71.002 Datensätze des Einwohnerregisters und bis zu 4.503
+      Datensätze unterstützungsbedürftiger Personen. Laut Gemeinde Shintoku:
+      6.001 Datensätze des Einwohnerregisters, 986 Datensätze von Personen mit
+      Unterstützungsbedarf bei Evakuierungen und laut zweiter Mitteilung vom
+      20. November 2026 124 Datensätze zu leerstehenden Häusern. Die
+      individuelle Nummer (My Number) ist nach Angaben beider Kommunen nicht
+      enthalten. Eine Gesamtzahl nennt keine Quelle.
+    en: >-
+      A leak is not confirmed. Possibly affected according to the city of
+      Rumoi: up to 71,002 records of the resident register and up to 4,503
+      records of persons in need of support. According to the town of
+      Shintoku: 6,001 records of the resident register, 986 records of persons
+      needing support in evacuations and, according to the second notice of
+      20 November 2026, 124 records on vacant houses. According to both
+      municipalities, the individual number (My Number) is not included. No
+      source gives a total.
+related:
+  - organization: gis-hokkaido
+    role: customer
+  - organization: town-of-shintoku
+    role: customer
+  - organization: city-of-rumoi
+    role: customer
+sources:
+  - title: "個人情報漏えいの可能性に関するお知らせ"
+    publisher: Town of Shintoku
+    url: https://www.shintoku-town.jp/oshirase/3675/
+    kind: related-party
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+  - title: "個人情報漏えいのおそれについて"
+    publisher: City of Rumoi
+    url: https://www.e-rumoi.jp/soumu/page11_00252.html
+    kind: related-party
+    accessedOn: "2026-12-13"
+  - title: "個人情報漏えいの可能性に関するお知らせ（第2報）"
+    publisher: Town of Shintoku
+    url: https://www.shintoku-town.jp/oshirase/3677/
+    kind: related-party
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

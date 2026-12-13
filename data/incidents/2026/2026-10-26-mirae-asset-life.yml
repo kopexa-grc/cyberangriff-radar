@@ -1,0 +1,70 @@
+id: 2026-10-26-mirae-asset-life
+organization: mirae-asset-life
+title:
+  de: Cyberangriff auf Mirae Asset Life mit Abfluss von Kundendaten
+  en: Cyberattack on Mirae Asset Life with leak of customer data
+summary:
+  de: >-
+    Der südkoreanische Lebensversicherer Mirae Asset Life stellte nach eigenen
+    Angaben am 25. Oktober 2026 Auffälligkeiten in einem Teil seiner Systeme
+    fest und erkannte einen Cyberangriff. Am frühen Morgen des 26. Oktober 2026
+    bestätigte das Unternehmen den Abfluss personenbezogener Daten eines Teils
+    seiner Kunden. Je nach Kunde betroffen sind unter anderem Namen,
+    Einwohnerregistrierungsnummern, Geburtsdaten, Kontaktdaten, Bankname und
+    Kontonummern, Unterschriften und Führerscheinkopien, außerdem Namen,
+    Personalnummern, Abteilungen, E-Mail-Adressen und Mobilfunknummern von
+    Beschäftigten. Das Unternehmen sperrte die angreifenden IP-Adressen,
+    verkürzte die Betriebszeiten seines Kundenportals M-LIFE und schränkte
+    den Zugriff aus dem Ausland ein. Laut Economic Review waren das
+    Antragssystem und ein Teil der Website betroffen.
+  en: >-
+    According to its own statement, the South Korean life insurer Mirae Asset
+    Life noticed anomalies in part of its systems on 25 October 2026 and
+    identified a cyberattack. In the early morning of 26 October 2026, the
+    company confirmed the leak of personal data of some of its customers.
+    Depending on the customer, the data includes names, resident registration
+    numbers, dates of birth, contact details, bank name and account numbers,
+    signatures and copies of driving licences, as well as names, employee
+    numbers, departments, email addresses and mobile phone numbers of
+    employees. The company blocked the attacking IP addresses, shortened the
+    operating hours of its customer portal M-LIFE and restricted access from
+    abroad. According to Economic Review, the subscription system and part of
+    the website were affected.
+disclosedOn: "2026-10-26"
+occurred:
+  from: "2026-10-25"
+attackTypes: [data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung des Unternehmens trägt kein Datum; als Tag der
+      Bekanntgabe ist der 26. Oktober 2026 angesetzt, an dem das Unternehmen
+      den Datenabfluss nach eigenen Angaben bestätigte. Eine Zahl der
+      Betroffenen nennt keine Quelle, die Mitteilung spricht von einem Teil
+      der Kunden. Die Art des Angriffs und den Angreifer nennen die Quellen
+      nicht. Laut Economic Review schloss das Unternehmen seine Website
+      zeitweise, und es handelt sich um den ersten gemeldeten Fall eines
+      Datenabflusses durch Hacking in der Versicherungsbranche des Landes.
+    en: >-
+      The company's notice bears no date; the day of disclosure is set to 26
+      October 2026, on which the company confirmed the data leak according to
+      its own statement. No source gives a number of affected people; the
+      notice speaks of some customers. The sources do not state the type of
+      attack or the attacker. According to Economic Review, the company
+      temporarily closed its website, and this is the first reported case of
+      a data leak caused by hacking in the country's insurance industry.
+sources:
+  - title: "침해사고에 따른 개인(신용)정보 유출 안내 및 사과드립니다"
+    publisher: Mirae Asset Life Insurance
+    url: https://life.miraeasset.com
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "AI 해킹에 뚫린 한국 \"은행·공장·쇼핑몰 가리지 않았다\""
+    publisher: Economic Review
+    url: https://www.econovill.com/news/articleView.html?idxno=759913
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

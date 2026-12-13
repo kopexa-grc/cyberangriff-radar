@@ -1,0 +1,82 @@
+id: 2026-06-15-irhythm
+organization: irhythm
+title:
+  de: Diebstahl von Patientendaten aus extern gehosteten Geschäftsanwendungen
+  en: Theft of patient data from third-party-hosted business applications
+summary:
+  de: >-
+    Der Medizintechnik-Anbieter iRhythm meldete am 15. Juni 2026 in einer
+    Pflichtmitteilung an die US-Börsenaufsicht SEC, am 8. Juni 2026 unbefugte
+    Aktivitäten in bestimmten von Dritten gehosteten Geschäftsanwendungen
+    festgestellt zu haben. Am 9. Juni 2026 meldete sich nach Angaben des
+    Unternehmens ein Angreifer, der behauptete, unter anderem
+    Patientengesundheitsdaten erlangt zu haben, und Geld dafür forderte, sie
+    nicht zu veröffentlichen. Die Daten wurden laut der Mitteilung durch
+    Social Engineering erlangt. Nach Angaben des Unternehmens vom 2. Oktober
+    2026 wurden die Daten zwischen dem 3. und 8. Juni 2026 abgerufen und
+    heruntergeladen; betroffen sind Namen, Kontaktdaten, Geburtsdaten,
+    Patientenkonto-, Geräteserien- und Versicherungsnummern sowie
+    Behandlungsdaten. Seit dem 2. Oktober 2026 benachrichtigt iRhythm die
+    Betroffenen. Produkte sowie klinische und medizintechnische Systeme sind
+    nach Angaben des Unternehmens nicht betroffen.
+  en: >-
+    The medical technology company iRhythm reported in a mandatory filing with
+    the US Securities and Exchange Commission on 15 June 2026 that it had
+    identified unauthorized activity in certain third-party-hosted business
+    applications on 8 June 2026. According to the company, a threat actor
+    made contact on 9 June 2026, claimed to have obtained patient health
+    information among other data and demanded payment for not publishing it.
+    According to the filing, the data was obtained through social
+    engineering. According to the company's notice of 2 October 2026, the data
+    was accessed and downloaded between 3 and 8 June 2026; names, contact
+    details, dates of birth, patient account numbers, device serial numbers,
+    insurance numbers and dates of service are affected. iRhythm has been
+    notifying those affected since 2 October 2026. According to the company,
+    products and clinical and medical device systems are not affected.
+disclosedOn: "2026-06-15"
+occurred:
+  from: "2026-06-03"
+  to: "2026-06-08"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: confirmed
+impact:
+  peopleAffected: 8179772
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen selbst nennt keine Zahl. Die Zahl von 8.179.772
+      Betroffenen stammt laut CyberInsider aus dem Meldeportal der
+      US-Gesundheitsbehörde HHS (Office for Civil Rights). Ob eine Zahlung
+      erfolgte, nennen die Quellen nicht. Nach Angaben des Unternehmens gibt
+      es keine Hinweise auf Identitätsdiebstahl mit den Daten. Ein Teil der
+      Benachrichtigungsschreiben vom Oktober 2026 wurde laut Unternehmen mit
+      fehlerhaften Angaben versandt.
+    en: >-
+      The company itself gives no figure. According to CyberInsider, the
+      figure of 8,179,772 affected people comes from the breach portal of the
+      US Department of Health and Human Services (Office for Civil Rights).
+      The sources do not say whether a payment was made. According to the
+      company, there is no evidence of identity theft involving the data.
+      According to the company, some of the notification letters of October
+      2026 were sent with incorrect information.
+sources:
+  - title: "Form 8-K, Item 1.05 Material Cybersecurity Incidents"
+    publisher: iRhythm Holdings (SEC EDGAR)
+    url: https://www.sec.gov/Archives/edgar/data/1388658/000138865826000055/irtc-20260610.htm
+    kind: organization
+    publishedOn: "2026-06-15"
+    accessedOn: "2026-12-13"
+  - title: "Notice of Data Event"
+    publisher: iRhythm Technologies
+    url: https://www.irhythmtech.com/us/en/who-we-are/news-events/notice-of-data-event
+    kind: organization
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+  - title: "iRhythm's June data breach has impacted over 8.18 million people"
+    publisher: CyberInsider
+    url: https://cyberinsider.com/irhythm-data-breach-8-million-people/
+    kind: media
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

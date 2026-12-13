@@ -1,0 +1,101 @@
+id: 2026-10-17-fftir
+organization: fftir
+title:
+  de: Unbefugter Zugriff auf Daten von Lizenznehmern der Fédération Française de Tir
+  en: Unauthorized access to data of licence holders of the Fédération Française de Tir
+summary:
+  de: >-
+    Am Abend des 17. Oktober 2026 gab ein Angreifer im Internet bekannt, Daten
+    des französischen Schießsportverbands Fédération Française de Tir (FFTir)
+    zu besitzen, und bot sie zum Verkauf an. Der Verband bestätigte in einer
+    auf den 22. Oktober 2026 datierten Mitteilung einen Angriff zwischen dem
+    12. und 15. Oktober 2026: Der Angreifer meldete sich nach Angaben des
+    Verbands mit Konten von Lizenznehmern, deren Zugangsdaten er erlangt oder
+    erraten hatte, im Mitgliederbereich EDEN an, sah Daten anderer
+    Lizenznehmer ein und fragte parallel die Lizenzprüfung der Website Cibles
+    Couleurs massenhaft ab. Betroffen sind bei den meisten aktuellen und
+    früheren Lizenznehmern Name, Vorname, Verein, Altersklasse und
+    gegebenenfalls Angaben zum Leistungsabzeichen und zu einer
+    Handisport-Ausübung; hinzu kommen Passfotos und hochgeladene Dokumente,
+    darunter ärztliche Bescheinigungen. Passwörter und Bankdaten sind nach
+    Angaben des Verbands nicht betroffen, Angaben zum Waffenbesitz hält er
+    nicht vor. Der Verband erstattete am 16. Oktober 2026 Anzeige und
+    informierte unter anderem die ANSSI und die CNIL.
+  en: >-
+    On the evening of 17 October 2026, an attacker announced on the internet
+    that he held data of the French shooting sports federation Fédération
+    Française de Tir (FFTir) and offered it for sale. In a notice dated 22
+    October 2026, the federation confirmed an attack between 12 and 15
+    October 2026: according to the federation, the attacker logged in to the
+    EDEN member area with accounts of licence holders whose credentials he
+    had obtained or guessed, viewed data of other licence holders and, in
+    parallel, mass-queried the licence verification function of the Cibles
+    Couleurs website. For most current and former licence holders, surname,
+    first name, club, age category and, where applicable, details of the
+    proficiency grade and of a para-sport practice are affected; in addition
+    there are identity photos and uploaded documents, including medical
+    certificates. According to the federation, passwords and bank details are
+    not affected, and it does not hold information on firearm ownership. The
+    federation filed a complaint on 16 October 2026 and notified, among
+    others, the ANSSI and the CNIL.
+disclosedOn: "2026-10-17"
+occurred:
+  from: "2026-10-12"
+  to: "2026-10-15"
+attackTypes: [data-breach, account-takeover, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Gesamtzahl der Betroffenen nennt der Verband nicht. Er nennt rund
+      64.000 Passfotos und knapp 19.000 hochgeladene Dokumente; bei 55
+      Lizenznehmern wurde die vollständige Akte kopiert. Laut Cyberattaque.org
+      beansprucht der Angreifer, der unter dem Namen ChimeraZ auftritt, ein
+      Archiv von 40 GB mit 988.569 Zeilen zu 586.854 Personen; diese Zahlen
+      hat der Verband nicht bestätigt. Die zum Verkauf angebotene Datei
+      enthält nach Angaben des Verbands bei einigen Einträgen auch eine
+      Postanschrift, die die beiden betroffenen Websites nicht ausgaben; ihre
+      Herkunft wird untersucht. Am Wochenende der Veröffentlichung versuchte
+      der Angreifer laut Verband erneut, in die Website Cibles Couleurs
+      einzudringen, die daraufhin geschlossen wurde. Ein früherer Angriff auf
+      die Lizenzverwaltung ITAC im Oktober 2025 ist ein eigener Vorfall.
+    en: >-
+      The federation does not give a total number of people affected. It
+      states about 64,000 identity photos and nearly 19,000 uploaded
+      documents; for 55 licence holders the complete file was copied.
+      According to Cyberattaque.org, the attacker, who uses the name ChimeraZ,
+      claims an archive of 40 GB with 988,569 rows on 586,854 people; the
+      federation has not confirmed these figures. According to the
+      federation, the file offered for sale also contains a postal address
+      for some entries, which the two affected websites did not return; its
+      origin is being investigated. On the weekend of the publication, the
+      attacker again tried to break into the Cibles Couleurs website,
+      according to the federation, which was then closed. An earlier attack
+      on the licence management application ITAC in October 2025 is a
+      separate incident.
+sources:
+  - title: "Communication relative à une cyberattaque"
+    publisher: Fédération Française de Tir
+    url: https://www.fftir.org/communication-cyberattaque/
+    kind: organization
+    publishedOn: "2026-10-22"
+    accessedOn: "2026-12-13"
+  - title: "Fédération Française de Tir: L'attaque informatique contre la Fédération (Bildschirmfoto des Schreibens an Lizenznehmer)"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/fftir-1.png
+    kind: researcher
+    accessedOn: "2026-12-13"
+  - title: "FFTir : 40 Go de données revendiqués, 586 854 personnes et des certificats médicaux dans les fichiers"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/fftir-40-go-de-donnees-revendiques-586-854-personnes-et-des-certificats-medicaux-dans-les-fichiers/
+    kind: media
+    publishedOn: "2026-10-17"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattaques du 17 octobre : des pirates revendiquent des millions de données françaises"
+    publisher: Solutions Numériques
+    url: https://www.solutions-numeriques.com/cyberattaques-du-17-octobre-des-pirates-revendiquent-des-millions-de-donnees-francaises/
+    kind: media
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,77 @@
+id: 2026-11-13-neowing
+organization: neowing
+title:
+  de: Unbefugter Zugriff auf die Onlineshops Neowing und CDJapan
+  en: Unauthorized access to the online shops Neowing and CDJapan
+summary:
+  de: >-
+    Neowing, Betreiber der Onlineshops Neowing und CDJapan, machte am 13.
+    November 2026 einen unbefugten Zugriff bekannt. Nach dem zweiten Bericht
+    vom 18. November 2026 nutzten Angreifer am 5. November 2026 eine
+    SQL-Injection-Schwachstelle auf der Produktbildseite aus. Am 6. November
+    2026 flossen aus der Datenbank Daten von 791.111 Mitgliedern mit
+    Kartenregistrierung ab, darunter 360.538 Kreditkartendatensätze; die
+    Karten sind nach Angaben des Unternehmens alle abgelaufen. Vom 6. bis zum
+    13. November 2026 war zudem die Eingabeseite für Kreditkarten mit einem
+    Skimming-Skript manipuliert. Das Unternehmen meldete den Vorfall der
+    japanischen Datenschutzkommission, Datenschutzbehörden unter anderem in
+    der EU und im Vereinigten Königreich sowie der Polizei.
+  en: >-
+    Neowing, operator of the online shops Neowing and CDJapan, disclosed
+    unauthorized access on 13 November 2026. According to the second report of
+    18 November 2026, attackers exploited an SQL injection vulnerability on
+    the product image page on 5 November 2026. On 6 November 2026, data of
+    791,111 members with a card registration was extracted from the database,
+    including 360,538 credit card records; according to the company, all of
+    these cards have expired. From 6 to 13 November 2026, the credit card
+    entry page was also tampered with by a skimming script. The company
+    reported the incident to the Japanese Personal Information Protection
+    Commission, to data protection authorities including those in the EU and
+    the United Kingdom, and to the police.
+disclosedOn: "2026-11-13"
+occurred:
+  from: "2026-11-05"
+  to: "2026-11-13"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  peopleAffected: 791111
+  dataExfiltrated: true
+  note:
+    de: >-
+      Aus der Datenbank flossen Namen, E-Mail-Adressen, Telefonnummern,
+      Teiladressen sowie Kartennummern, Ablaufdaten und Karteninhabernamen ab,
+      keine Sicherheitscodes. Die manipulierte Karteneingabeseite wurde
+      1.241-mal angezeigt (1.152-mal bei CDJapan, 89-mal im japanischen Shop);
+      in 490 Fällen wurden Kartendaten einschließlich Sicherheitscode
+      abgeschickt, deren Abfluss das Unternehmen für wahrscheinlich hält.
+      Betroffen waren nur Bestellungen am PC.
+    en: >-
+      Names, email addresses, phone numbers, partial addresses and card
+      numbers, expiry dates and cardholder names were extracted from the
+      database, but no security codes. The tampered card entry page was
+      displayed 1,241 times (1,152 times on CDJapan, 89 times in the Japanese
+      shop); in 490 cases card data including the security code was
+      submitted, which the company considers likely to have been leaked. Only
+      orders placed on a PC were affected.
+sources:
+  - title: "当社サービスにおける個人情報漏えいに関するご報告とお詫び（第2報）"
+    publisher: Neowing
+    url: https://www.neowing.co.jp/info/20261118_c
+    kind: organization
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+  - title: "Notice Regarding the Potential Leakage of Personal Information (Second Report)"
+    publisher: CDJapan
+    url: https://www.cdjapan.co.jp/info/20261118
+    kind: organization
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+  - title: "Online Retailer CDJapan Confirms Potential Customer Information Leaks Caused by Unauthorized Access"
+    publisher: Anime News Network
+    url: https://www.animenewsnetwork.com/news/2026-11-18/online-retailer-cdjapan-confirms-potential-customer-information-leaks-caused-by-unauthorized-access/.243951
+    kind: media
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

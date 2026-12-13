@@ -1,0 +1,119 @@
+id: 2026-10-16-91app
+organization: 91app
+title:
+  de: Unbefugter Zugriff auf eine Bestelldatenbank von 91APP
+  en: Unauthorized access to an order database of 91APP
+summary:
+  de: >-
+    Der taiwanische E-Commerce-Dienstleister 91APP teilte am 16. Oktober 2026
+    mit, dass eine Datenbank seiner Commerce Cloud automatisiert angegriffen
+    und ein Teil der Informationen unrechtmäßig abgerufen wurde. Nach Angaben
+    des Unternehmens begann der Zugriff am 3. Oktober 2026 und wurde am 14.
+    Oktober 2026 unterbunden. Die Angreifer gelangten demnach über eine nicht
+    rechtzeitig geschlossene Schwachstelle im Drittanbieter-Werkzeug Appsmith
+    in das interne Netz und fanden im internen GitLab einen Schlüssel zu einer
+    Bestelldatenbank. Am 29. Oktober 2026 nannte 91APP als größtmöglichen
+    Umfang 4.798.255 Verbraucher und 1.329 Marken; betroffen sein können Name,
+    Telefonnummer, Lieferadresse, E-Mail-Adresse und Bestelldaten aus
+    Online-Bestellungen vom 4. April 2025 bis zum 14. Oktober 2026, nicht aber
+    Passwörter, Kreditkarten- oder Zahlungsdaten. Das Digitalministerium
+    erklärte am 20. Oktober 2026 nach einer Verwaltungsprüfung, dass ein Teil
+    der Daten ohne Berechtigung abgerufen wurde.
+  en: >-
+    The Taiwanese e-commerce service provider 91APP announced on 16 October
+    2026 that a database of its Commerce Cloud had been hit by an automated
+    attack and that some information had been illegally retrieved. According
+    to the company, the access began on 3 October 2026 and was blocked on 14
+    October 2026. According to the company, the attackers entered the internal
+    network through a vulnerability in the third-party tool Appsmith that had
+    not been patched in time and found a key to an order database in the
+    internal GitLab. On 29 October 2026, 91APP gave 4,798,255 consumers and
+    1,329 brands as the maximum possible scope; name, phone number, delivery
+    address, email address and order records from online orders placed between
+    4 April 2025 and 14 October 2026 may be affected, but not passwords,
+    credit card or payment data. After an administrative inspection, the
+    Ministry of Digital Affairs stated on 20 October 2026 that some data had
+    been retrieved without authorization.
+disclosedOn: "2026-10-16"
+occurred:
+  from: "2026-10-03"
+  to: "2026-10-14"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      91APP nennt 4.798.255 Verbraucher und 1.329 Marken als größtmöglichen
+      Umfang, weil sich die tatsächlich abgerufenen Bestellungen nicht
+      bestimmen lassen; nach Angaben des Unternehmens bedeutet das nicht, dass
+      die Daten jedes dieser Verbraucher abgeflossen sind. Das Unternehmen
+      spricht von einem KI-gestützten automatisierten Angriffswerkzeug namens
+      ARTEX; einen Angreifer nennt keine Quelle. Laut 91APP meldete am 4.
+      Oktober 2026 erstmals ein Kunde, dass Verbraucher Betrugsnachrichten
+      erhalten hatten. Als betroffene Kunden nennt People News unter anderem
+      Taiwan FamilyMart, MUJI Taiwan und Kang Na Hsiung. 91APP nimmt bis zum
+      1. Februar 2027 Entschädigungsanträge an; Beträge nennen die Quellen
+      nicht.
+    en: >-
+      91APP gives 4,798,255 consumers and 1,329 brands as the maximum possible
+      scope because the orders actually retrieved cannot be determined;
+      according to the company, this does not mean that the data of each of
+      these consumers was leaked. The company speaks of an AI-based automated
+      attack tool called ARTEX; no source names an attacker. According to
+      91APP, a customer first reported on 4 October 2026 that consumers had
+      received scam messages. People News names Taiwan FamilyMart, MUJI Taiwan
+      and Kang Na Hsiung among the affected customers. 91APP accepts
+      compensation applications until 1 February 2027; the sources do not
+      state amounts.
+related:
+  - organization: taiwan-familymart
+    role: customer
+  - organization: muji-taiwan
+    role: customer
+  - organization: kang-na-hsiung
+    role: customer
+sources:
+  - title: "【91APP資安調查】本公司Commerce Cloud資料庫受到自動化攻擊事件說明"
+    publisher: 91APP
+    url: https://91app.com/blog/91app-202610-security/
+    kind: organization
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+  - title: "資安事件說明"
+    publisher: 91APP
+    url: https://91app.com/91app-202610-security-incident/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "91APP公布《91APP被駭事件：25天調查報告》"
+    publisher: 91APP
+    url: https://91app.com/blog/91app-202610-security-incident-2/
+    kind: organization
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "91APP資料庫遭未授權存取　數發部：釐清個資影響範圍"
+    publisher: 中央社 (CNA)
+    url: https://www.cna.com.tw/news/afe/202610200334.aspx
+    kind: media
+    publishedOn: "2026-10-20"
+    accessedOn: "2026-12-13"
+  - title: "91APP公布遭自動化攻擊階段調查　承諾補償消費者財損"
+    publisher: 中央社 (CNA)
+    url: https://www.cna.com.tw/news/afe/202610220434.aspx
+    kind: media
+    publishedOn: "2026-10-22"
+    accessedOn: "2026-12-13"
+  - title: "91APP：被駭事件恐影響479萬消費者　開放補償申請"
+    publisher: 中央社 (CNA)
+    url: https://www.cna.com.tw/news/afe/202610290355.aspx
+    kind: media
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "電商個資風暴1》480萬人恐受波及！全家、無印良品中招　91APP賠償壓力升高"
+    publisher: 民報 (People News)
+    url: https://www.peoplenews.tw/?p=64403
+    kind: media
+    publishedOn: "2026-11-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

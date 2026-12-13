@@ -1,0 +1,64 @@
+id: 2026-11-24-locservice
+organization: locservice
+title:
+  de: Unbefugter Zugriff auf Nutzerdaten der Vermietungsplattform LocService
+  en: Unauthorized access to user data of the rental platform LocService
+summary:
+  de: >-
+    Am 24. November 2026 berichtete Cyberattaque.org über eine E-Mail, mit der
+    Gobocom, der Betreiber der französischen Vermietungsplattform LocService,
+    Nutzer über einen Cyberangriff informierte. Demnach nutzte ein Angreifer
+    eine Sicherheitslücke in einem internen IT-Werkzeug aus, griff auf einen
+    Teil der Datenbanken zu und kopierte Daten. Der Angriff wurde laut der
+    E-Mail am 30. Oktober 2026 entdeckt; am 2. November 2026 stand fest, dass
+    personenbezogene Daten betroffen sind. Kopiert wurden Namen,
+    E-Mail-Adressen, Telefonnummern, Rechnungsdaten, IP-Adressen,
+    Profilangaben und Freigabelinks zu Mietunterlagen bei DossierFacile.
+    Passwörter und Bankverbindungen wurden nach Angaben des Unternehmens nicht
+    abgegriffen.
+  en: >-
+    On 24 November 2026, Cyberattaque.org reported on an email in which
+    Gobocom, the operator of the French rental platform LocService, informed
+    users about a cyberattack. According to it, an attacker exploited a
+    security flaw in an internal IT tool, accessed part of the databases and
+    copied data. According to the email, the attack was detected on 30 October
+    2026; on 2 November 2026 it was established that personal data is
+    affected. Names, email addresses, phone numbers, billing data, IP
+    addresses, profile information and sharing links to rental files at
+    DossierFacile were copied. According to the company, passwords and bank
+    details were not obtained.
+disclosedOn: "2026-11-24"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Personen nennen die Quellen nicht. Laut
+      Cyberattaque.org wurden die Freigabelinks kopiert, nicht die bei
+      DossierFacile abgelegten Dokumente. Wann der Angriff begann und wann die
+      E-Mail an die Nutzer verschickt wurde, nennen die Quellen nicht. Eine
+      eigene Veröffentlichung des Unternehmens lag nicht vor; die Angaben
+      stammen aus der E-Mail, von der Cyberattaque.org eine Kopie erhielt.
+    en: >-
+      The sources do not state the number of people affected. According to
+      Cyberattaque.org, the sharing links were copied, not the documents stored
+      at DossierFacile. The sources do not state when the attack began or when
+      the email was sent to users. No publication by the company itself was
+      available; the information comes from the email, of which
+      Cyberattaque.org obtained a copy.
+sources:
+  - title: "LocService confirme une cyberattaque : des liens vers les dossiers de location exposés"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/locservice-confirme-une-cyberattaque-des-liens-vers-les-dossiers-de-location-exposes/
+    kind: media
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+  - title: "LocService : une faille dans un outil interne, des coordonnées et des liens de dossiers DossierFacile copiés"
+    publisher: Leto
+    url: https://www.leto.legal/news/locservice-gobocom-cyberattaque-liens-dossierfacile-copies-2026
+    kind: media
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

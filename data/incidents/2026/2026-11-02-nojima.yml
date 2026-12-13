@@ -1,0 +1,64 @@
+id: 2026-11-02-nojima
+organization: nojima
+title:
+  de: Unbefugter Zugriff auf die Mitgliederverwaltung von Nojima Online
+  en: Unauthorized access to the member management system of Nojima Online
+summary:
+  de: >-
+    Der japanische Elektronikhändler Nojima teilte am 2. November 2026 mit,
+    dass Dritte unbefugt auf das Mitgliederverwaltungssystem seines
+    Onlineshops Nojima Online zugegriffen haben und Mitgliederdaten
+    abgeflossen sind. Nach Angaben des Unternehmens wurde der Zugriff am
+    1. November 2026 festgestellt; betroffen sind Nojima Online und die
+    Ankaufseite für gebrauchte Smartphones mit rund 7 Millionen Datensätzen.
+    Dazu gehören Namen, Geburtsdaten, Geschlecht, Adressen, Telefonnummern,
+    Login-Kennungen, verschlüsselte Passwörter und E-Mail-Adressen;
+    Kreditkartendaten speichert das Unternehmen auf beiden Seiten nach eigenen
+    Angaben nicht. Nojima nahm beide Seiten vorübergehend außer Betrieb und
+    wandte sich an die zuständige Polizeidienststelle.
+  en: >-
+    The Japanese electronics retailer Nojima announced on 2 November 2026 that
+    third parties had gained unauthorized access to the member management
+    system of its online shop Nojima Online and that member data had been
+    leaked. According to the company, the access was detected on
+    1 November 2026; Nojima Online and the buyback site for used smartphones
+    are affected, with about 7 million records. These include names, dates of
+    birth, gender, addresses, telephone numbers, login IDs, encrypted
+    passwords and email addresses; according to the company, it does not store
+    credit card data on either site. Nojima temporarily took both sites out of
+    operation and contacted the competent police station.
+disclosedOn: "2026-11-02"
+occurred:
+  from: "2026-11-01"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt rund 7 Millionen Datensätze; die Zahl ist gerundet
+      und enthält keine ausgetretenen Mitglieder. Ob es zu Missbrauch oder
+      Folgeschäden kam, wurde laut Mitteilung noch untersucht. Die Meldung an
+      die japanische Datenschutzbehörde war zum Zeitpunkt der Mitteilung in
+      Vorbereitung. Die Art des Angriffs nennt die Mitteilung nicht.
+    en: >-
+      The company states about 7 million records; the figure is rounded and
+      does not include members who have cancelled their membership. According
+      to the notice, whether misuse or secondary damage occurred was still
+      under investigation. The report to the Japanese data protection
+      authority was being prepared at the time of the notice. The notice does
+      not state the method of the attack.
+sources:
+  - title: "ノジマオンラインの不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ"
+    publisher: Nojima
+    url: https://www.nojima.co.jp/wp-content/uploads/2026/11/fa47750556e505f2ddb83dc080a6420f.pdf
+    kind: organization
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+  - title: "Japan Data Breach, Data Leak and Unauthorized Access Company List [Since September 2026]"
+    publisher: SmartScope
+    url: https://smartscope.blog/en/blog/japan-data-breach-list-tier-2026-09-10/
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

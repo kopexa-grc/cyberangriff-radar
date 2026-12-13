@@ -1,0 +1,60 @@
+id: 2026-11-19-domainfactory
+organization: domainfactory
+title:
+  de: Unbefugter Zugriff auf das Reseller-Portal von DomainFactory
+  en: Unauthorized access to the reseller portal of DomainFactory
+summary:
+  de: >-
+    Borns IT- und Windows-Blog veröffentlichte am 19. November 2026 eine
+    E-Mail des Hosting-Anbieters DomainFactory an Reseller. Demnach griff ein
+    Unbefugter am oder um den 29. Oktober 2026 auf das
+    Reseller-Administrationsportal ResellerProfessional zu. Betroffen sind laut
+    der E-Mail Kontaktdaten, Zugangsdaten zu Konten einschließlich Passwörtern
+    sowie Produktinformationen einer begrenzten Anzahl von Kunden. DomainFactory
+    erhielt den Hinweis auf den möglichen Zugriff nach eigenen Angaben am 13.
+    November 2026 von Strafverfolgungsbehörden, schaltete das Portal ab und
+    isolierte die betroffenen Systeme. Das Unternehmen meldete den Vorfall dem
+    Bayerischen Landesamt für Datenschutzaufsicht und forderte Reseller und
+    Kunden auf, Passwörter zurückzusetzen.
+  en: >-
+    On 19 November 2026, Borns IT- und Windows-Blog published an email from
+    the hosting provider DomainFactory to resellers. According to it, an
+    unauthorized party accessed the reseller administration portal
+    ResellerProfessional on or around 29 October 2026. According to the email,
+    contact data, account credentials including passwords, and product
+    information of a limited number of customers are affected. DomainFactory
+    says it received the indication of possible access from law enforcement
+    authorities on 13 November 2026, shut down the portal and isolated the
+    affected systems. The company reported the incident to the Bavarian State
+    Office for Data Protection Supervision and asked resellers and customers to
+    reset passwords.
+disclosedOn: "2026-11-19"
+occurred:
+  from: "2026-10-29"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Angaben stammen aus der von Borns IT- und Windows-Blog
+      wiedergegebenen E-Mail an Reseller; eine öffentliche Mitteilung von
+      DomainFactory lag nicht vor. Die E-Mail nennt als Zeitpunkt "am oder um
+      den 29. Oktober 2026" und spricht von einer begrenzten Anzahl von Kunden,
+      ohne eine Zahl zu nennen. Die Passwörter wurden laut der E-Mail
+      fälschlicherweise in Protokollen erfasst. Zurückgesetzt werden sollen
+      Passwörter für Datenbanken, E-Mail, SSH, FTP sowie TOTP/2FA.
+    en: >-
+      The information comes from the email to resellers reproduced by Borns
+      IT- und Windows-Blog; no public statement by DomainFactory was available.
+      The email gives the time as "on or around 29 October 2026" and speaks of
+      a limited number of customers without giving a figure. According to the
+      email, the passwords had been recorded in logs by mistake. Passwords for
+      databases, email, SSH, FTP and TOTP/2FA are to be reset.
+sources:
+  - title: "DomainFactory Opfer eines Cyberangriffs Ende Oktober 2026"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/19/domainfactory-opfer-eines-cyberangriffs-ende-oktober-2026/
+    kind: media
+    publishedOn: "2026-11-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

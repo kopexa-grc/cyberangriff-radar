@@ -1,0 +1,73 @@
+id: 2026-09-11-institute-of-energy-economics-japan
+organization: institute-of-energy-economics-japan
+title:
+  de: Unbefugter Zugriff auf Microsoft-365-Konten von sechs Beschäftigten nach Phishing
+  en: Unauthorized access to Microsoft 365 accounts of six staff members after phishing
+summary:
+  de: >-
+    Das japanische Institut für Energiewirtschaft (IEEJ) teilte am 11.
+    September 2026 mit, dass Dritte nach einem Phishing-Angriff unbefugt auf
+    die Microsoft-365-Konten von sechs Beschäftigten zugegriffen haben. Nach
+    Angaben des Instituts wurde der Vorfall nach einem Hinweis einer externen
+    Stelle vom 29. Juli 2026 und einer Untersuchung mit einem externen
+    Fachunternehmen festgestellt. Es fanden sich Spuren der Einsicht in 5.417
+    E-Mails und 3.272 Dateien, von denen 2.798 heruntergeladen wurden. Am 2.
+    Oktober 2026 teilte das Institut mit, dass Passdaten in 13 Fällen
+    abgeflossen sind und weitere personenbezogene Daten abgeflossen sein
+    könnten. Das Institut sperrte die betroffenen Konten, änderte die
+    Passwörter und meldete den Vorfall der Datenschutzkommission.
+  en: >-
+    The Institute of Energy Economics, Japan (IEEJ) announced on 11 September
+    2026 that, following a phishing attack, third parties had gained
+    unauthorized access to the Microsoft 365 accounts of six staff members.
+    According to the institute, the incident was established following
+    information from an external body on 29 July 2026 and an investigation
+    with an external specialist firm. Traces were found of the viewing of
+    5,417 emails and 3,272 files, 2,798 of which were downloaded. On 2 October
+    2026 the institute stated that passport data was leaked in 13 cases and
+    that further personal data may have been leaked. The institute suspended
+    the affected accounts, changed the passwords and reported the incident to
+    the Personal Information Protection Commission.
+disclosedOn: "2026-09-11"
+attackTypes: [account-takeover, data-breach]
+vector: phishing
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut Folgemitteilung vom 2. Oktober 2026 sind Passdaten in 13 Fällen
+      abgeflossen. Abgeflossen sein könnten 759 E-Mail-Adressen (davon 755 mit
+      Namen, 36 mit Telefonnummer, 5 mit Finanzangaben wie Kontoinhaber und
+      Kontonummer) sowie 23 Datensätze mit Name, Position und Zugehörigkeit.
+      Den Zeitraum des Zugriffs nennen die Mitteilungen nicht. Eine
+      Veröffentlichung oder ein Missbrauch der Daten ist nach Angaben des
+      Instituts nicht festgestellt worden.
+    en: >-
+      According to the follow-up notice of 2 October 2026, passport data was
+      leaked in 13 cases. 759 email addresses (755 of them with names, 36 with
+      a telephone number, 5 with financial details such as account holder and
+      account number) and 23 records with name, position and affiliation may
+      have been leaked. The notices do not state the period of the access.
+      According to the institute, no publication or misuse of the data has
+      been found.
+sources:
+  - title: "不正アクセスによる情報漏えいに関するお詫びとお知らせ"
+    publisher: Institute of Energy Economics, Japan
+    url: https://eneken.ieej.or.jp/press/press260911.pdf
+    kind: organization
+    publishedOn: "2026-09-11"
+    accessedOn: "2026-12-13"
+  - title: "不正アクセスによる情報漏えいに関するお詫びとお知らせ（続報）"
+    publisher: Institute of Energy Economics, Japan
+    url: https://eneken.ieej.or.jp/press/press261002.pdf
+    kind: organization
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+  - title: "日本エネルギー経済研究所にフィッシング攻撃、所員6名のMicrosoft 365 アカウントに不正アクセス"
+    publisher: ScanNetSecurity
+    url: https://scan.netsecurity.ne.jp/article/2026/10/02/56376.html
+    kind: media
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

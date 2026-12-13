@@ -1,0 +1,52 @@
+id: 2026-11-25-mext
+organization: mext
+title:
+  de: Unbefugter Zugriff auf das Beschaffungsinformationssystem des japanischen Bildungsministeriums
+  en: Unauthorized access to the procurement information system of Japan's education ministry
+summary:
+  de: >-
+    Das japanische Ministerium für Bildung, Kultur, Sport, Wissenschaft und
+    Technologie (MEXT) teilte am 25. November 2026 mit, dass am 1. Oktober
+    2026 ein unbefugter Zugriff Dritter auf einen Server seines
+    Informationssystems für öffentliche Beschaffung festgestellt wurde. Nach
+    Angaben des Ministeriums sind aus einer Datenbank auf dem Server
+    möglicherweise E-Mail-Adressen sowie Firmennamen und Namen von
+    Unternehmensvertretern abgeflossen. Hinweise auf eine Veröffentlichung
+    oder einen Missbrauch der Daten hat das Ministerium nicht gefunden. Die
+    Außenverbindungen des Systems wurden getrennt, die Ursache wird noch
+    untersucht. Das Ministerium meldete den Vorfall der japanischen
+    Datenschutzbehörde.
+  en: >-
+    Japan's Ministry of Education, Culture, Sports, Science and Technology
+    (MEXT) announced on 25 November 2026 that unauthorized access by a third
+    party to a server of its government procurement information system was
+    detected on 1 October 2026. According to the ministry, email addresses as
+    well as company names and names of company representatives may have been
+    leaked from a database on the server. The ministry found no indication
+    that the data was published or misused. The system's external connections
+    were cut and the cause is still under investigation. The ministry reported
+    the incident to the Japanese data protection authority.
+disclosedOn: "2026-11-25"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Das Ministerium nennt bis zu 1.778 E-Mail-Adressen und bis zu 163.953
+      Einträge mit Firmennamen, Namen von Vertretern und weiteren Angaben. Es
+      spricht von einem möglichen Abfluss, nicht von einem bestätigten. Den
+      Zeitpunkt des Angriffs nennt die Mitteilung nicht, nur den Tag der
+      Feststellung.
+    en: >-
+      The ministry states up to 1,778 email addresses and up to 163,953
+      entries with company names, names of representatives and further
+      details. It speaks of a possible leak, not a confirmed one. The notice
+      does not give the time of the attack, only the day it was detected.
+sources:
+  - title: "不正アクセスによる情報漏えいの可能性に関するお詫びとお知らせ（令和8年11月）"
+    publisher: "Ministry of Education, Culture, Sports, Science and Technology (MEXT)"
+    url: https://www.mext.go.jp/a_menu/mext_00012.html
+    kind: organization
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,78 @@
+id: 2026-12-04-pyungkang-cheil-church
+organization: pyungkang-cheil-church
+title:
+  de: Abfluss von Mitgliederdaten der Pyungkang Cheil Church über einen Dienstleister
+  en: Leak of Pyungkang Cheil Church member data via a contractor
+summary:
+  de: >-
+    Die Pyungkang Cheil Church in Seoul teilte am 4. Dezember 2026 mit, dass
+    bei dem Dienstleister, der ihr System für Mitglieder- und Spendenverwaltung
+    betreut, personenbezogene Daten von Mitgliedern abgeflossen sind. Nach
+    Angaben der Kirche übernahm ein Außenstehender am 4. Oktober 2026 das
+    E-Mail-Konto des Dienstleisters und kopierte am 6. Oktober 2026 dessen
+    Ablage für Arbeitsdokumente. Der Dienstleister stellte dies am 8. Oktober
+    2026 fest, trennte die Verbindung, informierte die Kirche und meldete den
+    Vorfall am 9. Oktober 2026 der Internetbehörde KISA und der
+    Datenschutzbehörde PIPC. Betroffen sind nach der am 9. Dezember 2026
+    korrigierten Angabe der Kirche 4.782 Personen. Hinweise auf einen Zugriff
+    auf die Mitglieder- und Spendendatenbank der Kirche fand der Dienstleister
+    nicht.
+  en: >-
+    Pyungkang Cheil Church in Seoul announced on 4 December 2026 that personal
+    data of members had been leaked at the contractor that maintains its
+    membership and offering management system. According to the church, an
+    outsider took over the contractor's email account on 4 October 2026 and
+    copied its storage for work documents on 6 October 2026. The contractor
+    detected this on 8 October 2026, cut the connection, informed the church
+    and reported the incident to the Korea Internet & Security Agency (KISA)
+    and the Personal Information Protection Commission (PIPC) on 9 October
+    2026. According to the church's figure as corrected on 9 December 2026,
+    4,782 people are affected. The contractor found no indication of access to
+    the church's membership and offering database.
+disclosedOn: "2026-12-04"
+occurred:
+  from: "2026-10-04"
+  to: "2026-10-06"
+attackTypes: [data-breach, account-takeover]
+vector: third-party
+status: confirmed
+impact:
+  peopleAffected: 4782
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Kirche nannte zunächst 4.788 Personen und korrigierte die Zahl am 9.
+      Dezember 2026 auf 4.782, weil sechs Testdatensätze enthalten waren. Davon
+      sind 3.392 Personen namentlich identifizierbar, 272 von ihnen mit
+      Telefonnummer, Anschrift, Geburtsdatum oder E-Mail-Adresse und acht mit
+      einem Hashwert zur Einwohnerregistrierungsnummer; bei 42 Personen liegt
+      eine Telefonnummer ohne Namen vor, bei 1.348 nur die Mitgliedsnummer.
+      Spendendaten betreffen 20 Personen. Kontonummern, Kartennummern und
+      Passwörter sind nach Angaben der Kirche nicht enthalten. Den Namen des
+      Dienstleisters nennt die Kirche nicht. Der Vorfall ist getrennt vom
+      Einbruch in die Server der Kirche am 11. November 2026.
+    en: >-
+      The church initially stated 4,788 people and corrected the figure to
+      4,782 on 9 December 2026 because six test records were included. Of
+      these, 3,392 people are identifiable by name, 272 of them with a phone
+      number, address, date of birth or email address and eight with a hash
+      value related to the resident registration number; for 42 people there
+      is a phone number without a name, for 1,348 only the membership number.
+      Offering records concern 20 people. According to the church, account
+      numbers, card numbers and passwords are not included. The church does
+      not name the contractor. The incident is separate from the intrusion
+      into the church's servers on 11 November 2026.
+sources:
+  - title: "[중요] 개인정보 유출 안내"
+    publisher: Pyungkang Cheil Church
+    url: https://www.pyungkang.com/news_01/195463
+    kind: organization
+    publishedOn: "2026-11-28"
+    accessedOn: "2026-12-13"
+  - title: "평강제일교회, 위탁업체 해킹으로 교인 4,788명 개인정보 유출"
+    publisher: Daily Secu
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210006
+    kind: media
+    publishedOn: "2026-12-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

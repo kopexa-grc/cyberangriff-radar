@@ -1,0 +1,66 @@
+id: 2026-11-23-next
+organization: next
+title:
+  de: Unbefugter Zugriff auf Unternehmensdaten von Next bei einem Online-Dienstleister
+  en: Unauthorized access to Next company data at an online supplier
+summary:
+  de: >-
+    Der britische Einzelhändler Next plc teilte am 23. November 2026 in einer
+    Börsenmitteilung mit, dass ein Cybervorfall bei einem externen
+    Online-Dienstleister unbefugten Zugriff auf bestimmte Daten mit Bezug zu
+    Next ermöglicht hat. Nach Angaben des Unternehmens wurden nach derzeitigem
+    Stand keine personenbezogenen Kundendaten kompromittiert, und die
+    betroffenen Daten lassen sich nicht für Betrug an Kunden oder am
+    Unternehmen verwenden. Die eigenen Systeme von Next sind demnach nicht
+    betroffen. Next arbeitet mit dem Dienstleister, Strafverfolgungsbehörden
+    und Aufsichtsbehörden zusammen; die Untersuchung dauerte an.
+  en: >-
+    The British retailer Next plc announced in a stock exchange notice on 23
+    November 2026 that a cyber incident at a third-party online supplier had
+    allowed unauthorized access to certain data relating to Next. According to
+    the company, on its current assessment no customer personal data was
+    compromised, and the affected data cannot be used to commit fraud against
+    customers or the company. According to Next, its own systems are not
+    affected. Next is working with the supplier, law enforcement and
+    regulators; the investigation was continuing.
+disclosedOn: "2026-11-23"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Den Dienstleister, den Zeitpunkt des Vorfalls und die Art der betroffenen
+      Daten nennt Next nicht; laut Bloomberg bezeichnete das Unternehmen die
+      Daten als harmlos. Laut BlackFog soll die Gruppe n0n den Angriff für sich
+      beansprucht haben; Next nennt keinen Angreifer.
+    en: >-
+      Next does not name the supplier, the time of the incident or the kind of
+      data affected; according to Bloomberg, the company described the data as
+      benign. According to BlackFog, the group n0n reportedly claimed
+      responsibility; Next names no attacker.
+sources:
+  - title: "Third-Party Data Incident"
+    publisher: Next plc
+    url: https://otp.tools.investis.com/clients/uk/next_plc/rns/regulatory-story.aspx?cid=115&newsid=2124921
+    kind: organization
+    publishedOn: "2026-11-23"
+    accessedOn: "2026-12-13"
+  - title: "Next Plc's Supplier Hit by Cyberattack in Latest UK Retail Breach"
+    publisher: Insurance Journal (Bloomberg)
+    url: https://www.insurancejournal.com/news/international/2026/11/23/893480.htm
+    kind: media
+    publishedOn: "2026-11-23"
+    accessedOn: "2026-12-13"
+  - title: "Retailer NEXT Says Cyber Incident Involved Limited Data, With No Customer Personal Data Compromised"
+    publisher: International Business Times UK
+    url: https://www.ibtimes.co.uk/next-supplier-cyber-incident-no-customer-data-compromised-1834448
+    kind: media
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: November 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-november-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

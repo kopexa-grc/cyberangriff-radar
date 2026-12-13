@@ -1,0 +1,59 @@
+id: 2026-11-16-massivmoebel24
+organization: massivmoebel24
+title:
+  de: Unbefugter Zugriff auf Datenbankinhalte des Onlineshops
+  en: Unauthorized access to database contents of the online shop
+summary:
+  de: >-
+    Der Möbel-Onlinehändler Massivmoebel24 informierte Kunden über einen
+    Cyberangriff auf seinen Onlineshop; Borns IT- und Windows-Blog
+    veröffentlichte die Mitteilung am 16. November 2026. Nach Angaben des
+    Unternehmens stellten seine IT-Sicherheitsexperten am 12. November 2026
+    einen unbefugten Zugriff Dritter fest, bei dem Datenbankinhalte ausgelesen
+    werden konnten. Genannt werden Stamm- und Kontaktdaten, Benutzernamen und
+    verschlüsselt beziehungsweise gehasht gespeicherte Passwörter sowie
+    Zahlungsdaten wie Bankverbindungen, PayPal-Daten und Teilangaben zu
+    Kreditkarten; vollständige Kreditkartennummern und Sicherheitscodes werden
+    laut Mitteilung nicht gespeichert. Das Unternehmen schloss nach eigenen
+    Angaben die Sicherheitslücke, beauftragte eine externe IT-Forensik,
+    meldete den Vorfall der Datenschutzaufsichtsbehörde und erstattete
+    Strafanzeige gegen Unbekannt.
+  en: >-
+    The online furniture retailer Massivmoebel24 informed customers about a
+    cyberattack on its online shop; Borns IT- und Windows-Blog published the
+    notice on 16 November 2026. According to the company, its IT security
+    experts detected unauthorized third-party access on 12 November 2026 in
+    which database contents could be read. The notice lists master and contact
+    data, usernames and passwords stored in encrypted or hashed form, and
+    payment data such as bank details, PayPal data and partial credit card
+    details; according to the notice, full credit card numbers and security
+    codes are not stored. The company says it closed the vulnerability,
+    commissioned an external IT forensics firm, reported the incident to the
+    data protection supervisory authority and filed a criminal complaint
+    against persons unknown.
+disclosedOn: "2026-11-16"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Die Kundenmitteilung liegt nur über den Blogbeitrag vor, dem sie ein
+      Leser zugeschickt hat. Sie nennt den 12. November 2026 als Tag der
+      Feststellung, nicht des Zugriffs, und keine Zahl der Betroffenen. Laut
+      Mitteilung konnten Datenbankinhalte ausgelesen werden; die Art der
+      Sicherheitslücke nennt sie nicht.
+    en: >-
+      The customer notice is available only through the blog post, to which a
+      reader forwarded it. It gives 12 November 2026 as the day of detection,
+      not of the access, and no number of affected persons. According to the
+      notice, database contents could be read; it does not state the type of
+      vulnerability.
+sources:
+  - title: "Sicherheitsvorfall bei Massivmoebel24 (12.11.2026)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/16/sicherheitsvorfall-bei-massivmoebel24/
+    kind: media
+    publishedOn: "2026-11-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,55 @@
+id: 2026-10-27-directed-trust-company
+organization: directed-trust-company
+title:
+  de: "Unbefugter Zugriff auf das Dropbox-Sign-Konto der Directed Trust Company"
+  en: "Unauthorized access to the Dropbox Sign account of Directed Trust Company"
+summary:
+  de: >-
+    Die Directed Trust Company meldete dem Generalstaatsanwalt von Kalifornien
+    am 27. Oktober 2026 einen Datenvorfall. Nach Angaben des Unternehmens
+    bemerkte es am oder um den 7. Juli 2026 verdächtige Aktivität auf seiner
+    Plattform für elektronische Signaturen, Dropbox Sign. Die Untersuchung
+    ergab, dass ein Unbefugter Zugriff auf Dateien mit personenbezogenen Daten
+    erlangte. Betroffen sind nach Angaben des Unternehmens ausschließlich
+    Dokumente, die über das Dropbox-Sign-Konto eingereicht wurden; das
+    Kundenportal und andere Systeme waren nicht betroffen.
+  en: >-
+    Directed Trust Company reported a data event to the California Attorney
+    General on 27 October 2026. According to the company, on or about 7 July
+    2026 it became aware of suspicious activity involving its electronic
+    signature platform, Dropbox Sign. The investigation determined that an
+    unauthorized actor gained access to files containing personal information.
+    According to the company, only documents submitted through its Dropbox
+    Sign account are affected; the client portal and other systems were not
+    affected.
+disclosedOn: "2026-10-27"
+occurred:
+  from: "2026-07-04"
+  to: "2026-07-07"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt das beim Generalstaatsanwalt von
+      Kalifornien eingereichte Musterschreiben nicht. Den Zeitraum 4. bis 7.
+      Juli 2026 nennt das Register des Generalstaatsanwalts. Die Durchsicht
+      der Dateien schloss das Unternehmen am 12. Oktober 2026 ab.
+    en: >-
+      The sample notice filed with the California Attorney General does not
+      state the number of people affected. The period of 4 to 7 July 2026 is
+      taken from the Attorney General's register. The company completed its
+      review of the files on 12 October 2026.
+sources:
+  - title: "Submitted Breach Notification Sample: Directed Trust Company"
+    publisher: "California Department of Justice, Office of the Attorney General"
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-631968
+    kind: authority
+    publishedOn: "2026-10-27"
+    accessedOn: "2026-12-13"
+  - title: "Directed Trust Company - Notice of Data Event - CA"
+    publisher: "Directed Trust Company"
+    url: https://oag.ca.gov/system/files/Directed%20Trust%20Company%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

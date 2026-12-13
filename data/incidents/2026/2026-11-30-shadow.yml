@@ -1,0 +1,81 @@
+id: 2026-11-30-shadow
+organization: shadow
+title:
+  de: Angriff auf die Infrastruktur des Cloud-PC-Dienstes Shadow
+  en: Attack on the infrastructure of the cloud PC service Shadow
+summary:
+  de: >-
+    Der französische Cloud-PC-Anbieter Shadow meldete am 30. November 2026
+    auf seiner Statusseite einen Sicherheitsvorfall, auf den seine
+    Sicherheitsteams seit dem Vorabend reagierten. Das Unternehmen setzte
+    Shadow PC vorübergehend aus, um die Infrastruktur abzusichern und zu
+    prüfen; laut Medienberichten war auch Shadow Drive nicht erreichbar. Der
+    Technikchef des Unternehmens sprach laut Next.ink und IT-Connect am 2.
+    Dezember 2026 von einem koordinierten Angriff durch KI-Agenten, der vor
+    allem auf die Rechenleistung der GPU-Server für das Schürfen von
+    Kryptowährungen zielte. Nach seinen Angaben wurden keine Kundendaten
+    eingesehen, abgerufen oder verloren. Am 3. Dezember 2026 meldete die
+    Statusseite, dass alle sechs Rechenzentren wieder geöffnet sind.
+  en: >-
+    The French cloud PC provider Shadow reported a security incident on its
+    status page on 30 November 2026, to which its security teams had been
+    responding since the previous evening. The company temporarily suspended
+    Shadow PC to secure and check its infrastructure; according to media
+    reports, Shadow Drive was also unavailable. According to Next.ink and
+    IT-Connect, the company's chief technology officer spoke on 2 December
+    2026 of a coordinated attack by AI agents that mainly targeted the
+    computing power of the GPU servers for cryptocurrency mining. According to
+    him, no customer data was viewed, retrieved or lost. On 3 December 2026,
+    the status page reported that all six data centers were open again.
+disclosedOn: "2026-11-30"
+occurred:
+  from: "2026-11-29"
+attackTypes: [other]
+status: confirmed
+impact:
+  dataExfiltrated: false
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der Dienst war vom Abend des 29. November 2026 an ausgesetzt; die
+      Statusseite meldete am 3. Dezember 2026 um 16:32 Uhr, dass alle sechs
+      Rechenzentren geöffnet sind, und schloss den Vorfall am 10. Dezember
+      2026. Laut Technikchef mussten 5.000 Server einzeln neu gestartet und
+      geprüft werden. Dass keine Kundendaten betroffen sind, ist eine Angabe
+      des Unternehmens. Ob das Schürfen von Kryptowährungen das einzige Ziel
+      war, ist laut Medienberichten nicht gesichert. Das Unternehmen kündigte
+      eine Entschädigung an, deren Ausgestaltung offen war.
+    en: >-
+      The service was suspended from the evening of 29 November 2026; the
+      status page reported on 3 December 2026 at 4:32 p.m. that all six data
+      centers were open and closed the incident on 10 December 2026. According
+      to the chief technology officer, 5,000 servers had to be restarted and
+      checked one by one. That no customer data is affected is a statement by
+      the company. According to media reports, it is not certain that
+      cryptocurrency mining was the only goal. The company announced
+      compensation, the details of which were open.
+sources:
+  - title: "Technical instabilities on Shadow PC"
+    publisher: Shadow
+    url: https://status.shadow.tech/pages/incident/5bbcb1b0b0936904c004bbeb/6b0c8560f0b11212b8b0e1ee
+    kind: organization
+    publishedOn: "2026-11-30"
+    accessedOn: "2026-12-13"
+  - title: "[MàJ] Retour à la normale pour Shadow après plusieurs jours de panne"
+    publisher: Next.ink
+    url: https://next.ink/brief-article/shadow-toujours-a-larret-apres-des-attaques/
+    kind: media
+    accessedOn: "2026-12-13"
+  - title: "Shadow Outage: AI Agents Behind an Attack Aimed at Its GPUs"
+    publisher: IT-Connect
+    url: https://www.it-connect.tech/shadow-outage-ai-agents-behind-an-attack-aimed-at-its-gpus/
+    kind: media
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheits-News zum 1.12.2026: Flightradar 24, Impossible Cloud, Wolters Kluvers etc."
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/01/sicherheits-news-zum-1-12-2026-flightradar-24-impossible-cloud-wolters-kluvers-etc/
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

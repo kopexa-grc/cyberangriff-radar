@@ -1,0 +1,65 @@
+id: 2026-10-21-recruit
+organization: recruit
+title:
+  de: Unbefugter Zugriff auf Carsensor net und C-MATCH
+  en: Unauthorized access to Carsensor net and C-MATCH
+summary:
+  de: >-
+    Recruit teilte am 21. Oktober 2026 mit, dass durch einen unbefugten Zugriff
+    eines Dritten möglicherweise Daten von Nutzern und Geschäftspartnern des
+    Gebrauchtwagenportals „Carsensor net“ und des Händlerdienstes „C-MATCH“
+    nach außen gelangt sind. Nach Angaben des Unternehmens bemerkte es am 17.
+    Oktober 2026 verdächtige Zugriffe von außen und setzte am selben Tag alle
+    Dienste rund um Carsensor net aus. Betroffen sein können Namen und
+    Anschriften von Nutzern, die über das Portal Händler kontaktiert haben,
+    Angaben zu bei C-MATCH registrierten Händlern sowie Namen, E-Mail-Adressen
+    und Login-IDs von Beschäftigten. Kreditkartendaten und Login-Passwörter
+    sind nach Angaben des Unternehmens nicht enthalten. Recruit erstattete der
+    japanischen Datenschutzkommission eine vorläufige Meldung; die
+    Untersuchung von Ursache und Umfang dauert an.
+  en: >-
+    Recruit announced on 21 October 2026 that data of users and business
+    partners of the used-car portal "Carsensor net" and the dealer service
+    "C-MATCH" may have leaked through unauthorized access by a third party.
+    According to the company, it detected suspicious access from outside on 17
+    October 2026 and suspended all services related to Carsensor net on the
+    same day. Names and addresses of users who contacted dealers through the
+    portal, details of dealers registered with C-MATCH, and names, email
+    addresses and login IDs of staff may be affected. According to the
+    company, credit card data and login passwords are not included. Recruit
+    made a preliminary report to Japan's Personal Information Protection
+    Commission; the investigation of cause and scope is ongoing.
+disclosedOn: "2026-10-21"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt höchstens 3.709.551 Datensätze: 3.210.421 Nutzer
+      von Carsensor net mit Händleranfragen, 5.289 Verfasser von Bewertungen,
+      483.168 bei C-MATCH registrierte Händler und 10.673 Beschäftigte von
+      Recruit, Auftragnehmern und Vertriebspartnern. Bei höchstens 447.670
+      Datensätzen kann die vollständige Anschrift enthalten sein. Wann der
+      Zugriff begann und wie er erfolgte, nennt die Mitteilung nicht.
+    en: >-
+      The company states a maximum of 3,709,551 records: 3,210,421 Carsensor
+      net users with dealer inquiries, 5,289 authors of reviews, 483,168
+      dealers registered with C-MATCH and 10,673 staff of Recruit, contractors
+      and sales agencies. A maximum of 447,670 records may contain the full
+      address. The notice does not state when the access began or how it was
+      carried out.
+sources:
+  - title: "『カーセンサーnet』、『C-MATCH』への不正アクセスに伴う個人情報漏えいに関する お詫びとお知らせ"
+    publisher: Recruit
+    url: https://www.recruit.co.jp/newsroom/pressrelease/2026/1021_149447.html
+    kind: organization
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+  - title: "2026年10月のサイバー攻撃・情報漏えい事案まとめ――国内130件を一覧化、目立ったのは「アプリ会員」「委託先経由」「盗まれた認証情報」"
+    publisher: サイバーセキュリティ総研
+    url: https://cybersecurity-info.com/column/cyber-incidents-2026-10-summary/
+    kind: media
+    publishedOn: "2026-11-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

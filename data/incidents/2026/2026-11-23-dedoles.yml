@@ -1,0 +1,55 @@
+id: 2026-11-23-dedoles
+organization: dedoles
+title:
+  de: Unbefugter Zugriff auf Kundendaten des früheren Onlineshop-Systems
+  en: Unauthorized access to customer data of the former online shop system
+summary:
+  de: >-
+    Der Onlineshop Dedoles informierte Kunden über einen Sicherheitsvorfall;
+    Borns IT- und Windows-Blog gab die Mitteilung am 23. November 2026 wieder.
+    Demnach erfuhr das Unternehmen am 16. November 2026 von einem externen
+    IT-Dienstleister, dass sich eine unbefugte Person Zugang zu dessen
+    Systemen verschafft und eine Kopie von Daten aus dem ursprünglichen
+    Onlineshop-System erlangt hatte. Betroffen sind Daten, die für Rechnungen
+    zu Einkäufen von September 2021 bis Juni 2026 verwendet wurden, darunter
+    Namen, Rechnungs- und Lieferadressen, E-Mail-Adressen, Telefonnummern und
+    Angaben zum Einkauf. Passwörter und Zahlungskartendaten waren nach
+    Angaben des Unternehmens nicht betroffen. Der Vorfall wurde der
+    slowakischen Datenschutzbehörde gemeldet.
+  en: >-
+    The online shop Dedoles informed customers about a security incident;
+    Borns IT- und Windows-Blog reproduced the notice on 23 November 2026.
+    According to the notice, the company learned on 16 November 2026 from an
+    external IT service provider that an unauthorized person had gained
+    access to the provider's systems and obtained a copy of data from the
+    original online shop system. The data affected was used for invoices for
+    purchases from September 2021 to June 2026 and includes names, billing
+    and delivery addresses, email addresses, phone numbers and purchase
+    details. According to the company, passwords and payment card data were
+    not affected. The incident was reported to the Slovak data protection
+    authority.
+disclosedOn: "2026-11-23"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung liegt nur in der Wiedergabe des Blogs vor; sie ist
+      undatiert und nennt weder den IT-Dienstleister noch den Zeitpunkt des
+      Zugriffs oder die Zahl der betroffenen Kunden. Bei ausgezahlten
+      Erstattungen können auch Bankkontonummern enthalten sein.
+    en: >-
+      The notice is available only as reproduced by the blog; it is undated
+      and names neither the IT service provider nor the time of the access or
+      the number of affected customers. Where refunds were paid out, bank
+      account numbers may also be included.
+sources:
+  - title: "Sicherheitsvorfälle bei dedoles (Online-Shop), Cleverbridge und Deepl (Übersetzer)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/23/sicherheitsvorfaelle-bei-dedoles-online-shop-und-deepl-uebersetzer/
+    kind: media
+    publishedOn: "2026-11-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,53 @@
+id: 2026-11-30-internet-initiative-japan
+organization: internet-initiative-japan
+title:
+  de: Unbefugter Zugriff auf einen Server des E-Mail-Dienstes für Internetanbieter
+  en: Unauthorized access to a server of the email service for internet providers
+summary:
+  de: >-
+    Internet Initiative Japan (IIJ) teilte am 30. November 2026 mit, dass ein
+    Dritter unbefugt auf einen Server seiner „MailSaaS-Lösung für ISP"
+    zugegriffen hat. Über den Dienst stellen Internetanbieter und
+    Kabelnetzbetreiber ihren Endkunden E-Mail-Postfächer bereit. Nach Angaben
+    des Unternehmens wandte sich am 19. November 2026 ein Betreiber wegen
+    auffälliger Nutzungsprotokolle an IIJ; am 26. November 2026 fand IIJ Spuren
+    des Zugriffs auf einem Server und trennte ihn vom Netz. Die Untersuchung
+    ergab laut IIJ, dass Informationen von außen eingesehen wurden. Betroffen
+    sein können E-Mail-Adressen und Passwortinformationen von Endkunden von bis
+    zu 13 Betreibern; IIJ meldete den Vorfall den zuständigen Stellen.
+  en: >-
+    Internet Initiative Japan (IIJ) announced on 30 November 2026 that a third
+    party had gained unauthorized access to a server of its "MailSaaS solution
+    for ISPs". Internet providers and cable operators use the service to
+    provide email mailboxes to their end users. According to the company, an
+    operator contacted IIJ on 19 November 2026 about suspicious usage records;
+    on 26 November 2026, IIJ found traces of the access on one server and
+    disconnected it from the network. According to IIJ, the investigation
+    found that information was viewed from outside. Email addresses and
+    password information of end users of up to 13 operators may be affected;
+    IIJ reported the incident to the relevant authorities.
+disclosedOn: "2026-11-30"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      IIJ nennt als Obergrenze bis zu 13 Betreiber und bis zu 309.342
+      Datensätze mit E-Mail-Adressen und E-Mail-Passwortinformationen. Umfang
+      und Zahl der tatsächlich abgerufenen Daten wurden nach Angaben des
+      Unternehmens noch untersucht. Wann der Zugriff begann und wie er
+      zustande kam, nennt die Mitteilung nicht.
+    en: >-
+      IIJ states an upper limit of up to 13 operators and up to 309,342
+      records of email addresses and email password information. According to
+      the company, the scope and number of records actually obtained were
+      still under investigation. The notice does not state when the access
+      began or how it came about.
+sources:
+  - title: "「ISP向けMailSaaSソリューション」への不正アクセスについて"
+    publisher: Internet Initiative Japan
+    url: https://www.iij.ad.jp/news/pressrelease/2026/1130.html
+    kind: organization
+    publishedOn: "2026-11-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

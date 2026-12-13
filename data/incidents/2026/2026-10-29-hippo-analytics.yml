@@ -1,0 +1,63 @@
+id: 2026-10-29-hippo-analytics
+organization: hippo-analytics
+title:
+  de: "Missbrauch einer Schnittstelle des Online-Angebotsrechners von Hippo"
+  en: "Abuse of an interface of Hippo's online quote tool"
+summary:
+  de: >-
+    Hippo Analytics meldete dem Generalstaatsanwalt von Washington am 29.
+    Oktober 2026 einen Datenvorfall. Nach Angaben des Unternehmens stellte es
+    am 3. August 2026 einen möglichen Cybersicherheitsvorfall fest. Angreifer
+    konnten über ein Proxy-Netzwerk Anfragen direkt an die Schnittstelle des
+    Online-Angebotsrechners für Versicherungen richten, die Daten eines
+    externen Datendienstes automatisch ergänzt, und so möglicherweise
+    Führerscheinnummern abrufen; ausgenutzt wurde ein Programmierfehler. Die
+    unbefugte Aktivität begann am oder um den 30. Januar 2025 und dauerte bis
+    etwa zum 11. August 2026. Ob die Angreifer die Daten tatsächlich
+    erhielten, konnte die Untersuchung nach Angaben des Unternehmens nicht
+    bestätigen.
+  en: >-
+    Hippo Analytics reported a data security incident to the Washington
+    Attorney General on 29 October 2026. According to the company, it
+    determined on 3 August 2026 that it may have suffered a cybersecurity
+    incident. Threat actors operating through a proxy network were able to
+    submit requests directly to the interface of its online insurance quote
+    tool, which automatically adds data from a third-party data service, and
+    potentially retrieve driver's license numbers; a coding error was
+    exploited. The unauthorized activity began on or about 30 January 2025 and
+    continued until approximately 11 August 2026. According to the company,
+    the investigation was unable to confirm whether the threat actors actually
+    received the data.
+disclosedOn: "2026-10-29"
+occurred:
+  from: "2025-01-30"
+  to: "2026-08-11"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Eine Gesamtzahl der Betroffenen nennt die Meldung nicht. Hippo
+      ermittelte 4.053 betroffene Einwohner des Bundesstaats Washington sowie
+      Einwohner weiterer Bundesstaaten. Möglicherweise betroffen sind Name,
+      Führerscheinnummer und Geburtsdatum, auch von Personen ohne
+      Geschäftsbeziehung zu Hippo.
+    en: >-
+      The notice does not give a total number of people affected. Hippo
+      determined that 4,053 residents of Washington State were impacted, along
+      with residents of other states. Name, driver's license number and date
+      of birth are potentially affected, including those of individuals with
+      no prior relationship with Hippo.
+sources:
+  - title: "Data Breach Notifications"
+    publisher: "Washington State Office of the Attorney General"
+    url: https://www.atg.wa.gov/data-breach-notifications
+    kind: authority
+    accessedOn: "2026-12-13"
+  - title: "Data security event - Hippo Analytics Inc."
+    publisher: "Hippo Analytics"
+    url: https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43554.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

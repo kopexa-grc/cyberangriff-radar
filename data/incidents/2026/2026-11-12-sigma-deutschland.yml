@@ -1,0 +1,67 @@
+id: 2026-11-12-sigma-deutschland
+organization: sigma-deutschland
+title:
+  de: Schadsoftware auf einem Server mit Daten aus Cashback-Aktionen
+  en: Malware on a server holding data from cashback promotions
+summary:
+  de: >-
+    Borns IT- und Windows-Blog veröffentlichte am 12. November 2026 ein
+    Kundenschreiben der SIGMA (Deutschland) GmbH, das zwei Leser am 11.
+    November 2026 übermittelt hatten. Danach entdeckte das Unternehmen am 8.
+    September 2026 Schadsoftware auf einem Server im Bereich der
+    Werbeauslieferung (Adserver), auf dem auch die Daten seiner
+    Cashback-Aktionen gespeichert waren. Über eine versteckte Hintertür
+    konnten Unbefugte laut dem Schreiben mindestens seit dem 30. Januar 2025
+    auf diese Daten zugreifen; am 4. September 2026 nutzte ein Angreifer
+    diesen Zugang. Ein Zugriff auf die Cashback-Daten ist nach Angaben des
+    Unternehmens nicht nachgewiesen, ein Missbrauch bisher nicht bekannt. Das
+    Unternehmen meldete den Vorfall dem Hessischen Beauftragten für
+    Datenschutz und Informationsfreiheit.
+  en: >-
+    On 12 November 2026, Borns IT- und Windows-Blog published a customer
+    notice from SIGMA (Deutschland) GmbH that two readers had forwarded on 11
+    November 2026. According to the notice, the company discovered malware on
+    8 September 2026 on a server used for ad delivery (ad server), on which
+    the data of its cashback promotions was also stored. According to the
+    notice, unauthorized persons were able to access this data through a
+    hidden backdoor since at least 30 January 2025; on 4 September 2026 an
+    attacker used this access. According to the company, access to the
+    cashback data has not been proven and no misuse is known so far. The
+    company reported the incident to the Hessian Commissioner for Data
+    Protection and Freedom of Information.
+disclosedOn: "2026-11-12"
+occurred:
+  from: "2025-01-30"
+  to: "2026-09-04"
+attackTypes: [malware, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Auf dem Server lagen laut dem Schreiben Name, Anschrift, Telefonnummer,
+      E-Mail-Adresse, Geburtsdatum, Bankverbindung (Kontoinhaber, IBAN, BIC),
+      Angaben zum Kauf sowie hochgeladene Unterlagen wie Kaufbelege. Bei
+      Kundenkonten im früheren Kundenportal (bis Januar 2026) sind auch
+      Benutzername und Passwort betroffen; das Passwort war als Hash
+      gespeichert. Eine Zahl der Betroffenen nennt die Quelle nicht. Der
+      30. Januar 2025 ist der früheste belegte Zeitpunkt der Hintertür
+      („mindestens seit“). Das Schreiben selbst ist nicht datiert und liegt
+      nur in der Wiedergabe durch den Blog vor.
+    en: >-
+      According to the notice, the server held name, address, phone number,
+      email address, date of birth, bank details (account holder, IBAN, BIC),
+      purchase details and uploaded documents such as proofs of purchase. For
+      customer accounts in the former customer portal (until January 2026),
+      username and password are also affected; the password was stored as a
+      hash. The source gives no number of people affected. 30 January 2025 is
+      the earliest evidenced date of the backdoor ("at least since"). The
+      notice itself is undated and is available only as reproduced by the
+      blog.
+sources:
+  - title: "Sicherheits-News vom 12.11.2026"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/12/sicherheits-news-vom-12-11-2026/
+    kind: media
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

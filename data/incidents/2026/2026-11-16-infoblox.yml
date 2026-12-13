@@ -1,0 +1,78 @@
+id: 2026-11-16-infoblox
+organization: infoblox
+title:
+  de: Unbefugter Zugriff auf Unternehmensdaten über einen Dienstleister
+  en: Unauthorized access to company information via a vendor
+summary:
+  de: >-
+    Der US-amerikanische Netzwerk- und Sicherheitsanbieter Infoblox bestätigte
+    am 16. November 2026 gegenüber The Register und TechCrunch, einen
+    Sicherheitsvorfall mit unbefugtem Zugriff auf bestimmte
+    Unternehmensinformationen zu untersuchen. Nach Angaben des Unternehmens
+    gibt es keine Hinweise darauf, dass Produkte, Cloud-Dienste,
+    Software-Updates oder Build- und Release-Prozesse betroffen waren;
+    Benachrichtigungen seien verschickt worden. Laut The Register nutzten die
+    Angreifer nach Angaben nicht genannter Quellen die Konten eines
+    Dienstleisters für Datenmigration, um Daten aus der SharePoint-Umgebung
+    von Infoblox abzuziehen. The Register berichtet zudem über
+    Konfigurationsdaten von NIOS-Installationen einiger Kunden und, unter
+    Berufung auf eine E-Mail des Vorstandschefs an die Belegschaft, über
+    Daten von Beschäftigten und deren Angehörigen.
+  en: >-
+    The US network and security vendor Infoblox confirmed to The Register and
+    TechCrunch on 16 November 2026 that it was investigating a security event
+    involving unauthorized access to certain company information. According
+    to the company, there is no indication that products, cloud services,
+    software updates or build-and-release processes were involved;
+    notifications had been sent. According to The Register, citing unnamed
+    sources, the attackers used the accounts of a data migration vendor to
+    exfiltrate data from Infoblox's SharePoint environment. The Register also
+    reports on configuration data of some customers' NIOS deployments and,
+    citing an email from the chief executive to staff, on data of employees
+    and their dependents.
+disclosedOn: "2026-11-16"
+attackTypes: [unauthorized-access, data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Infoblox bestätigte gegenüber den Medien nur den unbefugten Zugriff auf
+      bestimmte Unternehmensinformationen und nannte weder den Dienstleister
+      noch Zahlen. Die Angaben zu den Daten stammen von The Register: laut
+      nicht genannten Quellen Konfigurationsdaten von NIOS-Installationen
+      einiger Kunden (Abbilder von DNS-, DHCP-, Grid-Datenbank- und
+      Protokolldaten), laut einer E-Mail des Vorstandschefs
+      Bankverbindungen für Gehaltszahlungen, Kontaktdaten, Geburtsdaten und
+      Sozialversicherungsnummern von Beschäftigten und deren Angehörigen. Den
+      Zeitpunkt des Angriffs nennen The Register und TechCrunch nicht.
+    en: >-
+      To the media, Infoblox confirmed only the unauthorized access to certain
+      company information and named neither the vendor nor any figures. The
+      details on the data come from The Register: according to unnamed
+      sources, configuration data of some customers' NIOS deployments
+      (snapshots of DNS, DHCP, Grid database and log data), and according to
+      an email from the chief executive, direct deposit details, contact
+      information, dates of birth and Social Security numbers of employees and
+      their dependents. The Register and TechCrunch do not state when the
+      attack took place.
+sources:
+  - title: "Infoblox customer and staff data exposed in Sharepoint breach"
+    publisher: The Register
+    url: https://www.theregister.com/security/2026/11/16/infoblox-customer-and-staff-data-exposed-in-sharepoint-breach/5310280
+    kind: media
+    publishedOn: "2026-11-16"
+    accessedOn: "2026-12-13"
+  - title: "Cyber giant Infoblox confirms security incident after hackers access 'company information'"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2026/11/16/cyber-giant-infoblox-confirms-security-incident-after-hackers-access-company-information/
+    kind: media
+    publishedOn: "2026-11-16"
+    accessedOn: "2026-12-13"
+  - title: "Cybersecurity-Anbieter Infoblox Opfer eines Cyberangriffs (16. Nov. 2026)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/17/cybersecurity-anbieter-infobox-opfer-eines-cyberangriffs/
+    kind: media
+    publishedOn: "2026-11-17"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

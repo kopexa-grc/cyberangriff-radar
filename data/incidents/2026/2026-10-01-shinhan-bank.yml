@@ -1,0 +1,82 @@
+id: 2026-10-01-shinhan-bank
+organization: shinhan-bank
+title:
+  de: Unbefugter Zugriff auf Kreditdaten von rund 25.000 Kunden der Shinhan Bank
+  en: Unauthorized access to loan data of about 25,000 Shinhan Bank customers
+summary:
+  de: >-
+    Die südkoreanische Shinhan Bank machte laut The Korea Times und The Korea
+    Herald am 1. Oktober 2026 bekannt, dass Daten von rund 25.000 Kunden
+    abgeflossen sind. Nach Angaben der Bank umging ein Unbefugter die
+    Authentifizierung eines Dienstes, über den Kreditvermittler den Stand von
+    Kreditanträgen abfragen. Betroffen sind laut den Berichten Namen,
+    Telefonnummern, Jahreseinkommen und berechnete Kreditrahmen, in 66 Fällen
+    auch Einwohnerregistrierungsnummern. Die Bank sperrte externe IP-Adressen,
+    setzte den Dienst aus und meldete den Vorfall der Finanzaufsicht FSS, die
+    eine Vor-Ort-Prüfung durchführte. Bankchef Jung Sang-hyuk entschuldigte
+    sich und sagte den Ersatz entstandener Schäden zu.
+  en: >-
+    According to The Korea Times and The Korea Herald, the South Korean
+    Shinhan Bank disclosed on 1 October 2026 that data of about 25,000
+    customers had leaked. According to the bank, an unauthorized party
+    bypassed the authentication of a service that loan agents use to check
+    the status of loan applications. According to the reports, names, phone
+    numbers, annual income and calculated loan limits are affected, and in 66
+    cases also resident registration numbers. The bank blocked external IP
+    addresses, suspended the service and reported the incident to the
+    Financial Supervisory Service (FSS), which carried out an on-site
+    inspection. CEO Jung Sang-hyuk apologized and pledged compensation for
+    any losses.
+disclosedOn: "2026-10-01"
+occurred:
+  from: "2026-09"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Berichte vom 1. und 2. Oktober 2026 nennen rund 25.000 betroffene
+      Kunden; Korea JoongAng Daily nennt am 4. Oktober 25.727. Neben 66
+      Einwohnerregistrierungsnummern waren laut den Berichten 97
+      Identifikationsmerkmale (CI) betroffen. Laut Money Today wurden am 29.
+      September 2026 auffällige Zugriffsversuche bemerkt und am 30. September
+      Anzeichen für den Abfluss bestätigt. Medien berichten über den Verdacht
+      auf Credential Stuffing und den Einsatz eines KI-Werkzeugs; bestätigt
+      ist beides nicht. Eine eigene Mitteilung der Bank lag bei der Prüfung
+      nicht vor.
+    en: >-
+      The reports of 1 and 2 October 2026 state about 25,000 affected
+      customers; Korea JoongAng Daily states 25,727 on 4 October. Besides 66
+      resident registration numbers, 97 identifiers (CI) were affected
+      according to the reports. According to Money Today, abnormal access
+      attempts were noticed on 29 September 2026 and signs of the leak were
+      confirmed on 30 September. Media report a suspicion of credential
+      stuffing and of the use of an AI tool; neither is confirmed. No
+      statement by the bank itself was available at the time of review.
+sources:
+  - title: "Shinhan Bank hit by data breach affecting 25,000 customers"
+    publisher: The Korea Times
+    url: https://www.koreatimes.co.kr/business/banking-finance/20261001/shinhan-bank-hit-by-data-breach-affecting-25000-customers
+    kind: media
+    publishedOn: "2026-10-01"
+    accessedOn: "2026-12-13"
+  - title: "Hana, BNK report data breaches as hacking hits Korean banks"
+    publisher: The Korea Herald
+    url: https://www.koreaherald.com/article/10892290
+    kind: media
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+  - title: "Shinhan, then Kookmin: 'Helpless if AI infiltrates' — Bank security in crisis"
+    publisher: Money Today
+    url: https://www.mt.co.kr/en/finance/2026/10/02/2026100216055965103
+    kind: media
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+  - title: "From banks to lenders, suspected AI hacks expose cracks in Korea's financial defenses"
+    publisher: Korea JoongAng Daily
+    url: https://www.koreajoongangdaily.com/business/from-banks-to-lenders-suspected-ai-hacks-expose-cracks-in-koreas-financial-defenses/12904281
+    kind: media
+    publishedOn: "2026-10-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

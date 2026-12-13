@@ -1,0 +1,82 @@
+id: 2026-11-12-softwareok
+organization: softwareok
+title:
+  de: Manipulierte Installationsdateien von Q-Dir und DesktopOK auf der offiziellen Website
+  en: Tampered installation files of Q-Dir and DesktopOK on the official website
+summary:
+  de: >-
+    Über die offizielle Website des Freeware-Anbieters SoftwareOK wurden
+    manipulierte Installationsdateien der Programme Q-Dir und DesktopOK
+    verteilt, die neben dem echten Programm eine Python-basierte
+    Fernsteuerungs-Schadsoftware installieren. Laut The Hacker News machte der
+    Sicherheitsforscher Bert de Jong den Angriff am 12. November 2026 erstmals
+    öffentlich; AhnLab veröffentlichte am 26. November 2026 eine Analyse,
+    Microsoft am 2. Dezember 2026. Nach Angaben von AhnLab wurden die
+    manipulierten Dateien sowohl beim Download von der offiziellen
+    Download-Seite als auch bei der Aktualisierung bereits installierter
+    Versionen ausgeliefert. Als ersetzt bestätigt nennt AhnLab Q-Dir
+    12.83.0.0, 12.84.0.0 und 12.85.0.0 sowie DesktopOK 12.82.0.0 und
+    12.85.0.0. Wie die Dateien ausgetauscht wurden, ist laut AhnLab nicht
+    geklärt; Microsoft ordnet die Aktivität keinem bekannten Akteur zu.
+  en: >-
+    Tampered installation files of the programs Q-Dir and DesktopOK were
+    distributed through the official website of the freeware vendor
+    SoftwareOK; besides the genuine program they install a Python-based remote
+    access trojan. According to The Hacker News, security researcher Bert de
+    Jong first made the attack public on 12 November 2026; AhnLab published an
+    analysis on 26 November 2026, Microsoft on 2 December 2026. According to
+    AhnLab, the tampered files were delivered both on download from the
+    official download page and when already installed versions were updated.
+    AhnLab names Q-Dir 12.83.0.0, 12.84.0.0 and 12.85.0.0 as well as DesktopOK
+    12.82.0.0 and 12.85.0.0 as confirmed replaced. According to AhnLab, how
+    the files were replaced has not been established; Microsoft does not
+    attribute the activity to a known actor.
+disclosedOn: "2026-11-12"
+occurred:
+  from: "2026-11"
+attackTypes: [supply-chain, malware]
+status: reported
+impact:
+  note:
+    de: >-
+      Eine Stellungnahme von SoftwareOK liegt in keiner der Quellen vor; die
+      Website des Anbieters enthielt am 13. Dezember 2026 keinen Hinweis auf
+      den Vorfall. Die Quellen nennen weder den Zeitraum, in dem die
+      manipulierten Dateien verteilt wurden, noch die Zahl der betroffenen
+      Nutzer. Laut The Hacker News schlug Microsoft Defender for Endpoint
+      bereits ab dem 9. November 2026 bei von Q-Dir abgelegten Dateien an.
+      Laut AhnLab können weitere Versionen betroffen sein.
+    en: >-
+      None of the sources contains a statement by SoftwareOK; on 13 December
+      2026 the vendor's website carried no notice about the incident. The
+      sources state neither the period in which the tampered files were
+      distributed nor the number of affected users. According to The Hacker
+      News, Microsoft Defender for Endpoint flagged files dropped by Q-Dir as
+      early as 9 November 2026. According to AhnLab, further versions may be
+      affected.
+sources:
+  - title: "Software Supply Chain Attack via the Official SoftwareOK Website: Tampering with Q-Dir and DesktopOK Installation Files"
+    publisher: AhnLab ASEC
+    url: https://asec.ahnlab.com/en/96827/
+    kind: researcher
+    publishedOn: "2026-11-26"
+    accessedOn: "2026-12-13"
+  - title: "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor"
+    publisher: Microsoft Security Blog
+    url: https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/
+    kind: researcher
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-13"
+  - title: "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware"
+    publisher: The Hacker News
+    url: https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html
+    kind: media
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+  - title: "Sammelbeitrag: Sicherheits-News zum 27.11.2026"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/27/sammelbeitrag-sicherheits-news-zum-27-11-2026/
+    kind: media
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

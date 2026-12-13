@@ -1,0 +1,79 @@
+id: 2026-11-22-kepco
+organization: kepco
+title:
+  de: Unbefugter Zugriff auf Kundenplattform und Beschaffungssystem von KEPCO
+  en: Unauthorized access to KEPCO's customer platform and procurement system
+summary:
+  de: >-
+    Der südkoreanische Stromversorger Korea Electric Power Corporation (KEPCO)
+    teilte laut Korea Herald und Korea Times am 22. November 2026 mit, dass ein
+    externer Angreifer auf die Kundenplattform KEPCO ON und das elektronische
+    Beschaffungssystem SRM zugegriffen und Daten entwendet hat. Betroffen sind
+    nach Angaben des Unternehmens 650.487 Nutzer von KEPCO ON und 869.761
+    Nutzer des Beschaffungssystems, darunter 426.827 Unternehmensvertreter und
+    442.934 Beschäftigte von KEPCO und anderen Unternehmen. Bei den Kunden
+    umfassen die Daten laut den Berichten Namen, Einwohnerregistrierungsnummern,
+    Bankverbindungen, Kreditkartendaten sowie Strompreis- und
+    Abrechnungsdaten. KEPCO erfuhr den Berichten zufolge am 20. November 2026
+    von dem Vorfall, sperrte Zugriffe von externen IP-Adressen und setzte die
+    betroffenen Dienste aus. Das Unternehmen untersucht den Vorfall gemeinsam
+    mit dem Nachrichtendienst NIS, weiteren Behörden und externen Fachleuten.
+  en: >-
+    According to the Korea Herald and the Korea Times, the South Korean power
+    utility Korea Electric Power Corporation (KEPCO) said on 22 November 2026
+    that an external attacker had accessed the customer platform KEPCO ON and
+    the electronic procurement system SRM and stolen data. According to the
+    company, 650,487 users of KEPCO ON and 869,761 users of the procurement
+    system are affected, among them 426,827 corporate representatives and
+    442,934 employees of KEPCO and other companies. For customers, the data
+    includes names, resident registration numbers, bank account details,
+    credit card information and electricity rate and billing records,
+    according to the reports. According to the reports, KEPCO became aware of
+    the incident on 20 November 2026, blocked access from external IP
+    addresses and suspended the affected services. The company is
+    investigating the incident together with the National Intelligence
+    Service, other government agencies and outside experts.
+disclosedOn: "2026-11-22"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Berichte nennen insgesamt rund 1,52 Millionen betroffene Nutzer; ob
+      Personen in beiden Systemen doppelt gezählt sind, sagen sie nicht. Den
+      Zeitpunkt und den Weg des Eindringens nennen die Quellen nicht. Laut
+      teiss warb ein Akteur mit dem Alias Noiem am 19. November 2026 in einem
+      Hackerforum mit den Daten; die Zuordnung ist nicht bestätigt. Die
+      südkoreanische Datenschutzbehörde PIPC bestätigte laut teiss, dass KEPCO
+      am 19. November 2026 eine E-Mail eines Hackers erhielt, der den
+      Datendiebstahl behauptete.
+    en: >-
+      The reports state about 1.52 million affected users in total; they do
+      not say whether people are counted twice across the two systems. The
+      sources do not state when or how the attacker got in. According to
+      teiss, an actor using the alias Noiem advertised the data on a hacker
+      forum on 19 November 2026; the attribution is not confirmed. According
+      to teiss, the South Korean Personal Information Protection Commission
+      confirmed that KEPCO received an email on 19 November 2026 from a hacker
+      claiming the data theft.
+sources:
+  - title: "KEPCO reports another massive data breach, exposing info of 1.52 million people"
+    publisher: The Korea Herald
+    url: https://www.koreaherald.com/article/10945222
+    kind: media
+    publishedOn: "2026-11-22"
+    accessedOn: "2026-12-13"
+  - title: "KEPCO reports another massive data breach"
+    publisher: The Korea Times
+    url: https://www.koreatimes.co.kr/business/companies/20261122/kepco-reports-another-massive-data-breach
+    kind: media
+    publishedOn: "2026-11-22"
+    accessedOn: "2026-12-13"
+  - title: "Hacker breaches South Korean utility KEPCO, exposing data on more than 1.5 million people"
+    publisher: teiss
+    url: https://www.teiss.co.uk/news/hacker-breaches-south-korean-utility-kepco-exposing-data-on-more-than-15-million-people-18512
+    kind: media
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,52 @@
+id: 2026-11-30-dsac
+organization: dsac
+title:
+  de: Unbefugter Zugriff auf das Zahlungsportal der französischen Flugsicherheitsbehörde DSAC
+  en: Unauthorized access to the payment portal of the French civil aviation safety directorate DSAC
+summary:
+  de: >-
+    ZATAZ berichtete am 30. November 2026, dass die Direction de la sécurité
+    de l'aviation civile (DSAC) Nutzer ihres Portals zur Zahlung von Gebühren
+    per E-Mail über einen unbefugten Zugriff informiert hat. Der Zugriff
+    erfolgte laut der E-Mail zwischen dem 5. und dem 9. November 2026.
+    Betroffen sind Angaben zu Identität, Konto und Bestellungen sowie eine
+    unvollständige Kartennummer und die Kartenprüfnummer. Nach Angaben der
+    DSAC wurden sechs der sechzehn Ziffern der Kartennummer nicht gespeichert.
+    Der Dienstleister der Generaldirektion für Zivilluftfahrt (DGAC) schaltete
+    seine Server ab, sobald er von dem Angriff erfuhr.
+  en: >-
+    ZATAZ reported on 30 November 2026 that the Direction de la sécurité de
+    l'aviation civile (DSAC) had informed users of its fee payment portal by
+    email about unauthorized access. According to the email, the access took
+    place between 5 and 9 November 2026. Identity, account and order details
+    as well as a partial card number and the card security code are affected.
+    According to the DSAC, six of the sixteen digits of the card number were
+    not stored. The contractor of the civil aviation directorate general
+    (DGAC) shut down its servers as soon as it learned of the attack.
+disclosedOn: "2026-11-30"
+occurred:
+  from: "2026-11-05"
+  to: "2026-11-09"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Benachrichtigung nennt laut ZATAZ keine Zahl der Betroffenen. Die
+      DSAC hält die Kartendaten für nicht zur Zahlung verwendbar; die
+      Passwörter der Konten waren demnach verschlüsselt. Wann die E-Mail
+      verschickt wurde, nennt ZATAZ nicht; eine öffentliche Mitteilung der
+      DSAC liegt nicht vor.
+    en: >-
+      According to ZATAZ, the notification gives no number of people
+      affected. The DSAC considers the card data unusable for payment; the
+      account passwords were encrypted, it said. ZATAZ does not state when
+      the email was sent; no public statement by the DSAC is available.
+sources:
+  - title: "Cyberattaque à la DSAC, fuite de données de paiement"
+    publisher: ZATAZ
+    url: https://www.zataz.com/cyberattaque-a-la-dsac-fuite-de-donnees-de-paiement/
+    kind: media
+    publishedOn: "2026-11-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

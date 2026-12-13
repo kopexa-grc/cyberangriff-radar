@@ -1,0 +1,62 @@
+id: 2026-11-14-gesundheitsministerium-malaysia
+organization: gesundheitsministerium-malaysia
+title:
+  de: Unbefugter Zugriff auf eine Dateiablage des malaysischen Gesundheitsministeriums
+  en: Unauthorized access to a file storage platform of Malaysia's Ministry of Health
+summary:
+  de: >-
+    Das malaysische Gesundheitsministerium gab laut Free Malaysia Today am 14.
+    November 2026 einen Cybersicherheitsvorfall in einer seiner Einrichtungen
+    bekannt, der sich am 12. November 2026 ereignet hatte. Nach Angaben des
+    Ministeriums handelte es sich um einen unbefugten Zugriff auf eine
+    Plattform zum Speichern und Teilen von Dateien; die zentralen Datenbanken
+    waren nicht betroffen. Der öffentliche Zugang zur Plattform wurde
+    gesperrt, Passwörter wurden zurückgesetzt, Server geprüft und
+    Mehr-Faktor-Authentifizierung durchgesetzt. Betriebssysteme,
+    Gesundheitsdienste und die Behandlung von Patienten liefen nach Angaben
+    des Ministeriums wie gewohnt. Laut BlackFog beanspruchte die
+    Ransomware-Gruppe Panzer den Angriff für sich; das Ministerium bestätigte
+    weder einen Datendiebstahl noch diese Zuordnung.
+  en: >-
+    According to Free Malaysia Today, Malaysia's Ministry of Health announced
+    on 14 November 2026 a cybersecurity incident at one of its facilities that
+    had occurred on 12 November 2026. According to the ministry, it involved
+    unauthorized access to a file storage and sharing platform; the main
+    databases were not affected. Public access to the platform was blocked,
+    passwords were reset, servers were audited and multi-factor authentication
+    was enforced. According to the ministry, operational systems, healthcare
+    services and patient treatment continued as usual. According to BlackFog,
+    the Panzer ransomware group claimed the attack; the ministry confirmed
+    neither a data theft nor this attribution.
+disclosedOn: "2026-11-14"
+occurred:
+  from: "2026-11-12"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Welche Einrichtung betroffen war, nannte das Ministerium nicht. Art und
+      Umfang der Daten nennt keine Quelle. Laut BlackFog drohte Panzer mit der
+      Veröffentlichung gestohlener Daten.
+    en: >-
+      The ministry did not say which facility was affected. No source states
+      the type or volume of the data. According to BlackFog, Panzer threatened
+      to publish stolen data.
+actor:
+  name: Panzer
+  attributedBy: Panzer (own claim), as reported by BlackFog
+sources:
+  - title: "Health ministry suffers cybersecurity breach, but patient services not affected"
+    publisher: Free Malaysia Today
+    url: https://www.freemalaysiatoday.com/category/nation/2026/11/14/health-ministry-suffers-cybersecurity-breach-but-patient-services-not-affected
+    kind: media
+    publishedOn: "2026-11-14"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: November 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-november-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

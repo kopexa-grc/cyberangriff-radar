@@ -1,0 +1,66 @@
+id: 2026-10-16-chicago-uptown-medical-center
+organization: chicago-uptown-medical-center
+title:
+  de: Unbefugter Zugriff auf gespeicherte Daten des Chicago Uptown Medical Center
+  en: Unauthorized access to stored data of Chicago Uptown Medical Center
+summary:
+  de: >-
+    Eine auf den 16. Oktober 2026 datierte Mitteilung auf der Website des
+    Chicago Vein Institute berichtet über eine Netzwerkstörung beim Chicago
+    Uptown Medical Center am 18. August 2026, die bestimmte Systeme
+    beeinträchtigte. Nach Angaben der Mitteilung wurde zwischen dem 26. Juli
+    und dem 18. August 2026 unbefugt auf bestimmte gespeicherte Daten
+    zugegriffen. Welche Daten und welche Personen betroffen sind, wurde zum
+    Zeitpunkt der Mitteilung noch geprüft. Die Einrichtung beauftragte
+    externe Forensiker und änderte die Netzwerkpasswörter. Laut BlackFog
+    führte die Gruppe Booba das Chicago Vein Institute auf ihrer Leak-Seite
+    und behauptete, etwa 3 GB Daten gestohlen zu haben.
+  en: >-
+    A notice dated 16 October 2026 on the website of the Chicago Vein
+    Institute reports a network disruption at Chicago Uptown Medical Center
+    on 18 August 2026 that affected certain systems. According to the notice,
+    certain stored data was accessed without authorization between 26 July
+    and 18 August 2026. Which data and which individuals are affected was
+    still under review at the time of the notice. The organization engaged
+    external forensic specialists and changed network passwords. According to
+    BlackFog, the group Booba listed the Chicago Vein Institute on its leak
+    site and claimed to have stolen about 3 GB of data.
+disclosedOn: "2026-10-16"
+occurred:
+  from: "2026-07-26"
+  to: "2026-08-18"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Mitteilung nennt weder die Zahl der Betroffenen noch die Art der
+      Daten und erwähnt weder Ransomware noch eine Tätergruppe. Sie steht auf
+      der Website des Chicago Vein Institute, nennt im Text aber nur das
+      Chicago Uptown Medical Center; BlackFog bezeichnet beide als verbundene
+      Einrichtungen. Die Behauptung von Booba über etwa 3 GB gestohlene Daten
+      ist laut BlackFog nicht unabhängig bestätigt.
+    en: >-
+      The notice states neither the number of affected individuals nor the
+      type of data and mentions neither ransomware nor a threat actor. It is
+      published on the website of the Chicago Vein Institute but names only
+      Chicago Uptown Medical Center in its text; BlackFog describes the two as
+      associated organizations. According to BlackFog, Booba's claim of about
+      3 GB of stolen data has not been independently corroborated.
+actor:
+  name: Booba
+  attributedBy: Booba (own claim on its leak site), as reported by BlackFog
+sources:
+  - title: "Notice of Data Event"
+    publisher: Chicago Vein Institute
+    url: https://chicagoveininstitute.com/notice-of-data-event/
+    kind: organization
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: October 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-october-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

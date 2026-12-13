@@ -1,0 +1,83 @@
+id: 2026-10-12-mercadien
+organization: mercadien
+title:
+  de: "Unbefugter Zugriff auf Mandantendaten der Wirtschaftsprüfungsgesellschaft Mercadien"
+  en: "Unauthorized access to client data at the accounting firm Mercadien"
+summary:
+  de: >-
+    Die Wirtschaftsprüfungsgesellschaft Mercadien meldete dem
+    Generalstaatsanwalt von Kalifornien am 12. Oktober 2026 einen
+    Datenvorfall. Nach Angaben des Unternehmens entdeckte es den Vorfall am 7.
+    November 2025; Unbefugte hatten zwischen dem 17. September und dem 8.
+    Oktober 2025 durch Ausnutzung einer Sicherheitslücke Zugriff auf die
+    Umgebung von Mercadien und auf Dateien. Betroffen sind Daten, die
+    Mercadien von Finanzinstituten im Rahmen von Beratungs- und
+    Prüfungsaufträgen erhalten hatte, darunter Namen und
+    Sozialversicherungsnummern. Die New Yorker Zweigstelle der Bangkok Bank
+    teilte mit, am 12. August 2026 von Mercadien informiert worden zu sein,
+    und meldete den Vorfall am 29. Oktober 2026 ebenfalls in Kalifornien.
+  en: >-
+    The accounting firm Mercadien reported a data security incident to the
+    California Attorney General on 12 October 2026. According to the company,
+    it detected the incident on 7 November 2025; unauthorized parties had
+    access to Mercadien's environment and to files between 17 September and 8
+    October 2025 by exploiting a security vulnerability. Data that Mercadien
+    had received from financial institutions in connection with advisory and
+    audit engagements is affected, including names and Social Security
+    numbers. The New York branch of Bangkok Bank said it was informed by
+    Mercadien on 12 August 2026 and also reported the incident in California
+    on 29 October 2026.
+disclosedOn: "2026-10-12"
+occurred:
+  from: "2025-09-17"
+  to: "2025-10-08"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennen die Schreiben nicht. Die Systeme der
+      Finanzinstitute selbst waren nach Angaben von Mercadien nicht betroffen.
+      Mercadien reichte am 20. Oktober 2026 ein weiteres Musterschreiben ein,
+      in dem der Name des Auftraggebers geschwärzt ist. Die Bangkok Bank nennt
+      Namen, Anschrift, Geburtsdatum und Sozialversicherungsnummer als
+      möglicherweise betroffen.
+    en: >-
+      The letters do not state the number of people affected. According to
+      Mercadien, the systems of the financial institutions themselves were not
+      affected. Mercadien filed a further sample letter on 20 October 2026 in
+      which the client's name is redacted. Bangkok Bank lists name, address,
+      date of birth and Social Security number as potentially affected.
+related:
+  - organization: bangkok-bank
+    role: customer
+sources:
+  - title: "Submitted Breach Notification Sample: Mercadien, P.C. CPAs"
+    publisher: "California Department of Justice, Office of the Attorney General"
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-631182
+    kind: authority
+    publishedOn: "2026-10-12"
+    accessedOn: "2026-12-13"
+  - title: "Notice of Data Breach (sample notice)"
+    publisher: "Mercadien"
+    url: https://oag.ca.gov/system/files/EXP_Q3870_CB_DBM-5993_L01_SAS_1_0.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Submitted Breach Notification Sample: Mercadien, P.C. CPAs"
+    publisher: "California Department of Justice, Office of the Attorney General"
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-631642
+    kind: authority
+    publishedOn: "2026-10-20"
+    accessedOn: "2026-12-13"
+  - title: "Mercadien Sample Notice Letter"
+    publisher: "Mercadien"
+    url: https://oag.ca.gov/system/files/Mercadien_Northwest%20Bank%20Sample%20Notice%20Letter_Redacted.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Bangkok Bank Data Security Incident Notification Letter"
+    publisher: "Bangkok Bank, New York Branch"
+    url: https://oag.ca.gov/system/files/Bangkok%20Bank%20Data%20Security%20Incident%20Notification%20Letter%20-%20FINAL.pdf
+    kind: related-party
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

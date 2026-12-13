@@ -1,0 +1,75 @@
+id: 2026-11-09-vanderbilt-university
+organization: vanderbilt-university
+title:
+  de: Cyberangriff auf die Vanderbilt University
+  en: Cyberattack on Vanderbilt University
+summary:
+  de: >-
+    Die Vanderbilt University teilte am 9. November 2026 mit, auf einen
+    laufenden Cybersicherheitsvorfall zu reagieren, der Geräte, Systeme und
+    Cloud-Dienste der Universität betreffen kann. Sie forderte dazu auf,
+    Geräte der Universität herunterzufahren und die Verbindung zum WLAN zu
+    trennen, und schränkte die meisten Systeme ein. Der Lehrbetrieb lief
+    weiter; ab dem 10. November 2026 wurden Systeme schrittweise wieder
+    freigegeben, OneDrive, SharePoint und Teams blieben nach Angaben der
+    Universität am 19. November 2026 noch deaktiviert. Die Universität
+    arbeitet mit Bundesbehörden zusammen und prüft, ob und welche Daten
+    abgerufen wurden. Die Gruppe BYOD beansprucht den Angriff laut Inside
+    Higher Ed für sich und behauptet, mehr als eine Million
+    Sozialversicherungsnummern erbeutet zu haben; die Universität hat das
+    nicht bestätigt.
+  en: >-
+    Vanderbilt University announced on 9 November 2026 that it was responding
+    to an active cybersecurity incident that may affect university devices,
+    systems and cloud services. It asked people to shut down university
+    devices and disconnect from Wi-Fi, and restricted most systems. Classes
+    continued; from 10 November 2026, systems were gradually made available
+    again, while OneDrive, SharePoint and Teams were still disabled on 19
+    November 2026 according to the university. The university is working
+    with federal law enforcement and is determining whether data was accessed
+    and which. According to Inside Higher Ed, the group BYOD claims the
+    attack and says it took more than one million Social Security numbers;
+    the university has not confirmed this.
+disclosedOn: "2026-11-09"
+occurred:
+  from: "2026-11"
+attackTypes: [other]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Universität nennt die Art des Angriffs nicht und hat weder eine
+      Verschlüsselung noch einen Datenabfluss bestätigt. Die Angaben der
+      Gruppe BYOD zu Verschlüsselung und zu mehr als einer Million
+      Sozialversicherungsnummern sind unbestätigt. Am 10. November 2026
+      erklärte die Universität, die vollständige Wiederherstellung könne
+      mehrere Wochen dauern.
+    en: >-
+      The university does not state the type of attack and has confirmed
+      neither encryption nor data theft. The claims of the group BYOD about
+      encryption and more than one million Social Security numbers are
+      unconfirmed. On 10 November 2026, the university said full restoration
+      could take multiple weeks.
+actor:
+  name: BYOD
+  attributedBy: BYOD (own claim on its leak site), as reported by Inside Higher Ed and BlackFog
+sources:
+  - title: "Active Cybersecurity Incident Updates"
+    publisher: Vanderbilt University
+    url: https://news.vanderbilt.edu/2026/11/09/nov-9-active-cybersecurity-incident-updates/
+    kind: organization
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-13"
+  - title: "Ransomware Gang Says It Hacked Vanderbilt University"
+    publisher: Inside Higher Ed
+    url: https://www.insidehighered.com/news/tech-innovation/administrative-tech/2026/11/11/ransomware-gang-says-it-hacked-vanderbilt
+    kind: media
+    publishedOn: "2026-11-11"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: November 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-november-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

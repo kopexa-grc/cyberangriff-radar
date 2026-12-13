@@ -1,0 +1,94 @@
+id: 2026-10-02-kb-kookmin-bank
+organization: kb-kookmin-bank
+title:
+  de: Unbefugter Zugriff auf ein mobiles Mitarbeitersystem der KB Kookmin Bank
+  en: Unauthorized access to an employee mobile system of KB Kookmin Bank
+summary:
+  de: >-
+    Die südkoreanische KB Kookmin Bank gab am 2. Oktober 2026 bekannt, dass
+    über einen Zugriff von außen auf ihr mobiles Arbeitsunterstützungssystem
+    für Beschäftigte personenbezogene Daten und Kreditinformationen von 119
+    Personen abgeflossen sind. Am 26. Oktober 2026 teilte die Bank mit, dass
+    bei der Nachprüfung desselben Vorfalls rund 2.000 weitere Betroffene
+    festgestellt wurden, darunter Kunden sowie aktuelle und frühere
+    Beschäftigte. Betroffen sind je nach Person unter anderem Namen,
+    Adressen, Telefonnummern, verschlüsselte Einwohnerregistrierungsnummern,
+    Jahreseinkommen, Kontonummern, Guthaben und Kreditdaten. Nach Angaben der
+    Bank ist das System vom Internetbanking getrennt; sie schaltete das
+    System und die Server ab und sagte den vollständigen Ersatz entstandener
+    Schäden zu.
+  en: >-
+    The South Korean KB Kookmin Bank announced on 2 October 2026 that
+    personal data and credit information of 119 people had leaked through
+    external access to its mobile work support system for employees. On 26
+    October 2026, the bank stated that the follow-up review of the same
+    incident had identified about 2,000 further affected people, among them
+    customers as well as current and former employees. Depending on the
+    person, names, addresses, phone numbers, encrypted resident registration
+    numbers, annual income, account numbers, balances and loan data are
+    affected, among other things. According to the bank, the system is
+    separate from internet banking; it shut down the system and the servers
+    and pledged full compensation for any losses.
+disclosedOn: "2026-10-02"
+occurred:
+  from: "2026-09"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Bank nennt 119 zuerst festgestellte und "rund 2.000" weitere
+      Betroffene; eine genaue Gesamtzahl nennt ihre Mitteilung nicht. Economic
+      Review nennt zusätzlich 1.631 Kunden und 460 Beschäftigte, insgesamt
+      2.210 Personen. Laut Money Today erfolgte der Angriff am 30. September
+      2026; laut Korea JoongAng Daily bemerkte die Bank an diesem Tag
+      Anzeichen für einen Abfluss. Die Mitteilung vom 2. Oktober 2026 lag bei
+      der Prüfung nicht vor; die Bank verweist in ihrer Mitteilung vom 26.
+      Oktober darauf.
+    en: >-
+      The bank states 119 people identified first and "about 2,000" further
+      affected people; its notice gives no exact total. Economic Review
+      additionally states 1,631 customers and 460 employees, 2,210 people in
+      total. According to Money Today, the attack took place on 30 September
+      2026; according to Korea JoongAng Daily, the bank noticed signs of a
+      leak on that day. The notice of 2 October 2026 was not available at the
+      time of review; the bank refers to it in its notice of 26 October.
+sources:
+  - title: "기존 개인(신용)정보 유출 관련 추가 안내"
+    publisher: KB Kookmin Bank
+    url: https://otalk.kbstar.com/quics?page=C019391&bbsMode=view&articleId=146878&QSL=F
+    kind: organization
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+  - title: "Hana, BNK report data breaches as hacking hits Korean banks"
+    publisher: The Korea Herald
+    url: https://www.koreaherald.com/article/10892290
+    kind: media
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+  - title: "Shinhan, Kookmin, Hana data breaches fuel concerns over AI-powered cyberattacks in financial sector"
+    publisher: The Korea Times
+    url: https://www.koreatimes.co.kr/path/A2026100210440004938
+    kind: media
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+  - title: "Helpless against AI hacking attacks? Banks breached one after another… Personal data leaked"
+    publisher: Money Today
+    url: https://www.mt.co.kr/en/finance/2026/10/02/2026100218295644158
+    kind: media
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+  - title: "AI hackers target Korea's banks, trigger industrywide security review"
+    publisher: Korea JoongAng Daily
+    url: https://www.koreajoongangdaily.com/business/ai-hackers-target-koreas-banks-trigger-industrywide-security-review/12904066
+    kind: media
+    publishedOn: "2026-10-04"
+    accessedOn: "2026-12-13"
+  - title: "AI 해킹에 뚫린 한국 '은행·공장·쇼핑몰 가리지 않았다'"
+    publisher: Economic Review
+    url: https://www.econovill.com/news/articleView.html?idxno=759913
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

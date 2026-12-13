@@ -1,0 +1,75 @@
+id: 2026-10-19-loxone
+organization: loxone
+title:
+  de: Unbefugter Zugriff auf interne Server von Loxone und Abfluss von CRM-Daten
+  en: Unauthorized access to internal servers of Loxone and outflow of CRM data
+summary:
+  de: >-
+    Der Gebäudeautomatisierungsanbieter Loxone stellte nach eigenen Angaben am
+    18. Oktober 2026 einen Cyberangriff auf interne Unternehmenssysteme fest.
+    Laut heise online vom 19. Oktober 2026 verschafften sich die Angreifer
+    Zugriff auf interne Server und kopierten Daten; die Website wurde am
+    Wochenende verunstaltet. Nach Angaben des Unternehmens stammen die Daten
+    insbesondere aus den CRM-Systemen, darunter Kontaktdaten von
+    Partnerunternehmen, Support-Anfragen und Bewerberdaten; das interne CRM
+    und die Datenbank der Website wurden beschädigt. Miniserver, Remote
+    Connect und Exosphere sind laut Loxone nicht betroffen. Das Unternehmen
+    isolierte die betroffenen Systeme, zog externe IT-Forensiker hinzu und
+    informierte die zuständigen Behörden.
+  en: >-
+    According to its own statement, the building automation vendor Loxone
+    detected a cyberattack on internal company systems on 18 October 2026.
+    According to heise online of 19 October 2026, the attackers gained access
+    to internal servers and copied data; the website was defaced over the
+    weekend. According to the company, the data comes in particular from the
+    CRM systems, including contact details of partner companies, support
+    requests and applicant data; the internal CRM and the website database
+    were corrupted. According to Loxone, Miniserver, Remote Connect and
+    Exosphere are not affected. The company isolated the affected systems,
+    brought in external IT forensic specialists and informed the competent
+    authorities.
+disclosedOn: "2026-10-19"
+occurred:
+  from: "2026-10"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Angaben des Unternehmens sind über heise online und Borns IT- und
+      Windows-Blog belegt; die Mitteilung auf loxone.com war am 13. Dezember
+      2026 nicht abrufbar. In einer kurzzeitig auf der Website gezeigten
+      Nachricht erklärte eine Gruppe namens Samurai, 201,6 GB aus dem internen
+      Netz kopiert und verschlüsselt zu haben; Loxone bestätigte das nicht.
+      Zahlungsdaten, Quellcode und Zugangsdaten zu Kundeninstallationen
+      gelangten laut Loxone nicht an die Angreifer. Zu einer Lösegeldforderung
+      und zum Angriffsweg äußerte sich das Unternehmen nicht. Website und
+      Onlineshop waren am 19. Oktober 2026 offline.
+    en: >-
+      The company's statements are documented via heise online and Borns IT-
+      und Windows-Blog; the notice on loxone.com could not be retrieved on 13
+      December 2026. In a message shown briefly on the website, a group
+      calling itself Samurai stated that it had copied and encrypted 201.6 GB
+      from the internal network; Loxone did not confirm this. According to
+      Loxone, the attackers did not obtain payment data, source code or
+      credentials for customer installations. The company did not comment on
+      a ransom demand or the attack vector. The website and online shop were
+      offline on 19 October 2026.
+actor:
+  name: Samurai
+  attributedBy: Samurai (own claim on the defaced website), as reported by heise online and Borns IT- und Windows-Blog
+sources:
+  - title: "Gebäudeautomatisierungsanbieter Loxone ist Opfer eines Cyberangriffs"
+    publisher: heise online
+    url: https://www.heise.de/news/Loxone-Cyberangriff-auf-Gebaeudeautomatisierungsanbieter-11492872.html
+    kind: media
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheitsvorfall bei Loxone (18. Okt. 2026)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/10/19/sicherheitsvorfall-bei-loxone/
+    kind: media
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

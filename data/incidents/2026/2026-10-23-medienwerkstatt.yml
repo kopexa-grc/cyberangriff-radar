@@ -1,0 +1,78 @@
+id: 2026-10-23-medienwerkstatt
+organization: medienwerkstatt
+title:
+  de: Ransomware-Angriff auf die Medienwerkstatt in Sulgen mit Abfluss von Kundendaten
+  en: Ransomware attack on Medienwerkstatt in Sulgen with outflow of customer data
+summary:
+  de: >-
+    Die zur Mattenbach Gruppe gehörende Medienwerkstatt in Sulgen (Kanton
+    Thurgau) bemerkte am 9. Oktober 2026 ungewöhnliche Aktivitäten in ihren
+    IT-Systemen; über den Vorfall berichtete Inside IT am 23. Oktober 2026.
+    Nach Angaben des Unternehmens hatten unbefugte Dritte zeitweise Zugriff
+    auf Teile der IT-Systeme, einzelne Systeme wurden beeinträchtigt und
+    geschäftliche Kontaktdaten, Produktions- und Auftragsdaten sowie
+    Bilddateien kopiert. Betroffen ist ein Teil der Kunden, der direkt
+    informiert wird; andere Bereiche der Mattenbach Gruppe sind nach
+    bisherigem Stand nicht betroffen. Das Unternehmen meldete den Vorfall dem
+    Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten und
+    erstattete Strafanzeige; die Systeme sind wiederhergestellt. Laut Inside
+    IT und Netzwoche beansprucht die Ransomware-Gruppe Akira den Angriff für
+    sich; das Unternehmen äussert sich nicht zu den Angreifern.
+  en: >-
+    Medienwerkstatt in Sulgen (canton of Thurgau), which belongs to the
+    Mattenbach group, noticed unusual activity in its IT systems on 9 October
+    2026; Inside IT reported on the incident on 23 October 2026. According to
+    the company, unauthorized third parties temporarily had access to parts of
+    the IT systems, individual systems were impaired, and business contact
+    data, production and order data and image files were copied. Part of the
+    customer base is affected and is being informed directly; other parts of
+    the Mattenbach group are not affected as far as is known. The company
+    reported the incident to the Federal Data Protection and Information
+    Commissioner and filed a criminal complaint; the systems have been
+    restored. According to Inside IT and Netzwoche, the ransomware group Akira
+    claims the attack; the company does not comment on the attackers.
+disclosedOn: "2026-10-23"
+occurred:
+  from: "2026-10"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Mitteilung des Unternehmens trägt kein Datum und spricht von einem
+      Cyberangriff; als Ransomware-Angriff bezeichnet ihn Netzwoche. Die Zahl
+      der betroffenen Kunden nennt das Unternehmen nicht. Akira gibt laut
+      Inside IT an, 130 Gigabyte Daten erbeutet zu haben; das Unternehmen
+      bestätigt das nicht. Zu Forderungen äussert es sich nicht, die
+      Geschäftsleitung erklärte, Zugeständnisse an die Angreifer seien nicht
+      infrage gekommen. Die Dauer der Beeinträchtigung nennen die Quellen
+      nicht.
+    en: >-
+      The company's notice is undated and speaks of a cyberattack; Netzwoche
+      calls it a ransomware attack. The company does not state the number of
+      affected customers. According to Inside IT, Akira says it took 130
+      gigabytes of data; the company does not confirm this. It does not
+      comment on demands; management said concessions to the attackers had
+      been out of the question. The sources do not state how long systems
+      were impaired.
+sources:
+  - title: "Wichtige Mitteilung zu einem IT-Sicherheitsvorfall"
+    publisher: Medienwerkstatt
+    url: https://www.medienwerkstatt-ag.ch/hinweis/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Thurgauer Medienwerkstatt meldet Cybervorfall"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/thurgauer-medienwerkstatt-meldet-cybervorfall-20261023
+    kind: media
+    publishedOn: "2026-10-23"
+    accessedOn: "2026-12-13"
+  - title: "Medienwerkstatt meldet Datenabfluss"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-10-26/medienwerkstatt-meldet-datenabfluss
+    kind: media
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

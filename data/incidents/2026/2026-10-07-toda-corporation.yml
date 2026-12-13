@@ -1,0 +1,70 @@
+id: 2026-10-07-toda-corporation
+organization: toda-corporation
+title:
+  de: Unbefugter Zugriff auf ein System zur Verwaltung von Zahlungen an Geschäftspartner
+  en: Unauthorized access to a system for managing payments to business partners
+summary:
+  de: >-
+    Der japanische Baukonzern Toda Corporation teilte am 7. Oktober 2026 mit,
+    dass durch einen unbefugten Zugriff von außen Daten von Geschäftspartnern
+    und personenbezogene Daten von Beschäftigten abgeflossen sind. Nach Angaben
+    des Unternehmens wurde der Zugriff auf das System zur Verwaltung von
+    Zahlungen an Geschäftspartner am 5. Oktober 2026 bemerkt; Spuren eines
+    Datenabflusses stellte es für den Zeitraum vom 1. bis 5. Oktober 2026 fest.
+    Betroffen sind E-Mail-Adressen von Ansprechpartnern bei Geschäftspartnern,
+    Transaktionsdaten sowie Name, Anschrift, Telefonnummer, E-Mail-Adresse und
+    Abteilung von 4.778 Beschäftigten. Das Unternehmen trennte das System vom
+    Netz und meldete den Vorfall der japanischen Datenschutzkommission. Eine
+    Veröffentlichung oder ein Missbrauch der Daten war ihm zum Zeitpunkt der
+    Mitteilung nicht bekannt.
+  en: >-
+    The Japanese construction group Toda Corporation announced on 7 October
+    2026 that data on business partners and personal data of employees had
+    leaked as a result of unauthorized external access. According to the
+    company, the access to the system for managing payments to business
+    partners was noticed on 5 October 2026; it found traces of a data leak for
+    the period from 1 to 5 October 2026. Email addresses of contact persons at
+    business partners, transaction data and the name, address, phone number,
+    email address and department of 4,778 employees are affected. The company
+    disconnected the system from the network and reported the incident to the
+    Japanese Personal Information Protection Commission. At the time of the
+    notice, it was not aware of any publication or misuse of the data.
+disclosedOn: "2026-10-07"
+occurred:
+  from: "2026-10-01"
+  to: "2026-10-05"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen nennt bis zu 7.200 E-Mail-Adressen von Ansprechpartnern
+      bei Geschäftspartnern, bis zu 6.000 Transaktionsdatensätze und 4.778
+      betroffene Beschäftigte. Eine Gesamtzahl der betroffenen Personen nennt
+      es nicht. Die Art des Angriffs und die Ursache nennen die Quellen nicht.
+    en: >-
+      The company states up to 7,200 email addresses of contact persons at
+      business partners, up to 6,000 transaction records and 4,778 affected
+      employees. It gives no total number of people affected. The sources do
+      not state the type of attack or the cause.
+sources:
+  - title: "個人情報漏洩に関するお知らせとお詫び"
+    publisher: Toda Corporation
+    url: https://www.toda.co.jp/news/2026/20261007_006350.html
+    kind: organization
+    publishedOn: "2026-10-07"
+    accessedOn: "2026-12-13"
+  - title: "戸田建設に不正アクセス、取引先に関する情報が漏えい"
+    publisher: ScanNetSecurity
+    url: https://scan.netsecurity.ne.jp/article/2026/10/09/56425.html
+    kind: media
+    publishedOn: "2026-10-09"
+    accessedOn: "2026-12-13"
+  - title: "システムから取引先や従業員の情報が流出 - 戸田建設"
+    publisher: Security NEXT
+    url: https://www.security-next.com/191195
+    kind: media
+    publishedOn: "2026-10-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

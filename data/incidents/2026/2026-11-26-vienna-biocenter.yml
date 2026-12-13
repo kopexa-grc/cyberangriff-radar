@@ -1,0 +1,61 @@
+id: 2026-11-26-vienna-biocenter
+organization: vienna-biocenter
+title:
+  de: Unbefugter interner Zugriff auf Personaldaten von vier Forschungseinrichtungen
+  en: Unauthorized internal access to staff data of four research institutions
+summary:
+  de: >-
+    Das Forschungsinstitut für Molekulare Pathologie (IMP) informierte am 26.
+    November 2026 über einen internen Datenschutzvorfall, der am 11. November
+    2026 entdeckt wurde. Nach Angaben des Instituts verschaffte sich eine
+    Person, die damals bei einer der Einrichtungen mit gemeinsamer
+    IT-Infrastruktur (IMP, IMBA, GMI und VBCF) beschäftigt war, über eine
+    technische Schwachstelle unbefugt Zugriff auf interne Dateien. Betroffen
+    sind Gehalts- und Vertragsdaten, Personallisten, Arbeitszeitdaten und in
+    einzelnen Fällen Krankmeldungen aktueller und teils ehemaliger
+    Beschäftigter. Die IT beendete den Zugriff am selben Tag; die
+    österreichische Datenschutzbehörde wurde informiert.
+  en: >-
+    The Research Institute of Molecular Pathology (IMP) informed on 26 November
+    2026 about an internal data incident that was discovered on 11 November
+    2026. According to the institute, a person who was then employed by one of
+    the entities sharing an IT infrastructure (IMP, IMBA, GMI and VBCF) gained
+    unauthorized access to internal files through a technical vulnerability.
+    Salary and contract data, staff lists, working-time data and, in
+    individual cases, sick-leave certificates of current and some former staff
+    are affected. IT ended the access on the same day; the Austrian Data
+    Protection Authority was notified.
+disclosedOn: "2026-11-26"
+attackTypes: [unauthorized-access, data-breach]
+vector: insider
+status: confirmed
+impact:
+  note:
+    de: >-
+      Eine Zahl der Betroffenen und den Beginn des Zugriffs nennen die
+      Mitteilungen nicht. Nach Angaben der Einrichtungen wurde ein Teil der
+      personenbezogenen Daten an den KI-Dienst Claude von Anthropic
+      übermittelt; die Daten würden nicht zum Training verwendet und binnen 30
+      Tagen nach Löschung des verwendeten Kontos gelöscht. Die forensische
+      Untersuchung läuft; Hinweise auf eine Veröffentlichung oder einen
+      Missbrauch gibt es bislang nicht.
+    en: >-
+      The notices do not state the number of people affected or when the
+      access began. According to the institutions, some of the personal data
+      was sent to Anthropic's AI service Claude; the data is not used for
+      training and will be deleted within 30 days after the account used is
+      deleted. The forensic investigation is ongoing; so far there is no sign
+      of publication or misuse.
+sources:
+  - title: "Internal data breach: Information for current and former staff"
+    publisher: Research Institute of Molecular Pathology (IMP)
+    url: https://www.imp.ac.at/news/article/internal-data-breach-information-for-current-and-former-staff
+    kind: organization
+    publishedOn: "2026-11-26"
+    accessedOn: "2026-12-13"
+  - title: "Internal Data Breach: Information for Current and Former VBCF Staff"
+    publisher: Vienna BioCenter Core Facilities (VBCF)
+    url: https://www.viennabiocenter.org/vbcf-landing-page/information-for-current-and-former-vbcf-staff/
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

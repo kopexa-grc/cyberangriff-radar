@@ -1,0 +1,60 @@
+id: 2026-10-27-baker-mckenzie
+organization: baker-mckenzie
+title:
+  de: "Social-Engineering-Angriff auf zwei Nutzer der Kanzlei Baker McKenzie"
+  en: "Social engineering attack on two users at the law firm Baker McKenzie"
+summary:
+  de: >-
+    Die Kanzlei Baker McKenzie meldete dem Generalstaatsanwalt von Kalifornien
+    am 27. Oktober 2026 einen Datenvorfall. Nach Angaben der Kanzlei täuschte
+    ein Angreifer am 14. und 17. August 2026 zwei ihrer Nutzer durch Social
+    Engineering und erlangte eine begrenzte Zahl von Dateien. Die Kanzlei
+    beauftragte ein Forensikunternehmen, informierte die
+    Strafverfolgungsbehörden und erklärte den Vorfall für eingedämmt. Nach
+    ihren Angaben gibt es keine Hinweise darauf, dass Zugangsdaten oder
+    weitere Benutzerkonten kompromittiert wurden.
+  en: >-
+    The law firm Baker McKenzie reported a data incident to the California
+    Attorney General on 27 October 2026. According to the firm, on 14 and 17
+    August 2026 a threat actor socially engineered two of its users and
+    obtained a limited number of files. The firm engaged a forensics firm,
+    notified law enforcement and said the incident had been contained.
+    According to the firm, there is no evidence that user credentials or
+    additional user accounts were compromised.
+disclosedOn: "2026-10-27"
+occurred:
+  from: "2026-08-14"
+  to: "2026-08-17"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt das beim Generalstaatsanwalt von
+      Kalifornien eingereichte Musterschreiben nicht. Laut ComplexDiscovery
+      weist die Meldung in Texas 831 Einwohner aus.
+    en: >-
+      The sample notice filed with the California Attorney General does not
+      state the number of people affected. According to ComplexDiscovery, the
+      Texas filing lists 831 residents.
+sources:
+  - title: "Submitted Breach Notification Sample: Baker & McKenzie LLP"
+    publisher: "California Department of Justice, Office of the Attorney General"
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-631961
+    kind: authority
+    publishedOn: "2026-10-27"
+    accessedOn: "2026-12-13"
+  - title: "Baker McKenzie - Template"
+    publisher: "Baker McKenzie"
+    url: https://oag.ca.gov/system/files/Baker%20McKenzie%20-%20Template_0.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "A cluster of law firm breach notices on California's register points mostly to deceived staff"
+    publisher: "ComplexDiscovery"
+    url: https://complexdiscovery.com/a-cluster-of-law-firm-breach-notices-on-californias-register-points-mostly-to-deceived-staff/
+    kind: media
+    publishedOn: "2026-11-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

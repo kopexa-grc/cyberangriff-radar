@@ -1,0 +1,78 @@
+id: 2026-10-23-and-st-hd
+organization: and-st-hd
+title:
+  de: Unbefugter Zugriff auf Geschäftsserver und möglicher Abfluss von Kunden-, Partner- und Beschäftigtendaten
+  en: Unauthorized access to business servers and possible leak of customer, partner and employee data
+summary:
+  de: >-
+    Der japanische Modekonzern and ST HD teilte am 23. Oktober 2026 mit, dass
+    sich Unbefugte am 22. Oktober 2026 gegen 7:30 Uhr Zugang zu mehreren
+    Geschäftsservern verschafft und Daten abgerufen haben. Nach Angaben des
+    Unternehmens wurde der Zugriff gegen 10:00 Uhr entdeckt, der betroffene
+    Server isoliert und bis 17:00 Uhr der Zugriffsweg gesperrt; interne
+    Geschäftssysteme wurden angehalten. Möglicherweise abgeflossen sind Namen,
+    Geburtsdaten, Geschlecht, Adressen, Telefonnummern, E-Mail-Adressen und
+    Mitgliedsnummern von Kunden sowie Kontaktdaten von Geschäftspartnern;
+    Zahlungsdaten und Passwörter sind laut Unternehmen nicht betroffen. Am 4.
+    November 2026 erhöhte das Unternehmen die Zahl der Kundendatensätze von
+    rund 2,5 Millionen auf rund 2,74 Millionen und nannte zusätzlich rund
+    24.000 Datensätze von Beschäftigten. Das Unternehmen wandte sich an die
+    Polizei und meldete den Vorfall der japanischen Datenschutzkommission.
+  en: >-
+    The Japanese fashion group and ST HD announced on 23 October 2026 that
+    unauthorized parties had gained access to several business servers at
+    about 7:30 a.m. on 22 October 2026 and retrieved data. According to the
+    company, the access was detected at about 10:00 a.m., the affected server
+    was isolated and the access route was blocked by 5:00 p.m.; internal
+    business systems were halted. Names, dates of birth, gender, addresses,
+    phone numbers, email addresses and member IDs of customers as well as
+    contact details of business partners may have been leaked; according to
+    the company, payment data and passwords are not affected. On 4 November
+    2026, the company raised the number of customer records from about 2.5
+    million to about 2.74 million and additionally stated about 24,000
+    employee records. The company consulted the police and reported the
+    incident to Japan's Personal Information Protection Commission.
+disclosedOn: "2026-10-23"
+occurred:
+  from: "2026-10-22"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen spricht von einem möglichen Abfluss; alle Zahlen sind
+      gerundet: rund 2,74 Millionen Kundendatensätze (zunächst rund 2,5
+      Millionen), rund 10.000 Datensätze von Geschäftspartnern und rund 24.000
+      Datensätze von Beschäftigten, die zwischen Juni 2013 und November 2022
+      in der Sozialversicherung der Gruppe gemeldet waren. Filialen und
+      Onlineshop blieben geöffnet; Mitgliedspunkte konnten zeitweise nicht
+      eingelöst werden. Den Zugriffsweg nennt das Unternehmen nicht.
+    en: >-
+      The company speaks of a possible leak; all figures are rounded: about
+      2.74 million customer records (initially about 2.5 million), about
+      10,000 business partner records and about 24,000 records of employees
+      who were enrolled in the group's social insurance between June 2013 and
+      November 2022. Stores and the online shop remained open; member points
+      could temporarily not be redeemed. The company does not name the access
+      route.
+sources:
+  - title: "当社業務サーバーへの不正アクセスの発生および個人情報等流出の可能性に関するお詫びとお知らせ"
+    publisher: and ST HD
+    url: https://www.andst-hd.co.jp/news/notice/entry-17234/
+    kind: organization
+    publishedOn: "2026-10-23"
+    accessedOn: "2026-12-13"
+  - title: "当社業務サーバーへの不正アクセスに関する調査結果およびお客さま情報に関する専用窓口設置のお知らせ"
+    publisher: and ST HD
+    url: https://www.andst-hd.co.jp/news/notice/entry-17245/
+    kind: organization
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+  - title: "アンドエスティHDの業務サーバーに不正アクセス、顧客約274万件・従業員約2万4,000件・取引先約1万件の個人情報流出の可能性　侵入から約2時間半で検知・隔離"
+    publisher: サイバーセキュリティ総研
+    url: https://cybersecurity-info.com/news/andst-hd-unauthorized-access-2-5million-records/
+    kind: media
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

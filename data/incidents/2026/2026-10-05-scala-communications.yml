@@ -1,0 +1,100 @@
+id: 2026-10-05-scala-communications
+organization: scala-communications
+title:
+  de: Unbefugter Zugriff auf das FAQ-System i-ask und Diebstahl von Kundendaten
+  en: Unauthorized access to the i-ask FAQ system and theft of customer data
+summary:
+  de: >-
+    Daiwa Securities teilte am 5. Oktober 2026 mit, dass bei einem unbefugten
+    Zugriff auf einen Server des Dienstleisters Scala Communications
+    möglicherweise Kundendaten abgeflossen sind; Citizen Watch meldete am 6.
+    Oktober 2026 dasselbe für seine Anfrageformulare. Scala Communications
+    bestätigte am 6. Oktober 2026 einen unbefugten Zugriff auf sein FAQ-System
+    i-ask. Nach Angaben des Unternehmens meldeten sich Dritte am 2. Oktober
+    2026 an der Verwaltungsoberfläche an, platzierten über die
+    Bild-Upload-Funktion eine Webshell und griffen bis zum Morgen des 3.
+    Oktober 2026 auf die Datenbank zu. In einer zweiten Mitteilung vom 13.
+    November 2026 erklärte Scala, dass Daten von vier Kundenunternehmen mit
+    insgesamt 552.179 Datensätzen entwendet wurden. Die Angreifer nutzten laut
+    Scala ein Konto, für das ein Kundenunternehmen das von Scala vergebene
+    Anfangspasswort nicht geändert hatte.
+  en: >-
+    Daiwa Securities announced on 5 October 2026 that customer data may have
+    leaked through unauthorized access to a server of the service provider
+    Scala Communications; Citizen Watch reported the same for its inquiry
+    forms on 6 October 2026. Scala Communications confirmed on 6 October 2026
+    unauthorized access to its FAQ system i-ask. According to the company,
+    third parties logged into the administration site on 2 October 2026,
+    planted a web shell through the image upload function and accessed the
+    database until the morning of 3 October 2026. In a second notice of 13
+    November 2026, Scala stated that data of four client companies with a
+    total of 552,179 records was taken. According to Scala, the attackers used
+    an account for which a client company had not changed the initial password
+    issued by Scala.
+disclosedOn: "2026-10-05"
+occurred:
+  from: "2026-10-02"
+  to: "2026-10-03"
+attackTypes: [data-breach, unauthorized-access, malware]
+vector: misconfiguration
+status: confirmed
+impact:
+  recordsAffected: 552179
+  dataExfiltrated: true
+  note:
+    de: >-
+      Scala nennt 552.179 Datensätze als kumulierte Zahl für vier
+      Kundenunternehmen; die erste Mitteilung hatte bis zu 713.126 Anfragen
+      bei bis zu fünf Unternehmen genannt. Betroffen sind Anfrageinhalte und
+      Angaben der Anfragenden wie Name, Anschrift, Telefonnummer und
+      E-Mail-Adresse, FAQ-Inhalte sowie Kontodaten von Nutzern und
+      Administratoren von i-ask. Daiwa Securities nennt rund 110.000 Kunden
+      und insgesamt rund 220.000 Datensätze, Citizen Watch rund 100.000
+      Personen. Als Ursachen nennt Scala, dass das Ändern der Anfangspasswörter
+      und die Beschränkung des Zugriffs nach IP-Adresse den Kundenunternehmen
+      freigestellt waren und dass hochgeladene Dateien als Programme
+      ausgeführt werden konnten. Ein Missbrauch der Daten war bis zum 13.
+      November 2026 nicht bestätigt.
+    en: >-
+      Scala states 552,179 records as a cumulative figure for four client
+      companies; the first notice had stated up to 713,126 inquiries at up to
+      five companies. Affected are inquiry contents and details of the
+      inquirers such as name, address, phone number and email address, FAQ
+      content and account data of users and administrators of i-ask. Daiwa
+      Securities states about 110,000 customers and about 220,000 records in
+      total, Citizen Watch about 100,000 people. As causes, Scala states that
+      changing the initial passwords and restricting access by IP address
+      were optional for client companies and that uploaded files could be
+      executed as programs. No misuse of the data had been confirmed as of 13
+      November 2026.
+related:
+  - organization: daiwa-securities
+    role: customer
+  - organization: citizen-watch
+    role: customer
+sources:
+  - title: "FAQシステム「i-ask」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ"
+    publisher: SCALA COMMUNICATIONS
+    url: https://scala-com.jp/news/2026/10-1/
+    kind: organization
+    publishedOn: "2026-10-06"
+    accessedOn: "2026-12-13"
+  - title: "FAQシステム「i-ask」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第2報）"
+    publisher: SCALA COMMUNICATIONS
+    url: https://scala-com.jp/news/2026/11-1/
+    kind: organization
+    publishedOn: "2026-11-13"
+    accessedOn: "2026-12-13"
+  - title: "外部委託先への不正アクセスによるお客様情報の漏洩の可能性について"
+    publisher: Daiwa Securities
+    url: https://ssl4.eir-parts.net/doc/8601/tdnet/2891437/00.pdf
+    kind: related-party
+    publishedOn: "2026-10-05"
+    accessedOn: "2026-12-13"
+  - title: "委託先事業者に対する不正アクセスによるお客様情報の漏えいの可能性について"
+    publisher: Citizen Watch
+    url: https://www.citizen.co.jp/release/news/detail/2026/20261006.html
+    kind: related-party
+    publishedOn: "2026-10-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

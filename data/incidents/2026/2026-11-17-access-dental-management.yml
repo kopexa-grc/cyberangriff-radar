@@ -1,0 +1,71 @@
+id: 2026-11-17-access-dental-management
+organization: access-dental-management
+title:
+  de: Unbefugter Zugriff auf Patientendaten bei Access Dental Management
+  en: Unauthorized access to patient data at Access Dental Management
+summary:
+  de: >-
+    Unbefugte griffen laut SecurityWeek vom 17. November 2026 zwischen dem 1.
+    und dem 4. Mai 2026 auf das Netzwerk des texanischen
+    Zahnarzt-Dienstleisters Access Dental Management zu; das Unternehmen
+    entdeckte den Vorfall am 5. Mai. Nach dem Bericht meldete das Unternehmen
+    den Generalstaatsanwälten von Texas und Vermont 341.049 Betroffene, davon
+    341.039 in Texas. Betroffen sein können Namen, Adressen, Geburtsdaten,
+    Sozialversicherungsnummern, medizinische Angaben und Angaben zur
+    Krankenversicherung. Die Gruppe WorldLeaks reklamierte den Angriff laut
+    SecurityWeek am 5. Juni 2026 für sich. Das Unternehmen verschickt
+    Benachrichtigungsschreiben an die Betroffenen.
+  en: >-
+    According to SecurityWeek of 17 November 2026, unauthorized parties
+    accessed the network of the Texas-based dental services provider Access
+    Dental Management between 1 and 4 May 2026; the company discovered the
+    incident on 5 May. According to the report, the company notified the
+    attorneys general of Texas and Vermont of 341,049 affected individuals,
+    341,039 of them in Texas. Names, addresses, dates of birth, Social
+    Security numbers, medical information and health insurance information
+    may be affected. According to SecurityWeek, the group WorldLeaks claimed
+    the attack on 5 June 2026. The company is sending notification letters to
+    those affected.
+disclosedOn: "2026-11-17"
+occurred:
+  from: "2026-05-01"
+  to: "2026-05-04"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl von 341.049 Betroffenen umfasst laut SecurityWeek nur die
+      Meldungen an Texas (341.039) und Vermont (10); eine Gesamtzahl für alle
+      Bundesstaaten ist nicht bekannt. SecurityWeek verweist auf einen
+      Bericht, wonach die Gesamtzahl 455.000 übersteigen könnte. Das
+      Unternehmen schloss die Auswertung der betroffenen Daten laut
+      SecurityWeek am 21. Oktober 2026 ab. WorldLeaks behauptete laut The
+      HIPAA Journal, Dateien mit Patientendaten kopiert zu haben, und drohte
+      mit deren Veröffentlichung.
+    en: >-
+      According to SecurityWeek, the figure of 341,049 affected individuals
+      covers only the notifications to Texas (341,039) and Vermont (10); a
+      total for all states is not known. SecurityWeek refers to a report
+      according to which the total could exceed 455,000. According to
+      SecurityWeek, the company completed its review of the affected data on
+      21 October 2026. According to The HIPAA Journal, WorldLeaks claimed to
+      have copied files containing patient data and threatened to publish
+      them.
+actor:
+  name: WorldLeaks
+  attributedBy: WorldLeaks (own claim), as reported by SecurityWeek and The HIPAA Journal
+sources:
+  - title: "Access Dental Management Data Breach Impacts Over 340,000"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/access-dental-management-data-breach-impacts-over-340000/
+    kind: media
+    publishedOn: "2026-11-17"
+    accessedOn: "2026-12-13"
+  - title: "Access Dental Management Breach Affects Over 341,000 Individuals"
+    publisher: The HIPAA Journal
+    url: https://www.hipaajournal.com/access-dental-valley-family-health-care-ochsner-health-data-breach/
+    kind: media
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

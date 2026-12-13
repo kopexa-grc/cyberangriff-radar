@@ -1,0 +1,67 @@
+id: 2026-11-04-air-creebec
+organization: air-creebec
+title:
+  de: Unbefugter Zugriff auf Verwaltungssysteme von Air Creebec
+  en: Unauthorized access to administrative systems of Air Creebec
+summary:
+  de: >-
+    Die kanadische Regionalfluggesellschaft Air Creebec bestätigte am 4.
+    November 2026 ein unbefugtes Eindringen in einen Teil ihrer
+    Verwaltungssysteme, bei dem nach ersten Erkenntnissen Verwaltungsdateien
+    abgeflossen sind. Nach Angaben des Unternehmens können die Dateien
+    personenbezogene Daten vor allem von derzeitigen und früheren
+    Beschäftigten sowie von Passagieren enthalten. Der Flugbetrieb lief normal
+    weiter, da die Flugzeug- und Flugsysteme von den betroffenen Systemen
+    getrennt sind. Laut Noovo Info erfuhr Air Creebec am 22. Oktober 2026 von
+    dem Vorfall; die Daten wurden zwischen dem 23. Juni und dem 6. Juli 2026
+    kopiert und später im Darknet veröffentlicht.
+  en: >-
+    The Canadian regional airline Air Creebec confirmed on 4 November 2026 an
+    unauthorized intrusion into some of its administrative systems in which,
+    according to initial findings, administrative files were exfiltrated.
+    According to the company, the files may contain personal information
+    mainly of current and former employees and of passengers. Flight
+    operations continued as normal because the aircraft and flight systems are
+    separate from the affected systems. According to Noovo Info, Air Creebec
+    became aware of the incident on 22 October 2026; the data was copied
+    between 23 June and 6 July 2026 and later published on the dark web.
+disclosedOn: "2026-11-04"
+occurred:
+  from: "2026-06-23"
+  to: "2026-07-06"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt keine Quelle. Betroffen sind laut Noovo
+      Info Passagiere, Frachtkunden, derzeitige und frühere Beschäftigte,
+      Bewerber und einzelne Lieferanten; je nach Datensatz geht es um
+      Kontaktdaten, Angaben zu Buchungen oder zum Beschäftigungsverhältnis
+      oder um Finanz- und Zahlungsdaten. Passnummern sind nach Angaben des
+      Unternehmens nicht betroffen. Die Datenschutzbehörden von Québec und
+      Kanada wurden Ende Oktober 2026 informiert.
+    en: >-
+      No source gives a number of people affected. According to Noovo Info,
+      passengers, cargo customers, current and former employees, job
+      applicants and some suppliers are affected; depending on the record, the
+      data comprises contact details, information on reservations or
+      employment, or financial and payment data. According to the company, no
+      passport numbers are affected. The privacy regulators of Québec and
+      Canada were informed at the end of October 2026.
+sources:
+  - title: "Air Creebec confirms cybersecurity intrusion affecting some of its administrative systems"
+    publisher: Air Creebec
+    url: https://www.newswire.ca/news-releases/air-creebec-confirms-cybersecurity-intrusion-affecting-some-of-its-administrative-systems-880065062.html
+    kind: organization
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+  - title: "L'intrusion informatique chez Air Creebec «circonscrite et bloquée»"
+    publisher: Noovo Info
+    url: https://www.noovo.info/nouvelles/transport/article/lintrusion-informatique-chez-air-creebec-circonscrite-et-bloquee/
+    kind: media
+    publishedOn: "2026-11-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

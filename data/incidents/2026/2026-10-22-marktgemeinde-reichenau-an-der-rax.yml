@@ -1,0 +1,84 @@
+id: 2026-10-22-marktgemeinde-reichenau-an-der-rax
+organization: marktgemeinde-reichenau-an-der-rax
+title:
+  de: Veröffentlichung von Daten der Gemeindeverwaltung Reichenau an der Rax im Darknet
+  en: Publication of data of the municipal administration of Reichenau an der Rax on the darknet
+summary:
+  de: >-
+    Medien berichteten ab dem 22. Oktober 2026 über einen Cyberangriff auf die
+    niederösterreichische Marktgemeinde Reichenau an der Rax, nach dem
+    Dokumente der Gemeindeverwaltung im Darknet veröffentlicht wurden. Laut
+    exxpress kündigte die Gruppe SafePay die Veröffentlichung am 8. September
+    2026 auf ihrer Seite im Tor-Netzwerk an und setzte sie am 10. Oktober 2026
+    um; es handelt sich um rund 37 Gigabyte an Dokumenten. Die Gemeinde gibt
+    laut exxpress an, den Angriff Ende Juli 2026 entdeckt zu haben; Daten
+    seien nicht verschlüsselt worden, Polizei und Datenschutzbehörde seien
+    informiert worden. Bürgermeister Johann Döller erklärte laut MeinBezirk,
+    auf den Gemeinderechnern seien Personal- und Bewerbungsakten sowie
+    Zeugnisse gespeichert gewesen; es habe keine Verhandlungen mit den Tätern
+    gegeben, und es sei kein Lösegeld bezahlt worden.
+  en: >-
+    From 22 October 2026, media reported on a cyberattack on the Lower Austrian
+    market town of Reichenau an der Rax, after which documents of the municipal
+    administration were published on the darknet. According to exxpress, the
+    group SafePay announced the publication on its site in the Tor network on
+    8 September 2026 and carried it out on 10 October 2026; it comprises about
+    37 gigabytes of documents. According to exxpress, the municipality states
+    that it discovered the attack at the end of July 2026; no data was
+    encrypted, and the police and the data protection authority were informed.
+    According to MeinBezirk, mayor Johann Döller said that personnel and
+    application files as well as certificates were stored on the municipal
+    computers; there were no negotiations with the perpetrators, and no ransom
+    was paid.
+disclosedOn: "2026-10-22"
+occurred:
+  from: "2026-07"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  ransomPaid: false
+  note:
+    de: >-
+      Ende Juli 2026 ist der Zeitpunkt, zu dem die Gemeinde den Angriff nach
+      eigenen Angaben entdeckte; wann er begann und wie die Täter eindrangen,
+      nennen die Quellen nicht. Laut exxpress, das sich auf eine Analyse von
+      RisikoMonitor und einen Bericht der Kronen Zeitung stützt, enthalten die
+      veröffentlichten Daten einen Auszug aus dem Melderegister mit 4.171
+      Personen, darunter 407 Minderjährige, ein Wählerverzeichnis mit 2.126
+      Wahlberechtigten sowie Abgabenkonten mit Bankverbindungen und
+      gesundheitsbezogene Unterlagen. Die Gemeinde hat diese Zahlen nicht
+      bestätigt; laut MeinBezirk waren Ausmaß und Zahl der Betroffenen noch
+      unklar. Gesundheitsdaten von Bürgern speichert die Gemeinde laut
+      Bürgermeister nicht; die gesundheitsbezogenen Unterlagen seien private
+      Dokumente einzelner Bediensteter gewesen.
+    en: >-
+      The end of July 2026 is when the municipality says it discovered the
+      attack; the sources do not say when it began or how the perpetrators got
+      in. According to exxpress, which relies on an analysis by RisikoMonitor
+      and a report by Kronen Zeitung, the published data contains an extract
+      from the residents' register covering 4,171 people, including 407
+      minors, an electoral roll of 2,126 eligible voters, as well as fee
+      accounts with bank details and health-related documents. The
+      municipality has not confirmed these figures; according to MeinBezirk,
+      the extent and the number of people affected were still unclear.
+      According to the mayor, the municipality does not store health data of
+      citizens; the health-related documents were private documents of
+      individual employees.
+actor:
+  name: SafePay
+  attributedBy: SafePay (own claim on its leak site), as reported by exxpress
+sources:
+  - title: "Hacker veröffentlichen intime Daten einer ganzen Gemeinde"
+    publisher: exxpress
+    url: https://exxpress.at/news/hacker-veroeffentlichen-intime-daten-einer-ganzen-gemeinde/
+    kind: media
+    publishedOn: "2026-10-22"
+    accessedOn: "2026-12-13"
+  - title: "Bürgermeister weist Rücktritt zurück: Cyberangriff in Reichenau an der Rax wirft Fragen auf"
+    publisher: MeinBezirk
+    url: https://www.meinbezirk.at/c-lokales/cyberangriff-in-reichenau-an-der-rax-wirft-fragen-auf_a8975790
+    kind: media
+    publishedOn: "2026-10-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,78 @@
+id: 2026-10-21-i-cad
+organization: i-cad
+title:
+  de: Abgriff von Daten von Katzenhaltern aus dem französischen Haustierregister I-CAD
+  en: Extraction of cat owners' data from the French pet identification register I-CAD
+summary:
+  de: >-
+    Das französische nationale Register zur Kennzeichnung von Hunden, Katzen
+    und Frettchen (I-CAD) teilte am 21. Oktober 2026 mit, dass ein Dritter
+    über ein missbräuchlich genutztes Zugangskonto des Katzenzuchtverbands
+    LOOF Daten von Katzenhaltern abgerufen hat. Nach Angaben von I-CAD wurde
+    das Register am 18. Oktober 2026 über den Vorfall informiert. Betroffen
+    sein können Vor- und Nachnamen der Halter sowie Angaben zur Kennzeichnung
+    ihrer Tiere; Bankdaten, Passwörter, Postanschriften, E-Mail-Adressen und
+    Telefonnummern sind laut I-CAD nicht betroffen, ebenso wenig Daten von
+    Hundehaltern. Der Betreiber sperrte den Zugang und setzte die zugehörigen
+    Dienste vorübergehend aus. Die Datenschutzbehörde CNIL wurde am 19.
+    Oktober 2026 benachrichtigt.
+  en: >-
+    The French national identification register for dogs, cats and ferrets
+    (I-CAD) announced on 21 October 2026 that a third party had retrieved data
+    of cat owners through a fraudulently used access account of the cat
+    breeding association LOOF. According to I-CAD, the register was informed
+    of the incident on 18 October 2026. First and last names of the owners and
+    identification details of their animals may be affected; according to
+    I-CAD, bank details, passwords, postal addresses, email addresses and
+    telephone numbers are not affected, nor is data of dog owners. The
+    operator revoked the access and temporarily suspended the related
+    services. The data protection authority CNIL was notified on 19 October
+    2026.
+disclosedOn: "2026-10-21"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung von I-CAD nennt weder die Zahl der Betroffenen noch den
+      Zeitraum des Abrufs. Cyberattaque.org berichtete bereits am 19. Oktober
+      2026, ein Angreifer mit dem Namen ChimeraZ biete eine I-CAD
+      zugeschriebene Datenbank mit 2.948.630 Zeilen zum Verkauf an, darunter
+      nach dessen Angaben 2.898.001 Tierdatensätze und 50.629 Datensätze von
+      Tierärzten; I-CAD hatte diese Behauptung zu diesem Zeitpunkt nicht
+      bestätigt, und die Mitteilung vom 21. Oktober nimmt darauf keinen Bezug.
+      Laut I-CAD ergab die Untersuchung keinen Zugriff auf Daten von
+      Tierärzten. Der LOOF bestätigte laut Cyberattaque.org am 20. Oktober
+      2026 einen eigenen Cyberangriff.
+    en: >-
+      The I-CAD notice states neither the number of people affected nor the
+      period of the retrieval. Cyberattaque.org had already reported on 19
+      October 2026 that an attacker calling himself ChimeraZ was offering for
+      sale a database attributed to I-CAD with 2,948,630 rows, including, by
+      his account, 2,898,001 animal records and 50,629 veterinarian records;
+      I-CAD had not confirmed this claim at that time, and the notice of 21
+      October does not refer to it. According to I-CAD, the investigation
+      found no access to veterinarian data. According to Cyberattaque.org,
+      LOOF confirmed a cyberattack of its own on 20 October 2026.
+sources:
+  - title: "Information aux usagers concernant un incident de sécurité affectant certaines données relatives aux détenteurs de chats"
+    publisher: I-CAD
+    url: https://www.i-cad.fr/articles/incident-securite-donnees-detenteurs-chats
+    kind: organization
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+  - title: "I-CAD : 2,9 millions d'animaux exposés, avec les noms de leurs propriétaires"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/cyberattaque-i-cad-29-millions-danimaux-exposes-avec-les-noms-de-leurs-proprietaires/
+    kind: media
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattaque contre le LOOF : les données de 40 000 propriétaires de chats en fuite"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/cyberattaque-contre-le-loof-les-donnees-de-40-000-proprietaires-de-chats-en-fuite/
+    kind: media
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

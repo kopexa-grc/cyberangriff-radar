@@ -1,0 +1,64 @@
+id: 2026-10-26-bandai-logipal
+organization: bandai-logipal
+title:
+  de: Unbefugter Zugriff auf ein Logistiksystem von Bandai Logipal
+  en: Unauthorized access to a logistics system of Bandai Logipal
+summary:
+  de: >-
+    Bandai Namco Holdings, BANDAI SPIRITS und die Logistiktochter Bandai
+    Logipal teilten am 26. Oktober 2026 mit, dass ein von Bandai Logipal
+    verwaltetes System von Dritten unbefugt aufgerufen wurde; entdeckt wurde
+    dies am 21. Oktober 2026. Nach Angaben der Unternehmen wurden auf einem
+    Server des Logistiksystems Spuren eines mutmaßlichen unbefugten Zugriffs
+    gefunden, und es wurden Vorgänge unter missbräuchlicher Nutzung eines
+    Kontos von Bandai Logipal ausgeführt. Möglicherweise abgeflossen sind
+    Lieferdaten (Name, Anschrift, Telefonnummer) des Dienstes „Ichiban Kuji
+    ONLINE“, dessen Warenversand BANDAI SPIRITS an Bandai Logipal vergeben
+    hat; Kreditkartendaten gehören nicht dazu. Bandai Logipal setzte das
+    betroffene Versandsystem vorübergehend außer Betrieb und meldete den
+    Vorfall am 26. Oktober der Polizei und der japanischen
+    Datenschutzbehörde.
+  en: >-
+    Bandai Namco Holdings, BANDAI SPIRITS and the logistics subsidiary Bandai
+    Logipal announced on 26 October 2026 that a system managed by Bandai
+    Logipal had been accessed by third parties without authorization; this was
+    discovered on 21 October 2026. According to the companies, traces of
+    suspected unauthorized access were found on a server of the logistics
+    system, and operations were carried out through misuse of a Bandai Logipal
+    account. Delivery data (name, address, telephone number) of the service
+    "Ichiban Kuji ONLINE", whose product shipping BANDAI SPIRITS has
+    outsourced to Bandai Logipal, may have leaked; credit card data is not
+    included. Bandai Logipal temporarily took the affected shipping system out
+    of operation and reported the incident to the police and the Japanese data
+    protection authority on 26 October.
+disclosedOn: "2026-10-26"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Mitteilung spricht von einem möglichen Abfluss; die Zahl der
+      betroffenen Personen wurde noch untersucht. Eine missbräuchliche
+      Verwendung der Daten war zum Zeitpunkt der Mitteilung nicht festgestellt.
+      Den Zeitpunkt des Angriffs nennt die Mitteilung nicht, nur die Entdeckung
+      am 21. Oktober 2026. Zur Abschaltung des Systems nennt die Chronologie
+      den 24. Oktober, der Einleitungstext den 26. Oktober 2026.
+    en: >-
+      The notice speaks of a possible leak; the number of people affected was
+      still under investigation. No misuse of the data had been identified at
+      the time of the notice. The notice does not state when the attack took
+      place, only its discovery on 21 October 2026. For the shutdown of the
+      system, the timeline gives 24 October and the introductory text 26
+      October 2026.
+related:
+  - organization: bandai-spirits
+    role: customer
+sources:
+  - title: "株式会社バンダイロジパルへの不正アクセスについてのお知らせ（第1報）"
+    publisher: Bandai Namco Holdings
+    url: https://www.bandainamco.co.jp/files/2026102620HPE794A820E4B88DE6ADA3E382A2E382AFE382BB.pdf
+    kind: organization
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

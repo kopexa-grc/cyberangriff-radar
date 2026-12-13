@@ -1,0 +1,64 @@
+id: 2026-11-25-halfords
+organization: halfords
+title:
+  de: Unbefugter Zugriff auf Daten von Halfords bei einem digitalen Dienstleister
+  en: Unauthorized access to Halfords data at a third-party digital service
+summary:
+  de: >-
+    Der britische Einzelhändler Halfords erklärte laut einem Bericht von
+    Cyclingnews vom 25. November 2026, er habe von einem Sicherheitsproblem
+    bei einem von Halfords genutzten digitalen Dienst eines Drittanbieters
+    erfahren.
+    Betroffen sind nach Angaben des Unternehmens in begrenztem Umfang
+    Produktinformationen und einige Benutzernamen von Beschäftigten. Hinweise
+    darauf, dass Passwörter, Zahlungsdaten oder Kundendaten betroffen waren
+    oder dass auf die eigenen Systeme von Halfords zugegriffen wurde, gibt es
+    demnach nicht. Laut Cyclingnews und road.cc beansprucht die
+    Erpressergruppe n0n den Angriff für sich.
+  en: >-
+    According to a Cyclingnews report of 25 November 2026, the British retailer
+    Halfords said it had become aware of a security issue involving a
+    third-party digital service used by Halfords. According to the company, limited product
+    information and some employee usernames are affected. According to
+    Halfords, there is no evidence that passwords, payment details or customer
+    information were involved or that its own systems were accessed. According
+    to Cyclingnews and road.cc, the extortion group n0n claims the attack.
+disclosedOn: "2026-11-25"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Den Drittanbieter nennt Halfords nicht. Laut BlackFog führte n0n Halfords
+      am 20. November 2026 auf seiner Leak-Seite auf; laut road.cc hatte die
+      Gruppe bis zum 25. November keine Einzelheiten zu den Daten
+      veröffentlicht. Die Stellungnahme von Halfords liegt nur in
+      Medienberichten vor.
+    en: >-
+      Halfords does not name the third party. According to BlackFog, n0n listed
+      Halfords on its leak site on 20 November 2026; according to road.cc, the
+      group had published no details of the data by 25 November. The Halfords
+      statement is available only in media reports.
+actor:
+  name: n0n
+  attributedBy: n0n (own claim on its leak site), as reported by Cyclingnews and road.cc
+sources:
+  - title: "British bike retail chain Halfords suffer third-party hacking attack by international gang"
+    publisher: Cyclingnews
+    url: https://www.cyclingnews.com/cycling-kit-accessories/british-bike-retail-chain-halfords-hacked-in-third-party-attack-by-international-gang/
+    kind: media
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-13"
+  - title: "Halfords hacked by international extortion gang, but retailer insists no customer data was stolen"
+    publisher: road.cc
+    url: https://road.cc/news/halfords-hacked-by-international-extortion-gang-but-retailer-insists-no-customer-data-was-stolen
+    kind: media
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: November 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-november-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,71 @@
+id: 2026-10-19-ymir-link
+organization: ymir-link
+title:
+  de: Unbefugter Zugriff auf den E-Mail-Versanddienst Cuenote FC
+  en: Unauthorized access to the email delivery service Cuenote FC
+summary:
+  de: >-
+    Der japanische Anbieter Ymir Link teilte am 19. Oktober 2026 mit, dass
+    durch einen unbefugten Zugriff von außen auf Serversysteme seines
+    E-Mail-Versanddienstes personenbezogene Daten abgeflossen sind. Ein
+    Mitarbeiter hatte am 16. Oktober 2026 eine Auffälligkeit an seinem eigenen
+    Konto bemerkt. Nach Angaben des Unternehmens nutzten die Angreifer
+    Schwachstellen in Programmen aus, platzierten ein Schadprogramm zum Export
+    von Daten aus Datenbanken und übernahmen Sitzungen angemeldeter Nutzer. Im
+    dritten Bericht vom 11. November 2026 nannte das Unternehmen 49 betroffene
+    Systeme des Dienstes Cuenote FC mit 47.864.147 Empfängerdatensätzen sowie
+    190 Datensätze aus dem Kundenverwaltungssystem Cuenote BASE. Das
+    Unternehmen informierte die Polizei und die japanische
+    Datenschutzbehörde.
+  en: >-
+    The Japanese provider Ymir Link announced on 19 October 2026 that personal
+    data had been taken through unauthorized external access to server systems
+    of its email delivery service. An employee had noticed an anomaly in his
+    own account on 16 October 2026. According to the company, the attackers
+    exploited vulnerabilities in programs, placed a malicious program to export
+    data from databases and took over sessions of logged-in users. In its
+    third report of 11 November 2026, the company stated that 49 systems of
+    the Cuenote FC service with 47,864,147 recipient records and 190 records
+    from the customer management system Cuenote BASE were affected. The
+    company informed the police and the Japanese data protection authority.
+disclosedOn: "2026-10-19"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  recordsAffected: 47864147
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von 47.864.147 ist nach Angaben des Unternehmens eine
+      kumulierte Zahl von Empfängerdatensätzen in Cuenote FC; wie viele
+      Personen dahinterstehen, nennt die Quelle nicht. Hinzu kommen 190
+      Datensätze aus Cuenote BASE. Der erste Bericht hatte rund 9 Millionen
+      Datensätze aus fünf Systemen geschätzt, ein zwischenzeitlicher
+      Höchstwert lag bei rund 51,62 Millionen. Betroffen sind unter anderem
+      E-Mail-Adressen, Namen, Anschriften, Telefonnummern, Geburtsdaten und
+      gehashte Passwörter. Ein Abfluss von Kreditkartendaten wurde nach
+      Angaben des Unternehmens nicht festgestellt.
+    en: >-
+      According to the company, the figure of 47,864,147 is a cumulative
+      number of recipient records in Cuenote FC; the source does not say how
+      many individuals this covers. In addition, 190 records from Cuenote BASE
+      are affected. The first report had estimated about 9 million records
+      from five systems, and an interim maximum estimate was about 51.62
+      million. Email addresses, names, postal addresses, phone numbers, dates
+      of birth and hashed passwords are among the data affected. According to
+      the company, no leak of credit card data was found.
+sources:
+  - title: "当社システムへの不正なアクセスに関するご報告（第一報）"
+    publisher: Ymir Link
+    url: https://www.ymir.co.jp/info/ymir-information20261019.html
+    kind: organization
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+  - title: "当社システムへの不正なアクセスに関するご報告（第三報）"
+    publisher: Ymir Link
+    url: https://www.ymir.co.jp/info/ymir-information20261111.html
+    kind: organization
+    publishedOn: "2026-11-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

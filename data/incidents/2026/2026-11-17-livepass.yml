@@ -1,0 +1,83 @@
+id: 2026-11-17-livepass
+organization: livepass
+title:
+  de: Unbefugter Zugriff auf den Videodienst livepass Catch mit Abfluss von 13.313 Datensätzen
+  en: Unauthorized access to the video service livepass Catch with leak of 13,313 records
+summary:
+  de: >-
+    Der japanische Anbieter livepass meldete am 17. November 2026 einen
+    unbefugten Zugriff auf seinen Dienst für personalisierte Videos „livepass
+    Catch" und schaltete Teile des Dienstes ab. Nach Angaben des Unternehmens
+    nutzte ein Dritter am 16. November 2026 eine Schwachstelle der
+    Videoplattform „Graphy" aus, stahl Zugangsdaten vom Server und griff damit
+    auf Verwaltungsoberflächen und die Cloud-Umgebung zu. Am 20. November 2026
+    bestätigte livepass den Abfluss von 13.313 Datensätzen mit
+    personenbezogenen Daten von Geschäftskunden und von Personen, die Videos
+    des Dienstes angesehen haben. Wohnadressen und Kreditkartendaten sind laut
+    livepass nicht enthalten. Das Unternehmen meldete den Vorfall der
+    japanischen Datenschutzbehörde; der Kunde Proto Corporation gab am 30.
+    November 2026 bekannt, dass Daten aus seinen Diensten betroffen sind.
+  en: >-
+    The Japanese provider livepass reported unauthorized access to its
+    personalized video service "livepass Catch" on 17 November 2026 and shut
+    down parts of the service. According to the company, a third party
+    exploited a vulnerability in the video platform "Graphy" on 16 November
+    2026, stole credentials from the server and used them to access admin
+    screens and the cloud environment. On 20 November 2026, livepass confirmed
+    the leak of 13,313 records containing personal data of business customers
+    and of people who viewed videos of the service. According to livepass,
+    home addresses and credit card data are not included. The company
+    reported the incident to the Japanese data protection authority; its
+    customer Proto Corporation announced on 30 November 2026 that data from
+    its services is affected.
+disclosedOn: "2026-11-17"
+occurred:
+  from: "2026-11-16"
+  to: "2026-11-16"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  recordsAffected: 13313
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der Zugriff begann nach Angaben von livepass am 16. November 2026 gegen
+      10:27 Uhr und wurde am selben Tag gegen 17:40 Uhr unterbunden. Seit dem
+      17. November 2026 gegen 12:00 Uhr sind Teile des Dienstes abgeschaltet.
+      Proto Corporation nennt für die eigenen Dienste 8.112 Datensätze, davon
+      7.910 von Kontoinhabern bei Geschäftskunden (unter anderem Name und
+      gehashtes Passwort) und 202 von deren Kunden; eigene Systeme von Proto
+      waren nach dessen Angaben nicht betroffen.
+    en: >-
+      According to livepass, the access began at about 10:27 on 16 November
+      2026 and was blocked at about 17:40 on the same day. Parts of the
+      service have been shut down since about 12:00 on 17 November 2026. Proto
+      Corporation states 8,112 records for its own services, 7,910 of them
+      from account holders at business customers (including name and hashed
+      password) and 202 from their customers; according to Proto, its own
+      systems were not affected.
+related:
+  - organization: proto-corporation
+    role: customer
+sources:
+  - title: "【重要】「livepass Catch」一部サービス緊急停止のお知らせ"
+    publisher: livepass
+    url: https://www.livepass.jp/news-list/2026-11-17
+    kind: organization
+    publishedOn: "2026-11-17"
+    accessedOn: "2026-12-13"
+  - title: "【重要】不正アクセスによる個人情報の漏えいに関するお詫びとご報告"
+    publisher: livepass
+    url: https://www.livepass.jp/news-list/2026-11-20
+    kind: organization
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+  - title: "業務委託先への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ"
+    publisher: Proto Corporation
+    url: https://www.proto-g.co.jp/news/8644/
+    kind: related-party
+    publishedOn: "2026-11-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

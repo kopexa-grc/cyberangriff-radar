@@ -1,0 +1,62 @@
+id: 2026-10-29-hanyang-securities
+organization: hanyang-securities
+title:
+  de: Abfluss personenbezogener Daten über ein Groupware-System bei Hanyang Securities
+  en: Leak of personal data via a groupware system at Hanyang Securities
+summary:
+  de: >-
+    Das südkoreanische Wertpapierhaus Hanyang Securities gab laut SBS Biz am
+    29. Oktober 2026 bekannt, dass durch einen Hackerangriff von außen
+    personenbezogene Daten von Kunden und Beschäftigten abgeflossen sind. Der
+    Angriff erfolgte dem Bericht zufolge über ein von Hanyang Securities
+    genutztes externes Groupware-System. Betroffen sind 31 Datensätze mit
+    Namen, Kontaktdaten und Anschriften sowie Kontonummern,
+    Einwohnerregistrierungsnummern und Führerscheinnummern. Nach Angaben des
+    Unternehmens wurde der Zugriff von außen nach Bekanntwerden gesperrt und
+    ein Sicherheitsupdate eingespielt; die zuständigen Stellen wurden
+    informiert.
+  en: >-
+    According to SBS Biz, the South Korean brokerage Hanyang Securities
+    announced on 29 October 2026 that personal data of customers and
+    employees had leaked through an external hack. According to the report,
+    the attack took place via an external groupware system used by Hanyang
+    Securities. 31 records are affected, containing names, contact details
+    and addresses as well as account numbers, resident registration numbers
+    and driver's licence numbers. According to the company, external access
+    was blocked after the incident became known and a security patch was
+    applied; the relevant authorities were informed.
+disclosedOn: "2026-10-29"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  recordsAffected: 31
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut SBS Biz entfallen 15 Datensätze auf Kunden, 2 auf Beschäftigte und
+      14 auf allgemeine personenbezogene Daten; drei Datensätze enthalten
+      Einwohnerregistrierungsnummern. Zeitpunkt des Angriffs und Hergang
+      wurden laut SBS Biz am 3. November 2026 noch untersucht. Economic Review
+      nennt den 29. Oktober 2026 als Tag des ungewöhnlichen Zugriffs. Eine
+      eigene Mitteilung des Unternehmens wurde nicht gefunden.
+    en: >-
+      According to SBS Biz, 15 records relate to customers, 2 to employees and
+      14 to general personal data; three records contain resident registration
+      numbers. According to SBS Biz, the time of the attack and the course of
+      events were still under investigation on 3 November 2026. Economic
+      Review gives 29 October 2026 as the day of the abnormal access. No
+      notice by the company itself was found.
+sources:
+  - title: "한양증권도 뚫렸다…주민번호·계좌정보까지 유출"
+    publisher: SBS Biz
+    url: https://biz.sbs.co.kr/amp/article/20000343888
+    kind: media
+    publishedOn: "2026-11-03"
+    accessedOn: "2026-12-13"
+  - title: "AI 해킹에 뚫린 한국 \"은행·공장·쇼핑몰 가리지 않았다\""
+    publisher: Economic Review
+    url: https://www.econovill.com/news/articleView.html?idxno=759913
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

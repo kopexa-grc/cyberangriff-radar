@@ -1,0 +1,66 @@
+id: 2026-10-15-tailleurauto
+organization: tailleurauto
+title:
+  de: Schadcode auf der Bestellseite des Autozubehör-Händlers TailleurAuto
+  en: Malicious code on the order page of the car accessories retailer TailleurAuto
+summary:
+  de: >-
+    Der Anbieter maßgefertigter Autositzbezüge und Fußmatten TailleurAuto
+    informierte Kunden per E-Mail über einen Sicherheitsvorfall auf seiner
+    Website tailleurauto.com; Cyberattaque.org berichtete darüber am 15.
+    Oktober 2026, das Register Bonjour la fuite gibt die E-Mail wieder. Nach
+    Angaben des Unternehmens wurde ohne sein Wissen Schadcode in die
+    Bestellseite eingeschleust, der dort eingegebene Namen, Postanschriften,
+    E-Mail-Adressen und Telefonnummern erfassen konnte. Bankdaten und
+    Zugangsdaten sind nach Angaben des Unternehmens nicht betroffen, weil die
+    Zahlungen über Lyra oder PayPal abgewickelt werden. Das Unternehmen
+    entfernte den Code, behob die ausgenutzte Schwachstelle und meldete den
+    Vorfall der Datenschutzbehörde CNIL.
+  en: >-
+    TailleurAuto, a supplier of custom-fitted car seat covers and floor mats,
+    informed customers by email of a security incident on its website
+    tailleurauto.com; Cyberattaque.org reported on it on 15 October 2026, and
+    the register Bonjour la fuite reproduces the email. According to the
+    company, malicious code was inserted into the order page without its
+    knowledge and was able to capture names, postal addresses, email addresses
+    and phone numbers entered there. According to the company, bank details
+    and login credentials are not affected because payments are processed by
+    Lyra or PayPal. The company removed the code, fixed the vulnerability that
+    had been used and reported the incident to the data protection authority
+    CNIL.
+disclosedOn: "2026-10-15"
+attackTypes: [malware, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Eine öffentliche Mitteilung des Unternehmens liegt nicht vor; die Angaben
+      stammen aus der Kunden-E-Mail, die Bonjour la fuite als Bild wiedergibt
+      und über die Cyberattaque.org berichtet. Die Zahl der betroffenen Kunden
+      und der Zeitraum, in dem der Code aktiv war, werden nicht genannt.
+      Bonjour la fuite führt den Vorfall unter dem 23. Oktober 2026.
+    en: >-
+      There is no public statement by the company; the information comes from
+      the customer email that Bonjour la fuite reproduces as an image and that
+      Cyberattaque.org reports on. The number of customers affected and the
+      period during which the code was active are not stated. Bonjour la fuite
+      lists the incident under 23 October 2026.
+sources:
+  - title: "TailleurAuto : un code malveillant a siphonné les données saisies lors des commandes"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/cyberattaque-tailleurauto-un-code-malveillant-a-siphonne-les-donnees-saisies-lors-des-commandes/
+    kind: media
+    publishedOn: "2026-10-15"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: Tailleur Auto"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/tailleur-auto.png
+    kind: researcher
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

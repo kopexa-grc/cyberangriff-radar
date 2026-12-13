@@ -1,0 +1,68 @@
+id: 2026-10-04-kepco
+organization: kepco
+title:
+  de: Offenlegung von Beschäftigtendaten von KEPCO auf einer externen Webseite
+  en: Exposure of KEPCO employee data on an external web page
+summary:
+  de: >-
+    Der südkoreanische Stromversorger Korea Electric Power Corporation (KEPCO)
+    teilte laut MTN am 4. Oktober 2026 mit, dass personenbezogene Daten von
+    Beschäftigten auf einer externen Webseite offengelegt wurden. Das
+    Unternehmen bemerkte dies nach eigenen Angaben am 1. Oktober 2026.
+    Betroffen sind laut der Mitteilung Namen, Zugehörigkeit und Telefonnummern
+    von mehr als 24.000 Beschäftigten; Kundendaten seien nicht betroffen. Laut
+    SBS Biz vom 19. Oktober 2026 enthielten die Daten außerdem
+    Gesichtserkennungsdaten von 408 Beschäftigten für den Gebäudezutritt sowie
+    IP-Adressen, Kennungen und Passwörter von 14.957 Überwachungskameras. Die
+    Ursache wird untersucht; nach dem Bericht kommen sowohl ein Abfluss über
+    einen Auftragnehmer als auch ein Angriff von außen in Betracht.
+  en: >-
+    According to MTN, the South Korean power utility Korea Electric Power
+    Corporation (KEPCO) said on 4 October 2026 that personal data of employees
+    had been exposed on an external web page. By its own account, the company
+    became aware of this on 1 October 2026. According to the statement, names,
+    affiliations and phone numbers of more than 24,000 employees are affected;
+    customer data is said not to be affected. According to SBS Biz on 19
+    October 2026, the data also contained facial authentication data of 408
+    employees used for building access as well as IP addresses, IDs and
+    passwords of 14,957 surveillance cameras. The cause is under
+    investigation; according to the report, both a leak via a contractor and
+    an external attack are being considered.
+disclosedOn: "2026-10-04"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von mehr als 24.000 Beschäftigten ist gerundet. Die Daten lagen
+      laut SBS Biz auf einer Cloud-Webseite im Ausland, die keine Zugriffs-
+      oder Downloadprotokolle führt; wer sie abgerufen hat, lässt sich nicht
+      feststellen. KEPCO ließ die Daten nach eigenen Angaben entfernen und
+      ändert laut SBS Biz Kennungen und Passwörter aller Überwachungskameras.
+      Ob ein Angriff vorliegt, ist nicht geklärt. Laut SBS Biz sind der
+      Nachrichtendienst NIS, die Datenschutzbehörde PIPC und die Polizei
+      beteiligt.
+    en: >-
+      The figure of more than 24,000 employees is rounded. According to SBS
+      Biz, the data was stored on a cloud web page abroad that keeps no access
+      or download logs; who retrieved it cannot be determined. KEPCO says it
+      had the data removed and, according to SBS Biz, is changing the IDs and
+      passwords of all surveillance cameras. Whether an attack took place has
+      not been established. According to SBS Biz, the National Intelligence
+      Service, the Personal Information Protection Commission and the police
+      are involved.
+sources:
+  - title: "한전, 외부 웹페이지에 직원 개인정보 노출 사고"
+    publisher: MTN
+    url: https://news.mtn.co.kr/news-detail/2026100416070196194
+    kind: media
+    publishedOn: "2026-10-04"
+    accessedOn: "2026-12-13"
+  - title: "한전, 얼굴정보·CCTV 비번까지 유출…파장 확산"
+    publisher: SBS Biz
+    url: https://biz.sbs.co.kr/amp/article/20000340759
+    kind: media
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,62 @@
+id: 2026-11-20-sagawa-express
+organization: sagawa-express
+title:
+  de: Unbefugter Zugriff auf die Web-Vorabreservierung der Gepäckaufbewahrung
+  en: Unauthorized access to the web advance reservation for baggage storage
+summary:
+  de: >-
+    Sagawa Express teilte am 20. November 2026 mit, dass Dritte unbefugt auf
+    die Web-Vorabreservierung der Gepäckaufbewahrung des „SAGAWA Hands-Free
+    Service“ zugegriffen haben und personenbezogene Daten von Kunden
+    möglicherweise abgeflossen sind. Nach Angaben des Unternehmens ereignete
+    sich der Zugriff am 14. November 2026 und wurde am 16. November 2026
+    festgestellt. Betroffen sind 13.059 Reservierungen aus der Zeit vom 1.
+    April bis zum 14. November 2026 mit Reservierungsnummer, Name,
+    Telefonnummer und E-Mail-Adresse; bei 36 davon auch die letzten vier
+    Ziffern der Kreditkartennummer. Das Unternehmen erklärte, der Vorfall
+    betreffe ein anderes System und eine andere Methode als der im September
+    2026 festgestellte Zugriff auf die Sendungsverfolgung. Es schaltete das
+    Reservierungssystem ab und meldete den Vorfall der japanischen
+    Datenschutzkommission.
+  en: >-
+    Sagawa Express announced on 20 November 2026 that third parties had gained
+    unauthorized access to the web advance reservation for baggage storage of
+    the "SAGAWA Hands-Free Service" and that personal data of customers may
+    have been leaked. According to the company, the access took place on 14
+    November 2026 and was discovered on 16 November 2026. Affected are 13,059
+    reservations made between 1 April and 14 November 2026 with reservation
+    number, name, phone number and email address; 36 of them also include the
+    last four digits of the credit card number. The company said the incident
+    concerns a different system and a different method than the access to its
+    package tracking service identified in September 2026. It shut down the
+    reservation system and reported the incident to Japan's Personal
+    Information Protection Commission.
+disclosedOn: "2026-11-20"
+occurred:
+  from: "2026-11-14"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  recordsAffected: 13059
+  note:
+    de: >-
+      Die Zahl von 13.059 bezeichnet Reservierungen, nicht Personen. Das
+      Unternehmen spricht von einem möglichen Abfluss der Daten. Adressen und
+      vollständige Kartennummern sind nach Angaben des Unternehmens nicht
+      enthalten. Die Web-Vorabreservierung ist abgeschaltet; die
+      Gepäckaufbewahrung am Schalter läuft weiter. Die Ursache wird noch
+      untersucht.
+    en: >-
+      The figure of 13,059 refers to reservations, not people. The company
+      speaks of a possible leak of the data. According to the company,
+      addresses and full card numbers are not included. The web advance
+      reservation is shut down; baggage storage at the counter continues. The
+      cause is still under investigation.
+sources:
+  - title: "「手荷物一時預かりのWeb事前予約」への不正アクセスによる個人情報流出の可能性について（第7報）"
+    publisher: Sagawa Express
+    url: https://www2.sagawa-exp.co.jp/information/detail/438/
+    kind: organization
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

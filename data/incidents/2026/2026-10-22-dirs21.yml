@@ -1,0 +1,57 @@
+id: 2026-10-22-dirs21
+organization: dirs21
+title:
+  de: Unbefugter Abruf von Reservierungsdaten aus dem Buchungssystem DIRS21
+  en: Unauthorized retrieval of reservation data from the booking system DIRS21
+summary:
+  de: >-
+    Unbekannte Dritte riefen am 21. Oktober 2026 unbefugt Reservierungsdaten
+    aus dem Online-Buchungssystem DIRS21 der TourOnline AG ab, wie der
+    Anbieter in einem Sicherheitshinweis mitteilte. Nach Angaben des
+    Unternehmens bemerkten und protokollierten die Sicherheitssysteme den
+    Abruf; der betroffene Endpunkt wurde um 12:15 Uhr identifiziert und um
+    12:31 Uhr gesperrt. Das Unternehmen geht davon aus, dass der Zugriff
+    KI-gestützt erfolgte. Betroffen ist ein Teil der Hotels, die DIRS21
+    nutzen; sie wurden direkt informiert. DIRS21 kündigte eine Strafanzeige
+    an.
+  en: >-
+    Unknown third parties retrieved reservation data without authorization
+    from the online booking system DIRS21 of TourOnline AG on 21 October 2026,
+    as the provider stated in a security notice. According to the company, its
+    security systems noticed and logged the retrieval; the affected endpoint
+    was identified at 12:15 and blocked at 12:31. The company assumes that the
+    access was AI-assisted. Some of the hotels using DIRS21 are affected; they
+    were informed directly. DIRS21 announced a criminal complaint.
+disclosedOn: "2026-10-22"
+occurred:
+  from: "2026-10-21"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Welche Angaben die Reservierungsdaten umfassen und wie viele Hotels und
+      Gäste betroffen sind, nennt der Hinweis nicht. Der Sicherheitshinweis
+      ist auf den 21. Oktober 2026 datiert, die Seite nennt als
+      Veröffentlichungsdatum den 22. Oktober 2026. Der Hinweis warnt vor
+      Phishing mit den Buchungsdaten.
+    en: >-
+      The notice does not state which details the reservation data comprises
+      or how many hotels and guests are affected. The security notice is dated
+      21 October 2026; the page gives 22 October 2026 as the publication
+      date. The notice warns of phishing using the booking data.
+sources:
+  - title: "Sicherheitshinweis vom 21.10.2026"
+    publisher: DIRS21 (TourOnline AG)
+    url: https://www.dirs21.de/news/trends-themen/2026/10/sicherheitshinweis-vom-21-10-2026/
+    kind: organization
+    publishedOn: "2026-10-22"
+    accessedOn: "2026-12-13"
+  - title: "Datenleck bei notebooksbilliger.de und Phishing bei DIRS21 und topcamping.de"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/03/datenleck-bei-notebooksbilliger-de-und-phishing-bei-dirs21-und-topcamping-de/
+    kind: media
+    publishedOn: "2026-11-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

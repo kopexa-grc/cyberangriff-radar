@@ -1,0 +1,63 @@
+id: 2026-11-11-yasukuni-shrine
+organization: yasukuni-shrine
+title:
+  de: Unbefugter Zugriff auf den Online-Shop des Yasukuni-Schreins
+  en: Unauthorized access to the online shop of Yasukuni Shrine
+summary:
+  de: >-
+    Der Yasukuni-Schrein in Tokio teilte am 11. November 2026 mit, dass am
+    28. Oktober 2026 ein unbefugter Zugriff von außen auf seine Online-Seite
+    für Amulette und Verkaufsartikel festgestellt wurde. Nach Angaben des
+    Schreins sind personenbezogene Daten eines Teils der Nutzer abgeflossen:
+    Name, E-Mail-Adresse, Passwort-Hashwerte samt der zu ihrer Erzeugung
+    verwendeten Zusatzinformationen sowie Registrierungszeitpunkt und
+    Nutzungsstatus der Konten. Der Schrein nennt rund 14.500 Fälle.
+    Kreditkartendaten sind nicht enthalten. Die Seite wurde am Tag der
+    Entdeckung abgeschaltet; Ursache und Umfang werden gemeinsam mit dem
+    Betreiberunternehmen der Seite untersucht.
+  en: >-
+    Yasukuni Shrine in Tokyo announced on 11 November 2026 that unauthorized
+    external access to its online site for amulets and merchandise was
+    discovered on 28 October 2026. According to the shrine, personal data of
+    some users leaked: name, email address, password hash values together
+    with the auxiliary information used to generate them, as well as the
+    registration time and usage status of the accounts. The shrine states
+    about 14,500 cases. Credit card data is not included. The site was taken
+    offline on the day of discovery; the cause and scope are being
+    investigated together with the company managing the site.
+disclosedOn: "2026-11-11"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der Schrein nennt rund 14.500 Fälle; die Zahl ist gerundet und kann
+      sich nach seinen Angaben im Lauf der Untersuchung ändern. Ein Abfluss
+      von Anschrift, Telefonnummer, Geburtsdatum und Kaufhistorie ist nicht
+      bestätigt. Den Zeitpunkt des Angriffs und die Ursache nennt die
+      Mitteilung nicht; Folgeschäden waren nicht bekannt. Am 29. Oktober 2026
+      hatte der Schrein lediglich auf Wartungsarbeiten an der Seite
+      hingewiesen.
+    en: >-
+      The shrine states about 14,500 cases; the figure is rounded and,
+      according to the shrine, may change in the course of the investigation.
+      A leak of address, telephone number, date of birth and purchase history
+      is not confirmed. The notice does not state when the attack took place
+      or its cause; no secondary harm was known. On 29 October 2026 the shrine
+      had only pointed to maintenance work on the site.
+sources:
+  - title: "靖國神社オンライン授与品・頒布品サイトへの不正アクセスによる個人情報漏洩のお詫びとお知らせ"
+    publisher: Yasukuni Shrine
+    url: https://www.yasukuni.or.jp/news_detail.html?id=734
+    kind: organization
+    publishedOn: "2026-11-11"
+    accessedOn: "2026-12-13"
+  - title: "「オンライン頒布サイト」について（メンテナンス）"
+    publisher: Yasukuni Shrine
+    url: https://www.yasukuni.or.jp/news_detail.html?id=730
+    kind: organization
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

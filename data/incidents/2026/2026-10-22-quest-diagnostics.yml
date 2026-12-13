@@ -1,0 +1,53 @@
+id: 2026-10-22-quest-diagnostics
+organization: quest-diagnostics
+title:
+  de: Unbefugter Zugriff auf das Auftrags- und Befundsystem Quanum LSM
+  en: Unauthorized access to the Quanum LSM ordering and results system
+summary:
+  de: >-
+    Der US-Labordienstleister Quest Diagnostics teilte in einer auf den 22.
+    Oktober 2026 datierten Meldung an die US-Börsenaufsicht SEC mit, am 21.
+    Oktober 2026 von einem unbefugten Zugriff auf sein System Quanum LSM
+    erfahren zu haben. Über das System geben bestimmte Kunden Testaufträge auf
+    und rufen Ergebnisse ab. Nach Angaben des Unternehmens hat eine unbefugte
+    Partei auf bestimmte Patientendatensätze zugegriffen; der gesamte Umfang
+    wurde noch untersucht. Das Unternehmen informierte die
+    Bundesstrafverfolgungsbehörden und zog externe Fachleute hinzu. Der
+    Geschäftsbetrieb und die Versorgung der Patienten seien nicht wesentlich
+    gestört worden.
+  en: >-
+    The US laboratory services provider Quest Diagnostics stated in a filing
+    with the US Securities and Exchange Commission (SEC) dated 22 October 2026
+    that it had learned on 21 October 2026 of unauthorized access to its Quanum
+    LSM system. Certain clients use the system to place test orders and
+    retrieve results. According to the company, an unauthorized party accessed
+    certain patient records; the full scope was still under investigation. The
+    company notified federal law enforcement and engaged external experts. It
+    said its business operations and its ability to serve patients had not
+    been materially disrupted.
+disclosedOn: "2026-10-22"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Meldung nennt weder die Zahl der betroffenen Patienten noch die Art
+      der Daten oder den Zeitraum des Zugriffs. Ob Daten abgeflossen sind,
+      sagt sie nicht.
+    en: >-
+      The filing states neither the number of affected patients nor the type
+      of data or the period of access. It does not say whether data was
+      exfiltrated.
+sources:
+  - title: "Form 8-K, Item 8.01 Other Events"
+    publisher: Quest Diagnostics
+    url: https://www.sec.gov/Archives/edgar/data/0001022079/000094787126000941/ss6979200_8k.htm
+    kind: organization
+    publishedOn: "2026-10-22"
+    accessedOn: "2026-12-13"
+  - title: "Global Data Breaches and Cyber Attacks in October 2026 – At Least 67.6 Million Breached Records"
+    publisher: GRC Solutions
+    url: https://grcsolutions.io/global-data-breaches-and-cyber-attacks-in-october-2026-at-least-67-6-million-breached-records/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

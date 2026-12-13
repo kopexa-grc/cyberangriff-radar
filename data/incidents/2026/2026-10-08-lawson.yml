@@ -1,0 +1,68 @@
+id: 2026-10-08-lawson
+organization: lawson
+title:
+  de: Unbefugter Zugriff auf Lawson ID und Abfluss von Kundendaten
+  en: Unauthorized access to Lawson ID and leak of customer data
+summary:
+  de: >-
+    Die japanische Convenience-Store-Kette Lawson teilte am 8. Oktober 2026
+    mit, dass Dritte unbefugt auf den Kontodienst Lawson ID und auf den
+    Vorbestelldienst der Lawson-App zugegriffen haben und Kundendaten
+    abgeflossen sind. Nach Angaben des Unternehmens wurde am 7. Oktober 2026
+    festgestellt, dass der Zugriff auf Lawson ID vom 12. bis 14. September
+    2026 und der Zugriff auf den Vorbestelldienst am 17. September 2026
+    stattfand. Angegriffen wurde ein Sicherheitsmechanismus, der Nutzern in
+    der App ihre eigenen Daten anzeigt. Betroffen sind 2.155.345 Datensätze
+    von Lawson ID mit Name, Geschlecht, Telefonnummer und Adresse sowie 26
+    Datensätze des Vorbestelldienstes mit Name, Telefonnummer und einem Teil
+    der Kreditkartennummer. Lawson meldete den Vorfall der japanischen
+    Datenschutzkommission.
+  en: >-
+    The Japanese convenience store chain Lawson announced on 8 October 2026
+    that third parties had gained unauthorized access to the account service
+    Lawson ID and to the pre-order service of the Lawson app and that customer
+    data had been leaked. According to the company, it was established on 7
+    October 2026 that Lawson ID was accessed from 12 to 14 September 2026 and
+    the pre-order service on 17 September 2026. The attack targeted a security
+    mechanism that shows users their own data in the app. Affected are
+    2,155,345 Lawson ID records with name, gender, phone number and address
+    as well as 26 records of the pre-order service with name, phone number and
+    part of the credit card number. Lawson reported the incident to Japan's
+    Personal Information Protection Commission.
+disclosedOn: "2026-10-08"
+occurred:
+  from: "2026-09-12"
+  to: "2026-09-17"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  recordsAffected: 2155345
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl 2.155.345 betrifft Lawson ID; die 26 Datensätze des
+      Vorbestelldienstes sind im Zahlenfeld nicht enthalten. Am 24. Oktober
+      2026 korrigierte Lawson die Angaben: E-Mail-Adressen und
+      Newsletter-Angaben sind nicht abgeflossen, Geburtsdaten möglicherweise
+      schon. Die Vorbestellfunktion der App wurde ausgesetzt und am 19.
+      Oktober 2026 wieder freigegeben; die von einem Dienstleister betriebene
+      Filialsuche, bei der ebenfalls ein unbefugter Zugriff festgestellt
+      wurde, war bis zum 2. November 2026 abgeschaltet. Einen Missbrauch der
+      Daten hat Lawson nach eigenen Angaben nicht festgestellt.
+    en: >-
+      The figure of 2,155,345 refers to Lawson ID; the 26 records of the
+      pre-order service are not included in the number field. On 24 October
+      2026, Lawson corrected its statement: email addresses and newsletter
+      information were not leaked, while dates of birth may have been. The
+      app's pre-order function was suspended and resumed on 19 October 2026;
+      the store search operated by a contractor, where unauthorized access
+      was also detected, was shut down until 2 November 2026. According to
+      Lawson, no misuse of the data has been detected.
+sources:
+  - title: "第三者による不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ"
+    publisher: Lawson
+    url: https://www.lawson.co.jp/contents/cont07/1533174_3310.html
+    kind: organization
+    publishedOn: "2026-10-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

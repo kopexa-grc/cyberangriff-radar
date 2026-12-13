@@ -1,0 +1,65 @@
+id: 2026-10-29-nel
+organization: nel
+title:
+  de: Unbefugter Zugriff auf personenbezogene Daten von 235.329 Personen
+  en: Unauthorized access to personal data of 235,329 people
+summary:
+  de: >-
+    NEL teilte am 29. Oktober 2026 mit, dass durch einen unbefugten Zugriff auf
+    das Unternehmen personenbezogene Daten nach außen abgeflossen sind. Nach
+    Angaben des Unternehmens wurde dabei eine Schwachstelle in einem von ihm
+    genutzten Datenanalyse-Werkzeug ausgenutzt; entdeckt wurde der Vorfall am
+    14. Oktober 2026. Die Zahl der Betroffenen gab das Unternehmen in seiner
+    vorläufigen Meldung an die japanische Datenschutzbehörde vom 17. Oktober
+    2026 mit 235.329 Personen an. Betroffen sind unter anderem Mitglieder des
+    Dienstes osina mit Namen, Adressen, Telefonnummern, Geburtsdaten,
+    Bankverbindungen sowie Namen und Anmeldeinformationen verknüpfter
+    Social-Media-Konten.
+  en: >-
+    NEL announced on 29 October 2026 that personal data had been leaked as a
+    result of unauthorized access to the company. According to the company, a
+    vulnerability in a data analysis tool it used was exploited; the incident
+    was discovered on 14 October 2026. In its preliminary report to the
+    Japanese Personal Information Protection Commission of 17 October 2026,
+    the company put the number of people affected at 235,329. Among those
+    affected are members of the osina service with names, addresses, phone
+    numbers, dates of birth, bank account details, and names and credentials
+    of linked social media accounts.
+disclosedOn: "2026-10-29"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  peopleAffected: 235329
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl stammt aus der vorläufigen Meldung des Unternehmens an die
+      Datenschutzbehörde. Neben Mitgliedern von osina sind nach Angaben des
+      Unternehmens Ansprechpartner von Geschäftskunden (Name, E-Mail-Adresse,
+      gehashtes Passwort), Personen, die Anfragen gestellt haben, und
+      Interessenten betroffen. E-Mail-Adressen und Passwörter der Mitglieder
+      sowie Kreditkartendaten hält das Unternehmen nach eigenen Angaben nicht
+      vor. Das Datenanalyse-Werkzeug und den Zeitpunkt des Angriffs nennt die
+      Mitteilung nicht.
+    en: >-
+      The figure comes from the company's preliminary report to the Personal
+      Information Protection Commission. According to the company, besides
+      osina members, contacts at business customers (name, email address,
+      hashed password), people who submitted inquiries and prospective
+      creators are affected. According to the company, it does not hold
+      members' email addresses or passwords or any credit card data. The
+      notice does not name the data analysis tool or the time of the attack.
+sources:
+  - title: "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ"
+    publisher: NEL
+    url: https://www.nel-all.com/news/632/
+    kind: organization
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "2026年10月のサイバー攻撃・情報漏えい事案まとめ――国内130件を一覧化、目立ったのは「アプリ会員」「委託先経由」「盗まれた認証情報」"
+    publisher: サイバーセキュリティ総研
+    url: https://cybersecurity-info.com/column/cyber-incidents-2026-10-summary/
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,72 @@
+id: 2026-10-15-bae-systems-inc
+organization: bae-systems-inc
+title:
+  de: Cybersicherheitsvorfall bei IT-Systemen für den Benachrichtigungsdienst der US-Insolvenzgerichte
+  en: Cybersecurity incident affecting IT systems for the notice service of the US bankruptcy courts
+summary:
+  de: >-
+    Die US-Bundesjustiz teilte am 15. Oktober 2026 mit, dass IT-Systeme und
+    Websites von BAE Systems, die das Bankruptcy Noticing Center (BNC)
+    unterstützen, von einem Cybersicherheitsvorfall betroffen sind. BAE
+    Systems betreibt die Systeme und Websites des BNC im Auftrag der
+    Bundesjustiz. Nach Angaben des Administrative Office of the U.S. Courts
+    waren die Websites des BNC und der National Creditor Registration Service
+    nicht erreichbar, und Erstellung und Versand von Insolvenzmitteilungen
+    für die Insolvenzgerichte waren unterbrochen. Am 22. Oktober 2026
+    erklärte die Judicial Conference einen Notstand nach den
+    Insolvenzverfahrensregeln, der Richtern die Verlängerung von Fristen
+    erlaubt. Am 27. Oktober 2026 teilte die Justiz mit, BAE Systems habe die
+    Probleme behoben und das BNC sei wieder verfügbar.
+  en: >-
+    The US federal judiciary announced on 15 October 2026 that IT systems and
+    websites of BAE Systems that support the Bankruptcy Noticing Center (BNC)
+    had been impacted by a cybersecurity incident. BAE Systems operates the
+    BNC systems and websites on behalf of the federal judiciary. According to
+    the Administrative Office of the U.S. Courts, the BNC websites and the
+    National Creditor Registration Service were unavailable, and the
+    production and distribution of bankruptcy notices for the bankruptcy
+    courts were halted. On 22 October 2026, the Judicial Conference declared
+    a Bankruptcy Rules emergency, which allows judges to extend deadlines. On
+    27 October 2026, the judiciary said BAE Systems had resolved the issues
+    and the BNC was available again.
+disclosedOn: "2026-10-15"
+occurred:
+  from: "2026-10"
+attackTypes: [other]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Mitteilung der Justiz nennt weder die Art des Vorfalls noch dessen
+      Beginn und macht keine Angaben zu betroffenen Daten. Laut CM-Alliance
+      war das BNC ab etwa dem 9. Oktober 2026 gestört; KonBriefing führt den
+      Vorfall unter dem 9. Oktober 2026. Eine eigene Stellungnahme von BAE
+      Systems lag nicht vor.
+    en: >-
+      The judiciary's notice states neither the type of incident nor when it
+      began and says nothing about affected data. According to CM-Alliance,
+      the BNC was disrupted from around 9 October 2026; KonBriefing lists the
+      incident under 9 October 2026. No statement by BAE Systems itself was
+      available.
+related:
+  - organization: administrative-office-of-the-us-courts
+    role: customer
+sources:
+  - title: "Update: Bankruptcy Noticing Center Access Restored"
+    publisher: Administrative Office of the U.S. Courts
+    url: https://www.uscourts.gov/data-news/judiciary-news/2026/10/15/update-bankruptcy-noticing-center-access-restored
+    kind: related-party
+    publishedOn: "2026-10-15"
+    accessedOn: "2026-12-13"
+  - title: "Biggest Cyber Attacks, Data Breaches, Ransomware Attacks: October 2026"
+    publisher: CM-Alliance
+    url: https://www.cm-alliance.com/cybersecurity-blog/biggest-cyber-attacks-data-breaches-ransomware-attacks-october-2026
+    kind: researcher
+    accessedOn: "2026-12-13"
+  - title: "Cyber attacks in the USA"
+    publisher: KonBriefing
+    url: https://konbriefing.com/en-topics/cyber-attacks-usa.html
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,82 @@
+id: 2026-11-17-wellington-it
+organization: wellington-it
+title:
+  de: Abgriff von Zahlungsempfängerdaten bei irischen Kreditgenossenschaften
+  en: Extraction of payee data at Irish credit unions
+summary:
+  de: >-
+    Die Irish Times berichtete am 17. November 2026, dass der in Belfast
+    ansässige IT-Dienstleister Wellington IT mehr als 40 irische
+    Kreditgenossenschaften über ein mögliches Datenleck informiert hat.
+    Angreifer nutzten laut dem Bericht eine Schwachstelle in der Software des
+    Unternehmens, um Datensätze von Mitgliedern abzurufen, darunter Angaben zu
+    ausgehenden Zahlungen. Nach Angaben des Verbands Irish League of Credit
+    Unions wurde die Schwachstelle geschlossen; Konten und Guthaben seien
+    nicht kompromittiert. Laut TheJournal.ie erklärte Wellington IT, der
+    Vorfall betreffe Nutzer der mobilen App und beschränke sich auf Angaben zu
+    Zahlungsempfängern; es gebe keine Hinweise auf unbefugten Zugriff auf
+    Gelder der Mitglieder. Die irische Datenschutzbehörde erhielt Meldungen
+    betroffener Kreditgenossenschaften.
+  en: >-
+    The Irish Times reported on 17 November 2026 that the Belfast-based IT
+    provider Wellington IT had informed more than 40 Irish credit unions of a
+    potential data breach. According to the report, attackers exploited a
+    vulnerability in the company's software to extract records of members,
+    including details of outgoing payments. According to the Irish League of
+    Credit Unions, the vulnerability has been closed and accounts and balances
+    have not been compromised. According to TheJournal.ie, Wellington IT said
+    the incident relates to users of the mobile app and is limited to payee
+    details, and that there is no evidence of unauthorized access to members'
+    funds. The Irish Data Protection Commission received notifications from
+    affected credit unions.
+disclosedOn: "2026-11-17"
+occurred:
+  from: "2026-10-02"
+  to: "2026-10-04"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Irish Times nennt in der Überschrift 43 und im Text mehr als 40
+      Kreditgenossenschaften, TheJournal.ie rund 40 von 160. Laut Irish Times
+      könnten bis zu 1,8 Millionen Menschen betroffen sein; die Zahl der
+      tatsächlich betroffenen Nutzer ist laut TheJournal.ie unklar. Betroffen
+      sind laut TheJournal.ie IBAN, BIC und Referenzangaben. Den Zeitraum 2.
+      bis 4. Oktober 2026 nennt DataSecurityBreach.fr für die auf der
+      Plattform registrierten Zugriffsversuche; demnach wurde die Lücke am 6.
+      Oktober 2026 behoben und das Datenrisiko am 15. November 2026 erkannt.
+      Eine eigene Mitteilung von Wellington IT lag bei der Prüfung nicht vor.
+    en: >-
+      The Irish Times states 43 credit unions in the headline and more than 40
+      in the text, TheJournal.ie around 40 of 160. According to the Irish
+      Times, as many as 1.8 million people could be affected; according to
+      TheJournal.ie, the number of users actually affected is unclear.
+      According to TheJournal.ie, IBANs, BICs and reference codes are
+      affected. DataSecurityBreach.fr gives the period 2 to 4 October 2026 for
+      the access attempts logged on the platform; according to it, the flaw
+      was fixed on 6 October 2026 and the data risk was identified on
+      15 November 2026. A statement published by Wellington IT itself was not
+      available at the time of review.
+sources:
+  - title: "Suspected data breach at 43 credit unions could affect hundreds of thousands of members"
+    publisher: The Irish Times
+    url: https://www.irishtimes.com/your-money/2026/11/17/suspected-data-breach-at-43-credit-unions-could-affect-hundreds-of-thousands-of-members/
+    kind: media
+    publishedOn: "2026-11-17"
+    accessedOn: "2026-12-13"
+  - title: "Credit unions seek answers on scale of data breach as IT provider says flaw is fixed"
+    publisher: TheJournal.ie
+    url: https://www.thejournal.ie/credit-union-wellington-it-robert-troy-7231923-Nov2026/
+    kind: media
+    publishedOn: "2026-11-19"
+    accessedOn: "2026-12-13"
+  - title: "Fuite de données dans 43 caisses de crédit en Irlande"
+    publisher: DataSecurityBreach.fr
+    url: https://www.datasecuritybreach.fr/fuite-de-donnees-dans-43-caisses-de-credit-en-irlande/
+    kind: media
+    publishedOn: "2026-11-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

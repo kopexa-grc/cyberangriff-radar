@@ -1,0 +1,70 @@
+id: 2026-10-08-swedish-fit
+organization: swedish-fit
+title:
+  de: Unbefugter Zugriff auf das interne Verwaltungswerkzeug von Swedish Fit
+  en: Unauthorized access to the internal management tool of Swedish Fit
+summary:
+  de: >-
+    Der französische Anbieter von Fitness-Gruppenkursen Swedish Fit informierte
+    Kunden laut einem Bericht von Cyberattaque.org vom 8. Oktober 2026
+    darüber, dass eine Person mit kompromittierten Zugangsdaten auf das
+    interne Verwaltungswerkzeug des Unternehmens zugegriffen hat. Den Zugriff
+    datiert das Unternehmen dem Bericht zufolge auf den 7. und 8. Oktober
+    2026. Betroffen sind Namen, E-Mail-Adressen, Telefonnummern, Geburtsdaten,
+    teilweise Postanschriften, Profilfotos sowie Angaben zu Abonnements,
+    Buchungen und Kursteilnahmen; Bank- oder Zahlungsdaten wurden nach Angaben
+    des Unternehmens nicht festgestellt. Swedish Fit sperrte den Zugang,
+    informierte die Datenschutzbehörde CNIL und erstattete Anzeige. Ein
+    Angreifer bietet laut Bericht 253.155 Datensätze und 253.104 Bilddateien
+    zum Verkauf an; diese Zahlen hat das Unternehmen nicht bestätigt.
+  en: >-
+    According to a report by Cyberattaque.org of 8 October 2026, the French
+    provider of group fitness classes Swedish Fit informed customers that a
+    person had used compromised credentials to access the company's internal
+    management tool. According to the report, the company dates the access to
+    7 and 8 October 2026. Names, email addresses, phone numbers, dates of
+    birth, in some cases postal addresses, profile photos and information on
+    subscriptions, bookings and class participation are affected; according to
+    the company, no bank or payment data was found. Swedish Fit blocked the
+    access, informed the data protection authority CNIL and filed a criminal
+    complaint. According to the report, an attacker is offering 253,155
+    records and 253,104 image files for sale; the company has not confirmed
+    these figures.
+disclosedOn: "2026-10-08"
+occurred:
+  from: "2026-10-07"
+  to: "2026-10-08"
+attackTypes: [unauthorized-access, data-breach]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahlen von 253.155 Datensätzen und 253.104 Bilddateien (rund 2,4 GB)
+      sind Behauptungen eines Angreifers mit dem Pseudonym Syrv4x und laut
+      Cyberattaque.org nicht unabhängig geprüft; das Unternehmen nennt keine
+      Zahl der Betroffenen. Bonjour la fuite führt den Vorfall als bestätigt
+      unter dem 7. Oktober 2026; der Bericht von Cyberattaque.org erschien am
+      8. Oktober und nennt kein Versanddatum der Benachrichtigung. Auf der
+      Website des Unternehmens fand sich bei der Prüfung kein Hinweis.
+    en: >-
+      The figures of 253,155 records and 253,104 image files (about 2.4 GB)
+      are claims by an attacker using the pseudonym Syrv4x and, according to
+      Cyberattaque.org, not independently verified; the company gives no
+      number of people affected. Bonjour la fuite lists the incident as
+      confirmed under 7 October 2026; the Cyberattaque.org report appeared on
+      8 October and does not state when the notification was sent. The
+      company's website carried no notice at the time of review.
+sources:
+  - title: "Swedish Fit : 253 000 profils clients et autant de photos revendiqués après une cyberattaque"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/swedish-fit-253-000-profils-clients-et-autant-de-photos-revendiques-apres-une-cyberattaque/
+    kind: media
+    publishedOn: "2026-10-08"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: Swedish Fit"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,56 @@
+id: 2026-11-07-signal-talk
+organization: signal-talk
+title:
+  de: Unbefugter Zugriff auf Mitgliederdaten des Online-Mahjong-Dienstes Maru-Jan
+  en: Unauthorized access to member data of the online mahjong service Maru-Jan
+summary:
+  de: >-
+    Das japanische Unternehmen Signal Talk teilte am 7. November 2026 mit, dass
+    es einen unbefugten Zugriff auf seinen Online-Mahjong-Dienst Maru-Jan gab,
+    bei dem Funktionen des Verwaltungssystems missbraucht wurden. Nach Angaben
+    des Unternehmens wurden bis zum 4. November 2026 gegen 15 Uhr Daten
+    heruntergeladen; E-Mail-Adressen und Passwörter von 1.855.578 Mitgliedern
+    sind abgeflossen. Kreditkartennummern sind nicht betroffen, da das
+    Unternehmen sie nicht speichert. Anmeldung und Mitgliederseiten waren für
+    eine Notfallwartung gesperrt und wurden am 7. November 2026 um 16 Uhr
+    wieder freigegeben. Der Zugangsweg wurde nach Angaben des Unternehmens
+    ermittelt und die ausgenutzte Stelle behoben.
+  en: >-
+    The Japanese company Signal Talk announced on 7 November 2026 that its
+    online mahjong service Maru-Jan had been accessed without authorization by
+    abusing functions of the management system. According to the company, data
+    was downloaded by about 3 p.m. on 4 November 2026; email addresses and
+    passwords of 1,855,578 members were leaked. Credit card numbers are not
+    affected because the company does not store them. Login and the member pages
+    were suspended for emergency maintenance and were made available again at 4
+    p.m. on 7 November 2026. According to the company, the entry route was
+    identified and the exploited point was fixed.
+disclosedOn: "2026-11-07"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  peopleAffected: 1855578
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      E-Mail-Adressen sind nur bei Mitgliedern betroffen, die eine hinterlegt
+      hatten. Ob die Passwörter verschlüsselt oder gehasht gespeichert waren,
+      nennt die Mitteilung nicht. Den Beginn des Zugriffs nennt sie nicht, nur
+      dass die Daten bis zum 4. November 2026 gegen 15 Uhr heruntergeladen
+      wurden. Die Dauer der Sperrung von Anmeldung und Mitgliederseiten ist
+      nicht angegeben.
+    en: >-
+      Email addresses are affected only for members who had registered one. The
+      release does not say whether the passwords were stored encrypted or
+      hashed. It does not state when the access began, only that the data was
+      downloaded by about 3 p.m. on 4 November 2026. The duration of the
+      suspension of login and member pages is not given.
+sources:
+  - title: "オンライン麻雀「Maru-Jan」への不正アクセスによる会員情報流出のお詫びとご報告"
+    publisher: Signal Talk (PR TIMES)
+    url: https://prtimes.jp/main/html/rd/p/000000136.000009867.html
+    kind: organization
+    publishedOn: "2026-11-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

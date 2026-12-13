@@ -1,0 +1,64 @@
+id: 2026-11-09-benefit-one
+organization: benefit-one
+title:
+  de: Unbefugter Zugriff auf ein System eines Dienstleisters von Benefit One mit Daten von Credit-Saison-Kunden
+  en: Unauthorized access to a system of a Benefit One contractor holding data of Credit Saison customers
+summary:
+  de: >-
+    Der Kartenherausgeber Credit Saison teilte am 9. November 2026 mit, dass
+    personenbezogene Daten von Kunden abgeflossen sind, die den von Benefit One
+    bereitgestellten Vorteilsdienst „Eraberu Gold Yutai“ nutzen. Nach Angaben
+    von Credit Saison kam es am 19. Oktober 2026 zu einem unbefugten Zugriff
+    Dritter auf ein System, das ein Dienstleister von Benefit One nutzt; den
+    Dienstleister nennt die Mitteilung nicht. Betroffen sind insgesamt 198.660
+    Personen, überwiegend nur mit internen Kennungen, ein Teil auch mit Name,
+    Geburtsdatum, Telefonnummer und E-Mail-Adresse. Kreditkartennummern,
+    Ablaufdaten und Sicherheitscodes gehören nicht dazu. Credit Saison setzte
+    den Dienst am 22. Oktober 2026 vorsorglich aus; die eigenen Systeme waren
+    nach Angaben des Unternehmens nicht betroffen.
+  en: >-
+    The card issuer Credit Saison announced on 9 November 2026 that personal
+    data of customers using the benefit service "Eraberu Gold Yutai" provided
+    by Benefit One had leaked. According to Credit Saison, third parties gained
+    unauthorized access on 19 October 2026 to a system used by a contractor of
+    Benefit One; the notice does not name the contractor. A total of 198,660
+    people are affected, most of them only with internal identifiers, some
+    also with name, date of birth, telephone number and email address. Credit
+    card numbers, expiry dates and security codes are not included. Credit
+    Saison suspended the service as a precaution on 22 October 2026; according
+    to the company, its own systems were not affected.
+disclosedOn: "2026-11-09"
+occurred:
+  from: "2026-10-19"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  peopleAffected: 198660
+  dataExfiltrated: true
+  note:
+    de: >-
+      Credit Saison nennt 198.660 Personen ohne Dubletten. Die Zahl betrifft
+      nur Kunden von Credit Saison; ob weitere Kunden von Benefit One betroffen
+      sind, nennt die Mitteilung nicht. Nach Angaben von Credit Saison meldete
+      Benefit One am 28. Oktober 2026 zunächst 2.622 betroffene Kunden und am
+      5. November rund 190.000 abgeflossene interne Kennungen. Die Mitteilung
+      von Benefit One selbst war bei der Prüfung nicht abrufbar.
+    en: >-
+      Credit Saison states 198,660 people excluding duplicates. The figure
+      covers Credit Saison customers only; the notice does not say whether
+      other Benefit One clients are affected. According to Credit Saison,
+      Benefit One first reported 2,622 affected customers on 28 October 2026
+      and about 190,000 leaked internal identifiers on 5 November. Benefit
+      One's own notice could not be retrieved during the review.
+related:
+  - organization: credit-saison
+    role: customer
+sources:
+  - title: "株式会社ベネフィット・ワンが提供する「選べるゴールド優待」における個人情報漏えいに関するお知らせとお詫び"
+    publisher: Credit Saison
+    url: https://www.saisoncard.co.jp/customer-support/information/20261109/
+    kind: related-party
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

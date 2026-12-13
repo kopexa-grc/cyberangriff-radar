@@ -1,0 +1,74 @@
+id: 2026-10-14-climb-up
+organization: climb-up
+title:
+  de: Abfluss von Kundendaten des Kletterhallenbetreibers Climb Up
+  en: Leak of customer data of the climbing gym operator Climb Up
+summary:
+  de: >-
+    Das Fachportal Cyberattaque.org berichtete am 14. Oktober 2026, dass ein
+    Akteur namens Alduin Kundendaten des französischen Kletterhallenbetreibers
+    Climb Up im Darknet zum Verkauf anbietet. Climb Up bestätigte am 15.
+    Oktober 2026 ein Datenleck, von dem das Unternehmen nach eigenen Angaben
+    am 14. Oktober 2026 erfuhr. Betroffen sind Kundenstammdaten aus den Jahren
+    2016 bis März 2026, darunter Namen, Geburtsdaten, E-Mail-Adressen,
+    Telefonnummern, Postanschriften, die besuchte Halle sowie Namen und
+    Geburtsdaten verknüpfter Personen; Passwörter und Bankdaten sind nach
+    Angaben des Unternehmens nicht betroffen. Nach Angaben des Unternehmens
+    wurde die Sicherheitslücke behoben, die Datenschutzbehörde CNIL informiert
+    und Strafanzeige bei der Staatsanwaltschaft erstattet.
+  en: >-
+    The specialist portal Cyberattaque.org reported on 14 October 2026 that an
+    actor called Alduin is offering customer data of the French climbing gym
+    operator Climb Up for sale on the dark web. On 15 October 2026, Climb Up
+    confirmed a data leak, which the company says it learned of on 14 October
+    2026. Customer master data from 2016 to March 2026 is affected, including
+    names, dates of birth, email addresses, phone numbers, postal addresses,
+    the gym attended, and names and dates of birth of linked persons;
+    according to the company, passwords and bank details are not affected.
+    According to the company, the security gap has been fixed, the data
+    protection authority CNIL has been notified and a criminal complaint has
+    been filed with the public prosecutor.
+disclosedOn: "2026-10-14"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Climb Up nennt keine Zahl betroffener Personen; nach Angaben des
+      Unternehmens betrifft das Leck 10 Prozent der personenbezogenen Daten
+      der betroffenen Kundendatei. Die Angabe von rund 151.000 Profilen aus
+      29 Anlagen stammt vom Akteur und wurde vom Unternehmen laut
+      Cyberattaque.org nicht bestätigt. Eine von Cyberattaque.org ausgewertete
+      Stichprobe von 1.001 Datensätzen enthielt auch Daten Minderjähriger. Wie
+      der Zugriff erfolgte, nennen die Quellen nicht.
+    en: >-
+      Climb Up gives no number of people affected; according to the company,
+      the leak concerns 10 percent of the personal data in the affected
+      customer file. The figure of about 151,000 profiles from 29 facilities
+      comes from the actor and, according to Cyberattaque.org, was not
+      confirmed by the company. A sample of 1,001 records analysed by
+      Cyberattaque.org also contained data of minors. The sources do not state
+      how the access took place.
+actor:
+  name: Alduin
+  attributedBy: Alduin (own claim), as reported by Cyberattaque.org
+sources:
+  - title: "Fuite de données personnelles chez Climb Up"
+    publisher: Climb Up
+    url: https://www.climb-up.fr/fuite-de-donnees-personnelles-chez-climb-up/
+    kind: organization
+    publishedOn: "2026-10-15"
+    accessedOn: "2026-12-13"
+  - title: "Climb Up : près de 151 000 profils en vente sur le darkweb après une cyberattaque"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/climb-up-pres-de-151-000-profils-en-vente-sur-le-darkweb-apres-une-cyberattaque/
+    kind: media
+    publishedOn: "2026-10-14"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

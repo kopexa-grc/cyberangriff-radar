@@ -1,0 +1,84 @@
+id: 2026-11-16-autoridade-portuaria-de-santos
+organization: autoridade-portuaria-de-santos
+title:
+  de: Cyberangriff auf die Verwaltungssysteme der Hafenbehörde von Santos
+  en: Cyberattack on the administrative systems of the Santos Port Authority
+summary:
+  de: >-
+    Die Hafenbehörde von Santos (Autoridade Portuária de Santos, APS) teilte am
+    16. November 2026 mit, dass ihre Systeme am 6. November 2026 von einem
+    Cyberangriff getroffen wurden. Nach Angaben der APS vom 17. November wurden
+    nach einem Stromausfall, der die Rechenzentren abschaltete, die Maschinen
+    neu gestartet und ein Eindringen festgestellt, das Daten löschte und die
+    Verwaltungsdienste beeinträchtigte. Der Hafenbetrieb lief nach Angaben der
+    Behörde weiter; Dienste wurden zeitweise auf alternativen Wegen erbracht.
+    Am 10. Dezember 2026 erklärte die APS, mehr als 90 Prozent der Systeme
+    seien wiederhergestellt, und es habe weder Verlust noch Abfluss von Daten
+    gegeben. Die Bundespolizei ermittelt; der Vorfall wurde der
+    Datenschutzbehörde ANPD und der Conportos gemeldet.
+  en: >-
+    The Santos Port Authority (Autoridade Portuária de Santos, APS) stated on
+    16 November 2026 that its systems had been hit by a cyberattack on 6
+    November 2026. According to the APS on 17 November, after a power outage
+    that shut down the data centres, the machines were restarted and an
+    intrusion was found that erased data and impaired administrative services.
+    According to the authority, port operations continued; services were
+    temporarily provided through alternative channels. On 10 December 2026,
+    the APS said that more than 90 percent of the systems had been restored
+    and that there had been neither loss nor leakage of data. The Federal
+    Police is investigating; the incident was reported to the data protection
+    authority ANPD and to Conportos.
+disclosedOn: "2026-11-16"
+occurred:
+  from: "2026-11-06"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: false
+  note:
+    de: >-
+      Betroffen waren nach Angaben der APS Konfigurationsdateien des
+      gemeinsamen Speichersystems, das Zugriff auf etwa 170 virtuelle Server
+      und 42 kritische Anwendungen gab. Die Mitteilung vom 17. November 2026
+      spricht von gelöschten Daten, die vom 10. Dezember 2026 von keinem
+      Verlust und keinem Abfluss von Daten. Der Hafenumschlag war nach Angaben
+      der APS zu keinem Zeitpunkt beeinträchtigt; betroffen waren die
+      Verwaltungssysteme. BlackFog führt den Vorfall als mutmaßlichen
+      Ransomware-Angriff; die APS nennt weder Ransomware noch Täter. Der 16.
+      November 2026 ist die früheste geöffnete Mitteilung der APS; ein
+      früheres Bekanntwerden ist möglich.
+    en: >-
+      According to the APS, configuration files of the shared storage system
+      were affected, which gave access to about 170 virtual servers and 42
+      critical applications. The notice of 17 November 2026 speaks of erased
+      data, the one of 10 December 2026 of no loss and no leakage of data.
+      According to the APS, cargo handling was not impaired at any time; the
+      administrative systems were affected. BlackFog lists the incident as a
+      suspected ransomware attack; the APS names neither ransomware nor a
+      perpetrator. 16 November 2026 is the earliest APS notice that was
+      opened; the incident may have become public earlier.
+sources:
+  - title: "Site do Porto de Santos volta parcialmente – 16/11/2026 – 10h00"
+    publisher: Autoridade Portuária de Santos
+    url: https://www.portodesantos.com.br/2026/11/16/site-do-porto-de-santos-volta-parcialmente-16-11-2026-10h00/
+    kind: organization
+    publishedOn: "2026-11-16"
+    accessedOn: "2026-12-13"
+  - title: "APS reúne terminais do Porto de Santos para falar sobre incidente cibernético"
+    publisher: Autoridade Portuária de Santos
+    url: https://www.portodesantos.com.br/2026/11/17/aps-reune-terminais-do-porto-de-santos-para-falar-sobre-incidente-cibernetico/
+    kind: organization
+    publishedOn: "2026-11-17"
+    accessedOn: "2026-12-13"
+  - title: "Autoridade Portuária de Santos restabelece mais de 90% dos sistemas após incidente cibernético"
+    publisher: Autoridade Portuária de Santos
+    url: https://www.portodesantos.com.br/2026/12/10/autoridade-portuaria-de-santos-restabelece-mais-de-90-dos-sistemas-apos-incidente-cibernetico/
+    kind: organization
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: November 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-november-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

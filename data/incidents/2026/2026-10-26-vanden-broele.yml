@@ -1,0 +1,81 @@
+id: 2026-10-26-vanden-broele
+organization: vanden-broele
+title:
+  de: Unbefugter Zugriff auf Daten im Signaturdienst eSignFlow von Vanden Broele
+  en: Unauthorized access to data in Vanden Broele's signature service eSignFlow
+summary:
+  de: >-
+    Am 26. Oktober 2026 wurde bekannt, dass ein Angreifer in eSignFlow
+    eingedrungen ist, den Dienst für digitale Signaturen des belgischen
+    Softwareanbieters Vanden Broele, den laut VRT NWS mehr als 120 lokale
+    Verwaltungen nutzen. Nach Angaben des Unternehmens dauerte der Angriff vom
+    22. Oktober 2026, 03:48 Uhr, bis zum 23. Oktober 2026, 11:17 Uhr, und
+    erfolgte über eine von außen erreichbare Verwaltungsumgebung. Betroffen
+    sind unter anderem Namen und Nationalregisternummern von Unterzeichnern,
+    Namen, E-Mail-Adressen, Dokumenttitel und Zugangscodes sowie bei einer
+    kleinen Zahl von Organisationen vollständige Dokumentinhalte. Nach Angaben
+    des Unternehmens wurde zu keinem Zeitpunkt im Namen einer anderen Person
+    unterzeichnet und kein Lösegeld gefordert oder gezahlt. Vanden Broele
+    meldete den Vorfall dem Zentrum für Cybersicherheit Belgien und der
+    Datenschutzbehörde und erstattete Anzeige bei der Polizei; mehrere
+    Gemeinden, darunter Peer und Genk, warnten ihre Einwohner vor Phishing.
+  en: >-
+    On 26 October 2026 it became known that an attacker had broken into
+    eSignFlow, the digital signature service of the Belgian software provider
+    Vanden Broele, which according to VRT NWS is used by more than 120 local
+    governments. According to the company, the attack lasted from 22 October
+    2026, 03:48, to 23 October 2026, 11:17, and came through a management
+    environment that was reachable from outside. Among other things, names and
+    national register numbers of signatories, names, email addresses, document
+    titles and access codes and, for a small number of organizations, full
+    document contents are affected. According to the company, at no time was
+    anything signed in another person's name, and no ransom was demanded or
+    paid. Vanden Broele reported the incident to the Centre for Cybersecurity
+    Belgium and the Data Protection Authority and filed a complaint with the
+    police; several municipalities, including Peer and Genk, warned their
+    residents about phishing.
+disclosedOn: "2026-10-26"
+occurred:
+  from: "2026-10-22"
+  to: "2026-10-23"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  ransomPaid: false
+  note:
+    de: >-
+      Eine Zahl der betroffenen Personen oder Organisationen nennt keine
+      Quelle; laut Unternehmen ist ein großer Teil der Organisationen
+      betroffen, die eSignFlow nutzen. VRT NWS nennt mehr als 120 lokale
+      Verwaltungen als Nutzer, Belgie Vandaag mehr als 100. eSignFlow war nach
+      Angaben des Unternehmens vom Nachmittag des 23. Oktober bis zum 24.
+      Oktober 2026 gegen 20:00 Uhr offline. Passwörter wurden laut Unternehmen
+      nicht offengelegt; die vollständige Ursache wurde noch untersucht.
+    en: >-
+      No source gives a number of people or organizations affected; according
+      to the company, a large part of the organizations using eSignFlow are
+      affected. VRT NWS states more than 120 local governments as users, Belgie
+      Vandaag more than 100. According to the company, eSignFlow was offline
+      from the afternoon of 23 October until about 20:00 on 24 October 2026.
+      According to the company, no passwords were exposed; the full root cause
+      was still under investigation.
+sources:
+  - title: "FAQ beveiligingsincident"
+    publisher: Vanden Broele
+    url: https://www.esignflow.be/nl-be/faq-incident-2026
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Hack bij softwareleverancier van lokale besturen: gemeenten waarschuwen voor phishing"
+    publisher: VRT NWS
+    url: https://www.vrt.be/vrtnws/nl/2026/10/26/hack-bij-leverancier-van-lokale-besturen-gemeenten-waarschuwen/
+    kind: media
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+  - title: "Hack bij softwarebedrijf Vanden Broele treft meer dan honderd lokale besturen"
+    publisher: Belgie Vandaag
+    url: https://belgievandaag.nl/artikel/lokale-besturen-gehackt/
+    kind: media
+    publishedOn: "2026-10-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

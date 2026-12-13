@@ -1,0 +1,61 @@
+id: 2026-10-16-golf-digest-online
+organization: golf-digest-online
+title:
+  de: Unbefugter Zugriff auf Server und Abfluss von Daten von Beschäftigten und Auftragnehmern
+  en: Unauthorized access to servers and leak of data of employees and contractors
+summary:
+  de: >-
+    Golf Digest Online teilte am 16. Oktober 2026 mit, dass Dritte unbefugt auf
+    vom Unternehmen verwaltete Server zugegriffen haben. Ein
+    Überwachungswerkzeug meldete den Zugriff am 13. Oktober 2026; am 14.
+    Oktober stellte das Unternehmen fest, dass der Angreifer Dateien
+    heruntergeladen hatte. Nach Angaben des Unternehmens flossen Namen und
+    dienstliche E-Mail-Adressen von 1.789 Beschäftigten, ehemaligen
+    Beschäftigten sowie Personen bei Auftragnehmern und Partnerfirmen ab. Über
+    einen zweiten kompromittierten Server wurden am 13. Oktober zudem
+    möglicherweise 55 Kundendatensätze abgefragt. Das Unternehmen meldete den
+    Vorfall der japanischen Datenschutzkommission; den Einstiegsweg hatte es
+    noch nicht ermittelt.
+  en: >-
+    Golf Digest Online announced on 16 October 2026 that a third party had
+    gained unauthorized access to servers managed by the company. A monitoring
+    tool flagged the access on 13 October 2026; on 14 October, the company
+    found that the attacker had downloaded files. According to the company,
+    names and company email addresses of 1,789 employees, former employees and
+    people at contractors and partner companies were leaked. In addition, 55
+    customer records may have been queried on 13 October via a second
+    compromised server. The company reported the incident to Japan's Personal
+    Information Protection Commission; it had not yet identified the entry
+    route.
+disclosedOn: "2026-10-16"
+occurred:
+  from: "2026-10-13"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  peopleAffected: 1789
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl 1.789 umfasst Beschäftigte, ehemalige Beschäftigte sowie
+      Personen bei Auftragnehmern und Partnerfirmen, deren Daten nachweislich
+      abgeflossen sind. Hinzu kommen 55 Kundendatensätze, die möglicherweise
+      abgefragt wurden: 51 nur mit einer internen Kennung, 4 mit Kennung und
+      personenbezogenen Daten. Einen Abfluss von Kundenpasswörtern oder
+      Zahlungsdaten hat das Unternehmen nicht festgestellt. Stand der Angaben
+      ist der 16. Oktober 2026; die Untersuchung lief noch.
+    en: >-
+      The figure of 1,789 covers employees, former employees and people at
+      contractors and partner companies whose data was confirmed as leaked. In
+      addition, 55 customer records may have been queried: 51 with an internal
+      identifier only, 4 with the identifier and personal data. The company
+      found no leak of customer passwords or payment data. The figures reflect
+      16 October 2026; the investigation was still ongoing.
+sources:
+  - title: "当社システムへの不正アクセスによる従業員・委託先等の個人情報の流出 およびお客様情報の照会のおそれに関するお知らせとお詫び"
+    publisher: Golf Digest Online
+    url: https://company.golfdigest.co.jp/corp/pr/2026101601.html
+    kind: organization
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

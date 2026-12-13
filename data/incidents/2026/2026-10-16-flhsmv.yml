@@ -1,0 +1,63 @@
+id: 2026-10-16-flhsmv
+organization: flhsmv
+title:
+  de: Unbefugter Zugriff auf Führerschein- und Fahrzeugdaten mit kompromittierten Zugangsdaten
+  en: Unauthorized access to driver license and motor vehicle data with compromised credentials
+summary:
+  de: >-
+    Das Florida Department of Highway Safety and Motor Vehicles (FLHSMV)
+    teilte am 16. Oktober 2026 mit, dass ein Angreifer am 4. September 2026
+    mit kompromittierten Zugangsdaten auf bestimmte Datensätze der Behörde
+    zugegriffen hat. Betroffen sein können nach Angaben der Behörde
+    Führerschein- und Fahrzeugdaten einschließlich Dokumentenbildern sowie
+    weitere personenbezogene Daten. Die Behörde hat nach eigenen Angaben keine
+    Hinweise auf einen Missbrauch der Daten; die Untersuchung mit dem Florida
+    Digital Service und dem Florida Department of Law Enforcement dauert an.
+    Betroffene Inhaber von Führerscheinen und Ausweisen werden per Brief
+    informiert. Laut SecurityWeek führte die Behörde den Zugriff auf
+    kompromittierte Zugangsdaten eines Nutzers einer örtlichen Polizeibehörde
+    zurück.
+  en: >-
+    The Florida Department of Highway Safety and Motor Vehicles (FLHSMV)
+    announced on 16 October 2026 that a malicious actor accessed certain
+    department records on 4 September 2026 using compromised credentials.
+    According to the department, driver license and motor vehicle data,
+    including document images, and other personal information may be affected.
+    The department says it has no evidence that the information has been
+    misused; the investigation with the Florida Digital Service and the
+    Florida Department of Law Enforcement is ongoing. Affected holders of
+    driver licenses and ID cards are being notified by letter. According to
+    SecurityWeek, the department traced the access to compromised credentials
+    of a user at a local police department.
+disclosedOn: "2026-10-16"
+occurred:
+  from: "2026-09-04"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Behörde nennt keine Zahl der betroffenen Personen oder Datensätze.
+      Laut SecurityWeek behauptete die Erpressergruppe ShinyHunters, mehr als
+      200.000 Fahrerdatensätze gestohlen zu haben; die Behörde nennt in ihrer
+      Mitteilung keinen Angreifer.
+    en: >-
+      The department gives no number of affected people or records. According
+      to SecurityWeek, the ShinyHunters extortion group claimed to have stolen
+      more than 200,000 driver records; the department's notice does not name
+      an attacker.
+sources:
+  - title: "Public Notice Regarding September Security Incident"
+    publisher: Florida Department of Highway Safety and Motor Vehicles
+    url: https://content.govdelivery.com/accounts/FLHSMV/bulletins/42f4dc7
+    kind: organization
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+  - title: "Florida Student Aid Website Hack Puts Data of 4.9 Million People at Risk"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/florida-student-aid-website-hack-puts-data-of-4-9-million-people-at-risk/
+    kind: media
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

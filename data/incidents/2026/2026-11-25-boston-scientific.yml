@@ -1,0 +1,90 @@
+id: 2026-11-25-boston-scientific
+organization: boston-scientific
+title:
+  de: Unbefugter Zugriff auf Cloud-Anwendungen mit personenbezogenen und medizinischen Daten
+  en: Unauthorized access to cloud applications containing personal and medical data
+summary:
+  de: >-
+    Der Medizintechnikhersteller Boston Scientific meldete der kalifornischen
+    Generalstaatsanwaltschaft am 25. November 2026 einen Datenschutzvorfall
+    und benachrichtigt Betroffene. Nach Angaben des Unternehmens wurde es am
+    12. Mai 2026 auf einen möglichen unbefugten Zugriff aufmerksam; Unbefugte
+    hatten sich über Social Engineering per Telefon (Vishing) Zugang zu
+    bestimmten cloudbasierten Geschäftsanwendungen verschafft und zwischen
+    dem 7. und dem 12. Mai 2026 Daten heruntergeladen. Betroffen sind nach
+    Angaben des Unternehmens bei vielen Personen Namen, Kontaktdaten,
+    Geburtsdaten, Angaben zu Medizinprodukten wie Seriennummern und weitere
+    Angaben zur Behandlung, bei einer begrenzten Zahl auch Ausweis- oder
+    Sozialversicherungsnummern oder Bankdaten. Betrieb, Fertigung und
+    Produkte waren laut Unternehmen nicht beeinträchtigt. Der Vorfall steht
+    nach Angaben des Unternehmens nicht in Zusammenhang mit dem im August
+    2026 gemeldeten Cyberangriff.
+  en: >-
+    The medical device maker Boston Scientific reported a data breach to the
+    California Attorney General on 25 November 2026 and is notifying affected
+    individuals. According to the company, it became aware of potential
+    unauthorized access on 12 May 2026; unauthorized parties had gained
+    access to certain cloud-based business applications through social
+    engineering by phone (vishing) and downloaded data between 7 and 12 May
+    2026. According to the company, for many individuals names, contact
+    information, dates of birth, medical device information such as serial
+    numbers and other information related to their treatment are affected,
+    and for a limited number also government ID or Social Security numbers or
+    financial account information. According to the company, operations,
+    manufacturing and products were not affected. According to the company,
+    the incident is not related to the cyberattack reported in August 2026.
+disclosedOn: "2026-11-25"
+occurred:
+  from: "2026-05-07"
+  to: "2026-05-12"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Eine Gesamtzahl der Betroffenen nennt das Unternehmen nicht; laut HIPAA
+      Journal war sie am 30. November 2026 nicht öffentlich. Privacy Guides
+      gibt unter Berufung auf BleepingComputer 117.789 Betroffene allein in
+      Texas an. Laut Benachrichtigungsschreiben stellte das Unternehmen am 5.
+      November 2026 fest, welche Personen betroffen sind. Wann die undatierte
+      Hinweisseite des Unternehmens veröffentlicht wurde, ist nicht bekannt.
+    en: >-
+      The company does not state a total number of people affected; according
+      to HIPAA Journal it had not been made public as of 30 November 2026.
+      Privacy Guides, citing BleepingComputer, states 117,789 people affected
+      in Texas alone. According to the notification letter, the company
+      determined on 5 November 2026 which individuals are affected. It is not
+      known when the company's undated notice page was published.
+sources:
+  - title: "Notice of Data Breach"
+    publisher: Boston Scientific (sample notice filed with the California Attorney General)
+    url: https://oag.ca.gov/system/files/BSCI%20-%20California%20Notification.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Submitted Breach Notification Sample: Boston Scientific Corporation"
+    publisher: California Department of Justice, Office of the Attorney General
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-633449
+    kind: authority
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-13"
+  - title: "Notice of data incident"
+    publisher: Boston Scientific
+    url: https://www.bostonscientific.com/en-EU/security-update.html
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Boston Scientific Notifies Individuals About May 2026 Vishing Incident"
+    publisher: The HIPAA Journal
+    url: https://www.hipaajournal.com/boston-scientific-vishing-incident/
+    kind: media
+    publishedOn: "2026-11-30"
+    accessedOn: "2026-12-13"
+  - title: "Data Breach Roundup (Nov 27 - Dec 3, 2026)"
+    publisher: Privacy Guides
+    url: https://www.privacyguides.org/news/2026/12/04/data-breach-roundup-nov-27-dec-3-2026/
+    kind: media
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

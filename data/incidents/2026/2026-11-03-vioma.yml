@@ -1,0 +1,66 @@
+id: 2026-11-03-vioma
+organization: vioma
+title:
+  de: Unbefugter Abruf von Buchungsdaten über das Reservierungssystem CST7
+  en: Unauthorized retrieval of booking data via the CST7 reservation system
+summary:
+  de: >-
+    Der Hotelsoftware-Anbieter vioma teilte mit, dass am 2. November 2026 über
+    betroffene Zugänge seines Verwaltungssystems CST7 Buchungsdaten unbefugt
+    abgerufen wurden. Nach Angaben des Unternehmens begann der Vorfall mit
+    ungewöhnlichen automatisierten Anfragen; die Sicherheitslücke wurde noch
+    am selben Abend geschlossen. Betroffen sind wahrscheinlich Buchungen mit
+    Anreisedatum ab dem 1. November 2026, darunter Namen, Aufenthaltszeitraum,
+    Buchungsbetrag, E-Mail-Adresse, Telefonnummer und Anschrift der Gäste.
+    Kreditkartendaten waren nach Angaben des Unternehmens nicht betroffen.
+    vioma informierte die Verantwortlichen der betroffenen Zugänge am Abend
+    des 2. November per E-Mail und erstattete am 5. November Strafanzeige
+    gegen Unbekannt beim Landeskriminalamt Baden-Württemberg.
+  en: >-
+    The hotel software provider vioma announced that on 2 November 2026
+    booking data was retrieved without authorization via affected accounts of
+    its CST7 management system. According to the company, the incident began
+    with unusual automated requests; the security gap was closed the same
+    evening. Bookings with an arrival date from 1 November 2026 are probably
+    affected, including guests' names, period of stay, booking amount, email
+    address, phone number and postal address. According to the company, credit
+    card data was not affected. vioma informed those responsible for the
+    affected accounts by email on the evening of 2 November and filed a
+    criminal complaint against unknown persons with the Baden-Württemberg
+    State Criminal Police Office on 5 November.
+disclosedOn: "2026-11-03"
+occurred:
+  from: "2026-11-02"
+  to: "2026-11-02"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der betroffenen Hotels oder Buchungen nennt vioma nicht; den
+      genauen Umfang kann das Unternehmen nach eigenen Angaben nicht angeben.
+      Nicht alle CST7-Kunden sind betroffen. Betroffen waren Nutzer, die sich
+      mit Passwort anmelden konnten, nicht aber Nutzer mit ausschließlicher
+      Passkey-Anmeldung. Dass weitere Buchungsfelder betroffen sind, schließt
+      vioma nicht aus.
+    en: >-
+      vioma does not state a number of affected hotels or bookings; according
+      to the company, it cannot determine the exact extent. Not all CST7
+      customers are affected. Users who could log in with a password were
+      affected, but not users who log in with a passkey only. vioma does not
+      rule out that further booking fields are affected.
+sources:
+  - title: "Wichtige Information zu einem aktuellen Sicherheitsvorfall"
+    publisher: vioma
+    url: https://www.vioma.de/de/wichtige-information-zu-einem-aktuellen-sicherheitsvorfall/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Cybervorfall bei vioma (Hotellerie / Tourismus) mit Abfluss von Buchungsdaten"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/05/cybervorfall-bei-vioma-hotellerie-tourismus-mit-abfluss-von-buchungsdaten/
+    kind: media
+    publishedOn: "2026-11-05"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

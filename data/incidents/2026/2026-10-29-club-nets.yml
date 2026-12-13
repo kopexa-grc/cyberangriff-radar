@@ -1,0 +1,74 @@
+id: 2026-10-29-club-nets
+organization: club-nets
+title:
+  de: Unbefugter Zugriff auf das Satellitensystem des Punktedienstes CN Point
+  en: Unauthorized access to the satellite system of the points service CN Point
+summary:
+  de: >-
+    Das japanische Unternehmen Club Nets teilte am 29. Oktober 2026 mit, dass
+    ein unbefugter Zugriff von außen auf das Satellitensystem seines
+    Punktedienstes CN Point festgestellt wurde und personenbezogene Daten von
+    Mitgliedern abgeflossen sein könnten. Die Dienste CN Exchange, CN Contents
+    und CN Monitor wurden am selben Tag abgeschaltet; das eigentliche
+    CN-Point-System lief nach Angaben des Unternehmens weiter. Laut der zweiten
+    Mitteilung vom 4. November 2026 nutzte der Angreifer eine Schwachstelle
+    einer Anwendung für die Ausführung von Code aus der Ferne; Club Nets
+    meldete den Vorfall am 30. Oktober 2026 der japanischen
+    Datenschutzbehörde. In der dritten Mitteilung vom 12. November 2026
+    erklärte das Unternehmen, es gehe nach Auswertung der Zugriffsprotokolle
+    davon aus, dass personenbezogene Daten nach außen gelangt sind. Passwörter
+    sind nach Angaben des Unternehmens nicht betroffen.
+  en: >-
+    The Japanese company Club Nets announced on 29 October 2026 that
+    unauthorized external access to the satellite system of its points service
+    CN Point had been detected and that personal data of members may have been
+    leaked. The services CN Exchange, CN Contents and CN Monitor were shut down
+    on the same day; according to the company, the CN Point system itself
+    continued to operate. According to the second notice of 4 November 2026,
+    the attacker exploited a vulnerability in an application for remote code
+    execution; Club Nets reported the incident to the Japanese data protection
+    authority on 30 October 2026. In the third notice of 12 November 2026, the
+    company said that, based on the access logs, it assumes that personal data
+    was taken outside. According to the company, passwords are not affected.
+disclosedOn: "2026-10-29"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Club Nets nennt bis zu 16.936 Datensätze mit Mitglieds-ID und Name sowie
+      bis zu 2.857 Datensätze mit Mitglieds-ID, Name, E-Mail-Adresse,
+      Telefonnummer und Anschrift aus zwei verschiedenen Mitgliederdatenbanken;
+      die genauen Zahlen wurden laut der dritten Mitteilung noch geprüft. Den
+      Zeitpunkt des Zugriffs nennen die Mitteilungen nicht. Die Wiederaufnahme
+      von CN Exchange und CN Contents war für den 24. November 2026 geplant.
+    en: >-
+      Club Nets states up to 16,936 records with member ID and name and up to
+      2,857 records with member ID, name, email address, telephone number and
+      address from two different member databases; according to the third
+      notice, the exact figures were still being verified. The notices do not
+      state when the access took place. The resumption of CN Exchange and CN
+      Contents was planned for 24 November 2026.
+sources:
+  - title: "【重要】CNポイント サテライトシステムへの不正アクセスによる一部サービス停止および個人情報流出の可能性に関するお知らせ＜第1報＞"
+    publisher: Club Nets
+    url: https://www.clubnets.jp/infos/id/221
+    kind: organization
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "【重要】CNポイント サテライトシステムへの不正アクセスによる一部サービス停止および個人情報流出の可能性に関するお知らせ＜第2報＞"
+    publisher: Club Nets
+    url: https://www.clubnets.jp/infos/id/222
+    kind: organization
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+  - title: "【重要】CNポイント サテライトシステムへの不正アクセスに関する調査結果と対応状況のご報告＜第3報＞"
+    publisher: Club Nets
+    url: https://www.clubnets.jp/infos/id/223
+    kind: organization
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

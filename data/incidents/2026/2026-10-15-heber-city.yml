@@ -1,0 +1,58 @@
+id: 2026-10-15-heber-city
+organization: heber-city
+title:
+  de: Unbefugter Zugriff auf das IT-Netzwerk von Heber City
+  en: Unauthorized access to the IT network of Heber City
+summary:
+  de: >-
+    Das lokale IT-Netzwerk der Stadtverwaltung von Heber City im
+    US-Bundesstaat Utah wurde am 10. Oktober 2026 angegriffen und
+    kompromittiert, wie der Sender KUTV am 15. Oktober 2026 berichtete. Nach
+    Angaben eines Sprechers der Stadt wurde das IT-Team alarmiert und dämmte
+    den Angriff ein; die Systeme seien wieder vollständig in Betrieb. Die
+    cloudbasierte Website der Stadt war demnach nicht betroffen, und es wurden
+    keine wesentlichen Dienste ausgesetzt. Laut dem Bericht unterstützt das
+    FBI die forensische Untersuchung. Comparitech ordnet den Angriff der
+    Gruppe Qilin zu.
+  en: >-
+    The local IT network of the Heber City municipal administration in the US
+    state of Utah was attacked and breached on 10 October 2026, as the
+    broadcaster KUTV reported on 15 October 2026. According to a city
+    spokesperson, the IT team was alerted and contained the attack; the
+    systems are said to be fully back online. According to the spokesperson,
+    the city's cloud-based website was not affected and no essential services
+    were suspended. According to the report, the FBI is assisting with the
+    forensic investigation. Comparitech attributes the attack to the group
+    Qilin.
+disclosedOn: "2026-10-15"
+occurred:
+  from: "2026-10-10"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      KUTV nennt weder die Art des Angriffs noch betroffene Daten. Comparitech
+      führt den Fall in seiner Ransomware-Übersicht für Oktober 2026 und nennt
+      Qilin, ohne Angaben zu einer Forderung oder zu Daten.
+    en: >-
+      KUTV states neither the type of attack nor any affected data.
+      Comparitech lists the case in its ransomware roundup for October 2026
+      and names Qilin, without details on a demand or on data.
+actor:
+  name: Qilin
+  attributedBy: Comparitech
+sources:
+  - title: "Cyberattack targets, breaches Heber City's system"
+    publisher: KUTV
+    url: https://kutv.com/news/local/cyberattack-targets-breaches-heber-citys-system
+    kind: media
+    publishedOn: "2026-10-15"
+    accessedOn: "2026-12-13"
+  - title: "Ransomware roundup: October 2026"
+    publisher: Comparitech
+    url: https://www.comparitech.com/news/ransomware-roundup-october-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,67 @@
+id: 2026-12-09-tfe-hotels
+organization: tfe-hotels
+title:
+  de: Unbefugter Zugriff auf Gästedaten von TFE Hotels bei einem Technologiedienstleister
+  en: Unauthorized access to guest data of TFE Hotels at a technology provider
+summary:
+  de: >-
+    Die australische Hotelgruppe TFE Hotels veröffentlichte laut Travel Weekly
+    am 9. Dezember 2026 einen Sicherheitshinweis, wonach am 7. Dezember 2026
+    eine externe Partei auf Reservierungsdaten von Gästen auf der Plattform
+    eines Technologiedienstleisters zugegriffen hat, die die Gäste-App der
+    Gruppe unterstützt. Laut den Benachrichtigungen, die Travel Weekly
+    vorliegen, wurden E-Mail-Adressen und Telefonnummern abgerufen; auch
+    Namen, Aufenthaltsdaten und Buchungsreferenzen können betroffen sein.
+    Kreditkarten- und Bankdaten sowie Ausweisdokumente sind nach Angaben des
+    Unternehmens nicht betroffen, ebenso wenig die eigenen Systeme. TFE Hotels
+    schränkte den Zugang zur Gäste-App vorübergehend ein; Hotels und
+    Reservierungssysteme blieben in Betrieb.
+  en: >-
+    According to Travel Weekly, the Australian hotel group TFE Hotels issued a
+    security update on 9 December 2026 stating that on 7 December 2026 an
+    external party accessed guest reservation details on the platform of a
+    technology provider that supports the group's guest app. According to
+    notices seen by Travel Weekly, email addresses and phone numbers were
+    accessed; names, stay dates and booking references may also be affected.
+    According to the company, credit card and bank details and identification
+    documents are not affected, nor are its own systems. TFE Hotels
+    temporarily restricted access to the guest app; hotels and reservation
+    systems remained in operation.
+disclosedOn: "2026-12-09"
+occurred:
+  from: "2026-12-07"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Den Technologiedienstleister und die Zahl der betroffenen Gäste nennen
+      die Quellen nicht. Travel Weekly nennt Gäste des Hannah St Hotel und der
+      Marke Adina als benachrichtigt; The Nightly nennt Adina, Vibe,
+      Travelodge und das Hotel Kurrajong.
+    en: >-
+      The sources do not name the technology provider or the number of
+      affected guests. Travel Weekly names guests of the Hannah St Hotel and
+      the Adina brand as notified; The Nightly names Adina, Vibe, Travelodge
+      and Hotel Kurrajong.
+sources:
+  - title: "TFE Hotels confirms data breach, with Hannah St Hotel and Adina guests notified"
+    publisher: Travel Weekly
+    url: https://travelweekly.com.au/tfe-hotels-confirms-data-breach-with-hannah-st-hotel-and-adina-guests-among-those-notified/
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf TFE Hotels: Gästedaten gefährdet, aber keine Bankdaten betroffen"
+    publisher: unsere-hotels.de
+    url: https://unsere-hotels.de/meldungen/cyberangriff-auf-tfe-hotels-gaestedaten-gefaehrdet-aber-keine-bankdaten-betroffen/
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "Listed: Every Australian business hacked in the last six months — and what personal data was stolen"
+    publisher: The Nightly
+    url: https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

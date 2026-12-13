@@ -1,0 +1,59 @@
+id: 2026-11-19-mitsui-fudosan
+organization: mitsui-fudosan
+title:
+  de: Unbefugter Zugriff auf die App Mitsui Shopping Park
+  en: Unauthorized access to the Mitsui Shopping Park app
+summary:
+  de: >-
+    Mitsui Fudosan und Mitsui Fudosan Retail Management stellten nach eigenen
+    Angaben am 18. November 2026 einen unbefugten Zugriff Dritter auf die App
+    Mitsui Shopping Park fest und teilten am 19. November 2026 mit, dass ein Teil der Daten der
+    Punkteprogramm-Mitglieder abgeflossen ist. In einer zweiten Mitteilung vom
+    26. November 2026 nannten die Unternehmen rund 3.119.000 betroffene Kunden.
+    Betroffen sind Mitgliedsnummer, Name, Geburtsdatum, Adresse,
+    E-Mail-Adresse, Telefonnummer und Geschlecht; Kreditkartendaten und
+    Passwörter sind nach Angaben der Unternehmen nicht enthalten. Die
+    Unternehmen erklärten, den Zugangsweg und die Methode des Angriffs
+    ermittelt zu haben; ein Missbrauch der Bezahlfunktion oder von Punkten sei
+    nicht festgestellt worden. Der App-Dienst soll nach einer
+    Sicherheitsprüfung wieder aufgenommen werden.
+  en: >-
+    According to their own statements, Mitsui Fudosan and Mitsui Fudosan
+    Retail Management detected unauthorized third-party access
+    to the Mitsui Shopping Park app on 18 November 2026 and announced on
+    19 November 2026 that part of the data of the members of the points
+    programme had been leaked. In a second notice of 26 November 2026, the
+    companies stated that about 3,119,000 customers are affected. Member
+    number, name, date of birth, address, email address, phone number and
+    gender are affected; according to the companies, credit card data and
+    passwords are not included. The companies said they had identified the
+    entry route and the method of the attack; no misuse of the payment
+    function or of points had been found. The app service is to resume after a
+    security check.
+disclosedOn: "2026-11-19"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Unternehmen nennen rund 3.119.000 betroffene Kunden; die Zahl ist
+      gerundet. Den Zeitpunkt des Zugriffs nennt die Mitteilung nicht, nur die
+      Feststellung am 18. November 2026. Den ermittelten Zugangsweg beschreibt
+      die Mitteilung nicht. Der App-Dienst war zum 26. November 2026
+      ausgesetzt; die Dauer nennt die Quelle nicht.
+    en: >-
+      The companies state about 3,119,000 affected customers; the figure is
+      rounded. The notice does not give the time of the access, only its
+      detection on 18 November 2026. The notice does not describe the entry
+      route that was identified. The app service was suspended as of
+      26 November 2026; the source does not give the duration.
+sources:
+  - title: "三井ショッピングパークポイント会員情報の漏えいについて"
+    publisher: Mitsui Fudosan
+    url: https://www.mitsuifudosan.co.jp/corporate/news/2026/1126_03/download/sonota/20261126_03.pdf
+    kind: organization
+    publishedOn: "2026-11-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,59 @@
+id: 2026-10-06-touridat
+organization: touridat
+title:
+  de: Unbefugter Abruf von Kundendaten über eine Schnittstelle
+  en: Unauthorized retrieval of customer data via an interface
+summary:
+  de: >-
+    Der Gutscheinanbieter touriDat aus Schmallenberg informierte Kunden per
+    E-Mail darüber, dass am 30. September und 1. Oktober 2026 einzelne
+    Kundendaten über eine Schnittstelle seiner Systeme unbefugt abgerufen
+    wurden. Borns IT- und Windows-Blog veröffentlichte den Wortlaut der
+    E-Mail am 6. Oktober 2026. Betroffen sind danach Name, E-Mail-Adresse,
+    Telefonnummer, Wohnort beziehungsweise teilweise die Anschrift, das
+    gebuchte Hotel, das Anreisedatum, Gutscheinangaben und der Bestellbetrag;
+    Zahlungsdaten und Passwörter sind nach Angaben des Unternehmens nicht
+    betroffen. Das Unternehmen erklärte, den Zugriff gestoppt und den Vorfall
+    der zuständigen Datenschutzaufsichtsbehörde gemeldet zu haben. Seit dem 2.
+    Oktober 2026 verschicken Betrüger laut der E-Mail Nachrichten per E-Mail
+    und WhatsApp an Kunden.
+  en: >-
+    The voucher provider touriDat from Schmallenberg informed customers by
+    email that individual customer data had been retrieved without
+    authorization via an interface of its systems on 30 September and 1
+    October 2026. Borns IT- und Windows-Blog published the wording of the
+    email on 6 October 2026. According to it, name, email address, telephone
+    number, place of residence or in some cases the address, the booked hotel,
+    the arrival date, voucher details and the order amount are affected;
+    according to the company, payment data and passwords are not affected. The
+    company said it had stopped the access and reported the incident to the
+    competent data protection authority. According to the email, fraudsters
+    have been sending messages to customers by email and WhatsApp since 2
+    October 2026.
+disclosedOn: "2026-10-06"
+occurred:
+  from: "2026-09-30"
+  to: "2026-10-01"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden nennt die Quelle nicht; die E-Mail des
+      Unternehmens spricht von einzelnen Kundendaten. Die Angaben des
+      Unternehmens liegen nur als Wortlaut einer Kunden-E-Mail vor, die Borns
+      IT- und Windows-Blog wiedergibt.
+    en: >-
+      The source does not state the number of affected customers; the
+      company's email speaks of individual customer data. The company's
+      statements are available only as the wording of a customer email
+      reproduced by Borns IT- und Windows-Blog.
+sources:
+  - title: "Nach Sicherheitsvorfall: Vorsicht vor touriDat-Gutschein-/Hotelbuchungs-Phishing"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/10/06/nach-sicherheitsvorfall-vorsicht-vor-touridat-hotelbuchungs-phishing/
+    kind: media
+    publishedOn: "2026-10-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

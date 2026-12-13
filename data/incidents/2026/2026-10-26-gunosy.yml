@@ -1,0 +1,63 @@
+id: 2026-10-26-gunosy
+organization: gunosy
+title:
+  de: Unbefugter Zugriff mit gestohlenen Zugangsdaten eines internen Kontos
+  en: Unauthorized access using stolen credentials of an internal account
+summary:
+  de: >-
+    Gunosy teilte am 26. Oktober 2026 mit, dass sich ein Dritter am 21.
+    Oktober 2026 mit unrechtmäßig erlangten Zugangsdaten eines internen
+    Geschäftskontos angemeldet und auf die Cloud-Umgebung und
+    Geschäftsanwendungen zugegriffen hat. Nach Angaben des Unternehmens
+    erkannte das eigene Überwachungssystem den Zugriff, das Konto wurde am
+    selben Tag gesperrt. Abgeflossen sind Namen, E-Mail-Adressen und weitere
+    Angaben von 25 Ansprechpartnern bei Geschäftspartnern sowie von 107
+    Führungskräften, Beschäftigten und ehemaligen Beschäftigten. Einen Abfluss
+    von Kundendaten seiner Dienste hat das Unternehmen nicht festgestellt.
+    Gunosy meldete den Vorfall am 23. Oktober 2026 der japanischen
+    Datenschutzbehörde; wie die Zugangsdaten erlangt wurden, wurde noch
+    untersucht.
+  en: >-
+    Gunosy announced on 26 October 2026 that a third party had logged in on 21
+    October 2026 using unlawfully obtained credentials of an internal business
+    account and accessed the cloud environment and business tools. According
+    to the company, its own monitoring system detected the access, and the
+    account was suspended the same day. Names, email addresses and further
+    details of 25 contacts at business partners and of 107 officers, employees
+    and former employees leaked. The company has not identified any leak of
+    customer data from its services. Gunosy reported the incident to the
+    Japanese data protection authority on 23 October 2026; how the credentials
+    were obtained was still under investigation.
+disclosedOn: "2026-10-26"
+occurred:
+  from: "2026-10-21"
+attackTypes: [unauthorized-access, data-breach]
+vector: stolen-credentials
+status: confirmed
+impact:
+  peopleAffected: 132
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen nennt 25 Ansprechpartner bei Geschäftspartnern und 107
+      Führungskräfte, Beschäftigte und ehemalige Beschäftigte; 132 ist die
+      Summe beider Angaben. Bei den Ansprechpartnern gehören auch
+      Firmenname, Abteilung, Position und Kontaktdaten aus E-Mail-Signaturen
+      dazu; ein Teil der E-Mail-Texte wurde eingesehen. Eine missbräuchliche
+      Verwendung oder Veröffentlichung der Daten war zum Zeitpunkt der
+      Mitteilung nicht festgestellt.
+    en: >-
+      The company states 25 contacts at business partners and 107 officers,
+      employees and former employees; 132 is the sum of the two figures. For
+      the contacts, company name, department, position and contact details
+      from email signatures are also included; some email bodies were viewed.
+      No misuse or publication of the data had been identified at the time of
+      the notice.
+sources:
+  - title: "当社役職員等ならびに一部お取引先ご担当者様の個人情報の流出に関するお詫びとお知らせ"
+    publisher: Gunosy
+    url: https://gunosy.co.jp/news/464
+    kind: organization
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

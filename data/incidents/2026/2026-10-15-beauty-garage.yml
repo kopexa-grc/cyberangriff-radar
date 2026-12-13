@@ -1,0 +1,64 @@
+id: 2026-10-15-beauty-garage
+organization: beauty-garage
+title:
+  de: Unbefugter Zugriff auf den Onlineshop-Server und Abfluss von Kundendaten
+  en: Unauthorized access to the online shop server and leak of customer data
+summary:
+  de: >-
+    Das japanische Unternehmen Beauty Garage teilte am 15. Oktober 2026 mit,
+    dass Dritte vom 10. bis zum 12. Oktober 2026 in den Server seines
+    Onlineshops eingedrungen sind und ein Teil der Kundendaten nach außen
+    gelangt ist. Betroffen sind nach Angaben des Unternehmens 775.725
+    Kundendatensätze, die in den Shopsystemen „Beauty Garage“ und „Eyelash
+    Garage“ gespeichert waren, darunter Firmen- und Salonname, Kundenname,
+    Telefonnummer, E-Mail-Adresse sowie Hashwerte von Passwörtern und von
+    Fragen und Antworten zum Zurücksetzen des Passworts. Ein Abfluss von
+    Anschriften, Lieferadressen, Kaufhistorie und Zahlungsdaten wurde nicht
+    festgestellt. Das Unternehmen bemerkte den Vorfall am 13. Oktober 2026 und
+    sperrte den verwendeten Zugriffsweg am selben Tag.
+  en: >-
+    The Japanese company Beauty Garage announced on 15 October 2026 that third
+    parties had intruded into the server of its online shop from 10 to 12
+    October 2026 and that part of the customer data had been leaked. According
+    to the company, 775,725 customer records stored in the shop systems
+    "Beauty Garage" and "Eyelash Garage" are affected, including company and
+    salon name, customer name, telephone number, email address and hash values
+    of passwords and of password reset questions and answers. No leak of
+    postal addresses, delivery addresses, purchase history or payment data was
+    detected. The company noticed the incident on 13 October 2026 and blocked
+    the access route used on the same day.
+disclosedOn: "2026-10-15"
+occurred:
+  from: "2026-10-10"
+  to: "2026-10-12"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  recordsAffected: 775725
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl bezeichnet die Kundendatensätze, die am 10. Oktober 2026 um
+      23:55 Uhr in beiden Shopsystemen gespeichert waren. Wie die Angreifer
+      eindrangen, nennt die Mitteilung nicht. Das Unternehmen kündigte
+      Meldungen an die japanische Datenschutzkommission und weitere Stellen
+      an.
+    en: >-
+      The figure refers to the customer records stored in both shop systems on
+      10 October 2026 at 23:55. The notice does not state how the attackers
+      got in. The company announced reports to the Japanese Personal
+      Information Protection Commission and other bodies.
+sources:
+  - title: "不正アクセスによるお客様情報漏洩に関するお詫びとお知らせ"
+    publisher: Beauty Garage
+    url: https://www.beautygarage.jp/topics/news_unauthorizedaccess2026
+    kind: organization
+    publishedOn: "2026-10-15"
+    accessedOn: "2026-12-13"
+  - title: "ビューティガレージ、ECサイトへの不正アクセスで顧客情報77万5,725件の外部流出を確認"
+    publisher: cybersecurity-info.com
+    url: https://cybersecurity-info.com/news/beautygarage-ec-unauthorized-access-disclosure/
+    kind: media
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

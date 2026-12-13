@@ -1,0 +1,61 @@
+id: 2026-10-08-stadt-duelmen
+organization: stadt-duelmen
+title:
+  de: Manipulation städtischer Internetseiten mit gefälschten Sicherheitsabfragen
+  en: Manipulation of municipal websites with fake security checks
+summary:
+  de: >-
+    Die Stadt Dülmen teilte am 8. Oktober 2026 mit, dass ihre Internetseiten
+    duelmen.de, duelmen-marketing.de und duelmener-winter.de gehackt wurden.
+    Von Dienstag, 16:46 Uhr, bis Mittwoch, 15:30 Uhr, wurden Besuchern
+    gefälschte Sicherheitsabfragen (Captchas) angezeigt, die zum Drücken
+    bestimmter Tastenkombinationen aufforderten; wer dem folgte, konnte nach
+    Angaben der Stadt Schadsoftware auf sein Gerät laden. Nach ersten
+    Erkenntnissen der Stadt nutzten die Angreifer ein Kontaktformular. Der
+    Schadcode wurde entfernt und die Komponente ausgetauscht. Nach
+    derzeitigem Kenntnisstand der Stadt sind keine Daten abgeflossen; sie
+    kündigte eine Strafanzeige an.
+  en: >-
+    The city of Dülmen announced on 8 October 2026 that its websites
+    duelmen.de, duelmen-marketing.de and duelmener-winter.de had been hacked.
+    From Tuesday, 16:46, to Wednesday, 15:30, visitors were shown fake
+    security checks (captchas) that asked them to press certain key
+    combinations; according to the city, anyone who followed them could have
+    loaded malware onto their device. According to the city's initial
+    findings, the attackers used a contact form. The malicious code was
+    removed and the component replaced. According to the city's current
+    knowledge, no data was leaked; it announced that it would file a criminal
+    complaint.
+disclosedOn: "2026-10-08"
+occurred:
+  from: "2026-10-06"
+  to: "2026-10-07"
+attackTypes: [unauthorized-access, malware]
+status: confirmed
+impact:
+  dataExfiltrated: false
+  note:
+    de: >-
+      Wie viele Nutzer die gefälschten Abfragen gesehen haben, ist nach
+      Angaben der Stadt nicht bekannt. Die betroffene Serverumgebung wird von
+      einem externen Dienstleister betreut und ist nicht mit den IT-Servern
+      der Stadt verbunden. Der Angriff ging nach Angaben der Stadt von einer
+      in Tschechien registrierten Domain aus. Die Mitteilung nennt für den
+      Zeitraum nur die Wochentage; die Kalendertage 6. und 7. Oktober 2026
+      ergeben sich aus dem Veröffentlichungsdatum.
+    en: >-
+      According to the city, it is not known how many users saw the fake
+      checks. The affected server environment is maintained by an external
+      service provider and is not connected to the city's IT servers.
+      According to the city, the attack originated from a domain registered
+      in the Czech Republic. The notice gives only the weekdays for the
+      period; the calendar days 6 and 7 October 2026 follow from the
+      publication date.
+sources:
+  - title: "Städtische Internetseiten wurden gehackt"
+    publisher: Stadt Dülmen
+    url: https://www.duelmen.de/news-detail/staedtische-internetseiten-wurden-gehackt
+    kind: organization
+    publishedOn: "2026-10-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,71 @@
+id: 2026-11-10-universitaet-tuebingen-webmail
+organization: universitaet-tuebingen
+title:
+  de: Angriff auf das Webmail-System der Universität Tübingen
+  en: Attack on the webmail system of the University of Tübingen
+summary:
+  de: >-
+    Nach Angaben der Universität Tübingen kam es in der Nacht vom 10. auf den
+    11. November 2026 zu einem Angriff auf ihr Webmail-System mit dem Ziel,
+    Kennwörter abzugreifen. Der Angriff wurde noch in derselben Nacht bemerkt
+    und gestoppt, das Webmail-System vorsorglich deaktiviert. Die Universität
+    kann nicht ausschließen, dass Kennwörter von Personen abgeflossen sind,
+    die zwischen 22:00 Uhr und 0:00 Uhr am Webmail-System angemeldet waren;
+    potenziell betroffene Konten erhielten ein neues Initialkennwort. Die
+    Universität bezeichnet den Vorfall als zweiten Angriff neben dem Abgriff
+    von rund 3.900 Datensätzen von Beschäftigten. Am 27. November 2026 war der
+    Webmailer weiterhin abgeschaltet; eine neue Version stellte die
+    Universität am 10. Dezember 2026 bereit.
+  en: >-
+    According to the University of Tübingen, its webmail system was attacked
+    in the night from 10 to 11 November 2026 with the aim of capturing
+    passwords. The attack was noticed and stopped that same night, and the
+    webmail system was deactivated as a precaution. The university cannot
+    rule out that passwords were obtained from people who were logged in to
+    the webmail system between 10 p.m. and midnight; potentially affected
+    accounts were given a new initial password. The university describes the
+    incident as a second attack alongside the retrieval of about 3,900
+    employee records. On 27 November 2026 the webmailer was still switched
+    off; the university made a new version available on 10 December 2026.
+disclosedOn: "2026-11-10"
+occurred:
+  from: "2026-11-10"
+  to: "2026-11-11"
+attackTypes: [other]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der Konten mit neuem Initialkennwort nennt die Universität
+      nicht. Ein Abfluss von Kennwörtern ist nicht ausgeschlossen, aber nicht
+      bestätigt. Nach einer Mitteilung vom 23. November ergab die Analyse
+      bislang keine Hinweise auf abgeflossene E-Mails. Den Angriffsweg nennt
+      die Universität nicht. Dienste der Universität waren von außen
+      zeitweise nur über VPN mit Zwei-Faktor-Authentisierung erreichbar.
+    en: >-
+      The university does not state the number of accounts given a new
+      initial password. A leak of passwords is not ruled out but not
+      confirmed. According to a notice of 23 November, the analysis has so
+      far found no indication that emails were leaked. The university does
+      not state how the attack was carried out. For a time, university
+      services could be reached from outside only via VPN with two-factor
+      authentication.
+sources:
+  - title: "IT-Sicherheitsvorfall"
+    publisher: Universität Tübingen, Zentrum für Datenverarbeitung
+    url: https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/it-sicherheitsvorfall/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Nutzersperrungen nach Angriff auf Webmail"
+    publisher: Universität Tübingen
+    url: https://uni-tuebingen.de/universitaet/aktuelles-und-publikationen/meldung/nutzersperrungen-nach-angriff-auf-webmail-1/
+    kind: organization
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriffe aktuell"
+    publisher: KonBriefing
+    url: https://konbriefing.com/de-topics/cyber-angriffe.html
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

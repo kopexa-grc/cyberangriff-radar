@@ -1,0 +1,79 @@
+id: 2026-10-10-photon-health
+organization: photon-health
+title:
+  de: "Unbefugter Zugriff auf Patientendaten bei Photon Health über eine Metabase-Schwachstelle"
+  en: "Unauthorized access to patient data at Photon Health through a Metabase vulnerability"
+summary:
+  de: >-
+    Photon Health, ein Anbieter von Software für die Verwaltung von Rezepten,
+    erfuhr nach eigenen Angaben am 21. August 2026, dass ein Unbefugter eine
+    bis dahin unbekannte Schwachstelle in der selbst betriebenen
+    Analysesoftware Metabase ausgenutzt hat, um auf Daten zuzugreifen. Die
+    Untersuchung ergab, dass zwischen dem 9. und dem 10. August 2026
+    möglicherweise Daten ohne Berechtigung erlangt wurden. Der Kunde Blueberry
+    Pediatrics meldete den Vorfall bei Photon am 10. Oktober 2026 dem
+    Generalstaatsanwalt von Kalifornien, Photon selbst am 28. Oktober 2026.
+    Das Musterschreiben von Photon nennt Telefonnummern und gesendete
+    Textnachrichten als betroffene Daten; Sozialversicherungsnummern und
+    Finanzdaten erhebt das Unternehmen nach eigenen Angaben nicht.
+  en: >-
+    Photon Health, a provider of software for managing prescriptions, states
+    that it learned on 21 August 2026 that an unauthorized third party had
+    exploited a previously unknown vulnerability in its self-hosted analytics
+    software Metabase to access data. The investigation found that data may
+    have been acquired without authorization between 9 and 10 August 2026. Its
+    customer Blueberry Pediatrics reported the incident at Photon to the
+    California Attorney General on 10 October 2026, Photon itself on 28
+    October 2026. Photon's sample notice lists phone numbers and text messages
+    sent as affected data; according to the company, it does not collect
+    Social Security numbers or financial information.
+disclosedOn: "2026-10-10"
+occurred:
+  from: "2026-08-09"
+  to: "2026-08-10"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennen die Schreiben nicht. Nach dem Schreiben
+      von Blueberry stellte Photon fest, dass Patientendaten während eines
+      unbefugten Zugriffs vom 9. bis 12. August 2026 erlangt wurden, und
+      schloss die Schwachstelle am 21. August 2026; Photon selbst spricht von
+      möglicherweise erlangten Daten am 9. und 10. August. Hinweise auf einen
+      Missbrauch hat Photon nach eigenen Angaben nicht.
+    en: >-
+      The letters do not state the number of people affected. According to
+      Blueberry's letter, Photon determined that patient data was obtained
+      during a period of unauthorized access from 9 to 12 August 2026 and
+      patched the vulnerability on 21 August 2026; Photon itself speaks of
+      data that may have been acquired on 9 and 10 August. Photon says it has
+      no evidence of misuse.
+related:
+  - organization: blueberry-pediatrics
+    role: customer
+sources:
+  - title: "Submitted Breach Notification Sample: Photon Health"
+    publisher: "California Department of Justice, Office of the Attorney General"
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-632026
+    kind: authority
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+  - title: "Photon sample notice (adult)"
+    publisher: "Photon Health"
+    url: https://oag.ca.gov/system/files/Photon_%20No%20CE%20Version2_Adult_Final%20%28003%29_Redacted.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Submitted Breach Notification Sample: Blueberry Pediatrics"
+    publisher: "California Department of Justice, Office of the Attorney General"
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-631135
+    kind: authority
+    publishedOn: "2026-10-10"
+    accessedOn: "2026-12-13"
+  - title: "Blueberry Template Consumer Notices Re Photon"
+    publisher: "Blueberry Pediatrics"
+    url: https://oag.ca.gov/system/files/Blueberry%20Template%20Consumer%20Notices%20Re%20Photon.pdf
+    kind: related-party
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

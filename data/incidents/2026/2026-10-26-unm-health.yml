@@ -1,0 +1,92 @@
+id: 2026-10-26-unm-health
+organization: unm-health
+title:
+  de: Cyberangriff auf das Gesundheitssystem der University of New Mexico
+  en: Cyberattack on the University of New Mexico health system
+summary:
+  de: >-
+    Das Gesundheitssystem der University of New Mexico (UNM Health) meldete am
+    26. Oktober 2026 einen Cybersicherheitsvorfall. Nach Angaben der
+    Einrichtung wurden Rettungswagen von etwa 12:30 bis 14:30 Uhr an andere
+    Krankenhäuser umgeleitet, alle Kliniktermine und ambulanten Operationen
+    des Tages abgesagt und die Lehrveranstaltungen der
+    gesundheitswissenschaftlichen Fakultäten gestrichen; laut Associated Press
+    betraf dies mehr als 30 Kliniken. Die Eindämmung begann nach Angaben von
+    UNM am 26. Oktober gegen 11 Uhr; betroffen waren einige Endgeräte,
+    Kernsysteme und Server wurden nicht erreicht. Die Kliniken nahmen den
+    Betrieb am 27. Oktober wieder auf. Die Ransomware-Gruppe Byod reklamierte
+    den Angriff laut Medienberichten für sich und behauptete, Daten von
+    Patienten, Studierenden und Beschäftigten entwendet zu haben; UNM
+    erklärte am 28. Oktober, keine Zugeständnisse gemacht zu haben.
+  en: >-
+    The University of New Mexico health system (UNM Health) reported a
+    cybersecurity incident on 26 October 2026. According to the institution,
+    ambulances were diverted to other hospitals from about 12:30 to 2:30 p.m.,
+    all clinic appointments and outpatient surgeries of the day were cancelled
+    and classes at the health sciences schools were called off; according to
+    the Associated Press, this concerned more than 30 clinics. According to
+    UNM, containment began at about 11 a.m. on 26 October; some end-user
+    devices were affected, while core systems and servers were not reached.
+    The clinics resumed operations on 27 October. According to media reports,
+    the ransomware group Byod claimed the attack and said it had stolen data
+    of patients, students and employees; UNM stated on 28 October that it had
+    made no concessions.
+disclosedOn: "2026-10-26"
+occurred:
+  from: "2026-10-26"
+attackTypes: [ransomware]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      UNM selbst bezeichnet den Vorfall nicht als Ransomware; die Einordnung
+      stammt aus Medienberichten und der Selbstbezichtigung der Gruppe Byod.
+      Byod behauptete laut HIPAA Journal und Albuquerque Journal, 36.000
+      Systeme kompromittiert zu haben; UNM riet zu Skepsis gegenüber diesen
+      Angaben. Ob Patientendaten betroffen sind, stand laut UNM-Sprecher am
+      28. Oktober 2026 noch nicht fest. Eine Zahl betroffener Personen nennt
+      keine der geöffneten Quellen.
+    en: >-
+      UNM itself does not describe the incident as ransomware; the
+      classification comes from media reports and the claim by the group
+      Byod. According to The HIPAA Journal and the Albuquerque Journal, Byod
+      claimed to have compromised 36,000 systems; UNM urged skepticism about
+      these claims. According to a UNM spokesperson, it was not yet known on
+      28 October 2026 whether patient data is affected. None of the sources
+      opened gives a number of affected people.
+actor:
+  name: Byod
+  attributedBy: Byod (own claim on its leak site), as reported by The HIPAA Journal
+sources:
+  - title: "UNM Warns Public Not to Engage with Any Groups Claiming Responsibility for Cybersecurity Threat"
+    publisher: University of New Mexico Health Sciences Center
+    url: https://hscnews.unm.edu/news/ambulance-traffic-diverted-clinical-appointments-cancelled-and-classes-cancelled-due-to-cybersecurity-issue-at-unm-hsc
+    kind: organization
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+  - title: "Cybersecurity Issue Forces a Major New Mexico Hospital to Divert Patients and Close Clinics"
+    publisher: SecurityWeek (Associated Press)
+    url: https://www.securityweek.com/cybersecurity-issue-forces-a-major-new-mexico-hospital-to-divert-patients-and-close-clinics/
+    kind: media
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+  - title: "University of New Mexico Health System Diverts Ambulances Due to Ransomware Attack"
+    publisher: The HIPAA Journal
+    url: https://www.hipaajournal.com/university-new-mexico-health-system-cyberattack
+    kind: media
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+  - title: "UNM Health has not made concessions to hackers after cyberattack, officials say"
+    publisher: Albuquerque Journal
+    url: https://www.abqjournal.com/news/unm-health-has-not-made-concessions-to-hackers-after-cyberattack-officials-say/3151088
+    kind: media
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattack Disrupts New Mexico's Only Trauma Center"
+    publisher: GovInfoSecurity
+    url: https://www.govinfosecurity.com/cyberattack-disrupts-new-mexicos-only-trauma-center-a-33220
+    kind: media
+    publishedOn: "2026-10-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

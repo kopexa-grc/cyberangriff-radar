@@ -1,0 +1,73 @@
+id: 2026-11-11-apify
+organization: apify
+title:
+  de: Unbefugter Zugriff auf interne Systeme und Kundendaten
+  en: Unauthorized access to internal systems and customer data
+summary:
+  de: >-
+    Der tschechische Software-Anbieter Apify teilte am 11. November 2026 auf
+    seiner Statusseite mit, dass sich Unbefugte am 9. und 10. November 2026
+    Zugriff auf Teile seiner internen Systeme verschafft haben. Nach Angaben
+    des Unternehmens wurde die Aktivität am 11. November entdeckt und der
+    Zugriff unterbunden. Der Angreifer nutzte demnach kompromittierte
+    Zugangsdaten, um weitere Kontozugangsdaten zu erlangen, und griff auf die
+    zugehörigen Apify-Konten zu. Am 12. November erklärte Apify, Kunden
+    benachrichtigt zu haben, auf deren personenbezogene oder gespeicherte Daten
+    zugegriffen wurde. Das Unternehmen widerrief vorsorglich OAuth-Verbindungen
+    zu externen Diensten, tauschte interne Geheimnisse aus und informierte die
+    Behörden.
+  en: >-
+    The Czech software provider Apify stated on its status page on 11 November
+    2026 that an unauthorized third party had gained access to parts of its
+    internal systems on 9 and 10 November 2026. According to the company, the
+    activity was detected on 11 November and the access was cut off. The
+    attacker used a compromised credential to obtain further account
+    credentials and accessed the related Apify accounts. On 12 November, Apify
+    said it had notified customers whose personal information or stored data
+    was accessed. As a precaution, the company revoked OAuth connections to
+    external services, rotated internal secrets and notified the authorities.
+disclosedOn: "2026-11-11"
+occurred:
+  from: "2026-11-09"
+  to: "2026-11-10"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden nennt Apify nicht. Laut SecurityWeek
+      nennt eine auf Reddit geteilte Benachrichtigung an einen Kunden Namen,
+      E-Mail-Adressen, Rechnungsdaten, Kontoaktivität, IP-Adressen, gesalzene
+      Passwort-Hashes, 2FA-Wiederherstellungscodes, Telefonnummern,
+      Anmelde-Token für Google und GitHub sowie Teile von Zahlungskartendaten
+      ohne vollständige Kartennummern. Am 16. November erklärte Apify, die
+      Schwachstelle, die den ersten Zugriff vermutlich ermöglichte, geschlossen
+      zu haben.
+    en: >-
+      Apify does not state the number of affected customers. According to
+      SecurityWeek, a notification to a customer shared on Reddit lists names,
+      email addresses, billing details, account activity, IP addresses, salted
+      password hashes, 2FA recovery codes, phone numbers, sign-in tokens for
+      Google and GitHub and parts of payment card data without full card
+      numbers. On 16 November, Apify said it had closed the vulnerability
+      believed to have enabled the initial access.
+sources:
+  - title: "Security incident"
+    publisher: Apify
+    url: https://status.apify.com/incidents/sxd1dj5j6749
+    kind: organization
+    publishedOn: "2026-11-11"
+    accessedOn: "2026-12-13"
+  - title: "Apify Confirms Customer Data Accessed in Cyberattack"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/apify-confirms-customer-data-accessed-in-cyberattack/
+    kind: media
+    publishedOn: "2026-11-13"
+    accessedOn: "2026-12-13"
+  - title: "Cyber Brief (November 2026)"
+    publisher: CERT-EU
+    url: https://cert.europa.eu/publications/threat-intelligence/cb26-12/markdown
+    kind: authority
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,67 @@
+id: 2026-11-09-government-of-gibraltar
+organization: government-of-gibraltar
+title:
+  de: Unbefugter Zugriff auf die Cloud-Umgebung der Regierung von Gibraltar
+  en: Unauthorized access to the cloud environment of the Government of Gibraltar
+summary:
+  de: >-
+    Die Regierung von Gibraltar bestätigte am 9. November 2026 einen
+    Sicherheitsvorfall mit unbefugtem Zugriff auf ihre Cloud-Umgebung, der nach
+    ihren Angaben einige Wochen zuvor begonnen hatte. Betroffen sind
+    Cloud-Dienste für E-Mail und Dokumentenablage, darunter Outlook, Teams,
+    SharePoint und OneDrive. Nach Angaben der Regierung hatte Microsoft sie auf
+    eine mögliche Datenpanne hingewiesen; das britische National Cyber Security
+    Centre koordinierte die Unterstützung durch Spezialisten. Am 6. November
+    2026 setzte die Regierung einige Dienste aus, um eine forensische
+    Untersuchung zu ermöglichen. Ob Informationen unbefugt eingesehen oder
+    abgezogen wurden, war nach Angaben der Regierung noch Gegenstand der
+    Untersuchung.
+  en: >-
+    On 9 November 2026, the Government of Gibraltar confirmed a security
+    incident involving unauthorized access to its cloud environment which,
+    according to the government, had begun several weeks earlier. Cloud
+    services for email and document storage are affected, including Outlook,
+    Teams, SharePoint and OneDrive. According to the government, Microsoft had
+    alerted it to a potential data breach; the UK National Cyber Security
+    Centre coordinated support by specialists. On 6 November 2026, the
+    government suspended some services to allow a forensic investigation.
+    According to the government, whether information was accessed or extracted
+    without authorization was still under investigation.
+disclosedOn: "2026-11-09"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Regierung setzte am 6. November 2026 selbst einige Dienste für die
+      forensische Untersuchung aus. Die zentralen Datenbanken mit
+      Personendaten der Einwohner liegen nach ihren Angaben getrennt im eigenen
+      Rechenzentrum. Die zuständige IT-Abteilung sah laut Mitteilung keine
+      Anzeichen für erfolgreiche Zugriffe auf die Cloud-Konten; Zugriffsversuche
+      wurden weiter blockiert. Den Beginn des Vorfalls nennt die Mitteilung nur
+      mit „vor einigen Wochen“, eine Angriffsart oder einen Täter nennt sie
+      nicht.
+    en: >-
+      On 6 November 2026, the government itself suspended some services for the
+      forensic investigation. According to the government, the main databases
+      holding residents' personal records are kept separately in its own data
+      centre. According to the press release, the responsible IT department had
+      not seen signs of successful access to the cloud accounts; access
+      attempts continued to be blocked. The press release gives the start of
+      the incident only as "several weeks ago" and names neither a type of
+      attack nor an attacker.
+sources:
+  - title: "Government confirms cyber security incident contained following extensive security measures - 865/2026"
+    publisher: HM Government of Gibraltar
+    url: https://www.gibraltar.gov.gi/press-releases/government-confirms-cyber-security-incident-contained-following-extensive-security-measures-8652026-12551
+    kind: organization
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-13"
+  - title: "Fears hackers have extracted sensitive data from Gibraltar government servers after gaining access 'for weeks'"
+    publisher: The Olive Press
+    url: https://www.theolivepress.es/spain-news/2026/11/09/gibraltar-data-hack-government/
+    kind: media
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

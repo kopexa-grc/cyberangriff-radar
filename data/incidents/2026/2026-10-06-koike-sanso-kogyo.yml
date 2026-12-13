@@ -1,0 +1,96 @@
+id: 2026-10-06-koike-sanso-kogyo
+organization: koike-sanso-kogyo
+title:
+  de: Unbefugter Zugriff auf das Netzwerk von Koike Sanso Kogyo
+  en: Unauthorized access to the network of Koike Sanso Kogyo
+summary:
+  de: >-
+    Das japanische Unternehmen Koike Sanso Kogyo teilte am 6. Oktober 2026
+    mit, am 5. Oktober einen möglichen Cyberangriff erkannt zu haben. Am 8.
+    Oktober bestätigte das Unternehmen Spuren eines mutmaßlichen unbefugten
+    Zugriffs auf einen Teil seiner Server und einen Abfluss von Daten; am 15.
+    Oktober erklärte es, dass Dateien mit mutmaßlich abgeflossenen
+    Informationen im Internet veröffentlicht wurden. Wegen der Störung von
+    Systemen verschob das Unternehmen am 21. Oktober 2026 die für den 9.
+    November geplante Bekanntgabe seiner Halbjahreszahlen. Nach Angaben des
+    Unternehmens vom 3. Dezember 2026 drangen die Angreifer mit unrechtmäßig
+    erlangten Zugangsdaten in das Netzwerk ein und griffen auf Dateien auf
+    gemeinsam genutzten Servern der Zentrale, eines Werks und der Standorte
+    zu. Das Unternehmen informierte die Polizei und die japanische
+    Datenschutzbehörde.
+  en: >-
+    The Japanese company Koike Sanso Kogyo announced on 6
+    October 2026 that it had recognized a possible cyberattack on 5 October.
+    On 8 October, the company confirmed traces of suspected unauthorized
+    access to some of its servers and a leak of data; on 15 October, it said
+    that files containing information suspected to have been leaked had been
+    published on the internet. Because of the disruption of systems, the
+    company postponed on 21 October 2026 the announcement of its half-year
+    results planned for 9 November. According to the company's statement of 3
+    December 2026, the attackers entered the network using unlawfully obtained
+    credentials and accessed files on shared servers at the head office, a
+    plant and the business sites. The company informed the police and the
+    Japanese data protection authority.
+disclosedOn: "2026-10-06"
+occurred:
+  from: "2026-10-05"
+attackTypes: [unauthorized-access, data-breach]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt personenbezogene Daten, die abgeflossen sind oder
+      abgeflossen sein könnten: rund 6.000 Datensätze von Kunden und
+      Geschäftspartnern, rund 4.500 von Aktionären, 833 von Beschäftigten
+      einschließlich Ehemaliger, 531 von Angehörigen und rund 1.800 von
+      Bewerbern. Eine Gesamtzahl nennt es nicht. Das Unternehmen beschränkte
+      die Verbindungen im internen Netzwerk; ein Teil der Systeme war gestört
+      und ein Teil des Geschäftsbetriebs beeinträchtigt. Die Art der
+      Schadsoftware, eine Lösegeldforderung und die Dauer der Störung nennen
+      die Mitteilungen nicht. Meldungen über einen Missbrauch der Daten lagen
+      dem Unternehmen am 3. Dezember 2026 nicht vor.
+    en: >-
+      The company lists personal data that was leaked or may have been leaked:
+      about 6,000 records of customers and business partners, about 4,500 of
+      shareholders, 833 of employees including former employees, 531 of family
+      members and about 1,800 of job applicants. It does not give a total. The
+      company restricted connections in its internal network; some systems
+      were disrupted and part of its operations was affected. The notices do
+      not state the type of malware, a ransom demand or the duration of the
+      disruption. As of 3 December 2026, the company had received no reports
+      of misuse of the data.
+sources:
+  - title: "当社に対するサイバー攻撃の可能性に関するお知らせ"
+    publisher: Koike Sanso Kogyo
+    url: https://koike-japan.com/pages/1?detail=1&b_id=206&r_id=522#block206
+    kind: organization
+    publishedOn: "2026-10-06"
+    accessedOn: "2026-12-13"
+  - title: "当社に対するサイバー攻撃に関するお知らせ（第2報）"
+    publisher: Koike Sanso Kogyo
+    url: https://koike-japan.com/pages/1?detail=1&b_id=206&r_id=523#block206
+    kind: organization
+    publishedOn: "2026-10-08"
+    accessedOn: "2026-12-13"
+  - title: "当社に対するサイバー攻撃に関するお知らせ（第3報）"
+    publisher: Koike Sanso Kogyo
+    url: https://koike-japan.com/pages/1?detail=1&b_id=206&r_id=524#block206
+    kind: organization
+    publishedOn: "2026-10-15"
+    accessedOn: "2026-12-13"
+  - title: "2027年3月期第2四半期（中間期）の決算発表日に関するお知らせ"
+    publisher: Koike Sanso Kogyo
+    url: https://koike-japan.com//files/libs/5559/202610211753337078.pdf
+    kind: organization
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+  - title: "個人情報の漏えいに関するお知らせとお詫び（第4報）"
+    publisher: Koike Sanso Kogyo
+    url: https://koike-japan.com/pages/1?detail=1&b_id=206&r_id=535#block206
+    kind: organization
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

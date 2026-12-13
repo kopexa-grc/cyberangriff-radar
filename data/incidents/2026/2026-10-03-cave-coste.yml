@@ -1,0 +1,59 @@
+id: 2026-10-03-cave-coste
+organization: cave-coste
+title:
+  de: Abgriff von E-Mail-Adressen und Klartext-Passwörtern von Kunden bei Cave Coste
+  en: Retrieval of customer email addresses and plaintext passwords at Cave Coste
+summary:
+  de: >-
+    Der französische Weinhändler Cave Coste aus Tournon-sur-Rhône räumte laut
+    Cyberattaque.org in einer Mitteilung vom 3. Oktober 2026 ein, dass eine
+    unbefugte Person eine Schwachstelle seiner Website ausgenutzt und auf
+    eine alte Kopie der Kundendatei zugegriffen hat. Der Vorfall ereignete
+    sich demnach zwischen August und Anfang September 2026; die Schwachstelle
+    wurde Anfang September 2026 behoben, und am 29. September 2026 machte ein
+    Kunde das Unternehmen auf den Vorfall aufmerksam. Betroffen sind
+    E-Mail-Adressen und im Klartext gespeicherte Passwörter von Personen, die
+    vor dem 30. Juli 2026 ein Kundenkonto angelegt haben; Bankdaten sind nach
+    Angaben des Unternehmens nicht betroffen. Das Unternehmen erklärte, die
+    alten Dateikopien gelöscht und den Vorfall der Datenschutzbehörde CNIL
+    gemeldet zu haben.
+  en: >-
+    According to Cyberattaque.org, the French wine merchant Cave Coste from
+    Tournon-sur-Rhône acknowledged in a notice dated 3 October 2026 that an
+    unauthorized person had exploited a vulnerability of its website and
+    accessed an old copy of the customer file. According to the report, the
+    incident occurred between August and early September 2026; the
+    vulnerability was fixed in early September 2026, and on 29 September 2026
+    a customer alerted the company to the incident. Email addresses and
+    passwords stored in plain text of people who created a customer account
+    before 30 July 2026 are affected; according to the company, bank data is
+    not affected. The company said it had deleted the old file copies and
+    reported the incident to the data protection authority CNIL.
+disclosedOn: "2026-10-03"
+occurred:
+  from: "2026-08"
+  to: "2026-09"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Konten nennt die Quelle nicht. Die Mitteilung
+      des Unternehmens lag bei der Prüfung nicht im Original vor; auf der
+      Startseite von cavecoste.com fand sich kein Hinweis. Der Bericht von
+      Cyberattaque.org erschien am 28. Oktober 2026.
+    en: >-
+      The source does not state the number of affected accounts. The
+      company's notice was not available in the original at the time of
+      review; the home page of cavecoste.com showed no notice. The report by
+      Cyberattaque.org was published on 28 October 2026.
+sources:
+  - title: "Cave Coste victime d’une cyberattaque : des mots de passe clients en clair dérobés"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/cave-coste-victime-dune-cyberattaque-des-mots-de-passe-clients-en-clair-derobes/
+    kind: media
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,85 @@
+id: 2026-11-17-rakuten-securities
+organization: rakuten-securities
+title:
+  de: Unbefugter Zugriff auf eine Testumgebung mit Kundendaten
+  en: Unauthorized access to a test environment containing customer data
+summary:
+  de: >-
+    Rakuten Securities teilte am 17. November 2026 mit, am 16. November einen
+    möglichen unbefugten Zugriff eines Dritten auf einen Teil seiner Systeme
+    festgestellt zu haben. Nach Angaben des Unternehmens sind am 11. November
+    2026 möglicherweise Informationen abgeflossen, die in einem System der
+    Testumgebung verwaltet wurden. Im zweiten Bericht vom 24. November 2026
+    bestätigte das Unternehmen den Abfluss von rund 4,41 Millionen Datensätzen
+    mit persönlichen Daten wie Namen, Geburtsdaten, Anschriften und
+    Telefonnummern sowie von Kundencodes und Login-IDs von rund 11,98 Millionen
+    Konten. Passwörter, PINs und andere für den Handel nötige Informationen
+    sind nach Angaben des Unternehmens nicht abgeflossen. Die Ursache nannte
+    das Unternehmen nicht; die Untersuchung dauert an.
+  en: >-
+    Rakuten Securities announced on 17 November 2026 that it had detected
+    possible unauthorized access by a third party to part of its systems on 16
+    November. According to the company, information managed in a system of its
+    test environment may have leaked on 11 November 2026. In its second report
+    of 24 November 2026, the company confirmed the leak of about 4.41 million
+    records with personal data such as names, dates of birth, addresses and
+    phone numbers, and of customer codes and login IDs of about 11.98 million
+    accounts. According to the company, passwords, PINs and other information
+    needed for trading were not leaked. The company did not state the cause;
+    the investigation is ongoing.
+disclosedOn: "2026-11-17"
+occurred:
+  from: "2026-11-11"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Alle Zahlen sind gerundete Angaben des Unternehmens. Erster Bericht vom
+      17. November: bis zu etwa 4,47 Millionen Konten mit persönlichen und
+      finanziellen Angaben und bis zu etwa 11,25 Millionen Konten nur mit
+      Kundencode und Login-ID. Zweiter Bericht vom 24. November: rund 4,41
+      Millionen Datensätze mit persönlichen Daten, davon rund 3,22 Millionen
+      von Kontoinhabern und rund 1,19 Millionen von Personen ohne eröffnetes
+      Konto; darunter Angaben zu Vermögenswerten je Produkt bei rund 1,68
+      Millionen, selbst angegebenes Einkommen bei rund 14.000 und selbst
+      angegebenes Vermögen bei rund 2,71 Millionen Datensätzen. Nur Kundencode
+      und Login-ID: rund 11,98 Millionen Konten. Unbefugte Zugriffe auf Konten
+      oder unbefugte Geschäfte infolge des Vorfalls sind laut Unternehmen
+      bislang nicht bestätigt. Der Abfluss von Daten über den Dienst KARTE des
+      Dienstleisters PLAID ist ein anderer Vorfall.
+    en: >-
+      All figures are rounded figures given by the company. First report of 17
+      November: up to about 4.47 million accounts with personal and financial
+      details and up to about 11.25 million accounts with customer code and
+      login ID only. Second report of 24 November: about 4.41 million records
+      with personal data, about 3.22 million of them from account holders and
+      about 1.19 million from people who have not opened an account; these
+      include asset information per product in about 1.68 million records,
+      self-reported income in about 14,000 and self-reported assets in about
+      2.71 million. Customer code and login ID only: about 11.98 million
+      accounts. According to the company, no unauthorized account access or
+      unauthorized trades resulting from the incident have been confirmed so
+      far. The leak of data through the KARTE service of the contractor PLAID
+      is a different incident.
+sources:
+  - title: "当社お客様の情報漏えいの可能性に関するお詫びとお知らせ"
+    publisher: Rakuten Securities
+    url: https://www.rakuten-sec.co.jp/web/info/info20261117-02.html
+    kind: organization
+    publishedOn: "2026-11-17"
+    accessedOn: "2026-12-13"
+  - title: "当社お客様の情報漏えいに関するお詫びとお知らせ（第2報）"
+    publisher: Rakuten Securities
+    url: https://www.rakuten-sec.co.jp/web/info/info20261124-04.html
+    kind: organization
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+  - title: "In Other News: Norwegian Energy Firm Cyberattacks, Supercomputer Hack, New Nightmare Eclipse Exploit"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit/
+    kind: media
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

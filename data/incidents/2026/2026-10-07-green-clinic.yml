@@ -1,0 +1,94 @@
+id: 2026-10-07-green-clinic
+organization: green-clinic
+title:
+  de: Ransomware-Angriff auf die Green Clinic in Louisiana
+  en: Ransomware attack on Green Clinic in Louisiana
+summary:
+  de: >-
+    Die Green Clinic in Ruston im US-Bundesstaat Louisiana stellte am 2.
+    Oktober 2026 einen Ransomware-Angriff fest, bei dem Dateien in ihrem
+    Netzwerk verschlüsselt wurden, darunter Dateien des elektronischen
+    Patientenaktensystems. Das Lincoln Parish Journal berichtete am 7. Oktober
+    2026 unter Berufung auf Quellen in der Klinik über den Angriff; die Klinik
+    bestätigte am 8. Oktober 2026 einen Cybersicherheitsvorfall, der den
+    Betrieb seit dem 2. Oktober erheblich störte. In einer Mitteilung vom 1.
+    Dezember 2026 erklärte die Klinik, sie habe keine Hinweise darauf, dass
+    Patientendaten eingesehen, kopiert oder aus dem Netzwerk übertragen
+    wurden, könne einen unbefugten Zugriff aber nicht ausschließen. Nach
+    Angaben der Klinik wurden Bundesstrafverfolgungsbehörden informiert.
+  en: >-
+    Green Clinic in Ruston in the US state of Louisiana discovered a
+    ransomware attack on 2 October 2026 in which files in its network were
+    encrypted, including files of its electronic medical record system. The
+    Lincoln Parish Journal reported the attack on 7 October 2026, citing
+    sources inside the clinic; on 8 October 2026 the clinic confirmed a
+    cybersecurity incident that had significantly disrupted operations since
+    2 October. In a notice of 1 December 2026, the clinic said it had no
+    evidence that patient information was viewed, copied or transferred
+    outside its network, but could not rule out unauthorized access.
+    According to the clinic, federal law enforcement authorities were
+    notified.
+disclosedOn: "2026-10-07"
+occurred:
+  from: "2026-10-02"
+attackTypes: [ransomware]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Klinik plante, die breitere Patientenversorgung am 14. Oktober 2026
+      mit einem neuen klinischen System wieder aufzunehmen; der Zugriff auf
+      frühere Patientenakten war am 1. Dezember 2026 noch nicht vollständig
+      wiederhergestellt. Das betroffene System kann nach Angaben der Klinik
+      Namen, Geburtsdaten, Adressen, Telefonnummern,
+      Sozialversicherungsnummern, Versicherungs-, Behandlungs-, Rezept- und
+      Abrechnungsdaten enthalten; eine Zahl betroffener Personen nennt sie
+      nicht. Das Lincoln Parish Journal schrieb von möglicherweise
+      Zehntausenden Patienten. Die Gruppe Wallstreet behauptet laut
+      Comparitech, 2 TB Daten erbeutet zu haben; die Klinik nennt keine
+      Angreifer.
+    en: >-
+      The clinic planned to resume broader patient care on 14 October 2026
+      with a new clinical system; access to historical medical records had
+      not been fully restored as of 1 December 2026. According to the clinic,
+      the affected system may contain names, dates of birth, addresses,
+      telephone numbers, Social Security numbers and insurance, treatment,
+      prescription and billing information; it gives no number of affected
+      people. The Lincoln Parish Journal wrote of possibly tens of thousands
+      of patients. According to Comparitech, the Wallstreet group claims to
+      have taken 2 TB of data; the clinic does not name any attacker.
+actor:
+  name: Wallstreet
+  attributedBy: Sources inside the clinic, as reported by Lincoln Parish Journal; Wallstreet (own claim), as reported by Comparitech
+sources:
+  - title: "Green Clinic Issues Notice Regarding Cybersecurity Incident"
+    publisher: Green Clinic
+    url: https://green-clinic.com/article.html?id=cybersecurity-notice
+    kind: organization
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+  - title: "Green Clinic Provides Update Regarding Cybersecurity Incident"
+    publisher: Green Clinic
+    url: https://green-clinic.com/article.html?id=cybersecurity-update
+    kind: organization
+    publishedOn: "2026-10-08"
+    accessedOn: "2026-12-13"
+  - title: "Sources: Cyberattack cripples Green Clinic operations, threatens patient records"
+    publisher: Lincoln Parish Journal
+    url: https://lincolnparishjournal.com/2026/10/07/sources-cyberattack-cripples-green-clinic-operations-threatens-patient-records/
+    kind: media
+    publishedOn: "2026-10-07"
+    accessedOn: "2026-12-13"
+  - title: "DEVELOPING: Green Clinic experiencing digital disruption"
+    publisher: Lincoln Parish Journal
+    url: https://lincolnparishjournal.com/2026/10/06/developing-green-clinic-experiencing-digital-disruption/
+    kind: media
+    publishedOn: "2026-10-06"
+    accessedOn: "2026-12-13"
+  - title: "Ransomware roundup: October 2026"
+    publisher: Comparitech
+    url: https://www.comparitech.com/news/ransomware-roundup-october-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

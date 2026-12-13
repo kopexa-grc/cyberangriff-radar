@@ -1,0 +1,63 @@
+id: 2026-10-15-laerdal-medical
+organization: laerdal-medical
+title:
+  de: Unbefugter Zugriff auf Beschäftigtendaten nach Angriff auf einen Softwaredienstleister
+  en: Unauthorized access to employee data after an attack on a software provider
+summary:
+  de: >-
+    Laerdal teilte am 15. Oktober 2026 mit, dass einer seiner externen
+    Softwaredienstleister Ziel eines Cyberangriffs geworden ist. Nach Angaben
+    des Unternehmens führte der Angriff zu einem unbefugten Zugriff auf
+    personenbezogene Daten von Beschäftigten. Hinweise auf eine Kompromittierung
+    von Kundendaten, Produktdaten, geistigem Eigentum oder Transaktionsdaten
+    von Kunden gibt es laut Laerdal nicht; kundenseitige Dienste seien nicht
+    betroffen. Das Unternehmen zog externe Fachleute hinzu und informierte nach
+    eigenen Angaben die zuständigen Behörden. Den Dienstleister nennt Laerdal
+    nicht.
+  en: >-
+    Laerdal announced on 15 October 2026 that one of its third-party software
+    providers had been the target of a cyberattack. According to the company,
+    the attack resulted in unauthorized access to personal information
+    relating to employees. Laerdal says there is no indication that customer
+    data, product data, intellectual property or customer transaction
+    information were compromised, and that no customer-facing services are
+    affected. The company engaged external experts and, by its own account,
+    notified the relevant authorities. Laerdal does not name the provider.
+disclosedOn: "2026-10-15"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl der Betroffenen und den Zeitpunkt des Angriffs nennt keine
+      Quelle. In einer Aktualisierung vom 23. Oktober 2026 bat Laerdal
+      Personen, die zwischen dem 1. Januar 2018 und dem 5. Oktober 2026 in
+      einem Laerdal-Unternehmen gearbeitet haben, sich bei Fragen zu ihren
+      Daten zu melden. Laut BlackFog bekannte sich die Gruppe Everest zu einem
+      Angriff auf Laerdal und führte das Unternehmen auf ihrer Leak-Seite auf;
+      Laerdal bestätigte weder eine Beteiligung von Everest noch den Einsatz
+      von Ransomware.
+    en: >-
+      No source states the number of people affected or the time of the
+      attack. In an update of 23 October 2026, Laerdal asked people who worked
+      in one of the Laerdal companies between 1 January 2018 and 5 October
+      2026 to get in touch with questions about their data. According to
+      BlackFog, the Everest group claimed responsibility for an attack on
+      Laerdal and listed the company on its leak site; Laerdal confirmed
+      neither Everest's involvement nor the use of ransomware.
+actor:
+  name: Everest
+  attributedBy: Everest (own claim on its leak site), as reported by BlackFog
+sources:
+  - title: "Cyberattack on Laerdal software provider"
+    publisher: Laerdal
+    url: https://www.mynewsdesk.com/laerdal-as/pressreleases/cyberattack-on-laerdal-3472843
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: October 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-october-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

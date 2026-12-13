@@ -1,0 +1,68 @@
+id: 2026-10-02-kodansha-beck
+organization: kodansha-beck
+title:
+  de: Unbefugter Zugriff auf ein E-Mail-Konto und Versand verdächtiger E-Mails
+  en: Unauthorized access to an email account and sending of suspicious emails
+summary:
+  de: >-
+    Das japanische Unternehmen Kodansha BECK teilte am 2. Oktober 2026 mit,
+    dass sich ein Dritter unbefugt Zugang zum E-Mail-Konto eines Beschäftigten
+    verschafft hat. Am 14. September 2026 gegen 10:47 Uhr wurden von diesem
+    Konto 50 verdächtige E-Mails an externe Adressen verschickt; das
+    Unternehmen sperrte und löschte das Konto nach eigenen Angaben noch am
+    selben Tag. Nach Angaben des Unternehmens zeigten Zugriffsprotokolle des
+    E-Mail-Anbieters anhaltende unbefugte Zugriffe von außen, und in dem
+    Postfach gespeicherte personenbezogene Daten sind möglicherweise
+    abgeflossen. Betroffen war ein Altkonto der in Kodansha BECK aufgegangenen
+    Kodansha BC; die aktuell genutzten Konten sind laut Unternehmen nicht
+    betroffen. Das Unternehmen meldete den Vorfall der japanischen
+    Datenschutzkommission.
+  en: >-
+    The Japanese company Kodansha BECK announced on 2 October 2026 that a
+    third party had gained unauthorized access to an employee's email account.
+    On 14 September 2026 at around 10:47 a.m., 50 suspicious emails were sent
+    from this account to external addresses; according to the company, it
+    suspended and deleted the account on the same day. According to the
+    company, access logs of the email provider showed ongoing unauthorized
+    access from outside, and personal data stored in the mailbox may have been
+    leaked. The account was a legacy account of Kodansha BC, which was merged
+    into Kodansha BECK; according to the company, the accounts currently in
+    use are not affected. The company reported the incident to Japan's
+    Personal Information Protection Commission.
+disclosedOn: "2026-10-02"
+occurred:
+  from: "2026-09-14"
+attackTypes: [account-takeover, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Betroffen ist ein Konto; von ihm wurden 50 E-Mails verschickt. Umfang
+      des möglichen Datenabflusses und Zahl der Betroffenen konnte das
+      Unternehmen nicht bestimmen. Das Unternehmen vermutet, dass die
+      Zugangsdaten des Kontos auf unbekanntem Weg in die Hände Dritter
+      gelangten. Missbrauch der Daten oder finanzielle Schäden wurden nach
+      Angaben des Unternehmens nicht festgestellt. Seit wann der unbefugte
+      Zugriff bestand, nennt die Mitteilung nicht.
+    en: >-
+      One account is affected; 50 emails were sent from it. The company could
+      not determine the extent of the possible data leak or the number of
+      people affected. The company presumes that the account's login
+      credentials came into the hands of third parties in an unknown way.
+      According to the company, no misuse of the data or financial harm has
+      been detected. The notice does not say since when the unauthorized
+      access had existed.
+sources:
+  - title: "不正アクセスによる迷惑メール発信に関するおわびとご報告"
+    publisher: Kodansha BECK
+    url: https://kodansha-beck.co.jp/news/unauthorizedaccess20261002
+    kind: organization
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+  - title: "講談社BECK 従業員のメールアカウントに不正アクセス、50件の不審なメールを送信"
+    publisher: ScanNetSecurity
+    url: https://scan.netsecurity.ne.jp/article/2026/10/23/56552.html
+    kind: media
+    publishedOn: "2026-10-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

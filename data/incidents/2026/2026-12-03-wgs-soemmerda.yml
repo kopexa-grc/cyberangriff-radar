@@ -1,0 +1,66 @@
+id: 2026-12-03-wgs-soemmerda
+organization: wgs-soemmerda
+title:
+  de: Verschlüsselung von IT-Systemen der Wohnungsgesellschaft Sömmerda
+  en: Encryption of IT systems of the housing company Wohnungsgesellschaft Sömmerda
+summary:
+  de: >-
+    Die WGS Wohnungsgesellschaft Sömmerda teilte in einer Pressemitteilung vom
+    3. Dezember 2026 mit, dass sich Unbekannte unerlaubt Zugriff auf Teile
+    ihrer IT-Infrastruktur verschafft und IT-Systeme verschlüsselt haben. Der
+    Angriff wurde am 30. November 2026 festgestellt; die betroffenen Systeme
+    wurden vom Netz genommen und Verbindungen zu externen Cloud-Diensten
+    getrennt. Nach Angaben des Unternehmens blieb ein Großteil der Mieterdaten
+    von der Verschlüsselung verschont; ob personenbezogene Daten abgeflossen
+    sind, war noch nicht abschließend geklärt. Das Unternehmen steht im
+    Austausch mit dem Landeskriminalamt und informierte die zuständige
+    Datenschutzaufsichtsbehörde.
+  en: >-
+    WGS Wohnungsgesellschaft Sömmerda announced in a press release dated 3
+    December 2026 that unknown attackers had gained unauthorized access to
+    parts of its IT infrastructure and encrypted IT systems. The attack was
+    detected on 30 November 2026; the affected systems were taken offline and
+    connections to external cloud services were cut. According to the company,
+    most tenant data was spared from the encryption; whether personal data was
+    taken had not yet been conclusively established. The company is in contact
+    with the state criminal police office and informed the competent data
+    protection supervisory authority.
+disclosedOn: "2026-12-03"
+occurred:
+  from: "2026-11-30"
+attackTypes: [ransomware, unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Quellen sprechen von der Verschlüsselung von IT-Systemen; das Wort
+      Ransomware und eine Lösegeldforderung nennen sie nicht. Während des
+      Ausfalls waren die Leistungen eingeschränkt und die Bearbeitungszeiten
+      länger; Geschäftsstelle und Havariedienst blieben erreichbar. E-Mail,
+      Kontakte und Kalender waren laut der Mitteilung am Mittwochnachmittag
+      wieder verfügbar, ein Großteil der Systeme sollte zu Beginn der folgenden
+      Woche wieder in Betrieb sein. Einen Datenabfluss schließt das Unternehmen
+      nicht aus.
+    en: >-
+      The sources speak of the encryption of IT systems; they do not use the
+      word ransomware or mention a ransom demand. During the outage, services
+      were limited and processing times longer; the office and the emergency
+      repair service remained reachable. According to the release, email,
+      contacts and calendar were available again on Wednesday afternoon, and
+      most systems were expected to be back in operation at the start of the
+      following week. The company does not rule out that data was taken.
+sources:
+  - title: "Cyberangriff auf die WGS"
+    publisher: WGS Wohnungsgesellschaft Sömmerda
+    url: https://www.wgs-soemmerda.de/aktuelles/cyberangriff-auf-die-wgs
+    kind: organization
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf die WGS Sömmerda"
+    publisher: Stadt Sömmerda
+    url: https://www.soemmerda.de/stadt/aktuelles/presse/einzelansicht/cyberangriff-auf-die-wgs-soemmerda
+    kind: organization
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

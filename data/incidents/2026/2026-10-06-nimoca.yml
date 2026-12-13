@@ -1,0 +1,56 @@
+id: 2026-10-06-nimoca
+organization: nimoca
+title:
+  de: Unbefugter Zugriff auf den Dienst zur Abfrage der Nutzungshistorie
+  en: Unauthorized access to the usage history inquiry service
+summary:
+  de: >-
+    Der Betreiber der japanischen Verkehrs-Chipkarte nimoca teilte am 6.
+    Oktober 2026 mit, dass am 4. Oktober 2026 durch einen unbefugten Zugriff
+    Dritter auf den Dienst zur Abfrage der Nutzungshistorie personenbezogene
+    Daten einiger Kunden abgeflossen sind. Betroffen sind nach Angaben des
+    Unternehmens 521 Datensätze mit Kartennummer, Geburtsdatum und der im
+    Dienst hinterlegten E-Mail-Adresse. Aufgefallen war der Vorfall, als ein
+    Kunde eine unerwartete E-Mail meldete, die der Dienst automatisch an
+    registrierte Adressen versendet hatte. Der Dienst wurde am 4. Oktober um
+    17:40 Uhr abgeschaltet; die Karten blieben nutzbar. Zugriffe auf andere
+    Systeme oder Datenbanken stellte das Unternehmen nicht fest.
+  en: >-
+    The operator of the Japanese transit smart card nimoca announced on 6
+    October 2026 that personal data of some customers had leaked on 4 October
+    2026 as a result of unauthorized third-party access to the usage history
+    inquiry service. According to the company, 521 records with card number,
+    date of birth and the email address registered with the service are
+    affected. The incident came to light when a customer reported an
+    unexpected email that the service had sent automatically to registered
+    addresses. The service was shut down on 4 October at 17:40; the cards
+    remained usable. The company found no access to other systems or
+    databases.
+disclosedOn: "2026-10-06"
+occurred:
+  from: "2026-10-04"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  recordsAffected: 521
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen nennt 521 Fälle („件“). Eine Veröffentlichung oder
+      missbräuchliche Nutzung der Daten war zum Zeitpunkt der Mitteilung nicht
+      bekannt; ein Abfluss von Namen, Adressen, Telefonnummern oder
+      Nutzungshistorien wurde nicht festgestellt. Ursache und Umfang wurden
+      noch untersucht.
+    en: >-
+      The company states 521 cases ("件"). No publication or misuse of the data
+      was known at the time of the notice; no leak of names, addresses, phone
+      numbers or usage histories was found. Cause and scope were still under
+      investigation.
+sources:
+  - title: "nimoca 利用履歴照会サービスへの第三者からの不正アクセス（公開 WEB サービスへの攻撃）による情報漏えい"
+    publisher: nimoca
+    url: https://www.nimoca.jp/storage/files/information/107/20261006.pdf
+    kind: organization
+    publishedOn: "2026-10-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

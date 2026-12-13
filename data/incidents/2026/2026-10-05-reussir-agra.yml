@@ -1,0 +1,82 @@
+id: 2026-10-05-reussir-agra
+organization: reussir-agra
+title:
+  de: Unbefugter Zugriff auf ein Informationssystem des Agrarmedienhauses Réussir Agra
+  en: Unauthorized access to an information system of the agricultural media group Réussir Agra
+summary:
+  de: >-
+    Cyberattaque.org berichtete am 5. Oktober 2026, dass ein Akteur mit dem
+    Namen „seraphims“ mehrere Datenbanken des französischen
+    Agrar-Nachrichtenportals Réussir.fr zum Verkauf anbietet. Réussir Agra
+    informierte seine Nutzer in einer Mitteilung, dass eine böswillige
+    Handlung zu einem unbefugten Zugriff auf eines seiner Informationssysteme
+    geführt hat, bei dem bestimmte Daten eingesehen worden sein können. Nach
+    Angaben des Unternehmens können Anmeldekennungen, Kontaktdaten von Firmen
+    und Privatpersonen, Telefonnummern, Rechnungshistorie und Produktionsdaten
+    betroffen sein; Bankdaten und Zahlungsmittel wurden nicht kompromittiert.
+    Das Unternehmen isolierte nach eigenen Angaben das betroffene System,
+    leitete eine technische Untersuchung ein und meldete den Vorfall der
+    Datenschutzbehörde CNIL. Es empfiehlt, das Passwort für reussir.fr,
+    monkiosque.reussir.fr und agra.fr zurückzusetzen.
+  en: >-
+    Cyberattaque.org reported on 5 October 2026 that an actor calling itself
+    "seraphims" is offering several databases of the French agricultural news
+    portal Réussir.fr for sale. Réussir Agra informed its users in a notice
+    that a malicious act had led to unauthorized access to one of its
+    information systems, in which certain data may have been viewed. According
+    to the company, login identifiers, contact details of companies and
+    individuals, phone numbers, invoice history and production data may be
+    affected; bank details and means of payment were not compromised. By its
+    own account, the company isolated the affected system, launched a
+    technical investigation and notified the data protection authority CNIL.
+    It recommends resetting the password for reussir.fr, monkiosque.reussir.fr
+    and agra.fr.
+disclosedOn: "2026-10-05"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Mitteilung des Unternehmens nennt weder die Zahl der Betroffenen noch
+      den Zeitpunkt des Zugriffs und trägt im wiedergegebenen Ausschnitt kein
+      Datum; Bonjour la fuite führt sie unter dem 9. Oktober 2026. Der Akteur
+      behauptet laut Cyberattaque.org, im September 2026 über eine Umgehung
+      der Authentifizierung und SQL-Injection eingedrungen zu sein und rund
+      3,3 Millionen Zeilen aus vier Tabellen erbeutet zu haben, darunter rund
+      215.000 Nutzerkonten; das sind Zeilen, nicht Personen, und die Angaben
+      sind laut dem Portal nicht unabhängig bestätigt. Die Überschrift des
+      Berichts nennt mehr als 3,2 Millionen Datensätze. Auf der Website
+      reussir.fr fand sich bei der Prüfung kein Hinweis.
+    en: >-
+      The company's notice states neither the number of people affected nor
+      the time of the access and carries no date in the reproduced excerpt;
+      Bonjour la fuite lists it under 9 October 2026. According to
+      Cyberattaque.org, the actor claims to have broken in in September 2026
+      through an authentication bypass and SQL injection and to have taken
+      about 3.3 million rows from four tables, including about 215,000 user
+      accounts; these are rows, not people, and according to the outlet the
+      claims are not independently confirmed. The headline of the report
+      speaks of more than 3.2 million records. The website reussir.fr carried
+      no notice at the time of review.
+actor:
+  name: seraphims
+  attributedBy: seraphims (own claim), as reported by Cyberattaque.org
+sources:
+  - title: "Réussir.fr : plus de 3,2 millions d’enregistrements en vente après une cyberattaque"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/reussir-fr-plus-de-32-millions-denregistrements-en-vente-apres-une-cyberattaque/
+    kind: media
+    publishedOn: "2026-10-05"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: Réussir Agra"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/reussir-agra.png
+    kind: researcher
+    publishedOn: "2026-10-09"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

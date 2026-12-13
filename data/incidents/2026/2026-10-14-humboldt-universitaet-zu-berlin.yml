@@ -1,0 +1,67 @@
+id: 2026-10-14-humboldt-universitaet-zu-berlin
+organization: humboldt-universitaet-zu-berlin
+title:
+  de: Abfluss von Daten aus dem IT-Netzwerk der Humboldt-Universität
+  en: Outflow of data from the IT network of Humboldt-Universität
+summary:
+  de: >-
+    Die Humboldt-Universität zu Berlin teilte am 14. Oktober 2026 mit, dass
+    ihre IT-Abteilung am 12. Oktober 2026 ungewöhnliche Aktivitäten im
+    IT-Netzwerk festgestellt und als sicherheitsrelevant eingestuft hat.
+    Einzelne Endgeräte und Server wurden isoliert, ein externer
+    IT-Forensikdienstleister wurde hinzugezogen. Nach Angaben der Universität
+    ergab die forensische Untersuchung, dass Daten aus dem HU-Netzwerk
+    ausgeleitet wurden; betroffen sind Browserprofile in den Windows-Domänen
+    der Universität. Die Universität informierte vorsorglich die Berliner
+    Beauftragte für Datenschutz und stellte Strafantrag.
+  en: >-
+    Humboldt-Universität zu Berlin announced on 14 October 2026 that its IT
+    department had detected unusual activity in the IT network on 12 October
+    2026 and classified it as security-relevant. Individual end devices and
+    servers were isolated, and an external IT forensics provider was brought
+    in. According to the university, the forensic investigation showed that
+    data was transferred out of the HU network; browser profiles in the
+    university's Windows domains are affected. The university informed the
+    Berlin data protection commissioner as a precaution and filed a criminal
+    complaint.
+disclosedOn: "2026-10-14"
+attackTypes: [data-breach, other]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Art des Angriffs nennt die Universität nicht. Die Browserprofile
+      können nach ihren Angaben Passwörter, Sitzungs-Token, Formulardaten, den
+      Browserverlauf und geöffnete Tabs enthalten; der gesamte Umfang wird noch
+      geprüft. Betroffen sind nach aktuellem Stand nur die Windows-Domänen und
+      die darin verwalteten Rechner. Die Universität empfahl, Passwörter für
+      Online-Konten zu ändern, die über HU-Geräte oder aus dem HU-Netz genutzt
+      wurden.
+    en: >-
+      The university does not state the type of attack. According to the
+      university, the browser profiles may contain passwords, session tokens,
+      form data, the browsing history and open tabs; the full extent is still
+      being examined. As things stand, only the Windows domains and the
+      computers managed in them are affected. The university recommended
+      changing passwords for online accounts that were used on HU devices or
+      from the HU network.
+sources:
+  - title: "IT-Sicherheitsvorfall an der Humboldt-Universität"
+    publisher: Humboldt-Universität zu Berlin
+    url: https://www.hu-berlin.de/nachrichten/detail/it-sicherheitsvorfall-an-der-humboldt-universitaet
+    kind: organization
+    publishedOn: "2026-10-14"
+    accessedOn: "2026-12-13"
+  - title: "IT-Sicherheitsvorfall an der Humboldt-Universität"
+    publisher: Humboldt-Universität zu Berlin
+    url: https://www.hu-berlin.de/medien-und-kommunikation/aktuelle-themen/it-sicherheitsvorfall-an-der-humboldt-universitaet
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriffe auf Berliner Humbold Universität und Uni Halle/Wittenberg"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/10/16/cyberangriffe-auf-berliner-humbold-universitaet-und/
+    kind: media
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,79 @@
+id: 2026-11-21-microsoft
+organization: microsoft
+title:
+  de: Unbefugter Zugriff auf Mandanten-Metadaten über Entra Connect Health
+  en: Unauthorized access to tenant metadata via Entra Connect Health
+summary:
+  de: >-
+    Am 21. November 2026 wurde durch Medienberichte bekannt, dass Microsoft
+    Kunden über einen unbefugten lesenden Zugriff auf Metadaten ihrer
+    Mandanten informiert. Nach den Berichten nutzten Angreifer eine
+    Schwachstelle in der Schnittstelle des Dienstes Entra Connect Health aus,
+    die am 23. Juli 2026 eingeführt und am 9. November 2026 entdeckt wurde.
+    Microsoft behob sie nach eigenen Angaben am 19. November 2026 auf
+    Dienstseite, schloss die Untersuchung am 20. November ab und
+    benachrichtigte betroffene Organisationen über Azure Service Health.
+    Zugänglich waren laut den Berichten E-Mail-Adressen technischer
+    Ansprechpartner sowie Konfigurationsangaben wie Mandanten-ID, Anzeigename,
+    Domain, Ländercode, Lizenzstufe und Synchronisationsstatus. Passwörter,
+    Hashes, Tokens und gültige Schlüssel waren nach Angaben von Microsoft
+    nicht betroffen, unbefugte Konfigurationsänderungen stellte das
+    Unternehmen nicht fest.
+  en: >-
+    On 21 November 2026, media reports revealed that Microsoft was informing
+    customers about unauthorized read-only access to metadata of their
+    tenants. According to the reports, attackers exploited a vulnerability in
+    the API of the Entra Connect Health service that was introduced on 23 July
+    2026 and detected on 9 November 2026. According to Microsoft, it fixed the
+    vulnerability on the service side on 19 November 2026, concluded its
+    investigation on 20 November and notified affected organizations through
+    Azure Service Health. According to the reports, email addresses of
+    technical contacts and configuration details such as tenant ID, display
+    name, domain, country code, license tier and synchronization status were
+    accessible. According to Microsoft, passwords, hashes, tokens and valid
+    keys were not affected, and the company did not identify any unauthorized
+    configuration changes.
+disclosedOn: "2026-11-21"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Microsoft nennt laut den Berichten weder die Zahl der betroffenen
+      Mandanten noch den Zeitpunkt der Zugriffe oder die Urheber. Die
+      Schwachstelle bestand vom 23. Juli bis zum 19. November 2026. Die
+      Mitteilung von Microsoft ist nur im Azure-Portal abrufbar und nicht
+      öffentlich; der Eintrag stützt sich auf Berichte darüber.
+    en: >-
+      According to the reports, Microsoft states neither the number of
+      affected tenants nor the time of the access or who was behind it. The
+      vulnerability existed from 23 July to 19 November 2026. Microsoft's
+      notice is available only in the Azure portal and is not public; this
+      record is based on reports about it.
+sources:
+  - title: "Attackers exploited Microsoft Entra Connect Health flaw to access tenant data"
+    publisher: Help Net Security
+    url: https://www.helpnetsecurity.com/2026/11/23/microsoft-entra-connect-health-vulnerability-tenant-data/
+    kind: media
+    publishedOn: "2026-11-23"
+    accessedOn: "2026-12-13"
+  - title: "Entra Connect Health Exposure: Tenant Metadata as Identity-Attack Targeting Data"
+    publisher: Cloud Security Alliance
+    url: https://labs.cloudsecurityalliance.org/research/csa-research-note-entra-connect-health-tenant-exposure-20261/
+    kind: researcher
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+  - title: "Microsoft reports Entra Connect Health metadata exposure"
+    publisher: Field Effect
+    url: https://fieldeffect.com/blog/microsoft-entra-connect-exposure
+    kind: researcher
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+  - title: "Microsoft says an exploited Entra Connect Health API flaw exposed admin emails and tenant details"
+    publisher: Start With Identity
+    url: https://startwithidentity.com/blog/2026-11-21-microsoft-says-entra-connect-health-api-flaw-exposed-admin-emails-and-tenant-details/
+    kind: media
+    publishedOn: "2026-11-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

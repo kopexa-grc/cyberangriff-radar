@@ -1,0 +1,46 @@
+id: 2026-10-21-jfe-chemical
+organization: jfe-chemical
+title:
+  de: Unbefugter Zugriff auf die IT-Umgebung und Datenabfluss
+  en: Unauthorized access to the IT environment and data leak
+summary:
+  de: >-
+    JFE Chemical teilte am 21. Oktober 2026 in einem ersten Bericht mit, dass
+    Dritte unbefugt auf die IT-Umgebung des Unternehmens zugegriffen und Daten
+    abgezogen haben. Nach Angaben des Unternehmens erkannte es am 14. Oktober
+    2026 die Möglichkeit eines unbefugten Zugriffs und stellte am 19. Oktober
+    fest, dass Daten unrechtmäßig erlangt wurden. Die Daten können
+    Informationen über externe Beteiligte sowie über das Unternehmen und seine
+    Beschäftigten enthalten; die Einzelheiten werden untersucht. Das
+    Unternehmen richtete einen Krisenstab ein und arbeitet mit externen
+    Fachleuten für Cybersicherheit zusammen.
+  en: >-
+    JFE Chemical announced in a first report on 21 October 2026 that a third
+    party had gained unauthorized access to the company's IT environment and
+    obtained data. According to the company, it recognized the possibility of
+    unauthorized access on 14 October 2026 and determined on 19 October that
+    data had been obtained without authorization. The data may include
+    information on external parties as well as on the company and its
+    employees; the details are under investigation. The company set up an
+    emergency response headquarters and is working with external
+    cybersecurity specialists.
+disclosedOn: "2026-10-21"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Art und Umfang der abgezogenen Daten, den Zeitpunkt und den Weg des
+      Zugriffs nennt der erste Bericht nicht.
+    en: >-
+      The first report does not state the type and volume of the data
+      obtained or the time and method of the access.
+sources:
+  - title: "当社IT環境への不正アクセスおよび情報漏洩に関するお詫びとお知らせ（第一報）"
+    publisher: JFE Chemical
+    url: https://www.jfe-chem.com/uploads/2026/10/baa6f7b08015cd87b11014e01d51141e.pdf
+    kind: organization
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

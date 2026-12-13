@@ -1,0 +1,58 @@
+id: 2026-10-21-dorsata
+organization: dorsata
+title:
+  de: "Unbefugter Zugriff auf eine Datenbank von Dorsata über eine Metabase-Schwachstelle"
+  en: "Unauthorized access to a database of Dorsata through a Metabase vulnerability"
+summary:
+  de: >-
+    Dorsata, ein Technologieanbieter für Frauenarztpraxen, meldete dem
+    Generalstaatsanwalt von Kalifornien am 21. Oktober 2026 einen
+    Datenvorfall. Nach Angaben des Unternehmens erhielt es am 12. August 2026
+    einen Hinweis auf eine Sicherheitslücke in der eingesetzten
+    Analysesoftware Metabase und spielte den Patch ein. Die Untersuchung
+    ergab, dass die Lücke vom 10. bis 12. August 2026 einen unbefugten Zugriff
+    auf die Datenbankplattform ermöglichte. Betroffen sind geschützte
+    Gesundheitsdaten von Patienten der angeschlossenen Praxen;
+    Sozialversicherungsnummern sind nach Angaben des Unternehmens nicht
+    betroffen.
+  en: >-
+    Dorsata, a technology provider for women's health clinics, reported a data
+    security incident to the California Attorney General on 21 October 2026.
+    According to the company, on 12 August 2026 it received a notice of a
+    security vulnerability in the Metabase analytics software it uses and
+    patched it. The investigation determined that the vulnerability allowed
+    unauthorized access to its database platform from 10 to 12 August 2026.
+    Protected health information of patients of the connected practices is
+    affected; according to the company, Social Security numbers are not
+    involved.
+disclosedOn: "2026-10-21"
+occurred:
+  from: "2026-08-10"
+  to: "2026-08-12"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt das beim Generalstaatsanwalt von
+      Kalifornien eingereichte Musterschreiben nicht. Die betroffenen Praxen
+      nennt es nicht. Hinweise auf einen Missbrauch hat das Unternehmen nach
+      eigenen Angaben nicht.
+    en: >-
+      The sample notice filed with the California Attorney General does not
+      state the number of people affected. It does not name the practices
+      concerned. The company says it has no evidence of misuse.
+sources:
+  - title: "Submitted Breach Notification Sample: Dorsata, Inc."
+    publisher: "California Department of Justice, Office of the Attorney General"
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-631691
+    kind: authority
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+  - title: "Regulatory Notice Letter Dorsata CA"
+    publisher: "Dorsata"
+    url: https://oag.ca.gov/system/files/Regulatory%20Notice%20Letter_Dorsata_CA_0.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

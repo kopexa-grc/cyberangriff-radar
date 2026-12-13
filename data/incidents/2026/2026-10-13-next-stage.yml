@@ -1,0 +1,65 @@
+id: 2026-10-13-next-stage
+organization: next-stage
+title:
+  de: Unbefugter Zugriff auf ein internes BI-Werkzeug von NEXT STAGE
+  en: Unauthorized access to an internal BI tool at NEXT STAGE
+summary:
+  de: >-
+    Das japanische Unternehmen NEXT STAGE teilte am 13. Oktober 2026 mit, dass
+    ein Dritter über ein unbefugt genutztes Konto auf ein intern eingesetztes
+    BI-Werkzeug des Anbieters Metabase zugegriffen hat und darüber die
+    Datenbank der Dienste Qualiz und ACRO5 durchsuchen konnte. Nach Angaben des
+    Unternehmens wurde der Zugriff am 9. Oktober 2026 entdeckt; er bestand vom
+    22. September bis zum 9. Oktober 2026. Möglicherweise abgeflossen sind
+    Namen, Telefonnummern und E-Mail-Adressen von Geschäftspartnern und
+    zertifizierten Baustellenprüfern, teils auch Anmeldedaten, Anschriften und
+    Geburtsdaten. Das Unternehmen sperrte das Konto, beschränkte den
+    Datenbankzugriff und meldete den Vorfall der japanischen
+    Datenschutzkommission.
+  en: >-
+    The Japanese company NEXT STAGE announced on 13 October 2026 that a third
+    party had used an account without authorization to access an internally
+    used BI tool from the vendor Metabase and was thereby able to search the
+    database of the Qualiz and ACRO5 services. According to the company, the
+    access was discovered on 9 October 2026; it lasted from 22 September to 9
+    October 2026. Names, phone numbers and email addresses of business
+    partners and certified site auditors may have leaked, in some cases also
+    authentication data, addresses and dates of birth. The company suspended
+    the account, restricted database access and reported the incident to the
+    Japanese Personal Information Protection Commission.
+disclosedOn: "2026-10-13"
+occurred:
+  from: "2026-09-22"
+  to: "2026-10-09"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Das Unternehmen nennt bis zu rund 40.000 möglicherweise abgeflossene
+      Datensätze. Ob Daten tatsächlich abgeflossen sind, steht nach der
+      Mitteilung nicht fest. Der Zugriff erlaubte nur Suchabfragen; Daten
+      konnten nicht geändert oder gelöscht werden. Das Unternehmen verweist
+      auf öffentlich bekannte Schwachstellenrisiken des BI-Werkzeugs, nennt
+      aber nicht, wie das Konto unbefugt genutzt werden konnte.
+    en: >-
+      The company states up to about 40,000 records that may have leaked.
+      According to the notice, it is not established whether data actually
+      leaked. The access allowed search queries only; data could not be
+      changed or deleted. The company refers to publicly known vulnerability
+      risks of the BI tool but does not state how the account could be used
+      without authorization.
+sources:
+  - title: "サイバー攻撃による不正アクセス及び情報漏えい等に関するお知らせとお詫び"
+    publisher: NEXT STAGE
+    url: https://contents.xj-storage.jp/xcontents/AS09415/85ac085b/189e/4649/82f5/c3671d1900c8/140120261013549964.pdf
+    kind: organization
+    publishedOn: "2026-10-13"
+    accessedOn: "2026-12-13"
+  - title: "Ｐ－ネクストステージ、社内業務用システムへの不正アクセスで個人情報約4万件漏えいの可能性を公表"
+    publisher: サイバーセキュリティ総研
+    url: https://cybersecurity-info.com/news/p-nextstage-unauthorized-access-disclosure/
+    kind: media
+    publishedOn: "2026-10-14"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

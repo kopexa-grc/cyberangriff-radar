@@ -1,0 +1,70 @@
+id: 2026-10-13-fivot
+organization: fivot
+title:
+  de: Unbefugter Zugriff auf Nutzerdaten des Bezahldienstes IDARE
+  en: Unauthorized access to user data of the payment service IDARE
+summary:
+  de: >-
+    Das japanische Unternehmen Fivot, Betreiber des bargeldlosen Bezahldienstes
+    IDARE, teilte am 13. Oktober 2026 mit, dass Unbefugte zwischen dem 10.
+    August und dem 27. September 2026 mehrfach Daten aus seiner Datenbank
+    abgerufen haben. Betroffen sind 129.659 Personen, die bis zum 27. September
+    2026 registriert waren, darunter auch ehemalige Nutzer. Zu den Daten
+    gehören Telefonnummern, E-Mail-Adressen, Geburtsdaten, Guthaben und
+    Transaktionsverläufe, bei einem Teil der Nutzer auch Namen, Adressen,
+    Ausweisnummern und Teile von Karten- und Kontonummern. Nach Angaben des
+    Unternehmens wurde eine Schwachstelle in einer externen Software
+    ausgenutzt, die es im Kundenservice einsetzte. Login-Passwörter und
+    vollständige Kartennummern sind laut Fivot nicht betroffen; unbefugte
+    Transaktionen wurden bis zum 21. Oktober 2026 nicht festgestellt.
+  en: >-
+    The Japanese company Fivot, operator of the cashless payment service
+    IDARE, announced on 13 October 2026 that unauthorized parties had
+    retrieved data from its database several times between 10 August and 27
+    September 2026. 129,659 people who were registered by 27 September 2026
+    are affected, including former users. The data includes telephone numbers,
+    email addresses, dates of birth, balances and transaction histories, and
+    for some users also names, addresses, ID document numbers and parts of
+    card and bank account numbers. According to the company, a vulnerability
+    in external software it used in customer support was exploited. According
+    to Fivot, login passwords and full card numbers are not affected; no
+    unauthorized transactions had been found by 21 October 2026.
+disclosedOn: "2026-10-13"
+occurred:
+  from: "2026-08-10"
+  to: "2026-09-27"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  peopleAffected: 129659
+  dataExfiltrated: true
+  note:
+    de: >-
+      Bei einem Teil der Nutzer sind laut Fivot die letzten 4 Stellen der
+      IDARE-Kartennummer, die ersten 6 und letzten 4 Stellen verknüpfter
+      Kreditkartennummern und die letzten 3 Stellen verknüpfter Kontonummern
+      betroffen. Wie viele Nutzer zu diesem Teil gehören, nennt die Mitteilung
+      nicht. Bilder von Ausweisdokumenten, Sicherheitscodes und PINs sind nach
+      Angaben des Unternehmens nicht betroffen.
+    en: >-
+      According to Fivot, for some users the last 4 digits of the IDARE card
+      number, the first 6 and last 4 digits of linked credit card numbers and
+      the last 3 digits of linked bank account numbers are affected. The notice
+      does not say how many users belong to this group. According to the
+      company, images of ID documents, security codes and PINs are not
+      affected.
+sources:
+  - title: "「IDARE」における不正アクセスによる個人情報漏えいに関するお知らせとお詫び"
+    publisher: Fivot
+    url: https://idare.jp/news/1926/
+    kind: organization
+    publishedOn: "2026-10-13"
+    accessedOn: "2026-12-13"
+  - title: "個人情報漏えいに関する現況と再発防止のご報告（第二報）"
+    publisher: Fivot
+    url: https://idare.jp/news/1984/
+    kind: organization
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

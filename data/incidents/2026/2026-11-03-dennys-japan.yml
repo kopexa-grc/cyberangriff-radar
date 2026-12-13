@@ -1,0 +1,62 @@
+id: 2026-11-03-dennys-japan
+organization: dennys-japan
+title:
+  de: Unbefugter Zugriff auf Konten der Denny's-App
+  en: Unauthorized access to accounts of the Denny's app
+summary:
+  de: >-
+    Denny's Japan teilte am 3. November 2026 mit, dass es in der vom
+    Unternehmen betriebenen Denny's-App einen unbefugten Zugriff durch Dritte
+    gab und personenbezogene Daten eines Teils der Kunden nach außen gelangt
+    sein könnten. Nach Angaben des Unternehmens erstellten Dritte in einer
+    Systemverarbeitung für den Umstieg von der alten auf die neue App
+    unrechtmäßig Authentifizierungsdaten und konnten damit auf Konten eines
+    Teils der Kunden zugreifen; dies wurde am 30. Oktober 2026 festgestellt.
+    Betroffen sein können Mitgliedscode, E-Mail-Adresse, Geburtsdatum,
+    Geschlecht, Präfektur des Wohnorts, Lieblingsfilialen und Angaben zu
+    Kindergeburtstagen. Namen, Anschriften, Telefonnummern, Passwörter und
+    Kreditkartendaten speichert das Unternehmen nach eigenen Angaben nicht. Am
+    31. Oktober 2026 meldete es den Vorfall der japanischen
+    Datenschutzkommission.
+  en: >-
+    Denny's Japan announced on 3 November 2026 that there had been unauthorized
+    access by a third party to the Denny's app operated by the company and that
+    personal data of some customers may have been leaked. According to the
+    company, a third party fraudulently created authentication credentials in a
+    system process for the migration from the old to the new app and was thus
+    able to access the accounts of some customers; this was discovered on 30
+    October 2026. Member code, email address, date of birth, gender, prefecture
+    of residence, favourite restaurants and children's birthday details may be
+    affected. According to the company, it does not hold names, addresses,
+    phone numbers, passwords or credit card data. On 31 October 2026 it
+    reported the incident to Japan's Personal Information Protection
+    Commission.
+disclosedOn: "2026-11-03"
+occurred:
+  from: "2026-10-07"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl der Betroffenen nennt das Unternehmen nicht; sie stand am 3.
+      November 2026 nicht fest. Bestätigt waren bis dahin nur
+      Untersuchungsergebnisse zu Zugriffsprotokollen vom 7. Oktober 2026,
+      weitere Zeiträume wurden noch geprüft. Ob Dritte tatsächlich Daten
+      abgerufen haben, war nach Angaben des Unternehmens noch offen, weil sich
+      Abrufe durch Dritte und durch Kunden nicht unterscheiden ließen.
+    en: >-
+      The company does not state the number of people affected; it had not been
+      determined as of 3 November 2026. Up to then, only findings on access
+      records of 7 October 2026 were confirmed, and other periods were still
+      being examined. According to the company, it was still open whether a
+      third party actually retrieved data, because retrievals by a third party
+      and by customers could not be told apart.
+sources:
+  - title: "【重要】デニーズアプリへの不正アクセスに関するお詫びとお知らせ（第一報）"
+    publisher: "Denny's Japan"
+    url: https://www.dennys.jp/pdf/261103.pdf
+    kind: organization
+    publishedOn: "2026-11-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

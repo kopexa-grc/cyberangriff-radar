@@ -1,0 +1,86 @@
+id: 2026-08-01-estore
+organization: estore
+title:
+  de: Unbefugter Zugriff auf den E-Commerce-Dienst „ShopServe“ und Abfluss von Kundendaten
+  en: Unauthorized access to the e-commerce service "ShopServe" and leak of customer data
+summary:
+  de: >-
+    Der japanische E-Commerce-Dienstleister Estore teilte am 1. August 2026
+    mit, dass durch einen unbefugten Zugriff auf einen Server seines Dienstes
+    „ShopServe“ Käuferdaten nach außen gelangt sind. Laut dem Abschlussbericht
+    vom 16. Oktober 2026 nutzte ein Dritter zwischen dem 21. Mai und dem 1.
+    August 2026 eine Schwachstelle in einer Anwendung auf dem Server aus,
+    führte ein unbefugtes Programm aus und übertrug Datenbankinhalte nach
+    außen. Nach Angaben des Unternehmens sind rund 23,356 Millionen Personen
+    und 7.858 Shops betroffen, bei rund 2,0969 Millionen Personen auch Teile
+    von Kreditkartendaten. Vollständige Kartennummern und Sicherheitscodes
+    wurden nach Angaben des Unternehmens nicht gespeichert und sind nicht
+    abgeflossen. Estore meldete den Vorfall der japanischen
+    Datenschutzkommission und dem Kanto-Büro für Telekommunikation und wandte
+    sich an die Polizei.
+  en: >-
+    The Japanese e-commerce service provider Estore announced on 1 August 2026
+    that purchaser data had been leaked through unauthorized access to a server
+    of its service "ShopServe". According to the final report of 16 October
+    2026, a third party exploited a vulnerability in an application on the
+    server between 21 May and 1 August 2026, ran an unauthorized program and
+    transferred database contents to the outside. According to the company,
+    about 23.356 million people and 7,858 shops are affected, and for about
+    2.0969 million people parts of credit card data as well. According to the
+    company, full card numbers and security codes were not stored and were not
+    leaked. Estore reported the incident to the Japanese Personal Information
+    Protection Commission and the Kanto Bureau of Telecommunications and
+    consulted the police.
+disclosedOn: "2026-08-01"
+occurred:
+  from: "2026-05-21"
+  to: "2026-08-01"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Der Abschlussbericht nennt rund 23.356.000 betroffene Personen (Käufer
+      und Mitglieder, Shop-Betreiber und Affiliates; Dubletten wurden soweit
+      möglich entfernt, die Zahl ist ein Näherungswert) und 7.858 Shops
+      einschließlich früherer Nutzer des Dienstes. Die erste Mitteilung vom 1.
+      August 2026 nannte bis zu 8.853.839 Datensätze einschließlich
+      Mehrfachzählungen. Betroffen sind Name, Adresse, Telefon- und Faxnummer,
+      E-Mail-Adresse, Arbeitsstätte und Freitextangaben von Käufern,
+      Mitglieds-IDs mit verschlüsselten Passwörtern, Zugangsdaten von
+      Shop-Betreibern und Affiliates sowie bei rund 2.096.900 Personen
+      Karteninhabername, die ersten sechs und letzten vier Ziffern der
+      Kartennummer und das Ablaufdatum.
+    en: >-
+      The final report states about 23,356,000 affected people (purchasers and
+      members, shop operators and affiliates; duplicates were removed as far
+      as possible, the figure is approximate) and 7,858 shops including former
+      users of the service. The first notice of 1 August 2026 stated up to
+      8,853,839 records including multiple counts. Affected are names,
+      addresses, phone and fax numbers, email addresses, workplaces and
+      free-text entries of purchasers, member IDs with encrypted passwords,
+      login credentials of shop operators and affiliates and, for about
+      2,096,900 people, the cardholder name, the first six and last four
+      digits of the card number and the expiry date.
+sources:
+  - title: "不正アクセスによる個人情報漏えいに関するお詫びとお知らせについて"
+    publisher: Estore
+    url: https://estore.jp/press/20260801/
+    kind: organization
+    publishedOn: "2026-08-01"
+    accessedOn: "2026-12-13"
+  - title: "不正アクセスによる個人情報漏えいに関するお知らせ（最終報）"
+    publisher: Estore
+    url: https://estore.jp/press/20261016/
+    kind: organization
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+  - title: "「ショップサーブ」不正アクセスの最終報、漏えい対象は約2,335万人・7,858店舗　カード情報の一部は約209万人分"
+    publisher: サイバーセキュリティ総研
+    url: https://cybersecurity-info.com/news/shopserve-estore-data-breach-final-report-202610/
+    kind: media
+    publishedOn: "2026-10-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

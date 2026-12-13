@@ -1,0 +1,65 @@
+id: 2026-09-25-ultramobile-imaging
+organization: ultramobile-imaging
+title:
+  de: Unbefugter Zugriff auf das Netzwerk des Diagnostikanbieters UltraMobile Imaging
+  en: Unauthorized access to the network of the diagnostics provider UltraMobile Imaging
+summary:
+  de: >-
+    UltraMobile Imaging, ein Anbieter mobiler medizinischer Diagnostik mit
+    Sitz in Rochester, New York, veröffentlichte eine auf den 25. September
+    2026 datierte Mitteilung über eine Netzwerkstörung um den 30. Juli 2026,
+    die bestimmte Systeme beeinträchtigte. Nach Angaben des Unternehmens ergab
+    die Untersuchung, dass für begrenzte Zeit unbefugt auf bestimmte Daten in
+    seinem Netzwerk zugegriffen wurde. Betroffen sein können Namen in
+    Verbindung mit Diagnosen, Laborergebnissen, Medikation, Kontaktdaten,
+    Geburtsdatum, Führerschein- und Sozialversicherungsnummer,
+    Abrechnungsangaben und Kontodaten. HIPAA Journal berichtete am 23. Oktober
+    2026, dass Gesundheitsdaten von 75.000 Personen offengelegt wurden.
+  en: >-
+    UltraMobile Imaging, a provider of mobile medical diagnostics based in
+    Rochester, New York, published a notice dated 25 September 2026 about a
+    network disruption on or around 30 July 2026 that affected certain
+    systems. According to the company, the investigation found that certain
+    data on its network was accessed without authorization for a limited
+    period of time. Names in combination with diagnoses, lab results,
+    medications, contact details, date of birth, driver's license and Social
+    Security number, claims information and financial account information may
+    be affected. HIPAA Journal reported on 23 October 2026 that health
+    information of 75,000 individuals was exposed.
+disclosedOn: "2026-09-25"
+occurred:
+  from: "2026-07"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Mitteilung des Unternehmens nennt keine Zahl der Betroffenen. HIPAA
+      Journal nennt 75.000 Personen, BlackFog etwa 75.000; die Zahl ist
+      gerundet. Wann das Netzwerk zuerst kompromittiert wurde und um welche
+      Art von Angriff es sich handelte, nennen die Quellen nicht.
+    en: >-
+      The company's notice gives no number of affected individuals. HIPAA
+      Journal states 75,000 individuals, BlackFog approximately 75,000; the
+      figure is rounded. The sources do not state when the network was first
+      compromised or what kind of attack it was.
+sources:
+  - title: "Notification of Data Security Incident"
+    publisher: UltraMobile Imaging
+    url: https://www.ultramobileimaging.com/notification-of-data-security-incident/
+    kind: organization
+    publishedOn: "2026-09-25"
+    accessedOn: "2026-12-13"
+  - title: "UltraMobile Imaging Identifies Data Breach Impacting 75,000 Individuals"
+    publisher: The HIPAA Journal
+    url: https://www.hipaajournal.com/ultramobile-imaging-artistic-smiles-parkview-health-data-breaches/
+    kind: media
+    publishedOn: "2026-10-23"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: October 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-october-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

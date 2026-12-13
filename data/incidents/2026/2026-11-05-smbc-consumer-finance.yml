@@ -1,0 +1,68 @@
+id: 2026-11-05-smbc-consumer-finance
+organization: smbc-consumer-finance
+title:
+  de: Unbefugter Zugriff auf das Bürgschaftssystem von SMBC Consumer Finance
+  en: Unauthorized access to the guarantee system of SMBC Consumer Finance
+summary:
+  de: >-
+    Die Hokuyo Bank teilte am 5. November 2026 mit, dass ein Dritter unbefugt
+    auf ein System von SMBC Consumer Finance zugegriffen hat, das für die Bank
+    Kartenkredite verbürgt, und dass dabei Kundendaten abgeflossen sind. Nach
+    Angaben der Bank betrifft das Namen, Geburtsdaten, Adressen,
+    Telefonnummern, E-Mail-Adressen, Führerscheinnummern sowie Angaben zu
+    Arbeitgeber und Vertrag von Kunden und Antragstellern des Kartenkredits
+    „Super Arca“; Bilder von Ausweisdokumenten sind nicht enthalten. SMBC
+    Consumer Finance schaltete das Bürgschaftssystem laut Hokuyo Bank
+    vorübergehend ab, die Bank setzte Neuanträge aus. Die Chiba Kogyo Bank
+    nannte am 12. November 2026 für sich 3.398 betroffene Personen.
+  en: >-
+    Hokuyo Bank announced on 5 November 2026 that a third party had gained
+    unauthorized access to a system of SMBC Consumer Finance, which guarantees
+    card loans for the bank, and that customer data had been leaked. According
+    to the bank, this concerns names, dates of birth, addresses, telephone
+    numbers, email addresses, driving licence numbers and employer and
+    contract details of customers and applicants of the card loan "Super
+    Arca"; images of identity documents are not included. According to Hokuyo
+    Bank, SMBC Consumer Finance temporarily shut down the guarantee system,
+    and the bank suspended new applications. On 12 November 2026, Chiba Kogyo
+    Bank stated 3,398 affected people for itself.
+disclosedOn: "2026-11-05"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die eigene Mitteilung von SMBC Consumer Finance vom 5. November 2026
+      ließ sich nicht abrufen; die Angaben stammen aus Mitteilungen der
+      Partnerbanken. Eine Gesamtzahl der Betroffenen ist dort nicht genannt.
+      Die Chiba Kogyo Bank nennt 3.398 Personen, die zwischen März 2002 und
+      Januar 2014 einen Kredit beantragt hatten; die Hokuyo Bank nennt keine
+      Zahl. Den Zeitpunkt des Zugriffs nennen die Quellen nicht.
+    en: >-
+      SMBC Consumer Finance's own notice of 5 November 2026 could not be
+      retrieved; the information comes from notices of the partner banks. They
+      do not give a total number of people affected. Chiba Kogyo Bank states
+      3,398 people who had applied for a loan between March 2002 and January
+      2014; Hokuyo Bank gives no figure. The sources do not state when the
+      access took place.
+related:
+  - organization: hokuyo-bank
+    role: partner
+  - organization: chiba-kogyo-bank
+    role: partner
+sources:
+  - title: "カードローン「スーパーアルカ」の外部保証会社における個人情報の漏えいについて"
+    publisher: Hokuyo Bank
+    url: https://www.hokuyobank.co.jp/announcement/pdf/20261105_076991.pdf
+    kind: related-party
+    publishedOn: "2026-11-05"
+    accessedOn: "2026-12-13"
+  - title: "SMBCコンシューマーファイナンス株式会社の保証システムへの不正アクセスによるお客さま情報の漏えいについて"
+    publisher: Chiba Kogyo Bank
+    url: https://www.chibakogyo-bank.co.jp/news/important/of_ja_important_2_1.html
+    kind: related-party
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

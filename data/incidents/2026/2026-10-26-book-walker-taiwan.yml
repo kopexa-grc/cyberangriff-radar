@@ -1,0 +1,52 @@
+id: 2026-10-26-book-walker-taiwan
+organization: book-walker-taiwan
+title:
+  de: Unbefugter Zugriff auf Server und Diebstahl von Mitgliederdaten
+  en: Unauthorized access to servers and theft of member data
+summary:
+  de: >-
+    Der Betreiber der E-Book-Plattform BOOK☆WALKER in Taiwan, Taiwan Manga
+    Reading (台灣漫讀), teilte am 26. Oktober 2026 mit, am frühen Morgen des
+    24. Oktober 2026 einen unbefugten Zugriff Dritter auf seine Server
+    festgestellt zu haben. Nach Angaben des Unternehmens wurden
+    E-Mail-Adressen und Transaktionsdaten von Mitgliedern sowie in wenigen
+    Fällen Telefonnummern gestohlen. Kreditkartendaten sind nach Angaben des
+    Unternehmens nicht betroffen; die Passwörter sind verschlüsselt, Hinweise
+    auf eine Entschlüsselung oder eine Nutzung zur Anmeldung gibt es nicht.
+    Das Unternehmen isolierte die betroffenen Systeme, schloss die
+    Schwachstelle, tauschte die Zugriffsberechtigungen aus und meldete den
+    Vorfall dem Digitalministerium.
+  en: >-
+    The operator of the e-book platform BOOK☆WALKER in Taiwan, Taiwan Manga
+    Reading (台灣漫讀), announced on 26 October 2026 that it had detected
+    unauthorized third-party access to its servers in the early morning of
+    24 October 2026. According to the company, email addresses and transaction
+    records of members and, in a small number of cases, phone numbers were
+    stolen. According to the company, credit card data is not affected; the
+    passwords are encrypted, and there are no indications that they were
+    decrypted or used to log in. The company isolated the affected systems,
+    patched the vulnerability, replaced the access permissions and reported
+    the incident to the Ministry of Digital Affairs.
+disclosedOn: "2026-10-26"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Mitglieder nennt die Mitteilung nicht. Den
+      Zeitpunkt des Zugriffs nennt sie ebenfalls nicht, nur den Tag der
+      Entdeckung. Eine forensische Untersuchung durch ein externes
+      Sicherheitsunternehmen war angekündigt.
+    en: >-
+      The announcement does not state the number of affected members. It also
+      does not give the time of the access, only the day of discovery. A
+      forensic investigation by an external security firm was announced.
+sources:
+  - title: "【重要通知】台灣漫讀會員個人資料事件說明及防詐騙提醒"
+    publisher: BOOK☆WALKER Taiwan
+    url: https://www.bookwalker.com.tw/announce/427
+    kind: organization
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,64 @@
+id: 2026-10-21-king-jouet
+organization: king-jouet
+title:
+  de: Veröffentlichung von rund 196.000 Kundendatensätzen
+  en: Publication of about 196,000 customer records
+summary:
+  de: >-
+    Das französische Fachportal cyberattaque.org berichtete am 21. Oktober
+    2026, dass am 20. Oktober 2026 eine Datei mit Kundendaten des
+    französischen Spielwarenhändlers King Jouet kostenlos im Darknet
+    veröffentlicht wurde. Die Auswertung des Portals ergab 195.714
+    Kundendatensätze mit Namen, Vornamen, E-Mail-Adressen, Telefonnummern,
+    Orten, Postleitzahlen und internen Kundennummern. Laut dem Bericht
+    bestätigte King Jouet auf Anfrage einen Sicherheitsvorfall, dessen
+    Ursprung nach Angaben des Unternehmens in einer alten
+    Anwendungskomponente lag; diese sei abgeschaltet worden. Das Unternehmen
+    kündigte laut dem Bericht eine Meldung an die Datenschutzbehörde CNIL an
+    und rief Kunden zur Wachsamkeit gegenüber Phishing auf.
+  en: >-
+    The French specialist site cyberattaque.org reported on 21 October 2026
+    that a file with customer data of the French toy retailer King Jouet was
+    published free of charge on the dark web on 20 October 2026. The site's
+    analysis found 195,714 customer records with last names, first names,
+    email addresses, telephone numbers, cities, postal codes and internal
+    customer numbers. According to the report, King Jouet confirmed a security
+    incident on request, the origin of which, according to the company, lay in
+    a legacy application component that has been deactivated. According to
+    the report, the company announced a notification to the data protection
+    authority CNIL and urged customers to be vigilant about phishing.
+disclosedOn: "2026-10-21"
+attackTypes: [data-breach]
+status: reported
+impact:
+  recordsAffected: 195714
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von 195.714 Kundendatensätzen stammt aus der Auswertung der
+      veröffentlichten Datei durch cyberattaque.org; der Veröffentlicher mit
+      dem Pseudonym „Onyxx“ nannte 195.715 Einträge. King Jouet hat laut dem
+      Bericht keine eigene Zahl der Betroffenen genannt. Vollständige
+      Postanschriften, Passwörter, Geburtsdaten, Bestellhistorien und
+      Bankdaten enthielt die Datei laut dem Bericht nicht. Nach den
+      Telefonvorwahlen entfallen die Einträge auf Frankreich, die Schweiz,
+      Belgien und Luxemburg. Wie der Zugriff technisch erfolgte, nennt die
+      Quelle nicht.
+    en: >-
+      The figure of 195,714 customer records comes from the analysis of the
+      published file by cyberattaque.org; the publisher using the pseudonym
+      "Onyxx" stated 195,715 entries. According to the report, King Jouet has
+      not given a figure of its own for those affected. According to the
+      report, the file contained no full postal addresses, passwords, dates of
+      birth, order histories or bank details. Judging by the telephone
+      prefixes, the entries relate to France, Switzerland, Belgium and
+      Luxembourg. The source does not state how the access was technically
+      carried out.
+sources:
+  - title: "King Jouet : près de 196 000 fiches clients diffusées sur le darkweb"
+    publisher: cyberattaque.org
+    url: https://www.cyberattaque.org/cyberattaque-king-jouet-fuite-donnees/
+    kind: media
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

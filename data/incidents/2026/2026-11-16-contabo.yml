@@ -1,0 +1,58 @@
+id: 2026-11-16-contabo
+organization: contabo
+title:
+  de: Unbefugter Zugriff auf Teile der internen Infrastruktur
+  en: Unauthorized access to parts of the internal infrastructure
+summary:
+  de: >-
+    Der Hosting-Anbieter Contabo teilte am 16. November 2026 mit, am 14.
+    November einen unbefugten Zugriff auf seine Systeme festgestellt und
+    gestoppt zu haben. Nach Angaben des Unternehmens war ein Teil der internen
+    Infrastruktur vom 13. November, 15:29 Uhr, bis zum 14. November 2026,
+    11:28 Uhr, für einen unbefugten Dritten zugänglich. Contabo setzte alle
+    VNC-Passwörter zurück, tauschte interne Zugangsdaten aus, zog externe
+    Spezialisten für eine forensische Untersuchung hinzu und meldete den
+    Vorfall den zuständigen Behörden. Hinweise auf einen Abfluss
+    personenbezogener Daten gab es nach Angaben des Unternehmens nicht. Am 20.
+    November informierte Contabo Kunden einer kleinen Zahl von Instanzen mit
+    erhöhtem Risikoprofil per E-Mail; am 26. November erklärte das Unternehmen
+    die forensische Untersuchung für abgeschlossen.
+  en: >-
+    The hosting provider Contabo announced on 16 November 2026 that it had
+    detected and stopped unauthorized access to its systems on 14 November.
+    According to the company, part of its internal infrastructure was
+    accessible to an unauthorized third party from 13 November, 15:29, to 14
+    November 2026, 11:28. Contabo reset all VNC passwords, replaced internal
+    access credentials, brought in external specialists for a forensic
+    investigation and reported the incident to the relevant authorities.
+    According to the company, there were no indications of an outflow of
+    personal data. On 20 November Contabo informed customers of a small number
+    of instances with a higher risk profile by email; on 26 November the
+    company declared the forensic investigation completed.
+disclosedOn: "2026-11-16"
+occurred:
+  from: "2026-11-13"
+  to: "2026-11-14"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Zahl der betroffenen Instanzen und Kunden nennt das Unternehmen
+      nicht. Der Betrieb lief nach Angaben des Unternehmens normal weiter. Wie
+      der Zugriff zustande kam, nennt die Mitteilung nicht; einen Bericht zu
+      den Ergebnissen kündigte Contabo für die folgenden Wochen an.
+    en: >-
+      The company does not state the number of affected instances and
+      customers. According to the company, operations continued as usual. The
+      notice does not say how the access came about; Contabo announced a
+      report on the findings for the following weeks.
+sources:
+  - title: "Potential security incident of 14 November 2026"
+    publisher: Contabo
+    url: https://help.contabo.com/en/support/solutions/articles/103000426255-potential-security-incident-of-14-november-2026
+    kind: organization
+    publishedOn: "2026-11-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

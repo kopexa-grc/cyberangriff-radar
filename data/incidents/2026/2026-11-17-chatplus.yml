@@ -1,0 +1,79 @@
+id: 2026-11-17-chatplus
+organization: chatplus
+title:
+  de: Unbefugter Zugriff auf Webserver des Chat-Anbieters ChatPlus
+  en: Unauthorized access to web servers of the chat provider ChatPlus
+summary:
+  de: >-
+    Der japanische Chat-Anbieter ChatPlus teilte am 17. November 2026 mit, dass
+    ein Dritter unbefugt auf einige Webserver zugegriffen hat, die für die
+    Dienste ChatPlus, AI AgentPlus und FAQPlus genutzt werden.
+    Personenbezogene Daten von Kunden können nach Angaben des Unternehmens
+    eingesehen oder abgerufen worden sein. Laut dem zweiten Bericht vom 8.
+    Dezember 2026 fand der Zugriff zwischen dem 12. und dem 17. November 2026
+    statt: Der Angreifer umging eine Beschränkung für das Hochladen von
+    Dateien, platzierte ein Schadprogramm und erlangte Zugangsdaten für
+    angebundene Datenbanken und Cloud-Speicher. Ob Daten nach außen gelangt
+    sind, untersuchte das Unternehmen zu diesem Zeitpunkt noch. Yamato Holdings
+    erklärte am 25. November 2026, dass aus einem über ChatPlus betriebenen
+    Chat für fremdsprachige Anfragen Namen, Anschriften und Telefonnummern
+    abgeflossen sein können.
+  en: >-
+    The Japanese chat provider ChatPlus announced on 17 November 2026 that a
+    third party had gained unauthorized access to some web servers used for the
+    services ChatPlus, AI AgentPlus and FAQPlus. According to the company,
+    personal data of customers may have been viewed or retrieved. According to
+    the second report of 8 December 2026, the access took place between 12 and
+    17 November 2026: the attacker bypassed a restriction on file uploads,
+    planted a malicious program and obtained credentials for connected
+    databases and cloud storage. At that time, the company was still
+    investigating whether data had been taken outside. Yamato Holdings stated
+    on 25 November 2026 that names, addresses and phone numbers may have leaked
+    from a chat for foreign-language requests operated via ChatPlus.
+disclosedOn: "2026-11-17"
+occurred:
+  from: "2026-11-12"
+  to: "2026-11-17"
+attackTypes: [unauthorized-access, malware]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Zahlen zu betroffenen Personen, Datensätzen oder Kundenunternehmen nennt
+      keine Quelle. Die erste Mitteilung nannte den 13. November 2026 als Tag
+      des Zugriffs; der zweite Bericht korrigierte dies auf den Zeitraum vom
+      12. bis 17. November. Die Dienste liefen laut erster Mitteilung normal
+      weiter. ChatPlus meldete den Vorfall der japanischen
+      Datenschutzkommission und wandte sich an die Polizei.
+    en: >-
+      No source gives figures on affected people, records or client companies.
+      The first notice gave 13 November 2026 as the day of the access; the
+      second report corrected this to the period from 12 to 17 November.
+      According to the first notice, the services continued to operate
+      normally. ChatPlus reported the incident to the Japanese Personal
+      Information Protection Commission and consulted the police.
+related:
+  - organization: yamato-holdings
+    role: customer
+sources:
+  - title: "【重要】当社システムへの不正アクセスに関するお知らせ"
+    publisher: ChatPlus
+    url: https://chatplus.jp/news/news20261117/
+    kind: organization
+    publishedOn: "2026-11-17"
+    accessedOn: "2026-12-13"
+  - title: "【重要】当社システムへの不正アクセスに関するお知らせ（第２報）"
+    publisher: ChatPlus
+    url: https://chatplus.jp/news/news20261208/
+    kind: organization
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+  - title: "当社サービスでお問い合わせ対応に利用しているチャットサービスへの不正アクセスに伴う個人情報漏洩の可能性について（2026年11月25日 11:30時点）"
+    publisher: Yamato Holdings
+    url: https://www.yamato-hd.co.jp/important/info_261125_1.html
+    kind: related-party
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

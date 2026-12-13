@@ -1,0 +1,69 @@
+id: 2026-10-23-plenitude-on-the-road
+organization: plenitude-on-the-road
+title:
+  de: Unbefugter Zugriff auf eine Kundendatenbank von Plenitude On The Road
+  en: Unauthorized access to a customer database of Plenitude On The Road
+summary:
+  de: >-
+    Der Ladeinfrastruktur-Anbieter Plenitude On The Road informierte seine
+    Kunden laut Medienberichten vom 23. Oktober 2026 über einen
+    IT-Sicherheitsvorfall, bei dem nicht identifizierte Dritte zwischen dem 19.
+    und 20. Oktober 2026 unbefugt auf seine Datenbank zugriffen und
+    personenbezogene Daten abflossen. Nach Angaben des Unternehmens sind Vor-
+    und Nachname, Steuernummer, Wohnanschrift, E-Mail-Adresse, Telefonnummer
+    und Daten zu Ladevorgängen betroffen, bei geschäftlichen Profilen auch
+    Firmenname und Umsatzsteuer-Identifikationsnummer. Zugangsdaten und
+    Zahlungskartendaten wurden demnach nicht entwendet, der Ladedienst lief
+    ohne Unterbrechung weiter. Das Unternehmen meldete den Vorfall nach eigenen
+    Angaben dem CSIRT Italia und der italienischen Datenschutzbehörde und
+    bereitet eine Anzeige bei der Staatsanwaltschaft Mailand vor.
+  en: >-
+    According to media reports of 23 October 2026, the charging infrastructure
+    provider Plenitude On The Road informed its customers about an IT security
+    incident in which unidentified third parties gained unauthorized access to
+    its database between 19 and 20 October 2026 and personal data was
+    exfiltrated. According to the company, first and last name, tax code,
+    residential address, email address, phone number and data on charging
+    sessions are affected, for business profiles also the company name and VAT
+    number. Login credentials and payment card data were not taken, it said,
+    and the charging service continued without interruption. By its own
+    account, the company reported the incident to CSIRT Italia and the Italian
+    data protection authority and is preparing a complaint with the Milan
+    public prosecutor's office.
+disclosedOn: "2026-10-23"
+occurred:
+  from: "2026-10-19"
+  to: "2026-10-20"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden nennt keine Quelle. Beide Berichte
+      stützen sich auf die E-Mail des Unternehmens an seine Kunden; eine
+      öffentliche Mitteilung des Unternehmens wurde nicht gefunden. Nach
+      Angaben des Unternehmens wurde bislang keine Veröffentlichung der Daten
+      festgestellt; es prüft, ob bereits ausgegebene Rabattcodes missbräuchlich
+      verwendet wurden.
+    en: >-
+      No source states the number of customers affected. Both reports rely on
+      the company's email to its customers; no public statement by the company
+      was found. According to the company, no publication of the data has been
+      identified so far; it is checking whether discount codes already issued
+      were misused.
+sources:
+  - title: "Plenitude On The Road colpita da un attacco informatico: coinvolti i dati di alcuni clienti"
+    publisher: SmartWorld
+    url: https://www.smartworld.it/news/data-breach-plenitude-on-the-road.html
+    kind: media
+    publishedOn: "2026-10-23"
+    accessedOn: "2026-12-13"
+  - title: "Plenitude On The Road : des données clients exposées après un piratage"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/cyberattaque-plenitude-on-the-road-des-donnees-clients-exposees-apres-un-piratage/
+    kind: media
+    publishedOn: "2026-10-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

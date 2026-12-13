@@ -1,0 +1,64 @@
+id: 2026-10-05-atb
+organization: atb
+title:
+  de: Cyberangriff mit Lösegeldforderung auf der Website der Supermarktkette ATB
+  en: Cyberattack with a ransom demand on the website of the grocery chain ATB
+summary:
+  de: >-
+    Die ukrainische Supermarktkette ATB bestätigte laut The Record am 5.
+    Oktober 2026 einen Cyberangriff, nachdem Angreifer eine Lösegeldforderung
+    auf ihrer Website veröffentlicht hatten. Die Gruppe DataSuckers bekannte
+    sich zu dem Angriff und forderte 400.000 US-Dollar. ATB nahm einige
+    Online-Dienste vorübergehend vom Netz und sprach von technischen
+    Wartungsarbeiten. Das Unternehmen bestritt, dass Kundendaten kompromittiert
+    wurden. Die Gruppe behauptet dagegen, Daten von 7,9 Millionen Kunden
+    erbeutet zu haben; laut The Record ließen sich Echtheit und Umfang nicht
+    unabhängig prüfen.
+  en: >-
+    According to The Record, the Ukrainian grocery chain ATB confirmed a
+    cyberattack on 5 October 2026 after attackers had posted a ransom demand
+    on its website. The group DataSuckers claimed the attack and demanded
+    400,000 US dollars. ATB temporarily took some online services offline and
+    described this as technical maintenance. The company denied that customer
+    data had been compromised. The group, by contrast, claims to have obtained
+    data on 7.9 million customers; according to The Record, the authenticity
+    and scale could not be independently verified.
+disclosedOn: "2026-10-05"
+attackTypes: [other]
+status: reported
+impact:
+  note:
+    de: >-
+      Angaben der Angreifer laut The Record: Daten von 7,9 Millionen Kunden
+      mit Namen, Telefonnummern, E-Mail- und Postadressen und Passwort-Hashes,
+      Passdaten von Beschäftigten sowie mehr als 11 Millionen Bestellungen;
+      die Gruppe veröffentlichte Stichproben auf Telegram und kündigte an, die
+      Datenbank zu verkaufen. ATB erklärte, die Website sei vollständig unter
+      seiner Kontrolle und die Meldung auf der Website habe die Sicherheit der
+      Daten nicht beeinträchtigt. Ein Countdown zur Forderung wurde später
+      entfernt; die Website war zum Zeitpunkt des Berichts nicht erreichbar.
+    en: >-
+      Statements by the attackers according to The Record: data on 7.9 million
+      customers with names, phone numbers, email and postal addresses and
+      password hashes, passport information of employees and more than 11
+      million orders; the group published samples on Telegram and announced
+      that it would sell the database. ATB said the website was fully under
+      its control and the message on the website had not affected the
+      security of the data. A countdown timer for the demand was later
+      removed; the website was unavailable at the time of the report.
+actor:
+  name: DataSuckers
+  attributedBy: DataSuckers (own claim), as reported by The Record
+sources:
+  - title: "Ukraine grocery chain ATB confirms cyberattack as hackers threaten to leak data"
+    publisher: The Record
+    url: https://therecord.media/atb-ukraine-cyberattack-ransomware
+    kind: media
+    publishedOn: "2026-10-05"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: October 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-october-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

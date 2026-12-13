@@ -1,0 +1,65 @@
+id: 2026-11-20-culture-experience
+organization: culture-experience
+title:
+  de: Unbefugter Zugriff auf Systeme in einem Rechenzentrum mit Mitgliederdaten von TSUTAYA DISCAS
+  en: Unauthorized access to data center systems holding TSUTAYA DISCAS member data
+summary:
+  de: >-
+    Das japanische Unternehmen Culture Experience gab am 20. November 2026
+    einen unbefugten Zugriff Dritter auf einen Teil der Systeme in einem von
+    ihm genutzten Rechenzentrum bekannt; Spuren des Zugriffs hatte es am 9.
+    November 2026 festgestellt. Am 3. Dezember 2026 teilte das Unternehmen in
+    einem zweiten Bericht mit, dass dort entgegen der ersten Mitteilung
+    Mitgliederdaten des Dienstes TSUTAYA DISCAS gespeichert waren, die
+    möglicherweise abgeflossen sind. Betroffen sind bis zu 744.616 Datensätze
+    von Mitgliedern, die sich zwischen Oktober 2002 und März 2008 registriert
+    hatten, mit Namen, E-Mail-Adressen, Anschriften und Telefonnummern.
+    Culture Experience betreibt den Dienst im Auftrag von Culture
+    Entertainment. Nach Angaben des Unternehmens wurde die japanische
+    Datenschutzbehörde am 30. November 2026 informiert.
+  en: >-
+    The Japanese company Culture Experience announced on 20 November 2026
+    unauthorized third-party access to some of the systems in a data center it
+    uses; it had found traces of the access on 9 November 2026. On 3 December
+    2026, the company stated in a second report that, contrary to its first
+    notice, member data of the TSUTAYA DISCAS service was stored there and may
+    have been leaked. Up to 744,616 records of members who registered between
+    October 2002 and March 2008 are affected, containing names, email
+    addresses, postal addresses and phone numbers. Culture Experience operates
+    the service on behalf of Culture Entertainment. According to the company,
+    the Japanese data protection authority was informed on 30 November 2026.
+disclosedOn: "2026-11-20"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Das Unternehmen nennt bis zu 744.616 Datensätze und spricht von einem
+      möglichen, nicht von einem bestätigten Abfluss. Die Daten waren nach
+      Angaben der Unternehmen verschlüsselt gespeichert. Passwörter,
+      Zahlungsdaten und Angaben zu ausgeliehenen Artikeln sind nicht
+      enthalten. Die aktuellen Mitgliederdaten liegen auf einer getrennten
+      Infrastruktur, für die kein unbefugter Zugriff festgestellt wurde.
+    en: >-
+      The company states up to 744,616 records and speaks of a possible, not
+      a confirmed leak. According to the companies, the data was stored in
+      encrypted form. Passwords, payment data and information on rented items
+      are not included. Current member data is held on separate
+      infrastructure for which no unauthorized access was found.
+related:
+  - organization: culture-entertainment
+    role: customer
+sources:
+  - title: "当社システムへの不正アクセスによる「TSUTAYA DISCAS」の会員情報漏えいの可能性に関するお知らせ（第2報）"
+    publisher: Culture Experience
+    url: https://tsutaya.tsite.jp/information/6067
+    kind: organization
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+  - title: "TSUTAYA DISCAS 会員情報の漏えいの可能性に関するお詫びとお知らせ"
+    publisher: Culture Entertainment
+    url: https://ceg.co.jp/news/corporate_release20261203/
+    kind: related-party
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,86 @@
+id: 2026-11-27-zozo
+organization: zozo
+title:
+  de: Unbefugter Zugriff auf Entwicklungs- und Produktivsysteme von ZOZOTOWN
+  en: Unauthorized access to development and production systems of ZOZOTOWN
+summary:
+  de: >-
+    Der japanische Online-Modehändler ZOZO teilte am 27. November 2026 mit,
+    dass Dritte unbefugt auf die Entwicklungsumgebung und Teile der
+    Produktivumgebung von ZOZOTOWN sowie auf eine Testumgebung des Dienstes
+    WEAR by ZOZO zugegriffen haben. Nach Angaben des Unternehmens meldete das
+    Sicherheitsmonitoring am 21. Oktober 2026 eine Auffälligkeit. Der
+    Angreifer nutzte demnach eine Schwachstelle in einem System der
+    Entwicklungsumgebung aus, gelangte über eine Verwaltungsseite an
+    Zugangsdaten für Cloud-Dienste der Produktivumgebung und griff damit auf
+    weitere Systeme zu. Bestätigt ist laut dem zweiten Bericht vom 4. Dezember
+    2026 der Abfluss von Daten eines Kunden und von 3.324 Geschäftspartnern,
+    bei 1.506 davon einschließlich Bankverbindung. Kreditkartendaten und
+    Passwörter von Kunden sind nach Angaben des Unternehmens nicht betroffen.
+  en: >-
+    The Japanese online fashion retailer ZOZO announced on 27 November 2026
+    that third parties had gained unauthorized access to the development
+    environment and parts of the production environment of ZOZOTOWN and to a
+    test environment of the service WEAR by ZOZO. According to the company,
+    its security monitoring flagged an anomaly on 21 October 2026. The
+    attacker is said to have exploited a vulnerability in a system of the
+    development environment, obtained credentials for cloud services of the
+    production environment through an administration page and used them to
+    access further systems. According to the second report of 4 December 2026,
+    the leak of data of one customer and of 3,324 business partners is
+    confirmed, for 1,506 of them including bank details. According to the
+    company, credit card data and passwords of customers are not affected.
+disclosedOn: "2026-11-27"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Gesamtzahl nennt ZOZO nicht. Bestätigter Abfluss: 1 Kunde
+      (Login-Name, E-Mail-Adresse, Postleitzahl, Telefonnummer, Jahr der
+      Registrierung) und 3.324 Geschäftspartner (Firmenname, Anschrift,
+      Telefon- und Faxnummer, Zahlungsbedingungen; bei 1.506 auch die
+      Bankverbindung). Möglicher Abfluss: bis zu rund 5,94 Millionen Kunden
+      mit maskierten Mitgliedsdaten aus der Entwicklungsumgebung
+      (Bestellhistorie, Punktestand, Geschlecht, Postleitzahl, Präfektur,
+      Schuhgröße; ohne Namen, Anschriften und Kontaktdaten), bis zu rund
+      456.000 Kunden mit Bildern zu Geschenkkarten aus dem Zeitraum vom 22.
+      August 2018 bis zum 21. Oktober 2026, bis zu rund 28.000 Personen bei
+      Geschäftspartnern (Namen), bis zu rund 38.000 Beschäftigte (Name und
+      Personalnummer) und bis zu 2.020 Nutzer von WEAR by ZOZO. Den Beginn des
+      Angriffs nennen die Mitteilungen nicht. Die Erstellung von Geschenkkarten
+      ist seit dem 30. Oktober 2026 ausgesetzt. Der Vorfall ist getrennt von
+      dem Zugriff auf den externen Dienst KARTE, über den ZOZO am 20. November
+      2026 gesondert informierte.
+    en: >-
+      ZOZO does not state a total. Confirmed leak: 1 customer (login name,
+      email address, postal code, phone number, year of registration) and
+      3,324 business partners (company name, address, phone and fax number,
+      payment terms; for 1,506 also bank details). Possible leak: up to about
+      5.94 million customers with masked member data from the development
+      environment (order history, point balance, gender, postal code,
+      prefecture, shoe size; without names, addresses and contact details), up
+      to about 456,000 customers with images for gift message cards from the
+      period from 22 August 2018 to 21 October 2026, up to about 28,000 people
+      at business partners (names), up to about 38,000 employees (name and
+      employee number) and up to 2,020 users of WEAR by ZOZO. The notices do
+      not state when the attack began. The creation of gift message cards has
+      been suspended since 30 October 2026. The incident is separate from the
+      access to the external service KARTE, about which ZOZO informed
+      separately on 20 November 2026.
+sources:
+  - title: "当社システムへの不正アクセスによる情報漏えいに関するお詫びとお知らせ"
+    publisher: ZOZO
+    url: https://corp.zozo.com/information/20261127-029115/
+    kind: organization
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+  - title: "当社システムへの不正アクセスによる情報漏えいに関するお詫びとお知らせ（第二報）"
+    publisher: ZOZO
+    url: https://corp.zozo.com/information/20261204-742162/
+    kind: organization
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

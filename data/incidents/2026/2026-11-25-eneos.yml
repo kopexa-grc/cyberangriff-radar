@@ -1,0 +1,60 @@
+id: 2026-11-25-eneos
+organization: eneos
+title:
+  de: Unbefugter Zugriff auf die offizielle ENEOS-App
+  en: Unauthorized access to the official ENEOS app
+summary:
+  de: >-
+    Der japanische Mineralölkonzern ENEOS teilte am 25. November 2026 mit,
+    einen unbefugten Zugriff Dritter auf das System seiner offiziellen App
+    festgestellt zu haben. Um eine Ausweitung zu verhindern und einen
+    möglichen Abfluss von Kundendaten zu prüfen, schaltete das Unternehmen am
+    25. November 2026 gegen 16 Uhr alle Funktionen der App ab. Der Betrieb der
+    Tankstellen und die Kraftstoffversorgung waren nach Angaben des
+    Unternehmens nicht beeinträchtigt. Am 26. November 2026 gegen 20 Uhr nahm
+    ENEOS die App wieder in Betrieb und erklärte, es sei bestätigt, dass keine
+    personenbezogenen Daten von Kunden abgeflossen sind.
+  en: >-
+    The Japanese oil company ENEOS announced on 25 November 2026 that it had
+    detected unauthorized access by a third party to the system of its
+    official app. To prevent further damage and to check whether customer
+    data had been leaked, the company shut down all functions of the app at
+    about 4 p.m. on 25 November 2026. According to the company, the operation
+    of service stations and the fuel supply were not affected. At about 8 p.m.
+    on 26 November 2026, ENEOS resumed the app and stated that it had
+    confirmed that no personal data of customers was leaked.
+disclosedOn: "2026-11-25"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: false
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die App war nach Angaben des Unternehmens vom 25. November 2026 gegen 16
+      Uhr bis zum 26. November 2026 gegen 20 Uhr für alle Nutzer nicht
+      verfügbar; in der App ausgegebene Coupons und der mobile EneKey waren in
+      dieser Zeit nicht nutzbar. Zahlen und die Ursache nennt das Unternehmen
+      nicht. Einen Zusammenhang mit dem am 30. November 2026 von ENEOS
+      Holdings gemeldeten Zugriff auf Dateiserver stellt keine Quelle her.
+    en: >-
+      According to the company, the app was unavailable to all users from
+      about 4 p.m. on 25 November 2026 until about 8 p.m. on 26 November 2026;
+      coupons issued in the app and the mobile EneKey could not be used during
+      that time. The company gives no figures and no cause. No source links
+      this incident to the access to file servers reported by ENEOS Holdings
+      on 30 November 2026.
+sources:
+  - title: "ENEOS公式アプリへの不正アクセス検知による利用停止について（お詫び）"
+    publisher: ENEOS
+    url: https://www.eneos.co.jp/announcement/20261125.html
+    kind: organization
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-13"
+  - title: "ENEOS公式アプリサービス再開のお知らせ"
+    publisher: ENEOS
+    url: https://www.eneos.co.jp/announcement/20261126.html
+    kind: organization
+    publishedOn: "2026-11-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

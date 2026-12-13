@@ -1,0 +1,84 @@
+id: 2026-10-23-point-vision
+organization: point-vision
+title:
+  de: Unbefugter Zugriff auf die Terminverwaltung der Augenarztzentren Point Vision
+  en: Unauthorized access to the appointment management of the ophthalmology centres Point Vision
+summary:
+  de: >-
+    Die französische Gruppe von Augenarztzentren Point Vision informierte
+    Patienten per E-Mail, dass ein Dienstleister für die Terminverwaltung
+    Opfer eines Cyberangriffs wurde. Nach Angaben des Unternehmens ermöglichte
+    die Ausnutzung einer Schwachstelle in den Lösungen dieses Dienstleisters
+    einer unbefugten Person, auf die IT-Umgebung von Point Vision für die
+    Terminverwaltung zuzugreifen und Datenbanken mit personenbezogenen Daten
+    herunterzuladen. Betroffen sind Name und Vorname, Geburtsdatum, bei der
+    Terminbuchung angegebene Kontaktdaten sowie bestimmter Schriftverkehr zu
+    Terminen. Ein Zugriff auf Passwörter und Termingründe lässt sich demnach
+    nicht ausschließen, weil ein Teil der Spuren des Angreifers gelöscht
+    wurde. Die Systeme mit den Patientenakten sind nach Angaben des
+    Unternehmens getrennt; ein unbefugter Zugriff darauf wurde nicht
+    festgestellt. Bonjour la fuite führt die Mitteilung unter dem 23. Oktober
+    2026.
+  en: >-
+    The French group of ophthalmology centres Point Vision informed patients
+    by email that a service provider for appointment management had been the
+    victim of a cyberattack. According to the company, the exploitation of a
+    vulnerability in this provider's solutions allowed an unauthorized person
+    to access Point Vision's IT environment for appointment management and to
+    download databases containing personal data. Last and first name, date of
+    birth, contact details given when booking an appointment and certain
+    correspondence about appointments are affected. According to the company,
+    access to passwords and reasons for appointments cannot be ruled out
+    because part of the attacker's traces was deleted. According to the
+    company, the systems holding the medical records are separate; no
+    unauthorized access to them was found. Bonjour la fuite lists the notice
+    under 23 October 2026.
+disclosedOn: "2026-10-23"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die E-Mail nennt weder den Dienstleister noch die Zahl der Betroffenen
+      noch den Zeitpunkt des Zugriffs und trägt im wiedergegebenen
+      Bildschirmfoto kein Datum; der Tag der Bekanntgabe folgt Bonjour la
+      fuite. Die betroffene Software blieb laut der E-Mail abgeschaltet, für
+      die Terminbuchung wird eine andere Lösung genutzt. Bonjour la fuite führt
+      unter dem 15. September 2026 eine frühere Mitteilung von Point Vision zu
+      einem Cyberangriff auf denselben nicht genannten Dienstleister; sie
+      betraf Daten in der Umgebung des Dienstleisters, darunter
+      Sozialversicherungsnummern. Ob beide Mitteilungen denselben Angriff
+      betreffen, sagen die Quellen nicht. Auf der Website des Unternehmens fand
+      sich bei der Prüfung kein Hinweis.
+    en: >-
+      The email names neither the provider nor the number of people affected
+      nor the time of the access and carries no date in the reproduced
+      screenshot; the day of disclosure follows Bonjour la fuite. According to
+      the email, the affected software remained switched off and another
+      solution is used for booking appointments. Under 15 September 2026,
+      Bonjour la fuite lists an earlier notice by Point Vision about a
+      cyberattack on the same unnamed provider; it concerned data in the
+      provider's environment, including social security numbers. The sources
+      do not say whether both notices concern the same attack. The company's
+      website carried no notice at the time of review.
+sources:
+  - title: "Bonjour la fuite: Point Vision (Bildschirmfoto, 23. Oktober 2026)"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/point-vision-2.png
+    kind: researcher
+    publishedOn: "2026-10-23"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: Point Vision (Bildschirmfoto, 15. September 2026)"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/point-vision.png
+    kind: researcher
+    publishedOn: "2026-09-15"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

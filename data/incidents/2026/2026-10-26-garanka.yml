@@ -1,0 +1,79 @@
+id: 2026-10-26-garanka
+organization: garanka
+title:
+  de: Cyberangriff auf den Heizungswartungsdienst Garanka mit Abzug von Kundendaten
+  en: Cyberattack on the heating maintenance company Garanka with extraction of customer data
+summary:
+  de: >-
+    Das französische Unternehmen Garanka, das Heizungsanlagen wartet, repariert
+    und installiert, bestätigte laut Cyberattaque.org am 26. Oktober 2026 in
+    einer Mitteilung auf seiner Website, Ziel eines Cyberangriffs geworden zu
+    sein, und isolierte vorsorglich alle seine IT-Systeme. Die üblichen
+    Kommunikationswege waren nach Angaben des Unternehmens nicht verfügbar,
+    geplante Wartungs- und Installationstermine konnten verschoben werden. In
+    einem bei Bonjour la fuite wiedergegebenen Kundenschreiben vom 9. November
+    2026 erklärte Garanka, der Angreifer habe personenbezogene Daten von
+    Kunden heruntergeladen, darunter Namen, Kontaktdaten und Angaben zur
+    Heizungsanlage und zu Serviceleistungen, in einzelnen Fällen auch
+    Rechnungen und Zahlungsinformationen; Bankkartendaten seien nicht
+    abgeflossen. Das Unternehmen erstattete nach eigenen Angaben Strafanzeige
+    und meldete den Vorfall der Datenschutzbehörde CNIL.
+  en: >-
+    According to Cyberattaque.org, the French company Garanka, which
+    maintains, repairs and installs heating systems, confirmed on 26 October
+    2026 in a notice on its website that it had been the target of a
+    cyberattack and isolated all its IT systems as a precaution. According to
+    the company, the usual communication channels were unavailable and
+    scheduled maintenance and installation appointments could be postponed. In
+    a customer letter dated 9 November 2026 and reproduced by Bonjour la
+    fuite, Garanka stated that the attacker had downloaded personal data of
+    customers, including names, contact details and information on the heating
+    system and on services, and in isolated cases also invoices and payment
+    information; no bank card data was exfiltrated. By its own account, the
+    company filed a criminal complaint and notified the data protection
+    authority CNIL.
+disclosedOn: "2026-10-26"
+attackTypes: [other, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Art des Angriffs nennen die Quellen nicht; Garanka erwähnt laut
+      Cyberattaque.org weder Ransomware noch Verschlüsselung oder eine
+      Lösegeldforderung, und das Portal fand kein Bekennerschreiben. Den
+      Zeitpunkt des Angriffs und seiner Entdeckung nennt das Unternehmen nicht.
+      Eine erste Mitteilung auf der Website sprach laut dem Portal nur von
+      einem „Vorfall“; ihr Datum ist nicht belegt, als Veröffentlichungstag
+      gilt der Bericht vom 26. Oktober 2026. Die Zahl der betroffenen Kunden
+      und die Dauer der Störung nennen die Quellen nicht. Auf garanka.fr fand
+      sich bei der Prüfung keine Mitteilung mehr.
+    en: >-
+      The sources do not state the type of attack; according to
+      Cyberattaque.org, Garanka mentions neither ransomware nor encryption nor
+      a ransom demand, and the outlet found no claim of responsibility. The
+      company does not state when the attack took place or was discovered.
+      According to the outlet, a first notice on the website spoke only of an
+      "incident"; its date is not documented, and the report of 26 October
+      2026 is taken as the day of disclosure. The sources do not state the
+      number of affected customers or the duration of the disruption. The
+      website garanka.fr no longer carried a notice at the time of review.
+sources:
+  - title: "Garanka : une cyberattaque contraint l'entreprise à isoler tous ses systèmes informatiques"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/garanka-une-cyberattaque-contraint-lentreprise-a-isoler-tous-ses-systemes-informatiques/
+    kind: media
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: Garanka"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/garanka.png
+    kind: researcher
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

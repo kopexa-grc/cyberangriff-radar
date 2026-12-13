@@ -1,0 +1,54 @@
+id: 2026-11-20-deepl
+organization: deepl
+title:
+  de: Unbefugter Zugriff auf API-Schlüssel von Kunden
+  en: Unauthorized access to customers' API keys
+summary:
+  de: >-
+    Der Übersetzungsdienst DeepL informierte Kunden am 20. November 2026 per
+    E-Mail über einen Sicherheitsvorfall, wie Borns IT- und Windows-Blog unter
+    Wiedergabe der E-Mail berichtet. Demnach ermöglichte ein Fehler in der
+    Berechtigungsprüfung des Dienstes zur Kontoverwaltung zwischen dem 18. und
+    dem 20. November 2026 einem registrierten Nutzer, API-Schlüssel anderer
+    Kunden einzusehen. Laut der E-Mail behob DeepL den Fehler am 20. November
+    2026, sperrte den Zugang der unbefugten Partei und deaktivierte die
+    Schlüssel, die diese gelesen oder verwendet hatte. Passwörter und
+    Zahlungsdaten waren laut der E-Mail nicht betroffen.
+  en: >-
+    The translation service DeepL informed customers by email on 20 November
+    2026 about a security incident, as Borns IT- und Windows-Blog reports,
+    reproducing the email. According to it, a flaw in the permission check of
+    the account management service allowed a registered user to view API keys
+    of other customers between 18 and 20 November 2026. According to the
+    email, DeepL fixed the flaw on 20 November 2026, blocked the access of the
+    unauthorized party and disabled the keys that party had read or used.
+    According to the email, passwords and payment details were not exposed.
+disclosedOn: "2026-11-20"
+occurred:
+  from: "2026-11-18"
+  to: "2026-11-20"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden und Schlüssel nennt die Quelle nicht.
+      Laut der wiedergegebenen E-Mail können offengelegte Schlüssel ausprobiert
+      worden sein; die Untersuchung lief noch. Eine öffentliche Mitteilung von
+      DeepL lag bei der Prüfung nicht vor, die Angaben stammen aus der im Blog
+      zitierten Kunden-E-Mail.
+    en: >-
+      The source does not state the number of affected customers and keys.
+      According to the reproduced email, exposed keys may have been tried; the
+      investigation was still ongoing. No public statement by DeepL was
+      available at the time of review; the information comes from the customer
+      email quoted in the blog.
+sources:
+  - title: "Sicherheitsvorfälle bei dedoles (Online-Shop), Cleverbridge und Deepl (Übersetzer)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/23/sicherheitsvorfaelle-bei-dedoles-online-shop-und-deepl-uebersetzer/
+    kind: media
+    publishedOn: "2026-11-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

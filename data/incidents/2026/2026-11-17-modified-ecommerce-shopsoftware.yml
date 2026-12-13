@@ -1,0 +1,59 @@
+id: 2026-11-17-modified-ecommerce-shopsoftware
+organization: modified-ecommerce-shopsoftware
+title:
+  de: Unbefugter Zugriff auf Forum, Wiki und Service-Shop und Schadcode im Newsfeed
+  en: Unauthorized access to forum, wiki and service shop and malicious code in the newsfeed
+summary:
+  de: >-
+    Der Anbieter der Shopsoftware modified informierte laut Borns IT- und
+    Windows-Blog registrierte Nutzer seines Support-Forums mit einer E-Mail
+    mit Stand vom 17. November 2026 über einen Sicherheitsvorfall. Demnach
+    griffen Angreifer über eine Sicherheitslücke in MediaWiki auf die
+    IT-Infrastruktur aus Forum, Wiki und Service-Shop zu. Am 15. November 2026
+    wurde zwischen 14:24 und 15:59 Uhr Schadcode in den Newsfeed
+    eingeschleust, den der Adminbereich der modified Shops abruft; Shops, in
+    deren Adminbereich sich in diesem Zeitraum jemand angemeldet hat, gelten
+    als kompromittiert. Die Auswertung der Logdateien zeigt laut der E-Mail
+    einen umfangreichen Abruf der Forumsdatenbank. Der Anbieter schaltete den
+    betroffenen Server und das Forum ab.
+  en: >-
+    According to Borns IT- und Windows-Blog, the provider of the shop software
+    modified informed registered users of its support forum about a security
+    incident in an email dated 17 November 2026. According to the email,
+    attackers used a vulnerability in MediaWiki to access the IT
+    infrastructure consisting of forum, wiki and service shop. On 15 November
+    2026, between 14:24 and 15:59, malicious code was injected into the
+    newsfeed that the admin area of modified shops retrieves; shops whose
+    admin area someone logged into during this period are considered
+    compromised. According to the email, the analysis of the log files shows
+    an extensive retrieval of the forum database. The provider shut down the
+    affected server and the forum.
+disclosedOn: "2026-11-17"
+occurred:
+  from: "2026-11-15"
+attackTypes: [unauthorized-access, data-breach, supply-chain]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Welche Daten genau betroffen sind, wurde laut der E-Mail noch geprüft.
+      Möglich betroffen sind Nutzername, E-Mail-Adresse, Hashwert des
+      Passworts, IP-Adressen und Beiträge der Forumsnutzer. Zahlen zu
+      betroffenen Nutzern oder Shops nennt die Quelle nicht. Hinweise auf eine
+      Lücke in der Shopsoftware selbst gab es laut dem Bericht nicht.
+    en: >-
+      According to the email, exactly which data is affected was still being
+      examined. Username, email address, password hash, IP addresses and
+      posts of forum users may be affected. The source gives no figures on
+      affected users or shops. According to the report, there were no
+      indications of a flaw in the shop software itself.
+sources:
+  - title: "Sicherheitsvorfall bei modified-shop.org (16. Nov. 2026)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/18/sicherheitsvorfall-bei-modified-shop-org-16-nov-2026/
+    kind: media
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

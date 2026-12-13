@@ -1,0 +1,90 @@
+id: 2026-10-31-securitize-japan
+organization: securitize-japan
+title:
+  de: Unbefugter Zugriff auf einen SaaS-Dienst von Securitize Japan für die Wertpapierplattform von NTT DATA
+  en: Unauthorized access to a Securitize Japan SaaS service used by NTT DATA's securities platform
+summary:
+  de: >-
+    NTT DATA teilte am 31. Oktober 2026 mit, dass es seinen Dienst
+    STdirectServices nach einem unbefugten Zugriff Dritter auf einen
+    SaaS-Dienst eines Auftragnehmers ausgesetzt hat. Am 2. November 2026
+    nannte NTT DATA Securitize Japan als Auftragnehmer: Am 29. Oktober 2026
+    sei über eine Schwachstelle der Authentifizierungsfunktion ein
+    Administratorzugang erlangt und Information aus dem System entwendet
+    worden. Nach Angaben von NTT DATA sind personenbezogene Daten von 111
+    Anleihekäufern zweier Emittenten und von 2.678 Anleihekäufern eines
+    weiteren Emittenten abgeflossen; die Zahl betroffener Systemnutzer bei
+    Emittenten und Finanzinstituten wird noch untersucht. Kintetsu Group
+    Holdings informierte am 31. Oktober 2026 über 2.678 möglicherweise
+    betroffene Käufer seiner 135. unbesicherten Anleihe.
+  en: >-
+    NTT DATA announced on 31 October 2026 that it had suspended its service
+    STdirectServices following unauthorized third-party access to a SaaS
+    service of a contractor. On 2 November 2026, NTT DATA named Securitize
+    Japan as the contractor: on 29 October 2026, administrator access was
+    obtained via a vulnerability in the authentication function and
+    information was taken from the system. According to NTT DATA, personal
+    data of 111 bond buyers of two issuers and of 2,678 bond buyers of a
+    further issuer leaked; the number of affected system users at issuers and
+    financial institutions is still being investigated. Kintetsu Group
+    Holdings informed on 31 October 2026 about 2,678 possibly affected buyers
+    of its 135th unsecured bond.
+disclosedOn: "2026-10-31"
+occurred:
+  from: "2026-10-29"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine eigene Mitteilung von Securitize Japan lag nicht vor; alle Angaben
+      stammen von NTT DATA und Kintetsu Group Holdings. NTT DATA nennt 111
+      Anleihekäufer zweier Emittenten (Name, Anschrift, Telefonnummer,
+      E-Mail-Adresse, Geschlecht, Geburtsdatum) und 2.678 Anleihekäufer eines
+      Emittenten (Name in Katakana, gekaufte Stückzahl, E-Mail-Adresse); die
+      Zahl der betroffenen Nutzer bei Emittenten und Finanzinstituten (Name,
+      E-Mail-Adresse) stand noch nicht fest, eine Gesamtzahl gibt es daher
+      nicht. Kintetsu nennt für seine 2.678 Fälle Name und Kaufbetrag und
+      spricht von einem möglichen Abfluss. Securitize Japan stellte den Dienst
+      laut NTT DATA ein und sperrte den Zugriffsweg; ein Missbrauch der Daten
+      war am 2. November 2026 nicht bekannt.
+    en: >-
+      No statement by Securitize Japan itself was available; all information
+      comes from NTT DATA and Kintetsu Group Holdings. NTT DATA states 111
+      bond buyers of two issuers (name, address, telephone number, email
+      address, gender, date of birth) and 2,678 bond buyers of one issuer
+      (name in katakana, quantity purchased, email address); the number of
+      affected users at issuers and financial institutions (name, email
+      address) had not yet been determined, so there is no total. Kintetsu
+      states name and purchase amount for its 2,678 cases and speaks of a
+      possible leak. According to NTT DATA, Securitize Japan stopped the
+      service and blocked the access route; no misuse of the data was known
+      as of 2 November 2026.
+related:
+  - organization: ntt-data
+    role: customer
+  - organization: kintetsu-group-holdings
+    role: customer
+sources:
+  - title: "STdirectServicesのサービス停止についてのお知らせ（第2報）"
+    publisher: NTT DATA
+    url: https://www.nttdata.com/global/ja/news/release/2026/110200
+    kind: related-party
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+  - title: "STdirectServicesのサービス停止についてのお知らせ"
+    publisher: NTT DATA
+    url: https://www.nttdata.com/global/ja/news/release/2026/103101
+    kind: related-party
+    publishedOn: "2026-10-31"
+    accessedOn: "2026-12-13"
+  - title: "外部サービスへの不正アクセスによる投資家様情報漏えいの可能性について（第135回無担保社債をご購入された投資家様情報）"
+    publisher: Kintetsu Group Holdings
+    url: https://files.microcms-assets.io/assets/b5bb8ced8fa1487390ad071605410061/3d5fea5cb2814f86a6e7f89d5aec14a0/20261031hd.pdf
+    kind: related-party
+    publishedOn: "2026-10-31"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

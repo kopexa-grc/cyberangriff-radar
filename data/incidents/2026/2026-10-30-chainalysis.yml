@@ -1,0 +1,68 @@
+id: 2026-10-30-chainalysis
+organization: chainalysis
+title:
+  de: Unbefugter Zugriff auf Systeme und interne Werkzeuge von Chainalysis
+  en: Unauthorized access to systems and internal tools of Chainalysis
+summary:
+  de: >-
+    Chainalysis teilte am 30. Oktober 2026 mit, einen externen Akteur entdeckt
+    zu haben, der sich mit „offensive agentic techniques“ unbefugt Zugriff auf
+    Systeme und interne Werkzeuge des Unternehmens verschafft hatte. Zunächst
+    nannte das Unternehmen Benutzerkennungen, vollständige Namen,
+    E-Mail-Adressen und Rollenbezeichnungen von Kunden als betroffen. Am 4.
+    November 2026 erklärte Chainalysis, dass Namen, Benutzernamen,
+    Passwort-Hashes und aktive Tokens aller Nutzer einem böswilligen Akteur
+    offengelegt wurden und dass ein „On-Path-Angriff“ einen Teil der
+    Kundenpasswörter offengelegt hat. Das Unternehmen nahm zwischen dem 2. und
+    4. November mehrere Produkte vom Netz und stellte sie bis zum 10. November
+    wieder bereit; Kunden mussten Passwörter und API-Schlüssel zurücksetzen.
+    Nach Angaben des Unternehmens gibt es keine Hinweise auf einen Zugriff auf
+    Ermittlungsdaten.
+  en: >-
+    Chainalysis announced on 30 October 2026 that it had detected an external
+    actor using "offensive agentic techniques" to gain unauthorized access to
+    the company's systems and internal tools. Initially the company named
+    customer user IDs, full names, email addresses and role labels as affected.
+    On 4 November 2026, Chainalysis stated that names, usernames, password
+    hashes and live tokens of all users were exposed to a malicious actor and
+    that an "on-path attack" exposed a subset of customer passwords. The
+    company took several products offline between 2 and 4 November and
+    restored them by 10 November; customers had to reset passwords and API
+    keys. According to the company, there is no evidence that investigations
+    data was accessed.
+disclosedOn: "2026-10-30"
+occurred:
+  from: "2026-10"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine Zahl der betroffenen Nutzer nennt das Unternehmen nicht; laut
+      Mitteilung sind alle Chainalysis-Nutzer betroffen. Reactor und Data
+      Solutions wurden am 2. November 2026 vom Netz genommen, KYT und
+      Address Screening am 4. November; Reactor, KYT und Address Screening
+      waren am 7. November wieder verfügbar, Data Solutions am 10. November.
+      Einen Täter nennt das Unternehmen nicht.
+    en: >-
+      The company does not give a number of affected users; according to its
+      notice, all Chainalysis users are affected. Reactor and Data Solutions
+      were taken offline on 2 November 2026, KYT and Address Screening on 4
+      November; Reactor, KYT and Address Screening were available again on 7
+      November, Data Solutions on 10 November. The company does not name a
+      perpetrator.
+sources:
+  - title: "Updated Nov 10: Chainalysis Security Incident Information"
+    publisher: Chainalysis
+    url: https://www.chainalysis.com/blog/security-incident-october-30/
+    kind: organization
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+  - title: "Data Breach Roundup (Nov 6 - Nov 12, 2026)"
+    publisher: Privacy Guides
+    url: https://www.privacyguides.org/news/2026/11/13/data-breach-roundup-nov-6-12-2026/
+    kind: media
+    publishedOn: "2026-11-13"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,65 @@
+id: 2026-10-16-nikkei
+organization: nikkei
+title:
+  de: Unbefugter Zugriff auf einen Cloud-Dienst für die Systementwicklung
+  en: Unauthorized access to a cloud service used for system development
+summary:
+  de: >-
+    Der japanische Medienkonzern Nikkei teilte am 16. Oktober 2026 mit, dass
+    Unbefugte auf einen Cloud-Dienst zugegriffen haben, den das Unternehmen
+    für die Systementwicklung nutzt, und rund 1,83 Millionen personenbezogene
+    Datensätze abgeflossen sind. Nach Angaben des Unternehmens wurden die
+    Zugangsdaten für den Cloud-Dienst auf nicht näher bekannte Weise
+    gestohlen; der Zugriff erfolgte am 7. Oktober 2026 zwischen dem frühen
+    Morgen und dem Vormittag. Rund 150.000 Datensätze enthalten mindestens
+    eine der Angaben Name, E-Mail-Adresse, Anschrift, Telefonnummer oder
+    Geburtsdatum, rund 1,68 Millionen nur Kennungen, die für sich genommen
+    keine Person identifizieren. Kreditkartendaten sind nicht enthalten.
+    Nikkei sperrte die Zugangsdaten und meldete den Vorfall am 11. Oktober
+    der japanischen Datenschutzkommission.
+  en: >-
+    The Japanese media group Nikkei announced on 16 October 2026 that
+    unauthorized parties had accessed a cloud service the company uses for
+    system development and that about 1.83 million personal data records had
+    been leaked. According to the company, the credentials for the cloud
+    service were stolen by unspecified means; the access took place on 7
+    October 2026 between the early hours and the morning. About 150,000
+    records contain at least one of name, email address, postal address,
+    phone number or date of birth, and about 1.68 million contain only
+    identifiers that do not identify a person on their own. Credit card data
+    is not included. Nikkei invalidated the credentials and reported the
+    incident to Japan's Personal Information Protection Commission on 11
+    October.
+disclosedOn: "2026-10-16"
+occurred:
+  from: "2026-10-07"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Nikkei nennt rund 1,83 Millionen Datensätze; alle Zahlen sind gerundet
+      und geben den Stand vom 16. Oktober 2026 wieder, die Untersuchung des
+      Umfangs dauerte an. Von den rund 150.000 Datensätzen mit Personenangaben
+      enthalten rund 120.000 eine E-Mail-Adresse. Folgeschäden, einen
+      Systemausfall oder eine Manipulation von Daten hat das Unternehmen nach
+      eigenen Angaben nicht festgestellt. Den Anbieter des Cloud-Dienstes
+      nennt die Mitteilung nicht.
+    en: >-
+      Nikkei states about 1.83 million records; all figures are rounded and
+      reflect the status as of 16 October 2026, and the investigation of the
+      scope was ongoing. Of the roughly 150,000 records with personal details,
+      about 120,000 contain an email address. According to the company, no
+      secondary harm, no system outage and no alteration of data have been
+      detected. The notice does not name the provider of the cloud service.
+sources:
+  - title: "不正アクセスによる個人情報漏洩について"
+    publisher: Nikkei
+    url: https://www.nikkei.co.jp/nikkeiinfo/news/information/1561.html
+    kind: organization
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

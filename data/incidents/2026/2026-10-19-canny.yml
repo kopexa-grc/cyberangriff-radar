@@ -1,0 +1,57 @@
+id: 2026-10-19-canny
+organization: canny
+title:
+  de: Unbefugter Zugriff auf Unternehmenskundendaten von Canva beim Dienstleister Canny
+  en: Unauthorized access to Canva enterprise customer records at the provider Canny
+summary:
+  de: >-
+    Canva bestätigte am 19. Oktober 2026 gegenüber Cyber Daily einen
+    Datenvorfall beim Drittanbieter-Werkzeug Canny. Nach Angaben von Canva
+    ermöglichte der unbefugte Zugriff auf Canny den Zugriff auf einige
+    Datensätze von Unternehmenskunden mit geschäftlichen Kontaktdaten und
+    üblichen Geschäftsunterlagen. Canvas eigene Plattform und Systeme wurden
+    nach Angaben des Unternehmens nicht kompromittiert; Konten, Passwörter und
+    Designs seien sicher. Canva entzog Canny den Zugang und informierte
+    betroffene Kunden. Die Gruppe Seven Deadly Sins hatte Canva am 16. Oktober
+    2026 auf ihrer Leak-Seite aufgeführt.
+  en: >-
+    On 19 October 2026, Canva confirmed to Cyber Daily a data incident at the
+    third-party tool Canny. According to Canva, the unauthorized access to
+    Canny allowed access to some enterprise customer records containing
+    business contact details and routine business documentation. According to
+    the company, Canva's own platform and systems were not compromised;
+    accounts, passwords and designs remain secure. Canva removed Canny's
+    access and informed affected customers. The group Seven Deadly Sins had
+    listed Canva on its leak site on 16 October 2026.
+disclosedOn: "2026-10-19"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Eine Zahl der betroffenen Datensätze nennt Canva nicht. Die Angreifer
+      behaupten laut Cyber Daily, mehr als 2 Millionen Salesforce-Datensätze,
+      Lizenzbestellungen und Rechnungs-PDFs erbeutet und an einen privaten
+      Käufer verkauft zu haben; diese Angaben sind nicht bestätigt. Eine
+      Stellungnahme von Canny enthält der Bericht nicht, den Zeitpunkt des
+      Zugriffs nennt er nicht.
+    en: >-
+      Canva gives no number of affected records. According to Cyber Daily, the
+      attackers claim to have obtained more than 2 million Salesforce records,
+      license orders and billing PDFs and to have sold them to a private
+      buyer; these claims are unverified. The report contains no statement
+      from Canny and does not state when the access took place.
+actor:
+  name: Seven Deadly Sins
+  attributedBy: Seven Deadly Sins (own claim on its leak site), as reported by Cyber Daily
+related:
+  - organization: canva
+    role: customer
+sources:
+  - title: "Exclusive: Aussie software giant Canva confirms third-party data incident"
+    publisher: Cyber Daily
+    url: https://www.cyberdaily.au/security/14317-exclusive-aussie-software-giant-canva-confirms-third-party-data-incident
+    kind: media
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

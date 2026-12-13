@@ -1,0 +1,59 @@
+id: 2026-11-28-jagex
+organization: jagex
+title:
+  de: Unbefugter Zugriff auf Systeme des RuneScape-Entwicklers Jagex
+  en: Unauthorized access to systems of RuneScape developer Jagex
+summary:
+  de: >-
+    Der britische Spieleentwickler Jagex teilte am 28. November 2026 mit, dass
+    er an diesem Tag einen unbefugten Zugriff auf einige seiner Systeme
+    festgestellt hat. Das Unternehmen nahm vorsorglich die Login-Server von
+    RuneScape vom Netz und setzte alle Authentifizierungs-Token zurück. Nach
+    Angaben von Jagex gehören E-Mail-Adressen, gehashte Passwörter und
+    Informationen zu Authenticator-Token zu den möglicherweise abgerufenen
+    Daten; Spielinformationen, Zahlungsdaten oder andere sensible Daten wurden
+    nach ersten Untersuchungen nicht offengelegt. Laut Help Net Security
+    erklärte Jagex am 30. November, der Vorfall sei eingedämmt und der
+    Zugangsweg gesichert.
+  en: >-
+    The British game developer Jagex announced on 28 November 2026 that it had
+    detected unauthorized access to some of its systems that day. As a
+    precaution, the company took the RuneScape login servers offline and reset
+    all authentication tokens. According to Jagex, the information potentially
+    accessed includes email addresses, hashed passwords and authenticator
+    token information; according to its initial investigations, no game
+    information, payment details or other sensitive data was exposed.
+    According to Help Net Security, Jagex said on 30 November that the
+    incident had been contained and the access route secured.
+disclosedOn: "2026-11-28"
+occurred:
+  from: "2026-11-28"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Anmeldung war nach Angaben von Jagex am 28. November 2026 rund 16
+      Stunden lang nicht möglich. Die Zahl der betroffenen Konten nennt das
+      Unternehmen nicht. In einem späteren Update schreibt Jagex, dass
+      E-Mail-Adressen offengelegt wurden.
+    en: >-
+      According to Jagex, logins were unavailable for roughly 16 hours on 28
+      November 2026. The company does not state the number of affected
+      accounts. In a later update, Jagex writes that email addresses were
+      exposed.
+sources:
+  - title: "November 28 Downtime"
+    publisher: Jagex
+    url: https://rs.runescape.com/news/19735-november-28-downtime
+    kind: organization
+    publishedOn: "2026-11-28"
+    accessedOn: "2026-12-13"
+  - title: "RuneScape maker Jagex confirms breach, resets authentication tokens"
+    publisher: Help Net Security
+    url: https://www.helpnetsecurity.com/2026/11/30/runescape-disruption-data-breach/
+    kind: media
+    publishedOn: "2026-11-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

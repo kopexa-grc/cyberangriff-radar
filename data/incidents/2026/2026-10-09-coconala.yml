@@ -1,0 +1,54 @@
+id: 2026-10-09-coconala
+organization: coconala
+title:
+  de: Unbefugter Zugriff auf den Coconala Skill Market
+  en: Unauthorized access to the Coconala Skill Market
+summary:
+  de: >-
+    Der japanische Plattformbetreiber Coconala teilte am 9. Oktober 2026 mit,
+    dass ein Dritter unbefugt auf den Dienst „Coconala Skill Market“
+    zugegriffen hat und personenbezogene Daten von Mitgliedern abgeflossen
+    sind. Nach Angaben des Unternehmens wurde der Zugriff am 8. Oktober 2026
+    zweimal festgestellt und am selben Tag unterbunden. Abgeflossen sind 449
+    Lebensläufe und 1.845 Unterlagen zum beruflichen Werdegang eines Teils der
+    Mitglieder, die solche Unterlagen hinterlegt hatten. Kreditkartendaten und
+    Passwörter sind nach Angaben des Unternehmens nicht betroffen; eine
+    Veröffentlichung oder ein Missbrauch der Daten war ihm nicht bekannt.
+  en: >-
+    The Japanese platform operator Coconala announced on 9 October 2026 that a
+    third party had gained unauthorized access to the "Coconala Skill Market"
+    service and that personal data of members had leaked. According to the
+    company, the access was detected twice on 8 October 2026 and was blocked
+    on the same day. 449 résumés and 1,845 career history documents of some of
+    the members who had stored such documents were taken. According to the
+    company, credit card data and passwords are not affected; it was not aware
+    of any publication or misuse of the data.
+disclosedOn: "2026-10-09"
+occurred:
+  from: "2026-10-08"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen nennt 449 Lebensläufe und 1.845 Unterlagen zum
+      beruflichen Werdegang; die Zahl der betroffenen Personen nennt es nicht.
+      Die Ursache nennt die Mitteilung nicht; sie erwähnt lediglich, dass das
+      betroffene System am 8. Oktober erneut auf Schwachstellen geprüft und
+      gehärtet wurde. Andere Dienste des Unternehmens waren nach dessen
+      Angaben nicht betroffen.
+    en: >-
+      The company states 449 résumés and 1,845 career history documents; it
+      does not give the number of people affected. The notice does not state
+      the cause; it only mentions that the affected system was rechecked for
+      vulnerabilities and hardened on 8 October. According to the company, its
+      other services were not affected.
+sources:
+  - title: "「ココナラスキルマーケット」への不正アクセスによる個人情報漏洩に関するお詫びとお知らせ"
+    publisher: Coconala
+    url: https://coconala.co.jp/news-20261009/
+    kind: organization
+    publishedOn: "2026-10-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

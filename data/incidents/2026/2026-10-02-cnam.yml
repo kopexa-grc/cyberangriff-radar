@@ -1,0 +1,75 @@
+id: 2026-10-02-cnam
+organization: cnam
+title:
+  de: Datenabfluss am Conservatoire national des arts et métiers (Cnam)
+  en: Data leak at the Conservatoire national des arts et métiers (Cnam)
+summary:
+  de: >-
+    Cyberattaque.org berichtete am 2. Oktober 2026, dass ein Akteur namens
+    Syrv4x am selben Tag eine dem Conservatoire national des arts et métiers
+    (Cnam) zugeschriebene Datenbank zum Verkauf angeboten und einen Auszug
+    aus der Anwendung ADAGE mit Profilen von Lehrenden veröffentlicht hat; das
+    Cnam hatte dies zu diesem Zeitpunkt nicht öffentlich bestätigt. In einer
+    von Bonjour la fuite wiedergegebenen und unter dem 7. Oktober 2026
+    geführten E-Mail informierte das Cnam Teilnehmende seiner Lehrgänge über
+    einen digitalen Sicherheitsvorfall, der zu Datenabflüssen geführt hat.
+    Nach Angaben des Cnam können Name und Vorname, Geburtsdatum sowie
+    Geburtsdepartement und Geburtsort offengelegt worden sein; Bankdaten und
+    Kontaktdaten wurden demnach nicht offengelegt. Eine technische Analyse
+    zur Quelle des Abflusses lief laut der E-Mail noch.
+  en: >-
+    Cyberattaque.org reported on 2 October 2026 that an actor called Syrv4x
+    had on the same day offered for sale a database attributed to the
+    Conservatoire national des arts et métiers (Cnam) and published an
+    extract from the ADAGE application containing teacher profiles; the Cnam
+    had not publicly confirmed this at that time. In an email reproduced by
+    Bonjour la fuite and listed under 7 October 2026, the Cnam informed
+    participants of its courses about a digital security incident that led
+    to data leaks. According to the Cnam, surname and first name, date of
+    birth and department and town of birth may have been disclosed; bank
+    data and contact details were not disclosed. According to the email, a
+    technical analysis to identify the source of the leak was still under
+    way.
+disclosedOn: "2026-10-02"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Cnam nennt weder die Zahl der Betroffenen noch den Zeitpunkt oder
+      die Art des Angriffs. Die folgenden Zahlen sind Angaben des Akteurs
+      laut Cyberattaque.org: eine Datenbank mit 882.918 Zeilen und ein Auszug
+      aus ADAGE mit 15.984 angekündigten Profilen von Lehrenden, darunter
+      Kontaktdaten, Abschlüsse und beruflicher Werdegang. Die E-Mail des Cnam
+      erwähnt ADAGE und die Daten von Lehrenden nicht. Die Website des Cnam
+      konnte bei der Prüfung nicht abgerufen werden.
+    en: >-
+      The Cnam states neither the number of people affected nor the time or
+      type of the attack. The following figures are the actor's claims
+      according to Cyberattaque.org: a database of 882,918 rows and an
+      extract from ADAGE with 15,984 announced teacher profiles, including
+      contact details, degrees and professional background. The Cnam's email
+      does not mention ADAGE or teacher data. The Cnam's website could not be
+      retrieved during the review.
+actor:
+  name: Syrv4x
+  attributedBy: Syrv4x (own claim), as reported by Cyberattaque.org
+sources:
+  - title: "Cnam : près de 900 000 fiches et 16 000 profils d'enseignants en fuite"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/cyberattaque-cnam-pres-de-16-000-profils-denseignants-exposes-dans-une-fuite-de-donnees/
+    kind: media
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+  - title: "Cnam: E-Mail an Lehrgangsteilnehmende (Bildschirmfoto)"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/cnam-2.png
+    kind: researcher
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

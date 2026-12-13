@@ -1,0 +1,96 @@
+id: 2026-10-12-stadt-eichstaett
+organization: stadt-eichstaett
+title:
+  de: Ransomware-Angriff auf die Stadtverwaltung Eichstätt
+  en: Ransomware attack on the Eichstätt city administration
+summary:
+  de: >-
+    Die Stadt Eichstätt teilte am 12. Oktober 2026 mit, dass ihre Verwaltung
+    Opfer eines kriminellen Cyberangriffs wurde; die IT-Systeme wurden
+    weitgehend heruntergefahren, das Rathaus und seine Außenstellen für den
+    Besucherverkehr geschlossen. Am 22. Oktober 2026 erklärte die Stadt, es
+    handle sich um einen Ransomware-Angriff, bei dem die Angreifer in der Nacht
+    vom 8. auf den 9. Oktober Dateien und Systeme verschlüsselt und zuvor
+    Daten auf einen Server im Ausland kopiert hätten. Nach Angaben der Stadt
+    drangen die Angreifer höchstwahrscheinlich über eine Schwachstelle in der
+    Software eines Dienstleisters ein; eine ausdrückliche Lösegeldforderung
+    habe es nicht gegeben. Am 3. November 2026 teilte die Stadt mit, dass rund
+    1,4 Terabyte Daten kopiert wurden und davon auszugehen sei, dass auch
+    personenbezogene Daten darunter sind. Seit dem 23. November 2026 bietet
+    das Rathaus nach Angaben der Stadt wieder alle Dienstleistungen an.
+  en: >-
+    The city of Eichstätt announced on 12 October 2026 that its administration
+    had become the victim of a criminal cyberattack; most IT systems were shut
+    down, and the town hall and its branch offices were closed to visitors. On
+    22 October 2026, the city stated that it was a ransomware attack in which
+    the attackers had encrypted files and systems in the night from 8 to 9
+    October and had previously copied data to a server abroad. According to
+    the city, the attackers most likely got in through a vulnerability in the
+    software of a service provider; there was no explicit ransom demand. On 3
+    November 2026, the city announced that about 1.4 terabytes of data had
+    been copied and that it must be assumed that personal data is among them.
+    According to the city, the town hall has offered all services again since
+    23 November 2026.
+disclosedOn: "2026-10-12"
+occurred:
+  from: "2026-10-08"
+attackTypes: [ransomware, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Stadt nennt rund 1,4 Terabyte kopierte Daten in zwei Ordnern, gut ein
+      Viertel ihres Datenbestands von rund 5 Terabyte; den Inhalt des
+      kleineren Ordners (rund 400 GB) konnte die Forensik nicht
+      rekonstruieren. Eine Zahl betroffener Personen nennt die Stadt nicht.
+      Betroffen sein können nach ihren Angaben unter anderem Stamm-, Melde-
+      und Ausweisdaten, Finanz- und Steuerdaten einschließlich IBAN sowie
+      Daten der Volkshochschule; Standesamtsdaten sind nicht betroffen. Die
+      Software und ihren Anbieter nennt die Stadt nicht, eine Angreifergruppe
+      ebenfalls nicht. Eine Veröffentlichung der Daten war bis zur Mitteilung
+      vom 22. Oktober 2026 nicht erfolgt. Die Stadt meldete den Vorfall dem
+      Bayerischen Landesbeauftragten für den Datenschutz; Polizei und
+      Landeskriminalamt sind eingeschaltet. Die Stadtwerke Eichstätt sind
+      nach Angaben der Stadt nicht betroffen.
+    en: >-
+      The city states about 1.4 terabytes of copied data in two folders, a
+      good quarter of its data holdings of about 5 terabytes; the forensic
+      team could not reconstruct the contents of the smaller folder (about
+      400 GB). The city gives no number of affected people. According to the
+      city, master data, registration and ID data, financial and tax data
+      including IBANs and data of the adult education centre may be affected,
+      among others; civil registry data is not affected. The city names
+      neither the software and its vendor nor an attacker group. The data had
+      not been published by the time of the notice of 22 October 2026. The
+      city reported the incident to the Bavarian State Commissioner for Data
+      Protection; the police and the State Criminal Police Office are
+      involved. According to the city, Stadtwerke Eichstätt is not affected.
+sources:
+  - title: "Cyber-Attacke: Stadtverwaltung Eichstätt geschlossen und nur eingeschränkt erreichbar"
+    publisher: Stadt Eichstätt
+    url: https://www.eichstaett.de/aktuelles/cyber-attacke_stadtverwaltung-2841/
+    kind: organization
+    publishedOn: "2026-10-12"
+    accessedOn: "2026-12-13"
+  - title: "Cyber-Attacke auf Stadtverwaltung war kein gezielter Angriff"
+    publisher: Stadt Eichstätt
+    url: https://www.eichstaett.de/aktuelles/cyber-attacke_auf_stadtverwalt-2861/
+    kind: organization
+    publishedOn: "2026-10-22"
+    accessedOn: "2026-12-13"
+  - title: "Cyber-Attacke: Hacker/-innen erbeuteten mutmaßlich auch personenbezogene Daten"
+    publisher: Stadt Eichstätt
+    url: https://www.eichstaett.de/aktuelles/cyber-attacke_hacker-innen_erb-2883/
+    kind: organization
+    publishedOn: "2026-11-03"
+    accessedOn: "2026-12-13"
+  - title: "Cyber-Attacke: Rathaus bietet wieder alle Dienstleistungen an"
+    publisher: Stadt Eichstätt
+    url: https://www.eichstaett.de/aktuelles/cyber-attacke_rathaus_bietet_w-2899/
+    kind: organization
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,63 @@
+id: 2026-10-14-mandurah-ses
+organization: mandurah-ses
+title:
+  de: Unbefugter Zugriff auf einen Server des Mandurah SES
+  en: Unauthorized access to a server of Mandurah SES
+summary:
+  de: >-
+    Cyber Daily berichtete am 14. Oktober 2026 über einen
+    Cybersicherheitsvorfall beim Mandurah SES, einer Freiwilligeneinheit des
+    State Emergency Service im australischen Bundesstaat Western Australia.
+    Nach Angaben der Einheit hatte das WA Cyber Security Operations Centre
+    sie am 5. Oktober 2026 über einen unbefugten Zugriff auf einen Server
+    informiert, der ausschließlich historische Unterlagen aus der Zeit vor
+    2022 enthielt. Hinweise auf weitere betroffene Systeme gibt es demnach
+    nicht, der Einsatzbetrieb ist nicht beeinträchtigt. Die Einheit
+    kontaktiert betroffene frühere und aktuelle Mitglieder und teilte mit,
+    dass bis zum 13. Oktober 2026 weitere Daten im Internet veröffentlicht
+    wurden. Die Gruppe The Gentlemen führte die Einheit laut Cyber Daily auf
+    ihrer Leak-Seite.
+  en: >-
+    Cyber Daily reported on 14 October 2026 on a cyber security incident at
+    Mandurah SES, a volunteer unit of the State Emergency Service in the
+    Australian state of Western Australia. According to the unit, the WA
+    Cyber Security Operations Centre had notified it on 5 October 2026 of
+    unauthorized access to a server that held only historical records from
+    before 2022. According to the unit, there is no evidence that other
+    systems were affected, and operations are unaffected. The unit is
+    contacting affected past and present members and said that further data
+    had been published online by 13 October 2026. According to Cyber Daily,
+    the group The Gentlemen listed the unit on its leak site.
+disclosedOn: "2026-10-14"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Zahl der betroffenen Mitglieder und den Zeitpunkt des Zugriffs
+      nennt die Quelle nicht. The Gentlemen veröffentlichte laut Cyber Daily
+      mehrere komprimierte Sicherungsdateien und einen Sicherungsordner mit
+      historischen Einsatz- und Planungsdaten. Cyber Daily führt den Vorfall
+      als Ransomware-Angriff; die Einheit selbst spricht von einem
+      unbefugten Zugriff. Die Stellungnahme liegt nur über den Medienbericht
+      vor.
+    en: >-
+      The source does not state the number of affected members or when the
+      access took place. According to Cyber Daily, The Gentlemen published
+      several compressed backup files and a backup folder containing
+      historical operations and planning data. Cyber Daily lists the incident
+      as a ransomware attack; the unit itself speaks of unauthorized access.
+      The statement is available only through the media report.
+actor:
+  name: The Gentlemen
+  attributedBy: The Gentlemen (own claim on its leak site), as reported by Cyber Daily
+sources:
+  - title: "Exclusive: Mandurah SES confirms operations unaffected by ransomware attack"
+    publisher: Cyber Daily
+    url: https://www.cyberdaily.au/security/14294-exclusive-mandurah-ses-confirms-operations-unaffected-by-ransomware-attack
+    kind: media
+    publishedOn: "2026-10-14"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

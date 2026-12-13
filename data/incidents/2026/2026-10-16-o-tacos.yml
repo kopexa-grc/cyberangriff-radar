@@ -1,0 +1,74 @@
+id: 2026-10-16-o-tacos
+organization: o-tacos
+title:
+  de: Unbefugter Zugriff auf Lieferadressen von Kunden von O'Tacos
+  en: Unauthorized access to delivery addresses of O'Tacos customers
+summary:
+  de: >-
+    Die französische Schnellrestaurantkette O'Tacos bestätigte laut
+    Cyberattaque.org in einer Benachrichtigung an ihre Kunden einen
+    Sicherheitsvorfall vom 11. Oktober 2026. Nach Angaben des Unternehmens
+    nutzte eine unbefugte Person eine technische Schwäche aus, griff auf die
+    in der App gespeicherten Adressen zu und fertigte eine Kopie an. Betroffen
+    sind Lieferadressen und ihr Standort, die zugehörigen Telefonnummern sowie
+    Freitextangaben wie Adressbezeichnungen und Lieferhinweise. Am 16. Oktober
+    2026 bot ein Angreifer mit dem Pseudonym Angel_Batista dem Bericht zufolge
+    334.474 Zeilen zum Verkauf an. Die Zahl der betroffenen Kunden nannte
+    O'Tacos nicht.
+  en: >-
+    According to Cyberattaque.org, the French fast-food chain O'Tacos
+    confirmed a security incident of 11 October 2026 in a notification to its
+    customers. According to the company, an unauthorized person exploited a
+    technical weakness, accessed the addresses stored in the app and obtained
+    a copy. Delivery addresses and their location, the associated phone
+    numbers and free-text entries such as address names and delivery
+    instructions are affected. According to the report, an attacker using the
+    alias Angel_Batista offered 334,474 lines for sale on 16 October 2026.
+    O'Tacos did not state the number of affected customers.
+disclosedOn: "2026-10-16"
+occurred:
+  from: "2026-10-11"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von 334.474 Zeilen für den Zeitraum vom 10. März 2023 bis zum
+      11. Oktober 2026 ist eine Behauptung des Angreifers; laut
+      Cyberattaque.org entspricht sie nicht 334.474 verschiedenen Personen.
+      O'Tacos nennt weder den beteiligten Dienstleister noch die genaue Art
+      der Schwäche. Die Kundenbenachrichtigung lag bei der Prüfung nicht im
+      Original vor, ihr Datum nennt der Bericht nicht. Bonjour la fuite führt
+      den Vorfall unter dem 11. Oktober 2026.
+    en: >-
+      The figure of 334,474 lines for the period from 10 March 2023 to 11
+      October 2026 is a claim by the attacker; according to Cyberattaque.org
+      it does not correspond to 334,474 distinct persons. O'Tacos names
+      neither the service provider involved nor the exact nature of the
+      weakness. The customer notification was not available in the original
+      at the time of review, and the report does not give its date. Bonjour
+      la fuite lists the incident under 11 October 2026.
+actor:
+  name: Angel_Batista
+  attributedBy: Angel_Batista (own claim), as reported by Cyberattaque.org
+sources:
+  - title: "Cyberattaque d'O'Tacos : 334 474 adresses de livraison avec codes d'accès en fuite"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/cyberattaque-dotacos-334-474-adresses-de-livraison-avec-codes-dacces-en-fuite/
+    kind: media
+    publishedOn: "2026-10-17"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattaques du 17 octobre : des pirates revendiquent des millions de données françaises"
+    publisher: Solutions Numériques
+    url: https://www.solutions-numeriques.com/cyberattaques-du-17-octobre-des-pirates-revendiquent-des-millions-de-donnees-francaises/
+    kind: media
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: O'Tacos"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

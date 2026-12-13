@@ -1,0 +1,76 @@
+id: 2026-11-03-azoza
+organization: azoza
+title:
+  de: Unbefugter Zugriff auf einen Dateiserver und Abfluss personenbezogener Daten
+  en: Unauthorized access to a file server and exfiltration of personal data
+summary:
+  de: >-
+    Der südafrikanische Assistance-Dienstleister AZOZA veröffentlichte am 3.
+    November 2026 eine auf den 2. November datierte Mitteilung, wonach ein
+    unbefugter Dritter Zugriff auf einen älteren Dateiserver erlangt hat. Nach
+    Angaben des Unternehmens bestätigte die forensische Untersuchung, dass
+    Dateien eingesehen und abgezogen wurden. Sie enthalten unter anderem Namen,
+    Ausweisnummern, Kontaktdaten, Policennummern, Bankdaten und
+    Personalunterlagen und betreffen vorwiegend Vorgänge der Jahre 2021 bis
+    2024. Die Kernsysteme blieben nach Angaben von AZOZA in Betrieb; die
+    südafrikanische Datenschutzaufsicht wurde informiert. Laut BlackFog sind
+    Kunden des Einzelhändlers The Foschini Group betroffen, und die Gruppe The
+    Gentlemen beanspruchte den Angriff für sich.
+  en: >-
+    The South African assistance services provider AZOZA published on 3
+    November 2026 a notice dated 2 November stating that an unauthorized third
+    party had gained access to a legacy file server. According to the company,
+    the forensic investigation confirmed that files were accessed and
+    exfiltrated. They contain, among other things, names, identity numbers,
+    contact details, policy numbers, banking details and personnel records,
+    and relate primarily to activities between 2021 and 2024. According to
+    AZOZA, its core systems remained operational; the South African
+    Information Regulator was notified. According to BlackFog, customers of
+    the retailer The Foschini Group are affected, and the group The Gentlemen
+    claimed responsibility for the attack.
+disclosedOn: "2026-11-03"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt keine Quelle. AZOZA nennt weder einzelne
+      Kunden noch den Zeitpunkt des Angriffs und erklärt, eine Veröffentlichung
+      der Daten nicht festgestellt zu haben. Laut BlackFog informierte The
+      Foschini Group im November 2026 ihre Kunden; betroffen seien
+      Kundendaten von Oktober 2021 bis September 2025, darunter
+      Ausweisnummern und TFG-Money-Kontonummern, der Zugriff sei über das
+      Fernzugriffssystem von AZOZA erfolgt, und ein Teil der Daten sei am 14.
+      November 2026 veröffentlicht worden. Eigene Systeme und Zahlungsdaten
+      von The Foschini Group seien nicht betroffen.
+    en: >-
+      No source gives a number of people affected. AZOZA names neither
+      individual clients nor the time of the attack and states that it has not
+      established that the data was published. According to BlackFog, The
+      Foschini Group notified its customers in November 2026; customer data
+      from October 2021 to September 2025 is affected, including identity
+      numbers and TFG Money account numbers, access was gained through AZOZA's
+      remote connectivity system, and part of the data was published on 14
+      November 2026. The Foschini Group's own systems and payment data are
+      said not to be affected.
+actor:
+  name: The Gentlemen
+  attributedBy: The Gentlemen (own claim), as reported by BlackFog
+related:
+  - organization: the-foschini-group
+    role: customer
+sources:
+  - title: "Important Notice: Cyber Security Compromise"
+    publisher: AZOZA
+    url: https://azoza.co.za/2026/11/important-notice-cyber-security-compromise/
+    kind: organization
+    publishedOn: "2026-11-03"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: November 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-november-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

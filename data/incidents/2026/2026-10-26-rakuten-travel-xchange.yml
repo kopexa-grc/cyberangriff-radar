@@ -1,0 +1,78 @@
+id: 2026-10-26-rakuten-travel-xchange
+organization: rakuten
+title:
+  de: Unbefugter Zugriff auf Seiten der Auslandshotelbuchung von Rakuten Travel
+  en: Unauthorized access to overseas hotel booking pages of Rakuten Travel
+summary:
+  de: >-
+    Die Rakuten Group teilte am 26. Oktober 2026 einen unbefugten Zugriff auf
+    einen Teil der Seiten für Auslandshotelbuchungen ihres Reisedienstes
+    Rakuten Travel mit, die von der Tochtergesellschaft Rakuten Travel Xchange
+    verwaltet und betrieben werden. Nach Angaben des Unternehmens wurde am 10.
+    September 2026 eine Auffälligkeit bemerkt, am 15. September die Ursache
+    ermittelt und am 16. September die Systemanpassung abgeschlossen. Vom
+    Zugriff erfasst waren Namen, E-Mail-Adressen, Telefonnummern und interne
+    Kennungen angemeldeter Kunden sowie Buchungsangaben und teilweise
+    Zahlungsinformationen von Kunden, die über diese Seiten gebucht hatten.
+    Vollständige Kartennummern, Sicherheitscodes, Passwörter und Anschriften
+    sind nach Angaben des Unternehmens nicht enthalten. Rakuten meldete den
+    Vorfall der japanischen Datenschutzkommission und zuständigen Behörden im
+    Ausland.
+  en: >-
+    Rakuten Group announced on 26 October 2026 unauthorized access to some of
+    the overseas hotel booking pages of its travel service Rakuten Travel that
+    are managed and operated by its subsidiary Rakuten Travel Xchange.
+    According to the company, an anomaly was detected on 10 September 2026,
+    the cause was identified on 15 September and the system modification was
+    completed on 16 September. The access covered names, email addresses,
+    phone numbers and internal IDs of logged-in customers as well as booking
+    details and, in part, payment information of customers who had booked
+    through these pages. According to the company, full card numbers, security
+    codes, passwords and addresses are not included. Rakuten reported the
+    incident to Japan's Personal Information Protection Commission and to
+    relevant authorities abroad.
+disclosedOn: "2026-10-26"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Das Unternehmen nennt höchstens rund 2,6 Millionen angemeldete Kunden
+      sowie höchstens rund 40.000 Kunden mit Buchungen, davon höchstens rund
+      36.000 mit Zahlungsinformationen (unter anderem die letzten vier Ziffern
+      der Karte, Karteninhaber und Ablaufdatum). Betroffen sind Buchungsseiten
+      für einen Teil der Länder und Regionen in Europa, den USA und Kanada
+      sowie Asien und Ozeanien. Ursache und Zeitpunkt des Zugriffs nennt die
+      Mitteilung nicht; Folgeschäden waren nach Angaben des Unternehmens nicht
+      festgestellt. Dieselbe Mitteilung nennt einen zweiten, getrennt
+      erfassten Zugriff auf die mehrsprachige Buchungsseite.
+    en: >-
+      The company states a maximum of about 2.6 million logged-in customers
+      and a maximum of about 40,000 customers with bookings, of whom a maximum
+      of about 36,000 with payment information (including the last four digits
+      of the card, cardholder name and expiry date). Booking pages for some
+      countries and regions in Europe, the US and Canada, and Asia and Oceania
+      are affected. The notice does not state the cause or the time of the
+      access; according to the company, no secondary harm had been identified.
+      The same notice names a second, separately recorded access to the
+      multilingual booking site.
+sources:
+  - title: "海外ホテル予約サイトの一部ページならびに多言語予約サイトに関するお詫びとお知らせ"
+    publisher: Rakuten Group
+    url: https://travel.rakuten.co.jp/info/announce/20261026.html
+    kind: organization
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+  - title: "楽天トラベルで不正アクセス、海外ホテル予約で最大260万件、多言語サイトで最大86万件、宿泊施設の従業員情報も最大約4万件"
+    publisher: トラベルボイス
+    url: https://www.travelvoice.jp/20261026-160742
+    kind: media
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+  - title: "複数予約サイトで侵害、顧客情報が流出か - 楽天トラベル"
+    publisher: Security NEXT
+    url: https://www.security-next.com/191989
+    kind: media
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

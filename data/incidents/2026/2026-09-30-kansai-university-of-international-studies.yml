@@ -1,0 +1,65 @@
+id: 2026-09-30-kansai-university-of-international-studies
+organization: kansai-university-of-international-studies
+title:
+  de: Unbefugter Zugriff auf das E-Portfolio-System und Abschaltung der Hochschulsysteme
+  en: Unauthorized access to the e-portfolio system and shutdown of university systems
+summary:
+  de: >-
+    Die Kansai University of International Studies in Kobe teilte am 30.
+    September 2026 mit, dass Dritte unbefugt auf einen Teil ihrer internen
+    Systeme zugegriffen haben, und trennte die Systeme vom Internet. Am 6.
+    Oktober 2026 erklärte die Hochschule, über den unbefugten Zugriff auf ihr
+    E-Portfolio-System seien mehrere Dateien von außen abgerufen worden. Nach
+    Angaben der Hochschule handelt es sich vermutlich um Textaufzeichnungen
+    von Studierenden, die bis März 2023 eingeschrieben waren; ob sie Namen
+    oder Matrikelnummern enthalten, wurde noch geprüft. Die Hochschule
+    schaltete ihr Campusnetz einschließlich WLAN ab, was den Lehrbetrieb
+    beeinträchtigte, beauftragte eine externe forensische Untersuchung und
+    arbeitet mit der Polizei zusammen.
+  en: >-
+    Kansai University of International Studies in Kobe announced on 30
+    September 2026 that third parties had gained unauthorized access to part
+    of its internal systems, and disconnected the systems from the internet.
+    On 6 October 2026, the university stated that several files had been
+    retrieved from outside through the unauthorized access to its e-portfolio
+    system. According to the university, these are presumably text records of
+    students who were enrolled up to March 2023; whether they contain names or
+    student ID numbers was still being examined. The university shut down its
+    campus network including Wi-Fi, which affected teaching, commissioned an
+    external forensic investigation and is working with the police.
+disclosedOn: "2026-09-30"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen und der Zeitpunkt des Angriffs waren nach
+      Angaben der Hochschule noch Gegenstand der Untersuchung. Die Hochschule
+      strebte an, einzelne Systeme ab Mitte Oktober 2026 auf dem Campus wieder
+      zugänglich zu machen.
+    en: >-
+      According to the university, the number of people affected and the time
+      of the attack were still under investigation. The university aimed to
+      make individual systems accessible on campus again from mid-October 2026.
+sources:
+  - title: "学内システムへの不正アクセスに関するお知らせ"
+    publisher: Kansai University of International Studies
+    url: https://www.kuins.ac.jp/news/2026/09/post_1448.html
+    kind: organization
+    publishedOn: "2026-09-30"
+    accessedOn: "2026-12-13"
+  - title: "不正アクセスによる情報の外部流出と情報システムの停止について（お詫びとご報告）"
+    publisher: Kansai University of International Studies
+    url: https://www.kuins.ac.jp/news/2026/10/post_1450.html
+    kind: organization
+    publishedOn: "2026-10-06"
+    accessedOn: "2026-12-13"
+  - title: "関西国際大に不正アクセス、学生の記録などが外部流出か　授業や手続きにも支障"
+    publisher: ITmedia
+    url: https://www.itmedia.co.jp/news/article/2610/07/2000002088/
+    kind: media
+    publishedOn: "2026-10-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

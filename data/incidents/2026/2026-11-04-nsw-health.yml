@@ -1,0 +1,78 @@
+id: 2026-11-04-nsw-health
+organization: nsw-health
+title:
+  de: Unbefugter Zugriff auf einen Server von NSW Health
+  en: Unauthorized access to a server of NSW Health
+summary:
+  de: >-
+    Die Polizei des australischen Bundesstaats New South Wales bestätigte am
+    4. November 2026 laut Medienberichten Ermittlungen zu einem Datenabfluss
+    bei der Gesundheitsbehörde NSW Health. Die Cybercrime Squad war demnach am
+    30. Oktober 2026 gegen 13 Uhr alarmiert worden und ermittelt unter dem
+    Namen Strike Force Civic. Nach Angaben von Cyber Security NSW betraf der
+    Vorfall einen isolierten Server von NSW Health und wurde als
+    schwerwiegender Vorfall („major incident“) eingestuft; Patientendaten
+    seien nicht betroffen. Laut The Medical Republic handelt es sich um die
+    Website des Oral Health Fee For Service Scheme; die Polizei geht demnach
+    von etwa 4 GB entwendeter Daten mit Identifikationsdaten externer
+    Leistungserbringer aus, überwiegend Zahnärzte.
+  en: >-
+    According to media reports, the police of the Australian state of New
+    South Wales confirmed on 4 November 2026 that they are investigating a
+    data breach at the health authority NSW Health. The Cybercrime Squad had
+    been alerted at about 1 pm on 30 October 2026 and is investigating under
+    the name Strike Force Civic. According to Cyber Security NSW, the incident
+    affected an isolated server of NSW Health and was declared a major
+    incident; patient data is said not to be affected. According to The
+    Medical Republic, the system is the website of the Oral Health Fee For
+    Service Scheme; the police believe that about 4 GB of data was stolen,
+    containing identification information of third-party health providers,
+    mainly dentists.
+disclosedOn: "2026-11-04"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Polizei geht laut The Medical Republic von etwa 4 GB entwendeter
+      Daten aus. In einem Hackerforum behauptete eine Person unter dem Namen
+      ByteToBreach laut Cyber Daily am 3. November 2026, rund 70 GB
+      beziehungsweise 100.000 Dokumente erlangt zu haben und über eine
+      fehlkonfigurierte Subdomain eingedrungen zu sein; diese Angaben sind
+      nicht bestätigt. Den Zeitpunkt des Zugriffs nennen die Quellen nicht.
+      Die Stellungnahmen der Behörden liegen nur über Medienberichte vor.
+    en: >-
+      According to The Medical Republic, the police believe that about 4 GB
+      of data was stolen. According to Cyber Daily, a person using the name
+      ByteToBreach claimed in a hacking forum on 3 November 2026 to have
+      obtained about 70 GB or 100,000 documents and to have entered through a
+      misconfigured subdomain; these claims are not confirmed. The sources do
+      not state when the access took place. The statements of the authorities
+      are available only through media reports.
+sources:
+  - title: "Police investigating NSW Health cyber breach"
+    publisher: The Medical Republic
+    url: https://www.medicalrepublic.com.au/?p=130686
+    kind: media
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+  - title: "NSW Health server targeted in cyber incident"
+    publisher: iTnews
+    url: https://www.itnews.com.au/news/nsw-health-server-targeted-in-cyber-incident-630096
+    kind: media
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+  - title: "Cybercrime squad investigating 'major' NSW Health data breach"
+    publisher: SBS News
+    url: https://www.sbs.com.au/news/article/cybercrime-squad-investigating-major-nsw-health-data-breach/jhbcaq0q4
+    kind: media
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+  - title: "Breached? NSW Police investigating 'major' cyber security incident impacting NSW Health"
+    publisher: Cyber Daily
+    url: https://www.cyberdaily.au/security/14396-breached-nsw-police-investigating-major-cyber-security-incident-impacting-nsw-health
+    kind: media
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

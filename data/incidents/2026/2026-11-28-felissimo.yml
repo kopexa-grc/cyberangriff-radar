@@ -1,0 +1,72 @@
+id: 2026-11-28-felissimo
+organization: felissimo
+title:
+  de: Unbefugter Zugriff auf Systeme für E-Mail-Versand und frühere Webdienste
+  en: Unauthorized access to systems for email delivery and former web services
+summary:
+  de: >-
+    Der japanische Versandhändler Felissimo teilte am 28. November 2026 mit,
+    dass ein Dritter unbefugt auf Systeme zugegriffen hat, die mit dem
+    E-Mail-Versand und mit früher betriebenen Webdiensten zusammenhängen. Nach
+    Angaben des Unternehmens fand der Zugriff zwischen dem 23. November 2026
+    gegen 0 Uhr und dem 24. November 2026 gegen 16 Uhr statt und wurde am 24.
+    November festgestellt; die betroffenen Systeme wurden vom Netz getrennt.
+    Möglicherweise abgeflossen sind bis zu 1.662.210 E-Mail-Adressen von
+    Empfängern des E-Mail-Versands sowie Kundendaten aus Webdiensten der Jahre
+    2005 bis 2008 und Daten von Beschäftigten und Partnern. Ein Zugriff auf die
+    Felissimo-Website wurde nach Angaben des Unternehmens nicht festgestellt.
+    Felissimo meldete den Vorfall am 28. November 2026 der japanischen
+    Datenschutzbehörde.
+  en: >-
+    The Japanese mail-order retailer Felissimo announced on 28 November 2026
+    that a third party had gained unauthorized access to systems related to
+    email delivery and to web services it operated in the past. According to
+    the company, the access took place between about midnight on 23 November
+    2026 and about 4 p.m. on 24 November 2026 and was detected on 24 November;
+    the affected systems were disconnected from the network. Up to 1,662,210
+    email addresses of recipients of its email delivery may have been leaked,
+    as well as customer data from web services of the years 2005 to 2008 and
+    data of employees and partners. According to the company, no access to the
+    Felissimo website was detected. Felissimo reported the incident to the
+    Japanese Personal Information Protection Commission on 28 November 2026.
+disclosedOn: "2026-11-28"
+occurred:
+  from: "2026-11-23"
+  to: "2026-11-24"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Das Unternehmen spricht von einem möglichen Abfluss und nennt
+      Höchstzahlen, die sich im Lauf der Untersuchung ändern können: bis zu
+      1.662.210 E-Mail-Adressen von Kunden, die vom 17. bis 30. November 2026
+      für den E-Mail-Versand vorgesehen waren; bis zu 6.818 Datensätze von
+      Kunden des Dienstes @Bookport (2005 bis 2008), davon bis zu 1.014 mit
+      Kreditkartendaten; bis zu 660 Datensätze aus Sommergeschenk-Diensten des
+      Jahres 2005, davon bis zu 135 mit Kreditkartendaten; bis zu 2.664
+      Datensätze von Partnern sowie aktuellen und früheren Beschäftigten (Name
+      und Personalnummer). Die Kreditkarten sind nach Angaben des Unternehmens
+      abgelaufen, Sicherheitscodes sind nicht enthalten. Den Angriffsweg nennt
+      die Mitteilung nicht. Ein Missbrauch der Daten war dem Unternehmen nicht
+      bekannt.
+    en: >-
+      The company speaks of a possible leak and gives maximum figures that may
+      change in the course of the investigation: up to 1,662,210 email
+      addresses of customers who were scheduled for email delivery from 17 to
+      30 November 2026; up to 6,818 records of customers of the service
+      @Bookport (2005 to 2008), up to 1,014 of them with credit card data; up
+      to 660 records from summer gift services of 2005, up to 135 of them with
+      credit card data; up to 2,664 records of partners and current and former
+      employees (name and employee number). According to the company, the
+      credit cards have expired and security codes are not included. The
+      notice does not state how the attackers got in. The company was not
+      aware of any misuse of the data.
+sources:
+  - title: "当社システムへの不正アクセスによる個人情報漏えいのおそれに関するお詫びとお知らせ"
+    publisher: Felissimo
+    url: https://www.felissimo.co.jp/company/contents/press/news/hotline261128
+    kind: organization
+    publishedOn: "2026-11-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,77 @@
+id: 2026-10-29-del-monte-foods
+organization: del-monte-foods
+title:
+  de: "Unbefugter Abfluss von Dateien bei Del Monte Foods"
+  en: "Unauthorized acquisition of files at Del Monte Foods"
+summary:
+  de: >-
+    Del Monte Foods Corporation II meldete den Generalstaatsanwälten von
+    Kalifornien und Washington am 29. Oktober 2026 einen Datenvorfall. Nach
+    Angaben des Unternehmens stellte es am 9. Februar 2026 ein Problem fest,
+    das den Netzwerkbetrieb beeinträchtigte; die Untersuchung ergab, dass
+    bestimmte Dateien ohne Berechtigung erlangt wurden. Am oder um den 20.
+    August 2026 stellte das Unternehmen fest, dass die Dateien
+    personenbezogene Daten enthielten, darunter Namen und
+    Sozialversicherungsnummern. Die Ermittlung der Anschriften war am 20.
+    Oktober 2026 abgeschlossen.
+  en: >-
+    Del Monte Foods Corporation II reported a data security incident to the
+    Attorneys General of California and Washington on 29 October 2026.
+    According to the company, on 9 February 2026 it learned of an issue
+    impacting network operability; the investigation found that certain files
+    were acquired without authorization. On or about 20 August 2026, the
+    company learned that the files contained personal information, including
+    names and Social Security numbers. The identification of addresses was
+    completed on 20 October 2026.
+disclosedOn: "2026-10-29"
+occurred:
+  from: "2026-02"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine Gesamtzahl der Betroffenen nennt keine Quelle. Das Register des
+      Generalstaatsanwalts von Washington nennt 4.821 betroffene Einwohner des
+      Bundesstaats und den 7. Februar 2026 als Tag des Vorfalls. Es führt
+      außerdem Führerschein- oder Ausweisnummer, Finanz- und Bankdaten,
+      Geburtsdatum, Passnummer, Krankenversicherungsnummer und medizinische
+      Angaben als betroffene Daten auf. Die Art des Angriffs nennen die
+      Schreiben nicht. Das Schreiben an den Generalstaatsanwalt verweist auf
+      den Verkauf nahezu aller Vermögenswerte und Geschäftsbereiche an Fresh
+      Del Monte.
+    en: >-
+      No source gives a total number of people affected. The register of the
+      Washington Attorney General lists 4,821 affected residents of the state
+      and 7 February 2026 as the date of the incident. It also lists driver's
+      license or ID card number, financial and banking information, date of
+      birth, passport number, health insurance policy or ID number and medical
+      information as affected data. The letters do not state the type of
+      attack. The letter to the Attorney General refers to the sale of
+      substantially all assets and operations to Fresh Del Monte.
+sources:
+  - title: "Data Breach Notifications"
+    publisher: "Washington State Office of the Attorney General"
+    url: https://www.atg.wa.gov/data-breach-notifications
+    kind: authority
+    accessedOn: "2026-12-13"
+  - title: "Notice of Data Security Incident to the Washington Attorney General"
+    publisher: "Del Monte Foods Corporation II"
+    url: https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43547.pdf
+    kind: organization
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "Submitted Breach Notification Sample: Del Monte Foods Corporation II Inc."
+    publisher: "California Department of Justice, Office of the Attorney General"
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-632046
+    kind: authority
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "Del Monte Notice of Data Breach (CA)"
+    publisher: "Del Monte Foods Corporation II"
+    url: https://oag.ca.gov/system/files/%28CA%29%20Del%20Monte%20Notice%20of%20Data%20Breach%20%281%29_0.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

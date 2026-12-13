@@ -1,0 +1,62 @@
+id: 2026-11-12-bob-group
+organization: bob-group
+title:
+  de: Unbefugter Zugriff auf Kunden- und Kartendaten des Marktplatzes Bob Shop
+  en: Unauthorized access to customer and card data of the Bob Shop marketplace
+summary:
+  de: >-
+    Die Bob Group, Betreiberin des südafrikanischen Online-Marktplatzes Bob
+    Shop, informierte Kunden laut TechCentral per E-Mail darüber, dass sich
+    Unbefugte am 30. und 31. Oktober 2026 Zugang zu Teilen ihrer Systeme
+    verschafft haben; TechCentral berichtete am 12. November 2026. Nach Angaben
+    des Unternehmens wurden verschlüsselte Kartennummern zusammen mit dem
+    Schlüssel zu ihrer Entschlüsselung kopiert, sodass die Kartennummern als
+    offengelegt zu behandeln sind. Betroffen ist eine Datenbank mit Käufer- und
+    Verkäuferkonten sowie älteren, unvollständigen Zahlungsdatensätzen mit
+    Namen der Karteninhaber, Kartennummern und Ablaufdaten; Prüfziffern (CVV)
+    waren nicht enthalten. Die letzte Aktivität der Angreifer wurde am
+    1. November 2026 verzeichnet. Das Unternehmen meldete den Vorfall laut
+    Bericht der südafrikanischen Datenschutzaufsicht (Information Regulator)
+    und seiner Händlerbank.
+  en: >-
+    Bob Group, operator of the South African online marketplace Bob Shop,
+    informed customers by email, according to TechCentral, that an
+    unauthorized party gained access to parts of its systems on 30 and 31
+    October 2026; TechCentral reported on 12 November 2026. According to the
+    company, encrypted card numbers were copied together with the key needed to
+    decrypt them, so the card numbers should be treated as exposed. A database
+    with buyer and seller accounts and older partial payment records containing
+    cardholder names, card numbers and expiry dates is affected; security codes
+    (CVV) were not included. The last recorded activity of the attackers was on
+    1 November 2026. According to the report, the company notified the South
+    African data protection authority (Information Regulator) and its acquiring
+    bank.
+disclosedOn: "2026-11-12"
+occurred:
+  from: "2026-10-30"
+  to: "2026-11-01"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl betroffener Kunden oder Karten nennt die Quelle nicht. Die
+      Datenbank enthielt auch Namen, E-Mail-Adressen, Benutzernamen und gehashte
+      Passwörter; nach Angaben des Unternehmens gibt es keine Hinweise darauf,
+      dass diese gelesen wurden, ausschließen könne man es aber nicht. Wer
+      hinter dem Angriff steht, ist dem Unternehmen laut Bericht nicht bekannt.
+    en: >-
+      The source gives no number of affected customers or cards. The database
+      also held names, email addresses, usernames and hashed passwords;
+      according to the company there is no evidence that these were read, but
+      it cannot rule it out. According to the report, the company does not know
+      who was behind the attack.
+sources:
+  - title: "Bob Shop hackers copied card numbers and the key to unlock them"
+    publisher: TechCentral
+    url: https://techcentral.co.za/bob-shop-data-breach-card-numbers-encryption-key/288371/
+    kind: media
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

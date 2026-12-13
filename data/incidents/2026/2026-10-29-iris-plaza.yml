@@ -1,0 +1,69 @@
+id: 2026-10-29-iris-plaza
+organization: iris-plaza
+title:
+  de: Unbefugter Zugriff auf einen von Iris Plaza genutzten Cloud-Dienst
+  en: Unauthorized access to a cloud service used by Iris Plaza
+summary:
+  de: >-
+    Iris Plaza, Betreiber des Onlineshops von Iris Ohyama, entdeckte laut
+    SmartScope am 28. Oktober 2026 eine verdächtige Datei in einem vom
+    Unternehmen genutzten externen Cloud-Dienst und nahm den Onlineshop und
+    zugehörige Systeme außer Betrieb. Am 29. Oktober 2026 veröffentlichte das
+    Unternehmen demnach eine erste Mitteilung und informierte die Polizei und
+    die japanische Datenschutzkommission. Laut der am 5. November 2026
+    aktualisierten Mitteilung bestätigte die Untersuchung einen Zugriff durch
+    Dritte; in dem Cloud-Dienst gespeicherte Daten von rund 7,7 Millionen
+    Kunden könnten abgeflossen sein. Betroffen sein können Namen, Anschriften,
+    Telefonnummern und E-Mail-Adressen, bei Mitgliedern zusätzlich Geschlecht,
+    Geburtsdatum und verschlüsselte Passwörter. Kreditkartendaten waren laut
+    den Berichten in dem Cloud-Dienst nicht gespeichert.
+  en: >-
+    According to SmartScope, Iris Plaza, operator of Iris Ohyama's online
+    shop, discovered a suspicious file in an external cloud service used by
+    the company on 28 October 2026 and took the online shop and related
+    systems out of operation. According to the report, the company published
+    an initial notice on 29 October 2026 and informed the police and Japan's
+    Personal Information Protection Commission. According to the notice as
+    updated on 5 November 2026, the investigation confirmed access by a third
+    party; data of about 7.7 million customers stored in the cloud service may
+    have been leaked. Names, addresses, phone numbers and email addresses may
+    be affected, and for members additionally gender, date of birth and
+    encrypted passwords. According to the reports, credit card data was not
+    stored in the cloud service.
+disclosedOn: "2026-10-29"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut SmartScope nennt das Unternehmen rund 5,8 Millionen Mitglieder
+      einschließlich früherer Mitglieder und rund 1,9 Millionen
+      Nichtmitglieder, zusammen rund 7,7 Millionen; die Zahlen sind gerundet
+      und bezeichnen einen möglichen Abfluss. Die tatsächliche Zahl der
+      abgeflossenen Datensätze und der Betroffenen wurde noch untersucht.
+      Welcher Cloud-Dienst betroffen ist und wie der Zugriff erfolgte, nennen
+      die Quellen nicht. Die Mitteilung des Unternehmens selbst konnte nicht
+      abgerufen werden.
+    en: >-
+      According to SmartScope, the company states about 5.8 million members
+      including former members and about 1.9 million non-members, about 7.7
+      million in total; the figures are rounded and refer to a possible leak.
+      The actual number of leaked records and of people affected was still
+      under investigation. The sources do not state which cloud service is
+      affected or how the access took place. The company's own notice could
+      not be retrieved.
+sources:
+  - title: "Iris Plaza: Potential Leak of Personal Information of About 7.7 Million People"
+    publisher: SmartScope
+    url: https://smartscope.blog/en/blog/iris-plaza-potential-leak-personal-information-about-7-2026/
+    kind: media
+    publishedOn: "2026-11-05"
+    accessedOn: "2026-12-13"
+  - title: "Data Breach Roundup (Nov 6 - 12, 2026)"
+    publisher: Privacy Guides
+    url: https://www.privacyguides.org/news/2026/11/13/data-breach-roundup-nov-6-12-2026/
+    kind: media
+    publishedOn: "2026-11-13"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

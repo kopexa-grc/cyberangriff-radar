@@ -1,0 +1,60 @@
+id: 2026-11-18-accesso
+organization: accesso
+title:
+  de: Unbefugter Zugriff auf die Ticketplattform von accesso
+  en: Unauthorized access to accesso's ticketing platform
+summary:
+  de: >-
+    LEGOLAND Japan teilte am 18. November 2026 mit, dass ein Dritter unbefugt
+    auf die Plattform des Anbieters accesso Technology Group zugegriffen hat,
+    über die der Freizeitpark seine Jahreskarten verkauft. Nach Angaben von
+    LEGOLAND Japan berichtete accesso am frühen Morgen des 15. November 2026,
+    dass der Zugriff über eine Schwachstelle der Plattform erfolgte. Betroffen
+    sein könnten rund 150.000 Käufer von Jahreskarten mit Namen, Geburtsdatum,
+    Geschlecht, Anschrift, E-Mail-Adresse, Telefonnummer und der
+    Barcodenummer der Jahreskarte. Kreditkarten- und Bankdaten sind laut
+    LEGOLAND Japan nach derzeitigem Stand nicht betroffen. accesso hat laut
+    der Mitteilung die verwundbare Verbindungsstelle entfernt und eine
+    Korrektur eingespielt.
+  en: >-
+    LEGOLAND Japan announced on 18 November 2026 that a third party had gained
+    unauthorized access to the platform of the provider accesso Technology
+    Group, through which the theme park sells its annual passes. According to
+    LEGOLAND Japan, accesso reported in the early morning of 15 November 2026
+    that the access took place through a vulnerability in the platform. About
+    150,000 purchasers of annual passes may be affected, with name, date of
+    birth, gender, address, email address, phone number and the barcode number
+    of the annual pass. According to LEGOLAND Japan, credit card and bank
+    account data are not affected as things stand. According to the notice,
+    accesso removed the vulnerable connection point and applied a fix.
+disclosedOn: "2026-11-18"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Eine eigene Mitteilung von accesso liegt nicht vor; alle Angaben stammen
+      vom Kunden LEGOLAND Japan. Dieser nennt rund 150.000 möglicherweise
+      betroffene Kunden, darunter solche mit abgelaufener Jahreskarte; die
+      Zahl ist gerundet. Den Zeitpunkt des Zugriffs und weitere betroffene
+      Kunden von accesso nennt die Mitteilung nicht. Die Untersuchung durch
+      eine externe Fachstelle dauerte bei Veröffentlichung an.
+    en: >-
+      There is no statement by accesso itself; all information comes from its
+      customer LEGOLAND Japan. It states about 150,000 customers who may be
+      affected, including those whose annual pass has expired; the figure is
+      rounded. The notice does not state the time of the access or other
+      affected customers of accesso. The investigation by an external
+      specialist organization was still ongoing at the time of publication.
+related:
+  - organization: legoland-japan
+    role: customer
+sources:
+  - title: "年間パスポートご購入者様の個人情報への不正アクセスに関するお詫びとお知らせ"
+    publisher: LEGOLAND Japan
+    url: https://www.legoland.jp/operation/news/news-release/news20261118/
+    kind: related-party
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

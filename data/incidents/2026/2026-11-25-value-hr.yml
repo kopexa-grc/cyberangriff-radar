@@ -1,0 +1,70 @@
+id: 2026-11-25-value-hr
+organization: value-hr
+title:
+  de: Unbefugter Zugriff auf das Buchungssystem für Gesundheitsuntersuchungen von Value HR
+  en: Unauthorized access to Value HR's health checkup booking system
+summary:
+  de: >-
+    Der japanische Dienstleister Value HR teilte am 25. November 2026 mit,
+    dass es am 21. November 2026 einen unbefugten Zugriff Dritter auf die
+    Administratorversion des Buchungssystems für Gesundheitsuntersuchungen
+    seines Systems „Value Cafeteria“ gab. Der Zugriff wurde nach Angaben des
+    Unternehmens am selben Tag erkannt und gesperrt, die Administratorversion
+    wurde abgeschaltet. Am 4. Dezember 2026 bestätigte das Unternehmen, dass
+    personenbezogene Daten von 128.926 Personen aus Buchungsdatensätzen
+    abgeflossen sind, und nannte als Ursache die Ausnutzung einer
+    Schwachstelle in Funktionen der Administratorversion. Ein Abfluss von
+    Untersuchungsergebnissen, Passwörtern oder Kreditkartendaten wurde nach
+    Angaben des Unternehmens nicht festgestellt.
+  en: >-
+    The Japanese service provider Value HR announced on 25 November 2026 that
+    unauthorized access by a third party to the administrator edition of the
+    health checkup booking system of its "Value Cafeteria" system took place
+    on 21 November 2026. According to the company, the access was detected and
+    blocked on the same day and the administrator edition was taken offline.
+    On 4 December 2026, the company confirmed that personal data of 128,926
+    people from booking records had been leaked and named the exploitation of
+    a vulnerability in functions of the administrator edition as the cause.
+    According to the company, no leak of checkup results, passwords or credit
+    card data was found.
+disclosedOn: "2026-11-25"
+occurred:
+  from: "2026-11-21"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  peopleAffected: 128926
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind laut Unternehmen Angaben zur buchenden Person
+      (Personalnummer, Kennzeichen und Nummer der Versichertenkarte,
+      Benutzerkennung, Name, Geschlecht, Geburtsdatum, Anschrift,
+      Telefonnummer, E-Mail-Adresse), zur Zugehörigkeit (Organisation,
+      Betriebsstätte, Abteilung) und zur Buchung (Termin, Einrichtung,
+      Untersuchungsprogramm). Die betroffenen Kundenorganisationen
+      (Unternehmen und Krankenversicherungsverbände) nennt das Unternehmen
+      nicht namentlich. Folgeschäden sind ihm bislang nicht bekannt.
+    en: >-
+      According to the company, details of the person booking (employee
+      number, insurance card symbol and number, user ID, name, gender, date of
+      birth, address, phone number, email address), of the affiliation
+      (organization, business site, department) and of the booking (date,
+      medical institution, checkup course) are affected. The company does not
+      name the affected client organizations (companies and health insurance
+      associations). It is not aware of any secondary harm so far.
+sources:
+  - title: "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第２報）"
+    publisher: Value HR
+    url: https://www.valuehr.com/news/news_20261204.html
+    kind: organization
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+  - title: "当社サービスに対する不正アクセスに関するお知らせ"
+    publisher: Value HR
+    url: https://www.valuehr.com/news/news_20261125.html
+    kind: organization
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

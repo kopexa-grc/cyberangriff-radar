@@ -1,0 +1,77 @@
+id: 2026-11-05-ntt-docomo
+organization: ntt-docomo
+title:
+  de: Unbefugter Zugriff auf docomo Online Shop und My docomo
+  en: Unauthorized access to docomo Online Shop and My docomo
+summary:
+  de: >-
+    NTT Docomo teilte am 5. November 2026 mit, dass höchstwahrscheinlich von
+    außen unbefugt auf seine Server zugegriffen wurde, und setzte ab etwa 1:05
+    Uhr an diesem Tag die Vorgänge im docomo Online Shop und in My docomo aus.
+    Nach Angaben des Unternehmens wurde der Zugriff am 4. November 2026
+    festgestellt; Kundendaten sind abgeflossen. Betroffen sind unter anderem
+    Namen, Geburtsdaten, Adressen, Telefonnummern, E-Mail-Adressen, Nummern
+    von Ausweisdokumenten und Vertragsdaten, bei einem Teil der Kunden auch
+    Bankverbindungen. Laut Impress Watch erklärte das Unternehmen am 6.
+    November, es sei keine Schwachstelle des Systems selbst ausgenutzt worden,
+    sondern ein Mechanismus, der mehrere Systeme miteinander verbindet.
+  en: >-
+    NTT Docomo announced on 5 November 2026 that its servers had most likely
+    been accessed without authorization from outside, and suspended
+    procedures in the docomo Online Shop and My docomo from about 1:05 a.m.
+    that day. According to the company, the access was identified on 4
+    November 2026; customer data was leaked. Among other things, names, dates
+    of birth, addresses, telephone numbers, email addresses, numbers of
+    identity documents and contract data are affected, and for some customers
+    also bank account details. According to Impress Watch, the company said on
+    6 November that no vulnerability of the system itself had been exploited,
+    but a mechanism linking several systems.
+disclosedOn: "2026-11-05"
+occurred:
+  from: "2026-11-04"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      NTT Docomo nennt bis zu rund 300.000 Datensätze. Laut Impress Watch
+      bezifferte das Unternehmen die Zahl am 6. November auf bis zu 294.839
+      Anschlüsse, davon 204.157 von Privatkunden und 90.682 von
+      Geschäftskunden. Die Ursache war laut den Mitteilungen des Unternehmens
+      noch in Untersuchung, ein Termin für die Wiederaufnahme der Dienste
+      stand am 6. November nicht fest.
+    en: >-
+      NTT Docomo states up to about 300,000 records. According to Impress
+      Watch, the company put the figure on 6 November at up to 294,839 lines,
+      204,157 of them of individual customers and 90,682 of corporate
+      customers. According to the company's notices, the cause was still under
+      investigation, and no date for the resumption of the services had been
+      set as of 6 November.
+sources:
+  - title: "【お詫び】ドコモオンラインショップ、My docomoの緊急メンテナンス実施について（11月5日午前9時00分時点）"
+    publisher: NTT Docomo
+    url: https://www.docomo.ne.jp/info/notice/page/261105_02_m.html
+    kind: organization
+    publishedOn: "2026-11-05"
+    accessedOn: "2026-12-13"
+  - title: "【お詫び】ドコモオンラインショップ、My docomoの緊急メンテナンス実施について/当社サーバーへの不正アクセスによるお客さま情報流出に関するお知らせ（第二報：11月5日 午後6時30分時点）"
+    publisher: NTT Docomo
+    url: https://www.docomo.ne.jp/info/notice/page/261105_03_m.html
+    kind: organization
+    publishedOn: "2026-11-05"
+    accessedOn: "2026-12-13"
+  - title: "【お詫び】ドコモオンラインショップ、My docomoの緊急メンテナンス実施について/当社サーバーへの不正アクセスによるお客さま情報流出に関するお知らせ（第三報：11月6日 午後6時00分時点）"
+    publisher: NTT Docomo
+    url: https://www.docomo.ne.jp/info/notice/page/261106_00_m.html
+    kind: organization
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+  - title: "ドコモ不正アクセス、「料金プラン」などの情報も流出 「重く受け止めている」"
+    publisher: Impress Watch
+    url: https://www.watch.impress.co.jp/docs/news/2154508.html
+    kind: media
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

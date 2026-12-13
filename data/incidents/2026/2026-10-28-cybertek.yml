@@ -1,0 +1,73 @@
+id: 2026-10-28-cybertek
+organization: cybertek
+title:
+  de: Unbefugter Zugriff auf Kundendaten über die Website des Computerhändlers Cybertek
+  en: Unauthorized access to customer data through the website of the computer retailer Cybertek
+summary:
+  de: >-
+    Der französische Computerhändler Cybertek informierte seine Kunden in einer
+    Mitteilung über einen Sicherheitsvorfall; Cyberattaque.org berichtete
+    darüber am 28. Oktober 2026. Nach Angaben des Unternehmens nutzte eine
+    außenstehende Person am 7. Oktober 2026 eine Sicherheitslücke der Website
+    cybertek.fr aus und konnte einen Teil der Kundendaten einsehen. Betroffen
+    sein können Name und Vorname sowie E-Mail-Adresse, Telefonnummer und
+    Postanschrift; Bankdaten sind laut Cybertek nicht betroffen. Das
+    Unternehmen erklärte, den Angriff am Nachmittag entdeckt und am selben
+    Abend blockiert sowie die ausgenutzten Lücken am 9. Oktober 2026 behoben
+    zu haben. Daten wurden nach Angaben des Unternehmens weder verändert noch
+    gelöscht.
+  en: >-
+    The French computer retailer Cybertek informed its customers in a notice
+    of a security incident; Cyberattaque.org reported on it on 28 October
+    2026. According to the company, a person outside the company exploited a
+    security flaw of the website cybertek.fr on 7 October 2026 and was able to
+    view part of the customer data. Last name and first name as well as email
+    address, phone number and postal address may be affected; according to
+    Cybertek, bank details are not affected. The company said it detected the
+    attack in the afternoon and blocked it the same evening, and fixed the
+    exploited flaws on 9 October 2026. According to the company, no data was
+    modified or deleted.
+disclosedOn: "2026-10-28"
+occurred:
+  from: "2026-10-07"
+  to: "2026-10-07"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Die Mitteilung liegt als Wiedergabe bei Bonjour la fuite und
+      Cyberattaque.org vor; das Portal konnte ihre Echtheit nicht unabhängig
+      bestätigen und fand keine ausführliche öffentliche Erklärung von
+      Cybertek. Der Tag der Mitteilung an die Kunden ist nicht belegt, als
+      Veröffentlichungstag gilt der Bericht vom 28. Oktober 2026. Die Zahl der
+      Betroffenen, die Art der Lücke und ob Daten heruntergeladen wurden,
+      nennen die Quellen nicht; die Mitteilung spricht davon, dass Daten
+      eingesehen werden konnten.
+    en: >-
+      The notice is available as a reproduction at Bonjour la fuite and
+      Cyberattaque.org; the outlet could not independently confirm its
+      authenticity and found no detailed public statement by Cybertek. The day
+      of the notice to customers is not documented; the report of 28 October
+      2026 is taken as the day of disclosure. The sources do not state the
+      number of people affected, the nature of the flaw or whether data was
+      downloaded; the notice says that data could be viewed.
+sources:
+  - title: "Cybertek : les données personnelles de ses clients exposées après une faille de sécurité"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/cybertek-cyberattaque/
+    kind: media
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: Cybertek"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/cybertek-2.png
+    kind: researcher
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

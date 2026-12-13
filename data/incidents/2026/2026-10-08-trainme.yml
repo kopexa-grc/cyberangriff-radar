@@ -1,0 +1,60 @@
+id: 2026-10-08-trainme
+organization: trainme
+title:
+  de: Abfluss von Nutzerdaten bei einem Dienstleister von TrainMe
+  en: Exposure of user data at a service provider of TrainMe
+summary:
+  de: >-
+    Die zur Decathlon-Gruppe gehörende französische Sportcoaching-Plattform
+    TrainMe informierte Betroffene über einen Sicherheitsvorfall, bei dem ein
+    Teil ihrer personenbezogenen Daten offengelegt wurde; Cyberattaque.org
+    berichtete darüber am 8. Oktober 2026 und beruft sich auf eine Kopie der
+    Benachrichtigung. Demnach ging der Vorfall von einem externen
+    Softwaredienstleister für statistische Auswertungen aus; in die Plattform
+    personal.trainme.co selbst sei nicht eingedrungen worden. Betroffen sind
+    Vor- und Nachname, E-Mail-Adresse, Telefonnummer, Geburtsdatum, Anschrift,
+    Bestell- und Aktivitätsverlauf sowie, soweit angegeben, Einschränkungen
+    bei der Sportausübung. Bankdaten und Passwörter sind nach Angaben des
+    Unternehmens nicht betroffen; die Passwörter aller Konten wurden
+    vorsorglich zurückgesetzt.
+  en: >-
+    The French sports coaching platform TrainMe, which belongs to the
+    Decathlon group, informed affected people of a security incident in which
+    part of their personal data was exposed; Cyberattaque.org reported on it
+    on 8 October 2026, citing a copy of the notification. According to the
+    report, the incident originated at an external software provider for
+    statistical analysis; the platform personal.trainme.co itself was not
+    intruded upon. First and last name, email address, phone number, date of
+    birth, postal address, order and activity history and, where provided,
+    constraints on physical practice are affected. According to the company,
+    bank data and passwords are not affected; the passwords of all accounts
+    were reset as a precaution.
+disclosedOn: "2026-10-08"
+attackTypes: [data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl der Betroffenen, den Zeitpunkt des Vorfalls und den Namen des
+      Dienstleisters nennen die Quellen nicht. Die Benachrichtigung von
+      TrainMe lag bei der Prüfung nicht im Original vor. Bonjour la fuite
+      führt den Vorfall als bestätigt unter dem 8. Oktober 2026.
+    en: >-
+      The sources do not state the number of people affected, the time of the
+      incident or the name of the service provider. TrainMe's notification
+      was not available in the original at the time of review. Bonjour la
+      fuite lists the incident as confirmed under 8 October 2026.
+sources:
+  - title: "TrainMe : la filiale de Decathlon touchée par une fuite de données, des informations de santé exposées"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/trainme-la-filiale-de-decathlon-touchee-par-une-fuite-de-donnees-des-informations-de-sante-exposees/
+    kind: media
+    publishedOn: "2026-10-08"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: TrainMe"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

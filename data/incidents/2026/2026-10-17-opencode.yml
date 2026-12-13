@@ -1,0 +1,68 @@
+id: 2026-10-17-opencode
+organization: opencode
+title:
+  de: Unbefugter Zugriff auf ein Altsystem von OpenCode mit API-Schlüsseln von Console-Nutzern
+  en: Unauthorized access to a legacy system of OpenCode holding API keys of Console users
+summary:
+  de: >-
+    Der Anbieter des KI-Programmierwerkzeugs OpenCode teilte laut eSecurity
+    Planet am 17. Oktober 2026 mit, dass 1,4 Prozent der Nutzer seiner
+    gehosteten Console betroffen sind, und benachrichtigte sie per E-Mail.
+    Betroffen sind Konten, die externe KI-Anbieter angebunden hatten. Nach
+    einer von einem Empfänger veröffentlichten Benachrichtigung gab es einen
+    unbefugten Zugriff auf ein Altsystem, das OpenCode gerade außer Betrieb
+    nahm; dabei können in Kunden-Workspaces gespeicherte API-Schlüssel von
+    Drittanbietern offengelegt worden sein. OpenCode brachte den Vorfall laut
+    dem Bericht mit einem groß angelegten Angriff zur Modelldestillation in
+    Verbindung. Schlüssel, die in der lokal installierten Anwendung hinterlegt
+    sind, erreichen nach Angaben von Mitgründer Dax Raad die Server des
+    Unternehmens nicht.
+  en: >-
+    According to eSecurity Planet, the provider of the AI coding tool OpenCode
+    said on 17 October 2026 that 1.4 percent of the users of its hosted
+    Console are affected and notified them by email. The affected accounts had
+    connected external AI providers. According to a notification published by
+    a recipient, there was unauthorized access to a legacy system that
+    OpenCode was decommissioning; third-party API keys stored in customer
+    workspaces may have been exposed. According to the report, OpenCode linked
+    the incident to a large-scale AI model distillation attack. According to
+    co-founder Dax Raad, keys configured in the locally installed application
+    never reach the company's servers.
+disclosedOn: "2026-10-17"
+occurred:
+  from: "2026-10-17"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Angaben von OpenCode liegen nur als Wiedergabe bei eSecurity Planet
+      vor; der dort verlinkte Beitrag des Unternehmens auf X war nicht
+      abrufbar. Eine absolute Zahl der Betroffenen nennt die Quelle nicht.
+      Eine Folgemitteilung nennt den 17. Oktober 2026, 00:30 UTC, als
+      frühestmöglichen Zeitpunkt der Offenlegung. Wie die Angreifer in das
+      Altsystem gelangten, hat OpenCode laut dem Bericht nicht erklärt. Ein
+      Entwickler berichtete von unbefugter Nutzung seiner Schlüssel in Höhe
+      von 281 US-Dollar bei OpenAI und 168 US-Dollar bei Anthropic; der
+      Bericht hat dies nicht überprüft. Laut dem Bericht widerrief Anthropic
+      betroffene Schlüssel, Google sperrte offengelegte Gemini-Zugangsdaten
+      und OpenAI kündigte Erstattungen an.
+    en: >-
+      OpenCode's statements are available only as reproduced by eSecurity
+      Planet; the company's post on X linked there could not be retrieved. The
+      source gives no absolute number of affected users. A follow-up notice
+      names 17 October 2026, 00:30 UTC, as the earliest possible time of
+      exposure. According to the report, OpenCode has not explained how the
+      attackers got into the legacy system. One developer reported
+      unauthorized use of his keys amounting to 281 US dollars at OpenAI and
+      168 US dollars at Anthropic; the report did not verify this. According
+      to the report, Anthropic revoked affected keys, Google blocked exposed
+      Gemini credentials and OpenAI announced refunds.
+sources:
+  - title: "OpenCode Breach Exposes AI API Keys, Putting OpenAI and Anthropic Users at Risk"
+    publisher: eSecurity Planet
+    url: https://www.esecurityplanet.com/artificial-intelligence/news-opencode-breach-ai-api-keys/
+    kind: media
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

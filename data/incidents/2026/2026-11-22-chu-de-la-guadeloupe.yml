@@ -1,0 +1,94 @@
+id: 2026-11-22-chu-de-la-guadeloupe
+organization: chu-de-la-guadeloupe
+title:
+  de: Cyberangriff mit Verschlüsselung von Datenbanken am Universitätsklinikum
+  en: Cyberattack with encryption of databases at the university hospital
+summary:
+  de: >-
+    Das Universitätsklinikum CHU de la Guadeloupe wurde am Abend des 21.
+    November 2026 Ziel eines Cyberangriffs, der die IT-Systeme und die
+    Telefonanlage des Hauses beeinträchtigte. Generaldirektor Éric Guyader
+    sprach am 22. November 2026 gegenüber der Nachrichtenagentur AFP von einem
+    Angriff großen Ausmaßes; die Teams fanden nach seinen Angaben
+    verschlüsselte, nicht mehr zugängliche Datenbanken vor. Das Klinikum
+    löste am 22. November den Notfallplan „Plan Blanc“ aus, arbeitete mit
+    Papier und Stift weiter und sagte Operationen, Sprechstunden und
+    Bildgebung teilweise ab; dringende Behandlungen blieben laut Guadeloupe
+    La 1ère gewährleistet. Laut Guadeloupe La 1ère war zuvor ein
+    IT-Dienstleister des Klinikums gehackt worden. Am 9. Dezember 2026 lief
+    der Betrieb laut Guadeloupe La 1ère erst schrittweise wieder an, der
+    Notfallplan war weiter aktiv.
+  en: >-
+    The university hospital CHU de la Guadeloupe was hit on the evening of
+    21 November 2026 by a cyberattack that affected the hospital's IT systems
+    and telephone system. On 22 November 2026, director general Éric Guyader
+    told the news agency AFP of a large-scale attack; according to him, the
+    teams found encrypted databases that were no longer accessible. On
+    22 November the hospital activated the emergency plan "Plan Blanc",
+    continued working with pen and paper and partially cancelled surgery,
+    consultations and imaging; according to Guadeloupe La 1ère, urgent care
+    was maintained. According to Guadeloupe La 1ère, an IT supplier of the
+    hospital had been hacked beforehand. On 9 December 2026, according to
+    Guadeloupe La 1ère, activity was only gradually resuming and the emergency
+    plan remained active.
+disclosedOn: "2026-11-22"
+occurred:
+  from: "2026-11-21"
+attackTypes: [ransomware]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine eigene Mitteilung des Klinikums lag nicht vor; die Angaben stammen
+      aus Aussagen des Generaldirektors gegenüber AFP und Guadeloupe La 1ère.
+      Die Quellen berichten von verschlüsselten Datenbanken, nennen aber weder
+      eine Lösegeldforderung noch einen Datenabfluss oder eine Tätergruppe.
+      Laut dem Generaldirektor sieht die Behörde ANSSI den Ursprung bei einem
+      IT-Dienstleister des Klinikums, der einige Monate zuvor gehackt worden
+      sein soll. Die Belga-Meldung nennt alle drei Standorte als betroffen,
+      Guadeloupe La 1ère vor allem den Standort Chauvel mit Auswirkungen auf
+      Belle-Plaine. Die Absagen galten zunächst bis einschließlich 27.
+      November 2026; die Telefonanlage lief laut Guadeloupe La 1ère nach einer
+      Woche wieder, die Strahlentherapie stand am 9. Dezember 2026 noch still.
+      Der Rettungsdienst SAMU war nicht betroffen.
+    en: >-
+      No statement published by the hospital itself was available; the
+      information comes from statements by the director general to AFP and
+      Guadeloupe La 1ère. The sources report encrypted databases but name
+      neither a ransom demand nor data exfiltration nor an attacker group.
+      According to the director general, the authority ANSSI sees the origin
+      at an IT supplier of the hospital that is said to have been hacked some
+      months earlier. The Belga report names all three sites as affected,
+      Guadeloupe La 1ère mainly the Chauvel site with effects on Belle-Plaine.
+      The cancellations initially applied up to and including 27 November
+      2026; according to Guadeloupe La 1ère, the telephone system was working
+      again after a week, and radiotherapy was still halted on 9 December
+      2026. The emergency medical service SAMU was not affected.
+sources:
+  - title: "Cyberattaque au CHU de Guadeloupe : plusieurs jours de perturbations à prévoir, le plan blanc déclenché"
+    publisher: Guadeloupe La 1ère
+    url: https://la1ere.franceinfo.fr/guadeloupe/cyberattaque-au-chu-de-guadeloupe-plusieurs-jours-de-perturbations-a-prevoir-l-hopital-s-organise-1760535.html
+    kind: media
+    publishedOn: "2026-11-22"
+    accessedOn: "2026-12-13"
+  - title: "France: le CHU de Guadeloupe victime d'une \"cyberattaque de grande ampleur\""
+    publisher: DH Les Sports+ (Belga)
+    url: https://www.dhnet.be/dernieres-depeches/2026/11/23/france-le-chu-de-guadeloupe-victime-dune-cyberattaque-de-grande-ampleur-GFQKBEZRNVA7JOJWPZEX5P22F4/
+    kind: media
+    publishedOn: "2026-11-23"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattaque au CHU de la Guadeloupe : une semaine après, les soignants travaillent toujours en mode dégradé"
+    publisher: Guadeloupe La 1ère
+    url: https://la1ere.franceinfo.fr/guadeloupe/cyberattaque-au-chu-de-la-guadeloupe-une-semaine-apres-les-soignants-travaillent-toujours-en-mode-degrade-1762871.html
+    kind: media
+    publishedOn: "2026-11-30"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattaque : le CHU de Guadeloupe entre reprise progressive des activités et nécessité de sécuriser les réseaux"
+    publisher: Guadeloupe La 1ère
+    url: https://la1ere.franceinfo.fr/guadeloupe/cyberattaque-le-chu-de-guadeloupe-entre-reprise-progressive-des-activites-et-necessite-de-securiser-les-reseaux-1765868.html
+    kind: media
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

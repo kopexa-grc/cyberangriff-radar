@@ -1,0 +1,55 @@
+id: 2026-11-24-jaxa
+organization: jaxa
+title:
+  de: Unbefugter Zugriff auf ein öffentliches System für Erdbeobachtungsdaten
+  en: Unauthorized access to a public system for Earth observation data
+summary:
+  de: >-
+    Die japanische Raumfahrtagentur JAXA teilte am 24. November 2026 mit, dass
+    ein außenstehender Dritter am 18. November 2026 unbefugt auf ein
+    öffentliches Informationssystem zugegriffen hat, das Niederschlags- und
+    Wetterdaten von Erdbeobachtungssatelliten bereitstellt. Nach Angaben der
+    JAXA nutzte der Angreifer eine Command-Injection-Schwachstelle in einer
+    Webanwendung aus, richtete eine Hintertür ein und versuchte, das System zu
+    erkunden und Informationen zu stehlen. Abgeflossen sind die Kontodaten
+    (Kontoname und verschlüsseltes Passwort) von 2.000 Nutzern. Die JAXA nahm
+    das System am 18. November außer Betrieb; einen Zeitplan für die
+    Wiederinbetriebnahme gibt es nach ihren Angaben noch nicht.
+  en: >-
+    The Japan Aerospace Exploration Agency (JAXA) announced on 24 November 2026
+    that an outside third party had gained unauthorized access on 18 November
+    2026 to a public information system that provides precipitation and weather
+    data from Earth observation satellites. According to JAXA, the attacker
+    exploited a command injection vulnerability in a web application, installed
+    a backdoor and attempted to explore the system and steal information. The
+    account information (account name and encrypted password) of 2,000 users
+    was leaked. JAXA took the system offline on 18 November; according to the
+    agency, there is no schedule for restoring it yet.
+disclosedOn: "2026-11-24"
+occurred:
+  from: "2026-11-18"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  peopleAffected: 2000
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die im System gespeicherten Beobachtungsdaten sind nach Angaben der JAXA
+      öffentliche Informationen; Spuren eines Zugriffs darauf gibt es nicht.
+      Ein Anmeldeversuch an einem Netzwerk-Switch des Systems schlug fehl. Das
+      System ist seit dem 18. November 2026 abgeschaltet.
+    en: >-
+      According to JAXA, the observation data stored in the system is public
+      information, and there are no traces of access to it. A login attempt
+      on a network switch of the system failed. The system has been shut down
+      since 18 November 2026.
+sources:
+  - title: "地球観測データ公開系情報システムへの不正アクセスによる情報漏洩"
+    publisher: JAXA
+    url: https://www.jaxa.jp/press/2026/11/20261124-2_j.html
+    kind: organization
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

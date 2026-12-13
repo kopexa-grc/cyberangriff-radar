@@ -1,0 +1,80 @@
+id: 2026-10-19-linkstation
+organization: linkstation
+title:
+  de: Unbefugter Zugriff auf Mitgliederdaten des Ticketdienstes GETTIIS
+  en: Unauthorized access to member data of the GETTIIS ticketing service
+summary:
+  de: >-
+    Linkstation teilte am 19. Oktober 2026 mit, dass ein Dritter eine
+    Schwachstelle im Programm Gettii-Lite, einem Dienst für Veranstalter,
+    ausgenutzt und möglicherweise Mitgliederdaten des Ticketdienstes GETTIIS
+    abgerufen hat. Am 20. Oktober 2026 bestätigte das Unternehmen den Abfluss
+    der Daten. Nach Angaben des Unternehmens fand der unbefugte Zugriff am 18.
+    Oktober 2026 zwischen etwa 0 Uhr und 7 Uhr statt. Betroffen sind unter
+    anderem 317.971 Mitglieds-IDs, 311.451 gehashte Passwörter und 29.515
+    Datensätze mit verschlüsselten Kreditkartenangaben. Das Unternehmen
+    meldete den Vorfall den zuständigen Stellen und stellte der Polizei
+    Informationen bereit. Der Abschlussbericht vom 4. November 2026 nennt
+    keine Änderungen gegenüber diesen Angaben.
+  en: >-
+    Linkstation announced on 19 October 2026 that a third party had exploited
+    a vulnerability in the Gettii-Lite program, a service for event
+    organizers, and may have obtained member data of the GETTIIS ticketing
+    service. On 20 October 2026, the company confirmed that the data had been
+    leaked. According to the company, the unauthorized access took place on 18
+    October 2026 between about midnight and 7 a.m. Among other things, 317,971
+    member IDs, 311,451 hashed passwords and 29,515 records with encrypted
+    credit card details are affected. The company reported the incident to the
+    relevant bodies and provided information to the police. The final report
+    of 4 November 2026 states no changes to these figures.
+disclosedOn: "2026-10-19"
+occurred:
+  from: "2026-10-18"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  recordsAffected: 317971
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen nennt Zahlen je Datenfeld und ausdrücklich keine
+      Gesamtzahl betroffener Personen: 317.971 Mitglieds-IDs, 311.451 gehashte
+      Passwörter, 311.426 E-Mail-Adressen, 309.759 Namen, 309.668
+      Telefonnummern, 29.515 Kreditkartenangaben, 5.900 Angaben zum
+      Geschlecht, 5.192 Geburtsdaten und 489 Postleitzahlen. Die
+      Kreditkartenangaben umfassen die ersten und letzten vier Ziffern der
+      Kartennummer, den Namen des Inhabers und das Ablaufdatum in
+      verschlüsselter Form; vollständige Kartennummern und Sicherheitscodes
+      speichert das Unternehmen nach eigenen Angaben nicht. Die Dienste Gettii
+      und Gettii-EC waren laut Unternehmen nicht betroffen.
+    en: >-
+      The company gives figures per data field and explicitly no total number
+      of affected people: 317,971 member IDs, 311,451 hashed passwords, 311,426
+      email addresses, 309,759 names, 309,668 phone numbers, 29,515 credit card
+      details, 5,900 gender entries, 5,192 dates of birth and 489 postal codes.
+      The credit card details comprise the first and last four digits of the
+      card number, the cardholder name and the expiry date in encrypted form;
+      according to the company, it does not store full card numbers or security
+      codes. According to the company, the Gettii and Gettii-EC services were
+      not affected.
+sources:
+  - title: "不正アクセスによるGETTIIS会員情報の漏えいに関するお詫びとお知らせ（第一報）"
+    publisher: Linkstation
+    url: https://www.gettiis.jp/notice/detail/40
+    kind: organization
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+  - title: "不正アクセスによるGETTIIS会員情報の漏えいに関するお詫びとお知らせ（第二報）"
+    publisher: Linkstation
+    url: https://www.gettiis.jp/notice/detail/42
+    kind: organization
+    publishedOn: "2026-10-20"
+    accessedOn: "2026-12-13"
+  - title: "不正アクセスによるGETTIIS会員情報の漏えいに関するお詫びとお知らせ（最終報）"
+    publisher: Linkstation
+    url: https://www.gettiis.jp/notice/detail/47
+    kind: organization
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,59 @@
+id: 2026-10-28-hana-cupid
+organization: hana-cupid
+title:
+  de: Unbefugter Zugriff auf das Verwaltungssystem und Abfluss von Mitgliederdaten
+  en: Unauthorized access to the management system and leak of member data
+summary:
+  de: >-
+    Hana Cupid teilte am 28. Oktober 2026 mit, dass durch einen unbefugten
+    Zugriff eines Dritten ein Teil der Mitgliederdaten der Websites „Internet
+    Hana Cupid“ und „Business Hana Cupid“ abgeflossen ist. Nach Angaben des
+    Unternehmens fand der Zugriff auf das Verwaltungssystem am 14. und 15.
+    Oktober 2026 statt; den Abfluss stellte es am 19. Oktober fest. Betroffen
+    sind Benutzer-IDs, Passwörter als Hashwerte sowie E-Mail-Adressen. Namen,
+    Anschriften, Telefonnummern und Kreditkartennummern sind nach Angaben des
+    Unternehmens nicht abgeflossen. Das Unternehmen meldete den Vorfall der
+    japanischen Datenschutzkommission und der Polizei.
+  en: >-
+    Hana Cupid announced on 28 October 2026 that part of the member data of
+    its websites "Internet Hana Cupid" and "Business Hana Cupid" had leaked
+    through unauthorized access by a third party. According to the company,
+    the access to its management system took place on 14 and 15 October 2026;
+    it established the leak on 19 October. User IDs, passwords in hashed form
+    and email addresses are affected. According to the company, names,
+    addresses, phone numbers and credit card numbers were not leaked. The
+    company reported the incident to Japan's Personal Information Protection
+    Commission and the police.
+disclosedOn: "2026-10-28"
+occurred:
+  from: "2026-10-14"
+  to: "2026-10-15"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen nennt 4.238.242 Datensätze von Kunden, die betroffen sein
+      können. Den Angriffsweg beschreibt die Mitteilung nicht. Die Mitteilung
+      wurde am 30. Oktober 2026 bei der Beschreibung der Passwortspeicherung
+      korrigiert (Hashwerte statt Verschlüsselung).
+    en: >-
+      The company states 4,238,242 records of customers who may be affected.
+      The notice does not describe the attack route. The notice was corrected
+      on 30 October 2026 in its description of how passwords are stored (hash
+      values instead of encryption).
+sources:
+  - title: "当社運営サイト（インターネット花キューピット等）への不正アクセスによる会員情報漏えいに関するお詫びとお知らせ"
+    publisher: Hana Cupid
+    url: https://www.hana-cupid.co.jp/news/news/20261028/
+    kind: organization
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+  - title: "2026年10月のサイバー攻撃・情報漏えい事案まとめ――国内130件を一覧化、目立ったのは「アプリ会員」「委託先経由」「盗まれた認証情報」"
+    publisher: サイバーセキュリティ総研
+    url: https://cybersecurity-info.com/column/cyber-incidents-2026-10-summary/
+    kind: media
+    publishedOn: "2026-11-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

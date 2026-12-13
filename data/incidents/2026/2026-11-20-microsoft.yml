@@ -1,0 +1,78 @@
+id: 2026-11-20-microsoft
+organization: microsoft
+title:
+  de: Ausnutzung einer Schwachstelle in Azure API Management
+  en: Exploitation of a vulnerability in Azure API Management
+summary:
+  de: >-
+    Die norwegische Sicherheitsbehörde NSM teilte am 20. November 2026 mit,
+    ein unbekannter Akteur habe im Dienst Azure API Management von Microsoft
+    gezielt Zugriffstoken, Geheimnisse und Named Values gesucht. Betroffen
+    waren nach Angaben der Behörde mehrere Sektoren in Norwegen und
+    Organisationen außerhalb des Landes, darunter Equinor und Skagerak Energi.
+    Microsoft erklärte laut Medienberichten in einem Hinweis an Kunden, das
+    Problem am 18. November 2026 in den Classic-Tarifen des Dienstes
+    festgestellt und am Folgetag entschärft zu haben; eine unbefugte Partei
+    könne darüber auf im Dienst gespeicherte Geheimnisse zugegriffen haben.
+    Die NSM empfahl allen Nutzern des Dienstes, ihre Token und Geheimnisse als
+    kompromittiert zu betrachten und zu erneuern.
+  en: >-
+    The Norwegian National Security Authority (NSM) stated on 20 November 2026
+    that an unknown actor had actively gone after access tokens, secrets and
+    named values in Microsoft's Azure API Management service. According to the
+    authority, several sectors in Norway and organizations outside the country
+    were affected, among them Equinor and Skagerak Energi. According to media
+    reports, Microsoft said in an advisory to customers that it had identified
+    the issue in the Classic tiers of the service on 18 November 2026 and
+    mitigated it the next day; an unauthorized party could have used it to
+    access secrets stored in the service. NSM advised all users of the service
+    to treat their tokens and secrets as compromised and to rotate them.
+disclosedOn: "2026-11-20"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden nennt keine Quelle. Laut NSM ist unklar,
+      wie umfangreich die Schwachstelle ausgenutzt wurde; den Beginn der
+      Ausnutzung nennt keine Quelle. Der Hinweis von Microsoft an Kunden ist
+      nicht öffentlich und hier nur über Medienberichte belegt. Zu den
+      betroffenen Tarifen gibt es unterschiedliche Angaben: Der Hinweis nennt
+      laut Medienberichten die Classic-Tarife, ein Sprecher nannte laut The
+      Record die Tarife Developer, Basic, Standard und Premium. Die Vorfälle
+      bei Equinor und Skagerak Energi sind eigene Einträge.
+    en: >-
+      No source states the number of affected customers. According to NSM, it
+      is unclear how extensively the vulnerability was exploited; no source
+      states when the exploitation began. Microsoft's advisory to customers is
+      not public and is documented here only through media reports. The
+      information on the affected tiers differs: according to media reports,
+      the advisory names the Classic tiers, while a spokesperson named the
+      Developer, Basic, Standard and Premium tiers according to The Record.
+      The incidents at Equinor and Skagerak Energi are records of their own.
+related:
+  - organization: equinor
+    role: customer
+  - organization: skagerak-energi
+    role: customer
+sources:
+  - title: "NSM deler tiltak mot sårbarhet i Azure API Management"
+    publisher: Nasjonal sikkerhetsmyndighet (NSM)
+    url: https://nsm.no/aktuelt/nsm-deler-tiltak-mot-sarbarhet-i-azure-api-management
+    kind: authority
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+  - title: "Norway says hackers exploited Microsoft security flaw to attack energy firms Equinor, Skagerak Energi"
+    publisher: The Record
+    url: https://therecord.media/norway-microsoft-cyberattack-equinor
+    kind: media
+    publishedOn: "2026-11-23"
+    accessedOn: "2026-12-13"
+  - title: "Attackers exploited an Azure API Management flaw to steal secrets, Microsoft warns"
+    publisher: Network World
+    url: https://www.networkworld.com/article/4252523/attackers-exploited-an-azure-api-management-flaw-to-steal-secrets-microsoft-warns-2.html
+    kind: media
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

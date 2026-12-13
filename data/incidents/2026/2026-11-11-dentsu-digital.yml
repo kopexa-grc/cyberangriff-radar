@@ -1,0 +1,93 @@
+id: 2026-11-11-dentsu-digital
+organization: dentsu-digital
+title:
+  de: Unbefugter Zugriff auf die Marketingplattform TONARIWA
+  en: Unauthorized access to the marketing platform TONARIWA
+summary:
+  de: >-
+    Dentsu Digital teilte am 11. November 2026 mit, am 10. November 2026 einen
+    unbefugten Zugriff Dritter auf ein Verwaltungskonto der Systembasis seiner
+    Marketingplattform TONARIWA und eine Ausweitung der Berechtigungen
+    festgestellt zu haben. Nach Angaben des Unternehmens ging der Zugriff auf
+    abgeflossene Zugangsdaten zurück; alle Server der Plattform wurden
+    abgeschaltet. Im dritten Bericht vom 25. November 2026 bestätigte Dentsu
+    Digital den Abfluss personenbezogener Daten von Endnutzern bei drei
+    Kundenunternehmen sowie von 833 Datensätzen mit Administratorinformationen
+    aller Kundenunternehmen, darunter Login-IDs und gehashte Passwörter.
+    Zahlungsdaten sind nach Angaben des Unternehmens nicht betroffen. Der
+    Kunde Pasona nannte am 20. November 2026 rund 1,04 Millionen abgeflossene
+    Datensätze.
+  en: >-
+    Dentsu Digital announced on 11 November 2026 that on 10 November 2026 it
+    had found unauthorized access by a third party to an administrative
+    account of the system infrastructure of its marketing platform TONARIWA,
+    together with an escalation of privileges. According to the company, the
+    access resulted from leaked credentials; all servers of the platform were
+    shut down. In its third report of 25 November 2026, Dentsu Digital
+    confirmed the leak of personal data of end users at three client companies
+    and of 833 records with administrator information of all client companies,
+    including login IDs and hashed passwords. According to the company,
+    payment data is not affected. The client Pasona stated on 20 November 2026
+    that about 1.04 million records had been leaked.
+disclosedOn: "2026-11-11"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine Gesamtzahl der betroffenen Endnutzer nennt Dentsu Digital nicht; die
+      Zahlen werden je Kundenunternehmen gemeldet. Pasona nennt rund 1,04
+      Millionen Datensätze (Namen, Telefonnummern, Geburtsdaten, Kunden-IDs).
+      Laut SmartScope nannte PERSOL CAREER 616.329 Datensätze; dessen eigene
+      Mitteilung war am 13. Dezember 2026 nicht abrufbar. Die 833 Datensätze
+      mit Administratorinformationen sind laut Dentsu Digital ein vorläufiger
+      Stand. Der Zeitpunkt des Zugriffs und der Eindringweg sind nach dem
+      dritten Bericht noch nicht geklärt.
+    en: >-
+      Dentsu Digital does not give a total number of affected end users; the
+      figures are reported per client company. Pasona states about 1.04
+      million records (names, phone numbers, dates of birth, customer IDs).
+      According to SmartScope, PERSOL CAREER stated 616,329 records; its own
+      notice could not be retrieved on 13 December 2026. According to Dentsu
+      Digital, the 833 records with administrator information are a
+      preliminary figure. According to the third report, the time of the
+      access and the intrusion path have not yet been determined.
+related:
+  - organization: pasona
+    role: customer
+  - organization: persol-career
+    role: customer
+sources:
+  - title: "当社が提供する「TONARIWA」における不正アクセスに伴う個人情報漏えいの可能性に関するお詫びとご報告"
+    publisher: Dentsu Digital
+    url: https://www.dentsudigital.co.jp/news/updates/services/2026-1111-001111
+    kind: organization
+    publishedOn: "2026-11-11"
+    accessedOn: "2026-12-13"
+  - title: "【第二報】当社が提供する「TONARIWA」における不正アクセスに伴う個人情報漏えいに関するお詫びとご報告"
+    publisher: Dentsu Digital
+    url: https://www.dentsudigital.co.jp/news/updates/services/2026-1112-001112
+    kind: organization
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+  - title: "【第三報】「TONARIWA」における不正アクセス事案に関する 社内一次調査結果のご報告"
+    publisher: Dentsu Digital
+    url: https://www.dentsudigital.co.jp/news/updates/services/2026-1125-001125
+    kind: organization
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-13"
+  - title: "当社利用の外部システムにおける個人情報漏えいについて（第二報）"
+    publisher: Pasona
+    url: https://www.pasonacareer.jp/info/20261117t/
+    kind: related-party
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+  - title: "Japan data breach list"
+    publisher: SmartScope
+    url: https://smartscope.blog/en/blog/japan-data-breach-list-tier-2026-09-10/
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

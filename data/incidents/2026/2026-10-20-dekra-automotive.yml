@@ -1,0 +1,63 @@
+id: 2026-10-20-dekra-automotive
+organization: dekra-automotive
+title:
+  de: Unbefugter Zugriff auf Kundendaten bei einem Dienstleister von DEKRA Automotive in Frankreich
+  en: Unauthorized access to customer data at a subcontractor of DEKRA Automotive in France
+summary:
+  de: >-
+    Der französische Fahrzeugprüfdienst DEKRA Automotive SAS, zu dem die
+    Marken DEKRA, Norisko und Autocontrol gehören, informierte Kunden per
+    E-Mail über einen Sicherheitsvorfall; das Register Bonjour la fuite gibt
+    die E-Mail wieder und führt den Vorfall unter dem 20. Oktober 2026. Nach
+    Angaben des Unternehmens waren am 20. Oktober 2026 die IT-Systeme eines
+    seiner Unterauftragnehmer betroffen, was zu einem unbefugten Zugriff auf
+    personenbezogene Daten aus der Buchung von Hauptuntersuchungen über die
+    Website dekra-norisko.fr führte. Betroffen sind Name und Vorname, die bei
+    der Terminbuchung verwendete E-Mail-Adresse und die Telefonnummer. Der
+    Vorfall wurde der Datenschutzbehörde CNIL gemeldet, und es wurde Anzeige
+    erstattet.
+  en: >-
+    The French vehicle inspection company DEKRA Automotive SAS, which operates
+    the brands DEKRA, Norisko and Autocontrol, informed customers by email
+    about a security incident; the Bonjour la fuite register reproduces the
+    email and lists the incident under 20 October 2026. According to the
+    company, the IT systems of one of its subcontractors were affected on 20
+    October 2026, leading to unauthorized access to personal data from the
+    booking of vehicle inspections via the website dekra-norisko.fr. Surname
+    and first name, the email address used for the booking and the telephone
+    number are affected. The incident was reported to the data protection
+    authority CNIL, and a criminal complaint was filed.
+disclosedOn: "2026-10-20"
+occurred:
+  from: "2026-10-20"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Die E-Mail nennt weder den Unterauftragnehmer noch die Zahl der
+      Betroffenen. Das Versanddatum der E-Mail ist nicht erkennbar; der 20.
+      Oktober 2026 ist der in der E-Mail genannte Tag des Vorfalls und das
+      Datum des Eintrags bei Bonjour la fuite. Einzige Quelle ist die von
+      Bonjour la fuite wiedergegebene Kunden-E-Mail; eine öffentliche
+      Stellungnahme des Unternehmens wurde bei der Prüfung nicht geöffnet.
+    en: >-
+      The email names neither the subcontractor nor the number of people
+      affected. The date on which the email was sent is not visible; 20
+      October 2026 is the day of the incident stated in the email and the date
+      of the entry at Bonjour la fuite. The only source is the customer email
+      reproduced by Bonjour la fuite; no public statement by the company was
+      opened during the review.
+sources:
+  - title: "Norisko (Wiedergabe der Kunden-E-Mail)"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/norisko.png
+    kind: researcher
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

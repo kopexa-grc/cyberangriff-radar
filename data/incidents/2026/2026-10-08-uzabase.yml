@@ -1,0 +1,88 @@
+id: 2026-10-08-uzabase
+organization: uzabase
+title:
+  de: Unbefugter Zugriff auf ein Analysewerkzeug des Wirtschaftsmediums NewsPicks
+  en: Unauthorized access to an analytics tool of the business media service NewsPicks
+summary:
+  de: >-
+    Das japanische Unternehmen Uzabase teilte am 8. Oktober 2026 mit, dass ein
+    für die Arbeit genutztes Verwaltungswerkzeug seines Wirtschaftsmediums
+    NewsPicks von einem Dritten unbefugt aufgerufen wurde und persönliche
+    Daten von Kunden abgeflossen sein könnten. Laut dem Untersuchungsbericht
+    vom 18. November 2026 nutzte der Angreifer eine SQL-Injection-Schwachstelle
+    (CVE-2026-72898) im BI-Werkzeug Metabase aus, umging die
+    Mehr-Faktor-Authentifizierung, erstellte einen API-Schlüssel mit
+    Administratorrechten und rief Daten aus angebundenen Datenbanken ab. Der
+    unbefugte Zugriff dauerte nach Angaben des Unternehmens vom 10. August bis
+    zum 28. September 2026. Abgeflossen sind unter anderem 322.531
+    E-Mail-Adressen, 58.754 Namen und 361.598 Teilangaben zu Kreditkarten.
+    Login-Passwörter und vollständige Kreditkartennummern sind nach Angaben
+    des Unternehmens nicht betroffen.
+  en: >-
+    The Japanese company Uzabase announced on 8 October 2026 that a management
+    tool used for the work of its business media service NewsPicks had been
+    accessed by a third party without authorization and that personal data of
+    customers might have leaked. According to the investigation report of 18
+    November 2026, the attacker exploited an SQL injection vulnerability
+    (CVE-2026-72898) in the BI tool Metabase, bypassed multi-factor
+    authentication, created an API key with administrator rights and retrieved
+    data from connected databases. According to the company, the unauthorized
+    access lasted from 10 August to 28 September 2026. The leaked data
+    includes 322,531 email addresses, 58,754 names and 361,598 items of partial
+    credit card information. According to the company, login passwords and
+    full credit card numbers are not affected.
+disclosedOn: "2026-10-08"
+occurred:
+  from: "2026-08-10"
+  to: "2026-09-28"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Gesamtzahl betroffener Personen nennt Uzabase nicht. Abgeflossene
+      Angaben laut Bericht vom 18. November 2026 (Zahl der Einträge je
+      Datenart): 322.531 E-Mail-Adressen, 58.754 Namen, 27.194 Geburtsdaten,
+      30.906 Lieferanschriften mit Empfängernamen, 64.572 Angaben zur
+      Zugehörigkeit wie dem Arbeitgeber, 28.013 Telefonnummern der
+      Arbeitsstelle, 272.392 Angaben zur Position in sieben Kategorien,
+      361.598 Teilangaben zu Kreditkarten (Name des Inhabers, Ablaufdatum,
+      letzte drei oder vier Ziffern der Nummer) sowie 122 Namen und
+      E-Mail-Adressen von Ansprechpartnern bei Geschäftspartnern. Ein
+      Eindringen in die Produktivumgebung von NewsPicks wurde laut Unternehmen
+      nicht festgestellt; eine missbräuchliche Nutzung der Daten ist bislang
+      nicht bestätigt.
+    en: >-
+      Uzabase does not state a total number of affected people. Leaked items
+      according to the report of 18 November 2026 (number of entries per data
+      type): 322,531 email addresses, 58,754 names, 27,194 dates of birth,
+      30,906 delivery addresses with recipient names, 64,572 items on
+      affiliation such as the employer, 28,013 phone numbers of the workplace,
+      272,392 items on job position in seven categories, 361,598 items of
+      partial credit card information (cardholder name, expiry date, last
+      three or four digits of the number) and 122 names and email addresses of
+      contacts at business partners. According to the company, no intrusion
+      into the NewsPicks production environment was found; no misuse of the
+      data has been confirmed so far.
+sources:
+  - title: "【重要】NewsPicksのお客様の個人情報漏洩の可能性に関するお詫びとお知らせ"
+    publisher: Uzabase
+    url: https://corp.newspicks.com/info/20261008
+    kind: organization
+    publishedOn: "2026-10-08"
+    accessedOn: "2026-12-13"
+  - title: "【調査結果のご報告】NewsPicksで発生した不正アクセスによる個人情報漏洩について"
+    publisher: Uzabase
+    url: https://corp.newspicks.com/info/20261118
+    kind: organization
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+  - title: "NewsPicksへの不正アクセス、BIツール「Metabase」の脆弱性を悪用"
+    publisher: ScanNetSecurity
+    url: https://scan.netsecurity.ne.jp/article/2026/11/27/56914.html
+    kind: media
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,58 @@
+id: 2026-10-09-resorttrust
+organization: resorttrust
+title:
+  de: Unbefugter Zugriff auf eine Website von Resorttrust
+  en: Unauthorized access to a Resorttrust website
+summary:
+  de: >-
+    Der japanische Betreiber von Mitglieder-Resorts Resorttrust teilte am 9.
+    Oktober 2026 mit, dass ein Dritter unbefugt auf eine von ihm verwaltete
+    Website zugegriffen hat und ein Teil der auf dem Server gespeicherten
+    personenbezogenen Kundendaten abgeflossen ist. Nach Angaben des
+    Unternehmens arbeitete das System der Website am 5. Oktober 2026 zwischen
+    etwa 20:30 und 23:30 Uhr auffällig; am 7. Oktober bestätigte sich der
+    Datenabfluss. Betroffen sind Daten eines Teils der Mitglieder der
+    Unternehmensgruppe und von Personen, die im The Kahala Hotel & Resort
+    Yokohama reserviert hatten. Der Betrieb der Hotels und Einrichtungen war
+    nach Angaben des Unternehmens nicht beeinträchtigt.
+  en: >-
+    The Japanese membership resort operator Resorttrust announced on 9 October
+    2026 that a third party had gained unauthorized access to a website it
+    manages and that some of the personal customer data stored on the server
+    had leaked. According to the company, the website's system behaved
+    abnormally on 5 October 2026 between about 8:30 pm and 11:30 pm; the data
+    leak was confirmed on 7 October. Data of some members of the group and of
+    people who had made reservations at The Kahala Hotel & Resort Yokohama is
+    affected. According to the company, the operation of its hotels and
+    facilities was not affected.
+disclosedOn: "2026-10-09"
+occurred:
+  from: "2026-10-05"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Das Unternehmen nennt rund 26.000 Datensätze von Mitgliedern der Gruppe
+      und rund 36.000 Datensätze von Reservierenden des The Kahala Hotel &
+      Resort Yokohama; beide Zahlen sind gerundet. Nutzungshistorie,
+      medizinische Daten, Kreditkarten- und Kontodaten, E-Mail-Adressen und
+      Ausweisdokumente waren nach Angaben des Unternehmens nicht in dem System
+      gespeichert. Die Ursache nennt die Mitteilung nicht.
+    en: >-
+      The company states about 26,000 records of group members and about
+      36,000 records of people who made reservations at The Kahala Hotel &
+      Resort Yokohama; both figures are rounded. According to the company,
+      usage history, medical data, credit card and bank account data, email
+      addresses and identity documents were not stored in the system. The
+      notice does not state the cause.
+sources:
+  - title: "当社ウェブサイトへの一部不正アクセスによる個人情報漏洩に関するお詫びとご報告"
+    publisher: Resorttrust
+    url: https://www.resorttrust.co.jp/wp_api/wp-content/uploads/2026/10/20261009.pdf
+    kind: organization
+    publishedOn: "2026-10-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,68 @@
+id: 2026-10-02-canadian-mennonite-university
+organization: canadian-mennonite-university
+title:
+  de: Unbefugter Zugriff auf IT-Systeme und Diebstahl von Steuer- und Beschäftigungsunterlagen
+  en: Unauthorized access to IT systems and theft of tax and employment records
+summary:
+  de: >-
+    Die Canadian Mennonite University (CMU) in Winnipeg teilte in einer auf den
+    2. Oktober 2026 datierten öffentlichen Mitteilung mit, dass ein unbekannter
+    Dritter unbefugt auf ihre IT-Systeme zugegriffen und Informationen
+    gestohlen hat. Nach Angaben der Universität wurde ihr der Vorfall am 18.
+    September 2026 bekannt. Die gestohlenen Daten umfassen wahrscheinlich
+    Steuerformulare und Beschäftigungsnachweise aktueller und ehemaliger
+    Studierender und Beschäftigter mit Namen, Postanschriften,
+    Sozialversicherungsnummern (SIN) sowie Angaben zu Einkommen und
+    Studiengebühren. Die Universität meldete den Vorfall der Polizei, kündigte
+    eine Meldung an den kanadischen Datenschutzbeauftragten an und bietet
+    Betroffenen eine zweijährige Kreditüberwachung an. Laut BlackFog
+    reklamierte die Ransomware-Gruppe DragonForce den Angriff für sich; die
+    Universität ordnete ihn öffentlich keiner Gruppe zu.
+  en: >-
+    Canadian Mennonite University (CMU) in Winnipeg stated in a public notice
+    dated 2 October 2026 that an unknown third party had accessed its IT
+    systems without authorization and stolen information. According to the
+    university, it became aware of the incident on 18 September 2026. The
+    stolen data likely includes tax forms and records of employment of current
+    and former students and employees with names, mailing addresses, Social
+    Insurance Numbers (SIN) and information on earnings and tuition fees. The
+    university reported the incident to law enforcement, announced a report to
+    the Office of the Privacy Commissioner of Canada and is offering affected
+    people two years of credit monitoring. According to BlackFog, the
+    ransomware group DragonForce claimed responsibility for the attack; the
+    university did not publicly attribute it to any group.
+disclosedOn: "2026-10-02"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Universität nennt keine Zahl der Betroffenen; BlackFog spricht von
+      Tausenden aktuellen und ehemaligen Studierenden und Beschäftigten. Laut
+      Mitteilung betreffen die Unterlagen je nach Formular die Jahre 2015 bis
+      2026 (T4 2015–2025, T2202 2019–2025, T4A 2023–2025, TD1 2023–2026,
+      Beschäftigungsnachweise 2020 und 2023–2026). Die Untersuchung lief zum
+      Zeitpunkt der Mitteilung noch. Ob Systeme verschlüsselt wurden, sagt die
+      Mitteilung nicht; sie erwähnt gestörte Arbeitsabläufe.
+    en: >-
+      The university gives no number of affected people; BlackFog speaks of
+      thousands of current and former students and employees. According to the
+      notice, the documents cover the years 2015 to 2026 depending on the form
+      (T4 2015–2025, T2202 2019–2025, T4A 2023–2025, TD1 2023–2026, records of
+      employment 2020 and 2023–2026). The investigation was still ongoing at
+      the time of the notice. The notice does not say whether systems were
+      encrypted; it mentions disrupted workflows.
+sources:
+  - title: "Public notice regarding cyber incident"
+    publisher: Canadian Mennonite University
+    url: https://media.cmu.ca/incident-notice
+    kind: organization
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: October 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-october-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,75 @@
+id: 2026-10-28-sony-life
+organization: sony-life
+title:
+  de: Unbefugter Zugriff auf Systeme von Sony Life mit Abfluss von Kundendaten
+  en: Unauthorized access to Sony Life systems with leak of customer data
+summary:
+  de: >-
+    Sony Life Insurance teilte am 28. Oktober 2026 mit, dass Dritte unbefugt
+    auf Systeme wie das Kundenportal „Okyakusama WEB Service“ zugegriffen haben
+    und Kundendaten abgeflossen sind. Der Zugriff wurde nach Angaben des
+    Unternehmens am 27. Oktober 2026 festgestellt. Zunächst nannte Sony Life
+    rund 385.000 Datensätze zu Versicherungsverträgen der Medicare Life
+    Insurance, die das Unternehmen als Agentur betreut. In einer zweiten
+    Mitteilung vom 9. November 2026 bestätigte das Unternehmen den Abfluss von
+    weiteren rund 2,9 Millionen Datensätzen zu eigenen Versicherungsverträgen
+    sowie von Daten von Vermittlern und Beschäftigten. Sony Life sperrte den
+    Zugriff von außen, setzte mehrere Online-Dienste aus und informierte die
+    Finanzaufsicht FSA.
+  en: >-
+    Sony Life Insurance announced on 28 October 2026 that third parties had
+    gained unauthorized access to systems such as the customer portal
+    "Okyakusama WEB Service" and that customer data had leaked. According to
+    the company, the access was discovered on 27 October 2026. Sony Life
+    initially stated about 385,000 records on insurance contracts of Medicare
+    Life Insurance, which the company handles as an agency. In a second notice
+    of 9 November 2026, the company confirmed the leak of a further 2.9 million
+    or so records on its own insurance contracts as well as data of agency
+    solicitors and employees. Sony Life blocked external access, suspended
+    several online services and informed the financial regulator FSA.
+disclosedOn: "2026-10-28"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Alle Zahlen des Unternehmens sind gerundet: rund 385.000 Datensätze zu
+      Verträgen der Medicare Life Insurance (Mitteilung vom 28. Oktober), rund
+      2,9 Millionen Datensätze zu eigenen Verträgen einschließlich bereits
+      beendeter Verträge, rund 780 Datensätze von Vermittlern und rund 12.500
+      Datensätze von Beschäftigten (Mitteilung vom 9. November). Die
+      Vertragsdaten umfassen Policennummer, Name, Anschrift und Telefonnummer;
+      Gesundheitsdaten, My-Number, Kreditkarten- und Kontodaten sind laut
+      Unternehmen nicht enthalten. Ausgesetzt wurden unter anderem das
+      Kundenportal und die App; ein Termin für die Wiederaufnahme stand am 9.
+      November nicht fest. Eine missbräuchliche Verwendung der Daten war bis
+      dahin nicht bestätigt. Ursache und Zeitpunkt des Angriffs nennen die
+      Mitteilungen nicht.
+    en: >-
+      All figures given by the company are rounded: about 385,000 records on
+      contracts of Medicare Life Insurance (notice of 28 October), about 2.9
+      million records on its own contracts including contracts that have
+      already ended, about 780 records of agency solicitors and about 12,500
+      records of employees (notice of 9 November). The contract data comprises
+      policy number, name, address and telephone number; according to the
+      company, health data, My Number, credit card and bank account data are
+      not included. The customer portal and the app, among others, were
+      suspended; no date for resumption had been set as of 9 November. No
+      misuse of the data had been confirmed by then. The notices do not state
+      the cause or the time of the attack.
+sources:
+  - title: "【重要】当社システムに対する不正アクセスの発生および情報漏えいに関するお詫び"
+    publisher: Sony Life Insurance
+    url: https://www.sonylife.co.jp/info/popup/261028_oshirase2.pdf
+    kind: organization
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+  - title: "【重要】当社システムに対する不正アクセスの発生および情報漏えいに関するお詫びとお知らせ（第二報）"
+    publisher: Sony Life Insurance
+    url: https://www.sonylife.co.jp/info/popup/261109_oshirase.pdf
+    kind: organization
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

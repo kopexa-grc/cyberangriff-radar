@@ -1,0 +1,62 @@
+id: 2026-11-19-lifull
+organization: lifull
+title:
+  de: Unbefugter Zugriff auf ein internes Verwaltungswerkzeug von LIFULL
+  en: Unauthorized access to an internal management tool of LIFULL
+summary:
+  de: >-
+    Das japanische Unternehmen LIFULL teilte am 19. November 2026 mit, dass
+    Dritte am 14. November 2026 unbefugt auf ein intern genutztes Werkzeug zur
+    Geschäftsverwaltung zugegriffen haben. Nach Angaben des Unternehmens
+    wurden Administratorrechte übernommen und ein Schadprogramm installiert;
+    ein Teil der Informationen wurde nach außen gebracht. Ob darunter
+    personenbezogene Daten sind, stand noch nicht fest; das Unternehmen
+    schließt es nicht aus. Am 15. November 2026 schaltete LIFULL die
+    betroffenen Server ab und trennte das Netzwerk. Bei anderen Diensten wie
+    LIFULL HOME'S wurde nach Angaben des Unternehmens kein unbefugter Zugriff
+    festgestellt.
+  en: >-
+    The Japanese company LIFULL announced on 19 November 2026 that third
+    parties had gained unauthorized access to an internally used business
+    management tool on 14 November 2026. According to the company,
+    administrator rights were taken over and a malicious program was
+    installed; part of the information was taken out. Whether it includes
+    personal data had not yet been determined; the company does not rule it
+    out. On 15 November 2026, LIFULL shut down the affected servers and
+    disconnected the network. According to the company, no unauthorized access
+    was found in other services such as LIFULL HOME'S.
+disclosedOn: "2026-11-19"
+occurred:
+  from: "2026-11-14"
+attackTypes: [unauthorized-access, data-breach, malware]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Möglicherweise betroffen sind nach Angaben des Unternehmens 101 Kunden
+      (Name, E-Mail-Adresse, Telefonnummer, Präfektur, Familienstruktur, Alter
+      und Weiteres), 3.597 Personen bei Geschäftspartnern (Name, Firma,
+      Abteilung und Position, E-Mail-Adresse, Telefonnummer und Weiteres) und
+      2.165 derzeitige und frühere Beschäftigte (Name, dienstliche
+      E-Mail-Adresse). Kreditkartendaten, Bankverbindungen und die
+      individuelle Nummer (My Number) sind nicht enthalten. Als Maßnahme nennt
+      das Unternehmen die Korrektur der Netzwerkeinstellung, die das
+      Eindringen ermöglichte.
+    en: >-
+      According to the company, 101 customers (name, email address, phone
+      number, prefecture, family composition, age and more), 3,597 persons at
+      business partners (name, company, department and position, email
+      address, phone number and more) and 2,165 current and former employees
+      (name, company email address) are possibly affected. Credit card data,
+      bank account data and the individual number (My Number) are not
+      included. As a measure, the company names the correction of the network
+      setting that made the intrusion possible.
+sources:
+  - title: "社内用業務管理ツールへの不正アクセスによる情報漏洩についてのお知らせとお詫び"
+    publisher: LIFULL
+    url: https://lifull.com/news/51226/
+    kind: organization
+    publishedOn: "2026-11-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,87 @@
+id: 2026-10-19-trustbank
+organization: trustbank
+title:
+  de: Unbefugter Zugriff auf die Spendenplattform Furusato Choice
+  en: Unauthorized access to the donation platform Furusato Choice
+summary:
+  de: >-
+    Trustbank, eine Tochtergesellschaft von Change Holdings, setzte am 19.
+    Oktober 2026 die Dienste rund um die von ihr betriebene Plattform Furusato
+    Choice wegen des Verdachts auf einen unbefugten Zugriff aus. Am 20. Oktober
+    2026 teilte das Unternehmen mit, dass der Zugriff am 17. Oktober 2026
+    stattfand und Mitgliederdaten nach außen gelangt sind: Namen,
+    E-Mail-Adressen, Anschriften, Telefonnummern, gehashte Passwörter und
+    geschätzte Beträge des Spendenabzugs. Trustbank meldete den Vorfall am 20.
+    Oktober 2026 der japanischen Datenschutzkommission. Die Webversion von
+    Furusato Choice nahm am 6. November 2026 wieder Spenden an. Am 26. November
+    2026 bezifferte das Unternehmen nach Abschluss der Untersuchung die Zahl
+    der betroffenen Datensätze auf 4.397.463.
+  en: >-
+    Trustbank, a subsidiary of Change Holdings, suspended the services around
+    the Furusato Choice platform it operates on 19 October 2026 because of
+    suspected unauthorized access. On 20 October 2026, the company announced
+    that the access took place on 17 October 2026 and that member data had
+    been leaked: names, email addresses, addresses, phone numbers, hashed
+    passwords and estimated donation deduction amounts. Trustbank reported the
+    incident to Japan's Personal Information Protection Commission on 20
+    October 2026. The web version of Furusato Choice resumed accepting
+    donations on 6 November 2026. On 26 November 2026, after the investigation
+    was completed, the company put the number of affected records at
+    4,397,463.
+disclosedOn: "2026-10-19"
+occurred:
+  from: "2026-10-17"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  recordsAffected: 4397463
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Am 20. Oktober 2026 nannte Trustbank zunächst 4.454.097 Datensätze. Die
+      Mitteilung vom 26. November 2026 zieht davon 57.616 Datensätze von
+      Nutzern ab, die vor dem Zugriff ausgetreten und nicht betroffen waren,
+      und zählt 982 neu festgestellte Datensätze hinzu. Laut SmartScope waren
+      bei fünf Spendern weitere Daten betroffen, darunter Spendenhistorie und
+      Teile von Kreditkartenangaben. Wie der Zugriff erfolgte, nennen die
+      geöffneten Mitteilungen nicht.
+    en: >-
+      On 20 October 2026, Trustbank initially stated 4,454,097 records. The
+      notice of 26 November 2026 deducts 57,616 records of users who had
+      withdrawn before the access and were not affected, and adds 982 newly
+      confirmed records. According to SmartScope, further data of five donors
+      was affected, including donation history and partial credit card
+      details. The notices opened do not state how the access took place.
+sources:
+  - title: "不正アクセスの疑いに伴うサービス一時停止のお知らせ"
+    publisher: Trustbank
+    url: https://www.trustbank.co.jp/newsroom/news/news261019/
+    kind: organization
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+  - title: "不正アクセスによる寄附者様情報の外部流出に関するお詫びとお知らせ"
+    publisher: Trustbank
+    url: https://www.trustbank.co.jp/newsroom/newsrelease/news261020/
+    kind: organization
+    publishedOn: "2026-10-20"
+    accessedOn: "2026-12-13"
+  - title: "不正アクセスによる寄附者様情報の外部流出に関するお詫びとお知らせ（第5報）"
+    publisher: Trustbank
+    url: https://www.trustbank.co.jp/newsroom/newsrelease/news20261105/
+    kind: organization
+    publishedOn: "2026-11-05"
+    accessedOn: "2026-12-13"
+  - title: "不正アクセスによる寄附者様情報の外部流出に関するお詫びとお知らせ（第7報）"
+    publisher: Trustbank
+    url: https://www.trustbank.co.jp/newsroom/newsrelease/news20261126/
+    kind: organization
+    publishedOn: "2026-11-26"
+    accessedOn: "2026-12-13"
+  - title: "Furusato Choice: Web Donations Resume November 6 at 12:00, 4,454,097 Member Records Leaked in Trust Bank Breach"
+    publisher: SmartScope
+    url: https://smartscope.blog/en/blog/furusato-choice-web-donations-resume-november-6-12-2026/
+    kind: media
+    publishedOn: "2026-11-05"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

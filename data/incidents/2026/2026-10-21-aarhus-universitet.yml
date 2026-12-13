@@ -1,0 +1,53 @@
+id: 2026-10-21-aarhus-universitet
+organization: aarhus-universitet
+title:
+  de: Unbefugter Zugriff auf einen Server der Universität Aarhus
+  en: Unauthorized access to a server of Aarhus University
+summary:
+  de: >-
+    Die Universität Aarhus teilte am 21. Oktober 2026 mit, dass sich ein
+    Angreifer Zugang zu einem Server verschafft hat. Die IT-Abteilung
+    entdeckte den laufenden Angriff nach Angaben der Universität an einem
+    Montag und beendete den Zugriff. Laut den Protokollen versuchte der
+    Angreifer, auf Passwörter von rund 1.700 Nutzern zuzugreifen und sie zu
+    ändern, darunter aktuelle und ehemalige Beschäftigte und Studierende; die
+    Versuche scheiterten. Hinweise auf einen Abfluss vertraulicher oder
+    sensibler Informationen gab es nach Angaben der Universität zunächst
+    nicht. Die Universität zog externe Fachleute hinzu, um den Umfang zu
+    klären.
+  en: >-
+    Aarhus University announced on 21 October 2026 that an attacker had gained
+    access to a server. According to the university, its IT department
+    discovered the ongoing attack on a Monday and terminated the access.
+    According to the logs, the attacker tried to access and change the
+    passwords of about 1,700 users, including current and former employees and
+    students; the attempts failed. According to the university, there was
+    initially no sign that confidential or sensitive information had been
+    leaked. The university brought in external experts to determine the scope.
+disclosedOn: "2026-10-21"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Universität nennt rund 1.700 Nutzer, deren Passwörter der Angreifer
+      erfolglos zu ändern versuchte; die Zahl ist gerundet. Das Datum der
+      Entdeckung nennt die Mitteilung nur als Montag. Welcher Server betroffen
+      war und wie der Angreifer Zugang erhielt, nennt sie nicht. Laut einer
+      Ergänzung der Mitteilung besteht kein Zusammenhang mit den weltweit
+      bekannt gewordenen PHP-Schwachstellen.
+    en: >-
+      The university states about 1,700 users whose passwords the attacker
+      tried unsuccessfully to change; the figure is rounded. The notice gives
+      the day of discovery only as Monday. It does not say which server was
+      affected or how the attacker gained access. According to an update to
+      the notice, there is no connection to the PHP vulnerabilities that
+      became known worldwide.
+sources:
+  - title: "AU has been subjected to a cyberattack"
+    publisher: Aarhus Universitet
+    url: https://medarbejdere.au.dk/en/news-articles/news/artikel/au-har-vaeret-udsat-for-hackerangreb
+    kind: organization
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

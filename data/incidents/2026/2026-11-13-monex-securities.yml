@@ -1,0 +1,60 @@
+id: 2026-11-13-monex-securities
+organization: monex-securities
+title:
+  de: Unbefugter Zugriff auf ein Kontoeröffnungssystem von Monex Securities
+  en: Unauthorized access to an account-opening system of Monex Securities
+summary:
+  de: >-
+    Monex Securities machte am 13. November 2026 einen unbefugten Zugriff
+    Dritter auf einen Teil der Kontoeröffnungssysteme bekannt, die ein externer
+    Dienstleister betreibt und verwaltet. Im zweiten Bericht vom 27. November
+    2026 nannte das Unternehmen 1.125.501 betroffene E-Mail-Adressen sowie
+    1.592 Bilder von Ausweisdokumenten von 462 Kunden. Betroffen sind
+    E-Mail-Adressen, die seit dem 16. Oktober 2019 als erster Schritt eines
+    Online-Kontoeröffnungsantrags registriert wurden. Nach Angaben des
+    Unternehmens sind die Systeme getrennt von den Kernsystemen mit Konto- und
+    Handelsdaten; unbefugte Anmeldungen, unbefugte Geschäfte oder Auswirkungen
+    auf Kundenvermögen wurden nicht festgestellt. Die Ursache wird von einem
+    externen Fachunternehmen forensisch untersucht.
+  en: >-
+    Monex Securities disclosed on 13 November 2026 unauthorized access by a
+    third party to part of the account-opening systems operated and managed by
+    an external contractor. In its second report of 27 November 2026, the
+    company stated 1,125,501 affected email addresses and 1,592 images of
+    identity documents of 462 customers. Affected are email addresses
+    registered since 16 October 2019 as the first step of an online
+    account-opening application. According to the company, the systems are
+    separate from the core systems holding account and trading data; no
+    unauthorized logins, unauthorized trades or effects on customer assets
+    have been found. The cause is being investigated forensically by an
+    external specialist firm.
+disclosedOn: "2026-11-13"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  recordsAffected: 1125501
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl bezieht sich auf E-Mail-Adressen; der erste Bericht nannte bis
+      zu 1,13 Millionen. Die E-Mail-Datenbank enthielt nach Angaben des
+      Unternehmens keine Namen, Kontonummern oder Passwörter. Zusätzlich sind
+      1.592 Bilder von Ausweisdokumenten von 462 Kunden betroffen; die
+      Rückseite der My-Number-Karte mit der persönlichen Nummer ist nicht
+      darunter. Den Zeitpunkt des Zugriffs und den Namen des Dienstleisters
+      nennt die Mitteilung nicht.
+    en: >-
+      The figure refers to email addresses; the first report stated up to
+      1.13 million. According to the company, the email database contained no
+      names, account numbers or passwords. In addition, 1,592 images of
+      identity documents of 462 customers are affected; the back of the My
+      Number Card showing the individual number is not among them. The notice
+      does not state the time of the access or the name of the contractor.
+sources:
+  - title: "外部委託先が運営・管理する一部の口座開設システムへの不正アクセスに関する調査結果およびお客様対応について（第2報）"
+    publisher: Monex Securities
+    url: https://prtimes.jp/main/html/rd/p/000000596.000005159.html
+    kind: organization
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

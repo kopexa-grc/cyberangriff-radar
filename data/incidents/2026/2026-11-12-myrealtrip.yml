@@ -1,0 +1,65 @@
+id: 2026-11-12-myrealtrip
+organization: myrealtrip
+title:
+  de: Unbefugter Zugriff auf Buchungsdaten von Myrealtrip
+  en: Unauthorized access to booking data of Myrealtrip
+summary:
+  de: >-
+    Die südkoreanische Reiseplattform Myrealtrip teilte in einer auf den 12.
+    November 2026 datierten Mitteilung mit, dass am 9. November 2026 der
+    Abfluss personenbezogener Daten von Reisenden durch einen ungewöhnlichen
+    Zugriff eines Unbefugten von außen festgestellt wurde. Betroffen sind bei
+    der Buchung angegebene Namen, E-Mail-Adressen, Mobilfunknummern,
+    Geburtsdaten, Geschlecht und Angaben zu Mitreisenden, bei einem Teil der
+    Reisenden auch Passnummer, Ablaufdatum und Nationalität des Passes.
+    Kreditkartennummern sind nach Angaben des Unternehmens nicht betroffen.
+    Das Unternehmen sperrte den Zugriff, überprüft die betroffenen Systeme
+    und meldete den Vorfall nach eigenen Angaben zusätzlich den zuständigen
+    Stellen.
+  en: >-
+    In a notice dated 12 November 2026, the South Korean travel platform
+    Myrealtrip stated that on 9 November 2026 a leak of travellers' personal
+    data through abnormal access by an unauthorized outsider was established.
+    Names, email addresses, mobile phone numbers, dates of birth, gender and
+    details of fellow travellers entered when booking are affected, and for
+    some travellers also the passport number, expiry date and nationality of
+    the passport. According to the company, credit card numbers are not
+    affected. The company blocked the access, is reviewing the affected
+    systems and, according to its own statement, additionally reported the
+    incident to the competent bodies.
+disclosedOn: "2026-11-12"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen nennt keine Quelle. Das Register von FM
+      CyberSecurity führt den Vorfall unter dem 28. Oktober 2026 und gibt an,
+      das Unternehmen habe an diesem Tag einen unbefugten Zugriff um den 25.
+      Oktober 2026 bekannt gemacht; die Mitteilung des Unternehmens nennt
+      diese Daten nicht. Passwörter waren nach Angaben des Unternehmens nicht
+      wiederherstellbar verschlüsselt gespeichert; es empfiehlt dennoch eine
+      Änderung. Den Zeitpunkt des Zugriffs und den Angreifer nennt die
+      Mitteilung nicht.
+    en: >-
+      No source gives the number of affected people. The register of FM
+      CyberSecurity lists the incident under 28 October 2026 and states that
+      on that day the company disclosed unauthorized access around 25 October
+      2026; the company's notice does not mention these dates. According to
+      the company, passwords were stored encrypted in a non-recoverable form;
+      it nevertheless recommends changing them. The notice does not state the
+      time of the access or the attacker.
+sources:
+  - title: "[중요] 개인정보 유출 사실 안내 및 사과의 말씀"
+    publisher: Myrealtrip
+    url: https://help.myrealtrip.com/hc/ko/articles/50333385369613
+    kind: organization
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattacks in South Korea"
+    publisher: FM CyberSecurity
+    url: https://fmcybersecurity.com/en/insights/attacks/south-korea/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,72 @@
+id: 2026-10-19-entouch
+organization: entouch
+title:
+  de: Unbefugter Zugriff auf eine Datenbank von enTouch
+  en: Unauthorized access to a database of enTouch
+summary:
+  de: >-
+    Das japanische Unternehmen enTouch teilte in einer auf den 19. Oktober
+    2026 datierten Mitteilung mit, dass ein Dritter, der sich als
+    Ransomware-Gruppe bezeichnet, unbefugt auf seine Datenbank zugegriffen
+    hat und Informationen abgeflossen sind. Das Unternehmen bemerkte den
+    Vorfall am 13. Oktober 2026. Nach dem Abschlussbericht vom 10. Dezember
+    2026 nutzten die Angreifer eine SQL-Injection-Schwachstelle
+    (CVE-2026-72898) im eingesetzten Analysewerkzeug Metabase aus; der
+    Zugriff dauerte vom 10. August bis zum 15. Oktober 2026, die Daten wurden
+    am 9. und 10. Oktober entwendet. Betroffen sind 13.130 Datensätze, unter
+    anderem Namen, Einrichtungen und Präfekturen von medizinischem
+    Fachpersonal sowie Termin- und Kontaktdaten. Eine Verschlüsselung,
+    Veränderung oder Löschung von Daten gab es nach Angaben des Unternehmens
+    nicht.
+  en: >-
+    The Japanese company enTouch announced in a notice dated 19 October 2026
+    that a third party calling itself a ransomware group had gained
+    unauthorized access to its database and that information had been leaked.
+    The company noticed the incident on 13 October 2026. According to the
+    final report of 10 December 2026, the attackers exploited an SQL injection
+    vulnerability (CVE-2026-72898) in the analytics tool Metabase used by the
+    company; the access lasted from 10 August to 15 October 2026, and the data
+    was taken on 9 and 10 October. 13,130 records are affected, including
+    names, institutions and prefectures of healthcare professionals as well as
+    appointment and contact data. According to the company, no data was
+    encrypted, altered or deleted.
+disclosedOn: "2026-10-19"
+occurred:
+  from: "2026-08-10"
+  to: "2026-10-15"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  recordsAffected: 13130
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen nennt 13.130 Fälle abgeflossener personenbezogener
+      Daten, davon 2.261 mit Kontaktdaten wie E-Mail-Adressen; ob die Zahl
+      Personen oder Datensätze meint, sagt es nicht. Patientendaten,
+      Kreditkartendaten, Inhaltsdateien und Aufzeichnungen sind nach Angaben
+      des Unternehmens nicht betroffen. Den Namen der Gruppe und eine
+      Forderung nennen die Mitteilungen nicht. Ein Missbrauch der Daten war
+      dem Unternehmen am 10. Dezember 2026 nicht bekannt.
+    en: >-
+      The company states 13,130 cases of leaked personal data, 2,261 of them
+      with contact data such as email addresses; it does not say whether the
+      figure counts people or records. According to the company, patient
+      data, credit card data, content files and recordings are not affected.
+      The notices do not name the group or mention a demand. As of 10 December
+      2026, the company was not aware of any misuse of the data.
+sources:
+  - title: "【重要】弊社データベースへの不正アクセスによる情報流出に関するお知らせ（第一報）"
+    publisher: enTouch
+    url: https://entouch.jp/news/%e3%80%90%e9%87%8d%e8%a6%81%e3%80%91%e5%bc%8a%e7%a4%be%e3%83%87%e3%83%bc%e3%82%bf%e3%83%99%e3%83%bc%e3%82%b9%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e3%82%88/
+    kind: organization
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+  - title: "【重要 確報】弊社データベースへの不正アクセスによる情報漏えいに関するお詫びとご報告"
+    publisher: enTouch
+    url: https://entouch.jp/news/%e3%80%90%e9%87%8d%e8%a6%81-%e7%a2%ba%e5%a0%b1%e3%80%91%e5%bc%8a%e7%a4%be%e3%83%87%e3%83%bc%e3%82%bf%e3%83%99%e3%83%bc%e3%82%b9%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9/
+    kind: organization
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

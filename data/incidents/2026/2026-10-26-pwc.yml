@@ -1,0 +1,50 @@
+id: 2026-10-26-pwc
+organization: pwc
+title:
+  de: Unbefugter Zugriff auf Lerndaten von PwC-Beschäftigten bei einem Dienstleister
+  en: Unauthorized access to learning records of PwC employees at a vendor
+summary:
+  de: >-
+    PwC erklärte am 26. Oktober 2026 laut Cybersecurity Dive, Behauptungen zu
+    untersuchen, wonach Angreifer in die Website eines externen Dienstleisters
+    eingedrungen sind, auf der Lerndaten von Beschäftigten liegen. Das
+    Unternehmen bestätigte dem Bericht zufolge, dass der Vorfall beim
+    Dienstleister Lerndaten von Beschäftigten betrifft. Nach Angaben eines
+    Sprechers enthält die Website keine Kundendaten, sensiblen
+    personenbezogenen Daten oder Finanzinformationen; Netzwerk und Betrieb von
+    PwC waren nicht betroffen. Die Ransomware-Gruppe Everest behauptete, 590
+    Gigabyte an Beschäftigtendaten gestohlen zu haben; dazu äußerte sich PwC
+    nicht.
+  en: >-
+    According to Cybersecurity Dive, PwC said on 26 October 2026 that it was
+    investigating claims that attackers had breached the website of a
+    third-party vendor that houses employee learning records. According to the
+    report, the company confirmed that the incident at the vendor affects
+    employee learning data. According to a spokesperson, the site does not
+    house client data, sensitive personal data or financial information; PwC's
+    network and operations were not affected. The ransomware group Everest
+    claimed to have stolen 590 gigabytes of employee data; PwC did not comment
+    on that claim.
+disclosedOn: "2026-10-26"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Den Dienstleister, den Zeitpunkt des Vorfalls und die Zahl der
+      betroffenen Beschäftigten nennt die Quelle nicht. Die Angabe von 590
+      Gigabyte stammt von der Gruppe Everest und ist unbestätigt.
+    en: >-
+      The source does not name the vendor, the time of the incident or the
+      number of affected employees. The figure of 590 gigabytes comes from the
+      Everest group and is unconfirmed.
+sources:
+  - title: "PwC confirms learning records breached in attack on vendor site"
+    publisher: Cybersecurity Dive
+    url: https://www.cybersecuritydive.com/news/pwc-learning-records-breached-attack-vendor/856902/
+    kind: media
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,72 @@
+id: 2026-10-30-ryohin-keikaku
+organization: ryohin-keikaku
+title:
+  de: Unbefugter Zugriff auf Systeme von Ryohin Keikaku mit Daten zur MUJI Card
+  en: Unauthorized access to Ryohin Keikaku systems holding MUJI Card data
+summary:
+  de: >-
+    Nach Angaben des Kartenherausgebers Credit Saison kam es am 29. Oktober
+    2026 gegen 1 Uhr zu einem unbefugten Zugriff Dritter auf ein System des
+    japanischen Handelsunternehmens Ryohin Keikaku (MUJI). Ryohin Keikaku gab
+    demnach am 30. Oktober 2026 bekannt, dass personenbezogene Daten von
+    Nutzern der MUJI-App abgeflossen sein könnten. Am 4. November 2026 teilte
+    Credit Saison mit, dass auch Daten von rund 1,09 Millionen Kunden der MUJI
+    Card betroffen sein können, darunter vollständige Kartennummern,
+    Geburtsdaten und MUJI-Card-IDs; Karteninhabername, Ablaufdatum und
+    Sicherheitscode gehören nicht dazu. Betroffen sind Karten, die zwischen
+    Oktober 2000 und Juli 2021 ausgegeben wurden. Die eigenen Systeme von
+    Credit Saison waren nach dessen Angaben nicht betroffen.
+  en: >-
+    According to the card issuer Credit Saison, a third party gained
+    unauthorized access to a system of the Japanese retailer Ryohin Keikaku
+    (MUJI) at around 1 a.m. on 29 October 2026. According to Credit Saison,
+    Ryohin Keikaku announced on 30 October 2026 that personal data of MUJI app
+    users may have been leaked. On 4 November 2026, Credit Saison stated that
+    data of about 1.09 million MUJI Card customers may also be affected,
+    including full card numbers, dates of birth and MUJI Card IDs; cardholder
+    name, expiry date and security code are not included. Cards issued between
+    October 2000 and July 2021 are affected. According to Credit Saison, its
+    own systems were not affected.
+disclosedOn: "2026-10-30"
+occurred:
+  from: "2026-10-29"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Credit Saison nennt rund 1,09 Millionen Kunden der MUJI Card, davon rund
+      345.000 mit noch nutzbaren und rund 745.000 mit nicht mehr nutzbaren
+      Karten; die Zahlen sind gerundet. Bei einem Teil der Kunden können
+      zusätzlich Name, Anschrift, Telefonnummer, Geschlecht und
+      E-Mail-Adresse betroffen sein. Laut SmartScope nennt die Mitteilung von
+      Ryohin Keikaku vom 4. November 2026 außerdem bis zu rund 27,26 Millionen
+      Datensätze mit E-Mail-Adresse, Geburtsdatum, Geschlecht und
+      Mitgliedsnummer. Die Mitteilungen von Ryohin Keikaku selbst konnten nicht
+      abgerufen werden.
+    en: >-
+      Credit Saison states about 1.09 million MUJI Card customers, about
+      345,000 of them with cards that can still be used and about 745,000 with
+      cards that can no longer be used; the figures are rounded. For some
+      customers, name, address, phone number, gender and email address may
+      additionally be affected. According to SmartScope, Ryohin Keikaku's
+      notice of 4 November 2026 also states up to about 27.26 million records
+      with email address, date of birth, gender and member ID. Ryohin
+      Keikaku's own notices could not be retrieved.
+related:
+  - organization: credit-saison
+    role: partner
+sources:
+  - title: "Notice and Apology Regarding the Possibility of MUJI Card Member Information Leakage"
+    publisher: Credit Saison
+    url: https://www.saisoncard.co.jp/customer-support/information/20261104/
+    kind: related-party
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+  - title: "MUJI Card: Approximately 1.09 Million Full Card Numbers Potentially Accessed, Affected Users, and Whether to Cancel (Enrolled by July 2021; Names, Expiration Dates, and Security Codes Not Included)"
+    publisher: SmartScope
+    url: https://smartscope.blog/en/blog/muji-card-approximately-1-09-million-full-card-2026/
+    kind: media
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

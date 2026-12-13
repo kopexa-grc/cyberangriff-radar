@@ -1,0 +1,103 @@
+id: 2026-10-24-agentia-de-guvernare-electronica
+organization: agentia-de-guvernare-electronica
+title:
+  de: Unbefugter Abruf personenbezogener Daten über digitale Verwaltungsdienste der Republik Moldau
+  en: Unauthorized extraction of personal data via digital public services of the Republic of Moldova
+summary:
+  de: >-
+    Die moldauische Agentur für elektronische Verwaltung (AGE), der Dienst für
+    Informationstechnologie und Cybersicherheit (STISC) und die Agentur für
+    Cybersicherheit (ASC) teilten am 24. Oktober 2026 mit, dass ein
+    Cyberangriff auf mehrere digitale Verwaltungsdienste des Staates gestoppt
+    wurde, der auf personenbezogene Daten zielte; dabei wurden rund 11
+    Millionen Zugriffsanfragen registriert. Nach Angaben der AGE vom 27.
+    Oktober 2026 wurden vom 19. bis 23. Oktober rund eine Million persönliche
+    Identifikationsnummern (IDNP) abgefragt und nach vorläufiger Schätzung
+    Datensätze zu rund 750.000 IDNP abgezogen. Die Angreifer nutzten nach
+    Angaben der AGE Schwachstellen in Diensten aus, die ohne Authentifizierung
+    erreichbar waren. Am 23. Oktober wurden 82 öffentliche Dienste sowie mehr
+    als 30 Informationssysteme und Verwaltungsoberflächen vorsorglich
+    abgeschaltet; am 30. Oktober waren nach Angaben der AGE 61 Dienste wieder
+    erreichbar. Die Polizei und das Nationale Zentrum für den Schutz
+    personenbezogener Daten wurden informiert.
+  en: >-
+    Moldova's Electronic Governance Agency (AGE), the Information Technology
+    and Cyber Security Service (STISC) and the Cybersecurity Agency (ASC)
+    announced on 24 October 2026 that a cyberattack on several of the state's
+    digital public services, which was aimed at personal data, had been
+    stopped; about 11 million access requests were recorded. According to AGE
+    on 27 October 2026, about one million personal identification numbers
+    (IDNP) were queried from 19 to 23 October and, according to a preliminary
+    estimate, data sets relating to about 750,000 IDNPs were extracted.
+    According to AGE, the attackers exploited vulnerabilities in services that
+    could be reached without authentication. On 23 October, 82 public services
+    and more than 30 information systems and administration panels were
+    disconnected as a precaution; according to AGE, 61 services were available
+    again on 30 October. The police and the National Centre for Personal Data
+    Protection were informed.
+disclosedOn: "2026-10-24"
+occurred:
+  from: "2026-10-19"
+  to: "2026-10-23"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die AGE nennt als vorläufige Schätzung Datensätze zu rund 750.000 IDNP
+      bei rund einer Million abgefragten IDNP; der genaue Umfang wird noch
+      geprüft. Als möglicherweise betroffen nennt sie Identitätsdaten, Angaben
+      zu Familienangehörigen ersten Grades, Versicherungsstatus, Hausarzt,
+      Sozialleistungen, Renten, Grad der Behinderung, Führerschein, Foto,
+      Fahrzeuge und Unternehmen sowie Finanzangaben einschließlich IBAN,
+      Steuerschulden und Zahlungshistorie in MPay; nicht bei jeder Person sind
+      alle Kategorien betroffen. Bankkartendaten sind nach Angaben der AGE
+      nicht betroffen, Änderungen an staatlichen Registern wurden nicht
+      festgestellt. Wer hinter dem Angriff steht, nennen die Mitteilungen
+      nicht.
+    en: >-
+      AGE gives a preliminary estimate of data sets relating to about 750,000
+      IDNPs out of about one million IDNPs queried; the exact scope is still
+      being examined. As potentially affected it lists identity data,
+      information on first-degree family members, insurance status, family
+      doctor, social benefits, pensions, degree of disability, driving
+      licence, photo, vehicles and companies as well as financial information
+      including IBAN, tax debts and payment history in MPay; not every
+      category is affected for every person. According to AGE, bank card data
+      is not affected and no changes to state registers were found. The
+      notices do not say who is behind the attack.
+sources:
+  - title: "Autoritățile au blocat un atac cibernetic asupra mai multor servicii publice digitale. Investigația continuă"
+    publisher: Agenția de Guvernare Electronică
+    url: https://egov.md/ro/media/comunicate-de-presa/autoritatile-au-blocat-un-atac-cibernetic-asupra-mai-multor-servicii-publice-digitale-investigatia
+    kind: organization
+    publishedOn: "2026-10-24"
+    accessedOn: "2026-12-13"
+  - title: "Aproximativ un milion de IDNP-uri vizate în tentative de extragere a datelor cu caracter personal. Autoritățile continuă verificările și măsurile de securizare"
+    publisher: Agenția de Guvernare Electronică
+    url: https://egov.md/ro/media/comunicate-de-presa/aproximativ-un-milion-de-idnp-uri-vizate-tentative-de-extragere-datelor-cu-caracter-personal
+    kind: organization
+    publishedOn: "2026-10-27"
+    accessedOn: "2026-12-13"
+  - title: "Autoritățile verifică datele extrase neautorizat în urma atacului cibernetic pentru a identifica persoanele afectate și a stabili mecanismul de informare individuală"
+    publisher: Agenția de Guvernare Electronică
+    url: https://egov.md/ro/media/comunicate-de-presa/autoritatile-verifica-datele-extrase-neautorizat-urma-atacului-cibernetic-pentru-identifica
+    kind: organization
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+  - title: "Atac cibernetic asupra serviciilor publice digitale: aproximativ un milion de IDNP-uri vizate în tentative de extragere a datelor cu caracter personal. Autoritățile continuă verificările și măsurile de securizare"
+    publisher: Serviciul Tehnologia Informației și Securitate Cibernetică (STISC)
+    url: https://stisc.gov.md/ro/comunicate-de-presa/atac-cibernetic-asupra-serviciilor-publice-digitale-aproximativ-un-milion-de
+    kind: authority
+    publishedOn: "2026-10-27"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattack on digital public services: authorities block about 11 million access requests"
+    publisher: Moldpres
+    url: https://www.moldpres.md/eng/society/cyberattack-on-digital-public-services-authorities-block-about-11-million-access-requests
+    kind: media
+    publishedOn: "2026-10-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

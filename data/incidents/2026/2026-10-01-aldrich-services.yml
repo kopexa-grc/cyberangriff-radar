@@ -1,0 +1,68 @@
+id: 2026-10-01-aldrich-services
+organization: aldrich-services
+title:
+  de: "Unbefugter Zugriff auf ein E-Mail-Konto bei Aldrich Services"
+  en: "Unauthorized access to an email account at Aldrich Services"
+summary:
+  de: >-
+    Aldrich Services LLP meldete den Generalstaatsanwälten von Kalifornien und
+    Washington am 1. Oktober 2026 einen Datenvorfall. Nach Angaben des
+    Unternehmens griff eine unbekannte Person vom 22. bis 23. August 2026 auf
+    das E-Mail-Konto eines Beschäftigten zu. Die Durchsicht der möglicherweise
+    betroffenen Daten ergab unter anderem Namen, Sozialversicherungs- oder
+    Steueridentifikationsnummern, Finanzkontodaten und elektronische
+    Signaturen. Das Unternehmen sicherte das Konto und informierte
+    Strafverfolgungs- und Aufsichtsbehörden.
+  en: >-
+    Aldrich Services LLP reported a data event to the Attorneys General of
+    California and Washington on 1 October 2026. According to the company, an
+    unknown individual accessed an employee's email account from 22 to 23
+    August 2026. The review of the potentially affected data identified, among
+    other things, names, Social Security or individual taxpayer identification
+    numbers, financial account information and electronic signatures. The
+    company secured the account and notified law enforcement and regulatory
+    authorities.
+disclosedOn: "2026-10-01"
+occurred:
+  from: "2026-08-22"
+  to: "2026-08-23"
+attackTypes: [account-takeover, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Eine Gesamtzahl der Betroffenen nennt keine Quelle. Im Bundesstaat
+      Washington benachrichtigte das Unternehmen ab dem 1. Oktober 2026
+      zunächst 757 und später weitere 10 Einwohner; das Register des
+      Generalstaatsanwalts von Washington nennt 767. Für Einwohner von
+      Washington nennt das Unternehmen zusätzlich Führerscheinnummer,
+      medizinische Angaben und die Identitätsschutz-PIN der Steuerbehörde.
+    en: >-
+      No source gives a total number of people affected. In Washington State,
+      the company notified 757 residents from 1 October 2026 and later a
+      further 10; the register of the Washington Attorney General lists 767.
+      For Washington residents, the company additionally lists driver's
+      license number, medical information and the IRS identity protection PIN.
+sources:
+  - title: "Submitted Breach Notification Sample: Aldrich Services LLP"
+    publisher: "California Department of Justice, Office of the Attorney General"
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-630682
+    kind: authority
+    publishedOn: "2026-10-01"
+    accessedOn: "2026-12-13"
+  - title: "Aldrich Services LLP - Notice of Data Event - CA"
+    publisher: "Aldrich Services"
+    url: https://oag.ca.gov/system/files/Aldrich%20Services%20LLP%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Data Breach Notifications"
+    publisher: "Washington State Office of the Attorney General"
+    url: https://www.atg.wa.gov/data-breach-notifications
+    kind: authority
+    accessedOn: "2026-12-13"
+  - title: "Notice of Data Event to the Washington Attorney General"
+    publisher: "Aldrich Services"
+    url: https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43110.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

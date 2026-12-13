@@ -1,0 +1,102 @@
+id: 2026-11-25-total-waste-solutions
+organization: total-waste-solutions
+title:
+  de: Diebstahl von Einwohnerdaten flämischer Gemeinden beim Dienstleister TWS
+  en: Theft of residents' data of Flemish municipalities at the service provider TWS
+summary:
+  de: >-
+    VRT NWS berichtete am 25. November 2026, dass bei einem Dienstleister, der
+    Daten flämischer Recyclinghöfe verwaltet, Daten von etwa 1,2 Millionen
+    Einwohnern und Beschäftigten aus 82 Gemeinden gestohlen wurden. Die Zahlen
+    stammen von den Sicherheitsunternehmen Secutec und SOCRadar; betroffen sind
+    demnach Namen, Adressen, Geburtsdaten, Nationalregister- und
+    Ausweisnummern sowie IBAN. Digitaal Vlaanderen nannte am 30. November 2026
+    das Unternehmen TWS (Total Waste Solutions): Ein Server sei über eine
+    nicht gepatchte kritische Schwachstelle gehackt worden, mit dessen
+    Zugangsdaten gelangten die Angreifer auf einen Speicherserver (NAS) von
+    TWS. Der Vorfall wurde dem Centrum voor Cybersecurity België am 16.
+    November 2026 gemeldet. Die Staatsanwaltschaft Ostflandern leitete laut
+    VRT NWS Ermittlungen ein.
+  en: >-
+    VRT NWS reported on 25 November 2026 that data of about 1.2 million
+    residents and employees from 82 municipalities was stolen at a service
+    provider that manages data of Flemish recycling centres. The figures come
+    from the security companies Secutec and SOCRadar; according to them,
+    names, addresses, dates of birth, national register and identity card
+    numbers and IBANs are affected. On 30 November 2026, Digitaal Vlaanderen
+    named the company TWS (Total Waste Solutions): a server had been hacked
+    through an unpatched critical vulnerability, and with credentials from
+    that server the attackers reached a storage server (NAS) of TWS. The
+    incident was reported to the Centre for Cybersecurity Belgium on 16
+    November 2026. According to VRT NWS, the East Flanders public prosecutor's
+    office opened an investigation.
+disclosedOn: "2026-11-25"
+occurred:
+  from: "2026-11-06"
+  to: "2026-11-15"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von etwa 1,2 Millionen Betroffenen aus 82 Gemeinden (65 direkt,
+      17 über einen Zweckverband) stammt von Secutec und SOCRadar; das CCB
+      konnte sie laut VRT NWS nicht bestätigen, sprach aber von dieser
+      Größenordnung. Die am 30. November veröffentlichte Liste von CCB und
+      Digitaal Vlaanderen enthält 143 Einträge; sie nennt weder eine Zahl der
+      Betroffenen noch die Art der Daten. In einigen Gemeinden sind laut VRT
+      NWS auch Kfz-Kennzeichen betroffen. Laut Secutec werden Daten einzelner
+      Gemeinden im Darknet zum Kauf angeboten. Den Zeitraum vom 6. bis 15.
+      November 2026 nennen die Medienberichte für die Befehle des Angreifers
+      an ein KI-Modell. Die Zuschreibung an die Gruppe Ghost Hunters stammt
+      nicht von einer Behörde.
+    en: >-
+      The figure of about 1.2 million people affected from 82 municipalities
+      (65 directly, 17 through an intermunicipal association) comes from
+      Secutec and SOCRadar; according to VRT NWS, the CCB could not confirm it
+      but spoke of that order of magnitude. The list published on 30 November
+      by the CCB and Digitaal Vlaanderen contains 143 entries; it states
+      neither a number of people affected nor the kind of data. According to
+      VRT NWS, vehicle registration numbers are also affected in some
+      municipalities. According to Secutec, data of individual municipalities
+      is offered for sale on the darknet. The media reports give the period
+      from 6 to 15 November 2026 for the attacker's commands to an AI model.
+      The attribution to the group Ghost Hunters does not come from an
+      authority.
+actor:
+  name: Ghost Hunters
+  attributedBy: Secutec and SOCRadar, as reported by VRT NWS
+sources:
+  - title: "Datalek bij leverancier van containerparken"
+    publisher: Digitaal Vlaanderen
+    url: https://www.vlaanderen.be/digitaal-vlaanderen/nieuws-0/datalek-bij-leverancier-van-containerparken
+    kind: authority
+    publishedOn: "2026-11-30"
+    accessedOn: "2026-12-13"
+  - title: "UPDATE Datalek bij leverancier van containerparken"
+    publisher: Digitaal Vlaanderen
+    url: https://www.vlaanderen.be/digitaal-vlaanderen/onze-diensten-en-platformen/vlaams-centrum-voor-digitale-veiligheid/digitale-veiligheid-ondersteuning/cyber-security-incident-response-team/update-datalek-bij-leverancier-van-containerparken
+    kind: authority
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+  - title: "Gegevens van 1,2 miljoen Vlamingen uit 82 gemeenten gestolen: parket Oost-Vlaanderen opent onderzoek"
+    publisher: VRT NWS
+    url: https://vrt.be/vrtnws/nl/2026/11/25/gegevens-van-1-2-miljoen-vlamingen-gestolen-door-hackersgroep-gh/
+    kind: media
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-13"
+  - title: "Belgian municipalities hit by data breach affecting 1.2M people"
+    publisher: Anadolu Ajansı
+    url: https://aa.com.tr/en/europe/belgian-municipalities-hit-by-data-breach-affecting-12m-people/4137063
+    kind: media
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-13"
+  - title: "Megadatalek treft 82 Vlaamse gemeenten na AI-aanval"
+    publisher: Dutch IT Channel
+    url: https://www.dutchitchannel.nl/news/766893/megadatalek-treft-82-vlaamse-gemeenten-na-ai-aanval
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

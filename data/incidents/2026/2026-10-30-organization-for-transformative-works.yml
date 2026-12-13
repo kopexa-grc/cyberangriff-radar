@@ -1,0 +1,79 @@
+id: 2026-10-30-organization-for-transformative-works
+organization: organization-for-transformative-works
+title:
+  de: Sicherheitsvorfall bei der Fanfiction-Plattform Archive of Our Own
+  en: Security incident at the fan fiction platform Archive of Our Own
+summary:
+  de: >-
+    Die Organization for Transformative Works teilte am 30. Oktober 2026 auf
+    ihrer Statusseite mit, Hinweise auf einen Sicherheitsvorfall bei ihrer
+    Plattform Archive of Our Own (AO3) festgestellt zu haben. Die Plattform
+    war seit dem 29. Oktober 2026 wegen Wartungsarbeiten nicht erreichbar und
+    ging am 15. November 2026 mit eingeschränktem Funktionsumfang wieder in
+    Betrieb. Nach Angaben der Organisation wurden keine AO3-Daten gelöscht.
+    Sie erklärte zunächst, nicht von einem Diebstahl der Nutzerdatenbank
+    auszugehen, ihn aber nicht ausschließen zu können; die Datenbank kann
+    Benutzernamen, E-Mail-Adressen, IP-Adressen und gehashte Passwörter
+    enthalten. Am 15. November erklärte sie, keinen Grund zur Annahme einer
+    Kompromittierung der Nutzerdatenbank zu haben, dies aber nicht
+    ausschließen zu können, und eine Sicherheitsfirma mit der Untersuchung
+    beauftragt zu haben.
+  en: >-
+    The Organization for Transformative Works announced on its status page on
+    30 October 2026 that it had detected evidence of a security incident on
+    its platform Archive of Our Own (AO3). The platform had been unavailable
+    since 29 October 2026 because of maintenance and returned on 15 November
+    2026 with a reduced set of features. According to the organization, no
+    AO3 data was deleted. It initially stated that it did not believe the
+    user database had been stolen but could not rule it out; the database may
+    contain usernames, email addresses, IP addresses and hashed passwords. On
+    15 November it stated that it had no reason to believe the user database
+    was compromised but could not rule that out, and that it had engaged a
+    security firm to review the incident.
+disclosedOn: "2026-10-30"
+attackTypes: [other]
+status: confirmed
+impact:
+  downtimeDays: 17
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Statusseite nennt als Beginn des Ausfalls den 29. Oktober 2026,
+      07:13 UTC, und als Wiederinbetriebnahme den 15. November 2026, 08:00
+      UTC. Am 19. November 2026 war die Plattform für eine vorsorgliche
+      Wartung erneut zeitweise nicht erreichbar. Nutzer-Icons, der Import
+      externer Werke und Downloads in anderen Formaten als HTML blieben laut
+      Statusseite bis mindestens 4. Dezember 2026 deaktiviert. Art und Ursache
+      des Vorfalls sowie eine Zahl betroffener Konten nennt die Organisation
+      nicht. Spenderdaten liegen nach ihren Angaben in einem getrennten System
+      und waren nicht betroffen.
+    en: >-
+      The status page gives 29 October 2026, 07:13 UTC, as the start of the
+      outage and 15 November 2026, 08:00 UTC, as the return to service. On
+      19 November 2026 the platform was temporarily unavailable again for
+      preventative maintenance. According to the status page, user icons, the
+      import of external works and downloads in formats other than HTML
+      remained disabled until at least 4 December 2026. The organization does
+      not state the type or cause of the incident or a number of affected
+      accounts. According to the organization, donor information is held in a
+      separate system and was not affected.
+sources:
+  - title: "AO3 Down for Maintenance"
+    publisher: Organization for Transformative Works
+    url: https://www.otwstatus.org/incidents/g12jnxck9g6h
+    kind: organization
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "Fan-fiction site Archive of Our Own (AO3) could be offline for up to 4 weeks after security incident"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2026/10/29/fan-fiction-site-archive-of-our-own-could-be-offline-for-up-to-4-weeks/
+    kind: media
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "AO3 returns after 17 days offline following security incident"
+    publisher: Dexerto
+    url: https://www.dexerto.com/entertainment/ao3-returns-after-17-days-offline-following-security-incident-3428313/
+    kind: media
+    publishedOn: "2026-11-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

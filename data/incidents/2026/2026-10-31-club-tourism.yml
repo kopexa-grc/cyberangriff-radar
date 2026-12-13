@@ -1,0 +1,76 @@
+id: 2026-10-31-club-tourism
+organization: club-tourism
+title:
+  de: Unbefugter Zugriff auf das Internet-Buchungssystem von Club Tourism
+  en: Unauthorized access to the internet reservation system of Club Tourism
+summary:
+  de: >-
+    Der japanische Reiseveranstalter Club Tourism teilte am 31. Oktober 2026
+    mit, dass ein Teil seiner Server von außen unbefugt angegriffen wurde und
+    personenbezogene Daten von Kunden abgeflossen sein könnten, die sich als
+    Mitglieder im Internet-Buchungssystem registriert haben. Nach Angaben des
+    Unternehmens wurde der Zugriff am 30. Oktober 2026 um 5:45 Uhr erkannt;
+    es nannte rund 4,32 Millionen betroffene Datensätze. Betroffen sein
+    können Name, Staatsangehörigkeit, Geschlecht, Geburtsdatum, Anschrift,
+    Telefonnummer, E-Mail-Adresse, Mitglieds-ID und Notfallkontakt.
+    Kreditkartendaten, Kontonummern, Login-Passwörter und Passdaten sind nach
+    Angaben des Unternehmens nicht enthalten. Club Tourism trennte den
+    betroffenen Server ab, nahm seine Website vom Netz und meldete den Vorfall
+    der Polizei, der japanischen Datenschutzkommission und der
+    Aufsichtsbehörde. Am 7. November 2026 ging die Website bis auf einzelne
+    Seiten wieder in Betrieb.
+  en: >-
+    The Japanese tour operator Club Tourism announced on 31 October 2026 that
+    part of its servers had been subject to unauthorized external access and
+    that personal data of customers registered as members of its internet
+    reservation system may have been leaked. According to the company, the
+    access was detected at 5:45 a.m. on 30 October 2026; it stated about 4.32
+    million affected records. Name, nationality, gender, date of birth,
+    address, phone number, email address, member ID and emergency contact may
+    be affected. According to the company, credit card data, bank account
+    numbers, login passwords and passport data are not included. Club Tourism
+    isolated the affected server, took its website offline and reported the
+    incident to the police, Japan's Personal Information Protection Commission
+    and its supervisory authority. On 7 November 2026, the website resumed
+    operation except for individual pages.
+disclosedOn: "2026-10-31"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt rund 4,32 Millionen Datensätze; die Zahl ist
+      gerundet, und ein Abfluss ist nur als möglich angegeben. Konkrete
+      Folgeschäden waren nach Angaben des Unternehmens nicht festgestellt. Ab
+      wann genau die Website abgeschaltet war, nennen die Mitteilungen nicht;
+      am 31. Oktober 2026 war sie abgeschaltet, am 7. November 2026 ging sie
+      bis auf einzelne Seiten wieder in Betrieb. Eintrittsweg und Art des
+      Angriffs nennen die Mitteilungen nicht.
+    en: >-
+      The company states about 4.32 million records; the figure is rounded,
+      and a leak is stated only as possible. According to the company, no
+      specific secondary damage had been found. The notices do not state from
+      exactly when the website was offline; it was offline on 31 October 2026
+      and resumed operation on 7 November 2026 except for individual pages.
+      The notices do not state the route of entry or the kind of attack.
+sources:
+  - title: "不正アクセスによる個人情報漏えいに関するお詫びとお知らせについて（第１信）"
+    publisher: Club Tourism
+    url: https://www.club-t.com/ct/news/2026/1102/
+    kind: organization
+    publishedOn: "2026-10-31"
+    accessedOn: "2026-12-13"
+  - title: "不正アクセスによる個人情報漏えいに関するお詫びとお知らせについて（第２信：ホームページの再開について）"
+    publisher: Club Tourism
+    url: https://www.club-t.com/ct/news/2026/1107_1/
+    kind: organization
+    publishedOn: "2026-11-07"
+    accessedOn: "2026-12-13"
+  - title: "ネット登録会員の個人情報が流出した可能性 - クラブツーリズム"
+    publisher: Security NEXT
+    url: https://www.security-next.com/192254
+    kind: media
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

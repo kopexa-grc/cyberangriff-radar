@@ -1,0 +1,70 @@
+id: 2026-10-02-bnk-busan-bank
+organization: bnk-busan-bank
+title:
+  de: Abfluss von Daten externer Entwickler bei der BNK Busan Bank
+  en: Leak of data of outsourced developers at BNK Busan Bank
+summary:
+  de: >-
+    Die südkoreanische BNK Busan Bank meldete laut The Korea Times und The
+    Korea Herald am 2. Oktober 2026 einen Cyberangriff, bei dem
+    personenbezogene Daten von elf externen Entwicklern abgeflossen sind.
+    Nach Angaben der Bank, über die Money Today berichtet, richtete sich der
+    Angriffsversuch gegen einen externen Webserver; die Daten waren über
+    Webseiten mit unzureichender Sitzungsprüfung einsehbar. Die Bank sperrte
+    die betroffenen Seiten für Zugriffe von außen. Die Polizei nahm die Bank
+    laut The Korea Times in ihre Vorermittlungen zu den Angriffen auf
+    mehrere Banken auf.
+  en: >-
+    According to The Korea Times and The Korea Herald, the South Korean BNK
+    Busan Bank reported a cyberattack on 2 October 2026 in which personal
+    data of eleven outsourced developers leaked. According to the bank, as
+    reported by Money Today, the attack attempt targeted an external web
+    server; the data was visible through web pages with insufficient session
+    verification. The bank blocked the affected pages from external access.
+    According to The Korea Times, the police included the bank in their
+    preliminary inquiry into the attacks on several banks.
+disclosedOn: "2026-10-02"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 11
+  dataExfiltrated: true
+  note:
+    de: >-
+      Money Today nennt Namen und Telefonnummern als betroffene Daten, Herald
+      Business zusätzlich Geburtsdaten und E-Mail-Adressen. The Korea Herald
+      nennt als meldendes Unternehmen die BNK Financial Group. Den Zeitpunkt
+      des Angriffs geben die Quellen nicht widerspruchsfrei an. Eine eigene
+      Mitteilung der Bank lag bei der Prüfung nicht vor.
+    en: >-
+      Money Today names names and phone numbers as the affected data, Herald
+      Business additionally dates of birth and email addresses. The Korea
+      Herald names BNK Financial Group as the reporting company. The sources
+      do not state the time of the attack consistently. No statement by the
+      bank itself was available at the time of review.
+sources:
+  - title: "Shinhan, Kookmin, Hana data breaches fuel concerns over AI-powered cyberattacks in financial sector"
+    publisher: The Korea Times
+    url: https://www.koreatimes.co.kr/path/A2026100210440004938
+    kind: media
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+  - title: "Hana, BNK report data breaches as hacking hits Korean banks"
+    publisher: The Korea Herald
+    url: https://www.koreaherald.com/article/10892290
+    kind: media
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+  - title: "Helpless against AI hacking attacks? Banks breached one after another… Personal data leaked"
+    publisher: Money Today
+    url: https://www.mt.co.kr/en/finance/2026/10/02/2026100218295644158
+    kind: media
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+  - title: "Five major banks hit by suspected AI-assisted hacking; financial authorities order security checks"
+    publisher: Herald Business
+    url: https://biz.heraldcorp.com/article/10892482
+    kind: media
+    publishedOn: "2026-10-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

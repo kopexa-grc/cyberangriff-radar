@@ -1,0 +1,67 @@
+id: 2026-10-19-nifty
+organization: nifty
+title:
+  de: Unbefugter Zugriff auf das System für Anschlussanträge von Nifty
+  en: Unauthorized access to Nifty's line application system
+summary:
+  de: >-
+    Der japanische Internetanbieter Nifty teilte am 19. Oktober 2026 mit, dass
+    es einen unbefugten Zugriff von außen auf sein System zur Erfassung und
+    Verwaltung von Anschlussanträgen gegeben hat. Nach Angaben des
+    Unternehmens wurde der Zugriff am 19. Oktober 2026 gegen 10:20 Uhr
+    festgestellt und die Quelle gesperrt. Zunächst nannte Nifty bis zu 542.513
+    möglicherweise betroffene Datensätze von Kunden, die seit 2019 einen
+    Anschluss beantragt hatten. In einer zweiten Mitteilung vom 21. Oktober
+    2026 grenzte das Unternehmen den Umfang auf bis zu 18.000 Datensätze von
+    Kunden des Dienstes @nifty Hikari ein. Nifty untersucht den Vorfall mit
+    externen Fachleuten.
+  en: >-
+    The Japanese internet provider Nifty announced on 19 October 2026 that
+    there had been unauthorized external access to its system for registering
+    and managing line applications. According to the company, the access was
+    discovered at about 10:20 a.m. on 19 October 2026 and the source was
+    blocked. Nifty initially stated up to 542,513 records that may be affected,
+    belonging to customers who had applied for a line since 2019. In a second
+    notice of 21 October 2026, the company narrowed the scope to up to 18,000
+    records of customers of the @nifty Hikari service. Nifty is investigating
+    the incident with external specialists.
+disclosedOn: "2026-10-19"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Nifty spricht von möglicherweise betroffenen Daten; einen Abfluss
+      bestätigen die Mitteilungen nicht. Die erste Mitteilung nannte bis zu
+      542.513 Datensätze für die Dienste @nifty Hikari, @nifty MAX Hikari und
+      @nifty au Hikari Plus, die zweite bis zu 18.000 Datensätze nur für
+      @nifty Hikari. Genannt werden Mitgliedsnummer, Name, Geschlecht,
+      Geburtsdatum, Anschrift und Telefonnummer; E-Mail-Adressen sind laut
+      zweiter Mitteilung nicht betroffen. Passwörter, Konto- und
+      Kreditkartendaten sind in dem System nach Angaben des Unternehmens nicht
+      gespeichert. Ursache und Zeitraum des Zugriffs nennen die Mitteilungen
+      nicht.
+    en: >-
+      Nifty speaks of data that may be affected; the notices do not confirm a
+      leak. The first notice stated up to 542,513 records for the services
+      @nifty Hikari, @nifty MAX Hikari and @nifty au Hikari Plus, the second
+      up to 18,000 records for @nifty Hikari only. Member ID, name, gender,
+      date of birth, address and phone number are named; according to the
+      second notice, email addresses are not affected. According to the
+      company, passwords, bank account and credit card data are not stored in
+      the system. The notices do not state the cause or the period of the
+      access.
+sources:
+  - title: "【第一報】当社回線申込・受付管理システムへの不正アクセスの発生について"
+    publisher: Nifty
+    url: https://www.nifty.co.jp/newsrelease/nifty202610195434.htm
+    kind: organization
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+  - title: "【第二報】当社回線申込・受付管理システムへの不正アクセスの発生について"
+    publisher: Nifty
+    url: https://www.nifty.co.jp/newsrelease/nifty202610215453.htm
+    kind: organization
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

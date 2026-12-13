@@ -1,0 +1,84 @@
+id: 2026-10-27-sony-network-communications
+organization: sony-network-communications
+title:
+  de: Unbefugter Zugriff auf die Mitgliederdatenbank des Internetanbieters So-net
+  en: Unauthorized access to the member database of the internet provider So-net
+summary:
+  de: >-
+    Sony Network Communications teilte am 27. Oktober 2026 mit, dass durch
+    einen unbefugten Zugriff von außen auf die Mitgliederdatenbank seines
+    Internetzugangsdienstes So-net am 19. Oktober 2026 personenbezogene Daten
+    abgeflossen sind. Das Unternehmen stellte den Zugriff am 23. Oktober 2026
+    fest, schaltete den betroffenen Server ab und sperrte die Verbindungen der
+    Angreifer. Betroffen sind nach Angaben des Unternehmens 2.141.986
+    Datensätze von So-net-Mitgliedern und 443.495 Datensätze von Mitgliedern
+    des Tarifs plala (S-Kurs) mit Namen, Telefonnummern, E-Mail-Adressen,
+    Benutzerkennungen, Geburtsdaten, Geschlecht und Kennungen für den
+    Internetzugang. Für einen Teil der E-Mail-Dienste flossen zudem
+    E-Mail-Adressen samt zugehörigen Passwörtern ab, die das Unternehmen am
+    27. Oktober 2026 zurücksetzte. Das Unternehmen meldete den Vorfall der
+    japanischen Datenschutzbehörde; die Ursache wird noch untersucht.
+  en: >-
+    Sony Network Communications announced on 27 October 2026 that personal
+    data had been leaked through unauthorized external access to the member
+    database of its internet access service So-net on 19 October 2026. The
+    company detected the access on 23 October 2026, shut down the affected
+    server and blocked the attackers' connections. According to the company,
+    2,141,986 records of So-net members and 443,495 records of members of the
+    plala (S course) plan are affected, containing names, phone numbers, email
+    addresses, user IDs, dates of birth, gender and internet connection IDs.
+    For some of the email services, email addresses together with their
+    passwords were also leaked; the company reset these passwords on 27
+    October 2026. The company reported the incident to the Japanese data
+    protection authority; the cause is still under investigation.
+disclosedOn: "2026-10-27"
+occurred:
+  from: "2026-10-19"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  recordsAffected: 2585481
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl ist die Summe der beiden vom Unternehmen genannten Werte:
+      2.141.986 Datensätze von So-net-Mitgliedern (1.869.771 aktuelle und
+      272.215 seit März 2026 ausgeschiedene) und 443.495 Datensätze von
+      plala-Mitgliedern im S-Kurs (422.365 aktuelle und 21.130 ausgeschiedene).
+      Die Seite mit Fragen und Antworten nennt bis zu rund 2,586 Millionen
+      Datensätze. Zusätzlich flossen E-Mail-Adressen und zugehörige Passwörter
+      von vier E-Mail-Diensten ab (24.655, 17.672, 7.005 und 5.069 Adressen),
+      außerdem Bankverbindungen in 16 Fällen und Angaben aus Schreiben zum
+      Zurücksetzen von Passwörtern in 7 Fällen. Kreditkartendaten sind nach
+      Angaben des Unternehmens nicht betroffen, ebenso wenig andere Dienste
+      wie NURO.
+    en: >-
+      The figure is the sum of the two values stated by the company: 2,141,986
+      records of So-net members (1,869,771 current and 272,215 who left since
+      March 2026) and 443,495 records of plala S course members (422,365
+      current and 21,130 former). The questions and answers page states up to
+      about 2.586 million records. In addition, email addresses and their
+      passwords from four email services were leaked (24,655, 17,672, 7,005
+      and 5,069 addresses), as well as bank account details in 16 cases and
+      information from password reset notices in 7 cases. According to the
+      company, credit card data is not affected, nor are other services such
+      as NURO.
+sources:
+  - title: "So-net 会員データベースへの不正アクセスに伴う情報漏洩に関するお詫びとお知らせ"
+    publisher: Sony Network Communications
+    url: https://www.sonynetwork.co.jp/corporation/release/2026/v5e5u00000000zwj-att/20261027.pdf
+    kind: organization
+    publishedOn: "2026-10-27"
+    accessedOn: "2026-12-13"
+  - title: "So-net 会員 データベースへの不正アクセスに関するご質問と回答"
+    publisher: So-net
+    url: https://www.so-net.ne.jp/support/faq/qa202610_01
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Japan Airlines warns of data breach as country grapples with multiple cyber incidents"
+    publisher: The Record
+    url: https://therecord.media/japan-airlines-warns-of-breach-country-grapples-with-incidents
+    kind: media
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,66 @@
+id: 2026-09-29-abahouse-international
+organization: abahouse-international
+title:
+  de: Unbefugter Zugriff auf Datenbank mit Mitglieder- und Bestelldaten
+  en: Unauthorized access to database holding member and order data
+summary:
+  de: >-
+    Das japanische Unternehmen Abahouse International teilte in einem ersten
+    Bericht vom 29. September 2026 mit, dass sich ein Dritter unbefugt Zugang
+    zu internen Systemen verschafft hat und personenbezogene Daten von Kunden
+    möglicherweise abgeflossen sind. Nach Angaben des Unternehmens fand der
+    Zugriff vermutlich vom späten 27. bis zum 28. September 2026 statt; am 28.
+    September meldeten Kunden verdächtige E-Mails zu Rückerstattungen, die zu
+    ihren Bestelldaten passten. Der Angreifer meldete sich laut Unternehmen
+    zunächst an einem internen System an, nutzte dann eine Schwäche des
+    Systems, um ein Schadprogramm zu installieren und auszuführen, und
+    erreichte so die Datenbank mit Mitglieder- und Online-Bestelldaten.
+    Möglicherweise betroffen sind Mitgliedsnummer, Name, Anschrift,
+    Telefonnummer, E-Mail-Adresse, Geburtsdatum, Geschlecht und
+    Bestellangaben. Das Unternehmen sperrte den Zugriffsweg und meldete den
+    Vorfall der japanischen Datenschutzkommission.
+  en: >-
+    The Japanese company Abahouse International announced in a first report
+    dated 29 September 2026 that a third party had gained unauthorized access
+    to internal systems and that personal data of customers may have been
+    leaked. According to the company, the access presumably took place from
+    late on 27 September to 28 September 2026; on 28 September, customers
+    reported suspicious emails about refunds that matched their order data.
+    According to the company, the attacker first logged in to an internal
+    system, then exploited a weakness of the system to install and run a
+    malicious program, and thereby reached the database holding member and
+    online order data. Member ID, name, address, telephone number, email
+    address, date of birth, gender and order details may be affected. The
+    company blocked the access route and reported the incident to Japan's
+    Personal Information Protection Commission.
+disclosedOn: "2026-09-29"
+occurred:
+  from: "2026-09-27"
+  to: "2026-09-28"
+attackTypes: [unauthorized-access, data-breach, malware]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt das Unternehmen nicht; den Umfang der
+      abgeflossenen Daten konnte es nach eigenen Angaben nicht vollständig
+      bestimmen. Kreditkartennummern und Sicherheitscodes speichert das
+      Unternehmen nach eigenen Angaben nicht selbst, ein Abfluss solcher Daten
+      wurde nicht festgestellt. Am 2. Oktober 2026 informierte das Unternehmen
+      möglicherweise betroffene Kunden per E-Mail, darunter ehemalige
+      Mitglieder.
+    en: >-
+      The company does not state a number of people affected; according to
+      the company, it could not fully determine the extent of the leaked data.
+      The company says it does not store credit card numbers and security
+      codes itself, and no leak of such data has been detected. On 2 October
+      2026, the company informed possibly affected customers by email,
+      including former members.
+sources:
+  - title: "【第1報】不正アクセスによる個人情報漏えいに関するご報告(2026年9月29日)"
+    publisher: Abahouse International
+    url: https://abahouse.co.jp/news/2005/
+    kind: organization
+    publishedOn: "2026-09-29"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

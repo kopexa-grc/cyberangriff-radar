@@ -1,0 +1,62 @@
+id: 2026-11-11-prellenkirchen
+organization: prellenkirchen
+title:
+  de: Unbefugter Zugriff auf ein E-Mail-Konto der Marktgemeinde
+  en: Unauthorized access to an email account of the municipality
+summary:
+  de: >-
+    Die Marktgemeinde Prellenkirchen teilte am 11. November 2026 mit, dass an
+    diesem Tag unbefugt auf ein E-Mail-Konto der Gemeinde zugegriffen wurde.
+    Von dem Konto wurden Phishing-Mails an dessen Kontakte verschickt. Nach
+    Angaben der Gemeinde wurde das Konto gesperrt, alle anderen IT-Systeme
+    wurden überprüft, Passwörter geändert und die zuständigen Behörden
+    informiert. Laut Heute drangen die Angreifer nach einer Phishing-Mail im
+    Namen der Donau Niederösterreich Tourismus GmbH in die IT-Systeme der
+    Gemeinde ein; die Gemeindehomepage wurde vorübergehend offline genommen.
+  en: >-
+    The municipality of Prellenkirchen announced on 11 November 2026 that an
+    email account of the municipality had been accessed without authorization
+    on that day. Phishing emails were sent from the account to its contacts.
+    According to the municipality, the account was locked, all other IT
+    systems were checked, passwords were changed and the competent authorities
+    were informed. According to Heute, the attackers entered the
+    municipality's IT systems after a phishing email in the name of Donau
+    Niederösterreich Tourismus GmbH; the municipal website was temporarily
+    taken offline.
+disclosedOn: "2026-11-11"
+occurred:
+  from: "2026-11-11"
+attackTypes: [account-takeover, unauthorized-access]
+vector: phishing
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Mitteilung der Gemeinde nennt nur den Zugriff auf ein E-Mail-Konto.
+      Laut Heute, das Höflein und Prellenkirchen gemeinsam beschreibt, wurden
+      nach bisherigem Informationsstand E-Mail-Adressen und Passwörter der
+      Gemeindeverwaltungen abgegriffen; Hinweise auf einen Diebstahl
+      persönlicher Daten von Bürgern gab es zunächst nicht. Die Abschaltung
+      der Homepage und den Einstieg über die Tourismus-Mail nennt nur Heute.
+    en: >-
+      The municipality's notice mentions only the access to one email account.
+      According to Heute, which describes Höflein and Prellenkirchen together,
+      email addresses and passwords of the municipal administrations were
+      obtained according to the information available so far; there were
+      initially no indications that personal data of citizens had been stolen.
+      Only Heute mentions the website being taken offline and the entry via
+      the tourism email.
+sources:
+  - title: "!!ACHTUNG!! Die E-Mail Adresse christoph.koehler@prellenkirchen.at wurde gehackt."
+    publisher: Marktgemeinde Prellenkirchen
+    url: https://www.prellenkirchen.gv.at/ACHTUNG_Die_E-Mail_Adresse_christoph_koehler_prellenkirchen_at_wurde_gehackt_Bitte_das_Mail_nicht_oeffnen_und_sofort_loeschen
+    kind: organization
+    publishedOn: "2026-11-11"
+    accessedOn: "2026-12-13"
+  - title: "Hacker-Alarm! Gleich mehrere Gemeinden betroffen"
+    publisher: Heute
+    url: https://www.heute.at/s/hacker-alarm-gleich-mehrere-gemeinden-betroffen-120283988
+    kind: media
+    publishedOn: "2026-11-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

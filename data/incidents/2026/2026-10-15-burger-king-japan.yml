@@ -1,0 +1,73 @@
+id: 2026-10-15-burger-king-japan
+organization: burger-king-japan
+title:
+  de: Unbefugter Zugriff auf Mitgliederdaten der App von Burger King Japan
+  en: Unauthorized access to member data of the Burger King Japan app
+summary:
+  de: >-
+    Der Betreiber von Burger King in Japan gab laut Medienberichten am 15.
+    Oktober 2026 bekannt, dass durch einen unbefugten Zugriff auf das System
+    zur Verwaltung der Mitglieder seiner offiziellen App rund 11,18 Millionen
+    Mitgliederdatensätze abgeflossen sind. Der Zugriff fand demnach vom 2. bis
+    7. Oktober 2026 statt, der Abfluss wurde am 13. Oktober 2026 festgestellt.
+    Betroffen sind Mitgliedsnummer, E-Mail-Adresse, Name, Telefonnummer,
+    Geburtsdatum, Geschlecht, Präfektur und Art der Registrierung. Ein Abfluss
+    von Anmeldepasswörtern wurde nach Angaben des Unternehmens nicht
+    festgestellt; Kreditkartennummern speichert es nicht. Das Unternehmen
+    sperrte laut INTERNET Watch die Verbindungen von der Quelle des Zugriffs.
+  en: >-
+    According to media reports, the operator of Burger King in Japan announced
+    on 15 October 2026 that about 11.18 million member records had been leaked
+    through unauthorized access to the system managing the members of its
+    official app. According to these reports, the access took place from 2 to
+    7 October 2026 and the leak was identified on 13 October 2026. Member ID,
+    email address, name, phone number, date of birth, gender, prefecture and
+    type of registration are affected. According to the company, no leak of
+    login passwords was found; it does not store credit card numbers.
+    According to INTERNET Watch, the company blocked the connections from the
+    source of the access.
+disclosedOn: "2026-10-15"
+occurred:
+  from: "2026-10-02"
+  to: "2026-10-07"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Pressemitteilung des Unternehmens war bei der Prüfung nicht
+      abrufbar; die Angaben stammen aus Berichten, die sie wiedergeben. Die
+      Berichte nennen rund 11,18 Millionen Mitgliederdatensätze; die Zahl ist
+      gerundet. Zu den Daten gehören auch die Angaben, ob Mobile Order genutzt
+      und ob die E-Mail-Adresse bestätigt wurde. Laut Cyber Security Soken
+      meldete das Unternehmen den Vorfall der japanischen Datenschutzbehörde;
+      Eindringweg und Ursache werden mit externen Fachleuten untersucht.
+    en: >-
+      The company's press release could not be retrieved during the review;
+      the details come from reports that reproduce it. The reports state about
+      11.18 million member records; the figure is rounded. The data also
+      includes whether mobile ordering was used and whether the email address
+      was verified. According to Cyber Security Soken, the company reported
+      the incident to the Japanese data protection authority; the point of
+      entry and the cause are being investigated with external specialists.
+sources:
+  - title: "バーガーキング、公式アプリの会員情報約1118万件が不正アクセスにより漏えい"
+    publisher: INTERNET Watch
+    url: https://internet.watch.impress.co.jp/docs/news/2148458.html
+    kind: media
+    publishedOn: "2026-10-15"
+    accessedOn: "2026-12-13"
+  - title: "バーガーキング公式アプリの会員情報約1118万件が漏えい"
+    publisher: サイバーセキュリティ総研
+    url: https://cybersecurity-info.com/news/burger-king-app-member-data-breach-202610/
+    kind: media
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+  - title: "Japan Airlines warns of data breach as country grapples with multiple cyber incidents"
+    publisher: The Record
+    url: https://therecord.media/japan-airlines-warns-of-breach-country-grapples-with-incidents
+    kind: media
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,66 @@
+id: 2026-10-26-convertr
+organization: convertr
+title:
+  de: Kartendaten-Skimmer im Analyse-Skript der E-Commerce-Plattform Convertr
+  en: Card skimmer in the analytics script of the e-commerce platform Convertr
+summary:
+  de: >-
+    Das Sicherheitsunternehmen Sansec berichtete am 26. Oktober 2026, dass
+    Angreifer einen Skimmer in das Analyse-Skript eingeschleust haben, das die
+    brasilianische E-Commerce-Plattform Convertr von ihrem eigenen
+    Plausible-Server ausliefert. Da das Skript auch auf den Bezahlseiten
+    geladen wird, wurden nach Angaben von Sansec ab dem 24. Oktober 2026
+    Kartennummern, Ablaufdaten, Prüfziffern, Namen der Karteninhaber und
+    Steuernummern (CPF) von Käufern an einen Server der Angreifer übertragen.
+    Convertr betreibt laut Sansec die Onlineshops und den Bezahlvorgang von
+    Dutzenden brasilianischer Modemarken. Am 27. Oktober 2026 meldete Convertr
+    laut Sansec, den Skimmer entfernt und Plausible aktualisiert zu haben, und
+    informiert betroffene Händler, Zahlungsdienstleister und Behörden.
+  en: >-
+    The security company Sansec reported on 26 October 2026 that attackers had
+    planted a skimmer in the analytics script that the Brazilian e-commerce
+    platform Convertr serves from its own Plausible server. Because the script
+    is also loaded on checkout pages, card numbers, expiry dates, security
+    codes, cardholder names and taxpayer numbers (CPF) of shoppers were sent to
+    a server of the attackers from 24 October 2026, according to Sansec.
+    According to Sansec, Convertr runs the online stores and checkout of dozens
+    of Brazilian fashion brands. On 27 October 2026, Convertr reported,
+    according to Sansec, that it had removed the skimmer and updated Plausible,
+    and it is notifying affected merchants, payment providers and authorities.
+disclosedOn: "2026-10-26"
+occurred:
+  from: "2026-10-24"
+  to: "2026-10-27"
+attackTypes: [data-breach, supply-chain, malware]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl betroffener Käufer oder Shops nennen die Quellen nicht; einzelne
+      Händler werden nicht genannt. Sansec ordnet den Angriff einer
+      brasilianischen Magecart-Gruppe zu, die es seit Juli 2024 beobachtet,
+      nennt aber keinen Namen. Als möglichen Einstieg nennt Sansec die
+      Schwachstelle CVE-2026-8467 in einer veralteten Plausible-Version, kann
+      dies ohne Einsicht in die Serverprotokolle aber nicht bestätigen.
+    en: >-
+      The sources give no number of affected shoppers or stores; no individual
+      merchants are named. Sansec attributes the attack to a Brazilian Magecart
+      group it has tracked since July 2024 but does not name it. Sansec names
+      the vulnerability CVE-2026-8467 in an outdated Plausible version as the
+      possible entry point but cannot confirm this without access to the server
+      logs.
+sources:
+  - title: "Notorious Brazilian Magecart group hijacks Convertr checkouts via outdated Plausible install"
+    publisher: Sansec
+    url: https://sansec.io/research/convertr-plausible-supply-chain-attack
+    kind: researcher
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+  - title: "Ataque cibernético rouba dados de cartões em lojas brasileiras"
+    publisher: Sindpd
+    url: https://sindpd.org.br/2026/10/28/ataque-cibernetico-dados-cartoes/
+    kind: media
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

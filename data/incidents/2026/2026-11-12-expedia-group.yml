@@ -1,0 +1,64 @@
+id: 2026-11-12-expedia-group
+organization: expedia-group
+title:
+  de: Zugriff auf Systeme von Expedia über einen kompromittierten Dienstleister
+  en: Access to Expedia systems through a compromised service provider
+summary:
+  de: >-
+    Expedia Group bestätigte laut Skift am 12. November 2026, dass Angreifer
+    über einen kompromittierten Anbieter einer Datenplattform in Systeme des
+    Unternehmens gelangt sind. Der Vorfall ist nach Angaben des Unternehmens
+    Teil eines Lieferkettenangriffs, der auch andere Unternehmen traf. Expedia
+    erklärte laut Skift, den Vorfall eingedämmt zu haben, ihn mit externen
+    Sicherheitsfachleuten zu untersuchen und die eigenen Plattformen für
+    sicher zu halten. Den Dienstleister nannte Expedia nicht; ob und welche
+    Daten abgeflossen sind, ließ das Unternehmen offen. Zuvor hatte die
+    Erpressergruppe n0n laut Medienberichten behauptet, Daten von Expedia
+    erbeutet zu haben.
+  en: >-
+    According to Skift, Expedia Group confirmed on 12 November 2026 that
+    attackers had reached the company's systems through a compromised data
+    platform provider. According to the company, the incident is part of a
+    supply-chain attack that also hit other companies. According to Skift,
+    Expedia said it had contained the incident, was investigating it with
+    outside security experts and considered its platforms safe. Expedia did
+    not name the provider and did not say whether data was taken or which.
+    Earlier, according to media reports, the extortion group n0n had claimed
+    to have stolen Expedia data.
+disclosedOn: "2026-11-12"
+attackTypes: [supply-chain, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Expedia hat Art und Umfang betroffener Daten nicht genannt. Die Gruppe
+      n0n behauptet laut BlackFog, mehr als 1 TB Daten erbeutet zu haben,
+      darunter rund 830 Millionen Datensätze eines Treueprogramms und 333
+      Millionen Datensätze von Kundenkonten; diese Angaben sind nicht
+      bestätigt. Skift bringt den Vorfall mit einem Angriff auf Kunden der
+      Datenplattform Qubole zwischen dem 14. und 26. Oktober 2026 in
+      Verbindung; Expedia hat einen Zusammenhang nicht bestätigt.
+    en: >-
+      Expedia has not stated the type or volume of affected data. According
+      to BlackFog, the group n0n claims to have taken more than 1 TB of data,
+      including about 830 million loyalty programme records and 333 million
+      consumer account records; these claims are not confirmed. Skift links
+      the incident to an attack on customers of the data platform Qubole
+      between 14 and 26 October 2026; Expedia has not confirmed a connection.
+actor:
+  name: n0n
+  attributedBy: n0n (own claim on its leak site), as reported by Skift and BlackFog
+sources:
+  - title: "Expedia Confirms Cyberattack Through Third-Party Vendor"
+    publisher: Skift
+    url: https://skift.com/2026/11/12/expedia-confirms-cyberattack-through-third-party-vendor/
+    kind: media
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: November 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-november-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

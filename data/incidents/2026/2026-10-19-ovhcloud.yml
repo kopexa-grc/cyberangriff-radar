@@ -1,0 +1,69 @@
+id: 2026-10-19-ovhcloud
+organization: ovhcloud
+title:
+  de: Manipulierte Release-Dateien des Kommandozeilenwerkzeugs von OVHcloud
+  en: Tampered release files of the OVHcloud command-line tool
+summary:
+  de: >-
+    Am 19. Oktober 2026 wurden nach Angaben von OVHcloud über das
+    kompromittierte GitHub-Konto eines Entwicklers bestehende Release-Dateien
+    des Kommandozeilenwerkzeugs ovhcloud-cli durch manipulierte Fassungen
+    ersetzt. Betroffen waren die Versionen 0.11.0 bis 0.15.0 zwischen 14:47
+    und 16:21 Uhr (UTC+2). Die Dateien enthielten laut OVHcloud Schadcode, der
+    Zugangsdaten und Dateien wie Cloud-Zugangsdaten und SSH-Schlüssel vom
+    Rechner ausleiten sollte. Quellcode und Build-Kette waren nach Angaben des
+    Unternehmens nicht betroffen, ebenso keine weiteren Repositories. Ein
+    Kunde meldete den Vorfall über GitHub; OVHcloud entfernte die Dateien,
+    machte den Vorfall am selben Abend öffentlich und veröffentlichte die
+    bereinigte Version 0.16.0.
+  en: >-
+    On 19 October 2026, according to OVHcloud, the compromised GitHub account
+    of a developer was used to replace existing release files of the
+    command-line tool ovhcloud-cli with tampered versions. Versions 0.11.0 to
+    0.15.0 were affected between 14:47 and 16:21 (UTC+2). According to
+    OVHcloud, the files contained malicious code designed to exfiltrate
+    credentials and files such as cloud credentials and SSH keys from the
+    machine. According to the company, the source code and the build chain
+    were not affected, nor were any other repositories. A customer reported
+    the incident via GitHub; OVHcloud removed the files, made the incident
+    public the same evening and released the clean version 0.16.0.
+disclosedOn: "2026-10-19"
+occurred:
+  from: "2026-10-19"
+  to: "2026-10-19"
+attackTypes: [supply-chain, account-takeover, malware]
+vector: stolen-credentials
+status: confirmed
+impact:
+  note:
+    de: >-
+      Laut OVHcloud zeigen die Download-Statistiken rund 250 Downloads der
+      manipulierten Dateien, die etwa 1 Stunde 33 Minuten verfügbar waren. Als
+      betroffen gilt nur, wer das Werkzeug in diesem Zeitfenster installiert
+      hat. Als Ursache nennt OVHcloud den privaten Rechner des Entwicklers,
+      der am 20. Oktober 2025 über eine Erweiterung kompromittiert wurde, und
+      bringt dies mit dem Akteur Glassworm in Verbindung; verwendet wurden
+      gestohlene Schlüssel. Ob tatsächlich Daten von Nutzern abgeflossen sind,
+      nennt die Mitteilung nicht.
+    en: >-
+      According to OVHcloud, download statistics show about 250 downloads of
+      the tampered files, which were available for about 1 hour 33 minutes.
+      Only those who installed the tool during this window are considered
+      affected. As the cause, OVHcloud names the developer's personal
+      computer, which was compromised via an extension on 20 October 2025, and
+      links this to the actor Glassworm; stolen keys were used. The advisory
+      does not state whether user data was actually exfiltrated.
+sources:
+  - title: "ovhcloud-cli security incident - October 19th, 2026"
+    publisher: OVHcloud
+    url: https://github.com/ovh/ovhcloud-cli/security/advisories/GHSA-862f-55f5-vmvw
+    kind: organization
+    publishedOn: "2026-10-20"
+    accessedOn: "2026-12-13"
+  - title: "CLI von OVHcloud war am 19.10.2026 kompromittiert"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/10/19/cli-von-ovhcloud-war-am-19-10-2026-kompromittiert/
+    kind: media
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

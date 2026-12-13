@@ -1,0 +1,57 @@
+id: 2026-11-05-fire-and-disaster-management-agency
+organization: fire-and-disaster-management-agency
+title:
+  de: Unbefugter Zugriff auf das System für Verbleibsinformationen der japanischen Brandschutzbehörde
+  en: Unauthorized access to the safety information system of Japan's Fire and Disaster Management Agency
+summary:
+  de: >-
+    Die japanische Brandschutz- und Katastrophenschutzbehörde teilte am 5.
+    November 2026 mit, dass Dritte unbefugt auf ihr System zur Erfassung und
+    Bereitstellung von Verbleibsinformationen bei bewaffneten Angriffen und
+    ähnlichen Lagen zugegriffen haben. Nach Angaben der Behörde meldete der mit
+    Betrieb und Wartung beauftragte Dienstleister Fuji Soft den Vorfall. Ein
+    Abfluss personenbezogener Daten ist bisher nicht festgestellt. Die Behörde
+    stellte den Dienst ein und sperrte den Zugriff von außen, um die
+    Auswirkungen zu untersuchen; die Einzelheiten des Zugriffs untersucht der
+    Dienstleister.
+  en: >-
+    Japan's Fire and Disaster Management Agency announced on 5 November 2026
+    that a third party had gained unauthorized access to its system for
+    collecting and providing safety information in armed attack situations and
+    similar emergencies. According to the agency, Fuji Soft, the contractor in
+    charge of operation and maintenance, reported the incident. No leak of
+    personal data has been found so far. The agency suspended the service and
+    blocked external access in order to investigate the impact; the details of
+    the access are being investigated by the contractor.
+disclosedOn: "2026-11-05"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Zeitpunkt und Weg des Zugriffs sowie einen Termin für die
+      Wiederinbetriebnahme nennt die Mitteilung nicht. Ein Abfluss
+      personenbezogener Daten war zum Zeitpunkt der Mitteilung nicht
+      festgestellt.
+    en: >-
+      The press release does not state the time or route of the access or a
+      date for resuming the service. No leak of personal data had been found
+      at the time of the release.
+related:
+  - organization: fuji-soft
+    role: supplier
+sources:
+  - title: "武力攻撃事態等における安否情報収集・提供システムへの不正アクセスについて"
+    publisher: Fire and Disaster Management Agency
+    url: https://www.fdma.go.jp/pressrelease/houdou/items/261105_kokuun_1.pdf
+    kind: organization
+    publishedOn: "2026-11-05"
+    accessedOn: "2026-12-13"
+  - title: "消防庁「安否情報システム」に不正アクセス、影響範囲調査のためにサービスを停止"
+    publisher: ScanNetSecurity
+    url: https://scan.netsecurity.ne.jp/article/2026/11/09/56708.html
+    kind: media
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

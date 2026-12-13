@@ -1,0 +1,90 @@
+id: 2026-10-09-commune
+organization: commune
+title:
+  de: Unbefugter Zugriff auf die Community-Plattform Commune
+  en: Unauthorized access to the Commune community platform
+summary:
+  de: >-
+    Commune teilte am 9. Oktober 2026 mit, dass Dritte vom 5. Oktober 2026
+    gegen 18 Uhr bis zum 6. Oktober unbefugt auf die Dienste Commune und
+    Commune for Work zugegriffen haben und dabei Mitgliederdaten aus einem Teil
+    der Communities abgeflossen sind. Nach Angaben des Unternehmens nutzten die
+    Angreifer Mängel im System aus, verschafften sich Einladungslinks
+    nichtöffentlicher Communities, registrierten sich als Mitglieder und gaben
+    sich als Administratoren aus, um Mitgliederdaten einzusehen, abzurufen und
+    Daten zu überschreiben. Das Unternehmen schaltete am 6. Oktober gegen 21
+    Uhr alle Communities ab. Am 21. Oktober 2026 bezifferte es die betroffenen
+    Mitglieder auf 166.505, davon 125.601 mit E-Mail-Adresse. Passwörter sind
+    nach Angaben des Unternehmens nicht abgeflossen. Commune meldete den
+    Vorfall am 9. Oktober 2026 dem japanischen Innenministerium und wandte
+    sich an die Polizei.
+  en: >-
+    Commune announced on 9 October 2026 that third parties had gained
+    unauthorized access to the Commune and Commune for Work services from
+    around 6 p.m. on 5 October 2026 until 6 October and that member data from
+    some communities had been leaked. According to the company, the attackers
+    exploited flaws in the system, obtained invitation links of private
+    communities, registered as members and impersonated administrators in
+    order to view and obtain member data and to overwrite data. The company
+    shut down all communities at around 9 p.m. on 6 October. On 21 October
+    2026, it put the number of affected members at 166,505, of which 125,601
+    with an email address. According to the company, passwords were not
+    leaked. Commune reported the incident to the Japanese Ministry of Internal
+    Affairs and Communications on 9 October 2026 and contacted the police.
+disclosedOn: "2026-10-09"
+occurred:
+  from: "2026-10-05"
+  to: "2026-10-07"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  recordsAffected: 166505
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl 166.505 zählt Mitglieds-IDs je Community; wer mehreren
+      Communities angehört, ist mehrfach gezählt. Eine Zahl einzelner Personen
+      nennt das Unternehmen in der Folgemeldung nicht. Die erste Mitteilung
+      schätzte rund 307.000 Mitglieder. Am 7. Oktober 2026 kam es über einen
+      während der Wartung offen gebliebenen Kommunikationsweg zu weiteren
+      unbefugten Registrierungen und Einsichtnahmen. Bei 144 Mitgliedern wurde
+      das Passwort ohne ihr Zutun auf ein vorläufiges Passwort geändert. Das
+      Unternehmen erklärte am 21. Oktober 2026, einen unrechtmäßig erlangten
+      Signaturschlüssel für die Anmeldung für ungültig erklärt zu haben. Seit
+      dem 16. Oktober 2026 nimmt es den Dienst mit eingeschränkten Funktionen
+      schrittweise wieder auf. Laut cybersecurity-info.com sind unter anderem
+      Communities von Yamaha, Suzuki und Panasonic betroffen.
+    en: >-
+      The figure of 166,505 counts member IDs per community; anyone belonging
+      to several communities is counted more than once. The company does not
+      give a number of individual people in its follow-up notice. The first
+      notice estimated about 307,000 members. On 7 October 2026, further
+      unauthorized registrations and views occurred via a communication path
+      left open during maintenance. For 144 members, the password was changed
+      to a temporary password without their action. The company stated on 21
+      October 2026 that it had invalidated an improperly obtained signing key
+      used for login. Since 16 October 2026, it has been gradually resuming the
+      service with restricted functions. According to cybersecurity-info.com,
+      communities of Yamaha, Suzuki and Panasonic, among others, are affected.
+sources:
+  - title: "【重要】当社サービス「Commune」、「Commune for Work」への不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ"
+    publisher: Commune
+    url: https://communeinc.com/ja/news/2026oct09
+    kind: organization
+    publishedOn: "2026-10-09"
+    accessedOn: "2026-12-13"
+  - title: "【続報】当社サービスへの不正アクセスについて"
+    publisher: Commune
+    url: https://communeinc.com/ja/news/2026oct21
+    kind: organization
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+  - title: "交流サイト基盤「コミューン」不正アクセス、延べ16万6505人の会員情報が漏えい　ヤマハ・スズキなどのコミュニティに影響"
+    publisher: サイバーセキュリティ総研
+    url: https://cybersecurity-info.com/news/commune-platform-breach-member-impact/
+    kind: media
+    publishedOn: "2026-10-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

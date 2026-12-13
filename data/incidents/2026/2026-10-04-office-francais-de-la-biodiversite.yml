@@ -1,0 +1,72 @@
+id: 2026-10-04-office-francais-de-la-biodiversite
+organization: office-francais-de-la-biodiversite
+title:
+  de: Unbefugter Zugriff auf Personendaten in der Anwendung für den Jagdschein
+  en: Unauthorized access to personal data in the hunting licence application
+summary:
+  de: >-
+    Das Office français de la biodiversité (OFB) stellte am 4. Oktober 2026
+    einen Sicherheitsvorfall in seiner Anwendung für den Jagdschein fest.
+    Nach Angaben der Behörde sind personenbezogene Daten von rund 1.200
+    Personen betroffen, die die Anwendung kurz zuvor genutzt hatten, um sich
+    zur Jagdscheinprüfung anzumelden oder ein Duplikat zu beantragen. Daten
+    zur Gesundheit, zu Bankkonten oder zum Waffenbesitz sind laut OFB nicht
+    betroffen. Das OFB setzte den Dienst vorsorglich aus, meldete den Vorfall
+    der Datenschutzbehörde CNIL und der Cybersicherheitsbehörde ANSSI und
+    erstattete Anzeige bei der nationalen Cyber-Einheit der Gendarmerie. Laut
+    einer Aktualisierung vom 12. Oktober 2026 ist die Website wieder
+    vollständig erreichbar.
+  en: >-
+    The Office français de la biodiversité (OFB) identified a security
+    incident in its hunting licence application on 4 October 2026. According
+    to the agency, personal data of about 1,200 people is affected who had
+    recently used the application to register for the hunting licence exam or
+    to request a duplicate. According to the OFB, no data on health, bank
+    accounts or weapons possession is affected. The OFB suspended the service
+    as a precaution, notified the data protection authority CNIL and the
+    cybersecurity agency ANSSI and filed a complaint with the national cyber
+    unit of the Gendarmerie. According to an update of 12 October 2026, the
+    website is fully accessible again.
+disclosedOn: "2026-10-04"
+occurred:
+  from: "2026-10-04"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das OFB nennt rund 1.200 betroffene Personen; die Zahl ist gerundet.
+      Laut Cyberattaque.org beansprucht eine Gruppe namens LunarisSec rund
+      165.000 Zeilen Verwaltungsdaten; das OFB bestätigt weder diese Zahl
+      noch den behaupteten Angriffsweg. Selectra nennt mehr als 1.000
+      Personen, darunter Minderjährige, und schreibt, fremde Vorgänge hätten
+      sich durch Ändern einer Nummer in der Adresse einer Seite anzeigen
+      lassen. Wie lange der Dienst ausgesetzt war, nennen die Quellen nicht.
+    en: >-
+      The OFB states about 1,200 affected people; the figure is rounded.
+      According to Cyberattaque.org, a group called LunarisSec claims about
+      165,000 rows of administrative data; the OFB confirms neither this
+      figure nor the claimed attack path. Selectra states more than 1,000
+      people, including minors, and writes that other people's files could be
+      displayed by changing a number in the address of a page. The sources do
+      not state how long the service was suspended.
+sources:
+  - title: "Un incident de sécurité identifié sur l'application Permis de chasser"
+    publisher: Office français de la biodiversité
+    url: https://ofb.gouv.fr/actualites/un-incident-de-securite-identifie-sur-application-permis-de-chasser
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "OFB : 165 000 dossiers de permis de chasser exposés après une cyberattaque"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/ofb-165-000-dossiers-de-permis-de-chasser-exposes-apres-une-cyberattaque/
+    kind: media
+    publishedOn: "2026-10-04"
+    accessedOn: "2026-12-13"
+  - title: "Presque une fuite par semaine depuis août : pourquoi les cyberattaques contre l'État ont explosé en 2026"
+    publisher: Selectra
+    url: https://selectra.info/telecom/actualites/marche/cyberattaques-etat-2026-calendrier-mois-par-mois
+    kind: media
+    publishedOn: "2026-11-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

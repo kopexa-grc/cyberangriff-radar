@@ -1,0 +1,70 @@
+id: 2026-12-08-megaport
+organization: megaport
+title:
+  de: Unbefugter Zugriff auf die Latitude.sh-Plattform von Megaport und auf Kundenserver
+  en: Unauthorized access to Megaport's Latitude.sh platform and to customer servers
+summary:
+  de: >-
+    Megaport nahm am 7. Dezember 2026 die API seiner Compute-Plattform
+    Latitude.sh vom Netz und setzte den Zugriff auf virtuelle Maschinen aus.
+    Am 8. Dezember 2026 teilte Latitude.sh auf seiner Statusseite mit, eine
+    externe Cybersicherheitsfirma eingeschaltet zu haben, und Megaport
+    beantragte eine Handelsaussetzung. In einer Börsenmitteilung vom 9.
+    Dezember 2026 bestätigte Megaport einen Cybersicherheitsvorfall: Auf eine
+    Backoffice-Datenbank mit begrenzten Kundeninformationen wurde offenbar
+    zugegriffen. Die Auswertung der Protokolle von rund 13.000 der mehr als
+    16.000 aktiven Kundenserver ergab nach Angaben des Unternehmens Zugriffe
+    auf 20 physische Server, von denen fünf kompromittiert wurden. Das
+    Megaport-Netzwerk läuft nach Angaben des Unternehmens auf getrennten
+    Systemen und war nicht betroffen; das Australian Cyber Security Centre
+    wurde informiert.
+  en: >-
+    On 7 December 2026, Megaport took the API of its compute platform
+    Latitude.sh offline and suspended access to virtual machines. On 8
+    December 2026, Latitude.sh said on its status page that it had engaged an
+    external cybersecurity firm, and Megaport requested a trading halt. In a
+    stock exchange announcement of 9 December 2026, Megaport confirmed a cyber
+    security incident: a back-office database containing limited customer
+    information appears to have been accessed. According to the company,
+    analysis of the logs of about 13,000 of its more than 16,000 active
+    customer servers identified 20 physical servers that had been accessed,
+    five of which had been compromised. According to the company, the Megaport
+    network runs on separate systems and was not affected; the Australian
+    Cyber Security Centre was notified.
+disclosedOn: "2026-12-08"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Stand der Börsenmitteilung vom 9. Dezember 2026: 20 physische
+      Kundenserver mit Zugriff, davon fünf kompromittiert; die Auswertung der
+      übrigen Server lief noch. Aktive Bare-Metal-Server blieben nach Angaben
+      des Unternehmens in Betrieb. API und Portal waren laut Statusseite ab
+      dem 9. Dezember mit Einschränkungen wieder erreichbar; am 10. Dezember
+      kündigte Latitude.sh an, die Plattform vorsorglich auf neuer
+      Infrastruktur neu aufzubauen. Wann und wie der Zugriff begann, nennen
+      die Quellen nicht.
+    en: >-
+      As of the stock exchange announcement of 9 December 2026: 20 physical
+      customer servers accessed, five of them compromised; analysis of the
+      remaining servers was ongoing. According to the company, active bare
+      metal servers remained operational. According to the status page, the
+      API and portal were back online with limitations from 9 December; on 10
+      December Latitude.sh announced it was rebuilding the platform on new
+      infrastructure as a precaution. The sources do not state when or how the
+      access began.
+sources:
+  - title: "Cyber Security Incident"
+    publisher: Megaport
+    url: https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf
+    kind: organization
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-13"
+  - title: "Latitude.sh Status"
+    publisher: Latitude.sh
+    url: https://status.latitude.sh/
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

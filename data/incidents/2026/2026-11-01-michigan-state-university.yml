@@ -1,0 +1,70 @@
+id: 2026-11-01-michigan-state-university
+organization: michigan-state-university
+title:
+  de: Ransomware-Gruppe BYOD behauptet Diebstahl von Daten von 1,3 Millionen Studierenden
+  en: Ransomware group BYOD claims theft of data on 1.3 million students
+summary:
+  de: >-
+    Die Ransomware-Gruppe BYOD führte die Michigan State University am 1.
+    November 2026 auf ihrer Leak-Seite auf und behauptete laut The Record,
+    persönliche Daten von 1,3 Millionen aktuellen und ehemaligen Studierenden
+    gestohlen zu haben. Die Universität erklärte, sie habe Anfang Oktober 2026
+    verdächtige Cyberaktivitäten bemerkt, die wie eine mögliche
+    Kompromittierung von Zugangsdaten aussahen; am 1. Oktober 2026 forderte
+    sie alle Inhaber einer MSU NetID auf, ihre Passwörter zurückzusetzen. Nach
+    Angaben der Universität gibt es keine Hinweise auf eine erfolgreiche
+    Kompromittierung des zentralen Active Directory. Laut WWMT erklärte die
+    Universität, sie untersuche eine mögliche Cybersicherheitsbedrohung
+    zusammen mit Strafverfolgungsbehörden und dem Bundesstaat Michigan und
+    habe nicht festgestellt, dass personenbezogene Daten kompromittiert
+    wurden.
+  en: >-
+    The ransomware group BYOD listed Michigan State University on its leak
+    site on 1 November 2026 and, according to The Record, claimed to have
+    stolen personal information on 1.3 million current and former students.
+    The university said it had become aware of suspicious cyber activity in
+    early October 2026 that appeared to be a potential credential compromise;
+    on 1 October 2026 it required everyone with an MSU NetID to reset their
+    passwords. According to the university, there is no evidence of a
+    successful compromise of its central Active Directory. According to WWMT,
+    the university said it was investigating a potential cybersecurity threat
+    together with law enforcement and the State of Michigan and had not
+    determined that any personal information was compromised.
+disclosedOn: "2026-11-01"
+attackTypes: [data-breach]
+status: claimed
+impact:
+  note:
+    de: >-
+      Die Zahl von 1,3 Millionen Studierenden ist eine Behauptung der Gruppe
+      und nicht bestätigt. Die Universität hat einen Datenabfluss nicht
+      bestätigt. Laut WWMT ist unklar, ob BYOD für die von der Universität
+      untersuchte mögliche Bedrohung verantwortlich ist.
+    en: >-
+      The figure of 1.3 million students is a claim by the group and has not
+      been confirmed. The university has not confirmed that data was taken.
+      According to WWMT, it is unclear whether BYOD is responsible for the
+      potential threat the university is investigating.
+actor:
+  name: BYOD
+  attributedBy: BYOD (own claim on its leak site), as reported by The Record
+sources:
+  - title: "Michigan State cyber incident claimed by ransomware gang behind recent hospital attack"
+    publisher: The Record
+    url: https://therecord.media/michigan-state-university-byod-gang-cyber-incident
+    kind: media
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+  - title: "Ransomware group claims theft of data tied to 1.3M Spartans as MSU investigates"
+    publisher: WWMT
+    url: https://wjla.com/news/nation-world/ransomware-group-claims-theft-of-data-tied-to-13m-spartans-as-msu-investigates
+    kind: media
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+  - title: "Ransomware group behind New Mexico hospital attack claims Michigan State"
+    publisher: Paubox
+    url: https://www.paubox.com/blog/ransomware-group-behind-new-mexico-hospital-attack-claims-michigan-state
+    kind: media
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

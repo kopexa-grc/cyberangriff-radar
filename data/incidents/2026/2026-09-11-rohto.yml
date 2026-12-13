@@ -1,0 +1,70 @@
+id: 2026-09-11-rohto
+organization: rohto
+title:
+  de: Unbefugter Zugriff auf Telefon- und Kundenverwaltungssystem des Versandhandels von Rohto
+  en: Unauthorized access to the telephone and customer management systems of Rohto's mail-order business
+summary:
+  de: >-
+    Rohto Pharmaceutical teilte am 11. September 2026 mit, am 10. September
+    einen möglichen unbefugten Zugriff auf ein System seines Versandhandels
+    festgestellt zu haben. Am 6. November 2026 erklärte das Unternehmen, dass
+    Zugangsdaten des Telefonsystems der Kundenbetreuung von einem Dritten
+    missbraucht und über das Telefonsystem auch Daten aus dem
+    Kundenverwaltungssystem abgerufen wurden. Betroffen sind nach Angaben des
+    Unternehmens Namen, Adressen und Telefonnummern von 2.797.545 Kunden
+    sowie Gesprächsaufzeichnungen aus dem Zeitraum vom 10. September 2025 bis
+    5. September 2026. Bei 9.715 Kunden enthalten die Aufzeichnungen
+    Kreditkartennummer und Ablaufdatum. Das Unternehmen meldete den Vorfall am
+    14. September der Polizei und am 15. September der japanischen
+    Datenschutzkommission.
+  en: >-
+    Rohto Pharmaceutical announced on 11 September 2026 that on 10 September
+    it had identified possible unauthorized access to a system of its
+    mail-order business. On 6 November 2026, the company stated that account
+    credentials of the telephone system used for customer service had been
+    misused by a third party and that data from the customer management system
+    had also been obtained via the telephone system. According to the company,
+    names, addresses and telephone numbers of 2,797,545 customers and call
+    recordings from the period from 10 September 2025 to 5 September 2026 are
+    affected. For 9,715 customers, the recordings contain the credit card
+    number and expiry date. The company reported the incident to the police on
+    14 September and to Japan's Personal Information Protection Commission on
+    15 September.
+disclosedOn: "2026-09-11"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  peopleAffected: 2797545
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von 2.797.545 Kunden bezieht sich auf das
+      Kundenverwaltungssystem; die enthaltenen Angaben unterscheiden sich je
+      Person. Sicherheitscodes und Passwörter wurden nach Angaben des
+      Unternehmens nicht erhoben und sind nicht betroffen. Den Beginn des
+      Zugriffs nennt die Mitteilung nicht; der Dienstleister des
+      Telefonsystems meldete am 10. September 2026 verdächtige Zugriffe.
+      Folgeschäden waren dem Unternehmen am 6. November 2026 nicht bekannt.
+    en: >-
+      The figure of 2,797,545 customers refers to the customer management
+      system; the items included differ from person to person. According to
+      the company, security codes and passwords were not collected and are not
+      affected. The notice does not state when the access began; the service
+      provider of the telephone system reported suspicious access on 10
+      September 2026. As of 6 November 2026, the company was not aware of any
+      secondary harm.
+sources:
+  - title: "当社システムにおける不正アクセスの可能性について"
+    publisher: Rohto Pharmaceutical
+    url: https://www.rohto.co.jp/news/whatsnew/2026/0911_01
+    kind: organization
+    publishedOn: "2026-09-11"
+    accessedOn: "2026-12-13"
+  - title: "不正アクセスによるお客様の個人データ漏えいに関するお詫びとお知らせ"
+    publisher: Rohto Pharmaceutical
+    url: https://www.rohto.co.jp/news/whatsnew/2026/1106_01
+    kind: organization
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

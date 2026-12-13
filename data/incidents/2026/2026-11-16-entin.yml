@@ -1,0 +1,66 @@
+id: 2026-11-16-entin
+organization: entin
+title:
+  de: Schadsoftware auf einer Demo-Website von Entin und Abfluss von 7.006 Datensätzen
+  en: Malware on a demo website of Entin and leak of 7,006 records
+summary:
+  de: >-
+    Der südkoreanische ERP-Softwarehersteller Entin veröffentlichte am 16.
+    November 2026 auf seiner Website eine Entschuldigung und Benachrichtigung
+    über einen Abfluss personenbezogener Daten. Nach Angaben des Unternehmens
+    wurde bei einem Angriff von außen Schadsoftware auf einer von ihm
+    betriebenen Demo-Website platziert, wodurch 7.006 Datensätze abflossen;
+    das Unternehmen nennt dafür den 24. Oktober 2026. Betroffen sind unter
+    anderem E-Mail-Adressen, Namen, Telefonnummern, Geburtsdaten und Adressen
+    aus E-Mail-Listen, Kontaktlisten von Geschäftspartnern und Einrichtungen
+    sowie internen Verzeichnissen. Die Betroffenen wurden am 26. und 27.
+    Oktober 2026 per E-Mail benachrichtigt. Entin meldete den Vorfall der
+    Korea Internet and Security Agency und bat die Cybercrime-Einheit der
+    Polizei Daegu um Ermittlungen; die von Kunden genutzten ERP-Programme
+    sind nach Angaben des Unternehmens nicht betroffen.
+  en: >-
+    The South Korean ERP software vendor Entin published an apology and
+    notification about a leak of personal data on its website on 16 November
+    2026. According to the company, malware was placed on a demo website it
+    operates in an external attack, as a result of which 7,006 records were
+    leaked; the company gives 24 October 2026 as the date. Email addresses,
+    names, phone numbers, dates of birth and addresses from email lists,
+    contact lists of business partners and institutions and internal
+    directories are affected, among other data. Those affected were notified
+    by email on 26 and 27 October 2026. Entin reported the incident to the
+    Korea Internet and Security Agency and asked the cybercrime unit of the
+    Daegu police to investigate; according to the company, the ERP programs
+    used by customers are not affected.
+disclosedOn: "2026-11-16"
+attackTypes: [data-breach, malware]
+status: confirmed
+impact:
+  recordsAffected: 7006
+  dataExfiltrated: true
+  note:
+    de: >-
+      7.006 ist die Zahl der Datensätze (4.055 am 26. Oktober und 2.951 am 27.
+      Oktober 2026 benachrichtigt); die Zahl der betroffenen Personen und die
+      ausgenutzte Schwachstelle nennt das Unternehmen laut Dailysecu nicht.
+      Ob der 24. Oktober 2026 der Tag des Angriffs oder der Feststellung ist,
+      geht aus den Quellen nicht eindeutig hervor.
+    en: >-
+      7,006 is the number of records (4,055 notified on 26 October and 2,951
+      on 27 October 2026); according to Dailysecu, the company does not state
+      the number of people affected or the vulnerability exploited. The
+      sources do not make clear whether 24 October 2026 is the day of the
+      attack or the day it was detected.
+sources:
+  - title: "[공지] (주)엔터인 개인정보 유출 사실에 대한 사과 및 통지 안내"
+    publisher: Entin
+    url: https://entin.co.kr/customer/board/1/view/3297
+    kind: organization
+    publishedOn: "2026-11-16"
+    accessedOn: "2026-12-13"
+  - title: "[단독] ERP 소프트웨어 기업 엔터인 해킹…임직원·거래처 등 개인정보 7천여 건 유출"
+    publisher: Dailysecu
+    url: https://www.dailysecu.com/news/articleView.html?idxno=209877
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,57 @@
+id: 2026-11-30-flightradar24
+organization: flightradar24
+title:
+  de: Datenleck im Forum von Flightradar24
+  en: Data leak in the Flightradar24 forum
+summary:
+  de: >-
+    Der Flugverfolgungsdienst Flightradar24 informierte Nutzer seines Forums
+    per E-Mail über ein Datenleck im Forum, bei dem E-Mail-Adressen und
+    Passwörter offengelegt wurden. Borns IT- und Windows-Blog berichtete am 1.
+    Dezember 2026 darüber; ein Leser hatte die E-Mail am 30. November 2026
+    erhalten. Nach Angaben des Unternehmens beschränkt sich der Vorfall auf
+    das Forum; die Passwörter waren gehasht gespeichert, könnten aber
+    potenziell rekonstruiert werden. Flightradar24 setzte laut der Mitteilung
+    die Passwörter der Flightradar24-Konten zurück, deren Anmeldedaten mit
+    denen von Forum-Konten übereinstimmten, und nahm das Forum bis zum
+    Abschluss weiterer Untersuchungen offline.
+  en: >-
+    The flight tracking service Flightradar24 informed users of its forum by
+    email about a data leak in the forum in which email addresses and
+    passwords were exposed. Borns IT- und Windows-Blog reported on it on 1
+    December 2026; a reader had received the email on 30 November 2026.
+    According to the company, the incident is limited to the forum; the
+    passwords were stored in hashed form but could potentially be
+    reconstructed. According to the notice, Flightradar24 reset the passwords
+    of those Flightradar24 accounts whose login credentials matched those of
+    forum accounts and took the forum offline until further investigations
+    are completed.
+disclosedOn: "2026-11-30"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Den Zeitpunkt und die Ursache des Vorfalls sowie die Zahl der
+      betroffenen Nutzer nennt die Quelle nicht. Die E-Mail des Unternehmens
+      spricht laut Borns IT- und Windows-Blog von einem Datenleck; der Blog
+      selbst bezeichnet das Forum als gehackt. Das Unternehmen empfahl
+      Nutzern, ihr Passwort bei allen anderen Diensten zu ändern, bei denen
+      sie das Forum-Passwort ebenfalls verwendet haben. Die Mitteilung des
+      Unternehmens liegt nur in der Wiedergabe des Blogs vor.
+    en: >-
+      The source does not state the time and cause of the incident or the
+      number of affected users. According to Borns IT- und Windows-Blog, the
+      company's email speaks of a data leak; the blog itself describes the
+      forum as hacked. The company advised users to change their password on
+      all other services where they had also used the forum password. The
+      company's notice is available only as relayed by the blog.
+sources:
+  - title: "Sicherheits-News zum 1.12.2026 (Flightradar 24, Impossible Cloud, Wolters Kluwer etc.)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/01/sicherheits-news-zum-1-12-2026-flightradar-24-impossible-cloud-wolters-kluvers-etc/
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

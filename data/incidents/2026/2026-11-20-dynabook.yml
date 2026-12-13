@@ -1,0 +1,56 @@
+id: 2026-11-20-dynabook
+organization: dynabook
+title:
+  de: Unbefugter Zugriff auf den Server des Kundenportals „Maintenance Pack Web“
+  en: Unauthorized access to the server of the customer portal "Maintenance Pack Web"
+summary:
+  de: >-
+    Der japanische Computerhersteller Dynabook teilte am 20. November 2026
+    mit, dass durch einen unbefugten Zugriff von außen auf den Server seiner
+    Website „Maintenance Pack Web“ dort registrierte Kundendaten
+    möglicherweise abgeflossen sind. Nach Angaben des Unternehmens wurde der
+    Zugriff am 10. November 2026 gegen 22:30 Uhr erkannt; der Server wurde
+    isoliert und die Website geschlossen. Die Website dient Firmenkunden zur
+    Registrierung von Produkten für einen Wartungsdienst. Mit Stand vom 19.
+    November 2026 nannte das Unternehmen rund 230.000 betroffene Datensätze.
+    Die Ursache wird nach Angaben des Unternehmens noch untersucht.
+  en: >-
+    The Japanese computer manufacturer Dynabook announced on 20 November 2026
+    that customer data registered on its "Maintenance Pack Web" website may
+    have been leaked through unauthorized external access to the site's
+    server. According to the company, the access was detected at around 10:30
+    p.m. on 10 November 2026; the server was isolated and the website closed.
+    Business customers use the website to register products for a maintenance
+    service. As of 19 November 2026, the company stated that about 230,000
+    records were affected. According to the company, the cause is still under
+    investigation.
+disclosedOn: "2026-11-20"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Das Unternehmen nennt rund 230.000 Datensätze mit Stand vom 19. November
+      2026; die Zahl ist gerundet und kann sich nach Angaben des Unternehmens
+      noch ändern. Möglicherweise betroffen sind Firmenname, Anschrift,
+      Telefon- und Faxnummer, E-Mail-Adresse, Name und Abteilung der
+      Ansprechperson, Produktinformationen, Aufstellort sowie Login-ID und
+      Passwort. Ein tatsächlicher Abfluss oder ein Missbrauch wurde nach
+      Angaben des Unternehmens nicht festgestellt. Kreditkartennummern sind
+      nicht enthalten.
+    en: >-
+      The company states about 230,000 records as of 19 November 2026; the
+      figure is rounded and may still change according to the company.
+      Company name, address, phone and fax number, email address, name and
+      department of the contact person, product information, installation
+      location, and login ID and password may be affected. According to the
+      company, no actual leak or misuse has been found. Credit card numbers
+      are not included.
+sources:
+  - title: "サーバご登録情報の流出の可能性に関するお詫びとお知らせ"
+    publisher: Dynabook
+    url: https://dynabook.com/sites/default/files/corporate/pdf/news/%E3%80%90HP%E3%80%91%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_20261120.pdf
+    kind: organization
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

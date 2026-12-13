@@ -1,0 +1,67 @@
+id: 2026-11-20-cleverbridge
+organization: cleverbridge
+title:
+  de: Unbefugter Zugriff auf Plattform mit Abfluss von Zahlungskartendaten
+  en: Unauthorized access to platform with copying of payment card data
+summary:
+  de: >-
+    Der Zahlungsdienstleister Cleverbridge stellte nach eigenen Angaben am 4.
+    November 2026 unbefugte Aktivitäten auf seiner Plattform fest und nahm die
+    betroffenen Systeme vorübergehend vom Netz; am selben Tag waren alle
+    Systeme wieder in Betrieb. Die Untersuchung ergab laut Unternehmen, dass
+    ein Dritter eine begrenzte Menge personenbezogener Daten kopiert hat,
+    darunter eine kleine Menge an Zahlungskartendaten, in einer Minderzahl der
+    Fälle einschließlich der Kartenprüfnummer (CVV). Seit dem 20. November
+    2026 benachrichtigt Cleverbridge die Betroffenen. Nach Angaben des
+    Unternehmens handelte es sich nicht um einen Ransomware-Angriff, Systeme
+    wurden nicht verschlüsselt.
+  en: >-
+    According to the payment service provider Cleverbridge, it detected
+    unauthorized activity on its platform on 4 November 2026 and temporarily
+    took the affected systems offline; all systems were back in operation on
+    the same day. According to the company, the investigation found that a
+    third party copied a limited amount of personal data, including a small
+    amount of payment card data, in a minority of cases including the card
+    security code (CVV). Cleverbridge has been notifying affected individuals
+    since 20 November 2026. According to the company, the incident was not a
+    ransomware attack and no systems were encrypted.
+disclosedOn: "2026-11-20"
+occurred:
+  from: "2026-11"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen nennt keine Quelle. Wie die Angreifer auf die
+      Plattform gelangten, hat Cleverbridge laut heise online nicht erklärt;
+      die Untersuchung lief nach Angaben des Unternehmens noch. Die betroffenen
+      Systeme waren am 4. November 2026 vorübergehend offline und am selben
+      Tag wieder in Betrieb.
+    en: >-
+      No source states the number of people affected. According to heise
+      online, Cleverbridge has not explained how the attackers got onto the
+      platform; according to the company, the investigation was still ongoing.
+      The affected systems were temporarily offline on 4 November 2026 and
+      back in operation on the same day.
+sources:
+  - title: "Incident Update & FAQs"
+    publisher: Cleverbridge
+    url: https://grow.cleverbridge.com/incident-update
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Datenleck bei Cleverbridge: Kreditkartendaten abgegriffen"
+    publisher: heise online
+    url: https://www.heise.de/news/Datenleck-bei-Cleverbridge-Kreditkartendaten-abgegriffen-11535956.html
+    kind: media
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheitsvorfälle bei dedoles (Online-Shop), Cleverbridge und Deepl (Übersetzer)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/23/sicherheitsvorfaelle-bei-dedoles-online-shop-und-deepl-uebersetzer/
+    kind: media
+    publishedOn: "2026-11-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

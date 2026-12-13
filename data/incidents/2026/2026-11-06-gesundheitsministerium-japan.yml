@@ -1,0 +1,61 @@
+id: 2026-11-06-gesundheitsministerium-japan
+organization: gesundheitsministerium-japan
+title:
+  de: Cyberangriff auf das Überwachungssystem für Krankenhausinfektionen JANIS
+  en: Cyberattack on the nosocomial infection surveillance system JANIS
+summary:
+  de: >-
+    Auf der Website des japanischen Überwachungssystems für
+    Krankenhausinfektionen (JANIS) des Ministeriums für Gesundheit, Arbeit und
+    Soziales steht seit dem 6. November 2026 ein Hinweis auf einen möglichen
+    Abfluss personenbezogener Daten. Demnach meldete das mit dem Betrieb
+    beauftragte Japan Institute for Health Security, dass das System von
+    Dritten angegriffen und auf dem Webserver ein Programm zum Abgreifen von
+    Informationen abgelegt wurde, das möglicherweise ausgeführt wurde. Nach
+    dem Stand vom 12. November 2026 könnten Nutzerdaten von bis zu 21.023
+    Personen betroffen sein, darunter Namen, Funktionen, Telefonnummern und
+    E-Mail-Adressen von Verantwortlichen und Ansprechpartnern medizinischer
+    Einrichtungen. Das System ist abgeschaltet; ein Missbrauch der Daten ist
+    nach dem Hinweis bisher nicht festgestellt.
+  en: >-
+    Since 6 November 2026, the website of the Japan Nosocomial Infections
+    Surveillance (JANIS) system of the Ministry of Health, Labour and Welfare
+    has carried a notice about a possible leak of personal data. According to
+    it, the Japan Institute for Health Security, which is commissioned to
+    operate the system, reported that the system had been attacked by a third
+    party and that a program for extracting information had been placed on the
+    web server and may have been executed. As of 12 November 2026, user data
+    of up to 21,023 people may be affected, including names, job titles, phone
+    numbers and email addresses of managers and contacts at medical
+    facilities. The system has been shut down; according to the notice, no
+    misuse of the data has been found so far.
+disclosedOn: "2026-11-06"
+attackTypes: [unauthorized-access, malware]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der Hinweis nennt Nutzerdaten von bis zu 21.023 Personen (Stand 12.
+      November 2026); ein Abfluss ist nicht bestätigt. Betroffen sein könnten
+      außerdem Krankenhausnamen, Bettenzahlen, Anschriften und gemeldete Daten
+      zu resistenten Erregern. Den Zeitpunkt des Angriffs nennt der Hinweis
+      nicht. Die Website war laut einem Hinweis vom 27. Oktober 2026 bereits
+      zur Sicherstellung der Systemsicherheit ausgesetzt. Die Meldefrist für
+      die Daten vom Oktober 2026 wurde bis zur Wiederinbetriebnahme verschoben.
+    en: >-
+      The notice states user data of up to 21,023 people (as of 12 November
+      2026); a leak is not confirmed. Hospital names, bed counts, addresses
+      and reported data on resistant pathogens may also be affected. The
+      notice does not state when the attack took place. According to a notice
+      dated 27 October 2026, the website had already been suspended to ensure
+      system safety. The reporting deadline for the October 2026 data was
+      postponed until the system resumes.
+sources:
+  - title: "薬剤耐性菌発生動向調査システムに係る個人情報等の漏えい疑いについて（2026年11月12日更新）"
+    publisher: Ministry of Health, Labour and Welfare
+    url: https://janis.mhlw.go.jp/
+    kind: organization
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

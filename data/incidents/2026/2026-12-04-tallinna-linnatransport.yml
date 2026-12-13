@@ -1,0 +1,53 @@
+id: 2026-12-04-tallinna-linnatransport
+organization: tallinna-linnatransport
+title:
+  de: Abgriff der Website-Datenbank mit Daten von Beschäftigten
+  en: Retrieval of the website database containing employee data
+summary:
+  de: >-
+    Am 16. November 2026 wurde die öffentliche Website tlt.ee des Tallinner
+    Verkehrsunternehmens Tallinna Linnatransport (TLT) angegriffen. Nach
+    Angaben der estnischen Behörde für Informationssysteme (RIA) nutzte der
+    Angreifer eine kritische Schwachstelle in einem WordPress-Plugin aus und
+    lud eine Kopie der Datenbank der Website herunter. Betroffen sind Namen,
+    Personenkennzahlen und Berufsbezeichnungen von 2.440 Beschäftigten. Nach
+    ersten Prüfungen sind außerdem Namen und E-Mail-Adressen von 2.370
+    Personen betroffen, die Angaben über ein Webformular übermittelt hatten.
+    Die Schwachstelle war laut RIA im April bekannt geworden, die Website war
+    nicht aktualisiert worden.
+  en: >-
+    On 16 November 2026, tlt.ee, the public website of the Tallinn public
+    transport company Tallinna Linnatransport (TLT), was attacked. According
+    to the Estonian Information System Authority (RIA), the attacker exploited
+    a critical vulnerability in a WordPress plugin and downloaded a copy of
+    the website's database. Names, personal identification codes and job
+    titles of 2,440 employees are affected. According to initial checks, names
+    and email addresses of 2,370 people who had submitted details through a
+    web form are also affected. According to RIA, the vulnerability had been
+    disclosed in April and the website had not been updated.
+disclosedOn: "2026-12-04"
+occurred:
+  from: "2026-11-16"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      RIA nennt 2.440 Beschäftigte und nach ersten Prüfungen 2.370 Personen
+      aus einem Webformular; eine Gesamtzahl nennt die Quelle nicht. Der
+      Monatsbericht der RIA trägt den Stand 4. Dezember 2026; wann der Vorfall
+      erstmals öffentlich wurde, nennt er nicht.
+    en: >-
+      RIA states 2,440 employees and, according to initial checks, 2,370
+      people from a web form; the source gives no total. RIA's monthly report
+      is marked as last updated on 4 December 2026; it does not say when the
+      incident first became public.
+sources:
+  - title: "Situation in cyberspace – November 2026"
+    publisher: Riigi Infosüsteemi Amet (RIA)
+    url: https://www.ria.ee/en/situation-cyberspace-november-2026
+    kind: authority
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,78 @@
+id: 2026-11-22-infonet
+organization: infonet
+title:
+  de: Unbefugter Zugriff auf Server des Content-Management-Systems infoCMS
+  en: Unauthorized access to servers of the content management system infoCMS
+summary:
+  de: >-
+    Der japanische Webdienstleister Infonet teilte am 22. November 2026 mit,
+    dass auf einem Teil der gemeinsam genutzten Server seines
+    Content-Management-Systems infoCMS Spuren eines unbefugten Zugriffs durch
+    Dritte festgestellt wurden. Die Websites von Kunden auf dem betroffenen
+    Server nahm das Unternehmen am 21. November 2026 gegen 20 Uhr vorsorglich
+    vom Netz. Nach Angaben des Unternehmens vom 1. Dezember 2026 wurde eine
+    Schwachstelle in einer Webanwendung von außen ausgenutzt; die
+    Datenschutzbehörde wurde am 25. November 2026 vorläufig informiert. Der
+    Ventilhersteller OKM gab am 8. Dezember 2026 bekannt, dass dabei ein Teil
+    der über das Kontaktformular seiner Unternehmenswebsite übermittelten
+    Daten von Dritten erlangt wurde.
+  en: >-
+    The Japanese web services provider Infonet announced on 22 November 2026
+    that traces of unauthorized access by a third party had been found on some
+    of the shared servers of its content management system infoCMS. As a
+    precaution, the company took the websites of customers on the affected
+    server offline at about 8 p.m. on 21 November 2026. According to the
+    company's statement of 1 December 2026, a vulnerability in a web
+    application was exploited from outside; the data protection authority
+    received a preliminary report on 25 November 2026. The valve manufacturer
+    OKM announced on 8 December 2026 that part of the data submitted through
+    the inquiry form of its corporate website had been obtained by third
+    parties in the incident.
+disclosedOn: "2026-11-22"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Infonet nennt im vierten Bericht 11 Unternehmen und Organisationen, in
+      deren Umgebungen Spuren eines Datenabflusses festgestellt wurden, und
+      insgesamt 96.663 möglicherweise betroffene Personen. Welche Daten
+      betroffen sind, nennt der Bericht nicht. OKM nennt 560 betroffene
+      Anfragen aus dem Zeitraum vom 11. September 2025 bis zum 21. November
+      2026 mit Firmenname, Name, Postleitzahl, Anschrift, E-Mail-Adresse,
+      Telefonnummer und Inhalt der Anfrage. Den Zeitpunkt des Angriffs nennen
+      die Quellen nicht.
+    en: >-
+      In its fourth report, Infonet states that traces of data exfiltration
+      were found in the environments of 11 companies and organizations and
+      gives a total of 96,663 possibly affected people. The report does not
+      say which data is affected. OKM states 560 affected inquiries from the
+      period from 11 September 2025 to 21 November 2026 with company name,
+      name, postal code, address, email address, phone number and content of
+      the inquiry. The sources do not state when the attack took place.
+related:
+  - organization: okm
+    role: customer
+sources:
+  - title: "当社運用サーバーへの不正アクセスおよびお客様Webサイトの一時停止に関するお知らせとお詫び"
+    publisher: Infonet
+    url: https://www.e-infonet.jp/news/detail.html?itemid=1067&dispmid=594
+    kind: organization
+    publishedOn: "2026-11-22"
+    accessedOn: "2026-12-13"
+  - title: "【第4報】当社運用サーバーへの不正アクセスに関する調査結果および対応状況（個人データへの影響について）"
+    publisher: Infonet
+    url: https://www.e-infonet.jp/news/detail.html?itemid=1071&dispmid=594
+    kind: organization
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+  - title: "当社コーポレートサイトへの不正アクセス及び個人情報漏えいに関するお知らせとお詫び"
+    publisher: OKM
+    url: https://www.okm-net.jp/news/%E5%BD%93%E7%A4%BE%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%83%88%E3%82%B5%E3%82%A4%E3%83%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E5%8F%8A%E3%81%B3%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3.pdf
+    kind: related-party
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

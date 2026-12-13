@@ -1,0 +1,68 @@
+id: 2026-10-04-welcome-savings-bank
+organization: welcome-savings-bank
+title:
+  de: Abfluss von Firmenkundendaten bei der Welcome Savings Bank
+  en: Leak of corporate customer data at Welcome Savings Bank
+summary:
+  de: >-
+    Bei der südkoreanischen Welcome Savings Bank ergab laut Korea JoongAng
+    Daily eine interne Prüfung am 3. Oktober 2026, dass bis zu 2.200
+    Datensätze von Firmenkunden abgeflossen sind. Betroffen sind dem Bericht
+    vom 4. Oktober 2026 zufolge Firmennamen sowie Namen, E-Mail-Adressen und
+    Telefonnummern von Ansprechpartnern der Kundenunternehmen. Die Bank
+    meldete den Abfluss den Behörden. Auf ihrer Website weist die Bank auf
+    einen Abfluss personenbezogener Daten im Zusammenhang mit dem
+    Firmenkunden-Banking hin. Die Zeitung ordnet den Fall in eine Reihe von
+    Cyberangriffen auf südkoreanische Finanzunternehmen ein.
+  en: >-
+    According to Korea JoongAng Daily, an internal review at the South
+    Korean Welcome Savings Bank on 3 October 2026 found that up to 2,200
+    corporate customer records had leaked. According to the report of 4
+    October 2026, company names as well as names, email addresses and phone
+    numbers of contacts at client firms are affected. The bank reported the
+    leak to the authorities. On its website, the bank points to a leak of
+    personal data in connection with corporate banking. The newspaper places
+    the case in a string of cyberattacks on South Korean financial firms.
+disclosedOn: "2026-10-04"
+attackTypes: [data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Korea JoongAng Daily nennt "bis zu 2.200" Datensätze von Firmenkunden.
+      Der Bericht nennt als Tag der internen Prüfung nur Samstag; daraus
+      ergibt sich der 3. Oktober 2026. Der Hinweis auf der Website der Bank
+      nennt weder Zahlen noch ein Datum; die verlinkte Detailmitteilung war
+      bei der Prüfung nicht abrufbar. Wie der Abfluss zustande kam, nennen
+      die Quellen nicht. Die Finanzaufsicht FSC führte die Bank laut The
+      Korea Times am 14. Oktober 2026 unter 16 betroffenen
+      Finanzunternehmen.
+    en: >-
+      Korea JoongAng Daily states "up to 2,200" corporate customer records.
+      The report gives the day of the internal review only as Saturday,
+      which corresponds to 3 October 2026. The notice on the bank's website
+      gives neither figures nor a date; the linked detailed notice could not
+      be retrieved at the time of review. The sources do not state how the
+      leak came about. According to The Korea Times, the Financial Services
+      Commission (FSC) listed the bank among 16 affected financial firms on
+      14 October 2026.
+sources:
+  - title: "기업뱅킹 관련 개인정보 유출 안내"
+    publisher: Welcome Savings Bank
+    url: https://www.welcomebank.co.kr/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "From banks to lenders, suspected AI hacks expose cracks in Korea's financial defenses"
+    publisher: Korea JoongAng Daily
+    url: https://www.koreajoongangdaily.com/business/from-banks-to-lenders-suspected-ai-hacks-expose-cracks-in-koreas-financial-defenses/12904281
+    kind: media
+    publishedOn: "2026-10-04"
+    accessedOn: "2026-12-13"
+  - title: "AI-driven cyberattacks hit 16 financial firms, expose 100,000 records"
+    publisher: The Korea Times
+    url: https://www.koreatimes.co.kr/business/banking-finance/20261014/ai-driven-cyberattacks-hit-16-financial-firms-expose-100000-records
+    kind: media
+    publishedOn: "2026-10-14"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

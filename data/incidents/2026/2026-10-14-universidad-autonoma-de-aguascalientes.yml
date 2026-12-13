@@ -1,0 +1,60 @@
+id: 2026-10-14-universidad-autonoma-de-aguascalientes
+organization: universidad-autonoma-de-aguascalientes
+title:
+  de: Angriff auf Server der Universidad Autónoma de Aguascalientes
+  en: Attack on servers of the Universidad Autónoma de Aguascalientes
+summary:
+  de: >-
+    El Heraldo de Aguascalientes berichtete am 14. Oktober 2026 über
+    Eindringversuche in Server der mexikanischen Universidad Autónoma de
+    Aguascalientes. Die Direktorin für Planung und Entwicklung der Universität
+    bestätigte laut dem Bericht zeitweise Ausfälle beim Zugang zu den
+    dienstlichen E-Mails, zur Plattform E-SSIMA und zum virtuellen
+    Lernangebot. Nach Angaben der Universität wurden ältere Server durch neue
+    ersetzt, die Dienste waren weitgehend wiederhergestellt, und Daten wurden
+    nicht entwendet. Comparitech führt den Vorfall als Ransomware-Angriff, den
+    die Gruppe SafePay für sich beansprucht.
+  en: >-
+    El Heraldo de Aguascalientes reported on 14 October 2026 on attempted
+    intrusions into servers of the Mexican Universidad Autónoma de
+    Aguascalientes. According to the report, the university's director of
+    planning and development confirmed intermittent failures in access to
+    institutional email, the E-SSIMA platform and the virtual classroom.
+    According to the university, older servers were replaced with new ones,
+    the services were largely restored, and no data was extracted.
+    Comparitech lists the incident as a ransomware attack claimed by the
+    group SafePay.
+disclosedOn: "2026-10-14"
+attackTypes: [ransomware]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Universität sprach laut El Heraldo von eingedämmten
+      Eindringversuchen und bestritt einen Datenabfluss; Ransomware oder eine
+      Lösegeldforderung erwähnt der Bericht nicht. Die Einordnung als
+      Ransomware-Angriff und die Zuordnung zu SafePay stammen von Comparitech.
+      Den Zeitpunkt des Angriffs nennen die Quellen nicht.
+    en: >-
+      According to El Heraldo, the university spoke of contained intrusion
+      attempts and denied any data extraction; the report does not mention
+      ransomware or a ransom demand. The classification as a ransomware
+      attack and the attribution to SafePay come from Comparitech. The
+      sources do not state the time of the attack.
+actor:
+  name: SafePay
+  attributedBy: SafePay (own claim), as reported by Comparitech
+sources:
+  - title: "Contuvo la UAA intento de hackeo"
+    publisher: El Heraldo de Aguascalientes
+    url: https://www.heraldo.mx/contuvo-la-uaa-intento-de-hackeo/
+    kind: media
+    publishedOn: "2026-10-14"
+    accessedOn: "2026-12-13"
+  - title: "Ransomware roundup: October 2026"
+    publisher: Comparitech
+    url: https://www.comparitech.com/news/ransomware-roundup-october-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

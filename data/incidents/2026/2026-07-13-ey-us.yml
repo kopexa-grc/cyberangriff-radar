@@ -1,0 +1,96 @@
+id: 2026-07-13-ey-us
+organization: ey-us
+title:
+  de: Unbefugter Zugriff auf eine IT-Service-Plattform mit Steuerunterlagen von Mandanten
+  en: Unauthorized access to an IT service platform holding client tax documents
+summary:
+  de: >-
+    Die Wirtschaftsprüfungsgesellschaft Ernst & Young LLP (EY) informierte mit
+    Schreiben vom 13. Juli 2026 Betroffene über einen Datenschutzvorfall. Nach
+    Angaben des Unternehmens griff ein unbefugter Dritter zwischen dem 28. März
+    und dem 12. April 2026 auf eine IT-Service-Management-Plattform eines
+    Drittanbieters zu und lud Dokumente zu einer Reihe von EY-Mandanten
+    herunter; EY bemerkte am 23. April 2026 auffällige Aktivitäten auf der
+    Plattform. Betroffen sind personenbezogene Daten und Finanzinformationen
+    aus Steuerunterlagen. Laut SecurityWeek führte die Gruppe ShinyHunters EY
+    Ende Juli 2026 auf ihrer Leak-Seite auf und drohte mit der
+    Veröffentlichung der Daten. Im Oktober 2026 berichteten Medien, dass auch
+    Kunden von Goldman Sachs und Man Group betroffen sind; beide Unternehmen
+    erklärten, ihre eigenen Systeme seien nicht kompromittiert worden.
+  en: >-
+    The professional services firm Ernst & Young LLP (EY) informed affected
+    individuals of a data security incident in letters dated 13 July 2026.
+    According to the company, an unauthorized third party accessed a
+    third-party IT service management platform between 28 March and 12 April
+    2026 and downloaded documents pertaining to a number of EY clients; EY
+    identified anomalous activity on the platform on 23 April 2026. Personal
+    data and financial information from tax documents are affected. According
+    to SecurityWeek, the group ShinyHunters listed EY on its leak site in late
+    July 2026 and threatened to publish the data. In October 2026, media
+    reported that clients of Goldman Sachs and Man Group are also affected;
+    both companies stated that their own systems had not been compromised.
+disclosedOn: "2026-07-13"
+occurred:
+  from: "2026-03-28"
+  to: "2026-04-12"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen hat EY laut SecurityWeek nicht genannt. Das
+      Schreiben nennt personenbezogene Daten und Finanzinformationen aus
+      Steuerunterlagen; Medien nennen Namen, Adressen,
+      Sozialversicherungs- und Steueridentifikationsnummern, E-Mail-Adressen
+      sowie Konto- und Kartendaten. Laut EY gibt es keine Hinweise auf einen
+      Missbrauch der Daten. Laut Silicon UK führte EY den Vorfall auf eine
+      Schwachstelle in Software von Checkmarx zurück; das Schreiben von EY
+      nennt keinen Angriffsweg. Laut den Medienberichten erhielten Ende
+      September 2026 Personen mit Bezug zu Goldman Sachs, Man Group und
+      Tishman Speyer Benachrichtigungen.
+    en: >-
+      According to SecurityWeek, EY has not stated the number of affected
+      individuals. The letter names personal data and financial information
+      from tax documents; media name names, addresses, Social Security and tax
+      identification numbers, email addresses and account and card data.
+      According to EY, there is no indication that the data was misused.
+      According to Silicon UK, EY attributed the incident to a vulnerability
+      in Checkmarx software; EY's letter does not state how the attacker got
+      in. According to the media reports, individuals linked to Goldman
+      Sachs, Man Group and Tishman Speyer received notifications at the end of
+      September 2026.
+actor:
+  name: ShinyHunters
+  attributedBy: ShinyHunters (own claim on its leak site), as reported by SecurityWeek
+related:
+  - organization: goldman-sachs
+    role: customer
+  - organization: man-group
+    role: customer
+sources:
+  - title: "Notice of Data Breach"
+    publisher: Ernst & Young LLP
+    url: https://oag.ca.gov/system/files/EY%20Notice%20Letter%20US%20General.pdf
+    kind: organization
+    publishedOn: "2026-07-13"
+    accessedOn: "2026-12-13"
+  - title: "ShinyHunters Claims Ernst & Young Hack"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/shinyhunters-claims-ernst-young-hack/
+    kind: media
+    publishedOn: "2026-07-29"
+    accessedOn: "2026-12-13"
+  - title: "Goldman Sachs Client Data Affected By EY Hack"
+    publisher: Silicon UK
+    url: https://www.silicon.co.uk/cybersecurity/goldman-ey-hack-631811
+    kind: media
+    publishedOn: "2026-10-08"
+    accessedOn: "2026-12-13"
+  - title: "EY Data Breach Exposes Goldman Sachs and Man Group Clients' Data"
+    publisher: Cyber Security News
+    url: https://cybersecuritynews.com/ey-data-breach-exposed/
+    kind: media
+    publishedOn: "2026-10-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

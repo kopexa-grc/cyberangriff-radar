@@ -1,0 +1,78 @@
+id: 2026-10-18-firstvds
+organization: firstvds
+title:
+  de: Angriff auf die Virtualisierungsinfrastruktur über eine Schwachstelle in VMmanager 6
+  en: Attack on the virtualization infrastructure through a vulnerability in VMmanager 6
+summary:
+  de: >-
+    Der russische Hosting-Anbieter FirstVDS wurde am 17. Oktober 2026 über
+    eine Schwachstelle in der Verwaltungssoftware VMmanager 6 des Herstellers
+    ISPsystem angegriffen. Nach Angaben des Unternehmens starteten die
+    Angreifer auf den Virtualisierungsknoten ein Programm, das die Festplatten
+    virtueller Kundenserver im Nur-Lese-Modus einband und ausgewählte Dateien
+    kopierte, darunter Passwörter, Schlüssel, Tokens und
+    Konfigurationsdateien. Am Abend des 17. Oktober stoppte FirstVDS die
+    VMmanager-Panels und isolierte das Netzwerk; ab dem 18. Oktober
+    benachrichtigte das Unternehmen betroffene Kunden per E-Mail und über das
+    Kundenkonto. Abrechnung, Kundenkonto, Zahlungsdaten und die
+    Backup-Infrastruktur waren nach Angaben des Unternehmens nicht betroffen.
+  en: >-
+    The Russian hosting provider FirstVDS was attacked on 17 October 2026
+    through a vulnerability in the management software VMmanager 6 by the
+    vendor ISPsystem. According to the company, the attackers started a
+    program on the virtualization nodes that mounted the disks of customers'
+    virtual servers in read-only mode and copied selected files, including
+    passwords, keys, tokens and configuration files. On the evening of
+    17 October, FirstVDS stopped the VMmanager panels and isolated the
+    network; from 18 October, the company notified affected customers by
+    email and through the customer account. According to the company,
+    billing, the customer account, payment data and the backup infrastructure
+    were not affected.
+disclosedOn: "2026-10-18"
+occurred:
+  from: "2026-10-17"
+attackTypes: [unauthorized-access, data-breach, malware]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      FirstVDS fand Sammelarchive auf 457 Virtualisierungsknoten mit einer
+      Gesamtgröße von 117,24 GiB; die Zahl bezeichnet Knoten, nicht Kunden
+      oder virtuelle Server, und die Größe die gefundenen, nicht die
+      nachweislich übertragenen Dateien. Eine Zahl betroffener Kunden nennt
+      das Unternehmen nicht. Verbindungen zum Server der Angreifer sind laut
+      FirstVDS belegt, der vollständige Abfluss ist nicht bestätigt; für die
+      Benachrichtigung geht das Unternehmen davon aus, dass die Daten aller
+      virtuellen Server auf Knoten mit Archiven übertragen wurden. Vom 19. bis
+      21. Oktober 2026 konnten nach einem Notfall-Update keine neuen
+      virtuellen Server angelegt werden. Den direkten Kundenzugang zu
+      VMmanager stellt FirstVDS nicht wieder her. Den Einstiegsweg beschreibt
+      der Hersteller laut FirstVDS als HTTP Request Smuggling.
+    en: >-
+      FirstVDS found collector archives on 457 virtualization nodes with a
+      total size of 117.24 GiB; the figure counts nodes, not customers or
+      virtual servers, and the size refers to the files found, not to files
+      proven to have been transferred. The company gives no number of affected
+      customers. According to FirstVDS, connections to the attackers' server
+      are documented, but the complete transfer is not confirmed; for
+      notification purposes, the company assumes that the data of all virtual
+      servers on nodes with archives was transferred. From 19 to 21 October
+      2026, no new virtual servers could be created after an emergency update.
+      FirstVDS will not restore direct customer access to VMmanager. According
+      to FirstVDS, the vendor describes the entry point as HTTP request
+      smuggling.
+sources:
+  - title: "Постмортем — атака на FirstVDS 17.10.2026"
+    publisher: FirstVDS
+    url: https://firstvds.ru/blog/postmortem-ataka-na-firstvds-17102026
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Октябрь — уязвимости в VMmanager и PHP, туториалы по безопасности и немного новостей"
+    publisher: FirstVDS
+    url: https://firstvds.ru/blog/digest-2026-october
+    kind: organization
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

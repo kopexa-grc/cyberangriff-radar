@@ -1,0 +1,67 @@
+id: 2026-11-12-goqsystem
+organization: goqsystem
+title:
+  de: Unbefugter Zugriff auf das Bestellverwaltungssystem von GoQSystem
+  en: Unauthorized access to the order management system of GoQSystem
+summary:
+  de: >-
+    Das japanische Unternehmen GoQSystem teilte am 12. November 2026 mit, dass
+    ein Dritter unbefugt auf sein System zugegriffen und einen Teil der dort
+    gespeicherten Bestelldaten mit personenbezogenen Daten abgezogen hat. Als
+    Zeitraum nennt das Unternehmen den 10. und 11. November 2026. Betroffen
+    sind Namen, Anschriften, Telefonnummern und E-Mail-Adressen von Bestellern
+    und Empfängern sowie Bestellinhalte; Kreditkartendaten speichert das
+    Unternehmen nach eigenen Angaben nicht. Laut der zweiten Mitteilung vom
+    13. November 2026 sind 1.694 Shops, 4.984.595 Bestellungen und 4.367.390
+    Personen betroffen; der Angreifer nutzte eine Schwachstelle eines
+    Anfrageformulars aus. GoQSystem erstattete Anzeige bei der Polizei.
+  en: >-
+    The Japanese company GoQSystem announced on 12 November 2026 that a third
+    party had gained unauthorized access to its system and taken part of the
+    order data stored there, which includes personal data. The company gives
+    10 and 11 November 2026 as the period. Names, addresses, phone numbers and
+    email addresses of orderers and recipients as well as order contents are
+    affected; according to the company, it does not store credit card data.
+    According to the second notice of 13 November 2026, 1,694 shops, 4,984,595
+    orders and 4,367,390 people are affected; the attacker exploited a
+    vulnerability in an inquiry form. GoQSystem filed a report with the police.
+disclosedOn: "2026-11-12"
+occurred:
+  from: "2026-11-10"
+  to: "2026-11-11"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  peopleAffected: 4367390
+  recordsAffected: 4984595
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahlen stammen aus der zweiten Mitteilung des Unternehmens:
+      4.367.390 Personen, 4.984.595 Bestellungen, 1.694 Shops. Auch
+      Bestellungen aus der Zeit vor dem 10. November 2026 können betroffen
+      sein. Das Unternehmen sperrte den Zugriffsweg am 11. November 2026 und
+      setzte den Dienst vorübergehend aus; danach lief er mit beschränktem
+      Zugriff weiter.
+    en: >-
+      The figures come from the company's second notice: 4,367,390 people,
+      4,984,595 orders, 1,694 shops. Orders from before 10 November 2026 may
+      also be affected. The company blocked the access route on 11 November
+      2026 and temporarily suspended the service; it then continued with
+      restricted access.
+sources:
+  - title: "【重要】当社システムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ"
+    publisher: GoQSystem
+    url: https://goq.co.jp/security-incident.html
+    kind: organization
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+  - title: "【重要】当社システムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第二報：対象規模および今後の対応について）"
+    publisher: GoQSystem
+    url: https://goq.co.jp/security-incident-2.html
+    kind: organization
+    publishedOn: "2026-11-13"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

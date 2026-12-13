@@ -1,0 +1,75 @@
+id: 2026-11-18-markt-buttenheim
+organization: markt-buttenheim
+title:
+  de: Verschlüsselung von IT-Systemen im Rathaus und Datenabfluss
+  en: Encryption of IT systems in the town hall and data outflow
+summary:
+  de: >-
+    Der Markt Buttenheim informierte nach eigenen Angaben am 18. November
+    2026 über einen IT-Ausfall im Rathaus, der sich am 17. November 2026
+    ereignet hatte. In einer zweiten Pressemitteilung teilte die Gemeinde
+    mit, dass es sich um einen Cyberangriff handelt, bei dem Teile der
+    IT-Systeme verschlüsselt und unzugänglich gemacht wurden. Die gesamte
+    IT-Infrastruktur des Rathauses einschließlich der Außenstellen war nicht
+    verfügbar, die betroffenen Systeme wurden vom Netzwerk getrennt. In einer
+    weiteren Mitteilung erklärte die Gemeinde, die ermittelnden Behörden
+    hätten einen Datenabfluss bestätigt; es sei zu befürchten, dass auch
+    persönliche Daten unbefugt abgerufen wurden und Bankverbindungen
+    betroffen sein können.
+  en: >-
+    According to its own account, the municipality of Markt Buttenheim
+    reported on 18 November 2026 an IT outage in the town hall that had
+    occurred on 17 November 2026. In a second press release, the municipality
+    stated that it was a cyberattack in which parts of the IT systems were
+    encrypted and made inaccessible. The entire IT infrastructure of the town
+    hall including its branch offices was unavailable, and the affected
+    systems were disconnected from the network. In a further release, the
+    municipality said the investigating authorities had confirmed an outflow
+    of data; it is to be feared that personal data was also accessed without
+    authorization and that bank details may be affected.
+disclosedOn: "2026-11-18"
+occurred:
+  from: "2026-11-17"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Art und Umfang der abgeflossenen Daten nennen die Mitteilungen nicht;
+      ein konkreter Missbrauch von Bürgerdaten war nach Angaben der Gemeinde
+      nicht festgestellt. Die zweite Pressemitteilung und die Aktualisierung
+      sind im Text undatiert; ihre Dateinamen tragen den 23. und den 24.
+      November 2026. Laut der Aktualisierung war die Gemeinde wieder per
+      E-Mail erreichbar, die Fachanwendungen funktionierten weiterhin nicht.
+    en: >-
+      The releases do not state the type and volume of the data that flowed
+      out; according to the municipality, no specific misuse of citizens'
+      data had been identified. The second press release and the update are
+      undated in their text; their file names carry 23 and 24 November 2026.
+      According to the update, the municipality could be reached by email
+      again, while its specialist applications were still not working.
+sources:
+  - title: "Aktuelle Informationen - IT-Sicherheitsvorfall im Rathaus Buttenheim"
+    publisher: Markt Buttenheim
+    url: https://www.buttenheim.de/communice-news/news/artikel/it-ausfall-im-rathaus-buttenheim
+    kind: organization
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+  - title: "Pressemitteilung IT-Sicherheitsvorfall"
+    publisher: Markt Buttenheim
+    url: https://www.buttenheim.de/fileadmin/Gemeinde_Buttenheim/Startseite/News/Pressemitteilung_IT_Sicherheitsvorfall_Teil_2_20261123.png
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Pressemitteilung: Aktuelle Informationen zum IT-Sicherheitsvorfall im Rathaus"
+    publisher: Markt Buttenheim
+    url: https://www.buttenheim.de/fileadmin/Gemeinde_Buttenheim/Startseite/News/Pressemitteilung_IT_Sicherheitsvorfall_Update_20261124.png
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Pressemitteilung: IT-Ausfall im Rathaus Buttenheim"
+    publisher: Markt Buttenheim
+    url: https://www.buttenheim.de/fileadmin/Gemeinde_Buttenheim/Startseite/News/Pressemitteilung_IT_Ausfall_neu.jpeg
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

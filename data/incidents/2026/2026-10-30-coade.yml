@@ -1,0 +1,58 @@
+id: 2026-10-30-coade
+organization: coade
+title:
+  de: Unbefugter Zugriff auf die Online-Los-Website „Hanikuji Land“
+  en: Unauthorized access to the online lottery site "Hanikuji Land"
+summary:
+  de: >-
+    Das japanische Unternehmen Coade teilte am 30. Oktober 2026 mit, dass
+    Dritte unbefugt auf seine Online-Los-Website „Hanikuji Land“ zugegriffen
+    und Teile der Systeme manipuliert haben. Personenbezogene Daten von
+    Kunden sind nach Angaben des Unternehmens möglicherweise nach außen
+    abgeflossen. Die Untersuchung begann im September 2026 nach einer Störung
+    des Kontaktformulars und fand Spuren unbefugter Befehlsausführung und
+    missbräuchlich verwendeter Zugangsdaten; Ausgangspunkt des Angriffs war
+    laut Coade eine Schwachstelle des Systems. Das Unternehmen erstattete
+    der japanischen Datenschutzkommission eine vorläufige Meldung und
+    beauftragte ein externes Forensikunternehmen.
+  en: >-
+    The Japanese company Coade announced on 30 October 2026 that third parties
+    had gained unauthorized access to its online lottery site "Hanikuji Land"
+    and tampered with parts of the systems. According to the company, personal
+    data of customers may have leaked to outside parties. The investigation
+    began in September 2026 after a malfunction of the contact form and found
+    traces of unauthorized command execution and misused credentials;
+    according to Coade, the starting point of the attack was a vulnerability
+    of the system. The company submitted a preliminary report to the Japanese
+    Personal Information Protection Commission and engaged an external
+    forensics firm.
+disclosedOn: "2026-10-30"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Das Unternehmen nennt bis zu 7.622 möglicherweise betroffene Personen;
+      die Zahl wird noch geprüft. Betroffen sein können Name, Anschrift,
+      Telefonnummer, E-Mail-Adresse und Kaufhistorie. Ein Abfluss ist nicht
+      bestätigt, Folgeschäden waren nicht bekannt. Kreditkartendaten liegen
+      nach Angaben des Unternehmens nicht auf seinen Servern und sind nicht
+      betroffen. Den Zeitpunkt des Angriffs nennt die Mitteilung nicht; der
+      genaue Angriffsweg wird noch untersucht.
+    en: >-
+      The company states up to 7,622 possibly affected people; the figure is
+      still being verified. Name, address, telephone number, email address and
+      purchase history may be affected. A leak is not confirmed, and no
+      secondary harm was known. According to the company, credit card data is
+      not stored on its servers and is not affected. The notice does not state
+      when the attack took place; the exact intrusion route is still being
+      investigated.
+sources:
+  - title: "不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ"
+    publisher: Coade
+    url: https://www.coade-net.co.jp/blog/topics/38538/
+    kind: organization
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

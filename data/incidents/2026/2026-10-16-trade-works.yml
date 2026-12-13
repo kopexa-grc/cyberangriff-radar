@@ -1,0 +1,89 @@
+id: 2026-10-16-trade-works
+organization: trade-works
+title:
+  de: Unbefugter Zugriff auf das Online-Handelssystem von Iwai Cosmo Securities
+  en: Unauthorized access to the online trading system of Iwai Cosmo Securities
+summary:
+  de: >-
+    Trade Works teilte am 16. Oktober 2026 mit, dass Dritte unbefugt auf das
+    Internet-Handelssystem zugegriffen haben, das das Unternehmen für Iwai
+    Cosmo Securities betreibt, und dass Kundendaten des Wertpapierhauses
+    abgeflossen sind. Der Zugriff wurde am 14. Oktober 2026 entdeckt. Nach
+    Angaben von Trade Works nutzten die Angreifer eine fehlerhafte Einstellung
+    in einer Verwaltungsfunktion des Systems aus; ein Abgriff von
+    Kundenpasswörtern wurde nicht festgestellt. Iwai Cosmo Securities nannte
+    am 20. Oktober 2026 insgesamt 4.975 betroffene Kunden mit Namen,
+    E-Mail-Adressen und weiteren Angaben. Zudem wurden nach Angaben des
+    Wertpapierhauses am 14. Oktober bei einem Angriff auf das
+    Handelsverwaltungssystem für 7 Depots ungewollte Aufträge erteilt, von
+    denen 5 ausgeführt wurden; der Zustand vor den Geschäften wurde
+    wiederhergestellt.
+  en: >-
+    Trade Works announced on 16 October 2026 that a third party had gained
+    unauthorized access to the internet trading system it operates for Iwai
+    Cosmo Securities and that customer data of the brokerage had been leaked.
+    The access was detected on 14 October 2026. According to Trade Works, the
+    attackers exploited a faulty setting in an administrative function of the
+    system; no retrieval of customer passwords was found. On 20 October 2026,
+    Iwai Cosmo Securities put the total at 4,975 affected customers, with
+    names, email addresses and other details. In addition, according to the
+    brokerage, unintended orders were placed for 7 accounts in an attack on
+    the trade management system on 14 October, 5 of which were executed; the
+    state before the trades was restored.
+disclosedOn: "2026-10-16"
+occurred:
+  from: "2026-10-14"
+attackTypes: [data-breach, unauthorized-access]
+vector: misconfiguration
+status: confirmed
+impact:
+  peopleAffected: 4975
+  dataExfiltrated: true
+  note:
+    de: >-
+      Trade Works und Iwai Cosmo Securities nannten am 16. Oktober 2026
+      zunächst 4.611 Kunden; die zweite Mitteilung von Iwai Cosmo Securities
+      vom 20. Oktober ergänzte 364 weitere. Handels-PINs sind nach Angaben des
+      Wertpapierhauses nicht betroffen, und den Kunden mit ungewollten
+      Aufträgen entstand keine Belastung. Trade Works fand bei der Prüfung
+      seiner Systeme für andere Finanzinstitute keinen vergleichbaren Zugriff
+      und will die entstandenen Verluste und Kosten vollständig tragen; einen
+      Betrag nennt das Unternehmen nicht.
+    en: >-
+      Trade Works and Iwai Cosmo Securities initially stated 4,611 customers
+      on 16 October 2026; the second notice by Iwai Cosmo Securities of 20
+      October added a further 364. According to the brokerage, trading PINs
+      are not affected, and the customers with unintended orders bore no
+      costs. Trade Works found no comparable access when inspecting its
+      systems for other financial institutions and intends to bear the
+      resulting losses and costs in full; the company does not state an
+      amount.
+related:
+  - organization: iwai-cosmo-securities
+    role: customer
+sources:
+  - title: "当社が提供するシステムへの不正アクセスに関するお知らせ"
+    publisher: Trade Works
+    url: https://pdf.irpocket.com/C3997/xoA3/IjHJ/LeLI/QUZU.pdf
+    kind: organization
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+  - title: "外部委託先への不正アクセスに伴うお客様情報の漏洩について"
+    publisher: Iwai Cosmo Securities
+    url: https://www.iwaicosmo.co.jp/news/2026/10161410.html
+    kind: related-party
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+  - title: "外部委託先への不正アクセスに伴うお客様情報の漏洩について(第2報)"
+    publisher: Iwai Cosmo Securities
+    url: https://www.iwaicosmo.co.jp/info/2026/10201710.html
+    kind: related-party
+    publishedOn: "2026-10-20"
+    accessedOn: "2026-12-13"
+  - title: "岩井コスモ証券、不正アクセスにより4975人の個人情報漏えいと7件の不正取引が発生"
+    publisher: INTERNET Watch
+    url: https://internet.watch.impress.co.jp/docs/news/2149845.html
+    kind: media
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,72 @@
+id: 2026-10-10-ecole-42
+organization: ecole-42
+title:
+  de: Automatisierter Abgriff von Profildaten aus dem Intranet des Netzwerks 42
+  en: Automated extraction of profile data from the intranet of the 42 network
+summary:
+  de: >-
+    Cyberattaque.org berichtete am 10. Oktober 2026, dass ein Angreifer mit
+    dem Pseudonym fentag Profildaten des Netzwerks der Programmierschule 42
+    zum Verkauf anbietet. 42 bestätigte gegenüber Cyberattaque.org einen
+    automatisierten Abgriff von Daten aus seinem Intranet über ein Konto mit
+    legitimem Zugang sowie den Download von rund 90.000 Profilfotos; eine
+    technische Schwachstelle wurde nach Angaben der Schule bislang nicht
+    festgestellt. Betroffen sind dem Bericht zufolge Namen, Logins,
+    E-Mail-Adressen, Campus, Profil-URLs und Angaben zum Studienverlauf, nicht
+    aber Passwörter, Telefonnummern oder Bankdaten. Die alten Adressen der
+    Fotos wurden nach Angaben von 42 am 9. Oktober 2026 deaktiviert. 42
+    erstattete Anzeige, bereitete eine Meldung an die CNIL vor und informierte
+    die Campus und die Betroffenen.
+  en: >-
+    Cyberattaque.org reported on 10 October 2026 that an attacker using the
+    alias fentag is offering profile data of the network of the coding school
+    42 for sale. 42 confirmed to Cyberattaque.org an automated extraction of
+    data from its intranet through an account with legitimate access as well
+    as the download of about 90,000 profile photos; according to the school,
+    no technical vulnerability has been identified so far. According to the
+    report, names, logins, email addresses, campus, profile URLs and
+    information on the course of studies are affected, but not passwords,
+    phone numbers or banking data. According to 42, the old addresses of the
+    photos were deactivated on 9 October 2026. 42 filed a criminal complaint,
+    prepared a notification to the CNIL and informed the campuses and the
+    persons concerned.
+disclosedOn: "2026-10-10"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Der Angreifer beansprucht 140.080 Profile und 94.427 Fotos und gibt an,
+      die Daten am 8. Oktober 2026 gesammelt zu haben; diese Angaben hat 42
+      nicht bestätigt. 42 nennt rund 90.000 heruntergeladene Profilfotos. Die
+      Profile betreffen nach Angaben von 42 Bewerber, Studierende, Alumni,
+      Teilnehmer der Piscines Discovery und Campus-Personal. Die Stellungnahme
+      von 42 lag bei der Prüfung nicht im Original vor; auf der Website 42.fr
+      fand sich kein Hinweis. Bonjour la fuite führt den Vorfall unter dem 10.
+      Oktober 2026.
+    en: >-
+      The attacker claims 140,080 profiles and 94,427 photos and states that
+      he collected the data on 8 October 2026; 42 has not confirmed these
+      details. 42 states about 90,000 downloaded profile photos. According to
+      42, the profiles concern applicants, students, alumni, participants of
+      the Piscines Discovery and campus staff. The statement by 42 was not
+      available in the original at the time of review; the website 42.fr
+      carried no notice. Bonjour la fuite lists the incident under 10 October
+      2026.
+actor:
+  name: fentag
+  attributedBy: fentag (own claim), as reported by Cyberattaque.org
+sources:
+  - title: "Cyberattaque École 42 : 140 080 profils en fuite après scraping"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/cyberattaque-ecole-42-140-080-profils-en-fuite-apres-scraping/
+    kind: media
+    publishedOn: "2026-10-10"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: École 42"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

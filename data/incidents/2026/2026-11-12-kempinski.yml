@@ -1,0 +1,50 @@
+id: 2026-11-12-kempinski
+organization: kempinski
+title:
+  de: Unbefugter Zugriff auf Reservierungsdaten von Gästen
+  en: Unauthorized access to guest reservation data
+summary:
+  de: >-
+    Kempinski bestätigte am 12. November 2026 gegenüber Hotel vor9 einen
+    Datensicherheitsvorfall, bei dem Informationen zu Gästereservierungen
+    betroffen waren. Nach Angaben des Unternehmens wurde eine Zugangskennung,
+    die ein externer Technologiepartner nutzt, von Unbefugten missbraucht.
+    Betroffen sind laut Kempinski Namen, Telefonnummern, Reservierungsdaten und
+    E-Mail-Adressen; Zahlungsdaten wurden nicht gestohlen. Die Täter gaben sich
+    gegenüber Gästen als Vertreter der Hotels aus und forderten Zahlungen. Das
+    Unternehmen sperrte den Zugang und informierte nach eigenen Angaben die
+    zuständigen Datenschutzbehörden.
+  en: >-
+    On 12 November 2026, Kempinski confirmed to Hotel vor9 a data security
+    incident affecting information on guest reservations. According to the
+    company, an access credential used by an external technology partner was
+    misused by unauthorized persons. According to Kempinski, names, telephone
+    numbers, reservation data and email addresses are affected; payment data
+    was not stolen. The perpetrators posed as representatives of the hotels
+    towards guests and demanded payments. The company blocked the access and,
+    by its own account, informed the competent data protection authorities.
+disclosedOn: "2026-11-12"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Den Zeitpunkt des Zugriffs, die Zahl der betroffenen Gäste und den Namen
+      des Technologiepartners nennt der Bericht nicht. Eine eigene
+      Veröffentlichung des Unternehmens liegt nicht vor; die Angaben stammen
+      aus der Stellungnahme gegenüber Hotel vor9.
+    en: >-
+      The report does not state the time of the access, the number of affected
+      guests or the name of the technology partner. There is no publication by
+      the company itself; the information comes from its statement to Hotel
+      vor9.
+sources:
+  - title: "Kempinski warnt nach Cyberangriff vor Betrugsnachrichten"
+    publisher: Hotel vor9
+    url: https://www.hotelvor9.de/inside/kempinski-warnt-nach-cyberangriff-vor-betrugsnachrichten
+    kind: media
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,70 @@
+id: 2026-10-17-daishin-securities
+organization: daishin-securities
+title:
+  de: Abfluss von Daten von 38.490 Kunden von Daishin Securities
+  en: Leak of data of 38,490 customers of Daishin Securities
+summary:
+  de: >-
+    Das südkoreanische Wertpapierhaus Daishin Securities gab laut Economic
+    Review am 17. Oktober 2026 bekannt, dass Daten von 38.490 Kunden
+    abgeflossen sind. Betroffen sind Namen, E-Mail-Adressen, Anschriften,
+    Banknamen und Kontonummern; Kontonummern und Mobilfunknummern waren nach
+    dem Bericht teilweise verschlüsselt. Das Unternehmen will betroffenen
+    Kunden laut Economic Review je 10.000 Won zahlen und eine Versicherung
+    zur Schadensdeckung abschließen. Nach dem Register von FM CyberSecurity
+    richtete sich der Angriff gegen einen Server, der mit der Kontoeröffnung
+    aus der Ferne verbunden ist.
+  en: >-
+    According to Economic Review, the South Korean securities firm Daishin
+    Securities disclosed on 17 October 2026 that data of 38,490 customers had
+    been leaked. Names, email addresses, postal addresses, bank names and
+    account numbers are affected; according to the report, account numbers
+    and mobile phone numbers were partly encrypted. According to Economic
+    Review, the company intends to pay affected customers 10,000 won each and
+    to take out insurance to cover damages. According to the register of FM
+    CyberSecurity, the attack targeted a server linked to remote account
+    opening.
+disclosedOn: "2026-10-17"
+attackTypes: [data-breach]
+status: reported
+impact:
+  peopleAffected: 38490
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine eigene Mitteilung des Unternehmens lag nicht vor. Den Tag der
+      Bekanntgabe nennt nur Economic Review (17. Oktober 2026); das Register
+      von FM CyberSecurity führt den Vorfall unter dem 28. Oktober 2026 und
+      vermerkt, dass Medien den 17. oder den 28. Oktober nennen. Den
+      Zeitpunkt des Angriffs und den Angreifer nennen die Quellen nicht.
+    en: >-
+      No statement by the company itself was available. Only Economic Review
+      gives the day of disclosure (17 October 2026); the register of FM
+      CyberSecurity lists the incident under 28 October 2026 and notes that
+      outlets give 17 or 28 October. The sources do not state the time of the
+      attack or the attacker.
+sources:
+  - title: "AI 해킹에 뚫린 한국 \"은행·공장·쇼핑몰 가리지 않았다\""
+    publisher: Economic Review
+    url: https://www.econovill.com/news/articleView.html?idxno=759913
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+  - title: "From Banks to Cafes and Schools... 5.34 Million Pieces of Personal Data Leaked in October"
+    publisher: JKN
+    url: https://news.jkn.co.kr/editions/english/post/1061878
+    kind: media
+    publishedOn: "2026-11-01"
+    accessedOn: "2026-12-13"
+  - title: "한 달 새 개인정보 534만건 털렸다…은행·카페·대학도 해킹 공포"
+    publisher: Kyongbuk Maeil
+    url: https://www.kbmaeil.com/article/20261101500099
+    kind: media
+    publishedOn: "2026-11-01"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattacks in South Korea"
+    publisher: FM CyberSecurity
+    url: https://fmcybersecurity.com/en/insights/attacks/south-korea/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,59 @@
+id: 2026-11-12-ministere-de-l-europe-et-des-affaires-etrangeres
+organization: ministere-de-l-europe-et-des-affaires-etrangeres
+title:
+  de: Unbefugter Zugriff auf das Bibliotheksportal des französischen Außenministeriums
+  en: Unauthorized access to the library portal of the French foreign ministry
+summary:
+  de: >-
+    Die französische Cybersicherheitsbehörde ANSSI berichtete in ihrem am 12.
+    November 2026 veröffentlichten Lagebericht zur Operation REACTIV, dass am
+    20. Oktober 2026 ein Eindringen in die Produktionsumgebungen des
+    Bibliotheksportals des Ministeriums für Europa und auswärtige
+    Angelegenheiten festgestellt wurde. Nach Angaben der ANSSI soll ein
+    Dritter auf personenbezogene Daten von etwa hundert Nutzern zugegriffen
+    haben, darunter Beschäftigte, Bibliothekare und externe Nutzer. Dafür
+    wurden technische Konten verwendet, die zuvor auf einem kompromittierten
+    Server gestohlen worden waren. Versuche, höhere Berechtigungen zu
+    erlangen, wurden nach Angaben der ANSSI blockiert. Die Untersuchung läuft
+    gemeinsam mit dem Dienstleister und mit Unterstützung der ANSSI weiter.
+  en: >-
+    The French cybersecurity agency ANSSI reported in its situation report on
+    operation REACTIV, published on 12 November 2026, that an intrusion into
+    the production environments of the library portal of the Ministry for
+    Europe and Foreign Affairs was detected on 20 October 2026. According to
+    ANSSI, a third party is said to have accessed personal data of about a
+    hundred users, including staff, librarians and external users. Technical
+    accounts that had previously been stolen from a compromised server were
+    used for this. According to ANSSI, attempts to escalate privileges were
+    blocked. The investigation is continuing together with the service
+    provider and with the support of ANSSI.
+disclosedOn: "2026-11-12"
+attackTypes: [unauthorized-access, data-breach]
+vector: stolen-credentials
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die ANSSI nennt etwa hundert betroffene Nutzer und formuliert den
+      Datenzugriff im Konditional. Art der Daten, Zeitpunkt des Eindringens
+      und den Namen des Dienstleisters nennt der Bericht nicht; angegeben ist
+      nur der Tag der Entdeckung.
+    en: >-
+      ANSSI states about a hundred affected users and phrases the data access
+      in the conditional. The report does not state the type of data, the time
+      of the intrusion or the name of the service provider; only the day of
+      detection is given.
+sources:
+  - title: "Point de situation de l'opération REACTIV – octobre 2026"
+    publisher: CERT-FR
+    url: https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-010.pdf
+    kind: authority
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+  - title: "Point de situation de l'opération REACTIV – octobre 2026"
+    publisher: CERT-FR
+    url: https://cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-010/
+    kind: authority
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

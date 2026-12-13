@@ -1,0 +1,58 @@
+id: 2026-10-15-ascor
+organization: ascor
+title:
+  de: Unbefugter Zugriff auf Kundendaten des Fernlehranbieters ASCOR bei einem Dienstleister
+  en: Unauthorized access to customer data of the distance learning provider ASCOR at a service provider
+summary:
+  de: >-
+    Das Fachportal Cyberattaque.org berichtete am 15. Oktober 2026, dass der
+    französische Fernlehranbieter ASCOR Betroffene per E-Mail über ein
+    Datenleck informiert hat. Dem Portal liegt nach eigenen Angaben eine Kopie
+    der E-Mail vor. Laut dem Bericht konnte eine unbefugte Person zwischen dem
+    18. und 24. August 2026 auf ein Datenanalyse-Werkzeug zugreifen, das ein
+    IT-Dienstleister von ASCOR betreibt und verwaltet; ASCOR erfuhr davon am
+    5. Oktober 2026. Betroffen sind Vor- und Nachnamen, E-Mail-Adressen,
+    Telefonnummern und Postanschriften. ASCOR meldete den Vorfall laut dem
+    Bericht der Datenschutzbehörde CNIL und erstattete Strafanzeige.
+  en: >-
+    The specialist portal Cyberattaque.org reported on 15 October 2026 that the
+    French distance learning provider ASCOR had informed affected persons by
+    email of a data leak. The portal says it has a copy of the email. According
+    to the report, an unauthorized person was able to access a data analysis
+    tool hosted and administered by an IT service provider of ASCOR between 18
+    and 24 August 2026; ASCOR learned of this on 5 October 2026. First and last
+    names, email addresses, phone numbers and postal addresses are affected.
+    According to the report, ASCOR notified the data protection authority CNIL
+    and filed a criminal complaint.
+disclosedOn: "2026-10-15"
+occurred:
+  from: "2026-08-18"
+  to: "2026-08-24"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Eine öffentliche Mitteilung von ASCOR liegt nicht vor; die Angaben
+      stammen aus der E-Mail an Betroffene, über die Cyberattaque.org
+      berichtet. Den Namen des Dienstleisters und die Zahl der betroffenen
+      Personen nennt die E-Mail laut dem Bericht nicht, ebenso wenig die Art
+      des Zugriffs. Laut dem Bericht wurden die vom Angreifer genutzten
+      Zugänge gelöscht und die betroffenen Passwörter und Zugangsschlüssel
+      erneuert.
+    en: >-
+      There is no public statement by ASCOR; the information comes from the
+      email to affected persons reported on by Cyberattaque.org. According to
+      the report, the email does not name the service provider or the number
+      of people affected, nor how the access took place. According to the
+      report, the accesses used by the attacker were deleted and the passwords
+      and access keys concerned were renewed.
+sources:
+  - title: "ASCOR confirme une fuite de données après une cyberattaque chez un prestataire"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/ascor-confirme-une-fuite-de-donnees-apres-une-cyberattaque-chez-un-prestataire/
+    kind: media
+    publishedOn: "2026-10-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

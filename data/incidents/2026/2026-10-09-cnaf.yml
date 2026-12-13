@@ -1,0 +1,78 @@
+id: 2026-10-09-cnaf
+organization: cnaf
+title:
+  de: Abfluss von Daten von 1.619.893 Leistungsbeziehern aus dem Ferienhilfe-Dienst Vacaf
+  en: Leak of data of 1,619,893 beneficiaries from the holiday aid service Vacaf
+summary:
+  de: >-
+    Am 9. Oktober 2026 wurden Daten aus Vacaf, dem Ferienhilfe-Dienst der
+    französischen Familienkassen (Caf), zum Verkauf angeboten. Die Caisse
+    nationale des allocations familiales (Cnaf) äußerte sich laut Solutions
+    Numériques am 10. Oktober 2026 erstmals zu dem am Vorabend gemeldeten
+    Datenleck; die Website vacaf.org wurde an diesem Tag ausgesetzt. Am 11.
+    Oktober 2026 erstatteten die Cnaf und die Caf de l'Hérault, die die
+    Plattform betreibt, gemeinsam Anzeige bei der Pariser Staatsanwaltschaft.
+    Nach Angaben der Cnaf sind 1.619.893 Leistungsbezieher betroffen;
+    Bankdaten, Passwörter für die Online-Dienste der Caf und Kontaktdaten
+    wurden demnach nicht erfasst. Am 2. November 2026 ging vacaf.org mit
+    Zwei-Faktor-Authentifizierung wieder in Betrieb.
+  en: >-
+    On 9 October 2026, data from Vacaf, the holiday aid service of the French
+    family allowance funds (Caf), was offered for sale. According to
+    Solutions Numériques, the Caisse nationale des allocations familiales
+    (Cnaf) first commented on 10 October 2026 on the data leak reported the
+    evening before; the website vacaf.org was suspended that day. On 11
+    October 2026, the Cnaf and the Caf de l'Hérault, which runs the platform,
+    jointly filed a complaint with the Paris public prosecutor's office.
+    According to the Cnaf, 1,619,893 beneficiaries are affected; bank data,
+    passwords for the Caf online services and contact details were not
+    captured. On 2 November 2026, vacaf.org resumed operation with two-factor
+    authentication.
+disclosedOn: "2026-10-09"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 1619893
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl von 1.619.893 Leistungsbeziehern stammt laut Solutions
+      Numériques und Selectra von der Cnaf. Laut Solutions Numériques
+      enthalten die Daten Name und Vorname, zuständige Caf, Kennnummer,
+      Haushaltszusammensetzung und Familienquotient sowie Name, Vorname und
+      Geburtsdatum von Kindern. Cyberattaque.org zählte am 9. Oktober
+      1.390.558 Zeilen in drei angebotenen Dateien. vacaf.org war vom 10.
+      Oktober bis zum 2. November 2026 ausgesetzt. Die Plattform wurde laut
+      Solutions Numériques von einem externen, nicht genannten Dienstleister
+      gehostet; den Zugriffsweg hat die Cnaf nicht genannt.
+    en: >-
+      According to Solutions Numériques and Selectra, the figure of 1,619,893
+      beneficiaries comes from the Cnaf. According to Solutions Numériques,
+      the data contains surname and first name, responsible Caf, registration
+      number, household composition and family quotient as well as surname,
+      first name and date of birth of children. On 9 October, Cyberattaque.org
+      counted 1,390,558 rows in three files on offer. vacaf.org was suspended
+      from 10 October to 2 November 2026. According to Solutions Numériques,
+      the platform was hosted by an external provider that was not named; the
+      Cnaf has not stated the access path.
+sources:
+  - title: "Fuite Vacaf : 1,6 million d'allocataires touchés, la double authentification arrive après coup"
+    publisher: Solutions Numériques
+    url: https://www.solutions-numeriques.com/fuite-vacaf-16-million-dallocataires-touches-la-double-authentification-arrive-apres-coup/
+    kind: media
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+  - title: "VACAF : 1,39 million de lignes en fuite, les données de familles et d'enfants exposées"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/vacaf-cyberattaque-caf/
+    kind: media
+    publishedOn: "2026-10-09"
+    accessedOn: "2026-12-13"
+  - title: "Presque une fuite par semaine depuis août : pourquoi les cyberattaques contre l'État ont explosé en 2026"
+    publisher: Selectra
+    url: https://selectra.info/telecom/actualites/marche/cyberattaques-etat-2026-calendrier-mois-par-mois
+    kind: media
+    publishedOn: "2026-11-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

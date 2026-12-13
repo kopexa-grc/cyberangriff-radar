@@ -1,0 +1,79 @@
+id: 2026-11-20-globetopper
+organization: globetopper
+title:
+  de: Unbefugter Zugriff auf die Plattform des Geschenkkarten-Distributors GlobeTopper
+  en: Unauthorized access to the platform of gift card distributor GlobeTopper
+summary:
+  de: >-
+    Die Muttergesellschaft iQSTEL teilte in einer am 20. November 2026 bei der
+    US-Börsenaufsicht SEC eingereichten Meldung mit, dass am 22. Oktober 2026
+    ein unbefugter Zugriff auf die Plattform ihrer Tochter GlobeTopper
+    festgestellt wurde. Nach weiteren unbefugten Aktivitäten nahm GlobeTopper
+    die Plattform und die betroffenen Server am 23. Oktober 2026 vom Netz; am
+    31. Oktober ging eine neu aufgebaute Plattform in Betrieb, ab dem 1.
+    November wurde der Geschäftsbetrieb schrittweise wieder aufgenommen. Nach
+    Angaben des Unternehmens wurden digitale Geschenkkarten im Nennwert von
+    rund 70.000 US-Dollar unbefugt eingelöst. Der Angreifer erlangte zudem
+    API-Zugangsdaten und Integrationsschlüssel bestimmter Geschäftskunden; eine
+    unbefugte Nutzung dieser Zugangsdaten hat das Unternehmen nach eigenen
+    Angaben nicht festgestellt.
+  en: >-
+    In a report filed with the US Securities and Exchange Commission on 20
+    November 2026, the parent company iQSTEL stated that unauthorized access to
+    the platform of its subsidiary GlobeTopper was identified on 22 October
+    2026. After further unauthorized activity, GlobeTopper took the platform
+    and the affected servers offline on 23 October 2026; a newly built platform
+    went into operation on 31 October, and commercial operations resumed in
+    stages from 1 November. According to the company, digital gift cards with a
+    face value of about 70,000 US dollars were redeemed without authorization.
+    The attacker also obtained API credentials and integration keys of certain
+    business customers; the company says it has not identified any
+    unauthorized use of these credentials.
+disclosedOn: "2026-11-20"
+occurred:
+  from: "2026-10-22"
+attackTypes: [unauthorized-access, fraud]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      iQSTEL nennt als vorläufige obere Schätzung rund 2,5 Millionen US-Dollar
+      Umsatz, der während der Unterbrechung nicht erzielt wurde; der dauerhaft
+      verlorene Anteil steht nicht fest. Die unbefugt eingelösten
+      Geschenkkarten haben einen Nennwert von rund 70.000 US-Dollar. Der 22.
+      Oktober 2026 ist der Tag der Feststellung; den Beginn und den Weg des
+      Zugriffs nennt die Meldung nicht. Ob weitere Kunden-, Personen-,
+      Zahlungs- oder Anbieterdaten betroffen sind, wurde noch untersucht. Das
+      Unternehmen stufte den Vorfall zum Zeitpunkt der Meldung nicht als
+      wesentlich ein.
+    en: >-
+      iQSTEL states a preliminary high-end estimate of about 2.5 million US
+      dollars in revenue not generated during the interruption; the portion
+      permanently lost has not been determined. The gift cards redeemed
+      without authorization have a face value of about 70,000 US dollars. 22
+      October 2026 is the day the access was identified; the filing does not
+      state when or how the access began. Whether other customer, personal,
+      payment or provider data is affected was still under investigation. At
+      the time of the filing, the company had not determined the incident to
+      be material.
+sources:
+  - title: "Form 8-K, Item 8.01 Other Events"
+    publisher: iQSTEL Inc.
+    url: https://www.sec.gov/Archives/edgar/data/1527702/000166357726000359/iqst8k112026.htm
+    kind: organization
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattack on gift card distributor GlobeTopper cost an estimated $2.5 million in lost revenue"
+    publisher: teiss
+    url: https://www.teiss.co.uk/news/cyberattack-on-gift-card-distributor-globetopper-cost-an-estimated-25-million-in-lost-revenue-18510
+    kind: media
+    publishedOn: "2026-11-23"
+    accessedOn: "2026-12-13"
+  - title: "GlobeTopper faces up to $2.5 million in lost revenue after hackers steal $70,000 in gift cards"
+    publisher: Help Net Security
+    url: https://www.helpnetsecurity.com/2026/11/24/globetopper-breach-gift-cards/
+    kind: media
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

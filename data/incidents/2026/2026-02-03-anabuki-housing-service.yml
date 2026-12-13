@@ -1,0 +1,78 @@
+id: 2026-02-03-anabuki-housing-service
+organization: anabuki-housing-service
+title:
+  de: Ransomware-Angriff auf Anabuki Housing Service
+  en: Ransomware attack on Anabuki Housing Service
+summary:
+  de: >-
+    Das japanische Unternehmen Anabuki Housing Service stellte am 3. Februar
+    2026 Schäden durch Ransomware auf einem Teil seiner Server fest und machte
+    den Vorfall am selben Tag öffentlich. Nach Angaben des Unternehmens nutzten
+    die Angreifer eine Schwachstelle in einem Netzwerkgerät einer
+    Konzerngesellschaft aus und breiteten sich anschließend im Netz aus. Ein
+    Teil der Daten des Unternehmens und seiner Konzerngesellschaften floss ab.
+    Im Abschlussbericht vom 21. Mai 2026 bezifferte das Unternehmen die
+    möglicherweise abgeflossenen personenbezogenen Datensätze auf 207.773. Am
+    9. Oktober 2026 schaltete es seine Website für Wohnungseigentümer
+    vorsorglich erneut ab, nachdem eine externe Sicherheitsprüfung
+    zusätzlichen Handlungsbedarf ergeben hatte.
+  en: >-
+    The Japanese company Anabuki Housing Service found ransomware damage on
+    some of its servers on 3 February 2026 and made the incident public on the
+    same day. According to the company, the attackers exploited a
+    vulnerability in a network device of a group company and then spread
+    through the network. Some of the data held by the company and its group
+    companies leaked. In its final report of 21 May 2026, the company put the
+    number of personal data records that may have leaked at 207,773. On 9
+    October 2026, it took its website for apartment owners offline again as a
+    precaution after an external security review had found a need for
+    additional measures.
+disclosedOn: "2026-02-03"
+occurred:
+  from: "2026-02"
+attackTypes: [ransomware, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt 207.773 personenbezogene Datensätze, die
+      möglicherweise abgeflossen sind; zuvor hatte es bis zu rund 496.000
+      genannt. Die Zahl der betroffenen Personen nennt es nicht. Am 21. Mai
+      2026 lief der Betrieb nach Angaben des Unternehmens weitgehend normal,
+      mit Ausnahme von Teilen der Verwaltung von Eigentümergemeinschaften, der
+      Mietverwaltung und der Bearbeitung von Anfragen. Zur Abschaltung der
+      Eigentümer-Website im Oktober 2026 erklärte das Unternehmen, ein
+      Datenabfluss sei in diesem Zusammenhang nicht festgestellt worden. Eine
+      Lösegeldforderung oder -zahlung nennen die Quellen nicht.
+    en: >-
+      The company states 207,773 personal data records that may have leaked;
+      it had previously stated up to about 496,000. It does not give the
+      number of people affected. On 21 May 2026, operations were largely
+      normal according to the company, except for parts of the management of
+      owners' associations, rental management and the handling of inquiries.
+      Regarding the shutdown of the owners' website in October 2026, the
+      company said no data leak had been found in this connection. The sources
+      do not mention a ransom demand or payment.
+sources:
+  - title: "情報漏えいに関する調査結果および今後の取り組みについて（ランサムウェア攻撃による不正アクセスについて・第6報）"
+    publisher: Anabuki Housing Service
+    url: https://www.anabuki-housing.co.jp/news/content.php?news_id=530&news_category_cd=6
+    kind: organization
+    publishedOn: "2026-05-21"
+    accessedOn: "2026-12-13"
+  - title: "オーナーズサイト一時停止のお知らせとお詫びについて"
+    publisher: Anabuki Housing Service
+    url: https://www.anabuki-housing.co.jp/news/content.php?news_id=538
+    kind: organization
+    publishedOn: "2026-10-09"
+    accessedOn: "2026-12-13"
+  - title: "穴吹ハウジングサービスがオーナーズサイトを一時停止、直ちに情報漏えいにつながるものではないが追加対策を講じることが望ましい"
+    publisher: ScanNetSecurity
+    url: https://scan.netsecurity.ne.jp/article/2026/10/13/56435.html
+    kind: media
+    publishedOn: "2026-10-13"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

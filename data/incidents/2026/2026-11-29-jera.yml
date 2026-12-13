@@ -1,0 +1,75 @@
+id: 2026-11-29-jera
+organization: jera
+title:
+  de: Unbefugter Zugriff auf Systeme von JERA und Abfluss von 428 Dateien
+  en: Unauthorized access to JERA systems and leak of 428 files
+summary:
+  de: >-
+    Der japanische Stromerzeuger JERA teilte am 29. November 2026 mit, dass es
+    am 28. November 2026 gegen 23 Uhr einen unbefugten Zugriff auf ein von ihm
+    genutztes System gab und ein Teil der dort gehaltenen Informationen
+    abgeflossen ist, insgesamt 428 Einträge. Nach Angaben des Unternehmens gab
+    es keine Systemausfälle und keine Auswirkungen auf den Betrieb der
+    Kraftwerke oder die Stromversorgung. Im Abschlussbericht vom 9. Dezember
+    2026 erklärte JERA, die 428 Dateien enthielten Namen und E-Mail-Adressen
+    von Ansprechpartnern bei Geschäftspartnern (120 Einträge) und von
+    Beschäftigten der JERA-Gruppe (386 Einträge) sowie Informationen zu
+    Kraftwerksanlagen und Pläne für Revisionsstillstände. JERA wandte sich an
+    die Polizei und unterrichtete die Aufsichtsbehörden.
+  en: >-
+    The Japanese power producer JERA announced on 29 November 2026 that a
+    system it uses had been accessed without authorization at around 11 p.m. on
+    28 November 2026 and that part of the information held there had leaked, 428
+    items in total. According to the company, there were no system failures and
+    no effects on the operation of its power plants or on the power supply. In
+    its final report of 9 December 2026, JERA said the 428 files contained names
+    and email addresses of contacts at business partners (120 items) and of
+    JERA group employees (386 items) as well as information on power plant
+    equipment and plans for inspection shutdowns. JERA consulted the police and
+    briefed the supervisory authorities.
+disclosedOn: "2026-11-29"
+occurred:
+  from: "2026-11-28"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      JERA nennt 428 abgeflossene Dateien, darunter 120 Einträge mit
+      personenbezogenen Daten von Ansprechpartnern bei Geschäftspartnern und
+      386 Einträge von Beschäftigten der JERA-Gruppe (jeweils Name und
+      E-Mail-Adresse). Ein Abfluss von Kreditkartendaten oder anderen Angaben zu
+      Geldgeschäften von Personen wurde nicht festgestellt. Nach Angaben des
+      Unternehmens enthalten die Dateien keine Informationen, die die stabile
+      Stromversorgung oder den Kraftwerksbetrieb schwerwiegend beeinträchtigen.
+      Ursache, betroffenes System und Angreifer nennen die Mitteilungen nicht.
+    en: >-
+      JERA states 428 leaked files, including 120 items of personal data of
+      contacts at business partners and 386 items of JERA group employees (name
+      and email address in each case). No leak of credit card data or other
+      information on individuals' financial transactions was found. According to
+      the company, the files contain no information that would seriously affect
+      the stable supply of electricity or the operation of power plants. The
+      notices do not state the cause, the affected system or the attacker.
+sources:
+  - title: "当社システムへの不正アクセスによる情報の流出（第一報）"
+    publisher: JERA
+    url: https://www.jera.co.jp/news/notice/20261129_2615
+    kind: organization
+    publishedOn: "2026-11-29"
+    accessedOn: "2026-12-13"
+  - title: "当社システムへの不正アクセスによる情報の流出（第二報）"
+    publisher: JERA
+    url: https://www.jera.co.jp/news/notice/20261130_2616
+    kind: organization
+    publishedOn: "2026-11-30"
+    accessedOn: "2026-12-13"
+  - title: "当社システムへの不正アクセスによる情報の流出（終報）"
+    publisher: JERA
+    url: https://www.jera.co.jp/news/notice/20261209_2629
+    kind: organization
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

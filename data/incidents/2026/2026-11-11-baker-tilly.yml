@@ -1,0 +1,60 @@
+id: 2026-11-11-baker-tilly
+organization: baker-tilly
+title:
+  de: Diebstahl von Mandantendaten von Baker Tilly bei einem Dienstleister
+  en: Theft of Baker Tilly client data at a service provider
+summary:
+  de: >-
+    Die Wirtschaftsprüfungs- und Beratungsgesellschaft Baker Tilly informiert
+    laut Medienberichten vom 11. November 2026 Mandanten darüber, dass
+    Angreifer personenbezogene Daten von einer Plattform eines ihrer
+    Dienstleister gestohlen haben. Der Zugriff auf die Plattform erfolgte
+    laut CM-Alliance am 6. September 2026. Betroffen sind Daten von Mandanten
+    und deren Angehörigen, darunter Namen, Adressen und
+    Sozialversicherungsnummern. Baker Tilly schloss seine Prüfung nach diesen
+    Angaben am 28. Oktober 2026 ab und stellte keine unbefugten Aktivitäten
+    in den eigenen Systemen fest. Den Dienstleister nannte das Unternehmen
+    laut SecurityWeek nicht.
+  en: >-
+    According to media reports of 11 November 2026, the accounting and
+    advisory firm Baker Tilly is notifying clients that attackers stole
+    personal data from a platform of one of its service providers. According
+    to CM-Alliance, the platform was accessed on 6 September 2026. Data of
+    clients and their dependents is affected, including names, addresses and
+    Social Security numbers. According to this information, Baker Tilly
+    completed its review on 28 October 2026 and found no unauthorized
+    activity on its own systems. According to SecurityWeek, the firm did not
+    name the service provider.
+disclosedOn: "2026-11-11"
+occurred:
+  from: "2026-09-06"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Gesamtzahl der Betroffenen hat Baker Tilly nicht genannt. Laut
+      SecurityWeek weisen Meldungen an Aufsichtsbehörden von Bundesstaaten
+      allein für Texas mehr als 10.000 Betroffene aus. Die Mitteilung des
+      Unternehmens an Mandanten konnte nicht abgerufen werden; die Angaben
+      beruhen auf Medienberichten darüber.
+    en: >-
+      Baker Tilly has not stated a total number of people affected. According
+      to SecurityWeek, state regulator filings show more than 10,000 people
+      affected in Texas alone. The firm's notice to clients could not be
+      retrieved; the information is based on media reports about it.
+sources:
+  - title: "In Other News: New CISA Director Nominee, Connected Car Hacking, Baker Tilly Data Breach"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/in-other-news-new-cisa-director-nominee-connected-car-hacking-baker-tilly-data-breach/
+    kind: media
+    publishedOn: "2026-11-13"
+    accessedOn: "2026-12-13"
+  - title: "Cyber Attacks, Data Breaches and Ransomware Attacks: November 2026"
+    publisher: CM-Alliance
+    url: https://www.cm-alliance.com/cybersecurity-blog/cyber-attacks-breaches-ransomware-november-2026
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

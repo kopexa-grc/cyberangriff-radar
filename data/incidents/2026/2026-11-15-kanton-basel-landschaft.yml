@@ -1,0 +1,94 @@
+id: 2026-11-15-kanton-basel-landschaft
+organization: kanton-basel-landschaft
+title:
+  de: Cyberangriff auf die IT-Infrastruktur der kantonalen Verwaltung und Abfluss von Grenzgängerdaten
+  en: Cyberattack on the IT infrastructure of the cantonal administration and outflow of cross-border commuter data
+summary:
+  de: >-
+    Seit Sonntag, dem 15. November 2026, liefen laut Medienberichten Angriffe
+    auf die IT-Infrastruktur der kantonalen Verwaltung Basel-Landschaft. Die
+    Landeskanzlei teilte am 18. November mit, dass rund zwanzig kantonale
+    Applikationen auf sechs Servern betroffen sind und die Server neu
+    installiert werden; die IT-Systeme der Behörden und Organisationen für
+    Rettung und Sicherheit waren nach deren Angaben nicht betroffen. Am 20.
+    November gab der Kanton laut Keystone-SDA bekannt, dass 97'000 Datensätze
+    zu Arbeitsbewilligungen für Grenzgängerinnen und Grenzgänger gestohlen
+    wurden, darunter Namen, Wohnadressen, Geburtsdaten, Zivilstand,
+    berufliche Funktion, die ZEMIS-Identifikationsnummer und Kontaktdaten von
+    Arbeitgebern. Der Kanton erstattete Strafanzeige gegen unbekannt und
+    informierte unter anderem das Bundesamt für Cybersicherheit und die
+    Aufsichtsstelle Datenschutz.
+  en: >-
+    According to media reports, attacks on the IT infrastructure of the
+    cantonal administration of Basel-Landschaft had been running since Sunday,
+    15 November 2026. The cantonal chancellery announced on 18 November that
+    about twenty cantonal applications on six servers were affected and that
+    the servers were being reinstalled; according to the rescue and security
+    authorities and organizations, their IT systems were not affected. On 20
+    November the canton announced, according to Keystone-SDA, that 97,000
+    records relating to work permits for cross-border commuters had been
+    stolen, including names, home addresses, dates of birth, marital status,
+    job function, the ZEMIS identification number and contact details of
+    employers. The canton filed a criminal complaint against persons unknown
+    and informed, among others, the Federal Office for Cybersecurity and the
+    data protection supervisory authority.
+disclosedOn: "2026-11-15"
+occurred:
+  from: "2026-11-15"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Medien nennen 97'000 Datensätze aus Gesuchen für
+      Grenzgängerbewilligungen, die seit dem 28. November 2016 beim Kanton
+      eingereicht wurden; Netzwoche schreibt, die Angreifer hätten sie „wohl“
+      entwendet. Die Mitteilungen des Kantons liegen nur über Medienberichte
+      vor. Der Kanton spricht in der Mitteilung vom 18. November von „seit
+      Sonntag bekannten“ Angriffen; den Tag der ersten Mitteilung nennen die
+      geöffneten Quellen nicht. Einzelne Server wurden vom Internet getrennt.
+      Die Notrufnummern waren laut Regierungssprecher jederzeit erreichbar.
+    en: >-
+      The media state 97,000 records from applications for cross-border
+      commuter permits submitted to the canton since 28 November 2016;
+      Netzwoche writes that the attackers "probably" stole them. The canton's
+      announcements are available only through media reports. In its
+      announcement of 18 November the canton speaks of attacks "known since
+      Sunday"; the opened sources do not state the day of the first
+      announcement. Some servers were disconnected from the internet.
+      According to the government spokesperson, the emergency numbers were
+      reachable at all times.
+sources:
+  - title: "20 kantonale Applikationen von Cyberangriff im Baselbiet betroffen"
+    publisher: watson
+    url: https://www.watson.ch/schweiz/digital/951471601-20-kantonale-applikationen-von-cyberangriff-im-baselbiet-betroffen
+    kind: media
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+  - title: "Update: Kanton Basel-Landschaft meldet Datenabfluss nach Cyberattacke"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-11-19/cyberkriminelle-greifen-it-des-kantons-basel-landschaft-an
+    kind: media
+    publishedOn: "2026-11-19"
+    accessedOn: "2026-12-13"
+  - title: "97,000 records leaked from the Basel-Landschaft administration"
+    publisher: blue News
+    url: https://www.bluewin.ch/en/news/97-000-records-leaked-from-the-basel-landschaft-administration-li.3680881
+    kind: media
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff - 97'000 Datensätze aus Baselbieter Verwaltung abgeflossen"
+    publisher: SRF
+    url: https://www.srf.ch/audio/themen/cyberangriff-97-000-datensaetze-aus-baselbieter-verwaltung-abgeflossen
+    kind: media
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheit-News zum 21. Nov. 2026 (Zattoo, Bitwarden, Artex KI-Hacks etc.)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/21/sicherheit-news-zum-21-nov-2026-zattoo-ki-agenten-etc/
+    kind: media
+    publishedOn: "2026-11-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

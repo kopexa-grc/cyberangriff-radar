@@ -1,0 +1,64 @@
+id: 2026-10-07-waytome
+organization: waytome
+title:
+  de: Abgriff von E-Mail-Adressen von Nutzern bei WayToMe
+  en: Retrieval of user email addresses at WayToMe
+summary:
+  de: >-
+    WayToMe informierte Nutzer per E-Mail über einen Sicherheitsvorfall; das
+    Register Bonjour la fuite gibt die E-Mail wieder und führt sie unter dem
+    7. Oktober 2026. Nach Angaben des Unternehmens wurden am 19. September
+    2026 bei einem Eindringen von außen bestimmte bei WayToMe gespeicherte
+    E-Mail-Adressen abgegriffen, was etwa 9 Prozent der Nutzer entspricht.
+    Während des Vorfalls konnte laut der E-Mail die Anzeige einzelner
+    Profilangaben (Vorname und Foto) verändert werden; sie wurde
+    wiederhergestellt. Bankdaten, Passwörter, Nachnamen, Telefonnummern,
+    Postanschriften und Geburtsdaten wurden demnach nicht eingesehen. Der
+    Zugang zu WayToMe wurde vorübergehend geschlossen; das Unternehmen
+    erstattete Anzeige und meldete den Vorfall der Datenschutzbehörde CNIL.
+  en: >-
+    WayToMe informed users by email about a security incident; the Bonjour la
+    fuite register reproduces the email and lists it under 7 October 2026.
+    According to the company, an external intrusion on 19 September 2026 made
+    it possible to retrieve certain email addresses stored at WayToMe,
+    corresponding to about 9 percent of its users. According to the email, the
+    display of some profile information (first name and photo) could be
+    altered during the incident and has since been restored. Bank details,
+    passwords, surnames, phone numbers, postal addresses and dates of birth
+    were not accessed, according to the email. Access to WayToMe was
+    temporarily closed; the company filed a criminal complaint and reported
+    the incident to the data protection authority CNIL.
+disclosedOn: "2026-10-07"
+occurred:
+  from: "2026-09-19"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Einzige Quelle ist die von Bonjour la fuite wiedergegebene
+      Nutzer-E-Mail. Sie nennt etwa 9 Prozent der Nutzer, aber keine absolute
+      Zahl, und trägt im wiedergegebenen Ausschnitt kein Datum; der Tag der
+      Bekanntgabe folgt Bonjour la fuite. Die Website des Unternehmens war bei
+      der Prüfung nicht abrufbar.
+    en: >-
+      The only source is the user email reproduced by Bonjour la fuite. It
+      states about 9 percent of users but no absolute figure and carries no
+      date in the reproduced excerpt; the day of disclosure follows Bonjour la
+      fuite. The company's website could not be retrieved at the time of
+      review.
+sources:
+  - title: "Bonjour la fuite: WayToMe"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/waytome.png
+    kind: researcher
+    publishedOn: "2026-10-07"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

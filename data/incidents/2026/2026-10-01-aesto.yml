@@ -1,0 +1,63 @@
+id: 2026-10-01-aesto
+organization: aesto
+title:
+  de: "Unbefugter Zugriff auf Gesundheitsdaten beim Dienstleister Aesto"
+  en: "Unauthorized access to health data at the service provider Aesto"
+summary:
+  de: >-
+    Aesto, ein Dienstleister für die Migration und Archivierung von
+    Gesundheitsdaten, erlitt nach eigenen Angaben am oder um den 18. Dezember
+    2025 einen Netzwerk-Sicherheitsvorfall, der einen begrenzten Teil seiner
+    Infrastruktur bei Amazon Web Services betraf. Am 26. Mai 2026 bestätigte
+    Aesto, dass ein Unbefugter zwischen dem 2. und dem 18. Dezember 2025
+    möglicherweise auf geschützte Gesundheitsdaten zugegriffen oder sie
+    erlangt hat. Das Marana Health Center reichte ein entsprechendes Schreiben
+    am 1. Oktober 2026 beim Generalstaatsanwalt von Kalifornien ein; das
+    Musterschreiben nennt Daten des Graham County Hospital.
+  en: >-
+    Aesto, a provider of healthcare data migration and archiving services,
+    states that on or about 18 December 2025 it experienced a network security
+    incident that affected a limited portion of its Amazon Web Services
+    infrastructure. On 26 May 2026, Aesto confirmed that an unauthorized actor
+    may have accessed or acquired protected health information between 2 and
+    18 December 2025. Marana Health Center filed a corresponding letter with
+    the California Attorney General on 1 October 2026; the sample letter
+    refers to data of Graham County Hospital.
+disclosedOn: "2026-10-01"
+occurred:
+  from: "2025-12-02"
+  to: "2025-12-18"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Das Schreiben nennt weder die Zahl der Betroffenen noch die genauen
+      Datenarten. Das Register des Generalstaatsanwalts von Kalifornien führt
+      zusätzlich eine eigene Meldung von Aesto vom 30. Oktober 2026. Ob der
+      Vorfall vor dem 1. Oktober 2026 an anderer Stelle öffentlich wurde, ist
+      nicht geprüft.
+    en: >-
+      The letter states neither the number of people affected nor the exact
+      kinds of data. The register of the California Attorney General
+      additionally lists a filing by Aesto itself dated 30 October 2026.
+      Whether the incident became public elsewhere before 1 October 2026 has
+      not been checked.
+related:
+  - organization: marana-health-center
+    role: customer
+  - organization: graham-county-hospital
+    role: customer
+sources:
+  - title: "Submitted Breach Notification Sample: Marana Health Center"
+    publisher: "California Department of Justice, Office of the Attorney General"
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-630668
+    kind: authority
+    publishedOn: "2026-10-01"
+    accessedOn: "2026-12-13"
+  - title: "Marana Health Center California Attorney General Notice"
+    publisher: "Aesto"
+    url: https://oag.ca.gov/system/files/Marana%20Health%20Center%20California%20Attorney%20General%20Notice_Redacted.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

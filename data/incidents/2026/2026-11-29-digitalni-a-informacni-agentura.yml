@@ -1,0 +1,67 @@
+id: 2026-11-29-digitalni-a-informacni-agentura
+organization: digitalni-a-informacni-agentura
+title:
+  de: Cyberangriff auf das tschechische Bürgerportal Portál občana
+  en: Cyberattack on the Czech citizen portal Portál občana
+summary:
+  de: >-
+    Die tschechische Digital- und Informationsagentur (DIA) teilte am 29.
+    November 2026 mit, in den Morgenstunden einen versuchten Cyberangriff auf
+    das Bürgerportal Portál občana festgestellt zu haben. Vorsorglich schaltete
+    sie auch das Portal der öffentlichen Verwaltung und die Anwendung eDoklady
+    vorübergehend ab. Nach Angaben der Agentur sind keine Daten abgeflossen.
+    Laut České noviny erklärte DIA-Direktor Bohdan Urban, die Angreifer seien in
+    das Redaktionssystem des Portals eingedrungen; ermöglicht hätten dies ein
+    seit 2023 nicht aktualisierter Teil des Portals und ein menschlicher Fehler
+    bei der Verwaltung von Zugängen. Polizei und die Cybersicherheitsbehörde
+    NÚKIB ermitteln.
+  en: >-
+    The Czech Digital and Information Agency (DIA) announced on 29 November
+    2026 that it had detected an attempted cyberattack on the citizen portal
+    Portál občana in the morning hours. As a precaution, it also temporarily
+    shut down the public administration portal and the eDoklady application.
+    According to the agency, no data was leaked. According to České noviny, DIA
+    director Bohdan Urban said the attackers had penetrated the portal's
+    editorial system; this was made possible by a part of the portal that had
+    not been updated since 2023 and a human error in the administration of
+    access. The police and the cybersecurity agency NÚKIB are investigating.
+disclosedOn: "2026-11-29"
+occurred:
+  from: "2026-11-29"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: false
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die drei Dienste waren laut České noviny bis zum 1. Dezember 2026 nicht
+      erreichbar; eine genaue Dauer nennt die Agentur nicht. Laut České noviny
+      erschien auf dem Portal die Aufschrift „HACKED BY GOTHIC PANDA
+      ENTERPRISES“; ob die gleichnamige Gruppe verantwortlich ist, ist nicht
+      bestätigt. Laut Urban wurden keine Daten verschlüsselt.
+    en: >-
+      According to České noviny, the three services were unavailable until 1
+      December 2026; the agency does not state an exact duration. According to
+      České noviny, the message "HACKED BY GOTHIC PANDA ENTERPRISES" appeared
+      on the portal; whether the group of that name is responsible has not
+      been confirmed. According to Urban, no data was encrypted.
+sources:
+  - title: "Aktualizováno: Kybernetický útok na Portál občana"
+    publisher: Digitální a informační agentura
+    url: https://www.dia.gov.cz/cs/aktuality/pokus-o-kyberneticky-utok-na-portal-obcana
+    kind: organization
+    publishedOn: "2026-11-29"
+    accessedOn: "2026-12-13"
+  - title: "Ředitel DIA: Útok na Portál občana umožnila i neaktualizace části portálu"
+    publisher: České noviny
+    url: https://www.ceskenoviny.cz/zpravy/portal-obcana-a-verejne-spravy-a-edoklady-zustavaji-po-kyberutoku-nedostupne-/2908251
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattaque en Tchéquie : trois services publics suspendus"
+    publisher: ZATAZ
+    url: https://www.zataz.com/cyberattaque-en-tchequie-trois-services-publics-suspendus/
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

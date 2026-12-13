@@ -1,0 +1,71 @@
+id: 2026-11-20-gofundme
+organization: gofundme
+title:
+  de: Unbefugter Zugriff auf die Spendenplattform GoFundMe Pro
+  en: Unauthorized access to the fundraising platform GoFundMe Pro
+summary:
+  de: >-
+    GoFundMe teilte am 20. November 2026 in einem Sicherheitshinweis mit, dass
+    ein unbefugter Dritter auf seine Kundenplattform GoFundMe Pro zugegriffen
+    hat. Nach Angaben des Unternehmens wurden vom 10. bis 18. Oktober 2026 und
+    vom 8. bis 9. November 2026 bestimmte Daten über die API von GoFundMe Pro
+    abgerufen. Betroffen sind Namen, Postanschriften und Telefonnummern, bei
+    einem Teil der Personen auch Geburtsdaten oder weitere freiwillige Angaben
+    aus Anmeldeformularen. Zugangsdaten von Spendern und Unterstützern,
+    vollständige Kartennummern, Sicherheitscodes und Bankkontodaten wurden
+    laut GoFundMe nicht abgerufen. Das Unternehmen deaktivierte nach eigenen
+    Angaben unbefugte Konten und meldete den Vorfall den
+    Strafverfolgungsbehörden.
+  en: >-
+    GoFundMe announced in a security notice on 20 November 2026 that an
+    unauthorized third party had accessed its customer platform GoFundMe Pro.
+    According to the company, certain data was accessed through the GoFundMe
+    Pro API from 10 to 18 October 2026 and from 8 to 9 November 2026. Names,
+    postal addresses and phone numbers are affected, and for some individuals
+    also dates of birth or other information provided voluntarily in
+    registration forms. According to GoFundMe, credentials of donors and
+    supporters, full card numbers, security codes and bank account details
+    were not accessed. The company says it disabled unauthorized accounts and
+    reported the incident to law enforcement.
+disclosedOn: "2026-11-20"
+occurred:
+  from: "2026-10-10"
+  to: "2026-11-09"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Eine Gesamtzahl der Betroffenen nennt keine Quelle. Laut Claim Depot
+      nennt die Meldung an den Generalstaatsanwalt des US-Bundesstaats
+      Washington 7.045 betroffene Einwohner dieses Bundesstaats;
+      Benachrichtigungsschreiben wurden demnach ab dem 25. November 2026
+      verschickt. Wie der Zugriff auf die API gelang, nennt GoFundMe nicht. Die
+      Untersuchung dauerte zum Zeitpunkt des Hinweises an.
+    en: >-
+      No source gives a total number of people affected. According to Claim
+      Depot, the filing with the Attorney General of the US state of
+      Washington states 7,045 affected residents of that state; notification
+      letters were mailed from 25 November 2026. GoFundMe does not say how the
+      API was accessed. The investigation was ongoing at the time of the
+      notice.
+sources:
+  - title: "Security Notice"
+    publisher: GoFundMe
+    url: https://status.gofundme.com/incidents/3g5fy8rs52lm
+    kind: organization
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+  - title: "Hacked! GoFundMe confirms data breach, limited PII compromised"
+    publisher: Cyber Daily
+    url: https://www.cyberdaily.au/security/14495-hacked-gofundme-confirms-data-breach-limited-pii-compromised
+    kind: media
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-13"
+  - title: "GoFundMe Pro Suffers Data Breach Exposing Contact Information of Individuals"
+    publisher: Claim Depot
+    url: https://www.claimdepot.com/data-breach/gofundme-2026-11
+    kind: media
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

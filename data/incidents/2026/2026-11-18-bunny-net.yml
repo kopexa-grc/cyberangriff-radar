@@ -1,0 +1,68 @@
+id: 2026-11-18-bunny-net
+organization: bunny-net
+title:
+  de: Unbefugt hinzugefügte SSH-Schlüssel auf einem CDN-Knoten von bunny.net
+  en: Unauthorized SSH keys added to a CDN node of bunny.net
+summary:
+  de: >-
+    Der slowenische CDN-Anbieter bunny.net informierte Kunden über einen
+    Sicherheitsvorfall bei einem Infrastrukturanbieter, wie Borns IT- und
+    Windows-Blog am 18. November 2026 unter Wiedergabe der Kundenmitteilung
+    berichtete. Demnach meldete der Infrastrukturanbieter am 17. November 2026
+    einen unbefugten Zugriff im Zusammenhang mit einer
+    Serververwaltungssoftware eines Drittanbieters; ein CDN-Knoten von
+    bunny.net in Pakistan lief auf einem Server dieses Anbieters. Nach Angaben
+    des Unternehmens wurden über die Virtualisierungsebene des Anbieters
+    unbefugt SSH-Schlüssel auf dem Server hinzugefügt; Hinweise auf deren
+    Nutzung fand bunny.net nicht, schließt einen Zugriff auf Daten über die
+    Virtualisierungsebene aber nicht aus. Das Unternehmen entfernte den Server
+    aus seiner Infrastruktur und stellte TLS-Zertifikate neu aus.
+  en: >-
+    The Slovenian CDN provider bunny.net informed customers about a security
+    incident at an infrastructure provider, as Borns IT- und Windows-Blog
+    reported on 18 November 2026, reproducing the customer notice. According to
+    it, the infrastructure provider reported unauthorized access involving
+    third-party server management software on 17 November 2026; a bunny.net
+    CDN node in Pakistan was hosted on a server supplied by this provider.
+    According to the company, unauthorized SSH keys were added to the server
+    through the provider's virtualization layer; bunny.net found no evidence
+    that they were used, but does not rule out that data was accessed through
+    the virtualization layer. The company removed the server from its
+    infrastructure and reissued TLS certificates.
+disclosedOn: "2026-11-18"
+occurred:
+  from: "2026-11"
+attackTypes: [unauthorized-access, supply-chain]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Die Angaben stammen aus der von Borns IT- und Windows-Blog
+      wiedergegebenen Kundenmitteilung; eine öffentliche Mitteilung von
+      bunny.net lag nicht vor. Den Infrastrukturanbieter nennt die Mitteilung
+      nicht. Möglicherweise betroffen sind laut bunny.net vorübergehend
+      zwischengespeicherte CDN-Inhalte, Pull-Zone-Konfigurationen und auf dem
+      Server gespeicherte TLS-Zertifikate; andere Kundendaten einschließlich
+      Kontodaten lagen demnach nicht auf dem Server. Der Knoten war seit über
+      einer Woche wegen Wartung aus dem Datenverkehr genommen. Die Mitteilung
+      bezeichnet den Vorfall als getrennt von einem früheren Vorfall desselben
+      Monats.
+    en: >-
+      The information comes from the customer notice reproduced by Borns IT-
+      und Windows-Blog; no public statement by bunny.net was available. The
+      notice does not name the infrastructure provider. According to bunny.net,
+      temporarily cached CDN content, pull zone configurations and TLS
+      certificates stored on the server may be affected; other customer data
+      including account data was not stored on the server. The node had been
+      removed from traffic for over a week for maintenance. The notice
+      describes the incident as separate from an earlier incident in the same
+      month.
+sources:
+  - title: "Cybervorfälle bei DHL, Metro AG, bunny.net (CDN) – Teil 1"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/18/cybervorfaelle-bei-dhl-metro-ag-bunny-net-cdn-teil-1/
+    kind: media
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

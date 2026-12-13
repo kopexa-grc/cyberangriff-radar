@@ -1,0 +1,101 @@
+id: 2026-09-28-alaxione
+organization: alaxione
+title:
+  de: Unbefugter Zugriff auf Patientendaten beim Terminbuchungsanbieter Alaxione
+  en: Unauthorized access to patient data at the appointment booking provider Alaxione
+summary:
+  de: >-
+    Am 28. September 2026 berichteten Cyberattaque.org und Solutions
+    Numériques, dass ein Angreifer mit dem Pseudonym ChimeraZ Daten von
+    8.597.658 Patienten aus 168 medizinischen Zentren beansprucht, die vom
+    französischen E-Health-Anbieter Alaxione stammen sollen; wenige Stunden
+    später erhöhte er die Angabe laut Cyberattaque.org auf 16.221.383
+    Personen. Eine Stellungnahme von Alaxione zu dieser Behauptung nennen die
+    Berichte nicht. Am 8. Oktober 2026 bestätigte das Institut Ophtalmologique
+    Sourdille Atlantique laut Cyberattaque.org, dass Daten einiger seiner
+    Patienten bei einem Vorfall Ende September 2026 auf der Infrastruktur
+    seines früheren Terminbuchungsanbieters Alaxione kompromittiert wurden.
+    Betroffen sind dem Bericht zufolge Namen, Anrede, E-Mail-Adressen,
+    Telefonnummern, Postanschriften und Geburtsdaten, bei 125 Patienten auch
+    die Sozialversicherungsnummer. Alaxione meldete den Vorfall nach Angaben
+    des Instituts der Datenschutzbehörde CNIL.
+  en: >-
+    On 28 September 2026, Cyberattaque.org and Solutions Numériques reported
+    that an attacker using the alias ChimeraZ claims data of 8,597,658
+    patients from 168 medical centres said to originate from the French
+    e-health provider Alaxione; according to Cyberattaque.org, he raised the
+    figure to 16,221,383 people a few hours later. The reports do not mention
+    a statement by Alaxione on this claim. On 8 October 2026, according to
+    Cyberattaque.org, the Institut Ophtalmologique Sourdille Atlantique
+    confirmed that data of some of its patients was compromised in an incident
+    in late September 2026 on the infrastructure of its former appointment
+    booking provider Alaxione. According to the report, names, titles, email
+    addresses, phone numbers, postal addresses and dates of birth are
+    affected, and for 125 patients also the social security number. According
+    to the institute, Alaxione notified the data protection authority CNIL of
+    the incident.
+disclosedOn: "2026-09-28"
+occurred:
+  from: "2026-09"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahlen von 8.597.658 und 16.221.383 Personen sowie 568.737
+      Sozialversicherungsnummern sind Behauptungen des Angreifers;
+      Cyberattaque.org prüfte Stichproben und erklärt, dass sie die
+      Gesamtmengen nicht bestätigen. Das Institut Sourdille Atlantique nennt
+      keine Gesamtzahl betroffener Patienten; Alaxione sprach ihm gegenüber
+      von einer begrenzten Zahl von Datensätzen, medizinische Unterlagen
+      wurden nach Angaben des Instituts nicht entwendet. Laut Solutions
+      Numériques lässt sich nicht feststellen, ob es sich um ein neues
+      Eindringen oder um Daten aus dem im August 2026 bekannt gewordenen
+      Vorfall bei Alaxione handelt. Der Angreifer nennt 67 Zentren des
+      Netzwerks Point Vision, das Patienten ab Mitte September 2026 über einen
+      unbefugten Zugriff bei einem nicht namentlich genannten
+      Terminbuchungsdienstleister informierte.
+    en: >-
+      The figures of 8,597,658 and 16,221,383 people and of 568,737 social
+      security numbers are claims by the attacker; Cyberattaque.org checked
+      samples and states that they do not confirm the overall volumes. The
+      Institut Sourdille Atlantique gives no total number of affected
+      patients; Alaxione told it that a limited number of records was
+      concerned, and according to the institute no medical documents were
+      taken. According to Solutions Numériques, it cannot be established
+      whether this is a new intrusion or data from the incident at Alaxione
+      that became known in August 2026. The attacker names 67 centres of the
+      Point Vision network, which from mid-September 2026 informed patients of
+      unauthorized access at an unnamed appointment booking provider.
+actor:
+  name: ChimeraZ
+  attributedBy: ChimeraZ (own claim), as reported by Cyberattaque.org
+related:
+  - organization: institut-sourdille-atlantique
+    role: customer
+sources:
+  - title: "Institut Sourdille Atlantique : les patients exposés après la cyberattaque d'Alaxione"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/institut-sourdille-atlantique-les-patients-exposes-apres-la-cyberattaque-dalaxione/
+    kind: media
+    publishedOn: "2026-10-08"
+    accessedOn: "2026-12-13"
+  - title: "Alaxione : les données de santé de 16,2 millions de personnes en fuite, 67 centres Point Vision concernés"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/alaxione-les-donnees-de-sante-de-162-millions-de-personnes-en-fuite-67-centres-point-vision-concernes/
+    kind: media
+    publishedOn: "2026-09-29"
+    accessedOn: "2026-12-13"
+  - title: "Alaxione : une nouvelle fuite revendiquée porterait sur 8,6 millions de patients"
+    publisher: Solutions Numériques
+    url: https://www.solutions-numeriques.com/alaxione-une-nouvelle-fuite-revendiquee-porterait-sur-86-millions-de-patients/
+    kind: media
+    publishedOn: "2026-09-28"
+    accessedOn: "2026-12-13"
+  - title: "Point Vision : une cyberattaque expose des numéros de Sécurité sociale et des données de patients"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/point-vision-une-cyberattaque-expose-des-numeros-de-securite-sociale-et-des-donnees-de-patients/
+    kind: media
+    publishedOn: "2026-09-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

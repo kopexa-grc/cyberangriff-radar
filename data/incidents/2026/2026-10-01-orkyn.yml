@@ -1,0 +1,69 @@
+id: 2026-10-01-orkyn
+organization: orkyn
+title:
+  de: Unbefugter Zugriff auf eine Datei mit Patienten- und Gesundheitsdaten
+  en: Unauthorized access to a file with patient and health data
+summary:
+  de: >-
+    Der französische Anbieter für häusliche Gesundheitsversorgung Orkyn
+    informierte Patienten per E-Mail über einen unbefugten Zugriff auf eine
+    Datei mit personenbezogenen Daten und Gesundheitsdaten; Cyberattaque.org
+    berichtete darüber am 1. Oktober 2026 auf Grundlage einer Kopie dieser
+    E-Mail. Der Vorfall wurde laut der E-Mail am 19. September 2026 entdeckt,
+    der Patientenbereich „Orkyn' & moi“ wurde gesperrt. Betroffen sein können
+    laut den Berichten Namen, Geburtsdaten, Sozialversicherungsnummern,
+    Kontaktdaten und Patientencodes sowie Angaben zur Betreuung, zur Therapie,
+    zur Therapietreue und Abrechnungsdaten. Nach Angaben des Unternehmens
+    sind die medizinischen Geräte bei den Patienten nicht betroffen, weil
+    keine technische Verbindung zur betroffenen Datenbank besteht.
+  en: >-
+    The French home healthcare provider Orkyn informed patients by email about
+    unauthorized access to a file with personal and health data;
+    Cyberattaque.org reported on it on 1 October 2026 on the basis of a copy of
+    this email. According to the email, the incident was detected on 19
+    September 2026, and the patient area "Orkyn' & moi" was suspended.
+    According to the reports, names, dates of birth, social security numbers,
+    contact details and patient codes as well as information on care, therapy,
+    treatment adherence and billing data may be affected. According to the
+    company, the medical devices in patients' homes are not affected because
+    there is no technical link to the affected database.
+disclosedOn: "2026-10-01"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Die E-Mail des Unternehmens nennt laut Cyberattaque.org keine Zahl der
+      Betroffenen. Die Zahl von rund 18.000 Patientenprofilen stammt von einem
+      Hacker, der den Angriff für sich beansprucht; Cyberattaque.org hat sie
+      nicht unabhängig geprüft. Den Zeitpunkt und den Weg des Zugriffs nennen
+      die Quellen nicht. Eine öffentliche Mitteilung des Unternehmens lag
+      nicht vor; die Angaben beruhen auf der in Medien wiedergegebenen E-Mail
+      an Betroffene.
+    en: >-
+      According to Cyberattaque.org, the company's email does not state the
+      number of people affected. The figure of about 18,000 patient profiles
+      comes from a hacker who claims the attack; Cyberattaque.org has not
+      verified it independently. The sources do not state when or how the
+      access took place. No public statement by the company was available; the
+      information is based on the email to affected persons as reproduced in
+      media reports.
+sources:
+  - title: "Orkyn : les données de santé de 18 000 patients volés après une cyberattaque"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/orkyn-les-donnees-de-sante-de-patients-voles-apres-une-cyberattaque/
+    kind: media
+    publishedOn: "2026-10-01"
+    accessedOn: "2026-12-13"
+  - title: "Patients d'Orkyn' : pourquoi un appel qui connaît le nom de votre médecin doit vous alerter"
+    publisher: Selectra
+    url: https://selectra.info/telecom/actualites/marche/fuite-donnees-orkyn-patients-faux-appel
+    kind: media
+    publishedOn: "2026-10-05"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: Orkyn"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

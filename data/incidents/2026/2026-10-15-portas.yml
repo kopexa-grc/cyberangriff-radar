@@ -1,0 +1,85 @@
+id: 2026-10-15-portas
+organization: portas
+title:
+  de: Ransomware-Angriff auf einen internen Server von Portas
+  en: Ransomware attack on an internal server of Portas
+summary:
+  de: >-
+    Die japanische Stadt Kushiro teilte am 15. Oktober 2026 mit, dass ein
+    interner Server ihres Dienstleisters Portas am 29. August 2026 von
+    Ransomware getroffen wurde. Portas verwaltet im Auftrag der Stadt die
+    Lerngeräte der städtischen Grund- und Mittelschulen. Nach Angaben der
+    Stadt erklärte Portas zunächst, die für die Stadt genutzten Server seien
+    nicht betroffen; eine externe Untersuchung fand später Spuren eines
+    unbefugten Zugriffs auf einen Server mit Informationen zur
+    Gerätekonfiguration der Stadt, und Portas meldete am 13. Oktober 2026,
+    dass ein Abfluss nicht ausgeschlossen werden kann. Betroffen sein können
+    Schulname, Name, Kontoname und Passwort von Schülern und Lehrkräften sowie
+    Verwaltungspasswörter für Netzwerkgeräte und Schul-E-Mail aller 39
+    Schulen. Ein Abfluss oder Missbrauch war nach Angaben der Stadt nicht
+    festgestellt.
+  en: >-
+    The Japanese city of Kushiro announced on 15 October 2026 that an internal
+    server of its contractor Portas had been hit by ransomware on 29 August
+    2026. Portas manages the learning devices of the municipal elementary and
+    junior high schools on behalf of the city. According to the city, Portas
+    initially stated that the servers used for the city were not affected; an
+    external investigation later found traces of unauthorized access to a
+    server holding information on the city's device configuration, and on
+    13 October 2026 Portas reported that a leak could not be ruled out. School
+    name, name, account name and password of students and teachers as well as
+    administrative passwords for network equipment and school email of all 39
+    schools may be affected. According to the city, no leak or misuse had been
+    found.
+disclosedOn: "2026-10-15"
+occurred:
+  from: "2026-08-29"
+attackTypes: [ransomware]
+status: reported
+impact:
+  note:
+    de: >-
+      Eine eigene Mitteilung von Portas liegt nicht vor; die Angaben stammen
+      von der Stadt Kushiro als Auftraggeberin. Die Stadt nennt möglicherweise
+      betroffene Kontodaten je Schuljahr: 2020 11.106 Schüler, 879 Lehrkräfte
+      und 4 Administratoren; 2025 9.252 Schüler und 871 Lehrkräfte; 2026 8.284
+      Schüler und 837 Lehrkräfte. Eine Gesamtzahl betroffener Personen nennt
+      sie nicht. Anschriften, Geburtsdaten, Telefonnummern, Kontodaten, Noten
+      und Gesundheitsdaten sind nach Angaben der Stadt nicht enthalten. Die
+      Lerngeräte der Schulen und die Systeme der Schulbehörde wurden nicht
+      angegriffen. Angaben zum Angriffsweg und zu einer Lösegeldforderung
+      machen die Quellen nicht.
+    en: >-
+      There is no statement by Portas itself; the information comes from the
+      city of Kushiro as its client. The city gives possibly affected account
+      records per school year: 2020 11,106 students, 879 teachers and 4
+      administrators; 2025 9,252 students and 871 teachers; 2026 8,284
+      students and 837 teachers. It does not give a total number of affected
+      persons. According to the city, addresses, dates of birth, phone
+      numbers, bank details, grades and health data are not included. The
+      schools' learning devices and the systems of the board of education were
+      not attacked. The sources say nothing about the attack path or a ransom
+      demand.
+related:
+  - organization: city-of-kushiro
+    role: customer
+sources:
+  - title: "委託事業者のサーバーへの不正アクセスによる情報漏洩の可能性について"
+    publisher: City of Kushiro
+    url: https://www.city.kushiro.lg.jp/kosodatekyouiku/kyouiku/1008303/1019759.html
+    kind: related-party
+    publishedOn: "2026-10-15"
+    accessedOn: "2026-12-13"
+  - title: "釧路市が市立小中学校の学習用端末の管理運用を委託しているポータスにランサムウェア攻撃"
+    publisher: ScanNetSecurity
+    url: https://scan.netsecurity.ne.jp/article/2026/10/28/56605.html
+    kind: media
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+  - title: "釧路市、学習用端末の委託先がランサムウェア被害　児童生徒・教職員のアカウント情報や全39校の管理用パスワードが漏えいの恐れ"
+    publisher: サイバーセキュリティ総研
+    url: https://cybersecurity-info.com/news/kushiro-portal-ransomware-outsourcing-risk/
+    kind: media
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

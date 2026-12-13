@@ -1,0 +1,71 @@
+id: 2026-10-17-retail-express
+organization: retail-express
+title:
+  de: Unbefugter Zugriff auf Kundendaten von Napoleon Perdis bei Retail Express
+  en: Unauthorized access to Napoleon Perdis customer data at Retail Express
+summary:
+  de: >-
+    Das Kosmetikunternehmen Napoleon Perdis informierte seine Kunden laut ABC
+    News vom 17. Oktober 2026 per E-Mail über einen Angriff auf den
+    Dienstleister Retail Express, bei dem es Kundendaten gespeichert hatte.
+    Nach Angaben von Napoleon Perdis bestätigte Retail Express, dass eine
+    unbefugte Partei zwischen November 2025 und Juni 2026 Zugriff hatte;
+    Napoleon Perdis wurde im Juni informiert. Betroffen sind ungefähr 339.055
+    Kundendatensätze mit Namen, Geburtsdaten, E-Mail-Adressen, Telefonnummern,
+    Postanschriften und Kaufhistorien. Bank- und Kartendaten sowie Passwörter
+    waren laut Napoleon Perdis nicht in dem System gespeichert. Das Office of
+    the Australian Information Commissioner wurde benachrichtigt.
+  en: >-
+    According to ABC News of 17 October 2026, the cosmetics company Napoleon
+    Perdis informed its customers by email about an attack on the service
+    provider Retail Express, where it had stored customer records. According
+    to Napoleon Perdis, Retail Express confirmed that an unauthorized party
+    had access between November 2025 and June 2026; Napoleon Perdis was
+    informed in June. Approximately 339,055 customer records are affected,
+    containing names, dates of birth, email addresses, phone numbers, postal
+    addresses and purchase histories. According to Napoleon Perdis, the system
+    did not hold bank or card details or passwords. The Office of the
+    Australian Information Commissioner was notified.
+disclosedOn: "2026-10-17"
+occurred:
+  from: "2025-11"
+  to: "2026-06"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  recordsAffected: 339055
+  note:
+    de: >-
+      Napoleon Perdis nennt „ungefähr 339.055“ Kundendatensätze; betroffen
+      sind Kunden aus der Zeit vor Juni 2025. Das System wurde laut Napoleon
+      Perdis dauerhaft abgeschaltet. Eine eigene Stellungnahme von Retail
+      Express und Angaben zu weiteren betroffenen Kunden des Dienstleisters
+      liegen nicht vor. Cyber Daily berichtete bereits am 9. Juni 2026, ein
+      Akteur namens „2019“ habe in einem Forum 339.100 Kundendatensätze von
+      Napoleon Perdis veröffentlicht; keine der Quellen stellt eine Verbindung
+      zwischen beiden Meldungen her.
+    en: >-
+      Napoleon Perdis states "approximately 339,055" customer records;
+      customers from before June 2025 are affected. According to Napoleon
+      Perdis, the system was permanently shut down. There is no statement by
+      Retail Express itself and no information on other affected customers of
+      the provider. Cyber Daily reported as early as 9 June 2026 that an actor
+      called "2019" had published 339,100 Napoleon Perdis customer records on
+      a forum; none of the sources links the two reports.
+related:
+  - organization: napoleon-perdis
+    role: customer
+sources:
+  - title: "Napoleon Perdis data breach affects 340,000 of the cosmetics company's clients"
+    publisher: ABC News
+    url: https://www.abc.net.au/news/2026-10-17/napoleon-perdis-cyber-attack-cosmetics-company-300000/107279426
+    kind: media
+    publishedOn: "2026-10-17"
+    accessedOn: "2026-12-13"
+  - title: "Exclusive: Napoleon Perdis allegedly breached following threat actor claims"
+    publisher: Cyber Daily
+    url: https://www.cyberdaily.au/security/13718-exclusive-napoleon-perdis-allegedly-breached-following-threat-actor-claims
+    kind: media
+    publishedOn: "2026-06-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

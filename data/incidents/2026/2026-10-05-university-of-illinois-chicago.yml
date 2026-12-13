@@ -1,0 +1,78 @@
+id: 2026-10-05-university-of-illinois-chicago
+organization: university-of-illinois-chicago
+title:
+  de: Ransomware-Angriff auf das College of Medicine der University of Illinois Chicago
+  en: Ransomware attack on the College of Medicine of the University of Illinois Chicago
+summary:
+  de: >-
+    Die University of Illinois Chicago (UIC) bestätigte laut The Record vom
+    5. Oktober 2026 einen Ransomware-Angriff auf ihr College of Medicine. Nach
+    Angaben der Universität waren einige Systeme des College of Medicine
+    vorübergehend nicht verfügbar und sind inzwischen wiederhergestellt; die
+    Angreifer entwendeten Informationen von Servern des College. Das Hauptnetz der Universität und die Patientenversorgung bei UI
+    Health waren laut UIC nicht betroffen. Nach einem Bericht des HIPAA
+    Journal entdeckte die UIC am 24. August 2026, dass Dateien in Teilen des
+    Netzwerks des College of Medicine verschlüsselt worden waren, und stellte
+    am 21. September 2026 fest, dass Dateien mit Patientendaten offengelegt
+    und möglicherweise gestohlen wurden. Das Meldeportal des
+    US-Gesundheitsministeriums führt den Vorfall als Hacking-/IT-Vorfall auf
+    einem Netzwerkserver, gemeldet am 23. Oktober 2026.
+  en: >-
+    According to The Record of 5 October 2026, the University of Illinois
+    Chicago (UIC) confirmed a ransomware attack on its College of Medicine.
+    According to a spokesperson, some College of Medicine systems were
+    temporarily unavailable and have since been restored; the attackers took
+    information from the college's servers. According to UIC, the main
+    university network and patient care at UI Health were not affected.
+    According to a report by The HIPAA Journal, UIC discovered on 24 August
+    2026 that files on parts of the College of Medicine network had been
+    encrypted and determined on 21 September 2026 that files containing
+    patient information had been exposed and potentially stolen. The breach
+    portal of the U.S. Department of Health and Human Services lists the
+    incident as a hacking/IT incident on a network server, submitted on
+    23 October 2026.
+disclosedOn: "2026-10-05"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Meldeportal des US-Gesundheitsministeriums nennt 10.000 Betroffene;
+      die Zahl ist rund und steht deshalb nicht im Zahlenfeld. Betroffen sind
+      laut HIPAA Journal Namen, Geburtsdaten, Adressen, Patientenaktennummern,
+      Behandlungsdaten, Abrechnungsverläufe sowie Diagnose-, Eingriffs- und
+      Behandlungsangaben. Die Ransomware-Gruppe Booba reklamierte den Angriff
+      laut The Record für sich und gab an, 344 GB Daten gestohlen zu haben;
+      die UIC hat den Angriff keiner Gruppe zugeordnet. Den Beginn des
+      Angriffs und eine Lösegeldzahlung nennen die Quellen nicht.
+    en: >-
+      The breach portal of the U.S. Department of Health and Human Services
+      states 10,000 individuals affected; the figure is round and is therefore
+      not in the number field. According to The HIPAA Journal, names, dates of
+      birth, addresses, medical record numbers, dates of service, billing
+      histories and diagnosis, procedure and treatment information are
+      involved. According to The Record, the Booba ransomware group claimed
+      the attack and said it had stolen 344 GB of data; UIC has not attributed
+      the attack to any group. The sources do not state when the attack began
+      or whether a ransom was paid.
+sources:
+  - title: "Breach Portal: Notice to the Secretary of HHS Breach of Unsecured Protected Health Information"
+    publisher: U.S. Department of Health and Human Services, Office for Civil Rights
+    url: https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf
+    kind: authority
+    accessedOn: "2026-12-13"
+  - title: "University of Illinois Chicago affected by ransomware attack on medical school"
+    publisher: The Record
+    url: https://therecord.media/ransomware-university-illinois-chicago
+    kind: media
+    publishedOn: "2026-10-05"
+    accessedOn: "2026-12-13"
+  - title: "UIC College of Medicine, Hoag Hospital Among Latest Healthcare Data Breach Victims"
+    publisher: The HIPAA Journal
+    url: https://www.hipaajournal.com/uic-college-medicine-hoag-hospital-data-breaches/
+    kind: media
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

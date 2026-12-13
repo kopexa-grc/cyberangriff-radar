@@ -1,0 +1,61 @@
+id: 2026-10-02-fragomen
+organization: fragomen
+title:
+  de: "Unbefugter Zugriff auf ein Benutzerkonto der Kanzlei Fragomen"
+  en: "Unauthorized access to a user account at the law firm Fragomen"
+summary:
+  de: >-
+    Die Kanzlei Fragomen, Del Rey, Bernsen & Loewy meldete dem
+    Generalstaatsanwalt von Kalifornien am 2. Oktober 2026 einen Datenvorfall.
+    Nach Angaben der Kanzlei erfuhr sie am 5. Mai 2026, dass ein Unbefugter im
+    Rahmen einer Social-Engineering-Kampagne Fernzugriff auf ein einzelnes
+    Benutzerkonto erlangt hatte. Die Untersuchung ergab, dass der Unbefugte
+    auf einen Teil der Dateien zugriff und sie kopierte. Die Kanzlei zog
+    externe Fachleute hinzu und informierte die Strafverfolgungsbehörden.
+  en: >-
+    The law firm Fragomen, Del Rey, Bernsen & Loewy reported a data incident
+    to the California Attorney General on 2 October 2026. According to the
+    firm, it learned on 5 May 2026 that an unauthorized third party had gained
+    remote access to a single user account as part of a social engineering
+    campaign. The investigation found that the unauthorized party accessed and
+    copied a subset of files. The firm engaged external experts and notified
+    law enforcement.
+disclosedOn: "2026-10-02"
+occurred:
+  from: "2026-05-04"
+  to: "2026-05-05"
+attackTypes: [unauthorized-access, data-breach]
+vector: social-engineering
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt das beim Generalstaatsanwalt von
+      Kalifornien eingereichte Musterschreiben nicht. Laut ComplexDiscovery
+      weist die Meldung in Texas 379 Einwohner aus. Den Zeitraum 4. bis 5. Mai
+      2026 nennt das Register des Generalstaatsanwalts.
+    en: >-
+      The sample notice filed with the California Attorney General does not
+      state the number of people affected. According to ComplexDiscovery, the
+      Texas filing lists 379 residents. The period of 4 to 5 May 2026 is taken
+      from the Attorney General's register.
+sources:
+  - title: "Submitted Breach Notification Sample: Fragomen, Del Rey, Bernsen & Loewy, LLP"
+    publisher: "California Department of Justice, Office of the Attorney General"
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-630760
+    kind: authority
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+  - title: "Fragomen Sample US Notice Letter"
+    publisher: "Fragomen, Del Rey, Bernsen & Loewy"
+    url: https://oag.ca.gov/system/files/Fragomen_Sample%20US%20Notice%20Letter.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "A cluster of law firm breach notices on California's register points mostly to deceived staff"
+    publisher: "ComplexDiscovery"
+    url: https://complexdiscovery.com/a-cluster-of-law-firm-breach-notices-on-californias-register-points-mostly-to-deceived-staff/
+    kind: media
+    publishedOn: "2026-11-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

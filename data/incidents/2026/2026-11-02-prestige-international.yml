@@ -1,0 +1,113 @@
+id: 2026-11-02-prestige-international
+organization: prestige-international
+title:
+  de: Unbefugter Zugriff auf ein Pannenhilfe-System der Prestige-International-Gruppe
+  en: Unauthorized access to a roadside assistance system of the Prestige International group
+summary:
+  de: >-
+    Prestige International teilte am 2. November 2026 mit, dass ein Dritter
+    unbefugt auf ein Geschäftssystem der Gruppe zugegriffen und
+    personenbezogene Daten abgezogen hat. Betroffen ist das System, mit dem
+    die Tochtergesellschaft Prestige Core Solution im Auftrag anderer
+    Unternehmen Pannenhilfe und ähnliche Leistungen annimmt und disponiert.
+    Nach Angaben des Unternehmens wurde der Zugriff am 29. Oktober 2026
+    entdeckt; die missbräuchlich genutzten Zugangsdaten wurden gesperrt und
+    das System am 30. Oktober abgeschaltet, nachdem der Zugriff andauerte.
+    Abgeflossen sind Namen, Adressen, Telefonnummern, E-Mail-Adressen,
+    Fahrzeugdaten, Angaben zu Unfall- und Pannenmeldungen und teilweise
+    Kontodaten. Mehrere Auftraggeber, darunter JA Kyosai, Nissan Financial
+    Services, Mitsui Sumitomo Insurance, KDDI und Porsche Japan,
+    veröffentlichten eigene Mitteilungen.
+  en: >-
+    Prestige International announced on 2 November 2026 that a third party
+    had gained unauthorized access to a business system of the group and
+    taken personal data. The affected system is used by its subsidiary
+    Prestige Core Solution to receive and dispatch roadside assistance and
+    similar services on behalf of other companies. According to the company,
+    the access was detected on 29 October 2026; the misused credentials were
+    disabled and the system was shut down on 30 October after the access
+    continued. Names, addresses, telephone numbers, email addresses, vehicle
+    data, information on accident and breakdown reports and, in part, bank
+    account data were taken. Several clients, including JA Kyosai, Nissan
+    Financial Services, Mitsui Sumitomo Insurance, KDDI and Porsche Japan,
+    published notices of their own.
+disclosedOn: "2026-11-02"
+occurred:
+  from: "2026-10"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Prestige International nennt bis zu rund 5,5 Millionen Datensätze; die
+      Zahl ist ein Höchstwert einschließlich Dubletten, die Zahl der Personen
+      wurde noch geprüft. Ein Abfluss von Kreditkartendaten wurde nicht
+      festgestellt. Angaben der Auftraggeber: JA Kyosai bis zu rund 2,85
+      Millionen Personen (vorläufig, mit Dubletten), Nissan Financial Services
+      bis zu rund 236.000 Datensätze, Mitsui Sumitomo Insurance rund 228.000
+      Datensätze (Stand 9. November 2026); KDDI (au Fahrrad-Support), Porsche
+      Japan und Porsche Financial Services Japan nannten keine Zahlen. Nissan
+      Financial Services nennt als betroffenes System „PremierNet2“. Die
+      Pannenhilfe lief laut Unternehmen im Ersatzbetrieb weiter.
+    en: >-
+      Prestige International states up to about 5.5 million records; the
+      figure is a maximum including duplicates, and the number of individuals
+      was still being reviewed. No leak of credit card data was found. Figures
+      from clients: JA Kyosai up to about 2.85 million people (provisional,
+      with duplicates), Nissan Financial Services up to about 236,000 records,
+      Mitsui Sumitomo Insurance about 228,000 records (as of 9 November 2026);
+      KDDI (au Bicycle Support), Porsche Japan and Porsche Financial Services
+      Japan gave no figures. Nissan Financial Services names "PremierNet2" as
+      the affected system. According to the company, roadside assistance
+      continued under substitute operation.
+related:
+  - organization: ja-kyosai
+    role: customer
+  - organization: nissan-financial-services
+    role: customer
+  - organization: mitsui-sumitomo-insurance
+    role: customer
+  - organization: kddi
+    role: customer
+  - organization: porsche-japan
+    role: customer
+sources:
+  - title: "当社グループの業務システムへの不正アクセスによる個人情報漏えいに関するお知らせとお詫び"
+    publisher: Prestige International
+    url: https://www.prestigein.com/Portals/0/pdf/NEWS/news_20261102_01.pdf
+    kind: organization
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+  - title: "レッカー・ロードサービスの業務委託先への不正アクセスによる個人情報の漏えいに関するお知らせ（第二報）"
+    publisher: JA Kyosai
+    url: https://www.ja-kyosai.or.jp/info/2026/20261112.html
+    kind: related-party
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+  - title: "業務委託先システムへの不正アクセスによるお客さま情報漏えいに関するお詫びとお知らせ"
+    publisher: Nissan Financial Services
+    url: https://www.nissan-fs.co.jp/info_list/pdf/261105.pdf
+    kind: related-party
+    publishedOn: "2026-11-05"
+    accessedOn: "2026-12-13"
+  - title: "業務委託先への不正アクセスに伴う情報漏えいについて"
+    publisher: Mitsui Sumitomo Insurance
+    url: https://www.ms-ins.com/news/fy2026/pdf/1109_1.pdf
+    kind: related-party
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-13"
+  - title: "当社委託先プレステージ・コアソリューションへの不正アクセスによる「au自転車サポート」のお客さま情報の漏えいの可能性について"
+    publisher: KDDI
+    url: https://www.au.com/information/notice_mobile/service/2026-012/
+    kind: related-party
+    publishedOn: "2026-11-05"
+    accessedOn: "2026-12-13"
+  - title: "業務委託先への不正アクセスについて"
+    publisher: Porsche Japan
+    url: https://www.porsche.com/japan/jp/legal/notice/
+    kind: related-party
+    publishedOn: "2026-11-05"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,58 @@
+id: 2026-10-06-medialog
+organization: medialog
+title:
+  de: Unbefugter Zugriff auf Gäste- und Reservierungsdaten in der Hotelsoftware von Medialog
+  en: Unauthorized access to guest and booking data in Medialog's hotel software
+summary:
+  de: >-
+    Der französische Anbieter von Hotel- und Restaurantsoftware Medialog
+    informierte laut Cyberattaque.org vom 6. Oktober 2026 seine Hotelkunden
+    über einen unbefugten Zugriff auf Gästekarteien und Reservierungsdaten in
+    der Software Medialog Hôtel. Dem Bericht zufolge wurde eine Schwachstelle
+    in einem Webdienst von Medialog ausgenutzt; der Zugriff dauerte vom 4.
+    Oktober 2026, 19 Uhr, bis zum 5. Oktober, 7.46 Uhr. Medialog stellte den
+    Vorfall demnach am 5. Oktober fest und sperrte den Zugang zu dem
+    verwundbaren Dienst. Betroffen sind laut der Mitteilung Gästedaten wie
+    Name, Geburtsdatum, Geburtsort, Staatsangehörigkeit, Anschrift,
+    E-Mail-Adresse und Telefonnummer sowie Reservierungsdaten; Bankkartendaten
+    sind demnach nicht betroffen.
+  en: >-
+    According to Cyberattaque.org of 6 October 2026, the French hotel and
+    restaurant software provider Medialog informed its hotel clients about
+    unauthorized access to guest files and booking data in its Medialog Hôtel
+    software. According to the report, a vulnerability in one of Medialog's
+    web services was exploited; the access lasted from 4 October 2026, 7 pm,
+    to 5 October, 7.46 am. Medialog reportedly detected the incident on 5
+    October and cut access to the vulnerable service. According to the
+    notification, guest data such as name, date of birth, place of birth,
+    nationality, postal address, email address and phone number as well as
+    booking data are affected; bank card data is reportedly not affected.
+disclosedOn: "2026-10-06"
+occurred:
+  from: "2026-10-04"
+  to: "2026-10-05"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Die Mitteilung nennt laut Cyberattaque.org weder die Zahl der
+      betroffenen Hotels noch die der Reisenden. Die Mitteilung von Medialog
+      lag bei der Prüfung nicht im Original vor; auf der Website des
+      Unternehmens fand sich kein Hinweis. Das Datum der Mitteilung nennt der
+      Bericht nicht; der Tag der Bekanntgabe folgt dem Bericht.
+    en: >-
+      According to Cyberattaque.org, the notification states neither the
+      number of hotels nor the number of travellers affected. Medialog's
+      notification was not available in the original at the time of review;
+      the company's website carried no notice. The report does not give the
+      date of the notification; the day of disclosure follows the report.
+sources:
+  - title: "Medialog : des réservations d’hôtels exposées après une cyberattaque"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/medialog-des-reservations-dhotels-exposees-apres-une-cyberattaque/
+    kind: media
+    publishedOn: "2026-10-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

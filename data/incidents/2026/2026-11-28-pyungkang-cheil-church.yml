@@ -1,0 +1,73 @@
+id: 2026-11-28-pyungkang-cheil-church
+organization: pyungkang-cheil-church
+title:
+  de: Unbefugter Zugriff auf Server der Pyungkang Cheil Church
+  en: Unauthorized access to servers of Pyungkang Cheil Church
+summary:
+  de: >-
+    Die Pyungkang Cheil Church in Seoul teilte am 28. November 2026 mit, dass
+    ein externer Angreifer über eine Sicherheitslücke in einem Programm zur
+    Serververwaltung in ihre Systeme eingedrungen ist. Nach Angaben der Kirche
+    begann der Einbruch am frühen Morgen des 11. November 2026; am selben Tag
+    wurden zwischen 17:51 und 21:07 Uhr Daten vom Server mit den
+    Mitgliederinformationen und vom Server einer Online-Predigtbibliothek nach
+    außen übertragen. Weitere Versuche vom 17. bis 24. November 2026
+    scheiterten. Die Kirche stellte den Vorfall am 25. November 2026 fest und
+    meldete ihn am 26. November 2026 der Internetbehörde KISA und der
+    Datenschutzbehörde PIPC. Betroffen sind Daten von Mitgliedern und
+    Beschäftigten, darunter Angaben zur Religionszugehörigkeit und bei
+    Beschäftigten zu Krankheitstagen.
+  en: >-
+    Pyungkang Cheil Church in Seoul announced on 28 November 2026 that an
+    external attacker had broken into its systems through a security
+    vulnerability in a server management program. According to the church, the
+    intrusion began in the early morning of 11 November 2026; on the same day,
+    between 17:51 and 21:07, data was transferred out from the server holding
+    member information and from the server of an online sermon library.
+    Further attempts from 17 to 24 November 2026 failed. The church detected
+    the incident on 25 November 2026 and reported it to the Korea Internet &
+    Security Agency (KISA) and the Personal Information Protection Commission
+    (PIPC) on 26 November 2026. Data of members and staff is affected,
+    including information on religious affiliation and, for staff, on sick
+    leave.
+disclosedOn: "2026-11-28"
+occurred:
+  from: "2026-11-11"
+  to: "2026-11-24"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Kirche nennt auf Grundlage ihrer Meldung an die PIPC 4.566 Personen
+      im Mitgliederinformationssystem (4.455 Mitglieder und 111 Beschäftigte),
+      534 Mitglieder der Online-Predigtbibliothek und zwei Mitglieder der
+      Website; die Systeme können sich überschneiden, eine Gesamtzahl nennt
+      sie nicht. Für Fahrzeugdaten nennt sie keine Zahlen. Der volle Umfang
+      wird noch geprüft, ebenso, ob Passwörter der Predigtbibliothek betroffen
+      sind. Einwohnerregistrierungsnummern speichert das
+      Mitgliederinformationssystem nach Angaben der Kirche nicht.
+    en: >-
+      Based on its report to the PIPC, the church states 4,566 people in the
+      member information system (4,455 members and 111 staff), 534 members of
+      the online sermon library and two members of the website; the systems
+      may overlap, and it gives no total. It gives no figures for vehicle
+      data. The full scope is still being verified, as is whether passwords of
+      the sermon library are affected. According to the church, the member
+      information system does not store resident registration numbers.
+sources:
+  - title: "[중요] 개인정보 유출 안내"
+    publisher: Pyungkang Cheil Church
+    url: https://www.pyungkang.com/news_01/195463
+    kind: organization
+    publishedOn: "2026-11-28"
+    accessedOn: "2026-12-13"
+  - title: "[단독] 교인 7만 명 규모 평강제일교회 해킹…개인정보·신앙·건강 민감정보까지 유출"
+    publisher: Daily Secu
+    url: https://www.dailysecu.com/news/articleView.html?idxno=209828
+    kind: media
+    publishedOn: "2026-11-29"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

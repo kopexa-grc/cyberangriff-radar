@@ -1,0 +1,76 @@
+id: 2026-11-19-orderando
+organization: orderando
+title:
+  de: Abgriff von Reservierungsdaten von Hotelgästen beim Dienstleister orderando
+  en: Retrieval of hotel guests' reservation data at the service provider orderando
+summary:
+  de: >-
+    Unbekannte griffen am 9. November 2026 die Server des Softwaredienstleisters
+    orderando aus Meran an, wie Borns IT- und Windows-Blog am 19. November 2026
+    unter Berufung auf eine Information des Hotels Feldberger Hof an seine
+    Gäste berichtete. Demnach nutzten die Angreifer eine Sicherheitslücke beim
+    Dienstleister aus, lasen Zugangsdaten für die Schnittstelle zur
+    Hotelsoftware aus und riefen Reservierungsdaten für künftige Aufenthalte
+    ab. Gäste des Hotels erhielten seit dem 16. November 2026 gefälschte
+    WhatsApp-Nachrichten im Namen des Hotels. Nach Angaben des Dienstleisters,
+    die das Hotel wiedergibt, wurde die Sicherheitslücke geschlossen und alle
+    Zugangsdaten wurden erneuert. Das Hotel meldete den Vorfall dem
+    Landesbeauftragten für den Datenschutz Baden-Württemberg und erstattete
+    Strafanzeige gegen Unbekannt.
+  en: >-
+    Unknown attackers attacked the servers of the software service provider
+    orderando from Merano on 9 November 2026, as Borns IT- und Windows-Blog
+    reported on 19 November 2026, citing a notice from the hotel Feldberger Hof
+    to its guests. According to it, the attackers exploited a vulnerability at
+    the provider, read out credentials for the interface to the hotel software
+    and retrieved reservation data for future stays. Guests of the hotel have
+    received fake WhatsApp messages in the hotel's name since 16 November 2026.
+    According to the provider, as relayed by the hotel, the vulnerability was
+    closed and all credentials were renewed. The hotel reported the incident to
+    the State Commissioner for Data Protection of Baden-Württemberg and filed a
+    criminal complaint against persons unknown.
+disclosedOn: "2026-11-19"
+occurred:
+  from: "2026-11-09"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine eigene Stellungnahme von orderando lag nicht vor; die Angaben
+      stammen aus der von Borns IT- und Windows-Blog wiedergegebenen
+      Information des Hotels Feldberger Hof. Abgerufen wurden demnach
+      Reservierungsnummer, Vor- und Nachname, Telefonnummer, E-Mail-Adresse und
+      Aufenthaltsdaten. Bei Gästen, die orderando genutzt haben, können
+      zusätzlich Zimmernummer, Bestellungen, gebuchte Extras, Zugangscodes und
+      Formulareingaben betroffen sein. Zahlungsdaten sind nach damaligem
+      Kenntnisstand nicht betroffen. Die Zahl der betroffenen Gäste und Hotels
+      nennt keine Quelle.
+    en: >-
+      No statement by orderando itself was available; the information comes
+      from the notice of the hotel Feldberger Hof reproduced by Borns IT- und
+      Windows-Blog. According to it, reservation number, first and last name,
+      phone number, email address and stay data were retrieved. For guests who
+      used orderando, room number, orders, booked extras, access codes and form
+      entries may also be affected. According to the knowledge at the time,
+      payment data is not affected. No source gives the number of affected
+      guests and hotels.
+related:
+  - organization: feldberger-hof
+    role: customer
+sources:
+  - title: "Cybervorfälle bei orderando GmbH (Tourismus), EU-Kommission, Chargemap (Mobilität) und italienische Spedition (Alpiworld) – Teil 2"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/19/cybervorfaelle-bei-orderando-gmbh-tourismus-und-moeglicherweise-slack/
+    kind: media
+    publishedOn: "2026-11-19"
+    accessedOn: "2026-12-13"
+  - title: "Nach orderando auch Cyberangriff auf netaffinity / smarthotel; Viato derzeit unklar"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/23/nach-orderando-auch-cyberangriff-auf-netaffinity-smarthotel/
+    kind: media
+    publishedOn: "2026-11-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

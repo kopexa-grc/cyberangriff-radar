@@ -1,0 +1,103 @@
+id: 2026-10-13-arcadia
+organization: arcadia
+title:
+  de: Unbefugter Zugriff auf den Benachrichtigungsdienst SpeeCAN RAIDEN
+  en: Unauthorized access to the notification service SpeeCAN RAIDEN
+summary:
+  de: >-
+    Arcadia, Anbieter des von Kommunen und Behörden genutzten
+    Benachrichtigungsdienstes „SpeeCAN RAIDEN“, teilte am 13. Oktober 2026
+    einen unbefugten Zugriff eines Dritten auf seine Systeme mit und schaltete
+    einen Teil der Dienste vorübergehend ab. Nach Angaben des Unternehmens
+    bemerkte es am 11. Oktober 2026 verdächtiges Verhalten; am 13. Oktober
+    wurden zwischen 1:17 und 7:16 Uhr 1.423.428 Phishing-Mails über das System
+    versendet. Später nannte Arcadia auch die Dienste „NET119“ und „119RAIDEN“
+    als betroffen. Am 22. und 23. Oktober 2026 wurden über die
+    Mailversand-Schnittstelle erneut Phishing-Mails versendet; nach Angaben
+    des Unternehmens waren beim ersten Zugriff Kontodaten der Schnittstelle
+    abgeflossen. Laut ITmedia können unter anderem Daten von Beschäftigten
+    mehrerer Präfekturpolizeien abgeflossen sein, darunter aller rund 3.900
+    Beschäftigten der Polizei der Präfektur Tochigi.
+  en: >-
+    Arcadia, provider of the notification service "SpeeCAN RAIDEN" used by
+    municipalities and authorities, announced unauthorized access by a third
+    party to its systems on 13 October 2026 and temporarily shut down some of
+    its services. According to the company, it noticed suspicious behaviour on
+    11 October 2026; on 13 October, 1,423,428 phishing emails were sent
+    through the system between 1:17 and 7:16 a.m. Arcadia later also named the
+    services "NET119" and "119RAIDEN" as affected. On 22 and 23 October 2026,
+    phishing emails were again sent through the mail-sending interface;
+    according to the company, account data of the interface had leaked during
+    the first intrusion. According to ITmedia, data of staff of several
+    prefectural police forces may have leaked, including that of all of the
+    about 3,900 staff of the Tochigi Prefectural Police.
+disclosedOn: "2026-10-13"
+occurred:
+  from: "2026-10-11"
+  to: "2026-10-23"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Arcadia nennt als Höchstwerte möglicherweise abgeflossener Daten bei
+      SpeeCAN RAIDEN rund 3.136.000 E-Mail-Adressen, rund 105.000
+      Telefonnummern und rund 15.000 Faxnummern, bei NET119 9.020
+      E-Mail-Adressen und bei 119RAIDEN rund 97.000 E-Mail-Adressen, rund
+      17.000 Telefonnummern und rund 400 Faxnummern. Mindestens 869.575 der
+      Phishing-Mails vom 13. Oktober gingen an Adressen, die das Unternehmen
+      nicht führt. Die abgeschalteten Server liefen am 15. Oktober wieder. Den
+      ersten Zugriffsweg nennt das Unternehmen nicht. ITmedia nennt für die
+      Präfekturpolizeien rund 16.000 (Kanagawa), 15.000 (Aichi), 13.000
+      (Saitama), 11.000 (Fukuoka), 5.700 (Hiroshima), 3.900 (Tochigi), 3.700
+      (Gunma) und 2.400 (Kagawa) möglicherweise betroffene Beschäftigte.
+    en: >-
+      Arcadia states as maximum figures of data that may have leaked about
+      3,136,000 email addresses, about 105,000 phone numbers and about 15,000
+      fax numbers for SpeeCAN RAIDEN, 9,020 email addresses for NET119, and
+      about 97,000 email addresses, about 17,000 phone numbers and about 400
+      fax numbers for 119RAIDEN. At least 869,575 of the phishing emails of 13
+      October went to addresses the company does not hold. The servers that
+      had been shut down were running again on 15 October. The company does
+      not state the initial access route. ITmedia gives about 16,000
+      (Kanagawa), 15,000 (Aichi), 13,000 (Saitama), 11,000 (Fukuoka), 5,700
+      (Hiroshima), 3,900 (Tochigi), 3,700 (Gunma) and 2,400 (Kagawa) staff of
+      prefectural police forces who may be affected.
+related:
+  - organization: tochigi-prefectural-police
+    role: customer
+  - organization: kanagawa-prefectural-police
+    role: customer
+  - organization: saitama-prefectural-police
+    role: customer
+  - organization: aichi-prefectural-police
+    role: customer
+  - organization: fukuoka-prefectural-police
+    role: customer
+  - organization: gunma-prefectural-police
+    role: customer
+  - organization: hiroshima-prefectural-police
+    role: customer
+  - organization: kagawa-prefectural-police
+    role: customer
+sources:
+  - title: "弊社サービスへの不正アクセスに伴う一連の対応について"
+    publisher: Arcadia
+    url: https://raiden.site.ktaiwork.jp/archives/4597
+    kind: organization
+    publishedOn: "2026-10-13"
+    accessedOn: "2026-12-13"
+  - title: "栃木県警、全職員の情報流出か　アルカディア不正アクセス、他県警でも被害判明相次ぐ　報道"
+    publisher: ITmedia
+    url: https://www.itmedia.co.jp/news/article/2610/20/2000002435/
+    kind: media
+    publishedOn: "2026-10-20"
+    accessedOn: "2026-12-13"
+  - title: "アルカディアの防災情報配信サービスに不正アクセス、22府県警で職員ら約12万5,000件流出の恐れ　メールアドレス最大313万件"
+    publisher: サイバーセキュリティ総研
+    url: https://cybersecurity-info.com/news/tochigi-police-arcadia-data-leak-report/
+    kind: media
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

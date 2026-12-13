@@ -1,0 +1,65 @@
+id: 2026-11-09-fftt
+organization: fftt
+title:
+  de: Unbefugter Zugriff auf Daten von Lizenzinhabern des französischen Tischtennisverbands
+  en: Unauthorized access to licence holder data of the French table tennis federation
+summary:
+  de: >-
+    Die Fédération Française de Tennis de Table (FFTT) teilte am 9. November
+    2026 mit, dass sie erneut Ziel eines Angriffs wurde und Daten gestohlen
+    wurden. Nach Angaben des Verbands erfolgte der unbefugte Zugriff über ein
+    kompromittiertes Konto. Betroffen sind Lizenznummern, Namen, Geschlecht,
+    Geburtsdatum und Geburtsort sowie Kontaktdaten; in der Stichprobe wurden
+    weder Passwörter noch Bankdaten festgestellt. Der Verband erstattete
+    Anzeige und informierte die Cybersicherheitsbehörde ANSSI und die
+    Datenschutzbehörde CNIL. Laut ZATAZ war am 5. November 2026 ein Archiv mit
+    Daten der FFTT in einem Forum zum Verkauf angeboten worden.
+  en: >-
+    The Fédération Française de Tennis de Table (FFTT) announced on 9 November
+    2026 that it had again been the target of an attack and that data had been
+    stolen. According to the federation, the unauthorized access took place
+    through a compromised account. Licence numbers, names, gender, date and
+    place of birth and contact details are affected; no passwords or bank data
+    were found in the sample. The federation filed a complaint and informed
+    the cybersecurity agency ANSSI and the data protection authority CNIL.
+    According to ZATAZ, an archive with FFTT data had been offered for sale in
+    a forum on 5 November 2026.
+disclosedOn: "2026-11-09"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die FFTT nennt keine Zahl der Betroffenen und keinen Zeitpunkt des
+      Zugriffs. Einige Datensätze tragen nach Angaben des Verbands
+      Änderungsdaten bis zum 11. Oktober 2025, woraus er auf einen neuen
+      Zugriff nach dem Angriff vom September 2025 schließt. Ob das Archiv
+      auch Kopien von Ausweisen, Pässen und Wohnsitznachweisen enthält,
+      konnte der Verband anhand der Stichprobe nicht prüfen. Laut ZATAZ gibt
+      der Verkäufer 2.220.815 Zeilen, 1.645.606 Personen und 42.796 Dateien
+      mit 9,3 GB an; das ist nicht bestätigt.
+    en: >-
+      The FFTT gives no number of people affected and no time of the access.
+      According to the federation, some records carry modification dates up
+      to 11 October 2025, from which it concludes that there was a new access
+      after the attack of September 2025. The federation could not verify
+      from the sample whether the archive also contains copies of identity
+      cards, passports and proofs of address. According to ZATAZ, the seller
+      states 2,220,815 lines, 1,645,606 people and 42,796 files totalling
+      9.3 GB; this is unconfirmed.
+sources:
+  - title: "La FFTT victime d'une cyberattaque et d'un vol de données"
+    publisher: Fédération Française de Tennis de Table
+    url: https://www.fftt.com/actualites/federation/la-fftt-victime-dune-cyberattaque-et-dun-vol-de-donnees/
+    kind: organization
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-13"
+  - title: "Le pirate qui \"audite\" la France"
+    publisher: ZATAZ
+    url: https://www.zataz.com/le-pirate-qui-audite-la-france/
+    kind: media
+    publishedOn: "2026-11-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

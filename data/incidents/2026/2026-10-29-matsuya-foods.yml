@@ -1,0 +1,78 @@
+id: 2026-10-29-matsuya-foods
+organization: matsuya-foods
+title:
+  de: Unbefugter Zugriff auf das Verwaltungssystem der Matsuya-App
+  en: Unauthorized access to the management system of the Matsuya app
+summary:
+  de: >-
+    Die japanische Restaurantkette Matsuya Foods und ihre Holding gaben laut
+    ITmedia bis zum 29. Oktober 2026 bekannt, einen unbefugten Zugriff von
+    außen festgestellt und die offizielle App sowie die Website abgeschaltet
+    zu haben. Am 30. Oktober 2026 teilte Matsuya Foods Holdings laut
+    Medienberichten mit, dass am 28. Oktober 2026 ein Zugriff eines Dritten
+    auf das Verwaltungssystem der App festgestellt wurde und Mitgliederdaten
+    abgeflossen sind. Betroffen sind 2.377.127 Datensätze von Nutzern der
+    Dienste Matsuben Net, Mobile Order und Matsuben Delivery mit
+    Mitgliedsnummer, Lieferadresse, Name, Telefonnummer und Punktestand.
+    Hinzu kommen 2.000 Datensätze von App-Mitgliedern, unter anderem mit
+    Geburtsdatum, E-Mail-Adresse und verschlüsseltem Passwort.
+    Kreditkartendaten speichert das Unternehmen nach eigenen Angaben nicht.
+  en: >-
+    According to ITmedia, the Japanese restaurant chain Matsuya Foods and its
+    holding company announced by 29 October 2026 that they had detected
+    unauthorized external access and shut down the official app and the
+    website. On 30 October 2026, according to media reports, Matsuya Foods
+    Holdings stated that access by a third party to the app's management
+    system had been discovered on 28 October 2026 and that member data had
+    been leaked. Affected are 2,377,127 records of users of the services
+    Matsuben Net, Mobile Order and Matsuben Delivery with member ID, delivery
+    address, name, phone number and points balance. In addition, there are
+    2,000 records of app members, including date of birth, email address and
+    encrypted password. According to the company, it does not store credit
+    card data.
+disclosedOn: "2026-10-29"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  recordsAffected: 2377127
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl 2.377.127 betrifft die Nutzer von Matsuben Net, Mobile Order
+      und Matsuben Delivery. Bei den App-Mitgliedern nennt das Unternehmen
+      laut Medienberichten 2.000 bestätigte Datensätze und hält bis zu 3.000
+      für möglich; sie sind im Zahlenfeld nicht enthalten. App, Websites und
+      zugehörige Dienste wurden ab dem 28. Oktober 2026 abgeschaltet. Ursache
+      und Zugriffsweg wurden noch untersucht. Die Pflichtmitteilung des
+      Unternehmens bei TDnet war bei der Prüfung nicht abrufbar; die Angaben
+      stammen aus Medienberichten über diese Mitteilung.
+    en: >-
+      The figure of 2,377,127 refers to users of Matsuben Net, Mobile Order
+      and Matsuben Delivery. For app members, according to media reports, the
+      company states 2,000 confirmed records and considers up to 3,000
+      possible; they are not included in the number field. The app, websites
+      and related services were shut down from 28 October 2026. The cause and
+      access route were still under investigation. The company's timely
+      disclosure on TDnet could not be retrieved during the review; the
+      details come from media reports on that disclosure.
+sources:
+  - title: "松屋の公式アプリとWebサイトが停止　不正アクセスを検知、モバイルオーダーや弁当予約も使えず"
+    publisher: ITmedia NEWS
+    url: https://www.itmedia.co.jp/news/article/2610/29/2000002714/
+    kind: media
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "松屋フーズ、不正アクセスにより公式アプリの利用者の情報約238万件が漏えい"
+    publisher: INTERNET Watch
+    url: https://internet.watch.impress.co.jp/docs/news/2152679.html
+    kind: media
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+  - title: "アプリの管理システムが侵害、会員情報流出 - 松屋"
+    publisher: Security NEXT
+    url: https://www.security-next.com/192210
+    kind: media
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

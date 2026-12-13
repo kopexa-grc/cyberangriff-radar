@@ -1,0 +1,70 @@
+id: 2026-10-22-printerpix
+organization: printerpix
+title:
+  de: Unbefugter Zugriff auf Kundendaten und Passwörter bei Printerpix
+  en: Unauthorized access to customer data and passwords at Printerpix
+summary:
+  de: >-
+    Der Fotoprodukte-Anbieter Printerpix informierte laut cyberattaque.org
+    einen Teil seiner Kunden über eine Datenschutzverletzung; das
+    französische Verzeichnis Bonjour la fuite führt die Benachrichtigung
+    unter dem 22. Oktober 2026. Nach Angaben des Unternehmens griff ein
+    unbefugter Dritter zwischen Ende September und Anfang Oktober 2026 auf
+    einige seiner Systeme zu; entdeckt wurde dies am 5. Oktober 2026.
+    Betroffen sind Namen, E-Mail-Adressen, Postanschriften und
+    Bestellhistorien, und auch das Passwort für die Anmeldung kann betroffen
+    sein. Printerpix setzte laut dem Bericht die Passwörter der Konten mit
+    Standardanmeldung zurück und meldete den Vorfall den zuständigen Behörden
+    und der Polizei. Vollständige Bankkartendaten sind nach Angaben des
+    Unternehmens nicht betroffen.
+  en: >-
+    According to cyberattaque.org, the photo products supplier Printerpix
+    informed some of its customers of a data breach; the French register
+    Bonjour la fuite lists the notification under 22 October 2026. According
+    to the company, an unauthorized third party accessed some of its systems
+    between late September and early October 2026; this was discovered on 5
+    October 2026. Names, email addresses, postal addresses and order histories
+    are affected, and the password used to log in may also be affected.
+    According to the report, Printerpix reset the passwords of accounts with
+    standard login and reported the incident to the competent authorities and
+    law enforcement. According to the company, no full bank card data is
+    affected.
+disclosedOn: "2026-10-22"
+occurred:
+  from: "2026-09"
+  to: "2026-10"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden hat Printerpix laut cyberattaque.org
+      nicht genannt. Konten, die sich ausschließlich über Google oder Facebook
+      anmelden, haben kein Printerpix-Passwort und sind insoweit nicht
+      betroffen. Wie die Passwörter gespeichert waren, wer hinter dem Zugriff
+      steht und wie er erfolgte, nennen die Quellen nicht. Ein am 21. Oktober
+      2026 von Pen Test Partners beschriebener, öffentlich zugänglicher
+      Speicher mit Kundenfotos steht laut cyberattaque.org nach öffentlich
+      bekannten Informationen nicht in Verbindung mit dem Zugriff.
+    en: >-
+      According to cyberattaque.org, Printerpix has not stated the number of
+      affected customers. Accounts that log in exclusively through Google or
+      Facebook have no Printerpix password and are not affected in that
+      respect. The sources do not state how the passwords were stored, who is
+      behind the access or how it was carried out. According to
+      cyberattaque.org, a publicly accessible storage bucket with customer
+      photos described by Pen Test Partners on 21 October 2026 is, based on
+      publicly known information, not linked to the access.
+sources:
+  - title: "Printerpix : les mots de passe clients compromis après une cyberattaque"
+    publisher: cyberattaque.org
+    url: https://www.cyberattaque.org/printerpix-les-mots-de-passe-clients-compromis-apres-une-cyberattaque/
+    kind: media
+    publishedOn: "2026-10-23"
+    accessedOn: "2026-12-13"
+  - title: "Printerpix (Eintrag vom 22. Oktober 2026)"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

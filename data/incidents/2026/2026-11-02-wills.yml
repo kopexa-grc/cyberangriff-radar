@@ -1,0 +1,57 @@
+id: 2026-11-02-wills
+organization: wills
+title:
+  de: Unbefugter Zugriff auf das Punkteportal Netmile
+  en: Unauthorized access to the points portal Netmile
+summary:
+  de: >-
+    Das japanische Unternehmen Wills teilte am 2. November 2026 in einer
+    Börsenmitteilung mit, dass Dritte unbefugt auf die Systemumgebung des von
+    ihm betriebenen Dienstes Netmile zugegriffen haben und ein Teil der
+    Mitgliederdaten abgeflossen sein könnte. Betroffen sein können nach
+    Angaben des Unternehmens Namen, E-Mail-Adressen und weitere Angaben zum
+    Einlösen von Prämien; Kreditkartendaten speichert es nicht. Eine
+    Veröffentlichung oder ein Missbrauch der Daten war nach Angaben des
+    Unternehmens zu diesem Zeitpunkt nicht festgestellt. Wills schaltete die
+    Seiten Netmile und Sugutama ab und untersucht Ursache und Umfang.
+  en: >-
+    The Japanese company Wills announced in a stock exchange disclosure on
+    2 November 2026 that third parties had gained unauthorized access to the
+    system environment of the Netmile service it operates and that part of the
+    member data may have been leaked. According to the company, names, email
+    addresses and further information on redeeming rewards may be affected; it
+    does not store credit card data. According to the company, no publication
+    or misuse of the data had been found at that time. Wills shut down the
+    Netmile and Sugutama sites and is investigating the cause and the extent.
+disclosedOn: "2026-11-02"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt bis zu rund 5,49 Millionen möglicherweise
+      betroffene Personen; die Höchstzahl schließt ausgetretene Mitglieder
+      ein. Ein Datenabfluss ist nicht bestätigt, sondern als möglich
+      bezeichnet. Den Zeitpunkt des Zugriffs nennt die Mitteilung nicht. Die
+      übrigen Dienste des Unternehmens laufen laut Mitteilung auf einer
+      getrennten Systembasis und sind nicht betroffen.
+    en: >-
+      The company states up to about 5.49 million people possibly affected;
+      the maximum includes members who have cancelled their membership. A data
+      leak is not confirmed but described as possible. The disclosure does not
+      give the time of the access. According to the disclosure, the company's
+      other services run on a separate system basis and are not affected.
+sources:
+  - title: "「ネットマイル」における不正アクセスによる個人情報漏洩の可能性に関するお知らせ"
+    publisher: Wills
+    url: https://storage.googleapis.com/disclosed-file-bucket-d4575ee/20261102562660/1/general.pdf
+    kind: organization
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+  - title: "Japan Data Breach, Data Leak and Unauthorized Access Company List [Since September 2026]"
+    publisher: SmartScope
+    url: https://smartscope.blog/en/blog/japan-data-breach-list-tier-2026-09-10/
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,82 @@
+id: 2026-10-24-federation-francaise-de-voile
+organization: federation-francaise-de-voile
+title:
+  de: Unbefugter Zugriff auf Verbandsdatenbanken der Fédération Française de Voile
+  en: Unauthorized access to federation databases of the Fédération Française de Voile
+summary:
+  de: >-
+    Der französische Segelverband Fédération Française de Voile (FFVoile)
+    informierte Inhaber seiner Lizenzen über einen IT-Sicherheitsvorfall, der
+    zu einem unbefugten Zugriff auf seine Verbandsdatenbanken und zum Abzug von
+    Daten geführt hat; Cyberattaque.org berichtete darüber am 24. Oktober 2026.
+    Nach Angaben des Verbands wurde der Vorfall am 19. Oktober 2026
+    festgestellt und geht auf die Ausnutzung einer Sicherheitslücke in einem
+    vom Verband genutzten IT-Werkzeug zurück. Betroffen sein können Angaben zur
+    Identität, Kontaktdaten und Lizenzhistorien. Passwörter, verwertbare
+    Bankdaten und Dokumente wie ärztliche Atteste wurden nach dem Stand der
+    Analysen nicht abgezogen. Laut Cyberattaque.org meldete der Verband den
+    Vorfall der Datenschutzbehörde CNIL und der Cybersicherheitsbehörde ANSSI
+    und bereitet eine Strafanzeige vor.
+  en: >-
+    The French sailing federation Fédération Française de Voile (FFVoile)
+    informed holders of its licences of an IT security incident that led to
+    unauthorized access to its federation databases and to an extraction of
+    data; Cyberattaque.org reported on it on 24 October 2026. According to the
+    federation, the incident was identified on 19 October 2026 and results from
+    the exploitation of a security flaw in an IT tool used by the federation.
+    Identity information, contact details and licence histories may be
+    affected. According to the analyses so far, no passwords, usable bank data
+    or documents such as medical certificates were extracted. According to
+    Cyberattaque.org, the federation notified the data protection authority
+    CNIL and the cybersecurity agency ANSSI and is preparing a criminal
+    complaint.
+disclosedOn: "2026-10-24"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Cyberattaque.org nennt mehr als zwei Millionen abgezogene Einzeldatensätze
+      und weist darauf hin, dass dies nicht zwei Millionen aktuellen
+      Lizenzinhabern entspricht, weil der Bestand auch frühere Lizenzinhaber
+      umfasst; die bei Bonjour la fuite wiedergegebene Mitteilung des Verbands
+      nennt keine Zahl. Der 19. Oktober 2026 ist der Tag, an dem der Vorfall
+      festgestellt wurde; wann der Zugriff begann, nennen die Quellen nicht.
+      Der Tag der Mitteilung an die Lizenzinhaber ist nicht belegt, als
+      Veröffentlichungstag gilt der Bericht vom 24. Oktober 2026. Laut
+      Cyberattaque.org sind auch IBAN einiger Vereine betroffen. Der Verband
+      bezeichnet den Vorfall laut dem Portal als unabhängig von einem
+      Datenabfluss im Februar 2026. Auf ffvoile.fr fand sich bei der Prüfung
+      keine Mitteilung.
+    en: >-
+      Cyberattaque.org states more than two million extracted individual
+      records and points out that this does not correspond to two million
+      current licence holders, because the data also covers former licence
+      holders; the federation's notice reproduced by Bonjour la fuite gives no
+      figure. 19 October 2026 is the day the incident was identified; the
+      sources do not state when the access began. The day of the notice to
+      licence holders is not documented; the report of 24 October 2026 is
+      taken as the day of disclosure. According to Cyberattaque.org, IBANs of
+      some clubs are also affected. According to the outlet, the federation
+      describes the incident as unrelated to a data leak in February 2026. The
+      website ffvoile.fr carried no notice at the time of review.
+sources:
+  - title: "FFVoile : plus de 2 millions de fiches de licenciés extraites après une cyberattaque"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/ffvoile-plus-de-2-millions-de-fiches-de-licencies-extraites-apres-une-cyberattaque/
+    kind: media
+    publishedOn: "2026-10-24"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: Fédération Française de Voile (FFVoile)"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/ffvoile.png
+    kind: researcher
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,72 @@
+id: 2026-05-04-nch-corporation
+organization: nch-corporation
+title:
+  de: "Unbefugter Zugriff auf das Netzwerk der NCH Corporation"
+  en: "Unauthorized access to the network of NCH Corporation"
+summary:
+  de: >-
+    UpGuard berichtete am 4. Mai 2026, dass die NCH Corporation Betroffene
+    über einen Datenvorfall benachrichtigt. Nach Angaben des Unternehmens gab
+    es zwischen dem 21. Januar und dem 25. Februar 2026 unbefugte Aktivität in
+    seinem Netzwerk, bei der ein Unbefugter Kopien bestimmter Dateien
+    erlangte. In einem am 30. Oktober 2026 beim Generalstaatsanwalt von
+    Kalifornien eingereichten Schreiben erklärt NCH, am 9. März 2026 von dem
+    möglichen Datenabfluss erfahren und die Durchsicht der Dateien am 2.
+    Oktober 2026 abgeschlossen zu haben. Die Dateien enthielten unter anderem
+    Namen, Sozialversicherungs-, Steuer- und Führerscheinnummern. Das
+    Unternehmen informierte die Strafverfolgungsbehörden.
+  en: >-
+    UpGuard reported on 4 May 2026 that NCH Corporation was notifying affected
+    individuals of a data incident. According to the company, there was
+    unauthorized activity in its network between 21 January and 25 February
+    2026, during which an unauthorized actor obtained copies of certain files.
+    In a letter filed with the California Attorney General on 30 October 2026,
+    NCH states that it became aware of the possible data theft on 9 March 2026
+    and completed its review of the files on 2 October 2026. The files
+    included names, Social Security numbers, taxpayer identification numbers
+    and driver's license numbers, among other data. The company notified law
+    enforcement.
+disclosedOn: "2026-05-04"
+occurred:
+  from: "2026-01-21"
+  to: "2026-02-25"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennen die Quellen nicht. UpGuard nennt den 2.
+      April 2026 als Tag der Entdeckung, das Schreiben von NCH den 9. März
+      2026. Als Tag des Bekanntwerdens ist hier der Bericht von UpGuard
+      angesetzt; eine frühere Behördenmeldung wurde nicht geöffnet. Das
+      Schreiben kann je nach Person auch Pass- und andere Ausweisnummern,
+      Finanzkonto- und Zahlungskartendaten sowie Gesundheits- und
+      Krankenversicherungsdaten nennen.
+    en: >-
+      The sources do not state the number of people affected. UpGuard gives 2
+      April 2026 as the day of discovery, NCH's letter 9 March 2026. The
+      UpGuard report is used here as the day of disclosure; no earlier filing
+      with an authority was opened. Depending on the individual, the letter
+      may also list passport and other government identification numbers,
+      financial account and payment card information as well as medical and
+      health insurance information.
+sources:
+  - title: "NCH - California Notification"
+    publisher: "NCH Corporation"
+    url: https://oag.ca.gov/system/files/NCH%20-%20California%20Notification.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Submitted Breach Notification Sample: NCH Corporation"
+    publisher: "California Department of Justice, Office of the Attorney General"
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-632143
+    kind: authority
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+  - title: "NCH data breach exposes Social Security numbers and benefits information"
+    publisher: "UpGuard"
+    url: https://www.upguard.com/news/nch-data-breach-2026-05-05
+    kind: media
+    publishedOn: "2026-05-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

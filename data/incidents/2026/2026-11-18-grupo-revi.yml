@@ -1,0 +1,67 @@
+id: 2026-11-18-grupo-revi
+organization: grupo-revi
+title:
+  de: Verschlüsselung von Systemen und Abfluss personenbezogener Daten
+  en: Encryption of systems and exposure of personal data
+summary:
+  de: >-
+    Der spanische Kabelhersteller Grupo Revi teilte in einem auf den 18.
+    November 2026 datierten Sicherheitshinweis mit, dass sich Cyberkriminelle
+    zwischen dem 23. und 25. September 2026 unbefugt Zugriff auf einen Teil
+    seiner Informationssysteme verschafft und dort gespeicherte Informationen
+    verschlüsselt haben. Nach Angaben des Unternehmens wurden die Systeme aus
+    Sicherungskopien wiederhergestellt und der Betrieb wieder aufgenommen. Das
+    Unternehmen geht davon aus, dass sich die Informationen aus den betroffenen
+    Dateien in den Händen unbefugter Dritter befinden; betroffen sein können
+    personenbezogene Daten von Beschäftigten, Bewerbern, Kunden und
+    Lieferanten. Grupo Revi informierte die spanische Datenschutzbehörde AEPD
+    und das Cybersicherheitsinstitut INCIBE und erstattete Anzeige.
+  en: >-
+    The Spanish cable manufacturer Grupo Revi stated in a security notice dated
+    18 November 2026 that cybercriminals gained unauthorized access to part of
+    its information systems between 23 and 25 September 2026 and encrypted
+    information stored there. According to the company, the systems were
+    restored from backup copies and operations resumed. The company assumes
+    that the information from the affected files is in the hands of
+    unauthorized third parties; personal data of employees, job applicants,
+    customers and suppliers may be affected. Grupo Revi informed the Spanish
+    data protection authority AEPD and the cybersecurity institute INCIBE and
+    filed a complaint.
+disclosedOn: "2026-11-18"
+occurred:
+  from: "2026-09-23"
+  to: "2026-09-25"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Personen nennt das Unternehmen nicht. Zum Kreis
+      der möglicherweise Betroffenen zählt es auch ehemalige Beschäftigte,
+      Personal externer Firmen und Ansprechpartner bei Kunden und Lieferanten.
+      Den Begriff Ransomware und einen Angreifer nennt der Hinweis nicht; laut
+      BlackFog reklamierte die Gruppe Qilin den Angriff im Oktober für sich.
+    en: >-
+      The company does not state the number of people affected. Among those
+      possibly affected it also lists former employees, staff of external
+      companies and contact persons at customers and suppliers. The notice
+      does not use the term ransomware and does not name an attacker;
+      according to BlackFog, the Qilin group claimed the attack in October.
+actor:
+  name: Qilin
+  attributedBy: Qilin (own claim), as reported by BlackFog
+sources:
+  - title: "Security notice"
+    publisher: Grupo Revi
+    url: https://www.grupo-revi.com/en/security-notice
+    kind: organization
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: November 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-november-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

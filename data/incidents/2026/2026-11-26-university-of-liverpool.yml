@@ -1,0 +1,60 @@
+id: 2026-11-26-university-of-liverpool
+organization: university-of-liverpool
+title:
+  de: Cybervorfall an der University of Liverpool mit kompromittierten Daten
+  en: Cyber incident at the University of Liverpool with data compromised
+summary:
+  de: >-
+    Die University of Liverpool teilte am 26. November 2026 mit, dass sie von
+    einem Cybervorfall betroffen ist, und forderte nach eigenen Angaben am 25.
+    November alle Beschäftigten und Studierenden auf, ihre Passwörter
+    zurückzusetzen. Am 30. November bestätigte die Universität, dass einige
+    von ihr gespeicherte Daten kompromittiert wurden; der ursprüngliche
+    Zugangspunkt sei geschlossen. Sie informierte nach eigenen Angaben die
+    Datenschutzbehörde ICO, das National Cyber Security Centre und die
+    Strafverfolgungsbehörden. Am 3. Dezember erklärte die Universität, ein
+    unbefugter Dritter habe Daten veröffentlicht, deren Echtheit sie prüfe.
+  en: >-
+    The University of Liverpool announced on 26 November 2026 that it had
+    experienced a cyber incident and, according to its own account, asked all
+    staff and students on 25 November to reset their passwords. On 30 November
+    the university confirmed that some data it holds had been compromised and
+    said the initial access point had been closed. According to the
+    university, it notified the data protection regulator ICO, the National
+    Cyber Security Centre and law enforcement. On 3 December the university
+    said an unauthorized third party had published data and that it was
+    investigating its validity.
+disclosedOn: "2026-11-26"
+occurred:
+  from: "2026-11-25"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Art und Umfang der betroffenen Daten sowie die Zahl der Betroffenen nennt
+      die Universität nicht. Ob die von einem Dritten veröffentlichten Daten
+      echt sind, war nach Angaben der Universität vom 3. Dezember 2026 noch
+      nicht geklärt. Einen Angreifer nennt die Universität nicht; die
+      Zuordnung zur Scarlett Group stammt von BlackFog.
+    en: >-
+      The university does not state the type and volume of the affected data
+      or the number of people affected. According to the university's update
+      of 3 December 2026, it had not yet been established whether the data
+      published by a third party is genuine. The university names no attacker;
+      the attribution to the Scarlett Group comes from BlackFog.
+actor:
+  name: Scarlett Group
+  attributedBy: Scarlett Group (own claim), as reported by BlackFog
+sources:
+  - title: "Cyber incident updates and support"
+    publisher: University of Liverpool
+    url: https://www.liverpool.ac.uk/incident-response/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: November 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-november-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

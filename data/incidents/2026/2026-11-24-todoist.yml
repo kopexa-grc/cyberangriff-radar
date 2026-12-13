@@ -1,0 +1,83 @@
+id: 2026-11-24-todoist
+organization: todoist
+title:
+  de: Unbefugter Zugriff auf Produktionssysteme und Abfluss von Kontodaten
+  en: Unauthorized access to production systems and export of account data
+summary:
+  de: >-
+    Todoist teilte am 24. November 2026 mit, dass ein Angreifer zwischen dem
+    22. und 23. November 2026 mit gestohlenen Zugangsdaten für das
+    Versionskontrollsystem automatisierte Abläufe in drei Repositories
+    veränderte und weitere Zugangsdaten erlangte. Nach Angaben des
+    Unternehmens übernahm er das Arbeitskonto eines Beschäftigten, erhielt
+    Zugriff auf die Cloud-Infrastruktur und die Produktionsdatenbanken und
+    lud Kontodatensätze mit E-Mail-Adressen, älteren Passwort-Hashes und
+    Erstellungsdaten herunter. Außerdem fragte er gezielt Konto-Token ab,
+    durchsuchte Inhalte nach Zugangsdaten und griff auf verbundene
+    Outlook-Postfächer zu. Die Untersuchung ergab nach Angaben des
+    Unternehmens keine Änderungen am Anwendungscode. Todoist sicherte die
+    betroffenen Konten und benachrichtigte die betroffenen Kunden per E-Mail.
+  en: >-
+    Todoist announced on 24 November 2026 that between 22 and 23 November
+    2026 an attacker used a stolen credential for the version control system
+    to modify automated workflows in three repositories and obtained further
+    credentials. According to the company, the attacker took over an
+    employee's work account, gained access to the cloud infrastructure and
+    the production databases and downloaded account records containing email
+    addresses, legacy password hashes and account creation dates. The
+    attacker also ran targeted queries for account tokens, searched content
+    for credentials and accessed connected Outlook mailboxes. According to the
+    company, the investigation found no changes to application code. Todoist
+    secured the affected accounts and notified the affected customers by
+    email.
+disclosedOn: "2026-11-24"
+occurred:
+  from: "2026-11-22"
+  to: "2026-11-23"
+attackTypes: [unauthorized-access, data-breach]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Todoist nennt nur ungefähre Anteile der Nutzer: etwa 6 % mit
+      E-Mail-Adresse, älterem Passwort-Hash (Salted SHA1) und
+      Erstellungsdatum des Kontos; etwa 0,003 % mit API-Token und
+      Slack-Integrations-Token; etwa 0,001 % mit durchsuchten Inhalten, die
+      Zugangsdaten ähneln; etwa 0,001 % mit verbundenen Outlook-Konten
+      (Betreff, Absender, die ersten 255 Zeichen und Angaben zu Anhängen).
+      Absolute Zahlen nennt das Unternehmen nicht. Hinweise auf Anmeldungen
+      des Angreifers in den Konten mit älterem Passwort-Hash gibt es nach
+      Angaben des Unternehmens nicht. Woher die gestohlenen Zugangsdaten
+      stammen, ist nach Angaben des Unternehmens nicht bekannt.
+    en: >-
+      Todoist states only approximate shares of users: about 6% with email
+      address, legacy password hash (salted SHA1) and account creation date;
+      about 0.003% with API tokens and Slack integration tokens; about 0.001%
+      with searched content resembling credentials; about 0.001% with
+      connected Outlook accounts (subject, sender, the first 255 characters
+      and attachment metadata). The company gives no absolute numbers.
+      According to the company, there is no sign that the attacker signed in
+      to the accounts with legacy password hashes. According to the company,
+      the origin of the stolen credential is not known.
+sources:
+  - title: "Security incident in November 2026"
+    publisher: Todoist
+    url: https://www.todoist.com/help/todoist/get-started/security-incident-in-november-2026-cG0EIACNU
+    kind: organization
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheitsvorfall bei Todoist (22./23. Nov. 2026)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/25/sicherheitsvorfall-bei-todoist-22-23-nov-2026/
+    kind: media
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-13"
+  - title: "Todoist: Sicherheitsvorfall betrifft Kundendaten und ältere Passwort-Hashes"
+    publisher: Caschys Blog
+    url: https://stadt-bremerhaven.de/todoist-sicherheitsvorfall-betrifft-kundendaten-und-aeltere-passwort-hashes/
+    kind: media
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

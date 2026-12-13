@@ -1,0 +1,85 @@
+id: 2026-10-21-magasin-du-nord
+organization: magasin-du-nord
+title:
+  de: Unbefugter Zugriff auf IT-Systeme und Abfluss von Beschäftigtendaten
+  en: Unauthorized access to IT systems and leak of employee data
+summary:
+  de: >-
+    Die dänische Warenhauskette Magasin teilte laut der Nachrichtenagentur
+    Ritzau am 21. Oktober 2026 mit, dass Unbefugte Zugriff auf Teile ihrer
+    IT-Systeme erlangt hatten, und warnte die Mitglieder ihres Kundenclubs
+    Goodie. Das Unternehmen hatte die unbefugte Aktivität demnach am 18.
+    Oktober 2026 entdeckt. Anfang November bestätigte Magasin laut Ritzau,
+    dass vertrauliche Informationen über aktuelle und frühere Beschäftigte
+    betroffen sind; Hinweise auf einen Abfluss von Kundendaten fand die
+    Untersuchung des Unternehmens nicht. Am 1. Dezember 2026 erklärte Magasin
+    laut Ritzau, dass mehr frühere Beschäftigte betroffen sind als zuvor
+    angegeben. Der Vorfall wurde der dänischen Datenschutzbehörde
+    Datatilsynet gemeldet.
+  en: >-
+    According to the news agency Ritzau, the Danish department store chain
+    Magasin stated on 21 October 2026 that unauthorized persons had gained
+    access to parts of its IT systems, and warned the members of its Goodie
+    loyalty club. According to the reports, the company had detected the
+    unauthorized activity on 18 October 2026. In early November, Magasin
+    confirmed according to Ritzau that confidential information about current
+    and former employees is affected; the company's investigation found no
+    evidence that customer data was leaked. On 1 December 2026, Magasin said
+    according to Ritzau that more former employees are affected than
+    previously stated. The incident was reported to the Danish data protection
+    authority Datatilsynet.
+disclosedOn: "2026-10-21"
+occurred:
+  from: "2026-10"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Beschäftigten nennen die Quellen nicht.
+      Betroffen sein können laut Ritzau je nach Person CPR-Nummern, Angaben
+      aus der Personalakte, Gehalts- und Bonusdaten, Steuerunterlagen,
+      Bankdaten, Krankheitsdaten, Gewerkschaftsangelegenheiten sowie Kopien
+      von Ausweisdokumenten und Fotos. Wie die Angreifer in die Systeme
+      gelangten, war Anfang November noch nicht geklärt. Eine eigene
+      Mitteilung von Magasin lag bei der Prüfung nicht vor; die Angaben des
+      Unternehmens sind über Ritzau-Meldungen in der Copenhagen Post belegt.
+      Laut BlackFog reklamierte eine Gruppe namens Majinahanashi den Angriff
+      für sich; die Ritzau-Meldungen nennen keinen Angreifer.
+    en: >-
+      The sources do not state the number of affected employees. According to
+      Ritzau, depending on the person, CPR numbers, personnel file
+      information, salary and bonus details, tax records, banking
+      information, illness records, trade union matters and copies of identity
+      documents and photographs may be affected. How the attackers got into
+      the systems had not yet been established in early November. A statement
+      published by Magasin itself was not available at the time of review; the
+      company's statements are documented via Ritzau reports in The Copenhagen
+      Post. According to BlackFog, a group called Majinahanashi claimed the
+      attack; the Ritzau reports name no attacker.
+sources:
+  - title: "Magasin data breach potentially exposes customer details"
+    publisher: The Copenhagen Post
+    url: https://cphpost.dk/2026-10-21/news/round-up/magasin-data-breach-exposes-customer-details/
+    kind: media
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+  - title: "Magasin confirms employee data breach but finds no evidence of customer data leak"
+    publisher: The Copenhagen Post
+    url: https://cphpost.dk/2026-11-04/news/round-up/magasin-confirms-employee-data-breach-but-finds-no-evidence-of-customer-data-leak/
+    kind: media
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+  - title: "Magasin identifies more former employees affected by October data breach"
+    publisher: The Copenhagen Post
+    url: https://cphpost.dk/2026-12-02/news/round-up/magasin-identifies-more-former-employees-affected-by-october-data-breach/
+    kind: media
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: November 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-november-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

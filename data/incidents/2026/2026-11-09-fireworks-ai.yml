@@ -1,0 +1,70 @@
+id: 2026-11-09-fireworks-ai
+organization: fireworks-ai
+title:
+  de: Unbefugter Zugriff auf Entwicklungsrechner bei einem Cloud-Anbieter und auf Kundendaten
+  en: Unauthorized access to development machines at a cloud provider and to customer data
+summary:
+  de: >-
+    Fireworks AI teilte am 9. November 2026 in einer Aktualisierung seines
+    Sicherheitshinweises mit, dass ein externer Cloud-Anbieter, bei dem
+    Entwicklungsrechner des Unternehmens liefen, am 23. Oktober 2026 einen
+    Sicherheitsvorfall hatte. Am 24. Oktober erreichte eine unbefugte Partei
+    darüber Entwicklungsrechner von Fireworks und führte eine nicht
+    autorisierte Rechenlast aus. Am 17. November 2026 beschrieb das
+    Unternehmen dies als zweiten, getrennten Vorfall vom 23. bis zum 30.
+    Oktober 2026, bei dem auch ein Teil der Produktivsysteme erreicht wurde.
+    Nach Angaben des Unternehmens wurden Konto- und Abrechnungsinformationen
+    aller vor dem 30. Oktober angelegten Konten abgerufen sowie bei einer
+    kleinen Zahl von Kunden Datensätze, Modelle oder Secrets.
+  en: >-
+    Fireworks AI stated on 9 November 2026 in an update to its security
+    bulletin that a third-party cloud provider hosting the company's
+    development machines had experienced a security incident on 23 October
+    2026. On 24 October, an unauthorized party used it to reach Fireworks
+    development machines and ran an unauthorized workload. On 17 November
+    2026, the company described this as a second, separate incident from 23
+    to 30 October 2026, in which part of its production systems was also
+    reached. According to the company, account and billing information for
+    all accounts created before 30 October was accessed and, for a small
+    number of customers, datasets, models or secrets.
+disclosedOn: "2026-11-09"
+occurred:
+  from: "2026-10-23"
+  to: "2026-10-30"
+attackTypes: [unauthorized-access, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Fireworks nennt weder die Zahl der betroffenen Konten noch den
+      Cloud-Anbieter. Die Abrechnungsinformationen enthalten nach Angaben des
+      Unternehmens keine Zahlungskartennummern, die Fireworks nicht speichert.
+      Laut The Hacker News gehören zu den betroffenen Daten
+      Ressourcen-Metadaten, Rechnungs- und Lieferadressen, Rechnungs- und
+      Zahlungsverlauf sowie bei bestimmten Kunden unvollständige
+      Modellgewichte und Datensätze. Der Vorfall ist nach Angaben des
+      Unternehmens eingedämmt und behoben. Der erste Vorfall vom 3. August
+      bis zum 7. Oktober 2026 ist ein eigener Eintrag.
+    en: >-
+      Fireworks states neither the number of affected accounts nor the cloud
+      provider. According to the company, the billing information does not
+      include payment card numbers, which Fireworks does not store. According
+      to The Hacker News, the affected data includes resource metadata,
+      billing and shipping addresses, invoice and payment history and, for
+      certain customers, incomplete model weights and datasets. According to
+      the company, the incident is contained and remediated. The first
+      incident from 3 August to 7 October 2026 is a record of its own.
+sources:
+  - title: "Fireworks October 2026 security incident (Security bulletins, mit Aktualisierungen vom 9. und 17. November 2026)"
+    publisher: Fireworks AI
+    url: https://fireworks.ai/security/bulletins/october-2026-security-incident-update
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Fireworks AI Breach Widens to Expose Customer Billing Data and Model Weights"
+    publisher: The Hacker News
+    url: https://thehackernews.com/2026/11/fireworks-ai-breach-widens-to-expose.html
+    kind: media
+    publishedOn: "2026-11-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

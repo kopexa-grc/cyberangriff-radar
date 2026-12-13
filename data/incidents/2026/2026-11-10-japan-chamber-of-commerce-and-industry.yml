@@ -1,0 +1,59 @@
+id: 2026-11-10-japan-chamber-of-commerce-and-industry
+organization: japan-chamber-of-commerce-and-industry
+title:
+  de: Unbefugter Zugriff auf das Verwaltungssystem für Online-Prüfungen
+  en: Unauthorized access to the management system for online examinations
+summary:
+  de: >-
+    Die Japanische Industrie- und Handelskammer (Japan Chamber of Commerce and
+    Industry) teilte am 10. November 2026 mit, dass auf einen externen Server
+    mit dem Verwaltungssystem ihrer Online-Prüfungen unbefugt zugegriffen
+    wurde. Nach Angaben der Kammer wurde am 1. November 2026 ein
+    Schadprogramm auf dem System abgelegt; der Zugriff wurde am 4. November
+    festgestellt, die Datei gelöscht und am selben Tag ein Sicherheitspatch
+    eingespielt. Möglicherweise abgeflossen sind Namen, Geschlecht,
+    Geburtsdaten, Prüfungsergebnisse und Punktzahlen sowie freiwillig
+    angegebene E-Mail-Adressen, Telefonnummern und Anschriften von
+    Prüfungsteilnehmern aus dem Zeitraum vom 1. April 2022 bis zum 4. November
+    2026. Einen tatsächlichen Abfluss oder Missbrauch der Daten hat die Kammer
+    nach eigenen Angaben bisher nicht festgestellt. Sie meldete den Vorfall am
+    9. November der japanischen Datenschutzbehörde.
+  en: >-
+    The Japan Chamber of Commerce and Industry announced on 10 November 2026
+    that an external server running the management system of its online
+    examinations had been accessed without authorization. According to the
+    chamber, a malicious program was placed on the system on 1 November 2026;
+    the access was detected on 4 November, the file was deleted and a security
+    patch was applied the same day. Names, gender, dates of birth, exam
+    results and scores as well as optionally provided email addresses, phone
+    numbers and addresses of examinees from the period from 1 April 2022 to
+    4 November 2026 may have been leaked. According to the chamber, no actual
+    leak or misuse of the data has been found so far. It reported the incident
+    to Japan's Personal Information Protection Commission on 9 November.
+disclosedOn: "2026-11-10"
+occurred:
+  from: "2026-11-01"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Kammer nennt bis zu rund 980.000 Personen (rund 1,97 Millionen
+      Datensätze), deren Daten möglicherweise abgeflossen sind; ein
+      tatsächlicher Abfluss ist nicht bestätigt. Zahlungsdaten wie
+      Kreditkartendaten sind nach Angaben der Kammer nicht enthalten. Den
+      Angriffsweg nennt die Mitteilung nicht.
+    en: >-
+      The chamber states up to about 980,000 people (about 1.97 million
+      records) whose data may have been leaked; an actual leak is not
+      confirmed. According to the chamber, payment data such as credit card
+      data is not included. The notice does not state how the attackers got
+      in.
+sources:
+  - title: "商工会議所ネット試験管理システムへの不正アクセスによる受験者情報（個人情報）漏えいの可能性について"
+    publisher: Japan Chamber of Commerce and Industry
+    url: https://www.kentei.ne.jp/51816
+    kind: organization
+    publishedOn: "2026-11-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

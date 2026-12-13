@@ -1,0 +1,71 @@
+id: 2026-10-08-hochschulservicezentrum-baden-wuerttemberg
+organization: hochschulservicezentrum-baden-wuerttemberg
+title:
+  de: Cyberangriff mit Schadsoftware auf das Hochschulservicezentrum Baden-Württemberg
+  en: Cyberattack with malware on the Hochschulservicezentrum Baden-Württemberg
+summary:
+  de: >-
+    Das Hochschulservicezentrum Baden-Württemberg (HSZ-BW), das IT-Dienste für
+    die nichtuniversitären Hochschulen sowie Kunst- und Kultureinrichtungen im
+    Land erbringt, meldete am 8. Oktober 2026 einen IT-Sicherheitsvorfall.
+    Nach eigenen Angaben stellte die IT-Abteilung am Abend des 7. Oktober 2026
+    einen Cyberangriff fest; daraufhin wurden alle Systeme offline genommen,
+    die Internetverbindung getrennt und die Telefonanlage deaktiviert. Das
+    Wissenschaftsministerium bestätigte den Angriff laut Staatsanzeiger. Am
+    12. Oktober 2026 teilte das HSZ-BW mit, Angreifer hätten Schadsoftware ins
+    Netzwerk eingeschleust und sich so Zugang zu Daten verschafft. Am 26.
+    Oktober 2026 erklärte es, es seien Daten im Umfang von ca. 1 GB
+    abgeflossen; Netzwerk und Server werden vollständig neu aufgebaut.
+  en: >-
+    The Hochschulservicezentrum Baden-Württemberg (HSZ-BW), which provides IT
+    services for the non-university higher education institutions and for art
+    and cultural institutions in the state, reported an IT security incident
+    on 8 October 2026. According to its own statement, its IT department
+    detected a cyberattack on the evening of 7 October 2026; all systems were
+    then taken offline, the internet connection was cut and the telephone
+    system was deactivated. According to Staatsanzeiger, the science ministry
+    confirmed the attack. On 12 October 2026, HSZ-BW stated that attackers had
+    planted malware in the network and thereby gained access to data. On 26
+    October 2026, it said that about 1 GB of data had flowed out; the network
+    and servers are being completely rebuilt.
+disclosedOn: "2026-10-08"
+occurred:
+  from: "2026-10-07"
+attackTypes: [malware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das HSZ-BW nennt einen Datenabfluss von ca. 1 GB. Die Wahrscheinlichkeit,
+      dass personenbezogene Daten abgeflossen sind, ist nach seinen Angaben
+      sehr klein, lässt sich aber nicht völlig ausschließen. Offenbar konnten
+      die Angreifer nach Angaben des HSZ-BW nur in einen kleinen Teil des
+      Netzes eindringen und dort Dateien verschlüsseln und Daten abgreifen. Die
+      ersten Server für das Campus-Management stehen den Hochschulen nach
+      Angaben des HSZ-BW seit dem 1. Dezember 2026 wieder zur Verfügung. Zu den
+      Kunden gehören laut Staatsanzeiger die Hochschulen für öffentliche
+      Verwaltung in Ludwigsburg und Kehl.
+    en: >-
+      HSZ-BW states a data outflow of about 1 GB. According to HSZ-BW, the
+      probability that personal data flowed out is very small but cannot be
+      ruled out entirely. According to HSZ-BW, the attackers were apparently
+      able to enter only a small part of the network and to encrypt files and
+      obtain data there. According to HSZ-BW, the first servers for campus
+      management have been available to the institutions again since 1 December
+      2026. According to Staatsanzeiger, the customers include the universities
+      of public administration in Ludwigsburg and Kehl.
+sources:
+  - title: "Cyberangriff am HSZ-BW"
+    publisher: Hochschulservicezentrum Baden-Württemberg
+    url: https://hsz-offline.de/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf Hochschulservicezentrum"
+    publisher: Staatsanzeiger
+    url: https://www.staatsanzeiger.de/nachrichten/politik-und-verwaltung/cyberangriff-auf-hochschulservicezentrum/
+    kind: media
+    publishedOn: "2026-10-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

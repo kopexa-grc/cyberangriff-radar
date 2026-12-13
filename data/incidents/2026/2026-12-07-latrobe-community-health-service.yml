@@ -1,0 +1,63 @@
+id: 2026-12-07-latrobe-community-health-service
+organization: latrobe-community-health-service
+title:
+  de: Unbefugter Zugriff auf interne Daten und Veröffentlichung von Klienten- und Beschäftigtendaten
+  en: Unauthorized access to internal data and publication of client and staff data
+summary:
+  de: >-
+    Der australische Gesundheitsdienstleister Latrobe Community Health Service
+    (LCHS) bestätigte einen Cybersicherheitsvorfall, bei dem eine externe
+    Partei unbefugt auf interne Informationen zugegriffen hat. The Nightly
+    führt den Vorfall unter dem 7. Dezember 2026; die früheste datierte
+    Mitteilung auf der Website von LCHS stammt vom 10. Dezember 2026. Nach
+    Angaben von LCHS wurden Daten einiger Personen, die die Dienste nutzen
+    oder dort arbeiten, im Internet veröffentlicht; Art und Umfang werden noch
+    untersucht. Der Vorfall ist nach Angaben der Organisation eingedämmt, die
+    Versorgung der Klienten war nicht beeinträchtigt. LCHS informierte unter
+    anderem das Australian Cyber Security Centre und die Datenschutzbehörde
+    OAIC.
+  en: >-
+    The Australian health provider Latrobe Community Health Service (LCHS)
+    confirmed a cyber security incident in which an external party gained
+    unauthorized access to internal information. The Nightly lists the
+    incident under 7 December 2026; the earliest dated statement on the LCHS
+    website is from 10 December 2026. According to LCHS, data relating to some
+    people who use or work in its services was published online; the nature
+    and extent are still being investigated. According to the organization,
+    the incident is contained and client care was not disrupted. LCHS notified
+    the Australian Cyber Security Centre and the privacy regulator OAIC, among
+    others.
+disclosedOn: "2026-12-07"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      LCHS nennt keine Zahl der Betroffenen und keinen Zeitpunkt des Zugriffs.
+      In den veröffentlichten Daten fand LCHS nach eigenen Angaben keine
+      Bankverbindungen. Laut The Nightly behauptet die Gruppe 2027 Dataleaks,
+      Hunderte Gesundheitsdaten von Klienten, Gehaltsdaten von Beschäftigten
+      und ältere Datensätze mit Geburtsdaten zu besitzen; LCHS nennt keine
+      Gruppe und bestätigt diese Angaben nicht.
+    en: >-
+      LCHS states neither a number of people affected nor the time of the
+      access. According to LCHS, its review of the published data found no
+      bank account details. According to The Nightly, the group 2027 Dataleaks
+      claims to hold hundreds of client health records, staff pay information
+      and historical records with dates of birth; LCHS names no group and does
+      not confirm these claims.
+sources:
+  - title: "Cyber security incident at Latrobe Community Health Service"
+    publisher: Latrobe Community Health Service
+    url: https://www.lchs.com.au/updates/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Listed: Every Australian business hacked in the last six months — and what personal data was stolen"
+    publisher: The Nightly
+    url: https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,74 @@
+id: 2026-10-26-frontline-education
+organization: frontline-education
+title:
+  de: Unbefugter Zugriff auf Daten von Schulbeschäftigten und Schülern
+  en: Unauthorized access to data of school employees and students
+summary:
+  de: >-
+    Frontline Education, ein Anbieter von Software für Schulverwaltungen,
+    machte am 26. Oktober 2026 einen Sicherheitsvorfall vom August 2026
+    bekannt, der die Produkte Frontline Central und School Health Management
+    betrifft. Nach Angaben des Unternehmens ermöglichte eine Schwachstelle in
+    einem Softwareprodukt eines Drittanbieters den unbefugten Zugriff auf
+    einen Teil der Umgebung; der Vorfall wurde am 14. August 2026 entdeckt,
+    der letzte Tag unbefugter Aktivität war der 15. August 2026. Betroffen
+    sein können je nach Person Sozialversicherungsnummern, Geburtsdaten,
+    Führerschein-, Pass- und andere Ausweisnummern, Medicaid-Kennungen und
+    Schülerkennungen. Laut SecurityWeek meldete Frontline der
+    Generalstaatsanwaltschaft von Indiana 3.085.266 betroffene Personen.
+  en: >-
+    Frontline Education, a provider of school administration software,
+    disclosed on 26 October 2026 a security incident of August 2026 that
+    involves the products Frontline Central and School Health Management.
+    According to the company, a vulnerability in a third-party software
+    product allowed unauthorized access to a portion of the environment; the
+    incident was identified on 14 August 2026, and the last day of
+    unauthorized activity was 15 August 2026. Depending on the person, Social
+    Security numbers, dates of birth, driver's license, passport and other
+    government ID numbers, Medicaid IDs and student IDs may be affected.
+    According to SecurityWeek, Frontline reported 3,085,266 affected people
+    to the Indiana Attorney General's Office.
+disclosedOn: "2026-10-26"
+occurred:
+  from: "2026-08"
+  to: "2026-08-15"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  peopleAffected: 3085266
+  note:
+    de: >-
+      Die Mitteilung des Unternehmens nennt keine Zahl. Die Zahl von 3.085.266
+      Personen stammt laut SecurityWeek aus der Meldung an die
+      Generalstaatsanwaltschaft von Indiana; frühere Meldungen an fünf andere
+      Bundesstaaten ergaben zusammen 1.298.917 Personen. Das betroffene
+      Drittanbieterprodukt nennt Frontline nicht. Dem Unternehmen ist nach
+      eigenen Angaben kein Missbrauch der Daten bekannt.
+    en: >-
+      The company's notice gives no figure. According to SecurityWeek, the
+      figure of 3,085,266 people comes from the filing with the Indiana
+      Attorney General's Office; earlier filings with five other states
+      totalled 1,298,917 people. Frontline does not name the third-party
+      product concerned. The company says it is not aware of any misuse of
+      the data.
+sources:
+  - title: "Frontline Education Notice of Data Breach"
+    publisher: Frontline Education
+    url: https://www.frontlineeducation.com/news/frontline-education-notice-of-data-breach/
+    kind: organization
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+  - title: "Over 3 Million People Hit by Frontline Education Data Breach"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/3-million-people-hit-by-frontline-education-data-breach/
+    kind: media
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-13"
+  - title: "Frontline Education Data Breach Impacts Over 1.3 Million"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/frontline-education-data-breach-impacts-over-1-3-million/
+    kind: media
+    publishedOn: "2026-11-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,58 @@
+id: 2026-10-17-abcbank
+organization: abcbank
+title:
+  de: Unbefugter Zugriff auf Online-Banking-Systeme der abcbank bei einem IT-Dienstleister
+  en: Unauthorized access to online banking systems of abcbank at an IT service provider
+summary:
+  de: >-
+    Am 17. Oktober 2026 machte ein Leser von Borns IT- und Windows-Blog eine
+    Kunden-E-Mail der abcbank öffentlich. Danach griffen Unbefugte im Rahmen
+    eines Cyberangriffs auf einzelne Systemkomponenten bei einem
+    IT-Dienstleister für das Online-Banking zu. Laut der zitierten E-Mail
+    kam es zu einem Zugriff auf einzelne Informationen wie Mobilfunknummern,
+    Konten und Zahlungen sind nicht betroffen. Kunden müssen bei der Anmeldung
+    ein neues Passwort vergeben; die zuständigen Behörden sind laut der E-Mail
+    informiert. Den IT-Dienstleister nennt die E-Mail nicht.
+  en: >-
+    On 17 October 2026, a reader of Borns IT- und Windows-Blog made public a
+    customer email from abcbank. According to it, unauthorized parties
+    accessed individual system components at an IT service provider for online
+    banking in the course of a cyberattack. According to the quoted email,
+    individual pieces of information such as mobile phone numbers were
+    accessed, and accounts and payments are not affected. Customers have to
+    set a new password when logging in; according to the email, the competent
+    authorities have been informed. The email does not name the IT service
+    provider.
+disclosedOn: "2026-10-17"
+attackTypes: [unauthorized-access, data-breach]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Einzige Quelle ist ein Blogbeitrag, der Angaben von Lesern wiedergibt;
+      auf der Website der Bank stand laut dem Leser nichts zu dem Vorfall. Den
+      Zeitpunkt des Angriffs nennt die E-Mail nicht. Nach Angaben des Lesers
+      war die Anmeldung im Online-Banking drei Tage lang nicht möglich; laut
+      der E-Mail sind die Dienste wieder verfügbar. Ein weiterer Leser
+      berichtete am 19. Oktober 2026 nach einem Telefonat mit der Bank, es
+      solle eine Liste mit Daten abgeflossen sein; welche Daten, stehe noch
+      nicht fest.
+    en: >-
+      The only source is a blog post relaying information from readers;
+      according to the reader, the bank's website said nothing about the
+      incident. The email does not state when the attack took place. According
+      to the reader, logging in to online banking was impossible for three
+      days; according to the email, the services are available again. Another
+      reader reported on 19 October 2026, after a phone call with the bank,
+      that a list of data was said to have been taken; which data had not yet
+      been determined.
+sources:
+  - title: "Cyberangriff auf abc Bank; ConnectWise Cloud Backup-Kompromittierung"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/10/18/cyberangriff-auf-abc-bank-connectwise-cloud-backup-kompromittierung/
+    kind: media
+    publishedOn: "2026-10-18"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

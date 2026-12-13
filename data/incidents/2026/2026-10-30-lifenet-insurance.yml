@@ -1,0 +1,70 @@
+id: 2026-10-30-lifenet-insurance
+organization: lifenet-insurance
+title:
+  de: Unbefugter Zugriff auf ein mit KDDI verbundenes System von Lifenet Insurance
+  en: Unauthorized access to a Lifenet Insurance system linked to KDDI
+summary:
+  de: >-
+    Der japanische Lebensversicherer Lifenet Insurance und der
+    Telekommunikationskonzern KDDI teilten am 30. Oktober 2026 gemeinsam mit,
+    dass ein mit KDDI verbundenes System von Lifenet unbefugt genutzt wurde und
+    dabei Kundendaten aus einem KDDI-System abgeflossen sein könnten. Lifenet
+    stellte den Zugriff nach Angaben der Unternehmen am 23. Oktober 2026 fest
+    und meldete ihn am selben Tag an KDDI; KDDI sperrte am Folgetag den
+    Zugriffsweg. Nach dem Stand der Untersuchung könnte ein Dritter über eine
+    Schwachstelle in einer Funktion des Lifenet-Systems einen Teil der
+    Kundendaten erlangt haben. Passwörter, Kreditkarten- und Kontodaten sowie
+    Versicherungsvertragsdaten von Lifenet sind nach Angaben der Unternehmen
+    nicht betroffen. Lifenet nahm Teile des Angebots „au no Seimei Hoken“,
+    darunter die Antragsannahme, in Wartung.
+  en: >-
+    The Japanese life insurer Lifenet Insurance and the telecommunications
+    group KDDI jointly announced on 30 October 2026 that a Lifenet system
+    linked to KDDI had been accessed without authorization and that customer
+    data from a KDDI system may have been leaked. According to the companies,
+    Lifenet detected the access on 23 October 2026 and reported it to KDDI on
+    the same day; KDDI blocked the access path the following day. Based on the
+    investigation so far, a third party may have obtained part of the customer
+    data through a vulnerability in a function of the Lifenet system.
+    According to the companies, passwords, credit card and bank account data
+    and Lifenet's insurance contract data are not affected. Lifenet placed
+    parts of the "au no Seimei Hoken" offering, including the acceptance of
+    applications, under maintenance.
+disclosedOn: "2026-10-30"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Mitteilung führt möglicherweise abgeflossene KDDI-Kundendaten in
+      sechs Gruppen auf: 4.524, 226, 8.434, 3.662, 4.888 und 807 Datensätze mit
+      unterschiedlichen Kombinationen aus Name, Postleitzahl, Telefonnummer,
+      E-Mail-Adresse und Mitgliedskennung; eine Gesamtzahl nennt sie nicht. Bei
+      einem Teil der Kunden könnten auch Geschlecht und Geburtsdatum betroffen
+      sein. Ein Missbrauch der Daten war zum Zeitpunkt der Mitteilung nicht
+      festgestellt.
+    en: >-
+      The notice lists possibly leaked KDDI customer data in six groups: 4,524,
+      226, 8,434, 3,662, 4,888 and 807 records with different combinations of
+      name, postal code, telephone number, email address and member identifier;
+      it gives no total. For some customers, gender and date of birth may also
+      be affected. No misuse of the data had been identified at the time of
+      the notice.
+related:
+  - organization: kddi
+    role: partner
+sources:
+  - title: "ライフネット生命の一部システムへの不正アクセスによる KDDI お客さま情報の漏えいの可能性について"
+    publisher: KDDI / Lifenet Insurance
+    url: https://www.lifenet-seimei.co.jp/shared/pdf/202610-30-news.pdf
+    kind: organization
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+  - title: "2026年10月のサイバー攻撃・情報漏えい事案まとめ"
+    publisher: サイバーセキュリティ総研
+    url: https://cybersecurity-info.com/column/cyber-incidents-2026-10-summary/
+    kind: media
+    publishedOn: "2026-11-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

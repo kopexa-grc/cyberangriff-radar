@@ -1,0 +1,102 @@
+id: 2026-10-25-igreks
+organization: igreks
+title:
+  de: Unbefugter Zugriff auf den Portalserver des Newsletter-Dienstes Y-mail und Phishing-Versand über Kundenumgebungen
+  en: Unauthorized access to the portal server of the newsletter service Y-mail and phishing emails sent via customer environments
+summary:
+  de: >-
+    Am 24. Oktober 2026 griffen Dritte unbefugt auf den Server der
+    Portalseite des Newsletter-Dienstes Y-mail (ワイメール) des japanischen
+    Anbieters Igreks zu. Nach dem Untersuchungsbericht des Unternehmens vom
+    24. November 2026 erlangten die Angreifer dort die Zugangsdaten eines für
+    alle Kundenumgebungen gemeinsamen Verwaltungskontos und meldeten sich
+    damit mutmaßlich in Versandumgebungen von Kunden an. Aus den
+    Kundenumgebungen wurden nach Angaben von Igreks insgesamt 1.915.856
+    mutmaßliche Phishing-E-Mails versendet; bei 21.832 Datensätzen mit Name
+    und E-Mail-Adresse besteht die Möglichkeit eines Abflusses. Öffentlich
+    wurde der Vorfall am 25. Oktober 2026 durch den Kunden Daito Kaihatsu
+    (Katashina Kogen), über dessen Umgebung Phishing-E-Mails an rund 30.800
+    Adressen gingen. Igreks sperrte am 24. Oktober das Verwaltungskonto in
+    allen Kundenumgebungen und schaltete deren Server ab.
+  en: >-
+    On 24 October 2026, third parties gained unauthorized access to the server
+    of the portal site of the newsletter service Y-mail (ワイメール) run by the
+    Japanese provider Igreks. According to the company's investigation report
+    of 24 November 2026, the attackers obtained there the credentials of an
+    administrative account shared by all customer environments and presumably
+    used them to log in to customers' delivery environments. According to
+    Igreks, a total of 1,915,856 suspected phishing emails were sent from the
+    customer environments; for 21,832 records with name and email address
+    there is a possibility of a leak. The incident became public on 25 October
+    2026 through the customer Daito Kaihatsu (Katashina Kogen), via whose
+    environment phishing emails went to about 30,800 addresses. On 24 October,
+    Igreks disabled the administrative account in all customer environments
+    and shut down their servers.
+disclosedOn: "2026-10-25"
+occurred:
+  from: "2026-10-24"
+  to: "2026-10-24"
+attackTypes: [unauthorized-access, account-takeover, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  recordsAffected: 21832
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      21.832 ist laut Igreks die Zahl der Datensätze in Kundenumgebungen, bei
+      denen ein Abfluss personenbezogener Daten möglich ist (Name,
+      E-Mail-Adresse; je Kundenumgebung ohne Dubletten summiert); ein Abfluss
+      dieser Daten ist nicht bestätigt. Bestätigt ist die Entwendung von Daten
+      einer Testdatenbank des Portalservers, darunter Hostnamen von
+      Kundenumgebungen, sowie der Zugangsdaten des Verwaltungskontos. Die
+      1.915.856 mutmaßlichen Phishing-E-Mails gingen an 1.349.857 Empfänger;
+      zusätzlich wurden 3.418 Phishing-E-Mails direkt vom Portalserver
+      versendet. Das Eindringen über eine Schwachstelle der
+      Anwendungssoftware des Portals hält Igreks für sehr wahrscheinlich,
+      aber nicht für gesichert. Die Zahl der betroffenen Kunden nennt der
+      Bericht nicht. Bei Daito Kaihatsu wurden Daten von 253 Kunden
+      möglicherweise eingesehen.
+    en: >-
+      According to Igreks, 21,832 is the number of records in customer
+      environments for which a leak of personal data is possible (name, email
+      address; summed per customer environment without duplicates); a leak of
+      this data is not confirmed. What is confirmed is the removal of data
+      from a test database of the portal server, including host names of
+      customer environments, and of the credentials of the administrative
+      account. The 1,915,856 suspected phishing emails went to 1,349,857
+      recipients; in addition, 3,418 phishing emails were sent directly from
+      the portal server. Igreks considers intrusion via a vulnerability in
+      the portal's application software highly likely but not certain. The
+      report does not state the number of affected customers. At Daito
+      Kaihatsu, data of 253 customers may have been viewed.
+related:
+  - organization: daito-kaihatsu
+    role: customer
+sources:
+  - title: "ワイメールのポータルサイトへの不正アクセスに関する調査のご報告"
+    publisher: Igreks
+    url: https://igreks.jp/wp-content/uploads/2026/10/1_%E3%83%AF%E3%82%A4%E3%83%A1%E3%83%BC%E3%83%AB%E3%81%AE%E3%83%9D%E3%83%BC%E3%82%BF%E3%83%AB%E3%82%B5%E3%82%A4%E3%83%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%AA%BF%E6%9F%BB%E3%81%AE%E3%81%94%E5%A0%B1%E5%91%8A.pdf
+    kind: organization
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+  - title: "本件に関する調査報告書につきまして"
+    publisher: Igreks
+    url: https://igreks.jp/archives/1006
+    kind: organization
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+  - title: "【お詫びとご報告】当社メールマガジン配信サービスを悪用した不審なメールについて"
+    publisher: Daito Kaihatsu (Katashina Kogen)
+    url: https://katashinakogen.co.jp/20261025topics/
+    kind: related-party
+    publishedOn: "2026-10-25"
+    accessedOn: "2026-12-13"
+  - title: "【調査結果のご報告】当社メールマガジン配信サービスを悪用した不審なメールについて"
+    publisher: Daito Kaihatsu (Katashina Kogen)
+    url: https://katashinakogen.co.jp/20261030topics/
+    kind: related-party
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,65 @@
+id: 2026-11-12-axa-general-insurance-japan
+organization: axa-general-insurance-japan
+title:
+  de: Unbefugter Zugriff auf das Kundenportal MyAXA
+  en: Unauthorized access to the MyAXA customer portal
+summary:
+  de: >-
+    Der japanische Versicherer AXA General Insurance teilte am 12. November
+    2026 mit, dass Dritte unbefugt auf sein Kundenportal MyAXA zugegriffen
+    haben. Nach Angaben des Unternehmens wurden am 9. November 2026 gegen
+    8:30 Uhr verdächtige Zugriffe festgestellt und um 10:53 Uhr gesperrt; das
+    Portal wurde vorübergehend abgeschaltet und am 12. November wieder in
+    Betrieb genommen. In einer zweiten Mitteilung vom 13. November nannte das
+    Unternehmen rund 597.000 betroffene Datensätze mit Namen, Anschriften,
+    Geburtsdaten, E-Mail-Adressen und Telefonnummern. Kreditkartendaten sind
+    nach Angaben des Unternehmens nicht enthalten. Ursache und Umfang werden
+    noch untersucht; die zuständigen Behörden wurden informiert.
+  en: >-
+    The Japanese insurer AXA General Insurance announced on 12 November 2026
+    that third parties had gained unauthorized access to its customer portal
+    MyAXA. According to the company, suspicious access was detected on
+    9 November 2026 at about 8:30 a.m. and blocked at 10:53 a.m.; the portal
+    was temporarily taken offline and resumed on 12 November. In a second
+    notice of 13 November, the company stated about 597,000 affected records
+    containing names, addresses, dates of birth, email addresses and phone
+    numbers. According to the company, credit card data is not included. The
+    cause and scope are still under investigation; the competent authorities
+    were informed.
+disclosedOn: "2026-11-12"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt rund 597.000 Datensätze; die Zahl ist gerundet.
+      Die zweite Mitteilung spricht insgesamt von einem bestätigten Abfluss
+      von Kundendaten, bezeichnet die MyAXA-Daten aber als möglicherweise
+      abgeflossen. Dieselbe Mitteilung nennt einen weiteren, getrennten
+      unbefugten Zugriff beim Pannenhilfe-Dienstleister Prestige Core
+      Solution (am 29. Oktober 2026 festgestellt), bei dem Daten von
+      AXA-Kunden abgeflossen sind; er ist in der Zahl nicht enthalten und
+      nicht Gegenstand dieses Eintrags.
+    en: >-
+      The company states about 597,000 records; the figure is rounded. The
+      second notice speaks overall of a confirmed leak of customer data but
+      describes the MyAXA data as possibly leaked. The same notice mentions a
+      further, separate unauthorized access at the roadside assistance
+      contractor Prestige Core Solution (detected on 29 October 2026) in
+      which data of AXA customers was taken; it is not included in the figure
+      and is not covered by this record.
+sources:
+  - title: "当社のお客さま専用マイページ「MyAXA」への不正アクセスに関するお知らせ（第1報）"
+    publisher: AXA General Insurance
+    url: https://www.axa-direct.co.jp/company/official_info/announce/2026/261112.html
+    kind: organization
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+  - title: "当社のお客さま専用マイページ「MyAXA」およびロードサービス委託先への不正アクセスに伴うお客さまの情報漏洩に関するお詫びとお知らせ（第2報）"
+    publisher: AXA General Insurance
+    url: https://www.axa-direct.co.jp/company/official_info/announce/2026/261113.html
+    kind: organization
+    publishedOn: "2026-11-13"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

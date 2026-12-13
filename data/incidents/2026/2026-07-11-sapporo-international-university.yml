@@ -1,0 +1,73 @@
+id: 2026-07-11-sapporo-international-university
+organization: sapporo-international-university
+title:
+  de: Übernahme mehrerer E-Mail-Konten der Sapporo International University nach Phishing
+  en: Takeover of several email accounts of Sapporo International University after phishing
+summary:
+  de: >-
+    Die Sapporo International University teilte am 11. Juli 2026 mit, dass
+    mehrere E-Mail-Konten übernommen und missbraucht wurden. Nach Angaben der
+    Universität erhielten Studierende und Beschäftigte ab dem 9. Juli 2026
+    Phishing-Mails und gaben ihre Zugangsdaten auf einer gefälschten Seite
+    ein; über die Konten wurden anschließend in großer Zahl Phishing-Mails an
+    Empfänger innerhalb und außerhalb der Universität versandt. Die
+    Universität sperrte die betroffenen Konten und sagte für den 13. und 14.
+    Juli 2026 alle Lehrveranstaltungen ab. Im Abschlussbericht vom 14. Oktober
+    2026 erklärte sie, dass auf einzelne Postfächer unbefugt zugegriffen,
+    verdächtige Dateien abgelegt und Freigabeeinstellungen geändert wurden;
+    ein Abfluss personenbezogener Daten sei nicht festgestellt worden. Die
+    Passwörter aller Studierenden und Beschäftigten wurden zurückgesetzt und
+    die Mehr-Faktor-Authentifizierung wurde verpflichtend.
+  en: >-
+    Sapporo International University announced on 11 July 2026 that several
+    email accounts had been taken over and misused. According to the
+    university, students and staff received phishing emails from 9 July 2026
+    and entered their credentials on a fake site; the accounts were then used
+    to send large numbers of phishing emails to recipients inside and outside
+    the university. The university suspended the affected accounts and
+    cancelled all classes on 13 and 14 July 2026. In its final report of
+    14 October 2026, it stated that some mailboxes had been accessed without
+    authorization, suspicious files had been placed and sharing settings had
+    been changed; no leak of personal data had been found. The passwords of
+    all students and staff were reset and multi-factor authentication was
+    made mandatory.
+disclosedOn: "2026-07-11"
+occurred:
+  from: "2026-07-09"
+attackTypes: [account-takeover]
+vector: phishing
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Universität spricht von mehreren Konten und nennt keine Zahl; auch
+      die Zahl der versandten Mails nennt sie nicht. Alle Lehrveranstaltungen
+      am 13. und 14. Juli 2026 fielen aus. Ein Abfluss personenbezogener Daten
+      wurde nach Angaben der Universität bis zum 14. Oktober 2026 nicht
+      festgestellt.
+    en: >-
+      The university speaks of several accounts and gives no figure; it does
+      not state the number of emails sent either. All classes on 13 and
+      14 July 2026 were cancelled. According to the university, no leak of
+      personal data had been found by 14 October 2026.
+sources:
+  - title: "【重要・お詫び】本学関係者を装った不審なメールの送信について（注意喚起）"
+    publisher: Sapporo International University
+    url: https://www.siu.ac.jp/news/detail.html?news=1848
+    kind: organization
+    publishedOn: "2026-07-11"
+    accessedOn: "2026-12-13"
+  - title: "【学生の皆さんへ】不審メールに関する緊急対応について"
+    publisher: Sapporo International University
+    url: https://www.siu.ac.jp/news/detail.html?news=1849
+    kind: organization
+    publishedOn: "2026-07-12"
+    accessedOn: "2026-12-13"
+  - title: "【重要】本学におけるフィッシングメール被害に関する調査結果および対応完了のご報告"
+    publisher: Sapporo International University
+    url: https://www.siu.ac.jp/news/detail.html?news=1960
+    kind: organization
+    publishedOn: "2026-10-14"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

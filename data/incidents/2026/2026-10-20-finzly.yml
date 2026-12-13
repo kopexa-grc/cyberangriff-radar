@@ -1,0 +1,61 @@
+id: 2026-10-20-finzly
+organization: finzly
+title:
+  de: Erpressung des Zahlungsverkehrsdienstleisters Finzly mit Zugangsdaten zur Zahlungsinfrastruktur
+  en: Extortion of payments vendor Finzly with access secrets for its payment infrastructure
+summary:
+  de: >-
+    American Banker berichtete am 20. Oktober 2026, dass die Erpressergruppe
+    n0n damit droht, Zugangsdaten zur Zahlungsinfrastruktur und
+    Cloud-Zugangsschlüssel des US-Zahlungsverkehrsdienstleisters Finzly zu
+    veröffentlichen, falls keine Einigung zustande kommt. Finzly untersuchte
+    den Vorgang laut dem Bericht. Am 30. Oktober 2026 berichtete American
+    Banker, dass die Gruppe Systemschlüssel und Zugangsdaten sowie eine
+    Übersicht der Firewall-Anbindungen von Finzly veröffentlicht hat; die
+    Dateien beschreiben demnach eine direkte Verbindung zur US-Notenbank mit
+    Regeln für FedNow- und FedACH-Verkehr. Die Zahlungsdienste der Federal
+    Reserve waren laut einem Sprecher nicht beeinträchtigt.
+  en: >-
+    American Banker reported on 20 October 2026 that the extortion group n0n
+    is threatening to publish access secrets for the payment infrastructure
+    and cloud access keys of the US payments vendor Finzly if no settlement is
+    reached. According to the report, Finzly was investigating. On 30 October
+    2026, American Banker reported that the group had published system keys
+    and credentials as well as a map of Finzly's firewall connections;
+    according to the report, the files describe a direct link to the Federal
+    Reserve with rules for FedNow and FedACH traffic. According to a
+    spokesperson, Federal Reserve payment services were not impacted.
+disclosedOn: "2026-10-20"
+attackTypes: [data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Eine Bestätigung von Finzly liegt in den Quellen nicht vor; das
+      Unternehmen untersuchte den Vorgang. Wann und wie die Angreifer Zugriff
+      erlangten, nennen die Quellen nicht. Laut American Banker nutzen die elf
+      auf der Website von Finzly genannten Banken und Kreditgenossenschaften
+      eine gemeinsame Anbindung an ACH, Fedwire und FedNow.
+    en: >-
+      The sources contain no confirmation by Finzly; the company was
+      investigating. The sources do not state when or how the attackers gained
+      access. According to American Banker, the eleven banks and credit unions
+      listed on Finzly's website share one connection to ACH, Fedwire and
+      FedNow.
+actor:
+  name: n0n
+  attributedBy: n0n (own claim), as reported by American Banker
+sources:
+  - title: "Extortion group threatens to leak bank vendor's secrets"
+    publisher: American Banker
+    url: https://www.americanbanker.com/news/extortion-group-threatens-to-leak-bank-vendors-secrets
+    kind: media
+    publishedOn: "2026-10-20"
+    accessedOn: "2026-12-13"
+  - title: "Extortion group leaks keys to bank vendor's Fed firewall"
+    publisher: American Banker
+    url: https://www.americanbanker.com/news/extortion-group-leaks-keys-to-bank-vendors-fed-firewall
+    kind: media
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

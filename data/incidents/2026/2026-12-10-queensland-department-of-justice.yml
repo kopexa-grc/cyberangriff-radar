@@ -1,0 +1,76 @@
+id: 2026-12-10-queensland-department-of-justice
+organization: queensland-department-of-justice
+title:
+  de: Unbefugter Zugriff auf Dokumente des Justizministeriums von Queensland
+  en: Unauthorized access to documents of the Queensland Department of Justice
+summary:
+  de: >-
+    Der Minister für Kundendienste und Open Data des australischen
+    Bundesstaats Queensland, Steve Minnikin, machte am 10. Dezember 2026 einen
+    Cybervorfall im Justizministerium (Department of Justice) öffentlich. Nach
+    ersten Untersuchungen ging der Vorfall laut Minister auf einen
+    Phishing-Betrug und menschliches Versagen zurück, nicht auf einen Einbruch
+    in Systeme. Nach Angaben der Regierung von Queensland (Stand 12. Dezember
+    2026) führte der Vorfall vom 9. Dezember zu unbefugtem Zugriff auf etwa
+    11.300 Dokumente, unter anderem des Office of Liquor and Gaming
+    Regulation und der Courts and Tribunal Services, darunter Informationen
+    zu Strafverfahren am Beenleigh Magistrates Court. Die Prüfung der
+    Dokumente dauerte an; das Ministerium kündigte an, Betroffene direkt zu
+    informieren.
+  en: >-
+    The Minister for Customer Services and Open Data of the Australian state of
+    Queensland, Steve Minnikin, made a cyber incident at the Department of
+    Justice public on 10 December 2026. According to the minister, early
+    investigations found that the incident followed a phishing scam and human
+    error and was not a system breach. According to the Queensland Government
+    (as of 12 December 2026), the incident of 9 December led to unauthorized
+    access to approximately 11,300 documents, among others of the Office of
+    Liquor and Gaming Regulation and of Courts and Tribunal Services,
+    including information relating to criminal proceedings at Beenleigh
+    Magistrates Court. The review of the documents was continuing; the
+    department said it would contact affected individuals directly.
+disclosedOn: "2026-12-10"
+occurred:
+  from: "2026-12-09"
+attackTypes: [unauthorized-access, data-breach]
+vector: phishing
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Regierung von Queensland nennt etwa 11.300 Dokumente (Stand 12.
+      Dezember 2026); die Zahl ist gerundet und die Prüfung war nicht
+      abgeschlossen. Davon entfallen 6.682 Dokumente auf das Office of Liquor
+      and Gaming Regulation (überwiegend Angaben zu Sicherheitspersonal,
+      teils mit Fotos) und etwa 3.500 auf die Courts and Tribunal Services.
+      Führerschein- oder Passdokumente wurden laut Regierung nicht als
+      abgerufen festgestellt. Die Zahl betroffener Personen nennt die Quelle
+      nicht.
+    en: >-
+      The Queensland Government states approximately 11,300 documents (as of
+      12 December 2026); the figure is rounded and the review was not
+      complete. Of these, 6,682 documents relate to the Office of Liquor and
+      Gaming Regulation (mainly information about security staff, some with
+      photographs) and about 3,500 to Courts and Tribunal Services. According
+      to the government, no driver licence or passport documents have been
+      identified as having been accessed. The source does not state the number
+      of people affected.
+sources:
+  - title: "Statement from the Minister for Customer Services and Open Data regarding cyber incident"
+    publisher: Queensland Government
+    url: https://statements.qld.gov.au/statements/106626
+    kind: authority
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "Cyber response"
+    publisher: Queensland Government, Department of Customer Services, Open Data and Small and Family Business
+    url: https://www.cdsb.qld.gov.au/news/cyber-incident
+    kind: authority
+    accessedOn: "2026-12-13"
+  - title: "Hacked! Qld's Department of Justice becomes latest cyber attack victim"
+    publisher: Cyber Daily
+    url: https://www.cyberdaily.au/security/14572-hacked-queensland-s-department-of-justice-becomes-latest-cyber-attack-victim
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

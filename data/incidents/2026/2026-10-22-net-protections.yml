@@ -1,0 +1,51 @@
+id: 2026-10-22-net-protections
+organization: net-protections
+title:
+  de: Unbefugter Zugriff auf den Zahlungsdienst NP Atobarai
+  en: Unauthorized access to the payment service NP Atobarai
+summary:
+  de: >-
+    Net Protections teilte am 22. Oktober 2026 mit, dass ein Dritter auf einen
+    Teil der personenbezogenen Kundendaten des Zahlungsdienstes NP Atobarai
+    (Kauf auf Rechnung) zugegriffen hat. Nach Angaben des Unternehmens wurden
+    maschinell und fortlaufend Anfragen an das System zur erneuten Ausstellung
+    von Rechnungen gestellt; festgestellt wurde dies am 14. Oktober 2026.
+    Betroffen sind 28.884 Transaktionen mit Namen und Anschriften, bei
+    Firmenkunden auch Firmen- und Abteilungsnamen. Das Unternehmen meldete den
+    Vorfall der japanischen Datenschutzkommission und JIPDEC; ein Missbrauch
+    der Daten ist nach seinen Angaben nicht festgestellt.
+  en: >-
+    Net Protections announced on 22 October 2026 that a third party had
+    accessed part of the customers' personal data of the payment service
+    NP Atobarai (deferred payment). According to the company, automated and
+    continuous requests were sent to the invoice reissue system; this was
+    discovered on 14 October 2026. 28,884 transactions with names and
+    addresses are affected, for corporate customers also company and
+    department names. The company reported the incident to the Japanese
+    Personal Information Protection Commission and JIPDEC; according to the
+    company, no misuse of the data has been found.
+disclosedOn: "2026-10-22"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  recordsAffected: 28884
+  note:
+    de: >-
+      Die Zahl bezieht sich auf Transaktionen, nicht auf Personen. Ursache und
+      Umfang wurden zum Zeitpunkt der Mitteilung noch untersucht. Das
+      betroffene System blieb bis zur Verstärkung der Sicherheit abgeschaltet;
+      der Dienst NP Atobarai selbst war nach Angaben des Unternehmens nicht
+      beeinträchtigt.
+    en: >-
+      The figure refers to transactions, not people. Cause and scope were
+      still under investigation at the time of the notice. The affected
+      system remained shut down until security was strengthened; according to
+      the company, the NP Atobarai service itself was not affected.
+sources:
+  - title: "「NP後払い」への不正アクセスについて"
+    publisher: Net Protections
+    url: https://corp.netprotections.com/news/info/corporate/20261022/
+    kind: organization
+    publishedOn: "2026-10-22"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

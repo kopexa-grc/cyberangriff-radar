@@ -1,0 +1,67 @@
+id: 2026-11-26-flight-centre
+organization: flight-centre
+title:
+  de: Unbefugter Zugriff auf Kundendaten in einem Buchungssystem eines Drittanbieters
+  en: Unauthorized access to customer data in a third-party booking system
+summary:
+  de: >-
+    Die Flight Centre Travel Group teilte am 26. November 2026 in einer
+    Börsenmitteilung an die ASX mit, dass sie ungewöhnliche Aktivitäten in
+    einem Unterkunftsbuchungssystem eines Drittanbieters untersucht, das einige
+    ihrer Freizeitreisemarken nutzen. Nach Angaben des Unternehmens enthielten
+    die meisten abgerufenen Datensätze Kundennamen, teils mit einfachen
+    Reiseangaben; ein sehr kleiner Anteil kann Passdaten, E-Mail-Adressen,
+    Telefonnummern, Geburtsdaten oder in seltenen Fällen Angaben zu Gesundheit
+    oder Mobilität umfassen. Betroffen sind die Marken Flight Centre, Travel
+    Associates und Cruiseabout sowie einige unabhängige Mitglieder; Flug- und
+    Geschäftsreisebuchungen laufen über andere Systeme. Ein Zugriff auf
+    Kreditkarten-, Zahlungs- oder Bankdaten wurde nach Angaben des Unternehmens
+    nicht festgestellt. Flight Centre informierte die zuständigen Behörden und
+    zog den Dienstleister Mandiant hinzu.
+  en: >-
+    Flight Centre Travel Group announced on 26 November 2026 in a filing with
+    the ASX that it was investigating unusual activity in a third-party
+    accommodation booking system used by some of its leisure travel brands.
+    According to the company, most of the accessed records contained customer
+    names, some with basic travel information; a very small percentage may
+    include passport details, email addresses, phone numbers, dates of birth
+    or, in rare cases, health or mobility information. The brands Flight
+    Centre, Travel Associates and Cruiseabout as well as some independent
+    members are affected; flight and corporate travel bookings run on other
+    systems. According to the company, no access to credit card, payment or
+    bank account details has been identified. Flight Centre notified the
+    relevant authorities and engaged the service provider Mandiant.
+disclosedOn: "2026-11-26"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der betroffenen Kunden oder Datensätze nennt das Unternehmen
+      nicht; laut ABC News sprach es von einer erheblichen Zahl von
+      Kundendatensätzen. Den Anbieter des Systems und den Zeitpunkt des
+      Zugriffs nennen die Quellen nicht. In der Mitteilung vom 11. Dezember
+      2026 erklärte das Unternehmen, Kunden zu benachrichtigen, deren Daten
+      abgeflossen sind.
+    en: >-
+      The company does not state a number of affected customers or records;
+      according to ABC News it spoke of a significant number of customer
+      records. The sources name neither the vendor of the system nor the time
+      of the access. In its update of 11 December 2026, the company said it
+      was notifying customers whose details were exfiltrated.
+sources:
+  - title: "Update on unusual activity in a third-party booking system"
+    publisher: Flight Centre Travel Group
+    url: https://www.fctgl.com/news/unusual-activity-in-a-third-party-booking-system
+    kind: organization
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+  - title: "Flight Centre cyber breach exposes personal data and passport details"
+    publisher: ABC News
+    url: https://www.abc.net.au/news/2026-11-26/flight-centre-investigating-cyber-breach-passports-details/107432534
+    kind: media
+    publishedOn: "2026-11-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,100 @@
+id: 2026-10-16-studio
+organization: studio
+title:
+  de: Unbefugter Zugriff auf die Cloud-Umgebung des Website-Baukastens Studio
+  en: Unauthorized access to the cloud environment of the website builder Studio
+summary:
+  de: >-
+    Der japanische Anbieter des No-Code-Website-Baukastens Studio teilte am 16.
+    Oktober 2026 mit, dass Dritte eine Schwachstelle in einem Teil der
+    Funktionen ausgenutzt und sich unbefugt Zugriff auf seine Cloud-Umgebung
+    verschafft haben. Nach Angaben des Unternehmens fand der Zugriff vom 30.
+    September bis zum 1. Oktober 2026 statt und wurde am 13. Oktober 2026 bei
+    einer internen Untersuchung festgestellt; bis zum 14. Oktober 2026 waren
+    Daten von außen abrufbar. Laut dem Untersuchungsbericht vom 9. Dezember
+    2026 könnten 947.355 Datensätze registrierter Kunden mit Benutzernamen,
+    E-Mail-Adressen und gehashten Passwörtern abgeflossen sein, außerdem
+    Formulareingaben, Website-Inhalte und Zugangsdaten für externe Dienste. Ob
+    die Daten tatsächlich abgerufen wurden, ließ sich nach Angaben des
+    Unternehmens nicht feststellen; es behandelt sie als abgerufen. Die
+    japanische Digitalagentur gab am 22. Oktober 2026 laut INTERNET Watch
+    bekannt, dass bis zu 13.323 Anfragen über ihre Website betroffen sein
+    könnten.
+  en: >-
+    The Japanese provider of the no-code website builder Studio announced on 16
+    October 2026 that a third party had exploited a vulnerability in some of
+    its features and gained unauthorized access to its cloud environment.
+    According to the company, the access took place from 30 September to 1
+    October 2026 and was detected on 13 October 2026 in an internal
+    investigation; data could be retrieved from outside until 14 October 2026.
+    According to the investigation report of 9 December 2026, 947,355 records
+    of registered customers with usernames, email addresses and hashed
+    passwords may have been leaked, as well as form submissions, website
+    content and credentials for external services. According to the company,
+    it could not be determined whether the data was actually retrieved; it
+    treats the data as retrieved. According to INTERNET Watch, Japan's Digital
+    Agency announced on 22 October 2026 that up to 13,323 inquiries submitted
+    via its website may be affected.
+disclosedOn: "2026-10-16"
+occurred:
+  from: "2026-09-30"
+  to: "2026-10-01"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  recordsAffected: 947355
+  note:
+    de: >-
+      Die Zahl von 947.355 Datensätzen registrierter Kunden (einschließlich
+      ehemaliger) stammt aus dem Untersuchungsbericht und bezeichnet
+      möglicherweise abgeflossene Daten. Der Bericht nennt außerdem 1.653
+      Personen mit Teilen von Kreditkartendaten (letzte vier Ziffern,
+      Ablaufdatum, Kartenmarke), 53.252 Datensätze von Bewerbern für den
+      Vorabzugang zu Studio AI und 8.166 Personen, die Formulare auf Websites
+      des Unternehmens ausgefüllt haben. Für die Datei mit den Bewerbern für
+      Studio AI sind Zugriffe Dritter protokolliert. Eine Gesamtzahl der
+      betroffenen Kundenorganisationen nennt das Unternehmen nicht. Bei der
+      Digitalagentur geht es laut INTERNET Watch um bis zu 13.323 Anfragen und
+      35 Studio-Konten. Ein Missbrauch der Daten war nach Angaben des
+      Unternehmens nicht bekannt.
+    en: >-
+      The figure of 947,355 records of registered customers (including former
+      ones) comes from the investigation report and refers to data that may
+      have been leaked. The report also states 1,653 people with partial
+      credit card data (last four digits, expiry date, card brand), 53,252
+      records of applicants for early access to Studio AI and 8,166 people who
+      submitted forms on the company's own websites. Third-party access is
+      logged for the file containing the Studio AI applicants. The company
+      does not state a total number of affected customer organizations. For
+      the Digital Agency, INTERNET Watch reports up to 13,323 inquiries and 35
+      Studio accounts. According to the company, no misuse of the data was
+      known.
+related:
+  - organization: digital-agency-japan
+    role: customer
+sources:
+  - title: "【重要】不正アクセスによる情報流出に関するお詫びとお願い（第一報）"
+    publisher: Studio
+    url: https://studio.design/ja/whats-new/unauthorized-access-2026-10
+    kind: organization
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+  - title: "【重要】不正アクセスによる情報流出に関する調査結果のご報告"
+    publisher: Studio
+    url: https://studio.design/ja/whats-new/unauthorized-access-2026-10-report
+    kind: organization
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-13"
+  - title: "Studioにおける不正アクセスに関するご案内"
+    publisher: Studio
+    url: https://studio.design/ja/security/notice/2026-10-incident
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "デジタル庁、Studio株式会社で発生した不正アクセスの影響による個人情報漏えいの可能性を発表"
+    publisher: INTERNET Watch
+    url: https://internet.watch.impress.co.jp/docs/news/2150695.html
+    kind: media
+    publishedOn: "2026-10-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

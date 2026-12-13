@@ -1,0 +1,66 @@
+id: 2026-10-19-h2o-retailing
+organization: h2o-retailing
+title:
+  de: Unbefugter Zugriff auf das Kundenverwaltungssystem und Abfluss von Daten zu rund 1,26 Millionen H2O IDs
+  en: Unauthorized access to the customer management system and leak of data on about 1.26 million H2O IDs
+summary:
+  de: >-
+    Das japanische Unternehmen H2O Retailing und seine Tochtergesellschaft
+    Hankyu Hanshin Department Stores teilten am 19. Oktober 2026 mit, dass sie
+    am 16. Oktober 2026 einen unbefugten Zugriff auf das
+    Kundenverwaltungssystem festgestellt haben, der über die Reservierungsseite
+    der Kaufhäuser Hankyu und Hanshin erfolgte. Am 17. Oktober 2026 wurden
+    auch bei den Diensten „HANKYU HANSHIN E-STORES“ und „Remo Order“ unbefugte
+    Zugriffe festgestellt; alle drei Seiten wurden abgeschaltet. Nach Angaben
+    des Unternehmens ist ein Teil der persönlichen Daten zu rund 1,26 Millionen
+    H2O IDs abgeflossen, darunter Name, Geschlecht, E-Mail-Adresse, Anschrift,
+    Telefonnummern und Geburtsdatum. Ein Abfluss von Login-Passwörtern wurde
+    nicht festgestellt. Das Unternehmen meldete den Vorfall der japanischen
+    Datenschutzkommission und erstattete Anzeige bei der Polizei.
+  en: >-
+    The Japanese company H2O Retailing and its subsidiary Hankyu Hanshin
+    Department Stores announced on 19 October 2026 that on 16 October 2026 they
+    had detected unauthorized access to the customer management system, made
+    via the reservation site of the Hankyu and Hanshin department stores. On
+    17 October 2026, unauthorized access was also detected at the services
+    "HANKYU HANSHIN E-STORES" and "Remo Order"; all three sites were shut down.
+    According to the company, part of the personal data on about 1.26 million
+    H2O IDs was leaked, including name, gender, email address, postal address,
+    telephone numbers and date of birth. No leak of login passwords was
+    detected. The company reported the incident to the Japanese Personal
+    Information Protection Commission and filed a report with the police.
+disclosedOn: "2026-10-19"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt rund 1,26 Millionen betroffene H2O IDs; die Zahl
+      ist gerundet, betroffen sind nach seinen Angaben nahezu alle
+      H2O-ID-Mitglieder. Ob über „HANKYU HANSHIN E-STORES“ und „Remo Order“
+      Daten abgeflossen sind, wurde am 19. Oktober 2026 noch untersucht; dort
+      sind Bestellhistorie, Adressbuch sowie Teile von Kreditkartendaten
+      (Kartenart, letzte vier Ziffern, Inhaber, Ablaufdatum) gespeichert,
+      vollständige Kartennummern und Sicherheitscodes nicht. Den Beginn des
+      Zugriffs und die Ursache nennt die Mitteilung nicht. Ein Missbrauch der
+      Daten war dem Unternehmen nicht bekannt.
+    en: >-
+      The company states about 1.26 million affected H2O IDs; the figure is
+      rounded, and according to the company almost all H2O ID members are
+      affected. Whether data was leaked via "HANKYU HANSHIN E-STORES" and
+      "Remo Order" was still under investigation on 19 October 2026; these
+      services store order history, address book and parts of credit card
+      data (card type, last four digits, holder, expiry date), but no full
+      card numbers or security codes. The notice does not state when the
+      access began or what caused it. The company was not aware of any misuse
+      of the data.
+sources:
+  - title: "第三者による不正アクセス発生と個人情報漏えいに関するお詫びとお知らせ"
+    publisher: H2O Retailing
+    url: https://data.swcms.net/file/h2o-retailing/ja/news/auto_20261019552921/pdfFile.pdf
+    kind: organization
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

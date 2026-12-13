@@ -1,0 +1,58 @@
+id: 2026-10-07-his-tours
+organization: his-tours
+title:
+  de: Unbefugter Zugriff auf einen Dateiserver der thailändischen H.I.S.-Tochter
+  en: Unauthorized access to a file server of the Thai H.I.S. subsidiary
+summary:
+  de: >-
+    Der japanische Reisekonzern H.I.S. teilte am 7. Oktober 2026 mit, dass
+    Dritte unbefugt auf das Netzwerk seiner thailändischen Tochtergesellschaft
+    H.I.S. Tours zugegriffen haben. Nach Angaben des Unternehmens schlug am
+    11. Dezember 2025 eine Erkennungssoftware auf dem Dateiserver der
+    Tochtergesellschaft Alarm; der Server wurde vom Netz getrennt. Eine
+    Untersuchung mit externen Fachleuten ergab, dass ein Teil der Daten des
+    Servers möglicherweise unbefugt abgezogen wurde. Betroffen sein können
+    Passdaten und Angaben zu Allergien von Kunden, die mit H.I.S. nach
+    Thailand gereist sind. Das Unternehmen meldete den Vorfall am 29. Dezember
+    2025 der japanischen Datenschutzkommission und der Organisation JIPDEC.
+  en: >-
+    The Japanese travel group H.I.S. announced on 7 October 2026 that third
+    parties had gained unauthorized access to the network of its Thai
+    subsidiary H.I.S. Tours. According to the company, detection software on
+    the subsidiary's file server raised an alert on 11 December 2025; the
+    server was disconnected from the network. An investigation involving
+    external experts found that part of the data on the server may have been
+    extracted without authorization. Passport data and allergy information of
+    customers who travelled to Thailand with H.I.S. may be affected. The
+    company reported the incident to Japan's Personal Information Protection
+    Commission and to the organization JIPDEC on 29 December 2025.
+disclosedOn: "2026-10-07"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Das Unternehmen nennt Passdaten von bis zu 627 Personen (Name,
+      Geschlecht, Geburtsdatum, Passnummer, Gültigkeit) sowie Angaben zu
+      Allergien; ein Abfluss gilt als möglich, nicht als bestätigt. Betroffen
+      sind Reisen nach Thailand in den Jahren 2017, 2019 bis 2020 und 2024 bis
+      2025. Telefonnummern, Adressen, E-Mail-Adressen und Kreditkartendaten
+      sind nach Angaben des Unternehmens nicht enthalten. Den Beginn des
+      Zugriffs nennt die Mitteilung nicht, nur die Erkennung am 11. Dezember
+      2025.
+    en: >-
+      The company states passport data of up to 627 people (name, gender, date
+      of birth, passport number, expiry date) and allergy information; a leak
+      is considered possible, not confirmed. Trips to Thailand in 2017, 2019 to
+      2020 and 2024 to 2025 are affected. According to the company, phone
+      numbers, addresses, email addresses and credit card data are not
+      included. The notice does not state when the access began, only its
+      detection on 11 December 2025.
+sources:
+  - title: "子会社ファイルサーバへの不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ"
+    publisher: H.I.S.
+    url: https://www.his.co.jp/assets/20261007.pdf
+    kind: organization
+    publishedOn: "2026-10-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

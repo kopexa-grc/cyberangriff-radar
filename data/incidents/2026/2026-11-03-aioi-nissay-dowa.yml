@@ -1,0 +1,76 @@
+id: 2026-11-03-aioi-nissay-dowa
+organization: aioi-nissay-dowa
+title:
+  de: Unbefugter Zugriff auf das Kundenportal für Versicherungsnehmer
+  en: Unauthorized access to the policyholder portal
+summary:
+  de: >-
+    Der japanische Versicherer Aioi Nissay Dowa Insurance stellte nach eigenen
+    Angaben in der Nacht des 2. November 2026 einen unbefugten Zugriff auf
+    seine Seite für Versicherungsnehmer fest und schaltete die zugehörigen
+    Dienste am 3. November ab. Am 6. November 2026 bestätigte das Unternehmen,
+    dass dabei Kundendaten abgeflossen sind, nach dem Stand vom 6. November,
+    9 Uhr, rund 444.000 Datensätze. Betroffen sind Versicherungsscheinnummern,
+    Namen, Adressen, Telefonnummern, E-Mail-Adressen und Kennungen der
+    Kundenseite, in wenigen Fällen auch teilweise maskierte Karten- und
+    Kontodaten. Eine missbräuchliche Verwendung der Daten ist nach Angaben des
+    Unternehmens nicht festgestellt worden; Ursache und Umfang untersucht ein
+    externer Forensik-Dienstleister.
+  en: >-
+    According to the Japanese insurer Aioi Nissay Dowa Insurance, it detected
+    unauthorized access to its page for policyholders on the night of
+    2 November 2026 and shut down the related services on 3 November. On
+    6 November 2026, the company confirmed that customer data had been leaked,
+    about 444,000 records as of 6 November, 9 a.m. Policy numbers, names,
+    addresses, telephone numbers, email addresses and IDs of the customer page
+    are affected, in a few cases also partly masked card and account data.
+    According to the company, no misuse of the data has been found; an
+    external forensics provider is investigating the cause and the extent.
+disclosedOn: "2026-11-03"
+occurred:
+  from: "2026-11-02"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt rund 444.000 abgeflossene Datensätze (Stand
+      6. November 2026, 9 Uhr); die Zahl ist gerundet und vorläufig. Darunter
+      sind in 3 Fällen Name des Karteninhabers und die letzten vier Ziffern
+      der Kreditkartennummer sowie in 19 Fällen Kontoinhaber, Bank und
+      Kontonummer ohne die letzten drei Ziffern. Neben der Seite für
+      Versicherungsnehmer wurden weitere Online-Dienste vorübergehend
+      abgeschaltet. Die Pressemitteilung nennt den 4. November als Tag der
+      ersten Bekanntgabe, die Mitteilung auf der Website trägt das Datum
+      3. November 2026.
+    en: >-
+      The company states about 444,000 leaked records (as of 6 November 2026,
+      9 a.m.); the figure is rounded and preliminary. These include, in
+      3 cases, the cardholder name and the last four digits of the credit card
+      number and, in 19 cases, account holder, bank and account number without
+      the last three digits. Besides the page for policyholders, further
+      online services were temporarily shut down. The press release names
+      4 November as the day of the first announcement, while the notice on the
+      website is dated 3 November 2026.
+sources:
+  - title: "不正アクセス検知に伴う一部サービスの一時停止について"
+    publisher: Aioi Nissay Dowa Insurance
+    url: https://www.aioinissaydowa.co.jp/info/notice_dtl.aspx?notice_id=2026110300001
+    kind: organization
+    publishedOn: "2026-11-03"
+    accessedOn: "2026-12-13"
+  - title: "当社システムへの不正アクセスに伴う情報漏えいについて"
+    publisher: Aioi Nissay Dowa Insurance
+    url: https://www.aioinissaydowa.co.jp/corporate/about/news/pdf/2026/news_2026112701535.pdf
+    kind: organization
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+  - title: "Japan Data Breaches, Early November 2026: A Summary"
+    publisher: Digi Dinos
+    url: https://digidinos.com/introduction/24/japan-data-breaches-early-november-2026
+    kind: media
+    publishedOn: "2026-11-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

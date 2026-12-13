@@ -1,0 +1,80 @@
+id: 2026-10-17-joshin
+organization: joshin
+title:
+  de: Unbefugter Zugriff auf das Netzwerk von Joshin
+  en: Unauthorized access to the network of Joshin
+summary:
+  de: >-
+    Der japanische Elektronikhändler Joshin teilte am 17. Oktober 2026 mit,
+    dass sein Netzwerk von einem unbefugten Zugriff durch Dritte betroffen ist
+    und ein Teil der Dienste nicht angeboten werden kann. Nach Angaben des
+    Unternehmens wurde der Zugriff am 16. Oktober 2026 erkannt; daraufhin
+    wurden Zugriffe von außen eingeschränkt und Server mit Spuren des
+    Zugriffs vom Netzwerk getrennt. Im zweiten Bericht vom 26. Oktober 2026
+    nannte Joshin drei Systeme, aus denen Kundendaten abgeflossen sein
+    könnten, darunter einen Datenbankserver für Mitgliederdaten mit bis zu
+    rund 6 Millionen Datensätzen. Das Unternehmen informierte die japanische
+    Datenschutzkommission und die Polizei. Kreditkartendaten speichert Joshin
+    nach eigenen Angaben nicht.
+  en: >-
+    The Japanese electronics retailer Joshin announced on 17 October 2026 that
+    its network was affected by unauthorized access by a third party and that
+    some services could not be provided. According to the company, the access
+    was recognized on 16 October 2026; access from outside was then restricted
+    and servers showing traces of the access were disconnected from the
+    network. In its second report of 26 October 2026, Joshin named three
+    systems from which customer data may have been leaked, including a
+    database server for member data with up to about 6 million records. The
+    company informed Japan's Personal Information Protection Commission and
+    the police. According to Joshin, it does not hold credit card data.
+disclosedOn: "2026-10-17"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Ein Datenabfluss ist nicht bestätigt; die Zahlen im zweiten Bericht sind
+      nach Angaben des Unternehmens Gesamtzahlen möglicherweise abgeflossener
+      Datensätze. Datenbankserver für Mitgliederdaten: bis zu rund 6 Millionen
+      Datensätze (Name, Anschrift, Telefonnummer, Mitgliedsnummer).
+      Abo-Dienst von Joshin: bis zu rund 230.000 Datensätze (unter anderem
+      Mitgliedsnummer, Telefonnummer mit handschriftlicher Unterschrift,
+      Login-ID und Initialpasswort, Rechnungshistorie). System zum Hochladen
+      von Renovierungsfotos: bis zu rund 800 Datensätze, darunter 2
+      Führerscheinbilder, 1 My-Number-Karte und 5 Kontonummern. Welche Dienste
+      ausgefallen sind und wie lange, nennen die Mitteilungen nicht. Die Art
+      des Angriffs über den unbefugten Zugriff hinaus nennen sie ebenfalls
+      nicht.
+    en: >-
+      A data leak has not been confirmed; according to the company, the
+      figures in the second report are totals of records that may have been
+      leaked. Database server for member data: up to about 6 million records
+      (name, address, phone number, member number). Joshin's subscription
+      service: up to about 230,000 records (including member number, phone
+      number with handwritten signature, login ID and initial password,
+      billing history). System for uploading renovation photos: up to about
+      800 records, including 2 driving licence images, 1 My Number card and 5
+      account numbers. The notices do not state which services were
+      unavailable or for how long. Nor do they state the kind of attack beyond
+      unauthorized access.
+sources:
+  - title: "不正アクセスによるシステム障害発生のお詫びとお知らせ"
+    publisher: Joshin
+    url: https://www.joshin.co.jp/ja/news/info/info-20261017/main/0/link/20261017Notice%20and%20Apology%20Regarding%20System%20Disruption%20Caused%20by%20Unauthorized%20Access.pdf
+    kind: organization
+    publishedOn: "2026-10-17"
+    accessedOn: "2026-12-13"
+  - title: "不正アクセスによるシステム障害発生のお詫びとお知らせ（第2報）"
+    publisher: Joshin
+    url: https://www.joshin.co.jp/ja/ir/news/auto_20261026556267/pdfFile.pdf
+    kind: organization
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+  - title: "Japan's Joshin Electronics restricts network access after unauthorized intrusion"
+    publisher: teiss
+    url: https://www.teiss.co.uk/news/japans-joshin-electronics-restricts-network-access-after-unauthorized-intrusion-18323
+    kind: media
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

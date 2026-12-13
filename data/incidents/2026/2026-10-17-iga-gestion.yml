@@ -1,0 +1,71 @@
+id: 2026-10-17-iga-gestion
+organization: iga-gestion
+title:
+  de: Cyberangriff auf den Versicherungsverwalter IGA mit Daten von Versicherten von Malakoff Humanis
+  en: Cyberattack on the insurance administrator IGA involving data of Malakoff Humanis policyholders
+summary:
+  de: >-
+    Am 17. Oktober 2026 veröffentlichte ein Akteur mit dem Pseudonym ChimeraZ
+    laut Cyberattaque.org einen als Teilbestand bezeichneten Datensatz mit
+    16.556 Dokumenten, die Gesundheitsdaten von Versicherten der französischen
+    Versicherungsgruppe Malakoff Humanis enthalten sollen. Malakoff Humanis
+    erklärte daraufhin, die Daten stünden im Zusammenhang mit einem
+    Cyberangriff auf einen seiner Verwaltungsdienstleister, IGA, der rund
+    2.000 Versicherte der Gruppe betreut. Über diesen Vorfall sei die Gruppe
+    am 11. August 2026 informiert worden; sie habe die Datenschutzbehörde CNIL
+    und die zuständigen Behörden benachrichtigt und die Versicherten
+    informiert. Echtheit, Herkunft und Umfang der veröffentlichten Daten
+    prüfte Malakoff Humanis nach eigenen Angaben noch.
+  en: >-
+    On 17 October 2026, according to Cyberattaque.org, an actor using the
+    pseudonym ChimeraZ published a data set described as partial with 16,556
+    documents said to contain health data of policyholders of the French
+    insurance group Malakoff Humanis. Malakoff Humanis then stated that the
+    data is connected to a cyberattack on one of its management providers,
+    IGA, which handles about 2,000 policyholders of the group. The group said
+    it had been informed of this incident on 11 August 2026, had notified the
+    data protection authority CNIL and the competent authorities and had
+    informed the policyholders. According to Malakoff Humanis, it was still
+    verifying the authenticity, origin and scope of the published data.
+disclosedOn: "2026-10-17"
+attackTypes: [data-breach, other]
+status: reported
+impact:
+  note:
+    de: >-
+      Eine Stellungnahme von IGA liegt nicht vor; die Angaben zum Angriff
+      stammen von Malakoff Humanis und sind über Medien belegt. Der Zeitpunkt
+      des Angriffs ist nicht genannt, nur die Information an Malakoff Humanis
+      am 11. August 2026. Die 16.556 Dokumente sind eine Angabe des Akteurs;
+      Malakoff Humanis nennt rund 2.000 von IGA betreute Versicherte. Laut
+      Cyberattaque.org finden sich in den Dateien Namen, Anschriften,
+      Geburtsdaten, Mitgliedsnummern und Sozialversicherungsnummern sowie in
+      mehr als 800 Einträgen Hinweise auf IBAN oder Kontoauszüge. Die Echtheit
+      der Daten ist nicht bestätigt.
+    en: >-
+      There is no statement from IGA; the information on the attack comes from
+      Malakoff Humanis and is documented through media. The time of the attack
+      is not stated, only that Malakoff Humanis was informed on 11 August
+      2026. The 16,556 documents are a figure given by the actor; Malakoff
+      Humanis states about 2,000 policyholders handled by IGA. According to
+      Cyberattaque.org, the files contain names, addresses, dates of birth,
+      member numbers and social security numbers, and more than 800 entries
+      refer to IBANs or bank statements. The authenticity of the data has not
+      been confirmed.
+related:
+  - organization: malakoff-humanis
+    role: customer
+sources:
+  - title: "Malakoff Humanis : 16 556 documents de santé exposent les patients après une cyberattaque"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/malakoff-humanis-16-556-documents-de-sante-exposent-les-patients-apres-une-cyberattaque/
+    kind: media
+    publishedOn: "2026-10-17"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattaques du 17 octobre : des pirates revendiquent des millions de données françaises"
+    publisher: Solutions Numériques
+    url: https://www.solutions-numeriques.com/cyberattaques-du-17-octobre-des-pirates-revendiquent-des-millions-de-donnees-francaises/
+    kind: media
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

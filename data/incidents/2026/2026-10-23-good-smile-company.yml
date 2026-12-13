@@ -1,0 +1,81 @@
+id: 2026-10-23-good-smile-company
+organization: good-smile-company
+title:
+  de: Unbefugter Zugriff auf den Online-Shop von Good Smile Company
+  en: Unauthorized access to the online shop of Good Smile Company
+summary:
+  de: >-
+    Der japanische Figurenhersteller Good Smile Company machte nach Angaben
+    von Fachmedien ab dem 23. Oktober 2026 einen unbefugten Zugriff auf das
+    Verwaltungssystem seines offiziellen Online-Shops bekannt und schloss den
+    Shop. Laut Security NEXT wurde vom 19. bis zum 22. Oktober 2026 mehrfach
+    auf Verwaltungsdaten des Shops zugegriffen; dabei wurde eine Schwachstelle
+    in einem Teil des Systems ausgenutzt und Administratorrechte wurden
+    erlangt. Zwischen dem 21. Oktober, 13:55 Uhr, und dem 23. Oktober 2026,
+    7:00 Uhr, wurden auf der Zahlungsseite eingegebene Kreditkartendaten
+    einschließlich Sicherheitscode möglicherweise durch ein eingeschleustes
+    Programm abgegriffen. Good Smile Company erklärte am 6. November 2026,
+    Kundendaten seien möglicherweise abgeflossen, und öffnete den Shop an
+    diesem Tag teilweise wieder, zunächst nur zur Ansicht von Produkten.
+  en: >-
+    According to trade media, the Japanese figure manufacturer Good Smile
+    Company disclosed unauthorized access to the management system of its
+    official online shop from 23 October 2026 and closed the shop. According
+    to Security NEXT, management data of the shop was accessed several times
+    from 19 to 22 October 2026; a vulnerability in part of the system was
+    exploited and administrator privileges were obtained. Between 21 October,
+    1:55 p.m., and 23 October 2026, 7:00 a.m., credit card data entered on the
+    payment page, including the security code, may have been captured by an
+    implanted program. Good Smile Company stated on 6 November 2026 that
+    customer data may have been leaked and partially reopened the shop on that
+    day, initially only for viewing products.
+disclosedOn: "2026-10-23"
+occurred:
+  from: "2026-10-19"
+  to: "2026-10-23"
+attackTypes: [data-breach, unauthorized-access, malware]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut Security NEXT und Cybersecurity Research Institute sind vollständige
+      Kartendaten von bis zu 2.800 Personen betroffen, die im genannten
+      Zeitraum Kartendaten auf der Zahlungsseite eingegeben haben. Laut
+      Cybersecurity Research Institute sind außerdem die letzten 4 Stellen und
+      das Ablaufdatum von bis zu 402.466 im Shop hinterlegten Karten
+      betroffen; die Zahl der Kunden mit betroffenen Bestelldaten korrigierte
+      das Unternehmen von 7.673 auf 5.356. Der Shop war ab dem 23. Oktober
+      2026 geschlossen und wurde am 6. November 2026 teilweise wieder
+      geöffnet; Bestellungen und Kundenkonten waren zu diesem Zeitpunkt noch
+      nicht verfügbar.
+    en: >-
+      According to Security NEXT and the Cybersecurity Research Institute, full
+      card data of up to 2,800 people who entered card data on the payment page
+      in the stated period is affected. According to the Cybersecurity Research
+      Institute, the last 4 digits and the expiry date of up to 402,466 cards
+      stored in the shop are also affected; the company corrected the number of
+      customers with affected order data from 7,673 to 5,356. The shop was
+      closed from 23 October 2026 and partially reopened on 6 November 2026;
+      orders and customer accounts were not yet available at that time.
+sources:
+  - title: "「グッドスマイルカンパニー公式ショップ」 一部再開に関するお知らせ"
+    publisher: Good Smile Company
+    url: https://www.goodsmile.com/ja/news/7117
+    kind: organization
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+  - title: "ECサイトに不正アクセス、会員情報流出 - フィギュアメーカー"
+    publisher: Security NEXT
+    url: https://www.security-next.com/191996
+    kind: media
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+  - title: "グッドスマイルカンパニー公式ショップに不正アクセス、決済ページに不正プログラム　カード番号全桁など最大2,800名分が流出の可能性（第4報）"
+    publisher: サイバーセキュリティ総研
+    url: https://cybersecurity-info.com/news/good-smile-company-online-shop-unauthorized-access/
+    kind: media
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

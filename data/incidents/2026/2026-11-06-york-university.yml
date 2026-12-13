@@ -1,0 +1,66 @@
+id: 2026-11-06-york-university
+organization: york-university
+title:
+  de: Unbefugter Zugriff auf Online-Formulare von Fakultäten und Abteilungen der York University
+  en: Unauthorized access to online forms of faculties and departments of York University
+summary:
+  de: >-
+    Die York University teilte mit, dass ein Unbefugter auf
+    einzelne Online-Formulare von Abteilungen der Universität zugegriffen und
+    personenbezogene Daten daraus entwendet hat. Der Vorfall wurde der
+    Universität am 25. Oktober 2026 bekannt. Betroffen sind Formulare von 14
+    Websites von Fakultäten und Abteilungen, etwa für Anmeldungen zu
+    Veranstaltungen, Wohnheimbewerbungen und Umfragen; je nach Website reichen
+    die Daten bis ins Jahr 2007 zurück. Nach Angaben der Universität handelt
+    es sich überwiegend um Kontaktdaten und York-Identifikationsnummern, in
+    einigen Fällen auch um Angaben zu Gesundheit, finanzieller Lage und
+    rechtlichem Hintergrund. Die Universität meldete den Vorfall dem
+    Information and Privacy Commissioner of Ontario und den
+    Strafverfolgungsbehörden.
+  en: >-
+    York University announced that an unauthorized actor had
+    accessed limited online forms used by university departments and had taken
+    personal information from them. The incident came to the university's
+    attention on 25 October 2026. Forms of 14 faculty and departmental
+    websites are affected, used for example for meeting registrations,
+    residence applications and surveys; depending on the website, the data
+    dates back as far as 2007. According to the university, most of it is
+    contact information and York identification numbers, in some cases also
+    information on health, financial status and legal background. The
+    university reported the incident to the Information and Privacy
+    Commissioner of Ontario and to law enforcement.
+disclosedOn: "2026-11-06"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Gesamtzahl der Betroffenen nennt die Universität nicht. Den
+      Zeitpunkt des Zugriffs und die Ursache nennt die Mitteilung nicht; die
+      Ursache wird noch untersucht. Nach Angaben der Universität gibt es keine
+      Hinweise, dass der Angreifer über die Formulare hinaus in andere Teile
+      der IT-Umgebung gelangt ist. Die Mitteilung trägt kein sichtbares Datum;
+      laut den Metadaten der Seite wurde sie am 6. November 2026
+      veröffentlicht.
+    en: >-
+      The university gives no total number of people affected. The notice does
+      not state when the access took place or what caused it; the cause is
+      still under investigation. According to the university, there is no
+      evidence that the actor moved beyond the forms into other parts of the
+      IT environment. The notice carries no visible date; according to the
+      page metadata it was published on 6 November 2026.
+sources:
+  - title: "Cybersecurity Incident"
+    publisher: York University
+    url: https://www.yorku.ca/uit/infosec/incident-faq-/
+    kind: organization
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+  - title: "York University discloses data breach affecting departmental forms"
+    publisher: SC Media
+    url: https://www.scworld.com/brief/york-university-discloses-data-breach-affecting-departmental-forms
+    kind: media
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

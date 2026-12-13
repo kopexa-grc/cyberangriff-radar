@@ -1,0 +1,60 @@
+id: 2026-10-02-jogmec
+organization: jogmec
+title:
+  de: Unbefugter Zugriff auf ein Informationssystem und möglicher Abfluss von E-Mail-Adressen
+  en: Unauthorized access to an information system and possible leak of email addresses
+summary:
+  de: >-
+    Die japanische Organisation für Metalle und Energiesicherheit (JOGMEC)
+    teilte am 2. Oktober 2026 mit, dass Dritte unbefugt auf ihr
+    Informationssystem zugegriffen haben und dabei personenbezogene Daten
+    abgeflossen sein könnten. Nach Angaben der Organisation wurde dies am 9.
+    September 2026 nach einem Hinweis einer externen Stelle und einer
+    Untersuchung mit einem externen Fachunternehmen festgestellt. Betroffen
+    sein könnten ausschließlich E-Mail-Adressen von eigenen Beschäftigten und
+    von Externen. Eine Veröffentlichung oder ein Missbrauch der Daten ist nach
+    Angaben von JOGMEC bisher nicht festgestellt worden. Die Organisation
+    schränkte den Zugriff auf das System ein und informierte unter anderem die
+    Datenschutzkommission.
+  en: >-
+    The Japan Organization for Metals and Energy Security (JOGMEC) announced
+    on 2 October 2026 that third parties had gained unauthorized access to its
+    information system and that personal data may have been leaked. According
+    to the organization, this was established on 9 September 2026 following
+    information from an external body and an investigation with an external
+    specialist firm. Only email addresses of its own staff and of external
+    persons may be affected. According to JOGMEC, no publication or misuse of
+    the data has been found so far. The organization restricted access to the
+    system and informed, among others, the Personal Information Protection
+    Commission.
+disclosedOn: "2026-10-02"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      JOGMEC nennt rund 1.100 E-Mail-Adressen von eigenen Führungskräften und
+      Beschäftigten und rund 7.400 E-Mail-Adressen von Externen, die
+      abgeflossen sein könnten; die Zahlen sind gerundet. Den Zeitpunkt des
+      Zugriffs und die Vorgehensweise nennt die Mitteilung nicht; die
+      Untersuchung dauerte bei Veröffentlichung an.
+    en: >-
+      JOGMEC states about 1,100 email addresses of its own officers and staff
+      and about 7,400 email addresses of external persons that may have been
+      leaked; the figures are rounded. The notice does not state the time of
+      the access or the method; the investigation was ongoing at the time of
+      publication.
+sources:
+  - title: "不正アクセスによる個人情報の漏えいの可能性に関するお詫びとご報告"
+    publisher: JOGMEC
+    url: https://www.jogmec.go.jp/news/information/information_00706.html
+    kind: organization
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+  - title: "エネルギー・金属鉱物資源機構に不正アクセス、外部機関からの情報提供で発覚"
+    publisher: ScanNetSecurity
+    url: https://scan.netsecurity.ne.jp/article/2026/10/22/56535.html
+    kind: media
+    publishedOn: "2026-10-22"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

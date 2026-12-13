@@ -1,0 +1,63 @@
+id: 2026-11-10-mirae-asset-securities
+organization: mirae-asset-securities
+title:
+  de: Unbefugter Zugriff auf das Groupware-System von Mirae Asset Securities
+  en: Unauthorized access to the groupware system of Mirae Asset Securities
+summary:
+  de: >-
+    Das südkoreanische Wertpapierhaus Mirae Asset Securities machte laut einem
+    Bericht von teiss vom 10. November 2026 einen Angriff auf sein internes
+    Groupware-System MI-Global bekannt. Nach Angaben des Unternehmens wurde
+    das System am 5. November 2026 von außen angegriffen. Betroffen sind
+    Daten von 35.255 Personen, darunter aktuelle und ehemalige Beschäftigte
+    sowie externe Auftragnehmer: Namen, Personalnummern, E-Mail-Adressen,
+    Mobilfunknummern und verschlüsselte Passwörter. Das Unternehmen trennte
+    den betroffenen Server vom Netz, sperrte den externen Zugang zur
+    Groupware und zu den zugehörigen mobilen Diensten und informierte die
+    Strafverfolgungsbehörden.
+  en: >-
+    According to a report by teiss of 10 November 2026, the South Korean
+    securities firm Mirae Asset Securities disclosed an attack on its internal
+    groupware system MI-Global. According to the company, the system was
+    attacked from outside on 5 November 2026. Data of 35,255 people is
+    affected, including current and former employees and external
+    contractors: names, employee ID numbers, email addresses, mobile phone
+    numbers and encrypted passwords. The company disconnected the affected
+    server from the network, disabled external access to the groupware and
+    its associated mobile services and notified law enforcement authorities.
+disclosedOn: "2026-11-10"
+occurred:
+  from: "2026-11-05"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 35255
+  note:
+    de: >-
+      Den Tag der Mitteilung des Unternehmens nennt teiss nicht; der Bericht
+      vom 10. November 2026 spricht von einer Bekanntgabe "Anfang des Monats".
+      Der Ransomware-Monatsbericht von BlackFog nennt zusätzlich einen Angriff
+      auf einen mobilen Authentifizierungsdienst mit offengelegten
+      Kontonummern von rund 3.800 Kunden und insgesamt etwa 39.000
+      Betroffene; diese Angaben stehen nicht im Bericht von teiss. Den
+      Angreifer nennen die Quellen nicht.
+    en: >-
+      teiss does not state the day of the company's notice; the report of 10
+      November 2026 speaks of a disclosure "earlier this month". BlackFog's
+      monthly ransomware report additionally mentions an attack on a mobile
+      authentication service with exposed account numbers of about 3,800
+      customers and about 39,000 affected people in total; these details are
+      not in the teiss report. The sources do not name the attacker.
+sources:
+  - title: "Mirae Asset Securities data breach exposes data of over 35,000 employees"
+    publisher: teiss
+    url: https://www.teiss.co.uk/news/mirae-asset-securities-data-breach-exposes-data-of-over-35000-employees-18439
+    kind: media
+    publishedOn: "2026-11-10"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: November 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-november-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

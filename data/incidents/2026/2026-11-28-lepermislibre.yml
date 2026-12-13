@@ -1,0 +1,66 @@
+id: 2026-11-28-lepermislibre
+organization: lepermislibre
+title:
+  de: Unbefugter Zugriff auf Kundendaten und Unterlagen von Fahrschülern
+  en: Unauthorized access to customer data and documents of learner drivers
+summary:
+  de: >-
+    Cyberattaque.org berichtete am 28. November 2026 auf Grundlage einer
+    Benachrichtigung an Kunden über einen Sicherheitsvorfall bei der
+    französischen Online-Fahrschule lePERMISLIBRE. Demnach kopierten
+    Eindringlinge im Oktober 2026 einen Teil der Kundendaten; das Unternehmen
+    entdeckte den Vorfall am 24. November 2026 und schaltete den betroffenen
+    Server ab, auf dem interne Werkzeuge liefen. Betroffen sind laut dem
+    Bericht Namen, Geburtsdaten, E-Mail-Adressen, Telefonnummern, Anschriften,
+    NEPH-Nummern und ANTS-Aktenzeichen. In einem alten Speicherbereich lagen
+    zudem Unterlagen aus der Zeit von April 2018 bis April 2021, darunter
+    Ausweiskopien, Bankverbindungen und Fotos. Nach Angaben des Unternehmens
+    gibt es keine Anzeichen für einen massenhaften Abruf dieser Dateien, ein
+    Abruf einzelner Dateien lässt sich aber nicht ausschließen;
+    Bankkartendaten sind nicht betroffen.
+  en: >-
+    Cyberattaque.org reported on 28 November 2026, on the basis of a
+    notification to customers, on a security incident at the French online
+    driving school lePERMISLIBRE. According to the report, intruders copied
+    part of the customer data in October 2026; the company detected the
+    incident on 24 November 2026 and shut down the affected server, which
+    hosted internal tools. According to the report, names, dates of birth,
+    email addresses, phone numbers, postal addresses, NEPH numbers and ANTS
+    file numbers are affected. An old storage space also held documents from
+    April 2018 to April 2021, including copies of identity documents, bank
+    details and photos. According to the company, there is no sign of mass
+    downloading of these files, but the retrieval of individual files cannot
+    be ruled out; bank card data is not affected.
+disclosedOn: "2026-11-28"
+occurred:
+  from: "2026-10"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen ist nicht bekannt. Den Weg des Eindringens
+      nennt der Bericht nicht. Eine öffentliche Mitteilung des Unternehmens
+      zu dem Vorfall lag nicht vor; die Angaben beruhen auf der in dem Bericht
+      wiedergegebenen Benachrichtigung an Kunden. Das Verzeichnis Bonjour la
+      fuite führt den Vorfall unter dem 1. Oktober 2026.
+    en: >-
+      The number of people affected is not known. The report does not state
+      how the intruders got in. No public statement by the company on the
+      incident was available; the information is based on the notification to
+      customers as reproduced in the report. The register Bonjour la fuite
+      lists the incident under 1 October 2026.
+sources:
+  - title: "Cyberattaque chez lePERMISLIBRE : les dossiers des candidats au permis de conduire aux mains des hackers"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/cyberattaque-chez-lepermislibre-les-dossiers-des-candidats-au-permis-de-conduire-aux-mains-des-pirates/
+    kind: media
+    publishedOn: "2026-11-28"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: Le Permis Libre"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

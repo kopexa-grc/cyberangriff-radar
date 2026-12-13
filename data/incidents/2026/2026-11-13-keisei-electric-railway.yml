@@ -1,0 +1,60 @@
+id: 2026-11-13-keisei-electric-railway
+organization: keisei-electric-railway
+title:
+  de: Unbefugter Zugriff auf das Sitzplatzreservierungssystem des Skyliner
+  en: Unauthorized access to the Skyliner seat reservation system
+summary:
+  de: >-
+    Die japanische Bahngesellschaft Keisei Electric Railway teilte am
+    13. November 2026 mit, dass Dritte am späten Abend des 11. November 2026
+    unbefugt auf das Sitzplatzreservierungssystem des Skyliner zugegriffen
+    haben. Nach Angaben des Unternehmens wurden dabei möglicherweise
+    Kundendaten des Skyliner-Ticketless-Dienstes und des e-ticket-Dienstes
+    abgerufen: Benutzerkennung, Passwort, Name in Katakana, Telefonnummer,
+    E-Mail-Adresse, Geburtsdatum, Geschlecht und Staatsangehörigkeit. Die
+    Passwörter sind nach Angaben des Unternehmens gehasht. Keisei stellte die
+    Nutzung des gesamten Reservierungssystems vorübergehend ein; Fahrkarten
+    wurden weiter an Schaltern und Automaten verkauft.
+  en: >-
+    The Japanese railway company Keisei Electric Railway announced on
+    13 November 2026 that third parties had gained unauthorized access to the
+    Skyliner seat reservation system late in the evening of 11 November 2026.
+    According to the company, customer data of the Skyliner ticketless service
+    and the e-ticket service may have been obtained: user ID, password, name
+    in katakana, phone number, email address, date of birth, gender and
+    nationality. According to the company, the passwords are hashed. Keisei
+    temporarily suspended use of the entire reservation system; tickets
+    continued to be sold at station counters and ticket machines.
+disclosedOn: "2026-11-13"
+occurred:
+  from: "2026-11-11"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt bis zu rund 3,37 Millionen Datensätze, die
+      möglicherweise abgerufen wurden; ein Abfluss ist nicht bestätigt. Die
+      Mitteilung wurde am 16. November 2026 ergänzt. Ursache des Zugriffs und
+      Dauer der Abschaltung des Reservierungssystems nennt die Mitteilung
+      nicht.
+    en: >-
+      The company states up to about 3.37 million records that may have been
+      obtained; a leak is not confirmed. The notice was supplemented on
+      16 November 2026. The notice does not state the cause of the access or
+      how long the reservation system was shut down.
+sources:
+  - title: "【お詫び】スカイライナー座席予約システムへの不正アクセスについて"
+    publisher: Keisei Electric Railway
+    url: https://www.keisei.co.jp/cms/files/keisei/MASTER/0110/nWeYDLzk.pdf
+    kind: organization
+    publishedOn: "2026-11-13"
+    accessedOn: "2026-12-13"
+  - title: "スカイライナー座席予約システムに不正アクセス、最大約337万件の顧客情報が取得された可能性"
+    publisher: ScanNetSecurity
+    url: https://scan.netsecurity.ne.jp/article/2026/11/24/56880.html
+    kind: media
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

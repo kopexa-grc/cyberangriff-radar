@@ -1,0 +1,72 @@
+id: 2026-11-06-teamspirit
+organization: teamspirit
+title:
+  de: Unbefugter Zugriff auf einen Entwicklungsserver und Abfluss von Cloud-Daten
+  en: Unauthorized access to a development server and leak of cloud data
+summary:
+  de: >-
+    TeamSpirit teilte am 6. November 2026 mit, dass sich ein Dritter am 27.
+    Oktober 2026 unbefugt an einem Server für die Softwareentwicklung
+    angemeldet und mit dort gespeicherten Zugangsdaten Daten aus der
+    Cloud-Umgebung des Unternehmens abgerufen hat. Nach Angaben des
+    Unternehmens sind nach bisherigem Stand 28.824 personenbezogene Datensätze
+    abgeflossen, darunter 35 mit besonders schutzwürdigen Angaben. Betroffen
+    sind Ansprechpartner und Nutzer bei Kunden, Interessenten sowie aktuelle
+    und frühere Beschäftigte. Ursache war laut TeamSpirit keine unbekannte
+    Schwachstelle, sondern das Zusammentreffen von Mängeln bei Konfiguration
+    und Informationsverwaltung auf dem Entwicklungsserver. Das Unternehmen
+    schaltete den Server am selben Tag ab und meldete den Vorfall am 30.
+    Oktober 2026 der Datenschutzkommission.
+  en: >-
+    TeamSpirit announced on 6 November 2026 that on 27 October 2026 a third
+    party had logged in without authorization to a server used for software
+    development and had used credentials stored there to retrieve data from
+    the company's cloud environment. According to the company, 28,824 records
+    of personal data have been leaked as far as confirmed so far, 35 of them
+    containing sensitive personal information. Contacts and users at customer
+    companies, prospective customers and current and former employees are
+    affected. According to TeamSpirit, the cause was not an unknown
+    vulnerability but a combination of deficiencies in configuration and
+    information management on the development server. The company shut down
+    the server on the same day and reported the incident to the Personal
+    Information Protection Commission on 30 October 2026.
+disclosedOn: "2026-11-06"
+occurred:
+  from: "2026-10-27"
+attackTypes: [unauthorized-access, data-breach]
+vector: misconfiguration
+status: confirmed
+impact:
+  recordsAffected: 28824
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Zahl von 28.824 Datensätzen gilt ohne Dubletten und nach dem bisher
+      bestätigten Stand. Ein unbefugter Zugriff auf die Zeiterfassungs- und
+      Aufwandsdaten, die Kunden im Dienst TeamSpirit führen, ist nach Angaben
+      des Unternehmens bisher nicht festgestellt; abgeflossen sind Teile von
+      Anwesenheitsdaten, die in einer gesonderten Betriebsumgebung lagen.
+      Kreditkarten- und Bankdaten sind nicht betroffen. Einzelheiten zur
+      Angriffsmethode nennt das Unternehmen nicht. Der Dienst blieb verfügbar.
+    en: >-
+      The figure of 28,824 records is deduplicated and reflects what has been
+      confirmed so far. According to the company, no unauthorized access to
+      the attendance and time-tracking data that customers keep in the
+      TeamSpirit service has been found so far; what leaked were parts of
+      attendance records held in a separate operations environment. Credit
+      card and bank data are not affected. The company does not disclose
+      details of the attack method. The service remained available.
+sources:
+  - title: "不正アクセスによる情報漏えいに関するお詫びとお知らせ"
+    publisher: TeamSpirit
+    url: https://corp.teamspirit.com/news/information/2026/11/2026_1106_01
+    kind: organization
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+  - title: "Japan data breaches, early November 2026"
+    publisher: DIGI DINOS
+    url: https://digidinos.com/introduction/24/japan-data-breaches-early-november-2026
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

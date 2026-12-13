@@ -1,0 +1,64 @@
+id: 2026-11-21-alfred-wegener-institut
+organization: alfred-wegener-institut
+title:
+  de: Abfluss wissenschaftlicher und interner Daten über eine Sicherheitslücke
+  en: Copying of scientific and internal data through a vulnerability
+summary:
+  de: >-
+    Beim Alfred-Wegener-Institut in Bremerhaven wurden nach einem Bericht von
+    buten un binnen (Radio Bremen) vom 21. November 2026 bei einem
+    IT-Sicherheitsvorfall am Donnerstag, dem 19. November 2026, wohl
+    wissenschaftliche Daten und interne Informationen kopiert. Ein Sprecher des
+    Instituts bestätigte dem Sender, dass die Angreifer eine Sicherheitslücke
+    im Programmcode nutzten, die kurz zuvor öffentlich bekannt geworden war.
+    Das betroffene System wurde nach Angaben des Sprechers sofort nach dem
+    Erkennen des Zugriffs abgeschaltet. Akute Sicherheitsgefahren für
+    Einrichtungen oder Personen bestehen demnach nicht. Das Institut hat
+    Anzeige erstattet.
+  en: >-
+    According to a report by buten un binnen (Radio Bremen) of 21 November
+    2026, scientific data and internal information were apparently copied at
+    the Alfred Wegener Institute in Bremerhaven during an IT security incident
+    on Thursday, 19 November 2026. A spokesperson for the institute confirmed
+    to the broadcaster that the attackers used a vulnerability in program code
+    that had become publicly known shortly before. According to the
+    spokesperson, the affected system was shut down immediately after the
+    access was detected. According to him, there are no acute security risks
+    for facilities or people. The institute has filed a criminal complaint.
+disclosedOn: "2026-11-21"
+occurred:
+  from: "2026-11-19"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Welche Daten im Einzelnen betroffen sind, wurde laut buten un binnen noch
+      geprüft; der Bericht spricht davon, dass "wohl" wissenschaftliche Daten
+      und interne Informationen kopiert wurden. Um welche Software es sich
+      handelt, nennt der Bericht nicht. Das Institut will möglicherweise
+      betroffene Partner informieren. Der Bericht nennt als Tag des Vorfalls
+      nur "Donnerstag"; KonBriefing führt den Vorfall unter dem 19. November
+      2026.
+    en: >-
+      According to buten un binnen, which data is affected in detail was still
+      being examined; the report says that scientific data and internal
+      information were "apparently" copied. The report does not name the
+      software concerned. The institute intends to inform partners who may be
+      affected. The report gives the day of the incident only as "Thursday";
+      KonBriefing lists the incident under 19 November 2026.
+sources:
+  - title: "Hacker stehlen Daten von Bremerhavener Alfred-Wegener-Institut"
+    publisher: buten un binnen (Radio Bremen)
+    url: https://www.butenunbinnen.de/nachrichten/hacker-awi-bremerhaven-it-sicherheit-100.html
+    kind: media
+    publishedOn: "2026-11-21"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriffe aktuell"
+    publisher: KonBriefing
+    url: https://konbriefing.com/de-topics/cyber-angriffe.html
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

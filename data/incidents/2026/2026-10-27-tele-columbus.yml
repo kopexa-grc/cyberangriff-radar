@@ -1,0 +1,78 @@
+id: 2026-10-27-tele-columbus
+organization: tele-columbus
+title:
+  de: Cyberangriff auf Tele Columbus (PŸUR) mit Abfluss von Kundendaten
+  en: Cyberattack on Tele Columbus (PŸUR) with outflow of customer data
+summary:
+  de: >-
+    Unbekannte Täter hatten nach Angaben der Tele Columbus AG von Mitte
+    September bis Anfang Oktober 2026 Zugriff auf Teile der internen
+    IT-Infrastruktur der Tele Columbus Netz GmbH und übertrugen Daten nach
+    außen. Das Unternehmen stellte den Angriff am 30. September 2026 fest.
+    Betroffen sind aktuelle und ehemalige Kunden, unter anderem der Marke
+    PŸUR, mit Namen, Adressen, Kontaktdaten, Kunden- und Vertragsnummern,
+    Vertrags- und Produktdaten sowie Bank- und Zahlungsdaten. Laut Borns IT-
+    und Windows-Blog wurde ein Kunde zum 27. Oktober 2026 informiert. Tele
+    Columbus informierte die Bundesnetzagentur, das BSI und die
+    Datenschutzaufsichtsbehörden und erstattete Strafanzeige;
+    Beeinträchtigungen der Internet-, TV- und Telefondienste stellte das
+    Unternehmen nicht fest.
+  en: >-
+    According to Tele Columbus AG, unknown perpetrators had access to parts of
+    the internal IT infrastructure of Tele Columbus Netz GmbH from mid
+    September to early October 2026 and transferred data out. The company
+    detected the attack on 30 September 2026. Current and former customers,
+    including those of the PŸUR brand, are affected with names, addresses,
+    contact details, customer and contract numbers, contract and product data
+    as well as bank and payment details. According to Borns IT- und
+    Windows-Blog, one customer was informed as of 27 October 2026. Tele
+    Columbus informed the Federal Network Agency, the BSI and the data
+    protection supervisory authorities and filed a criminal complaint; the
+    company found no impairment of its internet, TV and telephone services.
+disclosedOn: "2026-10-27"
+occurred:
+  from: "2026-09"
+  to: "2026-10"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Zahl der Betroffenen nennt keine Quelle. Laut der Mitteilung von
+      Tele Columbus (Stand 4. November 2026) sind in einigen Fällen auch
+      Geburtsdaten und Unterschriftsbilder betroffen; Buchungs- und
+      Abrechnungsdaten aus dem Zahlungsverkehr von Beschäftigten und
+      Geschäftspartnern können ebenfalls betroffen sein. Betroffene Kunden
+      werden in mehreren Tranchen per Brief informiert. Laut heise online
+      gingen Benachrichtigungen per E-Mail am Donnerstag der Woche vor dem 2.
+      November 2026 an Kunden.
+    en: >-
+      No source states the number of people affected. According to the notice
+      by Tele Columbus (as of 4 November 2026), dates of birth and signature
+      images are also affected in some cases; booking and billing data from
+      payment transactions of employees and business partners may also be
+      affected. Affected customers are informed by letter in several batches.
+      According to heise online, notification emails went to customers on the
+      Thursday of the week before 2 November 2026.
+sources:
+  - title: "Tele Columbus informiert über Cyberangriff und Datenabfluss"
+    publisher: Tele Columbus AG
+    url: https://www.telecolumbus.com/cyber
+    kind: organization
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+  - title: "IT-Angriffe mit Datenabfluss bei notebooksbilliger und Pÿur"
+    publisher: heise online
+    url: https://www.heise.de/news/Cyberangriffe-auf-notebooksbilliger-de-und-Pyur-11508664.html
+    kind: media
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+  - title: "Cybervorfälle: Telekolumbus Netz GmbH (Pyur); iPhone-Hack, Binance und mehr"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/02/cybervorfaelle-telekolumbus-netz-gmbh-pyur-bianance-und-mehr/
+    kind: media
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

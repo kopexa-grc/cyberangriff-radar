@@ -1,0 +1,63 @@
+id: 2026-12-10-boost-juice
+organization: boost-juice
+title:
+  de: Unbefugter Zugriff auf Kundendaten des Treueprogramms über einen Dienstleister
+  en: Unauthorized access to loyalty program customer data via a service provider
+summary:
+  de: >-
+    Am 10. Dezember 2026 wurde bekannt, dass bei einem Cybervorfall bei einem
+    externen Dienstleister, der das Treueprogramm Vibe von Boost Juice
+    unterstützt, auf Kundendaten zugegriffen wurde. Nach Angaben des
+    Franchisegebers Retail Zoo, die ABC News zitiert, sind rund 15.000 Kunden
+    von Boost Juice betroffen. Betroffen sind Kontakt- und Profildaten, darunter
+    Namen, Geburtsdaten, Geschlecht, Mobilnummern, E-Mail-Adressen,
+    Postleitzahlen und Bundesstaaten. Finanzdaten und Passwörter wurden nach
+    Angaben des Unternehmens nicht abgerufen. Den Dienstleister nennen die
+    Quellen nicht.
+  en: >-
+    On 10 December 2026 it became known that customer data was accessed in a
+    cyber incident at a third-party service provider supporting Boost Juice's
+    loyalty program Vibe. According to the franchisor Retail Zoo, as quoted by
+    ABC News, about 15,000 Boost Juice customers are affected. Contact and
+    profile details are affected, including names, dates of birth, gender,
+    mobile numbers, email addresses, postcodes and states. According to the
+    company, no financial information or passwords were accessed. The sources
+    do not name the service provider.
+disclosedOn: "2026-12-10"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Retail Zoo nennt laut ABC News rund 15.000 betroffene Kunden; ein
+      weiterer Bericht von ABC News spricht von geschätzt 15.000 Datensätzen.
+      Die Zahl ist gerundet. Den Zeitpunkt des Zugriffs und den Namen des
+      Dienstleisters nennen die Quellen nicht. Eine eigene Mitteilung des
+      Unternehmens konnte nicht geöffnet werden.
+    en: >-
+      According to ABC News, Retail Zoo states about 15,000 affected customers;
+      another ABC News report speaks of an estimated 15,000 records. The figure
+      is rounded. The sources do not state when the access took place or the
+      name of the service provider. A statement by the company itself could not
+      be opened.
+sources:
+  - title: "Australia cyber attacks: Vulnerability found in Microsoft — as it happened"
+    publisher: ABC News
+    url: https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "What you need to know today about the hacks on Australian businesses"
+    publisher: ABC News
+    url: https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+  - title: "Listed: Every Australian business hacked in the last six months — and what personal data was stolen"
+    publisher: The Nightly
+    url: https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

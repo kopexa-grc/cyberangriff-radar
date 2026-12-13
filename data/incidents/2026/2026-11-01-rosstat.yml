@@ -1,0 +1,72 @@
+id: 2026-11-01-rosstat
+organization: rosstat
+title:
+  de: Cyberangriff auf die russische Statistikbehörde Rosstat
+  en: Cyberattack on the Russian statistics agency Rosstat
+summary:
+  de: >-
+    In der Nacht zum 1. November 2026 wurde die Website der russischen
+    Statistikbehörde Rosstat laut Kommersant gehackt; auf der Bundesseite und
+    auf regionalen Seiten erschienen Botschaften in belarussischer Sprache und
+    die Logos der Gruppen Cyber Partisans und Silent Crow. Rosstat erklärte
+    laut Kommersant, seine Informationsressourcen seien zwischen dem 29.
+    Oktober und dem 1. November Ziel gezielter zerstörerischer Cyberangriffe
+    gewesen. Nach Angaben der Behörde wurden weder Datenbanken kompromittiert
+    noch gesetzlich geschützte Informationen abgegriffen. Die beiden Gruppen
+    erklärten am 1. November laut The Record, sie hätten sich monatelang im
+    Netzwerk der Behörde bewegt, Daten entwendet und Server gelöscht; The
+    Record konnte diese Angaben nicht unabhängig überprüfen.
+  en: >-
+    In the night to 1 November 2026, the website of the Russian statistics
+    agency Rosstat was hacked, according to Kommersant; messages in Belarusian
+    and the logos of the groups Cyber Partisans and Silent Crow appeared on
+    the federal page and on regional pages. According to Kommersant, Rosstat
+    stated that its information resources had been the target of targeted
+    destructive cyberattacks between 29 October and 1 November. According to
+    the agency, no databases were compromised and no legally protected
+    information was leaked. According to The Record, the two groups said on
+    1 November that they had moved through the agency's network for months,
+    extracted data and wiped servers; The Record could not independently
+    verify these claims.
+disclosedOn: "2026-11-01"
+occurred:
+  from: "2026-10-29"
+  to: "2026-11-01"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Website wurde laut Kommersant am Morgen des 1. November
+      wiederhergestellt; der Zugang für Nutzer sollte nach Angaben von Rosstat
+      in Kürze wieder möglich sein. Einen Datenabfluss bestreitet Rosstat. Die
+      Gruppen geben laut The Record an, vor etwa sechs Monaten Zugang erlangt
+      zu haben, auf rund 25.000 Computer und andere Geräte zugegriffen und
+      unter anderem vertrauliche Sterbedaten erlangt zu haben; diese Angaben
+      sind nicht unabhängig bestätigt.
+    en: >-
+      According to Kommersant, the website was restored on the morning of
+      1 November; according to Rosstat, access for users was to return soon.
+      Rosstat disputes any leak of data. According to The Record, the groups
+      say they gained access about six months earlier, accessed about 25,000
+      computers and other devices and obtained, among other things,
+      confidential mortality records; these claims are not independently
+      confirmed.
+actor:
+  name: Cyber Partisans and Silent Crow
+  attributedBy: Cyber Partisans and Silent Crow (own claim), as reported by The Record and Kommersant
+sources:
+  - title: "Хакеры взломали сайт Росстата"
+    publisher: Kommersant
+    url: https://www.kommersant.ru/doc/9078370
+    kind: media
+    publishedOn: "2026-11-01"
+    accessedOn: "2026-12-13"
+  - title: "Russia's statistics agency confirms cyberattack claimed by Belarusian and Ukrainian hackers"
+    publisher: The Record
+    url: https://therecord.media/hackers-ukraine-belarus-russia
+    kind: media
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,68 @@
+id: 2026-10-11-bravilor-bonamat
+organization: bravilor-bonamat
+title:
+  de: Cyberangriff auf Bravilor Bonamat mit Störung des Geschäftsbetriebs
+  en: Cyberattack on Bravilor Bonamat with disruption of business operations
+summary:
+  de: >-
+    Der niederländische Kaffeemaschinenhersteller Bravilor Bonamat teilte in
+    einer auf den 11. Oktober 2026 datierten Mitteilung mit, von einem
+    Cybersicherheitsvorfall betroffen zu sein. Nach Angaben des Unternehmens
+    waren bestimmte Geschäftsabläufe vorübergehend gestört, was zu
+    Verzögerungen bei Lieferungen und bei der Zahlungsabwicklung führen
+    konnte. Die Untersuchung lief zu diesem Zeitpunkt noch; das Unternehmen
+    wurde von externen Cybersicherheitsfachleuten unterstützt. Laut BlackFog
+    und DeXpose bekannte sich später die Gruppe Akira zu dem Angriff und gab
+    an, 100 GB Unternehmensdaten erbeutet zu haben.
+  en: >-
+    The Dutch coffee machine manufacturer Bravilor Bonamat stated in a notice
+    dated 11 October 2026 that it had been affected by a cybersecurity
+    incident. According to the company, certain business operations were
+    temporarily disrupted, which could lead to delays in deliveries and in
+    payment processing. The investigation was still ongoing at that time; the
+    company was supported by external cybersecurity specialists. According to
+    BlackFog and DeXpose, the Akira group later claimed responsibility for the
+    attack and said it had taken 100 GB of corporate data.
+disclosedOn: "2026-10-11"
+attackTypes: [other]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Mitteilung des Unternehmens nennt weder die Art des Angriffs noch
+      seinen Zeitpunkt und macht keine Angaben zu einem Datenabfluss. Die
+      Angabe von 100 GB stammt allein von Akira; laut DeXpose, das die
+      Behauptung am 23. Oktober 2026 meldete, nannte die Gruppe
+      Ausweisdokumente von Beschäftigten, Kundendaten, Verträge und
+      Vertraulichkeitsvereinbarungen. Eine Bestätigung des Unternehmens dazu
+      liegt in den Quellen nicht vor.
+    en: >-
+      The company's notice states neither the type of attack nor its time and
+      says nothing about data being taken. The figure of 100 GB comes from
+      Akira alone; according to DeXpose, which reported the claim on 23
+      October 2026, the group named employee identity documents, customer
+      information, contracts and non-disclosure agreements. The sources
+      contain no confirmation of this by the company.
+actor:
+  name: Akira
+  attributedBy: Akira (own claim on its leak site), as reported by BlackFog and DeXpose
+sources:
+  - title: "Cybersecurity incident"
+    publisher: Bravilor Bonamat
+    url: https://www.bravilor.com/en-gb/cybersecurity-incident/
+    kind: organization
+    publishedOn: "2026-10-11"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: October 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-october-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+  - title: "Akira Ransomware Targets Dutch Coffee Machine Manufacturer Bravilor Bonamat"
+    publisher: DeXpose
+    url: https://www.dexpose.io/akira-ransomware-targets-dutch-coffee-machine-manufacturer-bravilor-bonamat/
+    kind: researcher
+    publishedOn: "2026-10-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

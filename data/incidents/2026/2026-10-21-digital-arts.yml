@@ -1,0 +1,92 @@
+id: 2026-10-21-digital-arts
+organization: digital-arts
+title:
+  de: Unbefugter Zugriff auf die Betriebsumgebung der Cloud-Dienste von Digital Arts
+  en: Unauthorized access to the operating environment of Digital Arts' cloud services
+summary:
+  de: >-
+    Der japanische Anbieter von Sicherheitssoftware Digital Arts teilte am 21.
+    Oktober 2026 mit, bei einer Überprüfung am 9. Oktober Spuren eines
+    unbefugten Zugriffs auf die Betriebsumgebung seiner Cloud-Dienste und auf
+    seine interne Umgebung entdeckt zu haben. Nach Angaben des Unternehmens
+    verschaffte sich ein Dritter Zugangsdaten für den Betrieb der
+    Cloud-Dienste und drang damit in die Betriebsumgebung ein; die Spuren
+    reichen bis etwa Juli 2025 zurück. Informationen eines Teils der Kunden
+    von sechs Cloud-Diensten, darunter i-FILTER@Cloud und m-FILTER@Cloud,
+    konnten von Dritten eingesehen werden. Ein Abfluss oder Missbrauch von
+    Kundendaten war laut Unternehmen bis zum 30. November 2026 nicht
+    bestätigt. Der japanische Pensionsfonds GPIF teilte am 18. November 2026
+    mit, dass bis zu 8.859 E-Mail-Adressen aus von ihm versandten E-Mails
+    eingesehen worden sein könnten.
+  en: >-
+    The Japanese security software vendor Digital Arts announced on 21 October
+    2026 that during a review on 9 October it had discovered traces of
+    unauthorized access to the operating environment of its cloud services and
+    to its internal environment. According to the company, a third party
+    obtained credentials used to operate the cloud services and used them to
+    enter the operating environment; the traces date back to around July 2025.
+    Information of some customers of six cloud services, including
+    i-FILTER@Cloud and m-FILTER@Cloud, could be viewed by third parties.
+    According to the company, no removal or misuse of customer data had been
+    confirmed as of 30 November 2026. The Japanese pension fund GPIF announced
+    on 18 November 2026 that up to 8,859 email addresses from emails it had
+    sent may have been viewed.
+disclosedOn: "2026-10-21"
+attackTypes: [unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  note:
+    de: >-
+      Digital Arts nennt keine Zahl betroffener Kunden oder Datensätze.
+      Betroffene Dienste: i-FILTER@Cloud, m-FILTER@Cloud (Modern Edition),
+      m-FILTER MailAdviser für Microsoft 365, FINAL CODE@Cloud, z-FILTER und
+      Desk. Die Spuren reichen laut Unternehmen bis etwa Juli 2025 zurück; den
+      Beginn des Zugriffs legt das Unternehmen damit nicht fest. Ein Abfluss
+      von Kundendaten ist nicht bestätigt, das Unternehmen schließt ihn aber
+      nicht aus. Angabe eines Kunden: Der GPIF nennt bis zu 8.859
+      E-Mail-Adressen aus E-Mails, die er zwischen dem 30. März und dem 12.
+      Oktober 2026 versandt hat.
+    en: >-
+      Digital Arts does not state a number of affected customers or records.
+      Affected services: i-FILTER@Cloud, m-FILTER@Cloud (Modern Edition),
+      m-FILTER MailAdviser for Microsoft 365, FINAL CODE@Cloud, z-FILTER and
+      Desk. According to the company, the traces date back to around July
+      2025; the company does not thereby determine when the access began. A
+      removal of customer data is not confirmed, but the company does not rule
+      it out. Figure from one customer: GPIF states up to 8,859 email
+      addresses from emails it sent between 30 March and 12 October 2026.
+related:
+  - organization: gpif
+    role: customer
+sources:
+  - title: "当社への不正アクセスに関するお知らせとお詫び"
+    publisher: Digital Arts
+    url: https://www.daj.jp/ir/data/daj2326_202703_3q_1.pdf
+    kind: organization
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+  - title: "当社への不正アクセスに関する調査結果および個人情報保護委員会への確報提出について"
+    publisher: Digital Arts
+    url: https://www.daj.jp/webtopics/1367/
+    kind: organization
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+  - title: "当社への不正アクセスに関するよくあるご質問"
+    publisher: Digital Arts
+    url: https://download.daj.co.jp/support/20261021-unauthorized-access-faq.html
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "情報セキュリティサービスの提供事業者に対する不正アクセスについて"
+    publisher: Government Pension Investment Fund (GPIF)
+    url: https://www.gpif.go.jp/topics/release/release_20261118.pdf
+    kind: related-party
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+  - title: "情報セキュリティサービスの提供事業者に対する不正アクセスに関する続報について"
+    publisher: Government Pension Investment Fund (GPIF)
+    url: https://www.gpif.go.jp/topics/_gpif_/release_20261203.pdf
+    kind: related-party
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

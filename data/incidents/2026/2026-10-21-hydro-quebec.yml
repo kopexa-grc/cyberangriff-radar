@@ -1,0 +1,77 @@
+id: 2026-10-21-hydro-quebec
+organization: hydro-quebec
+title:
+  de: Unbefugte Anmeldungen an Kundenkonten von Hydro-Québec
+  en: Unauthorized logins to customer accounts of Hydro-Québec
+summary:
+  de: >-
+    Die Überwachungssysteme von Hydro-Québec erkannten nach Angaben des
+    Unternehmens am Abend des 20. Oktober 2026 mehr als 2.500 ungewöhnliche
+    Anmeldungen am Kundenportal „Espace client“. Am 21. Oktober 2026 waren das
+    Portal und die App nicht erreichbar; Hydro-Québec erklärte, sie seien nach
+    ungewöhnlichen Anmeldeversuchen vorsorglich vom Netz genommen worden. Laut
+    einem Unternehmenssprecher wurden die internen Systeme nicht kompromittiert
+    und keine Zugangsdaten bei Hydro-Québec entwendet; die Täter hätten
+    E-Mail-Adressen und Passwörter verwendet, die auf anderen Websites genutzt
+    wurden. Nach Medienberichten vom 18. November 2026 wurden knapp 2.500
+    Kundenkonten ohne Berechtigung eingesehen, und das Unternehmen forderte
+    rund 1,7 Millionen Kunden auf, ihr Passwort zu ändern.
+  en: >-
+    According to the company, Hydro-Québec's monitoring systems detected more
+    than 2,500 unusual logins to the customer portal "Espace client" on the
+    evening of 20 October 2026. On 21 October 2026, the portal and the app were
+    unavailable; Hydro-Québec said they had been taken offline as a precaution
+    following unusual login attempts. According to a company spokesperson, the
+    internal systems were not compromised and no credentials were taken from
+    Hydro-Québec; the perpetrators used email addresses and passwords that had
+    been used on other websites. According to media reports of 18 November
+    2026, nearly 2,500 customer accounts were viewed without authorization, and
+    the company asked about 1.7 million customers to change their password.
+disclosedOn: "2026-10-21"
+occurred:
+  from: "2026-10-20"
+attackTypes: [account-takeover]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      Narcity nennt mehr als 2.500 ungewöhnliche Anmeldungen, Noovo Info knapp
+      2.500 ohne Berechtigung eingesehene Kundenkonten. Zur Passwortänderung
+      aufgefordert wurden laut Narcity rund 1,7 Millionen von 2,8 Millionen
+      Nutzern des Kundenportals, nämlich jene, die ihr Konto vor 2023 angelegt
+      haben. Welche Daten eingesehen wurden, nennen die Quellen nicht; nach
+      Angaben von Hydro-Québec sind die vollständige Kontonummer und die
+      Sozialversicherungsnummer im Kundenportal nicht einsehbar. Seit dem 5.
+      November 2026 gilt laut Noovo Info für alle Kunden eine
+      Mehr-Faktor-Authentifizierung.
+    en: >-
+      Narcity states more than 2,500 unusual logins, Noovo Info nearly 2,500
+      customer accounts viewed without authorization. According to Narcity,
+      about 1.7 million of 2.8 million users of the customer portal were asked
+      to change their password, namely those who created their account before
+      2023. The sources do not state which data was viewed; according to
+      Hydro-Québec, the full bank account number and the social insurance
+      number cannot be viewed in the customer portal. According to Noovo Info,
+      multi-factor authentication has applied to all customers since 5
+      November 2026.
+sources:
+  - title: "STM, SAQ, SAAQ : des sites inaccessibles au Québec à cause d’une faille mondiale"
+    publisher: Narcity Québec
+    url: https://www.narcity.com/fr/faille-php-sites-inaccessibles-quebec-hydro-quebec-stm-saq
+    kind: media
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+  - title: "Près de 2 M de clients d’Hydro-Québec doivent changer de mot de passe : Voici qui ça affecte"
+    publisher: Narcity Québec
+    url: https://www.narcity.com/fr/hydro-quebec-fraude-changer-mot-de-passe
+    kind: media
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+  - title: "Près de 2 millions de clients d’Hydro-Québec invités à changer leur mot de passe à la suite d’une cyberattaque"
+    publisher: Noovo Info
+    url: https://www.noovo.info/nouvelles/societe/article/pres-de-2-millions-de-clients-dhydro-quebec-invites-a-changer-leur-mot-de-passe-a-la-suite-dune-cyberattaque/
+    kind: media
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

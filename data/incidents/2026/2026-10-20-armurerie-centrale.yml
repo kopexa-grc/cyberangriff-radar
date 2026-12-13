@@ -1,0 +1,69 @@
+id: 2026-10-20-armurerie-centrale
+organization: armurerie-centrale
+title:
+  de: Unbefugter Zugriff auf Kundendaten des Onlineshops Armurerie Centrale
+  en: Unauthorized access to customer data of the online shop Armurerie Centrale
+summary:
+  de: >-
+    Der Lyoner Onlinehändler für Waffen und Verteidigungsausrüstung Armurerie
+    Centrale informierte Kunden am 20. Oktober 2026 per E-Mail über einen
+    unbefugten Zugriff auf seine Website armurerie-centrale.fr im September
+    2026; Cyberattaque.org berichtete am selben Tag darüber, das Register
+    Bonjour la fuite gibt die E-Mail wieder. Betroffen sein können nach
+    Angaben des Händlers Name und Vorname, E-Mail-Adresse, Geburtsdatum,
+    Postanschriften, Telefonnummern, die Bestellhistorie, Nachrichten an den
+    Kundendienst und im Kundenkonto hochgeladene Nachweise. Passwörter wurden
+    laut der E-Mail nicht im Klartext gespeichert, eine geschützte Fassung
+    wurde jedoch entwendet. Der Händler entdeckte den Vorfall nach eigenen
+    Angaben am 1. Oktober 2026, behob die ausgenutzte Schwachstelle, meldete
+    den Vorfall der Datenschutzbehörde CNIL und erstattete Anzeige.
+  en: >-
+    The Lyon-based online retailer of weapons and defence equipment Armurerie
+    Centrale informed customers by email on 20 October 2026 about unauthorized
+    access to its website armurerie-centrale.fr in September 2026;
+    Cyberattaque.org reported on it the same day, and the Bonjour la fuite
+    register reproduces the email. According to the retailer, surname and
+    first name, email address, date of birth, postal addresses, telephone
+    numbers, the order history, messages to customer service and supporting
+    documents uploaded to the customer account may be affected. According to
+    the email, passwords were not stored in plain text, but a protected
+    version was stolen. The retailer says it detected the incident on 1
+    October 2026, fixed the exploited vulnerability, reported the incident to
+    the data protection authority CNIL and filed a criminal complaint.
+disclosedOn: "2026-10-20"
+occurred:
+  from: "2026-09"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden nennen die Quellen nicht. Eine
+      öffentliche Stellungnahme des Händlers war bei der Prüfung nicht
+      bekannt; Grundlage sind die von Bonjour la fuite wiedergegebene
+      Kunden-E-Mail und der Bericht von Cyberattaque.org. Eine
+      Veröffentlichung der Daten war laut Cyberattaque.org zum Zeitpunkt des
+      Berichts nicht festgestellt. Bonjour la fuite führt den Vorfall unter
+      dem 1. September 2026.
+    en: >-
+      The sources do not state the number of customers affected. No public
+      statement by the retailer was known during the review; the record is
+      based on the customer email reproduced by Bonjour la fuite and the
+      report by Cyberattaque.org. According to Cyberattaque.org, no
+      publication of the data had been established at the time of the report.
+      Bonjour la fuite lists the incident under 1 September 2026.
+sources:
+  - title: "Armurerie Centrale confirme une cyberattaque : les données de ses clients exposées"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/armurerie-centrale-confirme-une-cyberattaque-les-donnees-de-ses-clients-exposees/
+    kind: media
+    publishedOn: "2026-10-20"
+    accessedOn: "2026-12-13"
+  - title: "Armurerie Centrale (Wiedergabe der Kunden-E-Mail)"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/armurerie-centrale.png
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

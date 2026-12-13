@@ -1,0 +1,94 @@
+id: 2026-10-13-ride-on-express
+organization: ride-on-express
+title:
+  de: Cyberangriff auf Server der Bestellseiten und Apps von Gin no Sara
+  en: Cyberattack on servers of the Gin no Sara ordering sites and apps
+summary:
+  de: >-
+    Ride On Express Holdings teilte am 13. Oktober 2026 mit, dass der Server
+    mit den Registrierungsdaten der Websites und Apps der Liefermarken Gin no
+    Sara, Kamatora und Sushi Joto angegriffen wurde und personenbezogene Daten
+    möglicherweise abgeflossen sind. Nach Angaben des Unternehmens wurden ab
+    dem 5. Oktober 2026 unbefugte Zugriffe Dritter auf von ihm genutzte Server
+    festgestellt; am frühen Morgen des 7. Oktober 2026 fielen Server aus, und
+    der nicht namentlich genannte Betreiber meldete einen Ransomware-Angriff
+    sowie, dass die dort gespeicherten Daten kaum wiederherstellbar seien.
+    Bestellungen über Websites und Apps waren seit dem 7. Oktober 2026
+    ausgesetzt; die Website von Gin no Sara nahm am 26. November 2026 wieder
+    Bestellungen an. Am 26. November 2026 teilte das Unternehmen mit, dass
+    laut Untersuchung des Betreibers keine Daten von dem externen Server
+    abgeflossen sind, und senkte den möglichen Umfang von bis zu rund 6,5
+    Millionen auf bis zu rund 2,1 Millionen Datensätze.
+  en: >-
+    Ride On Express Holdings announced on 13 October 2026 that the server
+    holding the registration data of the websites and apps of its delivery
+    brands Gin no Sara, Kamatora and Sushi Joto had been attacked and that
+    personal data may have been leaked. According to the company, unauthorized
+    third-party access to servers it uses was detected from 5 October 2026; in
+    the early morning of 7 October 2026 servers failed, and the operator,
+    which is not named, reported a ransomware attack and that the data stored
+    there could hardly be restored. Orders via the websites and apps had been
+    suspended since 7 October 2026; the Gin no Sara website resumed accepting
+    orders on 26 November 2026. On 26 November 2026, the company stated that,
+    according to the operator's investigation, no data had left the external
+    server, and lowered the possible scope from up to about 6.5 million to up
+    to about 2.1 million records.
+disclosedOn: "2026-10-13"
+occurred:
+  from: "2026-10-05"
+attackTypes: [unauthorized-access, ransomware]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahlen sind Höchstwerte möglicherweise abgeflossener Datensätze,
+      kein bestätigter Abfluss: bis zu rund 6,5 Millionen laut Mitteilung vom
+      13. Oktober 2026 (Namen, Anschriften, Telefonnummern, E-Mail-Adressen,
+      Geschlecht, Geburtsdaten, gehashte Passwörter, Bestellhistorie,
+      Mitglieds-IDs), bis zu rund 2,1 Millionen laut Mitteilung vom 26.
+      November 2026 (Namen, Telefonnummern, E-Mail-Adressen, Geburtsdaten).
+      Die verbleibende Zahl bezieht sich auf den am 5. Oktober 2026
+      festgestellten unbefugten Zugriff. Am 7. und 8. Oktober 2026 hatte das
+      Unternehmen zunächst nur eine Systemstörung gemeldet.
+      Kreditkartendaten hält das Unternehmen nach eigenen Angaben nicht vor.
+      Den Serverbetreiber und den Zusammenhang zwischen dem unbefugten Zugriff
+      und dem Ransomware-Angriff nennen die Mitteilungen nicht.
+    en: >-
+      The figures are maximum values of records that may have been leaked,
+      not a confirmed leak: up to about 6.5 million according to the notice of
+      13 October 2026 (names, addresses, phone numbers, email addresses,
+      gender, dates of birth, hashed passwords, order history, member IDs), up
+      to about 2.1 million according to the notice of 26 November 2026 (names,
+      phone numbers, email addresses, dates of birth). The remaining figure
+      relates to the unauthorized access detected on 5 October 2026. On 7 and
+      8 October 2026, the company had initially reported only a system
+      failure. According to the company, it does not hold credit card data.
+      The notices do not name the server operator or state how the
+      unauthorized access and the ransomware attack are connected.
+sources:
+  - title: "『銀のさら・釜寅・すし上等』公式サイト・公式アプリ停止のお知らせとお詫び"
+    publisher: Ride On Express Holdings
+    url: https://www.rideonexpresshd.co.jp/news/2026/10/post-482.html
+    kind: organization
+    publishedOn: "2026-10-07"
+    accessedOn: "2026-12-13"
+  - title: "『銀のさら・釜寅・すし上等』公式サイト・公式アプリ停止のお知らせとお詫び（第２報）※追記あり"
+    publisher: Ride On Express Holdings
+    url: https://www.rideonexpresshd.co.jp/news/2026/10/post-484.html
+    kind: organization
+    publishedOn: "2026-10-08"
+    accessedOn: "2026-12-13"
+  - title: "サイバー攻撃による個人情報漏えいの可能性に関するお詫びとお知らせ　『銀のさら・釜寅・すし上等』公式サイト・公式アプリ停止のお知らせとお詫び（第3報）"
+    publisher: Ride On Express Holdings
+    url: https://www.rideonexpresshd.co.jp/news/2026/10/3-33.html
+    kind: organization
+    publishedOn: "2026-10-13"
+    accessedOn: "2026-12-13"
+  - title: "「銀のさら」公式サイトの再開および個人情報漏えいの可能性の対象範囲修正のお知らせ（第4報）"
+    publisher: Ride On Express Holdings
+    url: https://www.rideonexpresshd.co.jp/news/2026/11/4-51.html
+    kind: organization
+    publishedOn: "2026-11-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

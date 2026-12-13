@@ -1,0 +1,81 @@
+id: 2026-11-11-openlogi
+organization: openlogi
+title:
+  de: Unbefugter Zugriff auf Versanddaten beim Logistikdienstleister OPENLOGI
+  en: Unauthorized access to shipping data at logistics provider OPENLOGI
+summary:
+  de: >-
+    Der japanische Logistikdienstleister OPENLOGI teilte am 11. November 2026
+    mit, dass ein Dritter vom 8. bis 9. November 2026 unbefugt auf seine
+    Systeme zugegriffen und Versanddaten abgezogen hat. Betroffen sind nach
+    Angaben des Unternehmens Namen, Adressen, Telefonnummern und
+    E-Mail-Adressen von Empfängern sowie Angaben zu den Waren aus
+    Versandaufträgen vom 8. April bis 8. November 2026. Den bekannten
+    Zugriffsweg sperrte das Unternehmen am 9. November. Im dritten Bericht vom
+    1. Dezember 2026 erklärte OPENLOGI, dass auch Teile der Kontoinformationen
+    sowie der Stammdaten zu Auftraggebern und Lieferadressen abgeflossen sind.
+    Kreditkartendaten hält das Unternehmen nach eigenen Angaben nicht vor.
+  en: >-
+    The Japanese logistics provider OPENLOGI announced on 11 November 2026
+    that a third party had gained unauthorized access to its systems from 8 to
+    9 November 2026 and taken shipping data. According to the company, names,
+    addresses, telephone numbers and email addresses of recipients as well as
+    product details from shipping orders placed between 8 April and 8 November
+    2026 are affected. The company blocked the known access route on 9
+    November. In its third report of 1 December 2026, OPENLOGI stated that
+    parts of the account information and of the master data on shippers and
+    delivery addresses had also been taken. According to the company, it does
+    not hold credit card data.
+disclosedOn: "2026-11-11"
+occurred:
+  from: "2026-11-08"
+  to: "2026-11-09"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      OPENLOGI nennt keine Zahl der betroffenen Datensätze; Art und Umfang
+      unterscheiden sich je Auftraggeber. Der Betreiber des hololive
+      production Official Shop (COVER) nannte für sich rund 300 Datensätze
+      nach Angaben von OPENLOGI. Der Ein- und Auslagerungsbetrieb lief laut
+      Unternehmen normal weiter, abgesehen von Einschränkungen einzelner
+      Systemfunktionen durch eine Notfallwartung. Das Unternehmen wandte sich
+      am 10. November an die Polizei und meldete den Vorfall am 12. und 17.
+      November der japanischen Datenschutzkommission. Nach dem ersten Bericht
+      gingen Hinweise auf verdächtige E-Mails ein.
+    en: >-
+      OPENLOGI gives no number of affected records; type and scope differ by
+      shipper. The operator of the hololive production Official Shop (COVER)
+      stated about 300 records for itself, based on information from OPENLOGI.
+      According to the company, inbound and outbound warehouse operations
+      continued as usual, apart from restrictions on some system functions due
+      to emergency maintenance. The company consulted the police on 10
+      November and reported the incident to Japan's Personal Information
+      Protection Commission on 12 and 17 November. After the first report, it
+      received reports of suspicious emails.
+related:
+  - organization: cover
+    role: customer
+sources:
+  - title: "【重要】当社システムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ"
+    publisher: OPENLOGI
+    url: https://corp.openlogi.com/news/notice/notice-20261111/
+    kind: organization
+    publishedOn: "2026-11-11"
+    accessedOn: "2026-12-13"
+  - title: "【重要】当社システムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第3報）"
+    publisher: OPENLOGI
+    url: https://corp.openlogi.com/news/notice/notice-20261201/
+    kind: organization
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+  - title: "過去の出荷委託先への不正アクセスに伴うお客様情報の漏えいに関するお詫びとお知らせ"
+    publisher: hololive production OFFICIAL SHOP (COVER)
+    url: https://shop.hololivepro.com/blogs/news/shipping_openlogi_databreach_20261117
+    kind: related-party
+    publishedOn: "2026-11-17"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

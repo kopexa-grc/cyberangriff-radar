@@ -1,0 +1,83 @@
+id: 2026-11-02-beget
+organization: beget
+title:
+  de: Cyberangriff mit Datenlöschung beim russischen Hosting-Anbieter Beget
+  en: Cyberattack with data wiping at the Russian hosting provider Beget
+summary:
+  de: >-
+    Der russische Hosting-Anbieter Beget meldete am 2. November 2026 auf
+    seinem Telegram-Kanal einen schweren Vorfall und sprach noch am selben Tag
+    von einem massiven Cyberangriff auf seine Infrastruktur in der Nacht zum
+    2. November. Nach Angaben des Unternehmens vom 3. November erlangte der
+    Angreifer Zugriff auf die Verwaltungsumgebung der gesamten Architektur und
+    startete Skripte, die Daten löschten. Alle Daten der Cloud-Infrastruktur
+    (VPS, S3 und Kubernetes) sowie die binären Backups der virtuellen Server
+    gingen verloren, Datei-Backups blieben erhalten. Beget erklärte, es habe
+    nach damaligem Stand keine Versuche gegeben, Nutzerdaten herunterzuladen
+    oder zu verändern, und empfahl den Kunden, Passwörter und Zugangsschlüssel
+    zu ändern. Laut The Record waren Hunderte Websites gestört; zu dem Angriff
+    hatte sich keine Gruppe bekannt.
+  en: >-
+    The Russian hosting provider Beget reported a major incident on its
+    Telegram channel on 2 November 2026 and on the same day spoke of a massive
+    cyberattack on its infrastructure in the night to 2 November. According to
+    the company's statement of 3 November, the attacker gained access to the
+    management environment of the entire architecture and launched scripts
+    that wiped data. All data in the cloud infrastructure (VPS, S3 and
+    Kubernetes) and the binary backups of the virtual servers were lost, while
+    file backups were preserved. Beget stated that, as far as known at the
+    time, there had been no attempts to download or modify user data, and
+    recommended that customers change passwords and access keys. According to
+    The Record, hundreds of websites were disrupted; no group had claimed
+    responsibility for the attack.
+disclosedOn: "2026-11-02"
+occurred:
+  from: "2026-11-01"
+  to: "2026-11-02"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Beget nennt mehr als 1.000 Server, die einzeln von Hand geprüft werden
+      müssen, und berief sich gegenüber Kunden auf Umstände höherer Gewalt.
+      Wie der Angreifer eindrang, teilte das Unternehmen nicht mit. Eine Zahl
+      betroffener Kunden nennt keine Quelle; laut The Record verwaltet Beget
+      nach Angaben von Kommersant rund 540.700 .RU-Domains. Die Dauer der
+      Störung ist nicht beziffert; die Wiederherstellung lief nach den
+      Mitteilungen des Unternehmens am 10. November 2026 noch.
+    en: >-
+      Beget states that more than 1,000 servers have to be checked manually
+      one by one and invoked force majeure circumstances towards its
+      customers. The company did not say how the attacker got in. No source
+      gives a number of affected customers; according to The Record, Beget
+      manages about 540,700 .RU domains, citing Kommersant. The duration of
+      the disruption is not quantified; according to the company's posts,
+      recovery was still under way on 10 November 2026.
+sources:
+  - title: "Beget auf Telegram: Mitteilung über einen schweren Vorfall"
+    publisher: Beget
+    url: https://t.me/beget_official/569
+    kind: organization
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+  - title: "Beget auf Telegram: Informationen zum Vorfall und zur Wiederherstellung der Dienste (Mitteilung über höhere Gewalt)"
+    publisher: Beget
+    url: https://t.me/beget_official/572
+    kind: organization
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+  - title: "Beget auf Telegram: Zusammenfassung der aktuellen Lage"
+    publisher: Beget
+    url: https://t.me/beget_official/573
+    kind: organization
+    publishedOn: "2026-11-03"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattack wipes cloud data at major Russian hosting provider Beget"
+    publisher: The Record
+    url: https://therecord.media/russia-cyberattack-beget-cloud
+    kind: media
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

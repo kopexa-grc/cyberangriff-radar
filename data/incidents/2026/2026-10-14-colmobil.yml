@@ -1,0 +1,68 @@
+id: 2026-10-14-colmobil
+organization: colmobil
+title:
+  de: Ransomware-Angriff auf den Fahrzeugimporteur Colmobil
+  en: Ransomware attack on the vehicle importer Colmobil
+summary:
+  de: >-
+    Der israelische Fahrzeugimporteur Colmobil informierte laut Calcalist am
+    14. Oktober 2026 seine Kunden über einen Cybersicherheitsvorfall, den das
+    Technikteam wenige Stunden zuvor entdeckt hatte. Nach Angaben des
+    Unternehmens wurden die zuständigen Aufsichtsbehörden informiert; die
+    Servicezentren blieben geöffnet, arbeiteten aber eingeschränkt. Laut
+    Calcalist sperrte das Verkehrsministerium den Zugang des Unternehmens zu
+    dem System, über das Importeure Fahrzeuge zulassen. Am 28. Oktober 2026
+    berichtete Calcalist, hinter dem Angriff stehe die Ransomware-Gruppe
+    SETTRA, die nach Angaben von mit dem Vorfall vertrauten Personen mit der
+    Veröffentlichung persönlicher Kundendaten gedroht habe. Colmobil erklärte,
+    das Unternehmen arbeite wieder vollständig und es seien keine
+    Informationen an die Öffentlichkeit gelangt.
+  en: >-
+    According to Calcalist, the Israeli vehicle importer Colmobil informed its
+    customers on 14 October 2026 of a cybersecurity incident that its
+    technology team had detected a few hours earlier. According to the
+    company, the relevant regulatory authorities were notified; the service
+    centers remained open but worked on a limited basis. According to
+    Calcalist, the Ministry of Transport blocked the company's access to the
+    system that importers use to register vehicles. On 28 October 2026,
+    Calcalist reported that the ransomware group SETTRA was behind the attack
+    and, according to people familiar with the incident, had threatened to
+    publish customers' personal details. Colmobil stated that the company had
+    returned to full operation and that no information had been exposed to
+    the public.
+disclosedOn: "2026-10-14"
+occurred:
+  from: "2026-10"
+attackTypes: [ransomware]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Ob Daten abgeflossen sind, bestätigen die Quellen nicht; Colmobil
+      erklärte, es seien keine Informationen an die Öffentlichkeit gelangt.
+      Zur Frage einer Lösegeldzahlung äußerte sich das Unternehmen laut
+      Calcalist nicht. Die Stellungnahmen des Unternehmens liegen nur über
+      Medienberichte vor.
+    en: >-
+      The sources do not confirm whether data was exfiltrated; Colmobil stated
+      that no information had been exposed to the public. According to
+      Calcalist, the company declined to comment on whether a ransom was paid.
+      The company's statements are available only through media reports.
+actor:
+  name: SETTRA
+  attributedBy: Calcalist
+sources:
+  - title: "Cyber incident disrupts operations at Israel's largest car importer, Colmobil"
+    publisher: CTech (Calcalist)
+    url: https://www.calcalistech.com/ctechnews/article/skw40vpsfl
+    kind: media
+    publishedOn: "2026-10-14"
+    accessedOn: "2026-12-13"
+  - title: "Ransomware group SETTRA behind cyberattack on Israel's largest car importer"
+    publisher: CTech (Calcalist)
+    url: https://www.calcalistech.com/ctechnews/article/c3qzmnfiw
+    kind: media
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

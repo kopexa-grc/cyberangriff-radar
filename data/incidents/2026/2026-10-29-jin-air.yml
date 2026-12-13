@@ -1,0 +1,63 @@
+id: 2026-10-29-jin-air
+organization: jin-air
+title:
+  de: Abfluss von Daten von 1.454 Mitgliedern bei Jin Air
+  en: Leak of data of 1,454 members at Jin Air
+summary:
+  de: >-
+    Die südkoreanische Fluggesellschaft Jin Air teilte am 29. Oktober 2026
+    laut Medienberichten auf ihrer Website mit, dass sie Anzeichen für einen
+    ungewöhnlichen Zugriff von außen auf interne Systeme festgestellt hat und
+    Daten von 1.454 Mitgliedern abgeflossen sind. Der Angriff richtete sich
+    nach Angaben des Unternehmens gegen eine Programmierschnittstelle (API)
+    zur Abfrage von Mitgliederdaten; Jin Air stellte ihn am 28. Oktober 2026
+    fest und sperrte die angreifenden IP-Adressen. Betroffen sind
+    Benutzerkennung, Name, Geburtsdatum, Geschlecht, Staatsangehörigkeit,
+    Mobilfunknummer, E-Mail-Adresse und Zeitpunkt der letzten Anmeldung.
+    Passwörter, Finanzdaten und Zahlungsdaten sind nach Angaben des
+    Unternehmens nicht abgeflossen. Jin Air meldete den Vorfall der
+    Datenschutzbehörde PIPC.
+  en: >-
+    According to media reports, the South Korean airline Jin Air announced on
+    its website on 29 October 2026 that it had found signs of abnormal
+    external access to internal systems and that data of 1,454 members had
+    leaked. According to the company, the attack targeted an application
+    programming interface (API) used to query member information; Jin Air
+    identified it on 28 October 2026 and blocked the attacking IP addresses.
+    User ID, name, date of birth, gender, nationality, mobile phone number,
+    email address and time of the most recent login are affected. According
+    to the company, passwords, financial information and payment records did
+    not leak. Jin Air reported the incident to the Personal Information
+    Protection Commission.
+disclosedOn: "2026-10-29"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 1454
+  dataExfiltrated: true
+  note:
+    de: >-
+      Den Zeitpunkt des Angriffs nennen die Quellen nicht, nur die
+      Feststellung am 28. Oktober 2026. Nach Angaben des Unternehmens war zum
+      Zeitpunkt der Mitteilung kein Missbrauch der Daten bekannt; die
+      Untersuchung dauerte an. Die Mitteilung auf der Website von Jin Air
+      konnte nicht geöffnet werden.
+    en: >-
+      The sources do not state when the attack took place, only that it was
+      identified on 28 October 2026. According to the company, no misuse of
+      the data was known at the time of the notice; the investigation was
+      ongoing. The notice on Jin Air's website could not be opened.
+sources:
+  - title: "Following Korean Air and Asiana Airlines, Jin Air suffers hacking attack; personal data of 1,454 individual members leaked"
+    publisher: The Kyunghyang Shinmun
+    url: https://www.khan.co.kr/en/article/202610291943017/
+    kind: media
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "Jin Air Says Data of 1,454 Members Leaked in External Attack"
+    publisher: Seoul Economic Daily
+    url: https://en.sedaily.com/finance/2026/10/29/jin-air-says-data-of-1454-members-leaked-in-external-attack
+    kind: media
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

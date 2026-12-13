@@ -1,0 +1,93 @@
+id: 2026-10-12-solutions30
+organization: solutions30
+title:
+  de: Unbefugter Zugriff auf Kundendaten des Technikdienstleisters Solutions30
+  en: Unauthorized access to customer data of the technical services provider Solutions30
+summary:
+  de: >-
+    Das Fachportal Cyberattaque.org berichtete am 12. Oktober 2026, dass ein
+    Akteur namens Syrv4x Daten zum Verkauf anbietet, die er dem
+    Technikdienstleister Solutions30 zuschreibt; er nennt 34 GB mit 10.376.950
+    Zeilen. Laut dem Bericht bestätigte Solutions30 am 13. Oktober 2026 in
+    einer Mitteilung einen Cybersicherheitsvorfall vom späten 12. Oktober 2026,
+    bei dem bestimmte Daten von Kunden der Gruppe möglicherweise unbefugt
+    eingesehen oder offengelegt wurden. Nach Angaben des Unternehmens werden
+    möglicherweise betroffene Kunden einzeln informiert, eine Strafanzeige
+    wurde erstattet, Meldungen an die zuständigen Behörden laufen und der
+    Betrieb geht normal weiter. Die vom Akteur genannten Mengen bestätigte das
+    Unternehmen laut dem Bericht nicht.
+  en: >-
+    The specialist portal Cyberattaque.org reported on 12 October 2026 that an
+    actor called Syrv4x is offering data for sale that he attributes to the
+    technical services provider Solutions30; he states 34 GB with 10,376,950
+    lines. According to the report, Solutions30 confirmed in a statement on 13
+    October 2026 a cybersecurity incident late on 12 October 2026 in which
+    certain data of customers of the group may have been viewed or disclosed
+    without authorization. According to the company, potentially affected
+    customers are being informed individually, a criminal complaint has been
+    filed, notifications to the competent authorities are under way and
+    operations continue normally. According to the report, the company did not
+    confirm the volumes stated by the actor.
+disclosedOn: "2026-10-12"
+occurred:
+  from: "2026-10-12"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Mitteilung des Unternehmens vom 13. Oktober 2026 konnte nicht im
+      Original geöffnet werden; ihre Aussagen stammen aus den Berichten von
+      Cyberattaque.org und Idéal Investisseur. Die Angaben 34 GB, 10.376.950
+      Zeilen, 6.826.526 Telefonnummern und 981.883 E-Mail-Adressen stammen
+      ausschließlich vom Akteur; laut Cyberattaque.org entsprechen die Zeilen
+      nicht zwingend ebenso vielen Personen. In einer von Cyberattaque.org
+      ausgewerteten Stichprobe von 1.500 Datensätzen fanden sich Namen,
+      Postanschriften, Telefonnummern, E-Mail-Adressen und Angaben zu
+      technischen Einsätzen, aber keine Passwörter, Kartennummern oder IBAN.
+      Der Akteur nennt mehr als 160 Verträge, Kunden oder Einsatzkategorien;
+      Idéal Investisseur nennt Einsätze bei Kunden von Orange, Bouygues
+      Telecom und Enedis. Dass diese Unternehmen selbst angegriffen wurden,
+      geht aus den Quellen nicht hervor.
+    en: >-
+      The company's statement of 13 October 2026 could not be opened in the
+      original; its content is taken from the reports by Cyberattaque.org and
+      Idéal Investisseur. The figures of 34 GB, 10,376,950 lines, 6,826,526
+      phone numbers and 981,883 email addresses come exclusively from the
+      actor; according to Cyberattaque.org, the lines do not necessarily
+      correspond to as many people. A sample of 1,500 records analysed by
+      Cyberattaque.org contained names, postal addresses, phone numbers, email
+      addresses and information on technical interventions, but no passwords,
+      card numbers or IBANs. The actor states more than 160 contracts,
+      customers or intervention categories; Idéal Investisseur mentions
+      interventions at customers of Orange, Bouygues Telecom and Enedis. The
+      sources do not indicate that these companies themselves were attacked.
+actor:
+  name: Syrv4x
+  attributedBy: Syrv4x (own claim), as reported by Cyberattaque.org
+sources:
+  - title: "Solutions30 : 10,3 millions de lignes mises en vente, les clients de grands groupes exposés"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/solutions30-103-millions-de-lignes-mises-en-vente-les-clients-de-grands-groupes-exposes/
+    kind: media
+    publishedOn: "2026-10-12"
+    accessedOn: "2026-12-13"
+  - title: "Solutions30 confirme une cyberattaque, un pirate revendique 10 millions de données"
+    publisher: Idéal Investisseur
+    url: https://www.ideal-investisseur.fr/actions-b/solutions30-confirme-une-cyberattaque-un-pirate-revendique-10-millions-de-donnees/27322.html
+    kind: media
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+  - title: "Solutions30 fuite de données : ce que l'on sait vraiment"
+    publisher: Bbox-Mag
+    url: https://www.bbox-mag.fr/box/solutions30-fuite-donnees/47768948
+    kind: media
+    publishedOn: "2026-10-13"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

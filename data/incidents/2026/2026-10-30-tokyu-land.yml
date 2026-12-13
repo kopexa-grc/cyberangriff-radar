@@ -1,0 +1,71 @@
+id: 2026-10-30-tokyu-land
+organization: tokyu-land
+title:
+  de: Unbefugter Zugriff auf zwei von Tokyu Land verwaltete Websites
+  en: Unauthorized access to two websites managed by Tokyu Land
+summary:
+  de: >-
+    Tokyu Land teilte am 30. Oktober 2026 mit, dass Dritte unbefugt auf die
+    gemeinsam genutzte AWS-Serverumgebung einiger vom Unternehmen verwalteter
+    Websites zugegriffen haben. Personenbezogene Daten, die auf den Websites
+    „GREEN CROSS PARK“ (4.079 Datensätze aus der Mitgliederregistrierung) und
+    „GREENUP Cooldown Project“ (3 Datensätze aus dem Kontaktformular)
+    gespeichert waren, sind möglicherweise nach außen abgeflossen. Als Ursache
+    nennt das Unternehmen einen Angriff über Software-Schwachstellen des
+    Content-Management-Systems (WordPress u. a.) und fehlerhafte
+    Zugriffsrechte auf dem Server. Nach der Entdeckung am 19. Oktober 2026
+    wurden die Websites nach Angaben des Unternehmens sofort gesperrt; am 28.
+    Oktober 2026 wurde die japanische Datenschutzkommission informiert.
+  en: >-
+    Tokyu Land announced on 30 October 2026 that third parties had gained
+    unauthorized access to the shared AWS server environment of some websites
+    managed by the company. Personal data stored on the websites "GREEN CROSS
+    PARK" (4,079 records from member registration) and "GREENUP Cooldown
+    Project" (3 records from the contact form) may have leaked to outside
+    parties. The company names as the cause an attack exploiting software
+    vulnerabilities of the content management system (WordPress and others)
+    and faulty access permissions on the server. After the discovery on 19
+    October 2026, the websites were blocked immediately according to the
+    company; on 28 October 2026 the Japanese Personal Information Protection
+    Commission was informed.
+disclosedOn: "2026-10-30"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  recordsAffected: 4082
+  operationsDisrupted: true
+  note:
+    de: >-
+      4.082 ist die Summe der beiden vom Unternehmen genannten Zahlen (4.079
+      und 3 Datensätze). Ein Abfluss ist nicht bestätigt: Das Unternehmen
+      erklärt, er lasse sich anhand der Systemprotokolle derzeit weder
+      feststellen noch ausschließen. Betroffen sein können Firmenname,
+      Abteilung, Name, E-Mail-Adresse, Telefonnummer und Angaben zu
+      Interessen beziehungsweise der Inhalt der Anfrage. Den Zeitpunkt des
+      Angriffs nennt die Mitteilung nicht; ein Missbrauch der Daten war nicht
+      bekannt. Die Websites wurden ab dem 20. Oktober 2026 nach und nach
+      wieder in Betrieb genommen.
+    en: >-
+      4,082 is the sum of the two figures stated by the company (4,079 and 3
+      records). A leak is not confirmed: the company states that, based on the
+      system logs, it can currently neither be determined nor ruled out.
+      Company name, department, name, email address, telephone number and
+      information on interests or the content of the inquiry may be affected.
+      The notice does not state when the attack took place; no misuse of the
+      data was known. The websites were gradually restored from 20 October
+      2026.
+sources:
+  - title: "当社管理ウェブサイトにおける不正アクセスおよび個人情報流出の可能性について"
+    publisher: Tokyu Land
+    url: https://www.tokyu-land.co.jp/news/2026/001808.html
+    kind: organization
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+  - title: "当社管理ウェブサイトにおける不正アクセスおよび個人情報流出の可能性について (PDF)"
+    publisher: Tokyu Land
+    url: https://www.tokyu-land.co.jp/news/uploads/4e81382e895fcd779559705843fcb56f83846c28.pdf
+    kind: organization
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

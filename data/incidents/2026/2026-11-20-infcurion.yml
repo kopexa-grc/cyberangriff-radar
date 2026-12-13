@@ -1,0 +1,78 @@
+id: 2026-11-20-infcurion
+organization: infcurion
+title:
+  de: Unbefugter Zugriff auf die Wallet-Plattform Wallet Station
+  en: Unauthorized access to the wallet platform Wallet Station
+summary:
+  de: >-
+    Das japanische Unternehmen Infcurion teilte am 20. November 2026 mit, dass
+    Dritte unbefugt auf seine Wallet-Plattform Wallet Station zugegriffen
+    haben und personenbezogene Daten von Kunden abgeflossen sind, die das
+    System nutzen. Nach Angaben des Unternehmens wurde der Zugriff am 19.
+    November 2026 festgestellt; die Bereitstellung des Systems für betroffene
+    Anbieter wurde vorübergehend ausgesetzt. Der von der Kagoshima Bank
+    betriebene Bezahldienst Paydon meldete am selben Tag 251.172 abgeflossene
+    Datensätze und stellte alle Dienste ein. Am 25. November 2026 gab Paydon
+    die Wiederaufnahme des Dienstes bekannt und bat die Nutzer, Passwörter und
+    Kontoinformationen neu zu setzen.
+  en: >-
+    The Japanese company Infcurion announced on 20 November 2026 that third
+    parties had gained unauthorized access to its wallet platform Wallet
+    Station and that personal data of customers using the system had been
+    leaked. According to the company, the access was detected on 19 November
+    2026; provision of the system to affected providers was temporarily
+    suspended. The payment service Paydon, operated by Kagoshima Bank,
+    reported 251,172 leaked records on the same day and suspended all
+    services. On 25 November 2026, Paydon announced the resumption of the
+    service and asked users to reset passwords and account information.
+disclosedOn: "2026-11-20"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Infcurion nennt im ersten Bericht keine Gesamtzahl und keine Zahl der
+      betroffenen Anbieter. Die Zahl von 251.172 Datensätzen stammt von Paydon
+      und betrifft nur diesen Dienst; genannt werden Mitgliederdaten (Name,
+      Geburtsdatum, Telefonnummer, Geschlecht, E-Mail-Adresse, Passwort),
+      Angaben zu Zahlungsmitteln einschließlich Bankkontoinformationen sowie
+      Transaktionsverläufe. Die Passwörter waren nach Angaben von Paydon in
+      schwer wiederherstellbare Zeichenfolgen umgewandelt. Paydon stellte den
+      Dienst am 20. November 2026 um 6:20 Uhr ein. Eine missbräuchliche
+      Nutzung der Daten war nach Angaben von Infcurion zum Zeitpunkt der
+      Mitteilung nicht festgestellt.
+    en: >-
+      In its first report, Infcurion gives no total and no number of affected
+      providers. The figure of 251,172 records comes from Paydon and covers
+      only that service; it names member data (name, date of birth, phone
+      number, gender, email address, password), payment method details
+      including bank account information, and transaction histories.
+      According to Paydon, the passwords had been converted into strings that
+      are hard to restore. Paydon suspended the service at 6:20 a.m. on 20
+      November 2026. According to Infcurion, no misuse of the data had been
+      found at the time of the notice.
+related:
+  - organization: kagoshima-bank
+    role: customer
+sources:
+  - title: "「Wallet Station」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第1報・11月20日6時時点）"
+    publisher: Infcurion
+    url: https://infcurion.com/news/news-20261120_001/
+    kind: organization
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+  - title: "Payどん外部委託先への不正アクセスによる個人情報の漏えいに関するお詫びとサービスの停止について"
+    publisher: Kagoshima Bank
+    url: https://paydon.jp/2026/11/20/newsrelease20261120
+    kind: related-party
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+  - title: "Payどんサービス再開のお知らせおよびパスワード・口座情報の再設定のお願い"
+    publisher: Kagoshima Bank
+    url: https://paydon.jp/2026/11/25/newsrelease20261125
+    kind: related-party
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

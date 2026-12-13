@@ -1,0 +1,58 @@
+id: 2026-10-01-cookson-clal
+organization: cookson-clal
+title:
+  de: Diebstahl von Bankkartendaten von Kunden des Onlineshops
+  en: Theft of bank card data of online shop customers
+summary:
+  de: >-
+    Cyberattaque.org berichtete am 1. Oktober 2026, dass der französische
+    Anbieter von Edelmetallen und Juwelierbedarf Cookson-CLAL Kunden über
+    einen Sicherheitsvorfall informiert hat, bei dem Daten von auf seiner
+    Website verwendeten Bankkarten gestohlen wurden. Betroffen sind laut dem
+    Bericht die vollständige Kartennummer, das Ablaufdatum, die Prüfnummer,
+    der Name des Karteninhabers und die E-Mail-Adresse. Nach Angaben des
+    Unternehmens betrifft der Vorfall einen externen Dienstleister, der an der
+    Authentifizierung von Kartenzahlungen beteiligt ist; den Dienstleister
+    nennt der Bericht nicht.
+  en: >-
+    Cyberattaque.org reported on 1 October 2026 that the French supplier of
+    precious metals and jewellery supplies Cookson-CLAL had informed customers
+    about a security incident in which data of bank cards used on its website
+    was stolen. According to the report, the full card number, the expiry date,
+    the security code, the cardholder's name and the email address are
+    affected. According to the company, the incident concerns an external
+    service provider involved in the authentication of card payments; the
+    report does not name the provider.
+disclosedOn: "2026-10-01"
+attackTypes: [data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Karten und den Zeitpunkt der Kompromittierung
+      nennt die Nachricht an die Kunden laut Cyberattaque.org nicht. Eine
+      öffentliche Mitteilung des Unternehmens lag nicht vor; die Angaben
+      beruhen auf der in dem Bericht wiedergegebenen Nachricht an Betroffene.
+      Das Verzeichnis Bonjour la fuite führt den Vorfall unter dem 30.
+      September 2026.
+    en: >-
+      According to Cyberattaque.org, the message to customers does not state
+      the number of affected cards or the time of the compromise. No public
+      statement by the company was available; the information is based on the
+      message to affected persons as reproduced in the report. The register
+      Bonjour la fuite lists the incident under 30 September 2026.
+sources:
+  - title: "Cookson-CLAL confirme une cyberattaque : les numéros de carte bancaire volés"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/cookson-clal-confirme-une-cyberattaque-les-numeros-de-carte-bancaire-voles/
+    kind: media
+    publishedOn: "2026-10-01"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: Cookson-CLAL"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

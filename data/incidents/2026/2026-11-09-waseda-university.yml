@@ -1,0 +1,59 @@
+id: 2026-11-09-waseda-university
+organization: waseda-university
+title:
+  de: Unbefugter Zugriff auf ein System mit Nutzerdaten der Waseda-Universität
+  en: Unauthorized access to a system holding user data of Waseda University
+summary:
+  de: >-
+    Die Waseda-Universität teilte am 9. November 2026 mit, dass Dritte unbefugt
+    in ein System eingedrungen sind, das Nutzerdaten für die Anmeldung am
+    Portal „MyWaseda“ verwaltet. Nach Angaben der Universität wurden Spuren
+    eines Zugriffs vom 31. August 2026 entdeckt, als sie ihre Systeme im Zuge
+    der Behebung einer PHP-Schwachstelle überprüfte. Insgesamt 3.342 Datensätze
+    wurden von Dritten abgegriffen, darunter Personalnummern, Namen,
+    E-Mail-Adressen, Abteilungen und verschlüsselt gespeicherte Passwörter.
+    Die Universität schaltete betroffene Systeme ab, beschränkte Zugriffe von
+    außen und meldete den Vorfall den zuständigen Stellen. Der Einstiegsweg
+    wird noch untersucht.
+  en: >-
+    Waseda University announced on 9 November 2026 that third parties had
+    intruded into a system that manages user data for logging in to the
+    "MyWaseda" portal. According to the university, traces of access on 31
+    August 2026 were discovered when it reviewed its systems while addressing a
+    PHP vulnerability. A total of 3,342 records were obtained by third parties,
+    including staff numbers, names, email addresses, departments and passwords
+    stored in encrypted form. The university shut down affected systems,
+    restricted external access and reported the incident to the relevant
+    bodies. The route of entry is still being investigated.
+disclosedOn: "2026-11-09"
+occurred:
+  from: "2026-08-31"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  recordsAffected: 3342
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Universität nennt 3.342 Datensätze als kumulierte Zahl, die nicht der
+      Zahl der betroffenen Personen entspricht: 81 Einzeldatensätze zu
+      Lehrenden und Beschäftigten (einschließlich Ausgeschiedener),
+      Studierenden und Absolventen sowie 3.261 Nutzerdatensätze von
+      Beschäftigten. In der Zusammenfassung spricht sie von rund 3.400
+      Datensätzen. Für weitere Daten ist ein Abgriff bislang nicht bestätigt;
+      die Untersuchung läuft.
+    en: >-
+      The university states 3,342 records as a cumulative figure that does not
+      equal the number of people affected: 81 individual records on faculty and
+      staff (including former staff), students and graduates, and 3,261 user
+      records of staff. In its summary it speaks of about 3,400 records. No
+      retrieval of further data has been confirmed so far; the investigation is
+      ongoing.
+sources:
+  - title: "不正アクセスによる個人情報漏えいについて"
+    publisher: Waseda University
+    url: https://www.waseda.jp/top/news/topic/124183
+    kind: organization
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

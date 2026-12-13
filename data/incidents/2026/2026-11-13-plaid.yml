@@ -1,0 +1,113 @@
+id: 2026-11-13-plaid
+organization: plaid
+title:
+  de: Unbefugter Zugriff auf die Kundenanalyse-Plattform KARTE
+  en: Unauthorized access to the customer analytics platform KARTE
+summary:
+  de: >-
+    Das japanische Unternehmen PLAID meldete am 13. November 2026 einen
+    unbefugten Zugriff eines Dritten auf seinen Dienst KARTE und stellte alle
+    Funktionen des Dienstes ein. Nach Angaben des Unternehmens nutzte der
+    Angreifer am frühen Morgen des 13. November eine Schwachstelle eines
+    Servers aus, entwendete Zugangsdaten zu Systemen und Datenbanken, las
+    Daten aus und verschaffte sich Zugang zur Verwaltungskonsole. Laut der
+    Mitteilung vom 20. November 2026 sind unter anderem mit KARTE verknüpfte
+    Daten von 570 Unternehmen und Zugangsdaten für angebundene externe Dienste
+    von 754 Unternehmen betroffen, außerdem 79.249 E-Mail-Adressen von
+    KARTE-Konten. Mehrere Kundenunternehmen, darunter die MUFG Bank, Raksul und
+    Rakuten Securities, meldeten daraufhin den Abfluss eigener Kundendaten.
+    PLAID strebt eine schrittweise Wiederaufnahme des Dienstes Mitte Januar
+    2027 an.
+  en: >-
+    The Japanese company PLAID reported on 13 November 2026 unauthorized access
+    by a third party to its KARTE service and shut down all functions of the
+    service. According to the company, in the early morning of 13 November the
+    attacker exploited a vulnerability in a server, stole credentials for
+    systems and databases, read out data and gained access to the admin
+    console. According to the notice of 20 November 2026, the affected data
+    includes data linked to KARTE from 570 companies and credentials for
+    connected external services from 754 companies, as well as 79,249 email
+    addresses of KARTE accounts. Several client companies, including MUFG Bank,
+    Raksul and Rakuten Securities, subsequently reported the leak of their own
+    customer data. PLAID is aiming for a phased resumption of the service in
+    mid-January 2027.
+disclosedOn: "2026-11-13"
+occurred:
+  from: "2026-11-13"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine Gesamtzahl betroffener Personen nennt PLAID nicht. Betroffene
+      Unternehmen laut Mitteilung vom 20. November (nicht addierbar): 570 mit
+      verknüpften Daten, 487 mit Analysedaten von Endnutzern, bis zu 409 mit
+      Cache-Daten von Endnutzern, 754 mit Zugangsdaten für externe Dienste.
+      Eigene Daten von PLAID: 79.249 E-Mail-Adressen von KARTE-Konten und
+      45.816 Kontaktdaten aus Vertrieb und Support. Betroffen sind auch
+      Unternehmen ohne laufenden Vertrag, deren Daten nach Vertragsende nicht
+      gelöscht worden waren. Angaben einzelner Kunden: MUFG Bank rund 6,5
+      Millionen Datensätze (Geschlecht, Alter, Wohnregion), Raksul rund 5,11
+      Millionen Datensätze über drei Dienste, Rakuten Securities bis zu etwa
+      1,568 Millionen Datensätze. Der Dienst ist seit dem 13. November 2026
+      eingestellt.
+    en: >-
+      PLAID does not state a total number of affected people. Affected
+      companies according to the notice of 20 November (not additive): 570 with
+      linked data, 487 with end-user analytics data, up to 409 with end-user
+      cache data, 754 with credentials for external services. PLAID's own data:
+      79,249 email addresses of KARTE accounts and 45,816 contact details from
+      sales and support. Companies without a current contract whose data had
+      not been deleted after the contract ended are also affected. Figures from
+      individual customers: MUFG Bank about 6.5 million records (gender, age,
+      region of residence), Raksul about 5.11 million records across three
+      services, Rakuten Securities up to about 1.568 million records. The
+      service has been suspended since 13 November 2026.
+related:
+  - organization: mufg-bank
+    role: customer
+  - organization: raksul
+    role: customer
+  - organization: rakuten-securities
+    role: customer
+sources:
+  - title: "当社サービスへの不正アクセスに関するご報告"
+    publisher: PLAID
+    url: https://plaid.co.jp/news/20261113/
+    kind: organization
+    publishedOn: "2026-11-13"
+    accessedOn: "2026-12-13"
+  - title: "不正アクセスによる個人情報を含む可能性のある情報等の漏えいに関するお詫びとお知らせ"
+    publisher: PLAID
+    url: https://plaid.co.jp/news/20261116/
+    kind: organization
+    publishedOn: "2026-11-16"
+    accessedOn: "2026-12-13"
+  - title: "「KARTE」への不正アクセスに関する当社調査結果と、サービス再開の見通し等のお知らせ"
+    publisher: PLAID
+    url: https://plaid.co.jp/news/20261120/
+    kind: organization
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+  - title: "当行委託先が提供するサービスへの不正アクセスについて"
+    publisher: MUFG Bank
+    url: https://www.bk.mufg.jp/news/news2026/pdf/news1118.pdf
+    kind: related-party
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+  - title: "当社が利用するクラウドサービスの不正アクセスおよび情報漏えいに関するお知らせ"
+    publisher: Raksul
+    url: https://corp.raksul.com/news/press/20261202_raksul_karte_notion/
+    kind: related-party
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-13"
+  - title: "外部委託先サービス「KARTE」への不正アクセスに伴う情報漏えいについて"
+    publisher: Rakuten Securities
+    url: https://www.rakuten-sec.co.jp/web/info/info20261210-02.html
+    kind: related-party
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

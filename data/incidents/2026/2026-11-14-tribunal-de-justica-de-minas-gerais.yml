@@ -1,0 +1,58 @@
+id: 2026-11-14-tribunal-de-justica-de-minas-gerais
+organization: tribunal-de-justica-de-minas-gerais
+title:
+  de: Abfluss von Dateien nach Cyberangriff auf das Tribunal de Justiça de Minas Gerais
+  en: Leak of files after cyberattack on the Tribunal de Justiça de Minas Gerais
+summary:
+  de: >-
+    Das Tribunal de Justiça de Minas Gerais (TJMG) bestätigte laut CNN Brasil
+    am 14. November 2026 den Abfluss von Dateien, nachdem es einen
+    Cybersicherheitsvorfall festgestellt hatte. Nach Angaben des Gerichts
+    wurden die gerichtlichen und administrativen Systeme nicht kompromittiert,
+    und die Dienste der Justiz wurden nicht unterbrochen. Die Zahl der
+    offengelegten Dateien nannte das Gericht nicht. Die Datenschutzbehörde
+    ANPD und die zuständigen Polizeibehörden wurden informiert. Laut BlackFog
+    beanspruchte die Ransomware-Gruppe Rhysida den Angriff für sich.
+  en: >-
+    According to CNN Brasil, the Tribunal de Justiça de Minas Gerais (TJMG)
+    confirmed on 14 November 2026 a leak of files after it had identified a
+    cybersecurity incident. According to the court, the judicial and
+    administrative systems were not compromised and judicial services were not
+    interrupted. The court did not state the number of exposed files. The data
+    protection authority ANPD and the competent police authorities were
+    notified. According to BlackFog, the ransomware group Rhysida claimed
+    responsibility for the attack.
+disclosedOn: "2026-11-14"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Art und Umfang der Dateien nennen die Quellen nicht. Der Vorfall
+      ereignete sich laut CNN Brasil in den Tagen vor dem 14. November 2026.
+      Laut BlackFog sperrte das Gericht möglicherweise betroffene Konten und
+      setzte Passwörter zurück. Die Mitteilung des Gerichts selbst wurde nicht
+      aufgefunden.
+    en: >-
+      The sources do not state the type and volume of the files. According to
+      CNN Brasil, the incident occurred in the days before 14 November 2026.
+      According to BlackFog, the court blocked potentially affected accounts
+      and reset passwords. The court's own notice was not found.
+actor:
+  name: Rhysida
+  attributedBy: Rhysida (own claim on its leak site), as reported by BlackFog
+sources:
+  - title: "Vazamento de arquivos do TJ após ataque cibernético é investigado em MG"
+    publisher: CNN Brasil
+    url: https://www.cnnbrasil.com.br/nacional/sudeste/mg/vazamento-de-arquivos-do-tj-apos-ataque-cibernetico-e-investigado-em-mg/
+    kind: media
+    publishedOn: "2026-11-16"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: November 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-november-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,81 @@
+id: 2026-10-09-kissei-shoji
+organization: kissei-shoji
+title:
+  de: Unbefugter Zugriff auf Kissei Shoji und Abfluss personenbezogener Daten
+  en: Unauthorized access to Kissei Shoji and leak of personal data
+summary:
+  de: >-
+    Kissei Shoji, eine Gruppengesellschaft des japanischen Arzneimittelherstellers
+    Kissei Pharmaceutical, teilte am 9. Oktober 2026 mit, einen unbefugten
+    Zugriff durch Dritte festgestellt zu haben. Nach Angaben des Unternehmens
+    ging am 7. Oktober 2026 gegen 21:50 Uhr bei einer dem Unternehmen
+    zugehörigen Person eine E-Mail eines Dritten ein, die einen Datendiebstahl
+    mitteilte. Am 7. Dezember 2026 bestätigte Kissei Shoji den Abfluss von
+    16.706 personenbezogenen Datensätzen, darunter Namen, Adressen,
+    Geburtsdaten, Telefonnummern, Gesichtsfotos und E-Mail-Adressen, in einem
+    Teil der Fälle auch My-Number- und Führerscheinnummern. Der Geschäftsbetrieb
+    lief nach Angaben des Unternehmens normal weiter. Laut BlackFog reklamierte
+    die Gruppe Everest den Angriff für sich und nannte rund 323 GB an Daten.
+  en: >-
+    Kissei Shoji, a group company of the Japanese pharmaceutical manufacturer
+    Kissei Pharmaceutical, announced on 9 October 2026 that it had identified
+    unauthorized access by a third party. According to the company, at about
+    9:50 p.m. on 7 October 2026 a person associated with the company received
+    an email from a third party announcing a data theft. On 7 December 2026,
+    Kissei Shoji confirmed the leak of 16,706 personal data records, including
+    names, addresses, dates of birth, telephone numbers, facial photos and
+    email addresses, and in some cases also My Number and driver's licence
+    numbers. According to the company, business operations continued as
+    normal. According to BlackFog, the Everest group claimed responsibility
+    for the attack and stated about 323 GB of data.
+disclosedOn: "2026-10-09"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  recordsAffected: 16706
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Zahl von 16.706 Datensätzen nennt Kissei Shoji ohne Dubletten. Ein
+      Abfluss von Kreditkarten- und Kontodaten wurde nach Angaben des
+      Unternehmens nicht festgestellt; andere Gruppengesellschaften sind nicht
+      betroffen. Die von Everest genannten rund 323 GB mit mehr als 278.000
+      Dateien sind eine Eigenangabe der Gruppe, die das Unternehmen laut
+      BlackFog nicht bestätigt hat. Wann der Zugriff stattfand, nennen die
+      Mitteilungen nicht.
+    en: >-
+      Kissei Shoji states the figure of 16,706 records excluding duplicates.
+      According to the company, no leak of credit card or bank account data
+      was found; other group companies are not affected. The roughly 323 GB
+      with more than 278,000 files stated by Everest is the group's own claim,
+      which the company has not confirmed according to BlackFog. The notices
+      do not say when the access took place.
+actor:
+  name: Everest
+  attributedBy: Everest (own claim on its leak site), as reported by BlackFog
+sources:
+  - title: "当社への不正アクセスについて"
+    publisher: Kissei Shoji
+    url: https://www.kissei-shoji.co.jp/%e5%bd%93%e7%a4%be%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/
+    kind: organization
+    publishedOn: "2026-10-09"
+    accessedOn: "2026-12-13"
+  - title: "当社への不正アクセスについて（2報）"
+    publisher: Kissei Shoji
+    url: https://www.kissei-shoji.co.jp/%e5%bd%93%e7%a4%be%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%882%e5%a0%b1%ef%bc%89/
+    kind: organization
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+  - title: "キッセイ子会社に不正アクセス　個人情報流出の恐れ、被害を調査中"
+    publisher: 日刊薬業
+    url: https://nk.jiho.jp/article/305815
+    kind: media
+    publishedOn: "2026-10-09"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware October 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-october-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

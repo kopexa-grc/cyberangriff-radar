@@ -1,0 +1,67 @@
+id: 2026-10-31-gs-enc
+organization: gs-enc
+title:
+  de: Unbefugter Zugriff auf Kundendaten der Xi-Website von GS E&C
+  en: Unauthorized access to customer data of the Xi website of GS E&C
+summary:
+  de: >-
+    Der südkoreanische Baukonzern GS E&C stellte nach eigenen Angaben am 28.
+    Oktober 2026 um 23 Uhr Anzeichen eines ungewöhnlichen Zugriffs von außen
+    fest und teilte mit, dass personenbezogene Daten eines Teils der Kunden
+    abgeflossen sind. Nach einem Bericht von JKN betraf der Zugriff ein
+    System zur Verwaltung von Reservierungen für Gemeinschaftseinrichtungen
+    von Wohnanlagen. Je nach Kunde betroffen sind unter anderem Kennung,
+    Name, Geburtsdatum, Telefonnummer, E-Mail-Adresse, Anschrift und das
+    einwegverschlüsselte Passwort. Einwohnerregistrierungsnummern sowie
+    Konto- und Kartennummern wurden nach Angaben des Unternehmens nicht
+    erhoben und sind nicht betroffen. Das Unternehmen sperrte die externen
+    IP-Adressen und meldete den Vorfall den zuständigen Stellen.
+  en: >-
+    According to its own statement, the South Korean construction group GS
+    E&C detected signs of abnormal external access at 11 p.m. on 28 October
+    2026 and announced that personal data of some customers had been leaked.
+    According to a report by JKN, the access concerned a system for managing
+    reservations of community facilities in apartment complexes. Depending on
+    the customer, the data includes user ID, name, date of birth, phone
+    number, email address, postal address and the one-way encrypted password.
+    According to the company, resident registration numbers and account and
+    card numbers were not collected and are not affected. The company blocked
+    the external IP addresses and reported the incident to the competent
+    bodies.
+disclosedOn: "2026-10-31"
+occurred:
+  from: "2026-10-28"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung des Unternehmens trägt kein Datum. Sie nennt erweiterte
+      Zeiten des Kundenzentrums für den 31. Oktober und den 1. November 2026
+      und lag damit spätestens am 31. Oktober 2026 vor; der genaue Tag der
+      Bekanntgabe zwischen dem 29. und dem 31. Oktober 2026 ist nicht belegt.
+      Die Zahl der betroffenen Personen und Wohnanlagen nennt keine Quelle.
+      Die Mitteilung nennt 20 Datenfelder, darunter auch Angaben zu
+      Verwalterkonten. Ursache und Angreifer nennen die Quellen nicht.
+    en: >-
+      The company's notice bears no date. It states extended customer centre
+      hours for 31 October and 1 November 2026 and was therefore available on
+      31 October 2026 at the latest; the exact day of disclosure between 29
+      and 31 October 2026 is not documented. No source gives the number of
+      affected people or apartment complexes. The notice lists 20 data
+      fields, including details of administrator accounts. The sources do not
+      state the cause or the attacker.
+sources:
+  - title: "개인정보 유출 관련 고객 사과문"
+    publisher: GS E&C
+    url: https://www.gsenc.com
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "From Banks to Cafes and Schools... 5.34 Million Pieces of Personal Data Leaked in October"
+    publisher: JKN
+    url: https://news.jkn.co.kr/editions/english/post/1061878
+    kind: media
+    publishedOn: "2026-11-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

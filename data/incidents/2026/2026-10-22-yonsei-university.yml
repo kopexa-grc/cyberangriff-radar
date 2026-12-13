@@ -1,0 +1,58 @@
+id: 2026-10-22-yonsei-university
+organization: yonsei-university
+title:
+  de: Unbefugter Zugriff auf den Portaldienst der Yonsei University
+  en: Unauthorized access to the portal service of Yonsei University
+summary:
+  de: >-
+    Die südkoreanische Yonsei University teilte laut SBS Biz und Yonhap am 22.
+    Oktober 2026 in einem Hinweis ihrer Abteilung für Information und
+    Kommunikation mit, dass durch einen unbefugten Zugriff von außen auf den
+    Portaldienst personenbezogene Daten eines Teils ihrer Angehörigen
+    abgeflossen sind. Betroffen sind den Berichten zufolge mehr als 10.000
+    Studierende und Absolventen mit Matrikelnummern, Mobilfunknummern,
+    E-Mail-Adressen und einigen Angaben zur Systemverwaltung.
+    Einwohnerregistrierungsnummern und andere sensible Daten sind nach Angaben
+    der Universität nicht enthalten. Die Universität sperrte den Abflussweg
+    und schaltete die Ermittlungsbehörden ein; laut Yonhap nahm die
+    Cybercrime-Einheit der Polizei Seoul Vorermittlungen auf.
+  en: >-
+    According to SBS Biz and Yonhap, the South Korean Yonsei University
+    announced on 22 October 2026 in a notice from its Office of Information
+    and Communications that personal data of some of its members had been
+    leaked through unauthorized external access to the portal service.
+    According to the reports, more than 10,000 students and graduates are
+    affected, with student ID numbers, mobile phone numbers, email addresses
+    and some system administration information. According to the university,
+    resident registration numbers and other sensitive data are not included.
+    The university blocked the leak route and called in the investigative
+    authorities; according to Yonhap, the cybercrime unit of the Seoul police
+    opened a preliminary investigation.
+disclosedOn: "2026-10-22"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Berichte nennen gut 10.000 Betroffene; die Zahl ist gerundet. Den
+      Zeitpunkt des Zugriffs und den Angriffsweg nennen die Berichte nicht.
+      Der Hinweis der Universität selbst konnte nicht abgerufen werden.
+    en: >-
+      The reports state a little over 10,000 people affected; the figure is
+      rounded. The reports do not state the time of the access or the attack
+      path. The university's own notice could not be retrieved.
+sources:
+  - title: "연세대 해킹, 학생·졸업 1만여명 개인정보 유출"
+    publisher: SBS Biz
+    url: https://biz.sbs.co.kr/amp/article/20000341469
+    kind: media
+    publishedOn: "2026-10-22"
+    accessedOn: "2026-12-13"
+  - title: "연세대 포털 해킹, 학생 등 1만여명 정보 유출…경찰 내사 착수(종합)"
+    publisher: Yonhap News Agency (via Supple)
+    url: https://supple.kr/news/cmvj9lnnb00bxtizc534qwwp6
+    kind: media
+    publishedOn: "2026-10-22"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

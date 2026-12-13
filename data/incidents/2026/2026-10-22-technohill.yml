@@ -1,0 +1,64 @@
+id: 2026-10-22-technohill
+organization: technohill
+title:
+  de: Cyberangriff auf die Schulungswebsite 1FEdu für Arbeiten in Fukushima Daiichi
+  en: Cyberattack on the training website 1FEdu for work at Fukushima Daiichi
+summary:
+  de: >-
+    Das japanische Ministerium für Gesundheit, Arbeit und Soziales teilte am
+    22. Oktober 2026 mit, dass die Website „1FEdu“ von Dritten angegriffen
+    wurde. Die Website gehört zu einem vom Ministerium an das Unternehmen
+    Technohill vergebenen Projekt zur Verringerung der Strahlenbelastung bei
+    Rückbauarbeiten am Kernkraftwerk Fukushima Daiichi. Nach Angaben des
+    Ministeriums sind E-Mail-Adressen und Passwörter von sechs Personen
+    abgeflossen, und es gab unbefugte Anmeldungen mit diesen Zugangsdaten.
+    Aus der Datenbank könnten Daten von bis zu 595 Schulungsteilnehmern
+    abgeflossen sein, darunter Namen, Arbeitgeber, Funktionen und
+    Telefonnummern. Der Dienst wurde ausgesetzt und der Zugriff von außen
+    gesperrt.
+  en: >-
+    Japan's Ministry of Health, Labour and Welfare announced on 22 October 2026
+    that the "1FEdu" website had been attacked by a third party. The website
+    belongs to a project commissioned by the ministry to the company
+    Technohill to reduce radiation exposure during decommissioning work at
+    the Fukushima Daiichi nuclear power plant. According to the ministry,
+    email addresses and passwords of six people were leaked, and there were
+    unauthorized logins using these credentials. Data of up to 595 trainees
+    may have been leaked from the database, including names, employers, job
+    titles and phone numbers. The service was suspended and external access
+    was blocked.
+disclosedOn: "2026-10-22"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 6
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Bestätigt ist der Abfluss von E-Mail-Adressen und Passwörtern von sechs
+      Personen. Möglicherweise betroffen sind Daten von bis zu 595
+      Schulungsteilnehmern einschließlich dieser sechs. Den Zeitpunkt und die
+      Art des Angriffs nennt die Mitteilung nicht. Die Passwörter werden nach
+      Angaben des Ministeriums vom System vergeben. Ein Missbrauch der Daten
+      war zum Zeitpunkt der Mitteilung nicht bekannt. Eine eigene Mitteilung
+      von Technohill zu dem Vorfall lag bei der Prüfung nicht vor.
+    en: >-
+      The leak of email addresses and passwords of six people is confirmed.
+      Data of up to 595 trainees, including these six, may be affected. The
+      notice does not state when the attack took place or what kind of attack
+      it was. According to the ministry, the passwords are assigned by the
+      system. No misuse of the data was known at the time of the notice. No
+      statement by Technohill itself on the incident was available during the
+      review.
+related:
+  - organization: gesundheitsministerium-japan
+    role: customer
+sources:
+  - title: "委託事業に係る個人情報の漏えいについて"
+    publisher: Ministry of Health, Labour and Welfare
+    url: https://www.mhlw.go.jp/stf/newpage_76892.html
+    kind: related-party
+    publishedOn: "2026-10-22"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

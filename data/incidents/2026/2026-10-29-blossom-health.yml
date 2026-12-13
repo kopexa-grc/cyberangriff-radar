@@ -1,0 +1,52 @@
+id: 2026-10-29-blossom-health
+organization: blossom-health
+title:
+  de: "Unbefugter Zugriff auf die elektronische Patientenakte von Blossom Health"
+  en: "Unauthorized access to the electronic health records of Blossom Health"
+summary:
+  de: >-
+    Blossom Health (Blossom BH Opco Inc.) meldete dem Generalstaatsanwalt von
+    Kalifornien am 29. Oktober 2026 einen Datenvorfall. Nach Angaben des
+    Unternehmens verschaffte sich ein Unbefugter am 27. August 2026 über einen
+    Phishing-Angriff auf einen externen Auftragnehmer Zugang zur Software für
+    elektronische Patientenakten und hatte Zugriff auf Patientendaten, bevor
+    er entdeckt und ausgesperrt wurde. Die eingesehenen Daten können Namen,
+    Kontaktdaten und Krankenversicherungsdaten enthalten.
+    Sozialversicherungsnummern und Zahlungskartendaten waren nach Angaben des
+    Unternehmens nicht zugänglich.
+  en: >-
+    Blossom Health (Blossom BH Opco Inc.) reported a data incident to the
+    California Attorney General on 29 October 2026. According to the company,
+    on 27 August 2026 an unauthorized actor gained access to its electronic
+    health records software through a phishing attack on a non-employee
+    contractor and had access to patient information before being detected and
+    removed. The information viewed may have contained names, contact
+    information and health insurance information. According to the company,
+    Social Security numbers and payment card information were not accessible.
+disclosedOn: "2026-10-29"
+occurred:
+  from: "2026-08-27"
+attackTypes: [unauthorized-access, data-breach]
+vector: phishing
+status: confirmed
+impact:
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt das beim Generalstaatsanwalt von
+      Kalifornien eingereichte Musterschreiben nicht.
+    en: >-
+      The sample notice filed with the California Attorney General does not
+      state the number of people affected.
+sources:
+  - title: "Submitted Breach Notification Sample: Blossom BH Opco Inc."
+    publisher: "California Department of Justice, Office of the Attorney General"
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-632068
+    kind: authority
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "CA AG Letter - Blossom Health"
+    publisher: "Blossom Health"
+    url: https://oag.ca.gov/system/files/CA%20AG%20Letter%20-%20Blossom%20Health_0.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

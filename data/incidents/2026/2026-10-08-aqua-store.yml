@@ -1,0 +1,65 @@
+id: 2026-10-08-aqua-store
+organization: aqua-store
+title:
+  de: Unbefugter Zugriff auf die Kundendatenbank von Aqua-Store
+  en: Unauthorized access to the customer database of Aqua-Store
+summary:
+  de: >-
+    Der französische Onlinehändler für Aquaristik- und Teichbedarf Aqua-Store
+    wurde laut Cyberattaque.org am 29. und 30. September 2026 gezielt
+    angegriffen. Dem Bericht vom 8. Oktober 2026 zufolge bestätigte die
+    Betreibergesellschaft Blue Coral in einer E-Mail an die Betroffenen, dass
+    ein Angreifer auf die Kundendatenbank zugreifen und einen Teil der Daten
+    abziehen konnte. Betroffen sind, soweit von den Kunden angegeben, Namen,
+    E-Mail-Adressen, Anschriften, Geburtsdaten, Telefonnummern,
+    Kontoinformationen und Bestellverläufe. Bankdaten werden dem Bericht
+    zufolge bei Aqua-Store nicht gespeichert. Die Datenschutzverletzung wurde
+    der französischen Datenschutzbehörde CNIL gemeldet.
+  en: >-
+    According to Cyberattaque.org, the French online retailer for aquarium
+    and pond supplies Aqua-Store was the target of a targeted attack on 29
+    and 30 September 2026. According to the report of 8 October 2026, the
+    operating company Blue Coral confirmed in an email to the people
+    concerned that an attacker was able to access the customer database and
+    extract part of the data. Names, email addresses, postal addresses, dates
+    of birth, phone numbers, account information and order histories are
+    affected, where provided by the customers. According to the report, bank
+    data is not stored at Aqua-Store. The data breach was reported to the
+    French data protection authority CNIL.
+disclosedOn: "2026-10-08"
+occurred:
+  from: "2026-09-29"
+  to: "2026-09-30"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Konten und die Angriffsmethode nennen die
+      Quellen nicht; die Benachrichtigung erwähnt laut Cyberattaque.org
+      mehrere nach dem Vorfall festgestellte Schwachstellen. Die E-Mail von
+      Blue Coral lag bei der Prüfung nicht im Original vor, ihr Datum ist
+      nicht bekannt. Bonjour la fuite führt den Vorfall als bestätigt unter
+      dem 29. September 2026 und einen weiteren Eintrag zu Aqua Store unter
+      dem 5. November 2026.
+    en: >-
+      The sources do not state the number of accounts affected or the attack
+      method; according to Cyberattaque.org, the notification mentions several
+      vulnerabilities identified after the incident. Blue Coral's email was
+      not available in the original at the time of review, and its date is not
+      known. Bonjour la fuite lists the incident as confirmed under 29
+      September 2026 and a further entry on Aqua Store under 5 November 2026.
+sources:
+  - title: "Aqua-Store : les données clients et historiques de commandes volés après une cyberattaque"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/aqua-store-les-donnees-clients-et-historiques-de-commandes-voles-apres-une-cyberattaque/
+    kind: media
+    publishedOn: "2026-10-08"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: Aqua Store"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

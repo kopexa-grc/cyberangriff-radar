@@ -1,0 +1,90 @@
+id: 2026-11-05-mittwald
+organization: mittwald
+title:
+  de: Unbefugter Zugriff auf Kundenprojekte über den MCP-Server von Mittwald
+  en: Unauthorized access to customer projects via Mittwald's MCP server
+summary:
+  de: >-
+    Der Hosting-Anbieter Mittwald deaktivierte am 5. November 2026 den Login
+    zum mStudio sowie alle SSH-Verbindungen und teilte auf seiner Statusseite
+    mit, einen unbefugten Zugriff auf das mStudio über seinen MCP-Server
+    festgestellt zu haben. Nach dem Postmortem des Unternehmens vom 25.
+    November 2026 testete der Angreifer eine Lücke in einem Tool des
+    MCP-Servers erstmals am 21. Oktober, nutzte sie ab dem 27. Oktober gezielt
+    aus und las Tokens aktiver Nutzer aus; entdeckt wurde der Angriff am 4.
+    November. In 56 Kundenprojekten hat der Angreifer nach Angaben des
+    Unternehmens nachweislich gehandelt, dort geht Mittwald von einem
+    Datenabfluss aus. In der Nacht zum 12. November nutzte der Angreifer laut
+    Postmortem eine bis dahin unbekannte Lücke im Content-Management-System
+    Neos auf mittwald.de aus und lud eine Webshell hoch. Mittwald schaltete
+    nach eigenen Angaben am 4. November Strafverfolgungs- und
+    Datenschutzbehörden ein und informierte die Betroffenen direkt.
+  en: >-
+    On 5 November 2026, the hosting provider Mittwald disabled the login to
+    its mStudio and all SSH connections and stated on its status page that it
+    had detected unauthorized access to the mStudio via its MCP server.
+    According to the company's postmortem of 25 November 2026, the attacker
+    first tested a vulnerability in a tool of the MCP server on 21 October,
+    exploited it in a targeted manner from 27 October and read out tokens of
+    active users; the attack was discovered on 4 November. According to the
+    company, the attacker demonstrably acted in 56 customer projects, and
+    Mittwald assumes that data was exfiltrated there. During the night of 12
+    November, according to the postmortem, the attacker exploited a previously
+    unknown vulnerability in the content management system Neos on mittwald.de
+    and uploaded a web shell. Mittwald says it involved law enforcement and
+    data protection authorities on 4 November and informed those affected
+    directly.
+disclosedOn: "2026-11-05"
+occurred:
+  from: "2026-10-21"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut Postmortem griff der Angreifer mehrere tausend Tokens ab, von denen
+      einige hundert noch gültig waren, und kopierte in den betroffenen
+      Projekten Konfigurationsdateien, Schlüssel, Datenbank-Dumps und Dateien
+      mit Zugangsdaten. mStudio-Login und SSH-Zugänge waren vom 5. November
+      mittags bis zum 7. November vormittags abgeschaltet (laut Mittwald
+      insgesamt fast zwei Tage) und vom 12. bis zum 13. November erneut
+      eingeschränkt. Die Websites der Kunden blieben nach Angaben des
+      Unternehmens außer in gesperrten Projekten erreichbar. Für einen Abfluss
+      sensibler Daten aus dem internen Netz hat Mittwald nach eigenen Angaben
+      keine Belege. Ein Ende des Angriffs nennt das Postmortem nicht; es
+      verzeichnet einzelne weitere Versuche bis zum 19. November 2026.
+    en: >-
+      According to the postmortem, the attacker obtained several thousand
+      tokens, a few hundred of which were still valid, and copied
+      configuration files, keys, database dumps and files containing
+      credentials in the affected projects. The mStudio login and SSH access
+      were switched off from midday on 5 November until the morning of 7
+      November (almost two days in total, according to Mittwald) and
+      restricted again from 12 to 13 November. According to the company,
+      customers' websites remained reachable except in locked projects.
+      Mittwald says it has no evidence that sensitive data was exfiltrated
+      from its internal network. The postmortem does not state an end of the
+      attack; it records individual further attempts until 19 November 2026.
+sources:
+  - title: "Postmortem: Wie ein Angreifer über unseren MCP-Server und Neos eindrang"
+    publisher: Mittwald
+    url: https://www.mittwald.de/blog/mittwald/postmortem-wie-ein-angreifer-ueber-unseren-mcp-server-und-neos-eindrang
+    kind: organization
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-13"
+  - title: "Hoster Mittwald Opfer eines Cyberangriffs (5.11.2026)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/05/hoster-mittwald-opfer-eines-cyberangriffs-5-11-2026/
+    kind: media
+    publishedOn: "2026-11-05"
+    accessedOn: "2026-12-13"
+  - title: "Weitere Cyberangriffe auf Hoster Mittwald (12. Nov. 2026)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/12/weitere-cyberangriffe-auf-hoster-mittwald-12-nov-2026/
+    kind: media
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,60 @@
+id: 2026-11-19-kyash
+organization: kyash
+title:
+  de: Unbefugter Zugriff auf ein internes Web-Werkzeug von Kyash
+  en: Unauthorized access to an internal web tool of Kyash
+summary:
+  de: >-
+    Der japanische Zahlungsdienst Kyash teilte am 19. November 2026 mit, dass
+    am 28. Oktober 2026 zwischen etwa 9:20 Uhr und 11:42 Uhr von außen
+    unbefugt auf ein internes Web-Werkzeug zugegriffen wurde. Dort abgelegte
+    interne Unterlagen können nach Angaben des Unternehmens von Dritten
+    abgerufen worden sein. Als Ursache nennt Kyash einen Mangel in der
+    Zugriffsverwaltung des Werkzeugs. Das Werkzeug wird getrennt von den
+    Kundendiensten betrieben; ein unbefugter Zugriff auf die Systeme der App
+    und der Karten wurde nach Angaben des Unternehmens nicht festgestellt.
+    Betroffene Kunden werden einzeln per E-Mail informiert.
+  en: >-
+    The Japanese payment service Kyash announced on 19 November 2026 that an
+    internal web tool had been accessed from outside without authorization on
+    28 October 2026 between about 9:20 and 11:42. According to the company,
+    internal documents stored there may have been obtained by third parties.
+    Kyash names a deficiency in the access management of the tool as the
+    cause. The tool is operated separately from the customer-facing services;
+    according to the company, no unauthorized access to the systems of the app
+    and the cards was found. Affected customers are informed individually by
+    email.
+disclosedOn: "2026-11-19"
+occurred:
+  from: "2026-10-28"
+  to: "2026-10-28"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Kyash nennt bis zu 11.996 betroffene Kunden, darunter bereits
+      ausgetretene. Bei allen ist eine interne Kennung betroffen, die sich von
+      Karten-, Konto- und Kyash-ID unterscheidet; bei 11.786 zusätzlich
+      Kontostatus und einzelne Zahlungsangaben, bei 310 Nutzungsprotokolle,
+      Gerätekennungen oder IP-Adressen. Name, Adresse, Telefonnummer,
+      E-Mail-Adresse, Geburtsdatum und Kreditkartendaten sind nach Angaben des
+      Unternehmens nicht betroffen. Ein Abruf wird als möglich bezeichnet,
+      nicht als bestätigt.
+    en: >-
+      Kyash states up to 11,996 affected customers, including customers who
+      have already left. For all of them an internal identifier is affected
+      that differs from the card number, account number and Kyash ID; for
+      11,786 additionally the account status and individual payment details,
+      for 310 usage logs, device identifiers or IP addresses. According to the
+      company, name, address, phone number, email address, date of birth and
+      credit card data are not affected. Retrieval is described as possible,
+      not as confirmed.
+sources:
+  - title: "社内向けウェブツールへの不正アクセスに関するお詫び"
+    publisher: Kyash
+    url: https://www.kyash.co/information/20261119
+    kind: organization
+    publishedOn: "2026-11-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

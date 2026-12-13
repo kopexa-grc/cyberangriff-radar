@@ -1,0 +1,62 @@
+id: 2026-12-01-shibata-koji-chosa
+organization: shibata-koji-chosa
+title:
+  de: Ransomware-Angriff auf einen Dienstleister der Regionalbehörde Tohoku
+  en: Ransomware attack on a contractor of the Tohoku regional bureau
+summary:
+  de: >-
+    Das Regionalentwicklungsbüro Tohoku des japanischen Ministeriums für Land,
+    Infrastruktur, Verkehr und Tourismus teilte am 1. Dezember 2026 mit, dass
+    sein Auftragnehmer Shibata Koji Chosa nach einem unbefugten Zugriff Dritter
+    Opfer eines Ransomware-Angriffs wurde. Ein Mitarbeiter des Unternehmens
+    stellte am 20. September 2026 eine Störung auf einem internen Server fest;
+    das Unternehmen trennte den Server vom Netz, fuhr die Systeme herunter und
+    erstattete Anzeige bei der Polizei. Auf dem Server lagen personenbezogene
+    Daten aus 20 Aufträgen zur Entschädigungsberatung. Nach Angaben der
+    Behörde ist weder ein Abfluss noch ein Missbrauch der Daten bestätigt; die
+    Datenschutzbehörde wurde informiert und die Betroffenen wurden
+    benachrichtigt.
+  en: >-
+    The Tohoku Regional Development Bureau of Japan's Ministry of Land,
+    Infrastructure, Transport and Tourism announced on 1 December 2026 that
+    its contractor Shibata Koji Chosa had become the victim of a ransomware
+    attack following unauthorized access by a third party. An employee of the
+    company noticed an anomaly on an internal server on 20 September 2026; the
+    company disconnected the server from the network, shut down its systems
+    and filed a report with the police. The server held personal data from 20
+    compensation consulting contracts. According to the bureau, neither a leak
+    nor misuse of the data has been confirmed; the data protection authority
+    was informed and the people concerned were notified.
+disclosedOn: "2026-12-01"
+occurred:
+  from: "2026-09"
+attackTypes: [ransomware]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Behörde nennt 363 Personen, deren Daten möglicherweise abgeflossen
+      sind: bei 362 Personen Name, Anschrift, Alter und Telefonnummer, bei
+      einer Person zusätzlich Ergebnisse einer Objektbegutachtung. Die Zahl
+      bezieht sich nur auf Aufträge dieser Behörde. Der 20. September 2026 ist
+      der Tag der Entdeckung; den Beginn des Angriffs nennt die Quelle nicht.
+      Die Behörde verweist auf eine eigene Mitteilung des Unternehmens, die
+      für diesen Eintrag nicht vorlag.
+    en: >-
+      The bureau states 363 people whose data may have been leaked: name,
+      address, age and phone number for 362 people, and additionally the
+      results of a property survey for one person. The figure covers only
+      contracts of this bureau. 20 September 2026 is the day of discovery; the
+      source does not state when the attack began. The bureau refers to a
+      notice by the company itself, which was not available for this record.
+related:
+  - organization: mlit-tohoku-regional-development-bureau
+    role: customer
+sources:
+  - title: "業務委託先において個人情報の漏えいの可能性があったことに関するお知らせ"
+    publisher: "国土交通省 東北地方整備局"
+    url: https://www.thr.mlit.go.jp/Bumon/kisya/kisyah/images/109686_1.pdf
+    kind: related-party
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

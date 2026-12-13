@@ -1,0 +1,73 @@
+id: 2026-10-15-republik
+organization: republik
+title:
+  de: Abgriff von Nutzerdaten über eine Schwachstelle im Analysetool Metabase
+  en: Retrieval of user data through a vulnerability in the analytics tool Metabase
+summary:
+  de: >-
+    Das Schweizer Onlinemagazin Republik teilte am 15. Oktober 2026 mit, dass
+    Unbekannte über eine Schwachstelle im Analysetool Metabase Nutzerdaten
+    abgerufen haben. Nach Angaben der Republik begannen die Angriffsversuche
+    am 9. August 2026, erste Daten wurden am 11. August abgerufen, und der
+    unbefugte Zugriff bestand bis zum 14. Oktober 2026, als das Magazin den
+    Vorfall entdeckte und Metabase abschaltete. Von allen registrierten
+    Nutzern wurden E-Mail-Adresse und Name sowie, falls angegeben,
+    Telefonnummer, Geburtsjahr und Geschlecht abgerufen; auf Postadressen,
+    Zahlungsvermerke, Kommentare, Abstimmungen und Umfrageantworten griffen
+    die Angreifer stichprobenartig zu. Ein am 6. August veröffentlichtes
+    Sicherheitsupdate hatte die Republik nach eigenen Angaben nicht
+    rechtzeitig installiert. Kreditkartennummern und Passwörter sind nicht
+    betroffen; die Republik meldete den Vorfall am 15. Oktober dem
+    Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten.
+  en: >-
+    The Swiss online magazine Republik announced on 15 October 2026 that
+    unknown attackers had retrieved user data through a vulnerability in the
+    analytics tool Metabase. According to Republik, attack attempts began on
+    9 August 2026, the first data was retrieved on 11 August, and the
+    unauthorized access lasted until 14 October 2026, when the magazine
+    discovered the incident and shut Metabase down. For all registered users,
+    the email address and name and, if provided, the phone number, year of
+    birth and gender were retrieved; the attackers accessed samples of postal
+    addresses, payment notes, comments, votes and survey answers. Republik
+    said it had not installed a security update released on 6 August in time.
+    Credit card numbers and passwords are not affected; Republik reported the
+    incident to the Federal Data Protection and Information Commissioner on
+    15 October.
+disclosedOn: "2026-10-15"
+occurred:
+  from: "2026-08-09"
+  to: "2026-10-14"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Gesamtzahl der betroffenen Nutzer nennt die Republik nicht. Bei den
+      stichprobenartig abgerufenen Bereichen waren es jeweils die ersten 2.000
+      Einträge. Durch die Verknüpfung anonymer Kommentare mit Konten könnten
+      im schlimmsten Fall bis zu rund 2.300 Personen identifizierbar sein.
+      Hinweise auf eine Veröffentlichung oder einen Verkauf der Daten hat die
+      Republik nach eigenen Angaben nicht; eine Strafanzeige wird geprüft.
+    en: >-
+      Republik does not give a total number of affected users. In the areas
+      that were sampled, the first 2,000 entries each were retrieved. Because
+      anonymous comments can be linked to accounts, up to about 2,300 people
+      could be identifiable in the worst case. Republik says it has no
+      evidence that the data was published or sold; a criminal complaint is
+      being considered.
+sources:
+  - title: "Hacker erbeuten Republik-Nutzerdaten"
+    publisher: Republik
+    url: https://www.republik.ch/2026/10/15/hacker-erbeuten-republik-nutzerdaten
+    kind: organization
+    publishedOn: "2026-10-15"
+    accessedOn: "2026-12-13"
+  - title: "Onlinemagazin \"Republik\" meldet Datenabfluss"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-10-19/onlinemagazin-republik-meldet-datenabfluss
+    kind: media
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

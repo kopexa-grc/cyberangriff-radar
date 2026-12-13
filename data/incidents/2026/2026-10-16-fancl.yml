@@ -1,0 +1,68 @@
+id: 2026-10-16-fancl
+organization: fancl
+title:
+  de: Unbefugter Zugriff auf die Onlineshops von FANCL und Attenir und Abfluss von Mitgliederdaten
+  en: Unauthorized access to the online shops of FANCL and Attenir and leak of member data
+summary:
+  de: >-
+    Die japanischen Unternehmen FANCL und Attenir teilten am 16.
+    Oktober 2026 mit, dass ihre Onlineshops vom 3. bis zum 10. Oktober 2026
+    unbefugten Zugriffen ausgesetzt waren und ein Teil der Mitgliederdaten
+    beider Unternehmen nach außen gelangt ist. Festgestellt wurde dies nach
+    Angaben der Unternehmen am 15. Oktober 2026 bei einer internen
+    Untersuchung; die ursächliche Funktion wurde ermittelt und abgeschaltet.
+    Betroffen sind 393.785 Datensätze von 368.184 FANCL-Mitgliedern und
+    441.162 Datensätze von 417.312 Attenir-Mitgliedern, darunter
+    E-Mail-Adresse, Name, Anschrift, Telefonnummer, Geburtsdatum und
+    Geschlecht. Zahlungsdaten wie Kreditkartendaten sind nach Angaben der
+    Unternehmen nicht betroffen. Die Unternehmen wandten sich am 16. Oktober
+    2026 an die japanische Datenschutzkommission und die Polizei.
+  en: >-
+    The Japanese companies FANCL and Attenir announced on 16 October
+    2026 that their online shops had been subject to unauthorized access from
+    3 to 10 October 2026 and that part of the member data of both companies
+    had been leaked. According to the companies, this was detected on 15
+    October 2026 in an internal investigation; the function that caused it was
+    identified and disabled. 393,785 records of 368,184 FANCL members and
+    441,162 records of 417,312 Attenir members are affected, including email
+    address, name, postal address, telephone number, date of birth and gender.
+    According to the companies, payment data such as credit card data is not
+    affected. The companies contacted the Japanese Personal Information
+    Protection Commission and the police on 16 October 2026.
+disclosedOn: "2026-10-16"
+occurred:
+  from: "2026-10-03"
+  to: "2026-10-10"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  recordsAffected: 834947
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Zahl der Datensätze ist die Summe der beiden genannten Angaben
+      (393.785 bei FANCL, 441.162 bei Attenir). Die Unternehmen nennen dazu
+      368.184 und 417.312 betroffene Personen, aber keine Gesamtzahl der
+      Personen. Zu den Daten gehören auch Kundennummer, Zweit-E-Mail-Adresse
+      mit gehashtem Zweitpasswort, die Sicherheitsfragen ohne Antworten und
+      weitere Registrierungsangaben; das Hauptpasswort ist nicht betroffen.
+      Einzelheiten zum Angriff legen die Unternehmen nicht offen. Eine
+      Veröffentlichung oder ein Missbrauch der Daten war ihnen nicht bekannt.
+    en: >-
+      The number of records is the sum of the two stated figures (393,785 at
+      FANCL, 441,162 at Attenir). The companies also state 368,184 and 417,312
+      affected people, but no total number of people. The data also includes
+      customer number, secondary email address with hashed secondary password,
+      the security questions without answers and further registration details;
+      the main password is not affected. The companies do not disclose details
+      of the attack. They were not aware of any publication or misuse of the
+      data.
+sources:
+  - title: "第三者による不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ"
+    publisher: FANCL
+    url: https://www.fancl.jp/news/pdf/husei.pdf
+    kind: organization
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,77 @@
+id: 2026-11-17-prism-medical-products
+organization: prism-medical-products
+title:
+  de: Unbefugter Zugriff und Datendiebstahl bei Prism Medical Products
+  en: Unauthorized access and data theft at Prism Medical Products
+summary:
+  de: >-
+    Prism Medical Products, ein Anbieter von medizinischem Bedarf für die
+    häusliche Versorgung aus North Carolina, meldete dem Generalstaatsanwalt
+    von Oregon am 17. November 2026 einen Datenschutzvorfall mit 1.326.066
+    Betroffenen. Der Vorfall ereignete sich laut der Meldung am 18. und 19.
+    Oktober 2026 und wurde am 19. Oktober entdeckt. Nach Angaben des
+    Unternehmens verschaffte sich ein Unbefugter Zugang zu Teilen der
+    IT-Umgebung und erlangte Dateien, wie BankInfoSecurity berichtet.
+    Betroffen sein können Namen und Kontaktdaten, medizinische Angaben,
+    Angaben zur Krankenversicherung, Zahlungs- und Kontodaten sowie
+    Sozialversicherungs- und Führerscheinnummern. Die Gruppe Wallstreet
+    reklamierte den Angriff laut BankInfoSecurity für sich.
+  en: >-
+    Prism Medical Products, a North Carolina-based supplier of home medical
+    products, reported a data breach affecting 1,326,066 individuals to the
+    Oregon attorney general on 17 November 2026. According to the filing, the
+    breach took place on 18 and 19 October 2026 and was discovered on 19
+    October. According to the company, an unauthorized party gained access to
+    parts of the IT environment and obtained files, as BankInfoSecurity
+    reports. Names and contact details, medical information, health insurance
+    information, payment and financial account information as well as Social
+    Security and driver's license numbers may be affected. According to
+    BankInfoSecurity, the group Wallstreet claimed the attack.
+disclosedOn: "2026-11-17"
+occurred:
+  from: "2026-10-18"
+  to: "2026-10-19"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  peopleAffected: 1326066
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von 1.326.066 Betroffenen stammt aus der Meldung an den
+      Generalstaatsanwalt von Oregon. Das Unternehmen nahm betroffene Systeme
+      nach eigenen Angaben vom Netz und baute sie aus Sicherungen neu auf. Ob
+      Ransomware eingesetzt oder Lösegeld gefordert wurde, nennen die Quellen
+      nicht. Der Hinweis des Unternehmens ist laut The HIPAA Journal auf den
+      30. Oktober 2026 datiert; wann er veröffentlicht wurde, ist nicht
+      belegt.
+    en: >-
+      The figure of 1,326,066 affected individuals comes from the filing with
+      the Oregon attorney general. According to the company, it took affected
+      systems offline and rebuilt them from backups. The sources do not state
+      whether ransomware was used or a ransom was demanded. According to The
+      HIPAA Journal, the company's notice is dated 30 October 2026; when it
+      was published is not documented.
+actor:
+  name: Wallstreet
+  attributedBy: Wallstreet (own claim on its leak site), as reported by BankInfoSecurity
+sources:
+  - title: "Search Data Breaches"
+    publisher: Oregon Department of Justice
+    url: https://justice.oregon.gov/consumer/databreach/
+    kind: authority
+    publishedOn: "2026-11-17"
+    accessedOn: "2026-12-13"
+  - title: "Prism Medical Products Notifying 1.3 Million of Data Theft"
+    publisher: BankInfoSecurity
+    url: https://www.bankinfosecurity.com/prism-medical-products-notifying-13-million-data-theft-a-33474
+    kind: media
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+  - title: "Prism Medical Products Data Breach Affects 1.3 Million Individuals"
+    publisher: The HIPAA Journal
+    url: https://www.hipaajournal.com/prism-medical-products-data-breach/
+    kind: media
+    publishedOn: "2026-11-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

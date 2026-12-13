@@ -1,0 +1,56 @@
+id: 2026-10-14-aena
+organization: aena
+title:
+  de: Unbefugter Zugriff auf Mitgliederdaten in der E-Commerce-App
+  en: Unauthorized access to member data in the e-commerce app
+summary:
+  de: >-
+    Das japanische Unternehmen Aena teilte am 14. Oktober 2026 mit, dass Dritte
+    sich unbefugt Zugriff auf seine E-Commerce-App verschafft und
+    Mein-Konto-Daten von Mitgliedern eingesehen haben. Festgestellt wurde dies
+    nach Angaben des Unternehmens am 13. Oktober 2026 bei der Auswertung von
+    Systemprotokollen; als Ursache nennt es automatisierte, fortlaufende
+    Zugriffe. Eingesehen worden sein können Name, Anschrift, Telefonnummer,
+    E-Mail-Adresse, Geburtsdatum, Geschlecht, Beruf, Lieferadressen sowie die
+    letzten vier Ziffern, das Ablaufdatum und der Inhaber hinterlegter
+    Kreditkarten. Vollständige Kartennummern, Sicherheitscodes und
+    Login-Passwörter sind nach Angaben des Unternehmens nicht betroffen. Aena
+    sperrte den Zugang zur E-Commerce-Seite.
+  en: >-
+    The Japanese company Aena announced on 14 October 2026 that third parties
+    had gained unauthorized access to its e-commerce app and viewed members'
+    account page data. According to the company, this was detected on 13
+    October 2026 during an analysis of system logs; it names automated,
+    continuous access as the cause. Name, postal address, telephone number,
+    email address, date of birth, gender, occupation, delivery addresses and
+    the last four digits, expiry date and holder of registered credit cards
+    may have been viewed. According to the company, full card numbers,
+    security codes and login passwords are not affected. Aena blocked access
+    to the e-commerce site.
+disclosedOn: "2026-10-14"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt bis zu 817.215 Mitglieder, deren Daten eingesehen
+      worden sein können. Den Beginn der Zugriffe und den Angriffsweg nennt
+      die Mitteilung nicht; die Ursache wurde noch untersucht. Änderungen an
+      Mitgliedsdaten, Kündigungen oder Käufe wurden nach Angaben des
+      Unternehmens nicht vorgenommen, ein Missbrauch der Daten war ihm nicht
+      bekannt.
+    en: >-
+      The company states up to 817,215 members whose data may have been
+      viewed. The notice does not state when the access began or how the
+      attackers got in; the cause was still under investigation. According to
+      the company, no member data was changed and no cancellations or
+      purchases were made, and it was not aware of any misuse of the data.
+sources:
+  - title: "外部からの不正アクセスによるお客様情報流出の可能性について"
+    publisher: Aena
+    url: https://www.aena.co.jp/news/detail/7826/
+    kind: organization
+    publishedOn: "2026-10-14"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

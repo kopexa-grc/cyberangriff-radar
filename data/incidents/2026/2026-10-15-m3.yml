@@ -1,0 +1,56 @@
+id: 2026-10-15-m3
+organization: m3
+title:
+  de: Unbefugter Zugriff auf den Dienst „MR-kun“ von M3
+  en: Unauthorized access to M3's "MR-kun" service
+summary:
+  de: >-
+    Das japanische Unternehmen M3 teilte am 15. Oktober 2026 mit, dass Dritte
+    unbefugt auf das System seines Dienstes „MR-kun“ für Pharmaunternehmen
+    zugegriffen haben und ein Teil der dort gespeicherten personenbezogenen
+    Daten abgeflossen ist. Nach Angaben des Unternehmens wurde der Zugriff am
+    14. Oktober 2026 festgestellt. Betroffen sind Namen, Arbeitgeber und zum
+    Teil E-Mail-Adressen eines Teils der ärztlichen Mitglieder sowie von
+    Ansprechpartnern bei Pharmaunternehmen; Login-Passwörter und m3-Punkte
+    sind nicht enthalten. Eine Veröffentlichung oder ein Missbrauch der Daten
+    war nach Angaben des Unternehmens nicht festgestellt. Die Ursache wird
+    noch untersucht; M3 gab an, die Aufsichtsbehörden zu informieren.
+  en: >-
+    The Japanese company M3 announced on 15 October 2026 that third parties
+    had gained unauthorized access to the system of its "MR-kun" service for
+    pharmaceutical companies and that part of the personal data held there
+    had been leaked. According to the company, the access was detected on
+    14 October 2026. Names, employers and in some cases email addresses of
+    some physician members and of contact persons at pharmaceutical companies
+    are affected; login passwords and m3 points are not included. According to
+    the company, no publication or misuse of the data had been found. The
+    cause is still under investigation; M3 said it was reporting to the
+    supervisory authorities.
+disclosedOn: "2026-10-15"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      M3 nennt keine genaue Zahl: betroffen sind weniger als zehn Prozent der
+      ärztlichen Mitglieder und Ansprechpartner von Pharmaunternehmen in einer
+      Größenordnung von mehreren Hundert. Die Zahl der Betroffenen wird nach
+      Angaben des Unternehmens noch geprüft. Kreditkartennummern speichert das
+      Unternehmen nach eigenen Angaben nicht. Den Beginn des Zugriffs nennt
+      die Mitteilung nicht.
+    en: >-
+      M3 gives no exact figure: fewer than ten percent of the physician
+      members and contact persons at pharmaceutical companies on the order of
+      several hundred are affected. According to the company, the number of
+      affected persons is still being examined. The company says it does not
+      store credit card numbers. The notice does not state when the access
+      began.
+sources:
+  - title: "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ"
+    publisher: M3
+    url: https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/4YBQ3JACTocGVgQmIVkSHe/bed9ff0b11db690e1217e0329c484104/20261015_Public_J.pdf
+    kind: organization
+    publishedOn: "2026-10-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

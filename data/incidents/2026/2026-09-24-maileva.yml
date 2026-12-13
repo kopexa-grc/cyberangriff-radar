@@ -1,0 +1,99 @@
+id: 2026-09-24-maileva
+organization: maileva
+title:
+  de: Cyberangriff auf die Geschäftspost-Plattform Maileva und Abfluss von Adressdaten
+  en: Cyberattack on the business mail platform Maileva and exfiltration of address data
+summary:
+  de: >-
+    Die Geschäftspost-Plattform Maileva, eine Tochter von Docaposte im
+    Konzern La Poste, schaltete ihre Dienste am 23. September 2026 vorsorglich
+    ab, nachdem sie unbefugte Zugriffsversuche festgestellt hatte. Öffentlich
+    wurde der Vorfall laut Solutions Numériques am 24. September 2026 durch
+    eine Nachricht von Maileva an ihre Kunden; am 29. September liefen die
+    Dienste wieder. Am 14. November 2026 gab La Poste bekannt, dass bei dem
+    Angriff von Mitte September Kontaktdaten von 22 Millionen Personen
+    entwendet wurden. Nach Angaben von Maileva handelt es sich um Name,
+    Vorname und Postanschrift von Empfängern der Post ihrer Kunden. Maileva
+    meldete den Vorfall der Datenschutzbehörde CNIL und erstattete Anzeige;
+    die Pariser Staatsanwaltschaft ermittelt.
+  en: >-
+    The business mail platform Maileva, a subsidiary of Docaposte within the
+    La Poste group, shut down its services as a precaution on 23 September
+    2026 after detecting unauthorized access attempts. According to Solutions
+    Numériques, the incident became public on 24 September 2026 through a
+    message from Maileva to its clients; the services were running again on
+    29 September. On 14 November 2026, La Poste announced that contact details
+    of 22 million people had been stolen in the attack of mid-September.
+    According to Maileva, the data comprises surname, first name and postal
+    address of recipients of its clients' mail. Maileva notified the data
+    protection authority CNIL and filed a complaint; the Paris public
+    prosecutor's office is investigating.
+disclosedOn: "2026-09-24"
+occurred:
+  from: "2026-09"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  downtimeDays: 6
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Maileva nennt 22 Millionen Empfänger von Sendungen ihrer Kunden, deren
+      Name, Vorname und Postanschrift betroffen sind; eine Veränderung oder
+      Zerstörung von Daten wurde nach Angaben des Unternehmens nicht
+      festgestellt. Die Dienste waren laut franceinfo sechs Tage ausgesetzt.
+      Kunden von Maileva wie das Hôpital Foch und der Wohnungsanbieter Flandre
+      Opale Habitat teilten laut franceinfo Anfang November mit, dass auch
+      Inhalte von Schreiben eingesehen worden sein könnten, etwa
+      Rechnungsbeträge. Die Abteilung für Cyberkriminalität der Pariser
+      Staatsanwaltschaft ermittelt wegen eines Angriffs auf ein
+      Datenverarbeitungssystem. Angriffsweg und Täter nennen die Quellen
+      nicht.
+    en: >-
+      Maileva states 22 million recipients of its clients' mail whose surname,
+      first name and postal address are affected; according to the company, no
+      alteration or destruction of data was found. According to franceinfo,
+      the services were suspended for six days. According to franceinfo,
+      Maileva clients such as Hôpital Foch and the housing provider Flandre
+      Opale Habitat said in early November that contents of letters, such as
+      invoice amounts, may also have been viewed. The cybercrime section of
+      the Paris public prosecutor's office is investigating an attack on an
+      automated data processing system. The sources do not state the method of
+      intrusion or the attackers.
+sources:
+  - title: "Maileva – page d'accueil (information sur la cyberattaque de mi-septembre)"
+    publisher: Maileva
+    url: https://www.maileva.com/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Cyberattaque Maileva : six jours de coupure après une tentative de détournement de la plateforme"
+    publisher: Solutions Numériques
+    url: https://www.solutions-numeriques.com/cyberattaque-maileva-six-jours-de-coupure-apres-une-tentative-de-detournement-de-la-plateforme/
+    kind: media
+    publishedOn: "2026-09-30"
+    accessedOn: "2026-12-13"
+  - title: "Victime d'une cyberattaque, Maileva, une filiale du groupe La Poste, annonce un vol de données touchant 22 millions de personnes"
+    publisher: franceinfo
+    url: https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/victime-d-une-cyberattaque-maileva-une-filiale-du-groupe-la-poste-annonce-un-vol-de-donnees-touchant-22-millions-de-personnes_8282825.html
+    kind: media
+    publishedOn: "2026-11-14"
+    accessedOn: "2026-12-13"
+  - title: "\"Des courriers ont pu être lus\" : ce que l'on sait de la cyberattaque contre Maileva, filiale de La Poste, qui a conduit au vol de données de 22 millions de personnes"
+    publisher: franceinfo
+    url: https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/des-courriers-ont-pu-etre-lus-ce-que-l-on-sait-de-la-cyberattaque-contre-maileva-filiale-de-la-poste-qui-a-conduit-au-vol-de-donnees-de-22-millions-de-personnes_8283266.html
+    kind: media
+    publishedOn: "2026-11-15"
+    accessedOn: "2026-12-13"
+  - title: "France: La Poste under cyber-attack – 22 million accounts compromised"
+    publisher: Il Sole 24 Ore
+    url: https://en.ilsole24ore.com/art/france-post-under-cyberattack-22-million-accounts-compromised-AJhUPaHC
+    kind: media
+    publishedOn: "2026-11-15"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattaque Maileva, 22 millions de personnes touchées ?"
+    publisher: ZATAZ
+    url: https://www.zataz.com/cyberattaque-maileva-22-millions-de-personnes-touchees/
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

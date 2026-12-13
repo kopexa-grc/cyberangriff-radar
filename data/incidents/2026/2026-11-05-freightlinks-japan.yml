@@ -1,0 +1,65 @@
+id: 2026-11-05-freightlinks-japan
+organization: freightlinks-japan
+title:
+  de: Unbefugter Zugriff auf das Warenwirtschaftssystem One'sCloset
+  en: Unauthorized access to the sales management system One'sCloset
+summary:
+  de: >-
+    Freightlinks Japan, Betreiber des Cloud-Warenwirtschaftssystems
+    One'sCloset für die Bekleidungsbranche, meldete am 5. November 2026 einen
+    unbefugten Zugriff auf die Serverumgebung des Dienstes. Nach Angaben des
+    Unternehmens begann der Zugriff am 2. November 2026 gegen 0 Uhr; ein
+    Dritter führte ein Schadprogramm auf dem Server aus und las Daten aus der
+    Datenbank aus. Am Abend des 2. November baute das Unternehmen die
+    Serverumgebung in einer Notfallwartung neu auf. In einer zweiten
+    Mitteilung vom 12. November 2026 bestätigte es den Abfluss von
+    personenbezogenen Kundendaten und von API-Schlüsseln für die Anbindung
+    externer Onlineshop-Systeme. Kreditkartendaten werden nach Angaben des
+    Unternehmens in One'sCloset nicht gespeichert.
+  en: >-
+    Freightlinks Japan, operator of the cloud sales management system
+    One'sCloset for the apparel industry, reported on 5 November 2026
+    unauthorized access to the service's server environment. According to the
+    company, the access began on 2 November 2026 at around midnight; a third
+    party executed a malicious program on the server and extracted data from
+    the database. On the evening of 2 November, the company rebuilt the
+    server environment in an emergency maintenance. In a second notice of
+    12 November 2026, it confirmed the leak of customers' personal data and
+    of API keys for connecting external e-commerce systems. According to the
+    company, credit card data is not stored in One'sCloset.
+disclosedOn: "2026-11-05"
+occurred:
+  from: "2026-11-02"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen nennt rund 1,67 Millionen Datensätze, nach
+      Zusammenführung rund 1,29 Millionen Personen. Die Personenzahl ist nach
+      Angaben des Unternehmens eine Schätzung, kann sich noch ändern und
+      bedeutet nicht, dass der Abfluss für jede dieser Personen einzeln
+      bestätigt ist. Die betroffenen Datenarten und der Angriffsweg werden
+      noch untersucht.
+    en: >-
+      The company states about 1.67 million records, about 1.29 million
+      people after de-duplication. According to the company, the number of
+      people is an estimate, may still change and does not mean that the leak
+      has been confirmed individually for each of these people. The types of
+      data affected and the way the attackers got in are still under
+      investigation.
+sources:
+  - title: "【重要】不正アクセスによる情報漏洩の可能性およびシステム障害に関するお詫びとご報告（第一報）"
+    publisher: Freightlinks Japan
+    url: http://ones-closet.com/page/incident/2611-1
+    kind: organization
+    publishedOn: "2026-11-05"
+    accessedOn: "2026-12-13"
+  - title: "【重要・第二報】不正アクセスによる個人情報およびEC連携API接続キーの漏洩に関するご報告とお詫び"
+    publisher: Freightlinks Japan
+    url: http://ones-closet.com/page/incident/2611-2
+    kind: organization
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

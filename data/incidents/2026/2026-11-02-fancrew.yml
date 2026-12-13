@@ -1,0 +1,73 @@
+id: 2026-11-02-fancrew
+organization: fancrew
+title:
+  de: Unbefugter Zugriff auf Mitgliederdaten von Fancrew über eine API-Schwachstelle
+  en: Unauthorized access to Fancrew member data through an API vulnerability
+summary:
+  de: >-
+    Der japanische Dienst Fancrew machte laut Business+IT am 2. November 2026
+    einen unbefugten Zugriff auf Daten von Mitgliedern öffentlich und nannte am
+    4. November 1.030.741 möglicherweise betroffene Mitglieder. Dem Bericht
+    zufolge wurde vom 30. bis 31. Oktober 2026 eine Schwachstelle in einer API
+    zum Abruf von Mitgliederdaten ausgenutzt; am 1. November bemerkte das
+    Unternehmen auffällige Zugriffe und schaltete das System ab. Betroffen sind
+    Mitglieds-ID, E-Mail-Adresse, gehashtes Passwort, Name, Geschlecht,
+    Postleitzahl und die letzten vier Ziffern der Telefonnummer. Laut dem Blog
+    SmartScope bezifferte Fancrew in einer dritten Mitteilung vom 9. November
+    2026 den bestätigten Abfluss auf 4.217.663 Datensätze. Das Unternehmen
+    informierte laut den Berichten die Datenschutzbehörde PPC und die Polizei.
+  en: >-
+    According to Business+IT, the Japanese service Fancrew made unauthorized
+    access to member data public on 2 November 2026 and on 4 November stated
+    that 1,030,741 members may be affected. According to the report, a
+    vulnerability in an API for retrieving member data was exploited from 30 to
+    31 October 2026; on 1 November the company noticed abnormal access and shut
+    the system down. Member ID, email address, hashed password, name, gender,
+    postal code and the last four digits of the telephone number are affected.
+    According to the blog SmartScope, Fancrew put the confirmed leak at
+    4,217,663 records in a third notice of 9 November 2026. According to the
+    reports, the company informed the data protection authority PPC and the
+    police.
+disclosedOn: "2026-11-02"
+occurred:
+  from: "2026-10-30"
+  to: "2026-10-31"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  recordsAffected: 4217663
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl von 4.217.663 Datensätzen stammt aus dem Bericht von SmartScope
+      über die dritte Mitteilung des Unternehmens: 1.030.741 direkte Mitglieder
+      und 3.186.922 Mitglieder über Partnerdienste, ohne ausgetretene
+      Mitglieder. Bei den Partner-Mitgliedern sind demnach nur Mitglieds-ID,
+      Geschlecht und Registrierungsdatum betroffen. Der Dienst war ab dem 1.
+      November 2026 abgeschaltet und wurde laut SmartScope am 5. November
+      wieder aufgenommen. Die Mitteilungen des Unternehmens selbst waren bei
+      der Prüfung nicht abrufbar; der Eintrag stützt sich auf Berichte darüber.
+    en: >-
+      The figure of 4,217,663 records comes from SmartScope's report on the
+      company's third notice: 1,030,741 direct members and 3,186,922 members
+      via partner services, excluding members who had withdrawn. For partner
+      members, only member ID, gender and registration date are said to be
+      affected. The service was shut down from 1 November 2026 and, according
+      to SmartScope, resumed on 5 November. The company's own notices could not
+      be retrieved during the review; the record relies on reports about them.
+sources:
+  - title: "あなたも対象か　ファンくる会員103万件超に漏えいのおそれ、APIの脆弱性を突かれ"
+    publisher: ビジネス+IT
+    url: https://www.sbbit.jp/article/cont1/188135
+    kind: media
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+  - title: "ファンくるで、会員情報4,217,663件の流出が確定（ファンくる公式、11月9日・第三報）：直接会員1,030,741件はメールアドレス・氏名・ハッシュ済みパスワードなど、自分は対象？パートナー連携会員3,186,922件は会員ID・性別・登録日"
+    publisher: SmartScope
+    url: https://smartscope.blog/blog/fancrew-4-217-663-member-records-confirmed-leaked-2026/
+    kind: media
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

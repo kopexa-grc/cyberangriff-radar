@@ -1,0 +1,65 @@
+id: 2026-10-14-toypo
+organization: toypo
+title:
+  de: Unbefugter Zugriff auf die Toypo-App mit Abfluss von Nutzerdaten
+  en: Unauthorized access to the Toypo app with leak of user data
+summary:
+  de: >-
+    Der japanische App-Anbieter Toypo teilte mit, dass Dritte unbefugt auf
+    seine Systeme zugegriffen haben und Daten eines Teils der Nutzer
+    abgeflossen sind. Nach Angaben des Unternehmens wurde der Zugriff am 4.
+    Oktober 2026 festgestellt. Ursache war eine Schwachstelle in der
+    Zugriffskontrolle, über die angemeldete Nutzer Daten anderer Nutzer abrufen
+    konnten; laut Toypo zeigen die Protokolle, dass Dritte sie ausnutzten.
+    Betroffen sind Telefonnummern und Nutzerkennungen sowie, soweit
+    hinterlegt, Name, E-Mail-Adresse, Geburtsdatum, Geschlecht und Anschrift.
+    Toypo sperrte das verwendete Konto, behob die Schwachstelle und meldete
+    den Vorfall der japanischen Datenschutzbehörde PPC.
+  en: >-
+    The Japanese app provider Toypo announced that third parties had gained
+    unauthorized access to its systems and that data of some of its users had
+    leaked. According to the company, the access was discovered on 4 October
+    2026. The cause was an access control vulnerability that allowed
+    authenticated users to retrieve data of other users; according to Toypo,
+    the logs show that third parties exploited it. Phone numbers and user
+    identifiers are affected as well as, where registered, name, email
+    address, date of birth, gender and address. Toypo suspended the account
+    used, fixed the vulnerability and reported the incident to the Japanese
+    data protection authority PPC.
+disclosedOn: "2026-10-14"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung von Toypo nennt keine Zahl der Betroffenen. Das
+      Fachmedium Cybersecurity Soken nennt Registrierungsdaten von 697.209
+      Personen und den 14. Oktober 2026 als Tag der Bekanntgabe; die
+      Mitteilung selbst trägt kein Datum. Passwörter, Authentifizierungs- und
+      Sitzungsdaten, Zahlungsdaten, Punktestände sowie Besuchs- und
+      Kaufhistorien sind laut Toypo nicht betroffen. Folgeschäden waren nach
+      Angaben des Unternehmens nicht bestätigt. Den Zeitraum des Zugriffs
+      nennt die Mitteilung nicht.
+    en: >-
+      Toypo's notice does not state a number of people affected. The trade
+      publication Cybersecurity Soken states registration data of 697,209
+      people and 14 October 2026 as the day of the announcement; the notice
+      itself carries no date. According to Toypo, passwords, authentication
+      and session data, payment data, point balances and visit and purchase
+      histories are not affected. According to the company, no secondary harm
+      had been confirmed. The notice does not state the period of the access.
+sources:
+  - title: "トイポアプリへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ"
+    publisher: Toypo
+    url: https://toypo.notion.site/3f481a88502580f29a39d3eb439ee785
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "2026年10月のサイバーインシデントまとめ"
+    publisher: Cybersecurity Soken
+    url: https://cybersecurity-info.com/column/cyber-incidents-2026-10-summary/
+    kind: media
+    publishedOn: "2026-11-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

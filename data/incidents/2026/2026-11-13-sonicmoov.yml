@@ -1,0 +1,68 @@
+id: 2026-11-13-sonicmoov
+organization: sonicmoov
+title:
+  de: Unbefugter Zugriff auf den LINE-Marketingdienst COMSBI
+  en: Unauthorized access to the LINE marketing service COMSBI
+summary:
+  de: >-
+    Das japanische Unternehmen MTG teilte am 13. November 2026 mit, dass der
+    Anbieter Sonicmoov einen unbefugten Zugriff auf seinen LINE-Dienst COMSBI
+    (SaaS-Version) gemeldet hat, bei dem möglicherweise Kundendaten abgeflossen
+    sind. Nissin Foods erklärte am 16. November 2026, ein Dritter habe
+    unbefugt auf COMSBI zugegriffen; betroffen seien 1.374.157 Personen, die
+    das LINE-Konto einer Kampagne hinzugefügt hatten, mit LINE-Nutzer-ID,
+    Anzeigename und Profilbild-URL, sowie 543 Gewinner mit Name, Anschrift und
+    Telefonnummer. MTG nannte bis zu 26.757 Datensätze aus
+    Mitgliederregistrierungen und bis zu 54.465 Datensätze von
+    LINE-Kontakten. Eine eigene Mitteilung von Sonicmoov lag bei der Prüfung
+    nicht vor.
+  en: >-
+    The Japanese company MTG announced on 13 November 2026 that the provider
+    Sonicmoov had reported unauthorized access to its LINE service COMSBI (SaaS
+    version) in which customer data may have leaked. Nissin Foods stated on 16
+    November 2026 that a third party had gained unauthorized access to COMSBI;
+    according to Nissin, 1,374,157 people who had added the LINE account of a
+    campaign are affected with LINE user ID, display name and profile image
+    URL, as well as 543 winners with name, address and phone number. MTG
+    stated up to 26,757 records from member registrations and up to 54,465
+    records of LINE contacts. A notice by Sonicmoov itself was not available
+    at the time of review.
+disclosedOn: "2026-11-13"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Gesamtzahl nennt keine Quelle. Angaben je Kunde: Nissin Foods
+      1.374.157 LINE-Konten und 543 Gewinner; MTG bis zu 26.757 Datensätze aus
+      Mitgliederregistrierungen und bis zu 54.465 Datensätze von
+      LINE-Kontakten. Nissin Foods wurde nach eigenen Angaben am Abend des 11.
+      November 2026 informiert und bestätigte den Abfluss am 12. November. Den
+      Zeitpunkt des Angriffs und die Ursache nennen die Quellen nicht.
+    en: >-
+      No source gives a total. Figures per customer: Nissin Foods 1,374,157
+      LINE accounts and 543 winners; MTG up to 26,757 records from member
+      registrations and up to 54,465 records of LINE contacts. According to
+      Nissin Foods, it was informed on the evening of 11 November 2026 and
+      confirmed the leak on 12 November. The sources do not state the time of
+      the attack or the cause.
+related:
+  - organization: mtg
+    role: customer
+  - organization: nissin-foods
+    role: customer
+sources:
+  - title: "「Style」ショップLINE公式アカウントの外部サービス提供元における不正アクセスの発生について"
+    publisher: MTG
+    url: https://www.mtg.gr.jp/news/detail/2026/11/article_2682.html
+    kind: related-party
+    publishedOn: "2026-11-13"
+    accessedOn: "2026-12-13"
+  - title: "外部サービスへの不正アクセスによる 個人情報漏えいに関するお知らせとお詫び"
+    publisher: Nissin Foods
+    url: https://www.nissin.com/jp/news/13997/
+    kind: related-party
+    publishedOn: "2026-11-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

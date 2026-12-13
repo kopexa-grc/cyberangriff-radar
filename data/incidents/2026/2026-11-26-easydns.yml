@@ -1,0 +1,81 @@
+id: 2026-11-26-easydns
+organization: easydns
+title:
+  de: Unbefugter Zugriff auf das AWS-Konto von easyDNS und Offenlegung von Kundendaten
+  en: Unauthorized access to the AWS account of easyDNS and exposure of customer data
+summary:
+  de: >-
+    Der kanadische Domain-Registrar easyDNS rief am 26. November 2026 Kunden
+    auf, im Kundenbereich für die Integration easyRoute53 hinterlegte
+    AWS-Schlüssel sofort zu erneuern, nachdem Meldungen über kompromittierte
+    Schlüssel eingegangen waren. Am 27. November 2026 teilte das Unternehmen
+    mit, es habe am Morgen des 26. November eine unbefugte Anmeldung an seinem
+    AWS-Konto bemerkt und der Vorfall gehe über die AWS-Schlüssel hinaus. Je
+    nach Kunde können nach Angaben von easyDNS Name, E-Mail-Adresse, Anschrift,
+    Telefon- und Faxnummer, begrenzte Abrechnungsdaten sowie bei
+    easyMail-Nutzern ungesalzene SHA256-Hashes der E-Mail-Passwörter
+    offengelegt worden sein. Passwörter des Kundenbereichs und vollständige
+    Kreditkartennummern waren laut Unternehmen nicht betroffen. easyDNS nahm
+    easyRoute53 offline und erzwingt bei der nächsten Anmeldung im Kundenbereich
+    ein Zurücksetzen des Passworts.
+  en: >-
+    On 26 November 2026, the Canadian domain registrar easyDNS urged customers
+    to immediately rotate AWS keys stored in its control panel for the
+    easyRoute53 integration after it had received reports of compromised keys.
+    On 27 November 2026, the company stated that it had become aware of an
+    unauthorized login to its AWS account on the morning of 26 November and
+    that the incident went beyond the AWS keys. According to easyDNS, depending
+    on the customer, name, email address, address, phone and fax numbers,
+    limited billing data and, for easyMail users, unsalted SHA256 hashes of
+    email passwords may have been exposed. According to the company, control
+    panel passwords and full credit card numbers were not affected. easyDNS
+    took easyRoute53 offline and is forcing a password reset at the next login
+    to the control panel.
+disclosedOn: "2026-11-26"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      easyDNS nennt in seinen Mitteilungen keine Zahlen, keinen Zeitpunkt der
+      unbefugten Anmeldung und keinen Zugangsweg. Laut einer Wochenübersicht
+      von Privacy Guides, die sich auf BleepingComputer stützt, informierte
+      easyDNS ungefähr 100.000 aktive Nutzer und zuvor rund 550 Kunden mit
+      ungefähr 600 eigenen AWS-Schlüsseln sowie 150 Schlüsseln von
+      Unterkonten; betroffen seien Passwort-Hashes von 28.941
+      easyMail-Postfächern in 14.780 Domains und eine ältere Datei mit 6.413
+      SMTP-Passwörtern inaktiver Konten. Domains, DNS, E-Mail, SSL-Zertifikate
+      und Web-Weiterleitungen waren laut easyDNS im Betrieb nicht
+      beeinträchtigt; Zahlungen per Kryptowährung waren laut Aktualisierung vom
+      30. November 2026 bis auf Weiteres abgeschaltet.
+    en: >-
+      In its notices, easyDNS gives no figures, no time of the unauthorized
+      login and no entry point. According to a weekly roundup by Privacy
+      Guides, which relies on BleepingComputer, easyDNS notified approximately
+      100,000 active users and, before that, roughly 550 customers with
+      approximately 600 keys of their own and 150 sub-account keys; password
+      hashes of 28,941 easyMail mailboxes across 14,780 domains and a legacy
+      file with 6,413 SMTP passwords of inactive accounts are said to be
+      affected. According to easyDNS, domains, DNS, email, SSL certificates and
+      web forwarding were not operationally impacted; according to the update
+      of 30 November 2026, crypto payments were offline until further notice.
+sources:
+  - title: "easyDNS Data Breach"
+    publisher: easyDNS
+    url: https://easydns.com/blog/2026/11/27/easydns-data-breach/
+    kind: organization
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+  - title: "URGENT: Rotate AWS Keys Stored in easyDNS CP Immediately"
+    publisher: easyDNS
+    url: https://easydns.com/blog/2026/11/26/urgent-rotate-aws-keys-stored-in-easydns-cp-immediately/
+    kind: organization
+    publishedOn: "2026-11-26"
+    accessedOn: "2026-12-13"
+  - title: "Data Breach Roundup (Nov 27 - Dec 3, 2026)"
+    publisher: Privacy Guides
+    url: https://www.privacyguides.org/news/2026/12/04/data-breach-roundup-nov-27-dec-3-2026/
+    kind: media
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

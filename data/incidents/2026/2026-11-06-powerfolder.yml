@@ -1,0 +1,96 @@
+id: 2026-11-06-powerfolder
+organization: powerfolder
+title:
+  de: Unbefugter Zugriff auf Server der PowerFolder Cloud
+  en: Unauthorized access to servers of the PowerFolder Cloud
+summary:
+  de: >-
+    Der Cloud-Speicher-Anbieter PowerFolder (dal33t GmbH, Monheim am Rhein)
+    schaltete am 6. November 2026 wegen eines Sicherheitsvorfalls seine Cloud
+    ab und machte dies am selben Tag bekannt. Nach dem Bericht des Unternehmens
+    vom 15. November 2026 nutzte ein Angreifer eine Sicherheitslücke im
+    eigenen Dokumentenserver für die Online-Bearbeitung aus, las über die
+    Schnittstelle /wopi/ ohne Anmeldung Systemdateien und übernahm eine
+    Administratorsitzung aus einer Datensicherung; der Angriff dauerte rund 90
+    Minuten. Gelesen wurden nach Angaben des Unternehmens Konfigurationen mit
+    Zugangsdaten, erreichbar waren auch Datenbanksicherungen; die Profildaten
+    aller Cloud-Nutzer gelten vorsorglich als kompromittiert. Dateien in den
+    Ordnern der Nutzer hat der Angreifer nach Angaben des Unternehmens weder
+    gelesen noch verändert oder gelöscht. PowerFolder erstattete Strafanzeige
+    und meldete den Vorfall dem BSI und der Datenschutzaufsicht LDI NRW; seit
+    dem 10. November 2026 sind PowerFolder Drive und das Kundenportal wieder
+    erreichbar.
+  en: >-
+    The cloud storage provider PowerFolder (dal33t GmbH, Monheim am Rhein)
+    shut down its cloud on 6 November 2026 because of a security incident and
+    made this public the same day. According to the company's report of 15
+    November 2026, an attacker exploited a vulnerability in its own document
+    server for online editing, read system files without logging in via the
+    /wopi/ interface and took over an administrator session from a backup; the
+    attack lasted about 90 minutes. According to the company, configurations
+    containing credentials were read, and database backups were also
+    reachable; the profile data of all cloud users is treated as compromised
+    as a precaution. According to the company, the attacker neither read nor
+    changed or deleted files in users' folders. PowerFolder filed a criminal
+    complaint and reported the incident to the BSI and the data protection
+    authority LDI NRW; PowerFolder Drive and the customer portal have been
+    reachable again since 10 November 2026.
+disclosedOn: "2026-11-06"
+occurred:
+  from: "2026-11-06"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine Zahl betroffener Konten nennt das Unternehmen nicht. Als
+      Profildaten nennt es Name, E-Mail-Adresse und verschlüsselt gespeichertes
+      Passwort; alle Nutzer mussten ein neues Passwort vergeben. Einzelne
+      Nutzerkonten übernahm der Angreifer nach Angaben des Unternehmens mit
+      Passwörtern aus fremden Datenlecks. Laut Borncity wurden keine Daten
+      verschlüsselt, und es gab keine Lösegeldforderung. Die Sicherheitslücke
+      betrifft nach Angaben des Unternehmens auch selbst betriebene PowerFolder
+      Server aller Versionen; ein Sicherheitsupdate erschien am 11. November
+      2026.
+    en: >-
+      The company gives no number of affected accounts. It lists name, email
+      address and encrypted password as profile data; all users had to set a
+      new password. According to the company, the attacker took over
+      individual user accounts with passwords from unrelated data leaks.
+      According to Borncity, no data was encrypted and there was no ransom
+      demand. According to the company, the vulnerability also affects
+      self-hosted PowerFolder servers of all versions; a security update was
+      released on 11 November 2026.
+sources:
+  - title: "Bericht zum Sicherheitsvorfall vom 6. November"
+    publisher: PowerFolder (dal33t GmbH)
+    url: https://www.powerfolder.com/news/2026-11-15-bericht-zum-sicherheitsvorfall-vom-6-november.html
+    kind: organization
+    publishedOn: "2026-11-15"
+    accessedOn: "2026-12-13"
+  - title: "PowerFolder Cloud vorübergehend nicht verfügbar"
+    publisher: PowerFolder (dal33t GmbH)
+    url: https://www.powerfolder.com/news/2026-11-06-powerfolder-cloud-voruebergehend-nicht-verfuegbar.html
+    kind: organization
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+  - title: "Update: PowerFolder Drive und das Kundenportal sind wieder erreichbar"
+    publisher: PowerFolder (dal33t GmbH)
+    url: https://www.powerfolder.com/news/2026-11-10-update-powerfolder-drive-und-das-kundenportal-sind-wieder-er.html
+    kind: organization
+    publishedOn: "2026-11-10"
+    accessedOn: "2026-12-13"
+  - title: "News"
+    publisher: PowerFolder (dal33t GmbH)
+    url: https://www.powerfolder.com/news
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Sicherheitsvorfall beim Anbieter PowerFolder Drive"
+    publisher: Borncity
+    url: https://borncity.com/blog/2026/11/09/sicherheitsvorfall-beim-anbieter-powerfolder-drive/
+    kind: media
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,68 @@
+id: 2026-10-08-ap-hp
+organization: ap-hp
+title:
+  de: Unbefugter Zugriff auf einen Online-Dienst zur Essensbestellung der AP-HP
+  en: Unauthorized access to an online meal ordering service of AP-HP
+summary:
+  de: >-
+    Der Pariser Krankenhausverbund Assistance Publique – Hôpitaux de Paris
+    (AP-HP) bestätigte laut Cyberattaque.org vom 8. Oktober 2026 den
+    Diebstahl von Daten von 1.015 Patienten. Demnach drangen Unbekannte in
+    einen Online-Dienst ein, über den stationäre Patienten ihre Mahlzeiten
+    wählen; er beruht auf dem Modul SRD Restauration des Herstellers Dedalus
+    und wird in 23 Krankenhäusern der AP-HP eingesetzt. Die AP-HP wurde am
+    24. September 2026 alarmiert und erstattete am 25. September Anzeige; die
+    Daten wurden auf einer von Cyberkriminellen genutzten Plattform zum Kauf
+    angeboten. Betroffen sind nach Angaben der AP-HP Vor- und
+    Nachnamen, Geburtsangaben und eine interne Patientenkennung, nicht aber
+    medizinische Daten, Bankdaten oder Kontaktdaten. Das Modul wurde bis auf
+    Weiteres abgeschaltet, die Datenschutzbehörde CNIL wurde informiert.
+  en: >-
+    According to Cyberattaque.org on 8 October 2026, the Paris hospital group
+    Assistance Publique – Hôpitaux de Paris (AP-HP) confirmed the theft of
+    data of 1,015 patients. According to the report, unknown attackers
+    intruded into an online service through which hospitalized patients
+    choose their meals; it is based on the SRD Restauration module of the
+    vendor Dedalus and is used in 23 AP-HP hospitals. AP-HP was alerted on 24
+    September 2026 and filed a criminal complaint on 25 September; the data
+    was offered for sale on a platform used by cybercriminals.
+    According to AP-HP, first and last names, birth information and an
+    internal patient identifier are affected, but not medical data, bank data
+    or contact details. The module was shut down until further notice, and
+    the data protection authority CNIL was informed.
+disclosedOn: "2026-10-08"
+occurred:
+  from: "2026-09"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 1015
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die 1.015 Patienten sind die veröffentlichten Daten, die die AP-HP
+      bisher als echt bestätigen konnte. Die Angreifer sprechen laut
+      Cyberattaque.org von mehr Patienten und von Konten von Beschäftigten;
+      das hat die AP-HP nicht bestätigt, die Untersuchung dauert an. Der
+      Diebstahl soll einige Tage vor dem 24. September 2026 stattgefunden
+      haben. Die AP-HP geht dem Bericht zufolge davon aus, dass
+      wahrscheinlich Schwachstellen ausgenutzt wurden. Eine eigene Mitteilung
+      der AP-HP lag bei der Prüfung nicht vor; der Tag ihrer ersten
+      Veröffentlichung kann vor dem 8. Oktober 2026 liegen.
+    en: >-
+      The 1,015 patients correspond to the published data that AP-HP has been
+      able to authenticate so far. According to Cyberattaque.org, the
+      attackers speak of more patients and of staff accounts; AP-HP has not
+      confirmed this, and the investigation is ongoing. The theft is said to
+      have taken place a few days before 24 September 2026. According to the
+      report, AP-HP assumes that vulnerabilities were probably exploited. A
+      statement by AP-HP itself was not available at the time of review; the
+      day of its first publication may lie before 8 October 2026.
+sources:
+  - title: "AP-HP : 1 015 patients exposés après le piratage d'un logiciel utilisé dans 23 hôpitaux"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/ap-hp-1-015-patients-exposes-apres-le-piratage-dun-logiciel-utilise-dans-23-hopitaux/
+    kind: media
+    publishedOn: "2026-10-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

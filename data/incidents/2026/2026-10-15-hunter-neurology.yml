@@ -1,0 +1,64 @@
+id: 2026-10-15-hunter-neurology
+organization: hunter-neurology
+title:
+  de: Erpressergruppe behauptet Diebstahl von Patientendaten von Hunter Neurology
+  en: Extortion group claims theft of patient data from Hunter Neurology
+summary:
+  de: >-
+    Die Gruppe n0n führte laut Cyber Daily vom 15. Oktober 2026 die
+    australische Neurologiepraxis Hunter Neurology auf ihrer Leak-Seite und
+    behauptete, Patientendaten erbeutet zu haben, darunter Bilder und Scans,
+    Arztbriefe und Befunde, Laborergebnisse sowie Sicherungen des
+    Praxisverwaltungssystems. Hunter Neurology erklärte gegenüber Cyber
+    Daily, man wisse von der Behauptung und gehe nach bisherigen
+    Untersuchungen davon aus, dass sie sich auf einen Vorfall in der Umgebung
+    eines externen Technologiedienstleisters bezieht, der die Systeme der
+    Praxis hostet und betreut. Einen Datenabfluss hat die Praxis nicht
+    bestätigt; Forensikexperten prüfen die Behauptungen. Die Praxis meldete
+    den Vorgang dem Australian Cyber Security Centre; die Patientenversorgung
+    läuft nach ihren Angaben ohne Unterbrechung.
+  en: >-
+    According to Cyber Daily of 15 October 2026, the group n0n listed the
+    Australian neurology practice Hunter Neurology on its leak site and
+    claimed to have obtained patient data, including images and scans,
+    patient letters and reports, laboratory results and backups of the
+    practice's medical records system. Hunter Neurology told Cyber Daily that
+    it was aware of the claim and, based on its investigations to date,
+    understood it to relate to an incident affecting the environment of a
+    third-party technology provider that hosts and supports the practice's
+    systems. The practice has not confirmed that data was taken; forensic
+    experts are verifying the claims. The practice reported the matter to the
+    Australian Cyber Security Centre; according to the practice, patient
+    services continue without interruption.
+disclosedOn: "2026-10-15"
+attackTypes: [data-breach]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Alle Zahlen sind Behauptungen der Gruppe und nicht bestätigt. Laut Cyber
+      Daily nennt sie 15.252 Patientenbilder und Scans, 11.819 Arztbriefe und
+      Befunde, 439 Laborergebnisse, 839 Dateien des Patientenverwaltungssystems
+      und vier vollständige wöchentliche Sicherungen; Belege legte sie nicht
+      vor. Den Dienstleister und den Zeitpunkt des Vorfalls nennt die Quelle
+      nicht.
+    en: >-
+      All figures are claims by the group and have not been confirmed.
+      According to Cyber Daily, it cites 15,252 patient images and scans,
+      11,819 patient letters and reports, 439 laboratory results, 839 patient
+      records system files and four complete weekly backups; it provided no
+      evidence. The source does not name the provider or the time of the
+      incident.
+actor:
+  name: n0n
+  attributedBy: n0n (own claim on its leak site), as reported by Cyber Daily
+sources:
+  - title: "Exclusive: Hunter Neurology investigating patient data breach claims"
+    publisher: Cyber Daily
+    url: https://www.cyberdaily.au/security/14305-exclusive-hunter-neurology-investigating-patient-data-breach-claims
+    kind: media
+    publishedOn: "2026-10-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

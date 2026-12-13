@@ -1,0 +1,56 @@
+id: 2026-10-04-nikkei-bp
+organization: nikkei-bp
+title:
+  de: Unbefugter Zugriff auf ein E-Mail-Konto eines Beschäftigten nach Phishing
+  en: Unauthorized access to an employee's email account after phishing
+summary:
+  de: >-
+    Der japanische Verlag Nikkei BP teilte am 4. Oktober 2026 mit, dass
+    Unbefugte auf das E-Mail-Konto eines Beschäftigten zugegriffen haben und
+    personenbezogene Daten aus E-Mails dieses Kontos möglicherweise abgeflossen
+    sind. Nach Angaben des Unternehmens wurde der Zugriff am 30. September 2026
+    entdeckt. Der Beschäftigte hatte eine Phishing-E-Mail erhalten, die von der
+    E-Mail-Adresse eines Nikkei-Beschäftigten gesendet worden war, und seine
+    Zugangsdaten eingegeben. Möglicherweise betroffen sind Namen und
+    E-Mail-Adressen in 26 Fällen. Das Unternehmen sperrte den Zugang zu dem
+    Konto und meldete den Vorfall der japanischen Datenschutzkommission.
+  en: >-
+    The Japanese publisher Nikkei BP announced on 4 October 2026 that
+    unauthorized parties had accessed an employee's email account and that
+    personal data from emails of this account may have been leaked. According
+    to the company, the access was discovered on 30 September 2026. The
+    employee had received a phishing email sent from the email address of a
+    Nikkei employee and had entered their login credentials. Names and email
+    addresses in 26 cases may be affected. The company blocked access to the
+    account and reported the incident to Japan's Personal Information
+    Protection Commission.
+disclosedOn: "2026-10-04"
+attackTypes: [account-takeover, data-breach]
+vector: phishing
+status: confirmed
+impact:
+  recordsAffected: 26
+  note:
+    de: >-
+      Nikkei BP spricht von einem möglichen Abfluss in 26 Fällen; ein
+      tatsächlicher Abfluss ist nicht bestätigt. Wann der unbefugte Zugriff
+      begann, nennt die Mitteilung nicht. Nikkei meldete am selben Tag
+      getrennt, dass von einem übernommenen Microsoft-365-Konto eines
+      Beschäftigten am 30. September 2026 gefälschte E-Mails verschickt
+      wurden; einen Zusammenhang stellt die Mitteilung von Nikkei BP nicht
+      ausdrücklich her.
+    en: >-
+      Nikkei BP speaks of a possible leak in 26 cases; an actual leak has not
+      been confirmed. The notice does not say when the unauthorized access
+      began. On the same day, Nikkei separately reported that spoofed emails
+      had been sent on 30 September 2026 from an employee's taken-over
+      Microsoft 365 account; the Nikkei BP notice does not explicitly
+      establish a connection.
+sources:
+  - title: "メール不正アクセスによる個人情報の漏えいについて"
+    publisher: Nikkei BP
+    url: https://www.nikkeibp.co.jp/atcl/newsrelease/corp/100200417/
+    kind: organization
+    publishedOn: "2026-10-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

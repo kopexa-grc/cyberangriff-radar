@@ -1,0 +1,62 @@
+id: 2026-11-20-gl-inet
+organization: gl-inet
+title:
+  de: Schadsoftware auf Routern und KVM-Geräten über den Fernwartungsdienst GoodCloud
+  en: Malware on routers and KVM devices via the remote management service GoodCloud
+summary:
+  de: >-
+    GL.iNet teilte am 20. November 2026 mit, dass eine unbefugte Partei eine
+    Schwachstelle in seinem Fernwartungsdienst GoodCloud ausgenutzt und auf
+    einigen damit verbundenen Routern und KVM-Geräten von Kunden Schadsoftware
+    installiert hat. Nach Angaben des Unternehmens erlaubte ein
+    Berechtigungsfehler im Nachrichtendienst von GoodCloud, unbefugte Befehle
+    an Geräte anderer Nutzer zu senden. Die früheste unbefugte Aktivität fand
+    das Unternehmen in den Protokollen vom 19. November 2026; am 20. November
+    korrigierte es die Konfiguration. Ab dem 22. November 2026 stellte GL.iNet
+    Sicherheits-Firmware bereit. Das Unternehmen informierte nach eigenen
+    Angaben möglicherweise betroffene Nutzer sowie US-Strafverfolgungsbehörden.
+  en: >-
+    GL.iNet announced on 20 November 2026 that an unauthorized party had
+    exploited a vulnerability in its remote management service GoodCloud and
+    installed malware on some of the customers' routers and KVM devices
+    connected to it. According to the company, a permission error in
+    GoodCloud's messaging service made it possible to send unauthorized
+    commands to other users' devices. The company found the earliest
+    unauthorized activity in the logs of 19 November 2026; it corrected the
+    configuration on 20 November. From 22 November 2026, GL.iNet released
+    security firmware. According to the company, it informed potentially
+    affected users and US law enforcement.
+disclosedOn: "2026-11-20"
+occurred:
+  from: "2026-11-19"
+attackTypes: [malware, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen Geräte nennt das Unternehmen nicht; sie wurde
+      am 4. Dezember 2026 noch ermittelt. Ob an betroffene KVM-Geräte
+      angeschlossene Rechner erreicht wurden, prüfte das Unternehmen zu diesem
+      Zeitpunkt noch. Auf einigen Routern wurde zudem eine ältere
+      Schadsoftware gefunden, deren Zusammenhang mit dem Vorfall offen ist.
+    en: >-
+      The company does not state the number of affected devices; it was still
+      being determined on 4 December 2026. At that time, the company was still
+      reviewing whether computers attached to affected KVM devices had been
+      accessed. Older malware was also found on some routers; its connection
+      to the incident is open.
+sources:
+  - title: "[2026-11-20] GL.iNet Security Notice: GoodCloud, KVM, Routers"
+    publisher: GL.iNet
+    url: https://forum.gl-inet.com/t/2026-11-20-gl-inet-security-notice-goodcloud-kvm-routers/73056
+    kind: organization
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+  - title: "GoodCloud Security Incident: Timeline and Update"
+    publisher: GL.iNet
+    url: https://www.gl-inet.com/blogs/blog/goodcloud-security-incident-timeline-and-update-2026-12-04
+    kind: organization
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

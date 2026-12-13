@@ -1,0 +1,72 @@
+id: 2026-10-02-ldlc
+organization: ldlc
+title:
+  de: Unbefugter Zugriff auf ein Informationssystem der Groupe LDLC
+  en: Unauthorized access to an information system of Groupe LDLC
+summary:
+  de: >-
+    Die französische Groupe LDLC informierte Kunden per E-Mail
+    darüber, dass eine böswillige Handlung einen unbefugten Zugriff auf eines
+    ihrer Informationssysteme ermöglicht hat, bei dem Kundendaten eingesehen
+    worden sein können. Cyberattaque.org berichtete darüber am 2. Oktober
+    2026. Nach Angaben des Unternehmens geht es um Name, Vorname,
+    Postanschrift, E-Mail-Adresse, Fax- und Telefonnummern, Sprache, Anrede,
+    technische Kundencodes, Kundentyp sowie das Datum der letzten Anmeldung
+    und der Registrierung. Bankdaten, Zugangsdaten und Passwörter sind laut
+    der E-Mail nicht betroffen. LDLC erklärte, die betroffene Lösung
+    vollständig isoliert und den Vorfall der Datenschutzbehörde CNIL gemeldet
+    zu haben.
+  en: >-
+    The French Groupe LDLC informed customers by email that a
+    malicious act had enabled unauthorized access to one of its information
+    systems, in which customer data may have been viewed. Cyberattaque.org
+    reported on it on 2 October 2026. According to the company, the data
+    concerned is surname, first name, postal address, email address, fax and
+    telephone numbers, language, salutation, technical customer codes,
+    customer type and the dates of the last login and of registration.
+    According to the email, bank data, login credentials and passwords are
+    not affected. LDLC said it had completely isolated the affected solution
+    and reported the incident to the data protection authority CNIL.
+disclosedOn: "2026-10-02"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl der Betroffenen, den Zeitpunkt und die Dauer des Zugriffs nennt
+      LDLC nicht. Die E-Mail bezeichnet eine Einsichtnahme in die Daten als
+      möglich, nicht als festgestellt. Bonjour la fuite führt unter demselben
+      Tag einen zweiten Eintrag „rue du commerce – Via LDLC“ mit einer
+      wortgleichen, von der Groupe LDLC unterzeichneten E-Mail. Eine eigene
+      Veröffentlichung des Unternehmens konnte bei der Prüfung nicht
+      abgerufen werden.
+    en: >-
+      LDLC does not state the number of people affected or the time and
+      duration of the access. The email describes viewing of the data as
+      possible, not as established. Bonjour la fuite lists a second entry
+      "rue du commerce – Via LDLC" under the same day with an identically
+      worded email signed by Groupe LDLC. A publication by the company itself
+      could not be retrieved during the review.
+sources:
+  - title: "LDLC victime d'une cyberattaque : les données personnelles de clients exposées"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/ldlc-victime-dune-cyberattaque-les-donnees-personnelles-de-clients-exposees/
+    kind: media
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+  - title: "LDLC: E-Mail an Kunden (Bildschirmfoto)"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/ldlc-2.png
+    kind: researcher
+    accessedOn: "2026-12-13"
+  - title: "Rue du Commerce via LDLC: E-Mail an Kunden (Bildschirmfoto)"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/img/2026-10-05_rue_du_commerce-LDLC.png
+    kind: researcher
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

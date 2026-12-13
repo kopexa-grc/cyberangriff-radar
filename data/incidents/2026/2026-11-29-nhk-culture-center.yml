@@ -1,0 +1,70 @@
+id: 2026-11-29-nhk-culture-center
+organization: nhk-culture-center
+title:
+  de: Unbefugter Zugriff auf die Website und Abfluss von Daten von Kursteilnehmern
+  en: Unauthorized access to the website and leak of data of course participants
+summary:
+  de: >-
+    Der japanische Kursanbieter NHK Culture Center gab laut Medienberichten am
+    29. November 2026 bekannt, dass ein Dritter unbefugt auf seine Website
+    zugegriffen hat und personenbezogene Daten von Kursteilnehmern abgeflossen
+    sind. Laut GameBusiness.jp meldete der Wartungsdienstleister des Systems am
+    28. November 2026 gegen 20:30 Uhr einen Cyberangriff auf die Website; das
+    Unternehmen nahm sie noch am selben Abend vom Netz und stellte am 29.
+    November fest, dass gespeicherte Daten nach außen heruntergeladen wurden.
+    Betroffen sind laut den Berichten die Daten von rund 1,21 Millionen
+    Personen, darunter Name, Anschrift und Telefonnummer. Bankkonto- und
+    Kreditkartendaten sind laut GameBusiness.jp nicht enthalten.
+  en: >-
+    According to media reports, the Japanese course provider NHK Culture Center
+    announced on 29 November 2026 that a third party had gained unauthorized
+    access to its website and that personal data of course participants had
+    been leaked. According to GameBusiness.jp, the system's maintenance
+    contractor reported a cyberattack on the website at about 8:30 p.m. on 28
+    November 2026; the company took the site offline that same evening and
+    established on 29 November that stored data had been downloaded to the
+    outside. According to the reports, the data of about 1.21 million people is
+    affected, including names, addresses and telephone numbers. According to
+    GameBusiness.jp, bank account and credit card data is not included.
+disclosedOn: "2026-11-29"
+occurred:
+  from: "2026-11-28"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Berichte nennen rund 1,21 Millionen Personen; die Zahl ist gerundet
+      und entspricht laut GameBusiness.jp allen gespeicherten Datensätzen.
+      Betroffen sind danach Personen, die in den vergangenen fünf Jahren am
+      Schalter oder telefonisch einen Kurs gebucht oder sich über die Website
+      registriert haben. Laut GameBusiness.jp umfassen die Daten auch
+      Mitgliedsnummer, Geburtsdatum, Geschlecht und E-Mail-Adresse. Die
+      Website bleibt laut dem Bericht abgeschaltet, bis die Sicherheit geprüft
+      ist. Die Mitteilung des Unternehmens selbst war am 13. Dezember 2026
+      nicht abrufbar.
+    en: >-
+      The reports state about 1.21 million people; the figure is rounded and,
+      according to GameBusiness.jp, corresponds to all stored records. Those
+      affected are people who booked a course at a counter or by telephone in
+      the past five years or registered via the website. According to
+      GameBusiness.jp, the data also includes member number, date of birth,
+      gender and email address. According to the report, the website remains
+      offline until its security has been checked. The company's own notice
+      could not be retrieved on 13 December 2026.
+sources:
+  - title: "NHK文化センターで個人情報漏えい 121万人分か"
+    publisher: NHK
+    url: https://news.web.nhk/newsweb/na/nd-20261129de83350
+    kind: media
+    publishedOn: "2026-11-29"
+    accessedOn: "2026-12-13"
+  - title: "NHK文化センターで約121万人分の個人情報が漏えい、サイトに不正アクセス―保管していた全件が対象"
+    publisher: GameBusiness.jp
+    url: https://www.gamebusiness.jp/article/2026/12/01/28934.html
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

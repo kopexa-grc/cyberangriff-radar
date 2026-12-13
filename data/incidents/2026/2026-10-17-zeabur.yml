@@ -1,0 +1,86 @@
+id: 2026-10-17-zeabur
+organization: zeabur
+title:
+  de: Unbefugter Zugriff auf interne Systeme und Kundendienste der Hosting-Plattform Zeabur
+  en: Unauthorized access to internal systems and customer services of the hosting platform Zeabur
+summary:
+  de: >-
+    Die Hosting-Plattform Zeabur teilte am 17. Oktober 2026 mit, dass sich ein
+    externer Angreifer am 14. Oktober 2026 unbefugten Zugriff auf interne
+    Systeme und einige Kundendienste verschafft hat, und kündigte zugleich die
+    Einstellung des Betriebs zum 31. Dezember 2026 an. Nach dem vorläufigen
+    Bericht vom 19. Oktober verwendete der Angreifer interne AWS-Schlüssel und
+    Administrator-Token, die im Klartext in einem privaten
+    Konfigurations-Repository lagen, und meldete sich als Root auf 101
+    GCP-Servern an. Aus der Plattformdatenbank wurden nach Angaben des
+    Unternehmens 321.810 Konten mit E-Mail-Adresse, Benutzername und
+    Telefonnummer sowie 3.218.965 Einträge von Umgebungsvariablen gelesen.
+    Zeabur bezeichnet den Vorfall als zweiten Sicherheitsvorfall in weniger
+    als zwei Monaten und behandelt alle gelesenen Daten als offengelegt.
+  en: >-
+    The hosting platform Zeabur announced on 17 October 2026 that an external
+    attacker had gained unauthorized access to internal systems and some
+    customer services on 14 October 2026, and at the same time announced that
+    it will cease operations by 31 December 2026. According to the preliminary
+    report of 19 October, the attacker used internal AWS keys and admin tokens
+    that were stored in plaintext in a private configuration repository, and
+    signed in as root to 101 GCP servers. According to the company, 321,810
+    accounts with email address, username and phone number as well as
+    3,218,965 environment variable records were read from the platform
+    database. Zeabur describes the incident as its second security incident in
+    less than two months and treats all data that was read as leaked.
+disclosedOn: "2026-10-17"
+occurred:
+  from: "2026-10-14"
+  to: "2026-10-15"
+attackTypes: [unauthorized-access, data-breach]
+vector: stolen-credentials
+status: confirmed
+impact:
+  recordsAffected: 321810
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl 321.810 bezeichnet Konten in der gelesenen Plattformdatenbank.
+      Gelesen wurden außerdem 566 zSend-API-Schlüssel im Klartext und 11.536
+      als Hash gespeicherte Zugriffstoken; alle wurden widerrufen. Zeabur
+      bestätigt den Download einer Sicherung einer Kundendatenbank am 15.
+      Oktober 2026; ob weitere Sicherungen heruntergeladen wurden, ist nicht
+      bestätigt. Wie der Angreifer an die Zugangsdaten gelangte, kann Zeabur
+      nicht bestätigen und vermutet einen Zusammenhang mit dem Vorfall vom
+      August 2026. Die Untersuchung begann am 15. Oktober nach dem Hinweis
+      eines Nutzers; die letzte beobachtete Aktivität des Angreifers war am
+      selben Tag. Der Bericht ist vorläufig. Laut der Mitteilung vom 28.
+      Oktober kann Zeabur durch den Vorfall entstandene Kosten bei
+      Drittanbietern nicht übernehmen.
+    en: >-
+      The figure 321,810 refers to accounts in the platform database that was
+      read. In addition, 566 zSend API keys in plaintext and 11,536 access
+      tokens stored as hashes were read; all were revoked. Zeabur confirms the
+      download of a backup of a customer database on 15 October 2026; whether
+      further backups were downloaded is not confirmed. Zeabur cannot confirm
+      how the attacker obtained the credentials and suspects a link to the
+      incident of August 2026. The investigation started on 15 October after
+      a report by a user; the last observed attacker activity was on the same
+      day. The report is preliminary. According to the notice of 28 October,
+      Zeabur cannot pay third-party charges resulting from the incident.
+sources:
+  - title: "Zeabur is shutting down: what happens next"
+    publisher: Zeabur
+    url: https://zeabur.com/blogs/zeabur-is-shutting-down
+    kind: organization
+    publishedOn: "2026-10-17"
+    accessedOn: "2026-12-13"
+  - title: "Zeabur October 2026 security incident (preliminary report)"
+    publisher: Zeabur
+    url: https://zeabur.com/blogs/october-2026-security-incident
+    kind: organization
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+  - title: "Zeabur follow-up on the October 2026 security incident"
+    publisher: Zeabur
+    url: https://zeabur.com/blogs/october-2026-security-incident-follow-up
+    kind: organization
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,65 @@
+id: 2026-12-07-nhn-techorus
+organization: nhn-techorus
+title:
+  de: Unbefugter Zugriff auf Verwaltungsserver im Rechenzentrum
+  en: Unauthorized access to management servers in the data center
+summary:
+  de: >-
+    Der japanische Hosting-Anbieter NHN Techorus teilte am 7. Dezember 2026
+    mit, dass auf einem Verwaltungsserver in seinem Rechenzentrum Spuren eines
+    unbefugten Zugriffs durch Dritte festgestellt wurden; als Zeitpunkt des
+    Vorfalls nennt das Unternehmen den 6. Dezember 2026, 18:05 Uhr. Vorsorglich
+    setzte es für einen Teil der Kunden Überwachungs- und Netzwerkdienste aus,
+    der E-Mail-Versanddienst MMDS blieb abgeschaltet. Nach Angaben des
+    Unternehmens vom 11. Dezember 2026 sind Systeminformationen und
+    Zugangsdaten einiger Kunden abgeflossen, personenbezogene Daten einiger
+    Kunden und ihrer Nutzer sind abgeflossen oder möglicherweise abgeflossen.
+    Wegen des Vorfalls waren einige Spiele von Cygames nicht erreichbar. Das
+    Unternehmen informierte die zuständigen Behörden und die Polizei.
+  en: >-
+    The Japanese hosting provider NHN Techorus announced on 7 December 2026
+    that traces of unauthorized access by a third party had been found on a
+    management server in its data center; the company gives 6 December 2026,
+    6:05 p.m., as the time of the incident. As a precaution, it suspended
+    monitoring and network services for some customers, and the email delivery
+    service MMDS remained shut down. According to the company's statement of 11
+    December 2026, system information and credentials of some customers were
+    leaked, and personal data of some customers and their users was leaked or
+    may have been leaked. Because of the incident, some Cygames game titles
+    were unavailable. The company informed the competent authorities and the
+    police.
+disclosedOn: "2026-12-07"
+occurred:
+  from: "2026-12-06"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Zahlen zu betroffenen Kunden oder Personen nennt das Unternehmen nicht.
+      Eine Mitnahme von Daten nach außen ist nach seinen Angaben nicht
+      bestätigt, eine Einsichtnahme durch Dritte lässt sich aber nicht
+      ausschließen. Für den Dienst MMDS hält das Unternehmen einen Abfluss
+      personenbezogener Daten für sehr wahrscheinlich. Ursache und
+      Eindringweg nennt der dritte Bericht nicht. Cygames verlegt die
+      Betriebsumgebung der betroffenen Spiele laut dem Bericht zu AWS.
+    en: >-
+      The company gives no figures on affected customers or people. According
+      to the company, removal of data to the outside has not been confirmed,
+      but viewing by third parties cannot be ruled out. For the MMDS service,
+      the company considers a leak of personal data highly likely. The third
+      report does not state the cause or the route of intrusion. According to
+      the report, Cygames is moving the operating environment of the affected
+      games to AWS.
+related:
+  - organization: cygames
+    role: customer
+sources:
+  - title: "【第3報】弊社データセンター内の管理サーバーへの不正アクセスに関するお知らせ"
+    publisher: NHN Techorus
+    url: https://nhn-techorus.com/support/detail/QsLiJWT9
+    kind: organization
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,60 @@
+id: 2026-10-29-hca-healthcare
+organization: hca-healthcare
+title:
+  de: "Unbefugter Zugriff auf Personaldaten von Assistenzärzten bei HCA Healthcare"
+  en: "Unauthorized access to personal data of medical residents at HCA Healthcare"
+summary:
+  de: >-
+    Der US-Krankenhausbetreiber HCA Healthcare meldete dem Generalstaatsanwalt
+    von Kalifornien am 29. Oktober 2026 einen Datenvorfall. Nach Angaben des
+    Unternehmens stellte es am 12. August 2026 verdächtige Aktivität auf
+    bestimmten IT-Systemen fest; ein Unbefugter hatte sich an diesem Tag
+    Zugang verschafft und Kopien von Dateien mit personenbezogenen Daten von
+    Assistenzärzten erlangt. Betroffen sind Personaldaten wie Name,
+    Sozialversicherungsnummer, Geburtsdatum, Kontaktdaten und gegebenenfalls
+    Angaben zum Aufenthaltsstatus. Das Unternehmen informierte die
+    Strafverfolgungsbehörden und hat nach eigenen Angaben keine Hinweise auf
+    eine Veröffentlichung oder einen Missbrauch der Daten.
+  en: >-
+    The US hospital operator HCA Healthcare reported a data breach to the
+    California Attorney General on 29 October 2026. According to the company,
+    it identified suspicious activity involving certain IT systems on 12
+    August 2026; an unauthorized party had gained access that day and obtained
+    copies of files containing personal information of medical residents.
+    Human resources information such as name, Social Security number, date of
+    birth, contact information and, where applicable, immigration information
+    is affected. The company notified law enforcement and says it has no
+    indication that the data has been published or misused.
+disclosedOn: "2026-10-29"
+occurred:
+  from: "2026-08-12"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt das beim Generalstaatsanwalt von
+      Kalifornien eingereichte Musterschreiben nicht. Ein Rechercheverzeichnis
+      nennt für eine Meldung an das US-Gesundheitsministerium vom 23. Oktober
+      2026 54.638 Betroffene; der Eintrag im Portal der Behörde ließ sich
+      nicht öffnen und ist hier nicht belegt.
+    en: >-
+      The sample notice filed with the California Attorney General does not
+      state the number of people affected. A research tracker lists 54,638
+      people for a report to the US Department of Health and Human Services
+      dated 23 October 2026; the entry in the authority's portal could not be
+      opened and is not evidenced here.
+sources:
+  - title: "Submitted Breach Notification Sample: HCA Healthcare, Inc."
+    publisher: "California Department of Justice, Office of the Attorney General"
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-632064
+    kind: authority
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "HCA Healthcare - Notice of Data Breach - Individual Notification Templates"
+    publisher: "HCA Healthcare"
+    url: https://oag.ca.gov/system/files/HCA%20Healthcare%20-%20Notice%20of%20Data%20Breach%20-%20Individual%20Notification%20Templates.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

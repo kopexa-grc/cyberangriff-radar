@@ -1,0 +1,70 @@
+id: 2026-11-27-bic-camera
+organization: bic-camera
+title:
+  de: Unbefugter Zugriff auf ein System mit Kundendaten von Bic Camera, Kojima und Sofmap
+  en: Unauthorized access to a system holding customer data of Bic Camera, Kojima and Sofmap
+summary:
+  de: >-
+    Der japanische Elektronikhändler Bic Camera teilte am 27. November 2026
+    gemeinsam mit den Konzerngesellschaften Kojima und Sofmap mit, dass ein
+    Dritter unbefugt auf einen Teil seiner Systeme zugegriffen hat. Nach
+    Angaben der Unternehmen gibt es Spuren eines Eindringens in einen
+    Datenbereich mit Informationen von Privat- und Geschäftskunden; Hinweise
+    auf einen Abfluss wurden nicht gefunden, ein Einsehen oder Abrufen der
+    Daten lässt sich aber nicht ausschließen. Die Spuren wurden am 1. November
+    2026 entdeckt, als die Gruppe nach einem Datenabfluss bei einem
+    Dienstleister ihre Systeme überprüfte; das System wurde daraufhin
+    abgeschaltet. Möglicherweise betroffen sind Lieferdaten von Privatkunden
+    sowie E-Mail-Adressen und Namen von Ansprechpartnern bei Geschäftskunden.
+    Die Unternehmen meldeten den Vorfall der japanischen Datenschutzbehörde.
+  en: >-
+    The Japanese electronics retailer Bic Camera announced on 27 November 2026,
+    together with its group companies Kojima and Sofmap, that a third party
+    had gained unauthorized access to part of its systems. According to the
+    companies, there are traces of an intrusion into a data area holding
+    information on private and business customers; no evidence of data being
+    taken out was found, but it cannot be ruled out that the data was viewed
+    or retrieved. The traces were discovered on 1 November 2026 when the group
+    reviewed its systems after a data leak at a contractor; the system was
+    then taken out of use. Possibly affected are delivery data of private
+    customers as well as email addresses and names of contact persons at
+    business customers. The companies reported the incident to the Japanese
+    Personal Information Protection Commission.
+disclosedOn: "2026-11-27"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Unternehmen sprechen von einem möglichen Abfluss; ein Abfluss ist
+      nicht belegt. Möglicherweise betroffene Lieferdaten (Name, Anschrift,
+      Telefonnummer, gelieferte Ware, Lieferdatum): Bic Camera 921, Kojima
+      199, Sofmap 40 Datensätze. Möglicherweise betroffene Daten von
+      Geschäftskunden (E-Mail-Adresse, Name des Ansprechpartners): Bic Camera
+      87.851, Kojima 42.838, Sofmap 22.185 Datensätze. Eine Gesamtzahl nennt
+      die Mitteilung nicht. Zahlungsdaten sind nach Angaben der Unternehmen
+      nicht enthalten. Den Zeitpunkt des Eindringens nennt die Mitteilung
+      nicht. Laut Mitteilung handelt es sich um einen anderen Vorfall als den
+      am 2. und 6. November 2026 gemeldeten Datenabfluss bei einem
+      Dienstleister und den am 10. November 2026 gemeldeten Vorfall beim
+      Kontaktformular für Geschäftskunden.
+    en: >-
+      The companies speak of a possible leak; a leak is not established.
+      Possibly affected delivery data (name, address, telephone number,
+      delivered goods, delivery date): Bic Camera 921, Kojima 199, Sofmap 40
+      records. Possibly affected data of business customers (email address,
+      name of contact person): Bic Camera 87,851, Kojima 42,838, Sofmap 22,185
+      records. The notice does not give a total. According to the companies,
+      payment data is not included. The notice does not state when the
+      intrusion took place. According to the notice, this is a different
+      incident from the data leak at a contractor reported on 2 and 6 November
+      2026 and from the incident involving the contact form for business
+      customers reported on 10 November 2026.
+sources:
+  - title: "株式会社ビックカメラの一部システムへの不正アクセスによるお客様情報の漏えいの可能性に関するお詫びとお知らせ"
+    publisher: Bic Camera, Kojima, Sofmap
+    url: https://www.sofmap.co.jp/news/2026/201
+    kind: organization
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,68 @@
+id: 2026-10-13-magna-hospitality-group
+organization: magna-hospitality-group
+title:
+  de: "Unbefugter Zugriff auf Systeme der Magna Hospitality Group"
+  en: "Unauthorized access to systems of Magna Hospitality Group"
+summary:
+  de: >-
+    Die Magna Hospitality Group meldete dem Generalstaatsanwalt von
+    Kalifornien am 13. Oktober 2026 einen Datenvorfall. Nach Angaben des
+    Unternehmens bemerkte es am 24. Mai 2025 verdächtige Aktivität in seinem
+    Netzwerk; ein Unbefugter hatte vom 22. bis 24. Mai 2025 Zugriff auf
+    bestimmte Systeme und kopierte Dateien. Das Unternehmen informierte nach
+    eigenen Angaben die Bundesstrafverfolgungsbehörden. Laut teiss hatte die
+    Ransomware-Gruppe Qilin den Angriff am 22. Oktober 2025 für sich
+    reklamiert; das Benachrichtigungsschreiben erwähnt keine Ransomware.
+  en: >-
+    Magna Hospitality Group reported a data event to the California Attorney
+    General on 13 October 2026. According to the company, it became aware of
+    suspicious activity on its network on 24 May 2025; an unauthorized actor
+    had access to certain systems from 22 to 24 May 2025 and copied files. The
+    company says it notified federal law enforcement. According to teiss, the
+    ransomware group Qilin had claimed the attack on 22 October 2025; the
+    notification letter does not mention ransomware.
+disclosedOn: "2026-10-13"
+occurred:
+  from: "2025-05-22"
+  to: "2025-05-24"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Gesamtzahl der Betroffenen nennt keine Quelle. Laut teiss weisen
+      die Meldungen 1.727 Einwohner von Massachusetts und 1.298 Einwohner von
+      Texas aus. Betroffen sein können laut teiss Namen, Sozialversicherungs-
+      und Führerscheinnummern sowie Finanzkonto-, Gesundheits- und
+      Krankenversicherungsdaten. Qilin gab laut teiss an, 385 GB Daten erlangt
+      zu haben; das ist eine Angabe der Gruppe.
+    en: >-
+      No source gives a total number of people affected. According to teiss,
+      the filings list 1,727 Massachusetts residents and 1,298 Texas
+      residents. According to teiss, names, Social Security and driver's
+      license numbers as well as financial account, medical and health
+      insurance information may be affected. According to teiss, Qilin said it
+      had obtained 385 GB of data; that is the group's own claim.
+actor:
+  name: "Qilin"
+  attributedBy: "Qilin (own claim), as reported by teiss"
+sources:
+  - title: "Submitted Breach Notification Sample: Magna Hospitality Group"
+    publisher: "California Department of Justice, Office of the Attorney General"
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-631245
+    kind: authority
+    publishedOn: "2026-10-13"
+    accessedOn: "2026-12-13"
+  - title: "Magna Hospitality Group - Notice of Data Event - CA"
+    publisher: "Magna Hospitality Group"
+    url: https://oag.ca.gov/system/files/Magna%20Hospitality%20Group%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Magna Hospitality Group discloses data breach 17 months after intrusion"
+    publisher: "teiss"
+    url: https://www.teiss.co.uk/news/magna-hospitality-group-discloses-data-breach-17-months-after-intrusion-18351
+    kind: media
+    publishedOn: "2026-10-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

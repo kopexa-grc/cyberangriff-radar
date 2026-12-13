@@ -1,0 +1,66 @@
+id: 2026-11-09-ntt-data
+organization: ntt-data
+title:
+  de: Unbefugter Zugriff auf ein von NTT DATA betriebenes Vitality-System von Sumitomo Life
+  en: Unauthorized access to a Sumitomo Life Vitality system operated by NTT DATA
+summary:
+  de: >-
+    NTT DATA und Sumitomo Life Insurance teilten am 9. November 2026 mit, dass
+    Dritte unbefugt auf ein System zugegriffen haben, das NTT DATA im Auftrag
+    von Sumitomo Life aufgebaut hat und betreibt. Der Zugriff wurde nach
+    Angaben beider Unternehmen am 2. November 2026 festgestellt. Betroffen ist
+    der Dienst für Anmeldungen zu Vitality-Angeboten von Sumitomo Life, die
+    ohne Versicherungsvertrag nutzbar sind; Daten von rund 80.000 Nutzern sind
+    nach außen abgeflossen. Dazu gehören Name, Anschrift, Telefonnummer,
+    Geburtsdatum, E-Mail-Adresse oder teilweise maskierte Kreditkartennummer.
+    Der Dienst wurde ausgesetzt; die Ursache wird nach Angaben von NTT DATA
+    noch untersucht.
+  en: >-
+    NTT DATA and Sumitomo Life Insurance announced on 9 November 2026 that
+    third parties had gained unauthorized access to a system that NTT DATA
+    built and operates on behalf of Sumitomo Life. According to both
+    companies, the access was discovered on 2 November 2026. The service for
+    applications to Sumitomo Life Vitality offerings that can be used without
+    an insurance contract is affected; data of about 80,000 users leaked to outside
+    parties. This includes name, address, telephone number, date of birth,
+    email address or partially masked credit card number. The service was
+    suspended; according to NTT DATA, the cause is still being investigated.
+disclosedOn: "2026-11-09"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Beide Unternehmen nennen rund 80.000 betroffene Personen; die Zahl ist
+      gerundet. Bei rund 1.000 von ihnen ist eine teilweise maskierte
+      Kreditkartennummer abgeflossen. Versicherungsverträge und
+      Aktivitätsdaten wie Schrittzahlen sind laut Sumitomo Life nicht
+      betroffen. Der Zugriff von außen wurde am 3. November 2026 gesperrt. Den
+      Beginn des Angriffs nennen die Mitteilungen nicht; eine missbräuchliche
+      Verwendung der Daten war nicht bestätigt.
+    en: >-
+      Both companies state about 80,000 affected people; the figure is rounded.
+      For about 1,000 of them, a partially masked credit card number leaked.
+      According to Sumitomo Life, insurance contracts and activity data such as
+      step counts are not affected. External access was blocked on 3 November
+      2026. The notices do not state when the attack began; no misuse of the
+      data had been confirmed.
+related:
+  - organization: sumitomo-life
+    role: customer
+sources:
+  - title: "当社受託システムにおける個人情報漏えいについて"
+    publisher: NTT DATA
+    url: https://www.nttdata.com/global/ja/news/release/2026/110900/
+    kind: organization
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-13"
+  - title: "業務委託先システムへの不正アクセスによるお客さま情報漏えいに関するお詫びとお知らせ"
+    publisher: Sumitomo Life Insurance
+    url: https://www.sumitomolife.co.jp/news/detail/newsrelease_261109.html
+    kind: related-party
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

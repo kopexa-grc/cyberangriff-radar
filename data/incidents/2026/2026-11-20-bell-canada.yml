@@ -1,0 +1,61 @@
+id: 2026-11-20-bell-canada
+organization: bell-canada
+title:
+  de: Unbefugter Zugriff auf eine Vorproduktionsumgebung von Bell Canada und Diebstahl von Geschäftskundendaten
+  en: Unauthorized access to a pre-production environment of Bell Canada and theft of enterprise customer data
+summary:
+  de: >-
+    Der kanadische Telekommunikationsanbieter Bell Canada bestätigte laut
+    einem von Privacy Guides wiedergegebenen Bericht von BleepingComputer,
+    dass ein „agentischer“ Angreifer am 17. November 2026 in seine Systeme
+    eingedrungen ist und Daten von Geschäftskunden gestohlen hat. Demnach
+    griff ein Unbefugter auf eine Vorproduktionsumgebung des Maximo-Systems
+    zu, mit dem Bell Netzanschlüsse bestellt und bereitstellt. Betroffen sind
+    geschäftliche Kontaktdaten wie Namen, Berufsbezeichnungen, dienstliche
+    E-Mail-Adressen, Telefonnummern und Geschäftsadressen sowie Angaben aus
+    Ticket-Titeln und einige IP-Adressen von Netzelementen oder Systemen. Bell
+    informierte betroffene Organisationen.
+  en: >-
+    According to a BleepingComputer report relayed by Privacy Guides, the
+    Canadian telecommunications provider Bell Canada confirmed that an
+    "agentic" threat actor breached its systems on 17 November 2026 and stole
+    enterprise customer data. According to the report, an unauthorized party
+    accessed a pre-production environment of the Maximo system that Bell uses
+    to order and provision network connections. Business contact information
+    such as names, job titles, corporate email addresses, phone numbers and
+    business addresses is affected, as well as information contained in
+    ticket titles and some IP addresses of network elements or systems. Bell
+    notified affected organizations.
+disclosedOn: "2026-11-20"
+occurred:
+  from: "2026-11-17"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Geschäftskunden und den Umfang der gestohlenen
+      Daten hat Bell laut Privacy Guides nicht genannt. Die Bezeichnung
+      „agentisch“ stammt von Bell und ist nicht unabhängig geprüft. Den Tag
+      der Bekanntgabe nennt die Übersicht von GRC Solutions mit dem 20.
+      November 2026.
+    en: >-
+      According to Privacy Guides, Bell has not disclosed how many enterprise
+      customers were affected or the total amount of data stolen. The term
+      "agentic" comes from Bell and has not been independently verified. The
+      overview by GRC Solutions gives 20 November 2026 as the day of
+      disclosure.
+sources:
+  - title: "Data Breach Roundup (Nov 20 - 26, 2026)"
+    publisher: Privacy Guides
+    url: https://www.privacyguides.org/news/2026/11/27/data-breach-roundup-nov-20-26-2026/
+    kind: media
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+  - title: "Global data breaches and cyber attacks in November 2026"
+    publisher: GRC Solutions
+    url: https://grcsolutions.io/global-data-breaches-and-cyber-attacks-in-november-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

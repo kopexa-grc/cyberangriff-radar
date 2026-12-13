@@ -1,0 +1,71 @@
+id: 2026-11-03-opsshield
+organization: opsshield
+title:
+  de: Manipuliertes cPGuard-Update nach Einbruch in den Abrechnungsserver von OPSSHIELD
+  en: Malicious cPGuard update after intrusion into OPSSHIELD's billing server
+summary:
+  de: >-
+    OPSSHIELD, Hersteller der Server-Sicherheitssoftware cPGuard, teilte am 3.
+    November 2026 mit, dass ein Angreifer zwischen dem 1. und 2. November 2026
+    über das Abrechnungsportal manage.opsshield.com in den Abrechnungs- und
+    Lizenzserver eingedrungen war. Mit einem gestohlenen Zugriffsschlüssel
+    stellte der Angreifer am 2. November ein gefälschtes cPGuard-Update
+    bereit, das nach Angaben des Unternehmens rund 70 Minuten lang verteilt
+    und auf etwa 2.950 Kundenservern mit Root-Rechten ausgeführt wurde. Das
+    Update sammelte unter anderem Passwort-Hashes und Root-SSH-Schlüssel und
+    übertrug sie an einen Server des Angreifers. Zudem wurden Kundendatensätze
+    von rund 7.900 Konten des Abrechnungsportals und drei Cloud-Server des
+    Unternehmens kopiert. OPSSHIELD widerrief den Schlüssel und veröffentlichte
+    ein bereinigtes Update.
+  en: >-
+    OPSSHIELD, maker of the server security software cPGuard, announced on 3
+    November 2026 that between 1 and 2 November 2026 an attacker had broken
+    into its billing and licensing server through the billing portal
+    manage.opsshield.com. Using a stolen access key, the attacker published a
+    fake cPGuard update on 2 November which, according to the company, was
+    distributed for about 70 minutes and ran with root privileges on about
+    2,950 customer servers. The update collected password hashes and root SSH
+    keys, among other things, and sent them to a server controlled by the
+    attacker. In addition, client records of about 7,900 billing portal
+    accounts and three of the company's cloud servers were copied. OPSSHIELD
+    revoked the key and published a clean update.
+disclosedOn: "2026-11-03"
+occurred:
+  from: "2026-11-01"
+  to: "2026-11-02"
+attackTypes: [supply-chain, unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen nennt gerundet etwa 2.950 Kundenserver, auf denen das
+      gefälschte Update lief, und etwa 7.900 betroffene Konten des
+      Abrechnungsportals (Name, Firma, Postanschrift, E-Mail-Adresse,
+      bcrypt-Passwort-Hash). FireCompass nennt unter Berufung auf
+      BleepingComputer die Angabe eines Sprechers von 2.946 Servern. Die
+      genaue Anfrage, die den Zugriff ermöglichte, ist laut OPSSHIELD nicht
+      protokolliert; zwei mögliche Einstiegspunkte wurden geschlossen. Die
+      betroffenen Kunden nennt keine Quelle.
+    en: >-
+      The company gives rounded figures of about 2,950 customer servers that
+      ran the fake update and about 7,900 exposed billing portal accounts
+      (name, company, postal address, email address, bcrypt password hash).
+      FireCompass, citing BleepingComputer, gives a spokesperson's figure of
+      2,946 servers. According to OPSSHIELD, the exact request that gave
+      access is not logged; two possible entry points were patched. No source
+      names the affected customers.
+sources:
+  - title: "Security Incident Disclosure: manage.opsshield.com"
+    publisher: OPSSHIELD
+    url: https://opsshield.com/notice/security-incident-disclosure-servermanage.html
+    kind: organization
+    publishedOn: "2026-11-03"
+    accessedOn: "2026-12-13"
+  - title: "Weekly Cybersecurity Intelligence Report: Cyber Threats and Breaches, 02 Nov to 08 Nov 2026"
+    publisher: FireCompass
+    url: https://firecompass.com/weekly-cybersecurity-intelligence-report-cyber-threats-and-breaches-02-nov-to-08-nov-2026/
+    kind: researcher
+    publishedOn: "2026-11-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

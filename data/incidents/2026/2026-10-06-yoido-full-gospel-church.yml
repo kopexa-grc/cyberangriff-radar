@@ -1,0 +1,79 @@
+id: 2026-10-06-yoido-full-gospel-church
+organization: yoido-full-gospel-church
+title:
+  de: Unbefugter Zugriff auf Mitgliederdaten der Yoido Full Gospel Church
+  en: Unauthorized access to member data of Yoido Full Gospel Church
+summary:
+  de: >-
+    Das Sicherheitsunternehmen Oasis Security berichtete am 6. Oktober 2026,
+    auf einem Server eines Angreifers im Ausland Daten der Yoido Full Gospel
+    Church in Seoul gefunden zu haben. Nach Angaben von Oasis Security drang
+    der Angreifer über eine Webshell in den Server des ERP-Systems ein und
+    erlangte Administratorrechte für die Datenbank; die Daten seien offenbar
+    im August entwendet worden. Die Kirche erklärte laut Asia Business Daily
+    am 7. Oktober 2026, die Internetbehörde KISA habe sie am Vortag auf
+    Anzeichen eines Datenabflusses hingewiesen. Nach ihrer Prüfung enthielt
+    ein Datensatz mit Änderungen von Mitgliederangaben Namen, Geburtsdaten und
+    Änderungsdetails von insgesamt 850.000 Personen. Die Kirche sperrte
+    externe Zugriffe, änderte Serverpasswörter und kündigte an, die
+    Betroffenen zu benachrichtigen.
+  en: >-
+    The security firm Oasis Security reported on 6 October 2026 that it had
+    found data of Yoido Full Gospel Church in Seoul on an attacker's server
+    abroad. According to Oasis Security, the attacker penetrated the server of
+    the ERP system using a web shell and gained administrator rights to the
+    database; the data appeared to have been stolen in August. According to
+    the Asia Business Daily, the church said on 7 October 2026 that the Korea
+    Internet & Security Agency (KISA) had notified it the day before of
+    indications of a data leak. According to its review, a record of revisions
+    to member information contained names, dates of birth and change details
+    of a total of 850,000 individuals. The church blocked external access,
+    changed server passwords and announced that it would notify those
+    affected.
+disclosedOn: "2026-10-06"
+occurred:
+  from: "2026-08"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Kirche nennt laut Asia Business Daily 850.000 Personen; darunter
+      2.629 Änderungen von Einwohnerregistrierungsnummern, 3.964 von
+      Telefonnummern und 7.202 von Anschriften. Frühere Spendendatensätze
+      enthielten nach Angaben der Kirche Beträge und Vorgangsnummern, aber
+      keine Namen. Oasis Security nennt dagegen rund 960.000
+      Mitgliederdatensätze, rund 330.000 Spendendatensätze, rund 68.000
+      elektronische Genehmigungsdokumente und 14.706 Chatprotokolle eines
+      internen Messengers, zusammen rund 47,3 GB. Den Zeitraum August nennt
+      nur Oasis Security.
+    en: >-
+      According to the Asia Business Daily, the church states 850,000
+      individuals; among them 2,629 changes of resident registration numbers,
+      3,964 of phone numbers and 7,202 of addresses. According to the church,
+      historical offering records contained amounts and transaction numbers
+      but no names. Oasis Security, by contrast, states about 960,000 member
+      records, about 330,000 offering records, about 68,000 electronic
+      approval documents and 14,706 chat logs of an internal messenger, about
+      47.3 GB in total. Only Oasis Security gives August as the period.
+sources:
+  - title: "Suspected Data Breach at Korea's Largest Yoido Full Gospel Church"
+    publisher: The Asia Business Daily
+    url: https://view.asiae.co.kr/en/article/2026100715221524667
+    kind: media
+    publishedOn: "2026-10-07"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattacks expose member data, donation records at two Seoul megachurches, report says"
+    publisher: Korea JoongAng Daily
+    url: https://www.koreajoongangdaily.com/korea/cyberattacks-expose-member-data-donation-records-at-two-seoul-megachurches-report-says/12908689
+    kind: media
+    publishedOn: "2026-10-07"
+    accessedOn: "2026-12-13"
+  - title: "Yoido Full Gospel and Sarang Church hacked: member information and donation records leaked (Korean original)"
+    publisher: Financial News
+    url: https://www.fnnews.com/news/202610062216108512
+    kind: media
+    publishedOn: "2026-10-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

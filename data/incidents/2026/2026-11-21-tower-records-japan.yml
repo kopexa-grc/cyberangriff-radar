@@ -1,0 +1,61 @@
+id: 2026-11-21-tower-records-japan
+organization: tower-records-japan
+title:
+  de: Unbefugter Zugriff auf Tower Records Online und Abfluss von Mitgliederdaten
+  en: Unauthorized access to Tower Records Online and leak of member data
+summary:
+  de: >-
+    Tower Records Japan teilte am 21. November 2026 mit, dass bei einem
+    unbefugten Zugriff von außen auf den Onlineshop „Tower Records Online“
+    personenbezogene Daten von Kunden abgeflossen sind. Nach Angaben des
+    Unternehmens stellte es den Zugriff am 19. November 2026 gegen 17:10 Uhr
+    fest und nahm den Dienst außer Betrieb. Betroffen sind registrierte
+    Mitglieder mit Anmeldedaten (E-Mail-Adresse, Mitglieds-ID, Hashwert des
+    Passworts), Mitgliedsdaten und Lieferadressen. Am 30. November 2026
+    korrigierte das Unternehmen die Zahl der betroffenen Datensätze von rund
+    11 Millionen auf rund 13,1 Millionen und ergänzte 2.906 Namen von
+    Kreditkarteninhabern. Der Dienst blieb laut der Mitteilung mit Stand vom
+    11. Dezember 2026 außer Betrieb.
+  en: >-
+    Tower Records Japan announced on 21 November 2026 that personal data of
+    customers had been leaked through unauthorized external access to the
+    online shop "Tower Records Online". According to the company, it
+    identified the access on 19 November 2026 at about 5:10 p.m. and took the
+    service offline. Affected are registered members with login data (email
+    address, member ID, password hash), member data and delivery addresses. On
+    30 November 2026, the company corrected the number of affected records
+    from about 11 million to about 13.1 million and added 2,906 names of
+    credit card holders. According to the notice as updated on 11 December
+    2026, the service remained offline.
+disclosedOn: "2026-11-21"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt rund 13,1 Millionen Datensätze; die Zahl ist
+      gerundet und ersetzt die anfängliche Angabe von rund 11 Millionen.
+      Enthalten sind auch Kunden, die innerhalb der letzten drei Jahre
+      gekündigt haben, sowie ein Teil früherer Kunden, deren Daten nicht
+      ordnungsgemäß gelöscht wurden. Von Kreditkarten ist nur der Name des
+      Inhabers betroffen (2.906 Fälle), nicht Kartennummer, Ablaufdatum oder
+      Sicherheitscode. Ein Abfluss von Punktekartennummern ist möglich.
+      Den Zugriffsweg nennt die Mitteilung nicht.
+    en: >-
+      The company states about 13.1 million records; the figure is rounded and
+      replaces the initial figure of about 11 million. It includes customers
+      who cancelled within the past three years and some former customers
+      whose data was not properly deleted. Of credit card data, only the
+      holder's name is affected (2,906 cases), not the card number, expiry
+      date or security code. A leak of point card numbers is possible. The
+      notice does not state how access was gained.
+sources:
+  - title: "「タワーレコード オンライン」への不正アクセスおよび個人情報流出に関するお詫びとお知らせ"
+    publisher: Tower Records Japan
+    url: https://tower.jp/
+    kind: organization
+    publishedOn: "2026-11-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

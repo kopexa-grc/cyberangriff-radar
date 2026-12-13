@@ -1,0 +1,94 @@
+id: 2026-10-27-rms-cloud
+organization: rms-cloud
+title:
+  de: Abfluss von Buchungsdaten beim Buchungssystem-Anbieter RMS Cloud
+  en: Breach of booking data at the booking system provider RMS Cloud
+summary:
+  de: >-
+    Mehrere australische Ferienpark- und Hotelbetreiber warnten ab dem 27.
+    Oktober 2026 ihre Gäste vor betrügerischen Nachrichten nach einem
+    Sicherheitsvorfall bei ihrem Buchungssystem-Anbieter RMS Cloud. Die per
+    E-Mail, SMS und WhatsApp verschickten Nachrichten enthielten echte
+    Buchungsangaben und forderten zur Eingabe von Zahlungsdaten auf. RMS
+    erklärte laut Medienberichten, die Nachrichten stammten nicht von RMS, man
+    untersuche den Vorgang und Zahlungskartendaten seien nicht offengelegt
+    worden. Laut ABC News wurden Namen, Kontaktdaten und Buchungsinformationen
+    von Gästen entwendet. Nach Angaben des Kingfisher Bay Resort hat RMS Cloud
+    den Vorfall eingedämmt und Behörden in Australien und Neuseeland
+    informiert.
+  en: >-
+    From 27 October 2026, several Australian holiday park and hotel operators
+    warned their guests about fraudulent messages following a security
+    incident at their booking system provider RMS Cloud. The messages, sent by
+    email, SMS and WhatsApp, contained genuine booking details and asked for
+    payment details. According to media reports, RMS said the messages were not
+    sent by RMS, that it was investigating the activity and that no payment
+    card information had been exposed. According to ABC News, guest names,
+    contact details and booking information were stolen. According to
+    Kingfisher Bay Resort, RMS Cloud has contained the incident and notified
+    authorities in Australia and New Zealand.
+disclosedOn: "2026-10-27"
+attackTypes: [data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Eine Zahl der betroffenen Gäste oder Betriebe nennt keine Quelle; RMS
+      wird nach eigenen Angaben von mehr als 6.000 Hotels, Ferienparks und
+      Apartmentanlagen weltweit genutzt. Zeitpunkt und Art des Zugriffs sind
+      nicht bekannt. Kingfisher Bay Resort schreibt, Namen, Telefonnummern,
+      Adressen und Buchungsdaten könnten abgerufen worden sein, und nennt als
+      von RMS informierte Stellen OAIC, ACSC und das National Office of Cyber
+      Security in Australien sowie den Privacy Commissioner in Neuseeland. Als
+      betroffen gelten laut ABC News auch G'day Parks. Die Statusseite von RMS
+      konnte nicht ausgewertet werden.
+    en: >-
+      No source gives a number of affected guests or properties; according to
+      RMS, it is used by more than 6,000 hotels, holiday parks and serviced
+      apartments worldwide. The time and nature of the access are not known.
+      Kingfisher Bay Resort writes that names, phone numbers, addresses and
+      booking details may have been accessed, and names the OAIC, the ACSC and
+      the National Office of Cyber Security in Australia and the Privacy
+      Commissioner in New Zealand as bodies notified by RMS. According to ABC
+      News, G'day Parks is also understood to be affected. The RMS status page
+      could not be evaluated.
+related:
+  - organization: big4-holiday-parks
+    role: customer
+  - organization: reflections-holidays
+    role: customer
+  - organization: summerstar-tourist-parks
+    role: customer
+  - organization: kingfisher-bay-resort
+    role: customer
+  - organization: federal-group
+    role: customer
+  - organization: alh-hotels
+    role: customer
+  - organization: discovery-parks
+    role: customer
+sources:
+  - title: "Major holiday park operators warn guests about fraudulent emails, messages seeking credit card details"
+    publisher: ABC News
+    url: https://www.abc.net.au/news/2026-10-27/rms-holiday-booking-software-hacked/107315194
+    kind: media
+    publishedOn: "2026-10-27"
+    accessedOn: "2026-12-13"
+  - title: "Aussie holiday park operators compromised by RMS Cloud third-party breach"
+    publisher: Cyber Daily
+    url: https://www.cyberdaily.au/security/14364-aussie-holiday-park-operators-compromised-by-rms-cloud-third-party-breach
+    kind: media
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+  - title: "RMS hack sees 'convincing' phishing scam emails using real hotel booking numbers sent to customers"
+    publisher: ABC News
+    url: https://www.abc.net.au/news/2026-10-29/tas-federal-group-hotels-caught-up-in-rms-booking-data-breach/107317758
+    kind: media
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "Important Update - Cybersecurity Incident"
+    publisher: Kingfisher Bay Resort
+    url: https://www.kingfisherbay.com/important-update-cybersecurity-incident/
+    kind: related-party
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

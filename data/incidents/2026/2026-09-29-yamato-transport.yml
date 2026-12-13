@@ -1,0 +1,73 @@
+id: 2026-09-29-yamato-transport
+organization: yamato-transport
+title:
+  de: Unbefugter Zugriff auf den Zahlungsdienst „Kuroneko Daikin Atobarai“
+  en: Unauthorized access to the "Kuroneko Daikin Atobarai" payment service
+summary:
+  de: >-
+    Yamato Transport gab am 29. September 2026 einen unbefugten Zugriff Dritter
+    auf seinen Dienst für nachträgliche Zahlung „Kuroneko Daikin Atobarai“
+    bekannt, den das Unternehmen am 28. September 2026 festgestellt hatte. Am
+    16. Oktober 2026 teilte das Unternehmen als Ergebnis der Untersuchung mit,
+    dass ein Teil der Daten des Dienstes unbefugt entwendet wurde: Daten von
+    Käufern, von Empfängern und von angeschlossenen Händlern, darunter Namen,
+    Anschriften, Telefonnummern, E-Mail-Adressen und Angaben zu gekauften
+    Waren. Kreditkartendaten und Passwörter sind nach Angaben des Unternehmens
+    nicht enthalten. Yamato Transport meldete den Vorfall der japanischen
+    Datenschutzkommission. Laut INTERNET Watch wurde der Dienst am 9. Oktober
+    2026 wieder aufgenommen.
+  en: >-
+    Yamato Transport announced on 29 September 2026 unauthorized third-party
+    access to its deferred payment service "Kuroneko Daikin Atobarai", which
+    the company had detected on 28 September 2026. On 16 October 2026, the
+    company stated as the result of its investigation that part of the
+    service's data had been taken without authorization: data of purchasers,
+    of recipients and of affiliated merchants, including names, addresses,
+    phone numbers, email addresses and details of purchased goods. According
+    to the company, credit card data and passwords are not included. Yamato
+    Transport reported the incident to Japan's Personal Information Protection
+    Commission. According to INTERNET Watch, the service resumed on 9 October
+    2026.
+disclosedOn: "2026-09-29"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt gerundete Zahlen: rund 5,26 Millionen Datensätze
+      von Käufern aus dem Zeitraum vom 1. Oktober 2018 bis 28. September 2026
+      (davon rund 490.000 mit E-Mail-Adresse), rund 50.000 Datensätze von
+      Empfängern aus dem Zeitraum vom 5. Februar 2021 bis 28. September 2026
+      und rund 4.100 Datensätze angeschlossener Händler. Wie der Zugriff
+      erfolgte, nennen die Quellen nicht. Folgeschäden durch Missbrauch der
+      Daten hatte das Unternehmen bis zum 16. Oktober 2026 nicht festgestellt.
+    en: >-
+      The company gives rounded figures: about 5.26 million purchaser records
+      from the period from 1 October 2018 to 28 September 2026 (about 490,000
+      of them with an email address), about 50,000 recipient records from the
+      period from 5 February 2021 to 28 September 2026 and about 4,100 records
+      of affiliated merchants. The sources do not state how the access took
+      place. By 16 October 2026, the company had not found any secondary
+      damage from misuse of the data.
+sources:
+  - title: "【第4報】「クロネコ代金後払いサービス」への不正アクセスに関する調査結果と今後の対応について"
+    publisher: Yamato Transport
+    url: https://www.yamato-hd.co.jp/important/info_260929_1.html
+    kind: organization
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+  - title: "「クロネコ代金後払いサービス」に不正アクセス"
+    publisher: ScanNetSecurity
+    url: https://scan.netsecurity.ne.jp/article/2026/10/01/56361.html
+    kind: media
+    publishedOn: "2026-10-01"
+    accessedOn: "2026-12-13"
+  - title: "ヤマト運輸、「クロネコ代金後払いサービス」不正アクセスで約530万件の個人情報漏えい"
+    publisher: INTERNET Watch
+    url: https://internet.watch.impress.co.jp/docs/news/2148860.html
+    kind: media
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

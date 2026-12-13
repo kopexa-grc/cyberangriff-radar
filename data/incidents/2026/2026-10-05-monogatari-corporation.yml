@@ -1,0 +1,60 @@
+id: 2026-10-05-monogatari-corporation
+organization: monogatari-corporation
+title:
+  de: Unbefugter Zugriff auf die Mitgliederverwaltung der App „Yakiniku King“
+  en: Unauthorized access to the member management system of the "Yakiniku King" app
+summary:
+  de: >-
+    Der japanische Restaurantbetreiber Monogatari Corporation teilte am 5.
+    Oktober 2026 mit, dass am 2. Oktober 2026 ein unbefugter Zugriff Dritter
+    auf das Mitgliederverwaltungssystem der offiziellen App der
+    Restaurantkette „Yakiniku King“ festgestellt wurde. Am 3. Oktober 2026
+    bestätigte sich der Abfluss von Mitgliederdaten. Nach Angaben des
+    Unternehmens sind 10.788.963 von 10.808.784 registrierten Nutzern
+    betroffen, mit Mitgliedsnummer, in der App hinterlegtem Namen,
+    E-Mail-Adresse und Telefonnummer. Passwörter, Geburtsdaten und
+    Nutzungshistorie sind nicht abgeflossen; Zahlungsdaten speichert das
+    Unternehmen nach eigenen Angaben nicht. Der Vorfall wurde der japanischen
+    Datenschutzkommission gemeldet und bei der Polizei angezeigt.
+  en: >-
+    The Japanese restaurant operator Monogatari Corporation announced on 5
+    October 2026 that unauthorized third-party access to the member management
+    system of the official app of the restaurant chain "Yakiniku King" had
+    been detected on 2 October 2026. On 3 October 2026 the leak of member data
+    was confirmed. According to the company, 10,788,963 of 10,808,784
+    registered users are affected, with member number, name registered in the
+    app, email address and phone number. Passwords, dates of birth and usage
+    history were not leaked; according to the company, it does not store
+    payment data. The incident was reported to the Japanese Personal
+    Information Protection Commission and to the police.
+disclosedOn: "2026-10-05"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  recordsAffected: 10788963
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen nennt 10.788.963 abgeflossene Datensätze bei 10.808.784
+      registrierten Nutzern. Die Ursache und der Weg des Zugriffs wurden zum
+      Zeitpunkt der Mitteilung noch untersucht. Eine Veröffentlichung oder
+      missbräuchliche Nutzung der Daten war dem Unternehmen nicht bekannt.
+    en: >-
+      The company states 10,788,963 leaked records out of 10,808,784
+      registered users. The cause and the route of the access were still under
+      investigation at the time of the notice. The company was not aware of
+      any publication or misuse of the data.
+sources:
+  - title: "『焼肉きんぐ』公式アプリ 会員管理システムへの第三者からの不正アクセスによる個人情報漏えいに関するお詫び"
+    publisher: Monogatari Corporation
+    url: https://www.yakiniku-king.jp/news/6875
+    kind: organization
+    publishedOn: "2026-10-05"
+    accessedOn: "2026-12-13"
+  - title: "Global Data Breaches and Cyber Attacks in October 2026 – At Least 67.6 Million Breached Records"
+    publisher: GRC Solutions
+    url: https://grcsolutions.io/global-data-breaches-and-cyber-attacks-in-october-2026-at-least-67-6-million-breached-records/
+    kind: media
+    publishedOn: "2026-11-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

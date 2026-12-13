@@ -1,0 +1,67 @@
+id: 2026-10-19-crypton-future-media
+organization: crypton-future-media
+title:
+  de: Unbefugter Zugriff auf die Dienste SONICWIRE und D2R
+  en: Unauthorized access to the SONICWIRE and D2R services
+summary:
+  de: >-
+    Crypton Future Media teilte am 19. Oktober 2026 mit, dass das Unternehmen
+    am 17. Oktober 2026 gegen 20 Uhr einen möglichen unbefugten Zugriff Dritter
+    auf seine Dienste SONICWIRE und D2R festgestellt und die betroffenen Server
+    am selben Abend abgeschaltet hat. Am 22. Oktober 2026 erklärte das
+    Unternehmen, dass ein Teil der personenbezogenen Daten von Kunden
+    eingesehen und abgerufen wurde, darunter 362.137 Mitgliederdatensätze von
+    SONICWIRE mit Namen, E-Mail-Adressen und gehashten Passwörtern.
+    Kreditkartendaten sind nach Angaben des Unternehmens nicht betroffen. Das
+    Unternehmen informierte die Polizei am 18. Oktober und die japanische
+    Datenschutzbehörde am 19. Oktober 2026. Laut der Aktualisierung vom 30.
+    Oktober 2026 sind beide Dienste wieder in Betrieb.
+  en: >-
+    Crypton Future Media announced on 19 October 2026 that it had detected
+    possible unauthorized access by a third party to its SONICWIRE and D2R
+    services at around 8 p.m. on 17 October 2026 and had shut down the affected
+    servers the same evening. On 22 October 2026, the company stated that part
+    of its customers' personal data had been viewed and obtained, including
+    362,137 SONICWIRE member records with names, email addresses and hashed
+    passwords. According to the company, credit card data is not affected. The
+    company informed the police on 18 October and the Japanese Personal
+    Information Protection Commission on 19 October 2026. According to the
+    update of 30 October 2026, both services are back in operation.
+disclosedOn: "2026-10-19"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  recordsAffected: 362137
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl 362.137 bezieht sich auf Mitgliederdatensätze von SONICWIRE.
+      Hinzu kommen nach Angaben des Unternehmens 671 bis zum 19. November 2021
+      ausgestellte Quittungen, Rechnungen und Angebote, 11 Abonnenten des
+      Newsletters ohne Mitgliedschaft und 808 unbenutzte Aktivierungscodes von
+      D2R; für die Betreiber von D2R-Shops nennt das Unternehmen keine Zahl.
+      Die erste Mitteilung vom 19. Oktober 2026 sprach von bis zu rund 420.000
+      Datensätzen. Die Ursache des Zugriffs und den Tag der Wiederaufnahme
+      nennt die Quelle nicht.
+    en: >-
+      The figure of 362,137 refers to SONICWIRE member records. According to
+      the company, there are in addition 671 receipts, invoices and quotes
+      issued up to 19 November 2021, 11 newsletter subscribers without
+      membership and 808 unused D2R activation codes; the company gives no
+      figure for the operators of D2R stores. The first notice of 19 October
+      2026 spoke of up to about 420,000 records. The source does not state the
+      cause of the access or the day services resumed.
+sources:
+  - title: "不正アクセスによるお客様情報漏えいのお詫びと復旧のお知らせ"
+    publisher: Crypton Future Media
+    url: https://www.crypton.co.jp/cfm/news/2026/10/20info
+    kind: organization
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-13"
+  - title: "2026年10月のサイバー攻撃・情報漏えい事案まとめ――国内130件を一覧化、目立ったのは「アプリ会員」「委託先経由」「盗まれた認証情報」"
+    publisher: サイバーセキュリティ総研
+    url: https://cybersecurity-info.com/column/cyber-incidents-2026-10-summary/
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

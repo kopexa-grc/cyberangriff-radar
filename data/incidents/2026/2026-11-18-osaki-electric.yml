@@ -1,0 +1,98 @@
+id: 2026-11-18-osaki-electric
+organization: osaki-electric
+title:
+  de: Ransomware-Angriff auf Osaki Electric mit Produktionsstopp
+  en: Ransomware attack on Osaki Electric with production stoppage
+summary:
+  de: >-
+    Der japanische Zählerhersteller Osaki Electric teilte am 18. November 2026
+    mit, dass er am 17. November 2026 einen Ransomware-Angriff festgestellt
+    hat, bei dem Daten auf Servern verschlüsselt wurden. Das Unternehmen
+    trennte die Verbindungen nach außen und stoppte die produktionsnahen
+    Systeme am Standort Saitama und bei zwei Produktionstöchtern; Fertigung
+    und Auslieferung von Smart Metern und anderen Produkten ruhten. Nach
+    Angaben des Unternehmens erfolgte der Zugriff vermutlich am 15. November
+    2026 über ein VPN-Gerät. Am 19. November 2026 stellte Osaki fest, dass
+    technische Informationen, die mutmaßlich aus seinen Systemen stammen, im
+    Internet veröffentlicht wurden. Die Produktion lief ab dem 27. November
+    2026 schrittweise wieder an, die Auslieferung ab dem 1. Dezember 2026.
+  en: >-
+    The Japanese meter manufacturer Osaki Electric announced on 18 November
+    2026 that on 17 November 2026 it had detected a ransomware attack in which
+    data on servers was encrypted. The company cut its external connections
+    and shut down the production-related systems at its Saitama site and at
+    two production subsidiaries; production and shipment of smart meters and
+    other products were halted. According to the company, the access
+    presumably took place on 15 November 2026 through a VPN device. On 19
+    November 2026, Osaki found that technical information believed to come
+    from its systems had been published on the internet. Production resumed
+    in stages from 27 November 2026 and shipments from 1 December 2026.
+disclosedOn: "2026-11-18"
+occurred:
+  from: "2026-11-15"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Osaki hält es für sehr wahrscheinlich, dass bei einem Konto ohne
+      Mehr-Faktor-Authentifizierung Passwörter durchprobiert wurden. Das
+      Unternehmen bestätigte, dass Daten aus internen Systemen an einen
+      externen Cloud-Speicher übertragen wurden; Inhalt und Umfang sowie die
+      Frage, ob personenbezogene Daten darunter sind, wurden noch untersucht.
+      Die produktionsnahen Systeme standen ab dem 17. November 2026, neue
+      Aufträge nimmt Osaki seit dem 4. Dezember 2026 wieder an. Produkte und
+      Dienste wie Smart Meter waren laut Osaki nicht betroffen. Auch bei der
+      Konzerngesellschaft Osaki Electric Systems gab es über dasselbe
+      VPN-Gerät einen unbefugten Zugriff. Den Forderungen der Angreifer will
+      das Unternehmen nicht nachkommen; die finanziellen Folgen sind nicht
+      beziffert. Die Gruppe Qilin nennt Osaki selbst nicht.
+    en: >-
+      Osaki considers it highly likely that passwords were tried out on an
+      account without multi-factor authentication. The company confirmed that
+      data was transferred from internal systems to an external cloud storage
+      service; the content and scope, and whether personal data is included,
+      were still under investigation. The production-related systems were
+      down from 17 November 2026, and Osaki has been accepting new orders
+      again since 4 December 2026. According to Osaki, products and services
+      such as smart meters were not affected. The group company Osaki Electric
+      Systems also saw unauthorized access through the same VPN device. The
+      company says it will not comply with the attackers' demands; the
+      financial impact has not been quantified. Osaki itself does not name the
+      Qilin group.
+actor:
+  name: Qilin
+  attributedBy: Qilin (own claim), as reported by BlackFog
+sources:
+  - title: "ランサムウェアによるサイバー攻撃に伴う生産停止に関するお知らせ（第一報）"
+    publisher: Osaki Electric
+    url: https://www.osaki.co.jp/ja/notice/20261118.html
+    kind: organization
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+  - title: "ランサムウェアによるサイバー攻撃に伴う生産停止に関するお知らせ（第二報）"
+    publisher: Osaki Electric
+    url: https://www.osaki.co.jp/ja/notice/20261120.html
+    kind: organization
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-13"
+  - title: "ランサムウェアによるサイバー攻撃に伴う生産停止に関するお知らせ（第三報）"
+    publisher: Osaki Electric
+    url: https://www.osaki.co.jp/ja/notice/20261125.html
+    kind: organization
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-13"
+  - title: "ランサムウェアによるサイバー攻撃に伴う生産停止に関するお知らせ（第三報）追補版②"
+    publisher: Osaki Electric
+    url: https://www.osaki.co.jp/ja/notice/20261204.html
+    kind: organization
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: November 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-november-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,66 @@
+id: 2026-10-20-fuji-q-highland
+organization: fuji-q-highland
+title:
+  de: Unbefugte Anmeldungen bei 159 Mitgliedskonten von Fuji-Q Highland
+  en: Unauthorized logins to 159 member accounts of Fuji-Q Highland
+summary:
+  de: >-
+    Der japanische Freizeitpark Fuji-Q Highland teilte am 20. Oktober 2026 mit,
+    dass sich Dritte vom 4. bis zum 7. September 2026 unbefugt bei 159
+    Mitgliedskonten seiner App und seiner Mitgliederseite CLUB Fuji-Q
+    angemeldet haben. Nach Angaben des Unternehmens verwendeten die Angreifer
+    eine Liste von E-Mail-Adressen und Passwörtern, die sie außerhalb des
+    Unternehmens erlangt hatten. Eingesehen worden sein können Name,
+    E-Mail-Adresse, Geburtsdatum, Geschlecht, Telefonnummer, Postleitzahl,
+    Präfektur und Mitgliedsnummer, bei einem Teil der Kunden auch Kaufhistorie,
+    Teile der Kreditkartendaten und Ticketinformationen. Das Unternehmen
+    setzte die Passwörter der betroffenen Konten zurück und meldete den
+    Vorfall der Datenschutzbehörde und der Polizei.
+  en: >-
+    The Japanese amusement park Fuji-Q Highland announced on 20 October 2026
+    that third parties had logged in without authorization to 159 member
+    accounts of its app and its member site CLUB Fuji-Q from 4 to 7 September
+    2026. According to the company, the attackers used a list of email
+    addresses and passwords obtained outside the company. Name, email address,
+    date of birth, gender, phone number, postal code, prefecture and member
+    number may have been viewed, and for some customers also purchase history,
+    parts of the credit card data and ticket information. The company reset
+    the passwords of the affected accounts and reported the incident to the
+    data protection authority and the police.
+disclosedOn: "2026-10-20"
+occurred:
+  from: "2026-09-04"
+  to: "2026-09-07"
+attackTypes: [account-takeover]
+vector: stolen-credentials
+status: confirmed
+impact:
+  peopleAffected: 159
+  note:
+    de: >-
+      Die Mitteilung nennt 159 Mitgliedskonten. Die Kreditkartendaten umfassen
+      einen Teil der Kartennummer, das Ablaufdatum und den Namen des
+      Karteninhabers, nicht die vollständige Kartennummer und nicht den
+      Sicherheitscode. Ein Eindringen in Server oder Datenbanken und ein
+      Abfluss des gesamten Mitgliederbestands wurden nach Angaben des
+      Unternehmens nicht festgestellt, ebenso keine unbefugten Käufe.
+    en: >-
+      The notice states 159 member accounts. The credit card data comprises
+      part of the card number, the expiry date and the cardholder name, not
+      the full card number and not the security code. According to the
+      company, no intrusion into servers or databases and no leak of the
+      entire member data was found, nor any unauthorized purchases.
+sources:
+  - title: "富士急ハイランド公式アプリ・会員サイト（CLUB フジQ）への不正ログインに関するお詫びとお知らせ"
+    publisher: 富士急ハイランド
+    url: https://www.fujiq.jp/news/20261020_oshirase.html
+    kind: organization
+    publishedOn: "2026-10-20"
+    accessedOn: "2026-12-13"
+  - title: "2026年10月のサイバー攻撃・情報漏えい事案まとめ――国内130件を一覧化、目立ったのは「アプリ会員」「委託先経由」「盗まれた認証情報」"
+    publisher: サイバーセキュリティ総研
+    url: https://cybersecurity-info.com/column/cyber-incidents-2026-10-summary/
+    kind: media
+    publishedOn: "2026-11-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

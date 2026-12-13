@@ -1,0 +1,53 @@
+id: 2026-11-29-decathlon
+organization: decathlon
+title:
+  de: Abfluss von Kundendaten bei einem Dienstleister von Decathlon
+  en: Leak of customer data at a service provider of Decathlon
+summary:
+  de: >-
+    Have I Been Pwned nahm am 29. November 2026 einen Datenbestand des
+    französischen Sportartikelhändlers Decathlon auf. Demnach kam es im
+    November 2026 zu einem Datenabfluss bei einem externen Dienstleister des
+    Unternehmens; die Daten wurden anschließend in einem Hacking-Forum
+    veröffentlicht. Sie enthalten E-Mail-Adressen, Namen, Telefonnummern,
+    Anschriften sowie Bestell- und Lieferangaben, die bis 2021 zurückreichen.
+    Laut Have I Been Pwned bestätigte Decathlon den Vorfall und erklärte, es
+    seien keine Passwörter oder Bankdaten betroffen.
+  en: >-
+    Have I Been Pwned added a data set of the French sporting goods retailer
+    Decathlon on 29 November 2026. According to the listing, a data breach
+    occurred in November 2026 at an external service provider of the company;
+    the data was subsequently published on a hacking forum. It contains email
+    addresses, names, phone numbers, physical addresses and order and delivery
+    details dating back to 2021. According to Have I Been Pwned, Decathlon
+    confirmed the incident and stated that no passwords or banking
+    information had been compromised.
+disclosedOn: "2026-11-29"
+occurred:
+  from: "2026-11"
+attackTypes: [data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned nennt rund 137.500 eindeutige E-Mail-Adressen; die
+      Zahl ist gerundet. Den Dienstleister nennt die Quelle nicht. Eine eigene
+      Mitteilung von Decathlon lag bei der Prüfung nicht vor; der Tag der
+      ersten Veröffentlichung kann vor der Aufnahme bei Have I Been Pwned
+      liegen.
+    en: >-
+      Have I Been Pwned states about 137,500 unique email addresses; the
+      figure is rounded. The source does not name the service provider. A
+      statement by Decathlon itself was not available at the time of review;
+      the day of first publication may lie before the listing by Have I Been
+      Pwned.
+sources:
+  - title: "Decathlon Data Breach"
+    publisher: Have I Been Pwned
+    url: https://haveibeenpwned.com/Breach/Decathlon
+    kind: researcher
+    publishedOn: "2026-11-29"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"
