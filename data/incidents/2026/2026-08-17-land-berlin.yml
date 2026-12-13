@@ -1,0 +1,102 @@
+id: 2026-08-17-land-berlin
+organization: land-berlin
+title:
+  de: Kompromittierung des Berliner Landesnetzes und Abfluss von Daten zweier Senatsverwaltungen
+  en: Compromise of the Berlin state network and outflow of data from two Senate administrations
+summary:
+  de: >-
+    Die Berliner Senatskanzlei teilte am 17. August 2026 mit, dass das
+    Landesnetz Berlin kompromittiert wurde. Die Senatsverwaltung für
+    Stadtentwicklung, Bauen und Wohnen und die Senatsverwaltung für Mobilität,
+    Verkehr, Klimaschutz und Umwelt wurden am 14. August 2026 vom Landesnetz
+    getrennt. Nach Angaben der Berliner Beauftragten für Datenschutz und
+    Informationsfreiheit kam es zwischen dem 7. und 12. August 2026 zu dem
+    Angriff, bei dem in erheblichem Umfang Daten kopiert wurden. Ende August
+    2026 reklamierte die Gruppe Rhysida den Angriff für sich und verlangte
+    laut Medienberichten 30 Bitcoin; der Regierende Bürgermeister erklärte,
+    das Land Berlin lasse sich nicht erpressen. Landeskriminalamt,
+    Staatsanwaltschaft Berlin und das Bundesamt für Sicherheit in der
+    Informationstechnik sind eingebunden.
+  en: >-
+    The Berlin Senate Chancellery announced on 17 August 2026 that the Berlin
+    state network had been compromised. The Senate Department for Urban
+    Development, Building and Housing and the Senate Department for Mobility,
+    Transport, Climate Protection and the Environment were disconnected from
+    the state network on 14 August 2026. According to the Berlin Commissioner
+    for Data Protection and Freedom of Information, the attack took place
+    between 7 and 12 August 2026 and a considerable amount of data was copied.
+    At the end of August 2026, the Rhysida group claimed the attack and,
+    according to media reports, demanded 30 Bitcoin; the Governing Mayor said
+    the State of Berlin would not let itself be extorted. The State Criminal
+    Police Office, the Berlin public prosecutor's office and the Federal
+    Office for Information Security are involved.
+disclosedOn: "2026-08-17"
+occurred:
+  from: "2026-08-07"
+  to: "2026-08-12"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Zahlen zu betroffenen Personen oder Datensätzen nennen die Behörden
+      nicht. Laut Datenschutzbeauftragter handelt es sich nach Angaben der
+      Senatskanzlei überwiegend um unstrukturierte Daten aus gemeinsamen und
+      persönlichen Verzeichnissen von Beschäftigten; betroffen sein können
+      Beschäftigte, Bürgerinnen und Bürger sowie Unternehmen. Die Angreifer
+      nennen laut heise online 5,8 Terabyte Daten und forderten 30 Bitcoin
+      (gut zwei Millionen Euro); diese Angaben sind nicht behördlich
+      bestätigt. Die Angreifer teilten laut Datenschutzbeauftragter mit, alle
+      erbeuteten Daten im Darknet veröffentlicht zu haben. Ob Systeme
+      verschlüsselt wurden, nennen die Quellen nicht. Laut heise online waren
+      betroffene Systeme über eine Woche offline; späteren Berichten zufolge
+      begannen die Angriffe deutlich vor ihrer Entdeckung.
+    en: >-
+      The authorities give no figures on affected people or records. According
+      to the data protection commissioner, the Senate Chancellery states that
+      the data is mostly unstructured data from shared and personal
+      directories of employees; employees, citizens and companies may be
+      affected. According to heise online, the attackers state 5.8 terabytes
+      of data and demanded 30 Bitcoin (a little over two million euros); these
+      figures are not confirmed by the authorities. According to the data
+      protection commissioner, the attackers said they had published all
+      captured data on the darknet. The sources do not state whether systems
+      were encrypted. According to heise online, affected systems were offline
+      for more than a week; according to later reports, the attacks began well
+      before they were discovered.
+actor:
+  name: Rhysida
+  attributedBy: Rhysida (own claim), as reported by Borns IT- und Windows-Blog; security circles according to Der Spiegel, as reported by heise online
+sources:
+  - title: "IKT-Vorfall im Landesnetz Berlin"
+    publisher: Senatskanzlei Berlin
+    url: https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/2026/pressemitteilung.1703898.php
+    kind: organization
+    publishedOn: "2026-08-17"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf das Landesnetz Berlin"
+    publisher: Berliner Beauftragte für Datenschutz und Informationsfreiheit
+    url: https://www.datenschutz-berlin.de/datenschutz/hinweise-zum-hackerangriff-auf-berlin/
+    kind: authority
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf Berliner Landesnetz – Ausmaß unbekannt"
+    publisher: heise online
+    url: https://www.heise.de/news/Cyberattacke-auf-Berliner-Verwaltung-Ermittlungen-laufen-11416539.html
+    kind: media
+    publishedOn: "2026-08-17"
+    accessedOn: "2026-12-13"
+  - title: "30 Bitcoin oder Leak – Ransomware-Bande erpresst Berlin"
+    publisher: heise online
+    url: https://www.heise.de/news/30-Bitcoin-oder-Leak-Ransomware-Bande-erpresst-Berlin-11434325.html
+    kind: media
+    publishedOn: "2026-08-29"
+    accessedOn: "2026-12-13"
+  - title: "Rhysida Cyberangreifer erpressen Berlin nach Hack des Landesnetzes"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/08/31/rhysida-cyberangreifer-erpressen-berlin-nach-hack-des-landesnetzes/
+    kind: media
+    publishedOn: "2026-08-31"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

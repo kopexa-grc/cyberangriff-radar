@@ -1,0 +1,50 @@
+id: 2026-04-05-tedox
+organization: tedox
+title:
+  de: Diebstahl von Kundendaten beim Händler tedox
+  en: Theft of customer data at the retailer tedox
+summary:
+  de: >-
+    Der Discounter für Renovierungsbedarf tedox informierte laut inside digital
+    am 5. April 2026 alle betroffenen Kunden per E-Mail über einen Cyberangriff
+    auf seine Server. Dem Bericht zufolge wurden Namen, Adressen, private
+    E-Mail-Adressen, in vielen Fällen Telefonnummern sowie die Bestellhistorie
+    entwendet. Nach der von inside digital wiedergegebenen Mitteilung des
+    Unternehmens speichert das betroffene System keine sensiblen Zahlungsdaten.
+    Das Unternehmen hat die ausgenutzte Sicherheitslücke dem Bericht zufolge
+    identifiziert und ein externes Sicherheitsunternehmen hinzugezogen.
+  en: >-
+    According to inside digital, the discount retailer for renovation supplies
+    tedox informed all affected customers by email on 5 April 2026 about a
+    cyberattack on its servers. According to the report, names, addresses,
+    private email addresses, in many cases phone numbers, and the order history
+    were stolen. According to the company's notice as relayed by inside
+    digital, the affected system does not store sensitive payment data.
+    According to the report, the company has identified the exploited security
+    gap and brought in an external security firm.
+disclosedOn: "2026-04-05"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die E-Mail des Unternehmens an die Kunden lag nicht vor; ihr Inhalt ist
+      nach der Wiedergabe durch inside digital erfasst. Auf der Datenschutzseite
+      von tedox fand sich am 13. Dezember 2026 kein Hinweis auf den Vorfall. Den
+      Zeitpunkt des Angriffs und die Zahl der betroffenen Kunden nennt der
+      Bericht nicht.
+    en: >-
+      The company's email to customers was not available; its content is
+      recorded as reproduced by inside digital. On 13 December 2026, the tedox
+      privacy page contained no reference to the incident. The report does not
+      state the time of the attack or the number of customers affected.
+sources:
+  - title: "Namen und Bestellungen erbeutet: Großer deutscher Händler meldet schweren Daten-Leak"
+    publisher: inside digital
+    url: https://www.inside-digital.de/news/tedox-daten-leak-hackerangriff-kundendaten
+    kind: media
+    publishedOn: "2026-04-05"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

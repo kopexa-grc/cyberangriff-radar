@@ -1,0 +1,64 @@
+id: 2026-04-20-mastodon
+organization: mastodon
+title:
+  de: DDoS-Angriff auf den Mastodon-Server mastodon.social
+  en: DDoS attack on the Mastodon server mastodon.social
+summary:
+  de: >-
+    Mastodon meldete am 20. April 2026 um 10:58 Uhr (UTC) auf der Statusseite
+    von mastodon.social einen laufenden DDoS-Angriff. Um 13:05 Uhr (UTC)
+    teilte der Betreiber mit, Gegenmaßnahmen eingerichtet zu haben, die Seite
+    sei wieder erreichbar. Am 21. April 2026 um 08:13 Uhr (UTC) erklärte
+    Mastodon, die Angriffe hätten offenbar aufgehört und der Betrieb laufe
+    wieder normal. Laut SecurityWeek hat sich niemand öffentlich zu dem
+    Angriff bekannt.
+  en: >-
+    On 20 April 2026 at 10:58 am (UTC), Mastodon reported an ongoing DDoS
+    attack on the status page of mastodon.social. At 1:05 pm (UTC), the
+    operator said it had implemented countermeasures and the site was
+    accessible again. On 21 April 2026 at 8:13 am (UTC), Mastodon stated that
+    the attacks seemed to have stopped and operations had returned to normal.
+    According to SecurityWeek, no one has publicly claimed responsibility for
+    the attack.
+disclosedOn: "2026-04-20"
+occurred:
+  from: "2026-04-20"
+  to: "2026-04-21"
+attackTypes: [ddos]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Mastodon beziffert die Dauer des Ausfalls nicht; zwischen der ersten
+      Meldung und der Meldung über die Gegenmaßnahmen liegen rund zwei
+      Stunden. Laut SecurityWeek stufte Mastodon den Vorfall als größeren
+      Ausfall („major outage“) ein. Angaben zum Umfang des Angriffs und zu
+      Nutzerdaten machen die Quellen nicht. Betreiber von mastodon.social ist
+      laut Impressum die Mastodon GmbH mit Sitz in Deutschland.
+    en: >-
+      Mastodon does not quantify the duration of the outage; about two hours
+      lie between the first update and the update on the countermeasures.
+      According to SecurityWeek, Mastodon classified the incident as a "major
+      outage". The sources give no information on the size of the attack or on
+      user data. According to its imprint, mastodon.social is operated by
+      Mastodon GmbH, based in Germany.
+sources:
+  - title: "DDoS"
+    publisher: Mastodon
+    url: https://status.mastodon.social/cmo730jrm05ailojla22drifc
+    kind: organization
+    publishedOn: "2026-04-20"
+    accessedOn: "2026-12-13"
+  - title: "After Bluesky, Mastodon Targeted in DDoS Attack"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/after-bluesky-mastodon-targeted-in-ddos-attack/
+    kind: media
+    publishedOn: "2026-04-22"
+    accessedOn: "2026-12-13"
+  - title: "Impressum"
+    publisher: Mastodon
+    url: https://joinmastodon.org/imprint
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

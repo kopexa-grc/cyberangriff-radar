@@ -1,0 +1,52 @@
+id: 2026-09-28-srg-ssr
+organization: srg-ssr
+title:
+  de: Unbefugter Zugriff auf Daten von SRF-Mitarbeitenden
+  en: Unauthorized access to data of SRF employees
+summary:
+  de: >-
+    Inside IT berichtete am 28. September 2026 unter Berufung auf ein
+    Communiqué der SRG, dass Unberechtigte auf Daten von Mitarbeitenden des
+    Schweizer Radio und Fernsehens (SRF) zugegriffen haben. Abgeflossen sind
+    demnach Kontakt- und Organisationsdaten aus dem Jahr 2020, darunter Namen
+    und Funktionen sowie dienstliche und teilweise private Kontaktangaben.
+    Hinweise auf einen Zugriff auf Passwörter, Finanz- oder Bankdaten gibt es
+    laut SRG nicht; journalistische Quellen, Recherchedaten und
+    Kommunikationsinhalte sollen nicht betroffen sein. Die SRG deaktivierte
+    nach eigenen Angaben die betroffenen Zugänge, informierte die zuständigen
+    Behörden und die betroffenen Personen und erstattete Anzeige.
+  en: >-
+    Inside IT reported on 28 September 2026, citing a communiqué by SRG, that
+    unauthorized persons had accessed data of employees of Schweizer Radio und
+    Fernsehen (SRF). According to the report, contact and organizational data
+    from 2020 was exfiltrated, including names and functions as well as
+    business and, in part, private contact details. According to SRG, there
+    is no indication of access to passwords, financial or bank data;
+    journalistic sources, research data and communication content are said
+    not to be affected. SRG says it deactivated the affected accesses,
+    informed the competent authorities and the affected persons and filed a
+    criminal complaint.
+disclosedOn: "2026-09-28"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind laut SRG rund 340 aktuelle und ehemalige
+      SRF-Mitarbeitende; die Zahl ist gerundet. Mitarbeitende anderer
+      Unternehmens- und Regionaleinheiten sind nach damaligem Stand nicht
+      betroffen. Zeitpunkt und Weg des Zugriffs nennt der Bericht nicht.
+    en: >-
+      According to SRG, about 340 current and former SRF employees are
+      affected; the figure is rounded. Employees of other corporate and
+      regional units were not affected as of that date. The report does not
+      state when or how the access took place.
+sources:
+  - title: "SRG meldet Cybervorfall bei SRF"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/srg-meldet-cybervorfall-bei-srf-20260928
+    kind: media
+    publishedOn: "2026-09-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

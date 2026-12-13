@@ -1,0 +1,84 @@
+id: 2026-04-29-sap
+organization: sap
+title:
+  de: Kompromittierte npm-Pakete von SAP mit Schadcode zum Diebstahl von Zugangsdaten
+  en: Compromised SAP npm packages with malicious code stealing credentials
+summary:
+  de: >-
+    Am 29. April 2026 wurden manipulierte Versionen der von SAP gepflegten
+    npm-Pakete @cap-js/sqlite 2.2.2, @cap-js/postgres 2.2.2,
+    @cap-js/db-service 2.10.1 und mbt 1.2.48 veröffentlicht. Nach Analysen
+    von Socket und Wiz lädt ein Preinstall-Skript die Laufzeitumgebung Bun
+    nach und führt Schadcode aus, der Zugangsdaten für GitHub, npm und
+    Cloud-Dienste sammelt und in GitHub-Repositories ablegt. Maintainer des
+    Projekts bestätigten die Kompromittierung am selben Tag auf GitHub und
+    erklärten am 30. April 2026, bereinigte Versionen ausgeliefert zu haben;
+    am 7. Mai 2026 teilten sie mit, dass die Arbeitsabläufe gehärtet und die
+    schädlichen Pakete aus der npm-Registry gelöscht wurden. Wiz und Socket
+    ordnen die Kampagne der Gruppe TeamPCP zu.
+  en: >-
+    On 29 April 2026, manipulated versions of the SAP-maintained npm packages
+    @cap-js/sqlite 2.2.2, @cap-js/postgres 2.2.2, @cap-js/db-service 2.10.1
+    and mbt 1.2.48 were published. According to analyses by Socket and Wiz, a
+    preinstall script downloads the Bun runtime and executes malicious code
+    that collects credentials for GitHub, npm and cloud services and stores
+    them in GitHub repositories. Maintainers of the project confirmed the
+    compromise on GitHub the same day and said on 30 April 2026 that they had
+    shipped clean versions; on 7 May 2026 they stated that the workflows had
+    been hardened and the malicious packages deleted from the npm registry.
+    Wiz and Socket attribute the campaign to the group TeamPCP.
+disclosedOn: "2026-04-29"
+occurred:
+  from: "2026-04-29"
+attackTypes: [supply-chain, malware]
+vector: malicious-package
+status: confirmed
+impact:
+  note:
+    de: >-
+      Wie die Angreifer die Veröffentlichungsrechte erlangten, nennen die
+      geöffneten Quellen nicht gesichert; Borncity gibt dazu nur Vermutungen
+      aus Beiträgen auf X wieder. Eine Zahl der Betroffenen nennt keine
+      Quelle; laut Wiz liegt die Zahl kompromittierter Nutzer deutlich unter
+      der früherer Shai-Hulud-Kampagnen. Die Bestätigung der Maintainer auf
+      GitHub bezieht sich auf die drei @cap-js-Pakete; mbt 1.2.48 nennen
+      Socket und Wiz. Die Maintainer verweisen für die weitere Kommunikation
+      auf den SAP-Hinweis 3747787, der nicht frei zugänglich ist.
+    en: >-
+      The opened sources do not reliably state how the attackers obtained
+      publishing rights; Borncity only relays assumptions from posts on X.
+      No source gives a number of those affected; according to Wiz, the
+      number of compromised users is significantly lower than in earlier
+      Shai-Hulud campaigns. The maintainers' confirmation on GitHub refers to
+      the three @cap-js packages; mbt 1.2.48 is named by Socket and Wiz. For
+      further communication, the maintainers refer to SAP Note 3747787, which
+      is not freely accessible.
+actor:
+  name: TeamPCP
+  attributedBy: Wiz (high confidence) and Socket (medium confidence)
+sources:
+  - title: "@cap-js/sqlite@2.2.2, @cap-js/db-service@2.10.1, and @cap-js/postgres@2.2.2 npm releases are compromised (Issue #1588)"
+    publisher: SAP (cap-js maintainers on GitHub)
+    url: https://github.com/cap-js/cds-dbs/issues/1588
+    kind: organization
+    publishedOn: "2026-04-29"
+    accessedOn: "2026-12-13"
+  - title: "TeamPCP-Linked Supply Chain Attack Hits SAP CAP and Cloud MTA npm Packages"
+    publisher: Socket
+    url: https://socket.dev/blog/sap-cap-npm-packages-supply-chain-attack
+    kind: researcher
+    publishedOn: "2026-04-29"
+    accessedOn: "2026-12-13"
+  - title: "Supply Chain Campaign Targets SAP npm Packages with Credential-Stealing Malware"
+    publisher: Wiz
+    url: https://www.wiz.io/blog/mini-shai-hulud-supply-chain-sap-npm
+    kind: researcher
+    publishedOn: "2026-04-29"
+    accessedOn: "2026-12-13"
+  - title: "Mini Shai-Hulud Lieferkettenangriff auf SAP npm-Pakete; stehlen Anmeldedaten (29.4.2026)"
+    publisher: Borncity
+    url: https://borncity.com/blog/2026/04/30/mini-shai-hulud-lieferkettenangriff-auf-sap-npm-pakete-stehlen-anmeldedaten/
+    kind: media
+    publishedOn: "2026-04-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

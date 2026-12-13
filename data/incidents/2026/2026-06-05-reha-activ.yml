@@ -1,0 +1,70 @@
+id: 2026-06-05-reha-activ
+organization: reha-activ
+title:
+  de: Ransomware-Angriff auf Reha-Activ mit Abfluss von Gesundheitsdaten
+  en: Ransomware attack on Reha-Activ with outflow of health data
+summary:
+  de: >-
+    Der IT-Sicherheitsdienstleister Wasacon berichtete am 5. Juni 2026, dass die
+    Ransomware-Gruppe DragonForce das Rösrather Unternehmen Reha-Activ auf
+    ihrer Leak-Seite führt. Laut Wasacon bestätigte Reha-Activ den Angriff in
+    einer öffentlichen Bekanntmachung nach Art. 34 DSGVO vom 16. Juni 2026.
+    Danach verschafften sich unbekannte Täter unerlaubt Zugang zu den
+    Computersystemen, hielten sich dort über einen längeren Zeitraum auf,
+    verschlüsselten Daten und forderten Geld. Nach Angaben des Unternehmens ist
+    davon auszugehen, dass personenbezogene Daten von Kunden und Patienten
+    kopiert und entwendet wurden, darunter Gesundheitsdaten,
+    Versicherungsnummern und Bankverbindungen. Der Vorfall wurde der
+    Kriminalpolizei angezeigt und der Landesdatenschutzbehörde LDI NRW gemeldet.
+  en: >-
+    The IT security provider Wasacon reported on 5 June 2026 that the
+    ransomware group DragonForce lists the Rösrath-based company Reha-Activ on
+    its leak site. According to Wasacon, Reha-Activ confirmed the attack in a
+    public notice under Art. 34 GDPR dated 16 June 2026. According to the
+    notice, unknown perpetrators gained unauthorized access to the computer
+    systems, stayed there for a longer period, encrypted data and demanded
+    money. According to the company, it must be assumed that personal data of
+    customers and patients was copied and stolen, including health data,
+    insurance numbers and bank details. The incident was reported to the
+    criminal police and to the state data protection authority LDI NRW.
+disclosedOn: "2026-06-05"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Bekanntmachung des Unternehmens war am 13. Dezember 2026 nicht
+      abrufbar (HTTP 500); ihr Inhalt ist nach der Wiedergabe durch Wasacon
+      erfasst. Betroffen sein können laut Bekanntmachung Namen und
+      Kontaktdaten, Gesundheitsdaten (Diagnosen, Behandlungen,
+      Hilfsmittelversorgung, Angaben zu einer Schwerbehinderung),
+      Versicherungsnummern, Bankverbindungen und Angaben zur Wohnsituation,
+      auch von angegebenen Angehörigen. Zeitpunkt des Angriffs, Zahl der
+      Betroffenen, Höhe der Forderung und eine Zahlung nennen die Quellen
+      nicht.
+    en: >-
+      The company's notice could not be retrieved on 13 December 2026 (HTTP
+      500); its content is recorded as reproduced by Wasacon. According to the
+      notice, names and contact details, health data (diagnoses, treatments,
+      supply of medical aids, information on a severe disability), insurance
+      numbers, bank details and information on the housing situation may be
+      affected, including those of listed relatives. The sources do not state
+      the time of the attack, the number of people affected, the amount
+      demanded or any payment.
+actor:
+  name: DragonForce
+  attributedBy: DragonForce (own claim on its leak site), as reported by Wasacon
+sources:
+  - title: "Reha-Activ bestätigt Cyberangriff – Patientendaten betroffen"
+    publisher: Wasacon
+    url: https://wasacon.com/blog/dragonforce-reha-activ-darknet-leak
+    kind: researcher
+    publishedOn: "2026-06-05"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriffe auf Unternehmen in Deutschland 2026"
+    publisher: Security-Insider
+    url: https://www.security-insider.de/cyberangriffe-auf-deutsche-unternehmen-2026-aktuell-a-a5a23f3399455167641a185a6f28549b/
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

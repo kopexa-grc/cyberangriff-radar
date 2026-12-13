@@ -1,0 +1,60 @@
+id: 2026-07-24-rehavital
+organization: rehavital
+title:
+  de: Verschlüsselung von IT-Systemen und Abfluss von Daten bei rehaVital
+  en: Encryption of IT systems and exfiltration of data at rehaVital
+summary:
+  de: >-
+    Die rehaVital Gesundheitsservice GmbH teilte am 24. Juli 2026 mit, dass am
+    13. Juli 2026 ein Cybervorfall festgestellt wurde, bei dem Teile der
+    IT-Systeme verschlüsselt wurden. Am 22. Juli 2026 stellte das Unternehmen
+    nach eigenen Angaben fest, dass auch Daten abgeflossen sind. Betroffen
+    sind Unternehmensdaten und personenbezogene Daten, darunter
+    möglicherweise Kontaktdaten von Ansprechpartnern bei Mitgliedsbetrieben,
+    Geschäftspartnern, Dienstleistern, Kooperationspartnern und Medien. Das
+    Unternehmen trennte die betroffenen Systeme vom Netz, meldete den Vorfall
+    der Hamburger Datenschutzaufsichtsbehörde und schaltete die Zentrale
+    Ansprechstelle Cybercrime des Landeskriminalamts Hamburg ein.
+  en: >-
+    rehaVital Gesundheitsservice GmbH announced on 24 July 2026 that a cyber
+    incident was detected on 13 July 2026 in which parts of its IT systems
+    were encrypted. According to the company, it found on 22 July 2026 that
+    data had also been exfiltrated. Company data and personal data are
+    affected, possibly including contact details of contacts at member
+    companies, business partners, service providers, cooperation partners and
+    media. The company disconnected the affected systems from the network,
+    reported the incident to the Hamburg data protection supervisory
+    authority and involved the central cybercrime contact point of the
+    Hamburg State Criminal Police Office.
+disclosedOn: "2026-07-24"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Mitteilung nennt den 13. Juli 2026 als Tag der Feststellung, nicht
+      den Beginn des Angriffs. Einzelne digitale Services und Büroabläufe
+      waren laut Mitteilung wegen der vorsorglichen Abschaltung weiterhin
+      eingeschränkt. Die Zahl der betroffenen Personen nennt das Unternehmen
+      nicht; Hinweise auf einen Missbrauch der Daten lagen ihm nicht vor.
+    en: >-
+      The statement gives 13 July 2026 as the day of detection, not the start
+      of the attack. According to the statement, individual digital services
+      and office workflows remained restricted because of the precautionary
+      shutdown. The company does not state the number of people affected; it
+      had no evidence that the data had been misused.
+sources:
+  - title: "Cybervorfall bei der rehaVital"
+    publisher: rehaVital
+    url: https://www.rehavital.de/ueber-rehavital/presse/detail/cybervorfall-bei-der-rehavital/
+    kind: organization
+    publishedOn: "2026-07-24"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriffe auf deutsche Unternehmen 2026"
+    publisher: Security-Insider
+    url: https://www.security-insider.de/cyberangriffe-auf-deutsche-unternehmen-2026-aktuell-a-a5a23f3399455167641a185a6f28549b/
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

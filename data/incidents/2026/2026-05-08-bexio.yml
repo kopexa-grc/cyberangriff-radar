@@ -1,0 +1,76 @@
+id: 2026-05-08-bexio
+organization: bexio
+title:
+  de: Übernahme von Kundenkonten nach einer Phishing-Welle gegen Bexio-Kunden
+  en: Takeover of customer accounts after a phishing wave against Bexio customers
+summary:
+  de: >-
+    Watson berichtete am 8. Mai 2026 über eine große Phishing-Welle gegen
+    Kundinnen und Kunden des Schweizer Business-Software-Anbieters Bexio, die
+    das Unternehmen bestätigte. Laut Watson erstatteten mehrere Betroffene
+    Strafanzeige, weil Unbekannte in ihre Bexio-Konten eindrangen und auf
+    Daten zugriffen; ein Betroffener berichtete von geänderten IBAN-Nummern
+    auf Lieferantenrechnungen. Nach Angaben von Bexio gab es keinen
+    unbefugten Zugriff auf die eigene Infrastruktur. Die gefälschten E-Mails
+    führten laut Swisscybersecurity.net über Links zu einer vermeintlichen
+    Rechnung auf eine nachgebaute Anmeldeseite. Als Sofortmaßnahme führte
+    Bexio nach eigenen Angaben die Zwei-Faktor-Authentifizierung zwingend für
+    alle Kunden ein.
+  en: >-
+    On 8 May 2026, Watson reported a large phishing wave against customers of
+    the Swiss business software provider Bexio, which the company confirmed.
+    According to Watson, several affected customers filed criminal complaints
+    because unknown persons had broken into their Bexio accounts and accessed
+    data; one affected customer reported changed IBANs on supplier invoices.
+    According to Bexio, there was no unauthorized access to its own
+    infrastructure. According to Swisscybersecurity.net, the forged emails
+    led via links to a supposed invoice to an imitation of the login page. As
+    an immediate measure, Bexio says it made two-factor authentication
+    mandatory for all customers.
+disclosedOn: "2026-05-08"
+attackTypes: [account-takeover]
+vector: phishing
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl der übernommenen Konten nennt keine Quelle. Bexio hat laut
+      Watson über 100.000 Firmenkunden und kann nach eigenen Angaben nicht
+      beziffern, wie viele gefälschte E-Mails verschickt wurden. Die Zugriffe
+      auf Kundenkonten schildern Betroffene gegenüber Watson; Bexio selbst
+      bestätigt laut den Berichten die Phishing-Welle und spricht von
+      betroffenen Konten. Ein Betroffener berichtete laut Watson zudem von
+      entwendeten Personendaten; bei ihm kam es laut 20 Minuten zu keinem
+      Geldabfluss. Die Angaben von Bexio sind über Medienberichte
+      überliefert; eine eigene Mitteilung des Unternehmens zum Vorfall wurde
+      nicht gefunden.
+    en: >-
+      No source states the number of accounts taken over. According to
+      Watson, Bexio has more than 100,000 business customers and says it
+      cannot quantify how many forged emails were sent. The access to
+      customer accounts is described by affected customers to Watson; Bexio
+      itself, according to the reports, confirms the phishing wave and speaks
+      of affected accounts. According to Watson, one affected customer also
+      reported stolen personal data; according to 20 Minuten, no money was
+      lost in his case. Bexio's statements are conveyed by media reports; no
+      notice published by the company itself about the incident was found.
+sources:
+  - title: "Phishing-Welle trifft grössten Schweizer KMU-Software-Anbieter Bexio"
+    publisher: Watson
+    url: https://www.watson.ch/wirtschaft/schweiz/950183202-phishing-welle-trifft-groessten-schweizer-kmu-software-anbieter-bexio
+    kind: media
+    publishedOn: "2026-05-08"
+    accessedOn: "2026-12-13"
+  - title: "Phishing-Attacken auf Bexio: 2FA jetzt für alle 100'000 Kunden zwingend"
+    publisher: 20 Minuten
+    url: https://www.20min.ch/story/bexio-neue-phishingwelle-trifft-kmus-it-riese-ergreift-notmassnahmen-103560540
+    kind: media
+    publishedOn: "2026-05-10"
+    accessedOn: "2026-12-13"
+  - title: "Phishing-Welle trifft Bexio-Kundschaft"
+    publisher: Swisscybersecurity.net
+    url: https://www.swisscybersecurity.net/news/2026-05-11/phishing-welle-trifft-bexio-kundschaft
+    kind: media
+    publishedOn: "2026-05-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

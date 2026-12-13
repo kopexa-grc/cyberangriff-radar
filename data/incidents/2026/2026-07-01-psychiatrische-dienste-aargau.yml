@@ -1,0 +1,60 @@
+id: 2026-07-01-psychiatrische-dienste-aargau
+organization: psychiatrische-dienste-aargau
+title:
+  de: Unbefugter Zugriff auf E-Mail-Konten der Psychiatrischen Dienste Aargau
+  en: Unauthorized access to email accounts of Psychiatrische Dienste Aargau
+summary:
+  de: >-
+    Die Psychiatrischen Dienste Aargau (PDAG) teilten am 1. Juli 2026 mit,
+    dass sich Unbefugte in den vorangegangenen Wochen Zugriff auf einzelne
+    E-Mail-Konten verschafft und darüber im Namen der PDAG Nachrichten an
+    externe Empfänger versendet haben. Nach Angaben der PDAG beschränkten sich
+    die Vorfälle nach aktuellem Kenntnisstand auf den Versand von Spam- und
+    Phishing-Nachrichten. Die betroffenen Konten wurden gesperrt, die
+    zuständigen kantonalen und nationalen Behörden informiert. Laut Inside IT
+    gibt es nach Angaben der PDAG keine Hinweise darauf, dass Patientendaten
+    betroffen oder abgeflossen sind.
+  en: >-
+    Psychiatrische Dienste Aargau (PDAG) announced on 1 July 2026 that
+    unauthorized persons had gained access to individual email accounts in
+    the preceding weeks and used them to send messages to external recipients
+    in PDAG's name. According to PDAG, the incidents were, as far as currently
+    known, limited to the sending of spam and phishing messages. The affected
+    accounts were blocked and the competent cantonal and national authorities
+    were informed. According to Inside IT, PDAG stated that there are no
+    indications that patient data was affected or exfiltrated.
+disclosedOn: "2026-07-01"
+attackTypes: [account-takeover]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen E-Mail-Konten und den Weg, auf dem die Angreifer
+      Zugriff erlangten, nennen die Quellen nicht. Laut Inside IT wurden unter
+      Berufung auf die Aargauer Zeitung vorsorglich die Passwörter aller
+      Mitarbeitenden zurückgesetzt, was Anmeldungen vorübergehend verzögerte.
+    en: >-
+      The sources do not state the number of affected email accounts or how
+      the attackers gained access. According to Inside IT, citing the Aargauer
+      Zeitung, the passwords of all employees were reset as a precaution,
+      which temporarily delayed logins.
+sources:
+  - title: "Phishingvorfälle bei den PDAG"
+    publisher: Psychiatrische Dienste Aargau
+    url: https://www.pdag.ch/ueber-die-pdag/aktuelles/phishingvorfaelle-bei-den-pdag
+    kind: organization
+    publishedOn: "2026-07-01"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf Psychiatrische Dienste Aargau"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/cyberangriff-auf-psychiatrische-dienste-aargau-20260708
+    kind: media
+    publishedOn: "2026-07-08"
+    accessedOn: "2026-12-13"
+  - title: "Psychiatrische Dienste Aargau werden Opfer eines Phishing-Angriffs"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-07-09/psychiatrische-dienste-aargau-werden-opfer-eines-phishing-angriffs
+    kind: media
+    publishedOn: "2026-07-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

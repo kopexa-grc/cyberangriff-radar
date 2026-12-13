@@ -1,0 +1,78 @@
+id: 2026-08-05-kanton-graubuenden
+organization: kanton-graubuenden
+title:
+  de: Cyberangriff auf SharePoint-Server des Kantons Graubünden
+  en: Cyberattack on a SharePoint server of the canton of Graubünden
+summary:
+  de: >-
+    Der Kanton Graubünden teilte am 5. August 2026 mit, dass das Amt für
+    Informatik (AFI) einen Cyberangriff auf die kantonale SharePoint-Umgebung
+    festgestellt hat, über die der Internetauftritt der kantonalen Verwaltung
+    läuft. Eine erste Analyse ergab nach Angaben des Kantons keine Anzeichen
+    dafür, dass Konten kompromittiert wurden oder Daten abgeflossen sind;
+    vertrauliche Informationen und besonders schützenswerte Personendaten
+    seien auf diesen Servern nicht gespeichert. Der Leiter des AFI sagte
+    laut Inside IT gegenüber Keystone-SDA, der Angriff sei am Nachmittag des
+    29. Juli 2026 erfolgt und es seien zwei Dateien platziert worden, deren
+    Code nicht ausgeführt worden sei. Das AFI kündigte für den Abend des 5.
+    August ein ausserordentliches Update der kantonalen Website an. Das
+    ePortal und die Fachapplikationen des Kantons sind laut Mitteilung nicht
+    betroffen.
+  en: >-
+    The canton of Graubünden announced on 5 August 2026 that its Office of
+    Information Technology (AFI) had detected a cyberattack on the cantonal
+    SharePoint environment that runs the website of the cantonal
+    administration. According to the canton, a first analysis found no signs
+    that accounts were compromised or that data was exfiltrated; confidential
+    information and particularly sensitive personal data are not stored on
+    these servers. According to Inside IT, the head of the AFI told
+    Keystone-SDA that the attack took place on the afternoon of 29 July 2026
+    and that two files were placed whose code was not executed. The AFI
+    announced an extraordinary update of the cantonal website for the evening
+    of 5 August. According to the announcement, the ePortal and the canton's
+    specialist applications are not affected.
+disclosedOn: "2026-08-05"
+occurred:
+  from: "2026-07-29"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Aussagen zu Konten und Daten geben den Stand der ersten Analyse
+      wieder; die Detailanalyse dauerte laut Mitteilung an. Für das Update war
+      die Website des Kantons nach Angaben des AFI mehrere Stunden nicht
+      erreichbar. Die Täterschaft ist laut Inside IT unbekannt; die Aufklärung
+      läuft danach zusammen mit dem Bundesamt für Cybersicherheit. Ob dieselbe
+      Lücke wie beim Angriff auf die SharePoint-Server des Bundes ausgenutzt
+      wurde, bezeichnete der Leiter des AFI laut Inside IT nur als möglich.
+    en: >-
+      The statements on accounts and data reflect the first analysis; according
+      to the announcement, the detailed analysis was still ongoing. According
+      to the AFI, the canton's website was unreachable for several hours for
+      the update. According to Inside IT, the perpetrators are unknown and the
+      investigation is being conducted together with the Swiss Federal Office
+      for Cybersecurity (Bundesamt für Cybersicherheit). According to Inside
+      IT, the head of the AFI described it only as possible that the same
+      vulnerability was exploited as in the attack on the federal SharePoint
+      servers.
+sources:
+  - title: "Cyberangriff auf SharePoint-Server des Kantons"
+    publisher: Kanton Graubünden
+    url: https://www.gr.ch/DE/Medien/Mitteilungen/MMStaka/2026/Seiten/20260805010805.aspx
+    kind: organization
+    publishedOn: "2026-08-05"
+    accessedOn: "2026-12-13"
+  - title: "Graubünden nun auch Opfer von Cyberangriff"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/graubuenden-nun-auch-opfer-von-cyberangriff-20260805
+    kind: media
+    publishedOn: "2026-08-05"
+    accessedOn: "2026-12-13"
+  - title: "Sharepoint-Angriff trifft auch Kanton Graubünden"
+    publisher: SwissCybersecurity.net
+    url: https://www.swisscybersecurity.net/news/2026-08-06/cyberangriff-auf-sharepoint-server-des-kantons-graubuenden
+    kind: media
+    publishedOn: "2026-08-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

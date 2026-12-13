@@ -1,0 +1,66 @@
+id: 2026-04-02-fernheizwerk-neukoelln
+organization: fernheizwerk-neukoelln
+title:
+  de: Cyberangriff auf das Fernheizwerk Neukölln mit Veröffentlichung von Daten
+  en: Cyberattack on Fernheizwerk Neukölln with publication of data
+summary:
+  de: >-
+    Das Berliner Fernheizwerk Neukölln (FHW) wurde nach eigenen Angaben am 20.
+    März 2026 Ziel eines gezielten Cyberangriffs, bei dem Teile der IT-Systeme,
+    insbesondere im Verwaltungsbereich, kompromittiert wurden. Am 2. April 2026
+    reklamierte laut DeXpose die Ransomware-Gruppe DragonForce den Angriff für
+    sich und drohte mit der Veröffentlichung von Daten; das Unternehmen nennt
+    keine Gruppe. Nach Angaben des FHW erfuhr es am 7. April 2026 von der
+    Ankündigung im Darknet, die Veröffentlichung erfolgte nach seinem
+    Kenntnisstand am 15. April 2026. Die veröffentlichten Daten enthalten
+    personenbezogene Informationen. Das Unternehmen zog externe
+    IT-Sicherheitsexperten hinzu und schaltete die Strafverfolgungsbehörden
+    ein.
+  en: >-
+    According to its own statement, the Berlin district heating company
+    Fernheizwerk Neukölln (FHW) was the target of a targeted cyberattack on 20
+    March 2026 in which parts of its IT systems, particularly in
+    administration, were compromised. According to DeXpose, the ransomware
+    group DragonForce claimed responsibility for the attack on 2 April 2026 and
+    threatened to publish data; the company does not name a group. According
+    to FHW, it learned of the announcement on the dark web on 7 April 2026, and
+    to its knowledge the publication took place on 15 April 2026. The
+    published data contains personal information. The company brought in
+    external IT security experts and involved law enforcement authorities.
+disclosedOn: "2026-04-02"
+occurred:
+  from: "2026-03-20"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Umfang der Daten und betroffene Personengruppen konnte das Unternehmen
+      am 16. April 2026 noch nicht abschließend bestimmen. Es schließt nicht
+      aus, dass Stammdaten, Kontaktdaten, Vertrags- und Auftragsdaten sowie
+      Finanzdaten betroffen sind. Eine Verschlüsselung, eine Lösegeldforderung
+      oder Auswirkungen auf die Wärmeversorgung nennt die Mitteilung nicht.
+    en: >-
+      As of 16 April 2026, the company was not yet able to conclusively
+      determine the volume of the data and the groups of people affected. It
+      does not rule out that master data, contact data, contract and order
+      data and financial data are affected. The statement does not mention
+      encryption, a ransom demand or any effect on the heat supply.
+actor:
+  name: DragonForce
+  attributedBy: DragonForce (own claim), as reported by DeXpose
+sources:
+  - title: "Datenschutzvorfall im FHW"
+    publisher: Fernheizwerk Neukölln
+    url: https://fhw-neukoelln.de/datenschutzvorfall-im-fhw/
+    kind: organization
+    publishedOn: "2026-04-16"
+    accessedOn: "2026-12-13"
+  - title: "DragonForce Breaches Fernheizwerk Neukölln GmbH"
+    publisher: DeXpose
+    url: https://www.dexpose.io/dragonforce-breaches-fernheizwerk-neukolln-gmbh/
+    kind: researcher
+    publishedOn: "2026-04-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

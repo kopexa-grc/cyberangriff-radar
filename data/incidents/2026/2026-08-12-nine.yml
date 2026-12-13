@@ -1,0 +1,102 @@
+id: 2026-08-12-nine
+organization: nine
+title:
+  de: DDoS-Angriff auf das Netzwerk von Nine und Ausfall des Messengers Threema
+  en: DDoS attack on the Nine network and outage of the Threema messenger
+summary:
+  de: >-
+    Am Abend des 11. August 2026 begann ein DDoS-Angriff auf einen Kunden des
+    Zürcher Hosting-Anbieters Nine, der sich nach Angaben von Nine rund drei
+    Stunden später auch gegen die eigene Infrastruktur des Unternehmens
+    richtete und in Wellen bis zum Mittag des 13. August anhielt. Betroffen
+    waren zeitweise sämtliche Applikationen auf der Plattform Deploio, die
+    Website von Nine, das Cockpit und das Ticketsystem. Nine nennt den Kunden
+    nicht; der Messenger-Anbieter Threema bestätigte am 12. August 2026, dass
+    sein Ausfall vom Vorabend auf DDoS-Angriffe zurückging, und erklärte
+    später, die Angriffe hätten auch seinen Colocation-Partner Nine getroffen.
+    Threema war nach eigenen Angaben am 11. August zwischen 19:30 und 23:30
+    Uhr nicht verfügbar und lief ab 12:23 Uhr am 12. August wieder regulär.
+    Nach Angaben von Nine gab es keinen unbefugten Zugriff und keine
+    kompromittierten Systeme.
+  en: >-
+    On the evening of 11 August 2026, a DDoS attack began on a customer of the
+    Zurich hosting provider Nine; according to Nine, about three hours later
+    it was also directed at the company's own infrastructure and continued in
+    waves until midday on 13 August. At times, all applications on the Deploio
+    platform, Nine's website, the Cockpit and the ticketing system were
+    affected. Nine does not name the customer; the messenger provider Threema
+    confirmed on 12 August 2026 that its outage of the previous evening was
+    caused by DDoS attacks and later stated that the attacks had also hit its
+    colocation partner Nine. According to Threema, the service was unavailable
+    on 11 August between 19:30 and 23:30 and ran normally again from 12:23 on
+    12 August. According to Nine, there was no unauthorized access and no
+    compromised systems.
+disclosedOn: "2026-08-12"
+occurred:
+  from: "2026-08-11"
+  to: "2026-08-13"
+attackTypes: [ddos]
+status: confirmed
+impact:
+  dataExfiltrated: false
+  operationsDisrupted: true
+  note:
+    de: >-
+      Nine schätzt das Spitzenvolumen auf 500 bis 600 Gbit/s; zwei
+      Upstream-Provider bestätigten davon 260 Gbit/s. Als Technik nennt Nine
+      UDP-Amplification. Telemetriedaten von Nokia Deepfield zeigen laut Nine
+      zwei beteiligte Botnetz-Familien, CECbot und Katana; zu den Tätern machen
+      weder Nokia noch Nine eine Aussage. Laut Threema ist nicht eindeutig
+      feststellbar, ob Threema im Fokus stand oder mehrere Ziele angegriffen
+      wurden; Threema OnPrem war nicht betroffen. Eine Ausfalldauer je Dienst
+      nennt Nine nicht.
+    en: >-
+      Nine estimates the peak volume at 500 to 600 Gbit/s; two upstream
+      providers confirmed 260 Gbit/s of it. Nine names UDP amplification as
+      the technique. According to Nine, telemetry data from Nokia Deepfield
+      shows two botnet families involved, CECbot and Katana; neither Nokia nor
+      Nine makes a statement about the perpetrators. According to Threema, it
+      cannot be clearly determined whether Threema was the focus or whether
+      several targets were attacked; Threema OnPrem was not affected. Nine
+      does not state a downtime per service.
+related:
+  - organization: threema
+    role: customer
+sources:
+  - title: "Drei Tage im August: Was ein DDoS-Angriff über unser Netzwerk offengelegt hat"
+    publisher: Nine
+    url: https://nine.ch/de/blog/ddos-angriff-august-2026-postmortem/
+    kind: organization
+    publishedOn: "2026-09-21"
+    accessedOn: "2026-12-13"
+  - title: "DDoS-Angriffe auf Threema"
+    publisher: Threema
+    url: https://threema.com/de/blog/ausfall-august-2026
+    kind: related-party
+    publishedOn: "2026-08-14"
+    accessedOn: "2026-12-13"
+  - title: "Threema: DDoS-Angriffe sorgen für Ausfälle bei Messenger"
+    publisher: heise online
+    url: https://www.heise.de/news/Stoerungen-bei-Threema-DDoS-Angriffe-sorgen-fuer-Ausfaelle-bei-Messenger-11411479.html
+    kind: media
+    publishedOn: "2026-08-12"
+    accessedOn: "2026-12-13"
+  - title: "DDoS-Angriffe legen Threema zeitweise lahm"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/ddos-angriffe-legen-threema-zeitweise-lahm-20260817
+    kind: media
+    publishedOn: "2026-08-17"
+    accessedOn: "2026-12-13"
+  - title: "DDoS bei Nine und Threema: Ein Postmortem"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/ddos-bei-nine-und-threema-ein-postmortem-20260821
+    kind: media
+    publishedOn: "2026-08-21"
+    accessedOn: "2026-12-13"
+  - title: "DDoS-Angriff mit bis zu 600 Gbit/s hat Nine und Threema überlastet"
+    publisher: Swisscybersecurity.net
+    url: https://www.swisscybersecurity.net/news/2026-08-24/ddos-angriff-mit-bis-zu-600-gbits-hat-nine-netzwerk-ueberlastet
+    kind: media
+    publishedOn: "2026-08-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

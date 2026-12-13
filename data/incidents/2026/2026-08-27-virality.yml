@@ -1,0 +1,75 @@
+id: 2026-08-27-virality
+organization: virality
+title:
+  de: Unbefugter Zugriff auf Cloud-Infrastruktur für Module der IServ-Schulplattform
+  en: Unauthorized access to cloud infrastructure for modules of the IServ school platform
+summary:
+  de: >-
+    Am 3. August 2026 verschafften sich Unbefugte automatisiert Zugriff auf ein
+    System der VIRALITY GmbH, die als Schwesterunternehmen und
+    Auftragsverarbeiter sieben Module der IServ-Schulplattform betreibt. Nach
+    Angaben von IServ nutzten die Angreifer eine Fehlkonfiguration in einem
+    Authentifizierungsdienst aus; eine Person sah sich weniger als eine Minute
+    manuell im System um, anschließend lief ein Programm, das erhebliche
+    Rechenressourcen beanspruchte. IServ wurde am 10. August 2026 informiert,
+    die Infrastruktur wurde abgeschaltet, neu aufgebaut und am 11. August 2026
+    wieder in Betrieb genommen. Die Untersuchung ergab nach Angaben von IServ
+    keine Hinweise auf einen Zugriff auf Benutzerdaten oder deren Abfluss.
+    Heise online berichtete am 27. August 2026 über den Vorfall.
+  en: >-
+    On 3 August 2026, unauthorized parties gained automated access to a system
+    of VIRALITY GmbH, which as a sister company and processor operates seven
+    modules of the IServ school platform. According to IServ, the attackers
+    exploited a misconfiguration in an authentication service; one person
+    looked around the system manually for less than a minute, after which a
+    program ran that used considerable computing resources. IServ was informed
+    on 10 August 2026, and the infrastructure was shut down, rebuilt and put
+    back into operation on 11 August 2026. According to IServ, the
+    investigation found no evidence that user data was accessed or
+    exfiltrated. Heise online reported on the incident on 27 August 2026.
+disclosedOn: "2026-08-27"
+occurred:
+  from: "2026-08-03"
+  to: "2026-08-10"
+attackTypes: [unauthorized-access]
+vector: misconfiguration
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen war nach Angaben von IServ ein technisches Konto mit
+      weitreichenden Rechten; eigene Systeme von IServ und Server der Schulen
+      waren nicht betroffen. Ein Abfluss von Daten ist laut den Unternehmen
+      nicht belegt, lässt sich aber nicht mit vollständiger Sicherheit
+      ausschließen. Die Dienste waren laut Heise online von der Abschaltung am
+      10. August 2026 bis in die Nacht zum 11. August 2026 nicht verfügbar. Der
+      Vorfall war nach Unternehmensangaben meldepflichtig; IServ informierte
+      Kunden und Schulträger. Die Zahl der betroffenen Schulen nennen die
+      Quellen nicht.
+    en: >-
+      According to IServ, one technical account with far-reaching rights was
+      affected; IServ's own systems and the schools' servers were not
+      affected. According to the companies, there is no evidence of data
+      exfiltration, but it cannot be ruled out with complete certainty.
+      According to Heise online, the services were unavailable from the
+      shutdown on 10 August 2026 until the night of 11 August 2026. According
+      to the companies, the incident was subject to notification; IServ
+      informed customers and school authorities. The sources do not state the
+      number of schools affected.
+related:
+  - organization: iserv
+    role: customer
+sources:
+  - title: "Sicherheitsvorfall bei VIRALITY: Untersuchung ist abgeschlossen"
+    publisher: IServ
+    url: https://iserv.de/news-und-presse/sicherheitsvorfall-bei-virality-untersuchung-ist-abgeschlossen
+    kind: related-party
+    publishedOn: "2026-09-02"
+    accessedOn: "2026-12-13"
+  - title: "Fehlkonfiguration bei IServ-Schwester ermöglichte Zugriff auf Cloud-Dienste"
+    publisher: Heise online
+    url: https://www.heise.de/news/Fehlkonfiguration-bei-IServ-Schwester-ermoeglichte-Zugriff-auf-Cloud-Dienste-11417204.html
+    kind: media
+    publishedOn: "2026-08-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

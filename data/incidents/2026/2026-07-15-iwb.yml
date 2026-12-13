@@ -1,0 +1,63 @@
+id: 2026-07-15-iwb
+organization: iwb
+title:
+  de: Diebstahl von Kundendaten der IWB bei einem externen Dienstleister
+  en: Theft of IWB customer data at an external service provider
+summary:
+  de: >-
+    Bei einem Cyberangriff auf einen externen Dienstleister des Basler
+    Energieversorgers IWB (Industrielle Werke Basel) wurden nach Angaben der
+    IWB Kundendaten gestohlen; Inside IT und Netzwoche berichteten am 15. Juli
+    2026 darüber. Betroffen sind Namen und Adressen von Kundinnen und Kunden
+    sowie technische Angaben zu Energiezählern wie Zählernummern und
+    Installationsmerkmale. E-Mail-Adressen, Telefonnummern, Verbrauchsdaten
+    sowie Bank- und Zahlungsinformationen sind laut IWB nicht betroffen. Die
+    Systeme der IWB und die Energieversorgung waren nach Angaben des
+    Unternehmens nicht betroffen. Die IWB informierte die betroffenen Kunden
+    mit einem persönlichen Schreiben und schränkte den Datenaustausch mit dem
+    Dienstleister vorsorglich ein.
+  en: >-
+    According to IWB (Industrielle Werke Basel), customer data was stolen in
+    a cyberattack on an external service provider of the Basel energy
+    utility; Inside IT and Netzwoche reported on it on 15 July 2026. Names
+    and addresses of customers as well as technical details of energy meters
+    such as meter numbers and installation characteristics are affected.
+    According to IWB, email addresses, telephone numbers, consumption data
+    and bank or payment information are not affected. According to the
+    company, IWB's systems and the energy supply were not affected. IWB
+    informed the affected customers by personal letter and restricted the
+    exchange of data with the service provider as a precaution.
+disclosedOn: "2026-07-15"
+attackTypes: [data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Berichte nennen rund 40.000 Datensätze von Kundinnen und Kunden; die
+      Zahl ist gerundet. Den Namen des Dienstleisters, den Zeitpunkt des
+      Angriffs und das Datum der Mitteilung der IWB nennen die Berichte nicht.
+      Die Datenschutzbeauftragte des Kantons Basel-Stadt stuft das Risiko
+      eines Datenmissbrauchs laut IWB als gering ein.
+    en: >-
+      The reports state about 40,000 customer records; the figure is rounded.
+      The reports do not give the name of the service provider, the time of
+      the attack or the date of IWB's statement. According to IWB, the data
+      protection commissioner of the canton of Basel-Stadt rates the risk of
+      data misuse as low.
+sources:
+  - title: "Kundendaten der Industriellen Werke Basel gestohlen"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/kundendaten-der-industriellen-werke-basel-gestohlen-20260715
+    kind: media
+    publishedOn: "2026-07-15"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf Dienstleister trifft Industrielle Werke Basel"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-07-15/cyberangriff-auf-dienstleister-trifft-industrielle-werke-basel
+    kind: media
+    publishedOn: "2026-07-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

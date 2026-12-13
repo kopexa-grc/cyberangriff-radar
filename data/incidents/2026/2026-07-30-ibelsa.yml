@@ -1,0 +1,66 @@
+id: 2026-07-30-ibelsa
+organization: ibelsa
+title:
+  de: Unbefugter Zugriff auf Systeme des Hotelsoftware-Anbieters ibelsa
+  en: Unauthorized access to systems of the hotel software provider ibelsa
+summary:
+  de: >-
+    Der Hotelsoftware-Anbieter ibelsa teilte in einer auf den 30. Juli 2026
+    datierten Meldung mit, dass es am 25. Juli 2026 zu einem nicht
+    autorisierten Zugriff auf seine Systeme kam. Nach Angaben des Unternehmens
+    konnte der Angreifer auf personenbezogene Daten von Geschäftspartnern
+    (Hoteldaten) und von deren Gästen zugreifen; Zahlungsdaten seien nach
+    damaligem Stand nicht abgeflossen. ibelsa meldete den Vorfall dem
+    Unabhängigen Datenschutzzentrum Saarland und erstattete Strafanzeige bei
+    der saarländischen Polizei. Am 20. August 2026 ergänzte das Unternehmen,
+    die forensische Untersuchung sei abgeschlossen: Konkrete Informationen
+    über einen tatsächlichen Datenabfluss lägen nicht vor, möglicherweise
+    seien aber Reservierungen entwendet worden, die ab Juli 2026 in der
+    Zukunft liegen.
+  en: >-
+    The hotel software provider ibelsa stated in a notice dated 30 July 2026
+    that there was unauthorized access to its systems on 25 July 2026.
+    According to the company, the attacker was able to access personal data of
+    business partners (hotel data) and of their guests; as things stood at the
+    time, no payment data had flowed out. ibelsa reported the incident to the
+    Unabhängiges Datenschutzzentrum Saarland and filed a criminal complaint
+    with the Saarland police. On 20 August 2026, the company added that the
+    forensic investigation had been completed: there was no concrete
+    information about an actual outflow of data, but reservations lying in the
+    future from July 2026 onwards may have been taken.
+disclosedOn: "2026-07-30"
+occurred:
+  from: "2026-07-25"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Eine Zahl betroffener Hotels oder Gäste nennt keine Quelle; laut ibelsa
+      ließ sich der Kreis der möglicherweise Betroffenen nicht weiter
+      eingrenzen. Das Einfallstor wurde nach Angaben des Unternehmens
+      identifiziert und geschlossen, aber nicht benannt. ibelsa schließt nach
+      eigenen Angaben mit großer Sicherheit aus, dass Zahlungsdaten von
+      ibelsaPay abgeflossen sind. heise online schreibt abweichend von der
+      Meldung des Unternehmens, es seien personenbezogene Daten abgeflossen.
+    en: >-
+      No source gives a number of affected hotels or guests; according to
+      ibelsa, the group of those possibly affected could not be narrowed down
+      further. According to the company, the entry point was identified and
+      closed, but it is not named. ibelsa says it can rule out with a high
+      degree of certainty that ibelsaPay payment data flowed out. Differing
+      from the company's notice, heise online writes that personal data
+      flowed out.
+sources:
+  - title: "Offizielle Meldung Sicherheitsvorfall ibelsa"
+    publisher: ibelsa
+    url: https://www.ibelsa.com/softwareupdates/2026/offizielle-meldung-sicherheitsvorfall-ibelsa/
+    kind: organization
+    publishedOn: "2026-07-30"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheitsvorfälle bei vielen Hotels: Gäste erhalten betrügerische Nachrichten"
+    publisher: heise online
+    url: https://www.heise.de/news/Phishing-Wellen-Cyberangriffe-auf-IT-Dienstleister-fuer-Hotels-11412013.html
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

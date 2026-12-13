@@ -1,0 +1,60 @@
+id: 2026-07-20-nextcloud
+organization: nextcloud
+title:
+  de: Angriff auf den Webserver von nextcloud.com
+  en: Attack on the web server of nextcloud.com
+summary:
+  de: >-
+    Die Website nextcloud.com zeigte laut Borns IT- und Windows-Blog am
+    Sonntag, dem 19. Juli 2026, fremde Inhalte und wurde danach in den
+    Wartungsmodus versetzt. Nextcloud sprach im eigenen Forum zunächst von
+    einem Infrastrukturproblem und stellte die Website aus einem Backup wieder
+    her. Gegenüber heise security bestätigte ein Sprecher laut Bericht vom 21.
+    Juli 2026, die Website sei am Sonntagabend Opfer eines Angriffs geworden;
+    der betroffene Server sei isoliert und die Website auf einem neuen Server
+    wiederhergestellt worden. Dienste wie Downloads und der App Store laufen
+    nach Angaben von Nextcloud auf getrennten Servern und waren nicht
+    betroffen.
+  en: >-
+    According to Borns IT- und Windows-Blog, the website nextcloud.com showed
+    foreign content on Sunday, 19 July 2026, and was then put into
+    maintenance mode. In its own forum, Nextcloud initially spoke of an
+    infrastructure problem and restored the website from a backup. According
+    to a report of 21 July 2026, a spokesperson confirmed to heise security
+    that the website had been the victim of an attack on Sunday evening; the
+    affected server was isolated and the website restored on a new server.
+    According to Nextcloud, services such as downloads and the app store run
+    on separate servers and were not affected.
+disclosedOn: "2026-07-20"
+occurred:
+  from: "2026-07-19"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Art des Angriffs und die Ursache nennen die Quellen nicht. Die
+      Website läuft laut heise mit WordPress; Nextcloud schloss dem Bericht
+      zufolge nicht aus, dass die Schwachstellenkette „WP2Shell“ die Ursache
+      war, bestätigt ist das nicht. Die Untersuchung dauerte bei
+      Veröffentlichung des Berichts an.
+    en: >-
+      The sources do not state the type of attack or the cause. According to
+      heise, the website runs on WordPress; according to the report, Nextcloud
+      did not rule out that the "WP2Shell" vulnerability chain was the cause,
+      but this is not confirmed. The investigation was still ongoing when the
+      report was published.
+sources:
+  - title: "Nextcloud: Wirrwarr um Website-Störung – Cyberangriff bestätigt"
+    publisher: heise online
+    url: https://www.heise.de/news/Nextcloud-Cyberangriff-auf-Webserver-mit-ungeschickter-Kommunikation-11371959.html
+    kind: media
+    publishedOn: "2026-07-21"
+    accessedOn: "2026-12-13"
+  - title: "War die Nextcloud Site kompromittiert? (19. Juli 2027)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/07/20/nextcloud-sites-kompromittiert-19-juli-2027/
+    kind: media
+    publishedOn: "2026-07-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

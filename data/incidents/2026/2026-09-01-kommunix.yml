@@ -1,0 +1,80 @@
+id: 2026-09-01-kommunix
+organization: kommunix
+title:
+  de: Unbefugter Zugriff auf die Hosting-Infrastruktur der Terminplattform TEVIS-Online
+  en: Unauthorized access to the hosting infrastructure of the appointment platform TEVIS-Online
+summary:
+  de: >-
+    Die Kommunix GmbH aus Unna teilte am 1. September 2026 mit, dass sie einen
+    Informationssicherheitsvorfall auf der von ihr betriebenen
+    Hosting-Infrastruktur für den Online-Terminreservierungsdienst TEVIS-Online
+    untersucht. Nach Angaben des Unternehmens reichen die ersten Aktivitäten
+    des Angreifers bis zum 26. August 2026 zurück; der Vorfall wurde am 31.
+    August 2026 erkannt und der betroffene Server vorsorglich vollständig außer
+    Betrieb genommen. Der Landkreis Wolfenbüttel, der die Mitteilung
+    wiedergibt, meldete am 1. September den Ausfall seiner
+    Online-Terminvergabe. Laut einer Aktualisierung des Dienstleisters vom 2.
+    September 2026 waren zwei Kundeninstanzen in die Aktivitäten des Angreifers
+    einbezogen, näher angegriffen wurde nur eine davon; ein Abfluss
+    personenbezogener Daten konnte ausgeschlossen werden.
+  en: >-
+    Kommunix GmbH, based in Unna, announced on 1 September 2026 that it was
+    investigating an information security incident on the hosting
+    infrastructure it operates for the online appointment booking service
+    TEVIS-Online. According to the company, the attacker's first activities
+    date back to 26 August 2026; the incident was detected on 31 August 2026
+    and the affected server was taken completely out of operation as a
+    precaution. The district of Wolfenbüttel, which reproduces the statement,
+    reported the outage of its online appointment booking on 1 September.
+    According to an update by the service provider dated 2 September 2026, two
+    customer instances were involved in the attacker's activities, and only
+    one of them was attacked more closely; an outflow of personal data could
+    be ruled out.
+disclosedOn: "2026-09-01"
+occurred:
+  from: "2026-08-26"
+  to: "2026-08-31"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: false
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Pressemitteilung von Kommunix liegt nur in der Wiedergabe durch den
+      Landkreis Wolfenbüttel vor. Dessen Online-Terminvergabe war nach eigenen
+      Angaben von Montag, 31. August, bis Freitagfrüh, 4. September 2026, nicht
+      erreichbar. Auch der Dienst VISITVIS-Online war vorübergehend nicht
+      verfügbar; Hinweise auf einen Angriff auf ihn gab es laut Kommunix nicht.
+      Auf der öffentlich erreichbaren Infrastruktur liegen laut Kommunix nur
+      Reservierungsdaten, die noch nicht an das jeweilige Backend übertragen
+      wurden. Das Ziel des Angriffs wurde laut dem Dienstleister nicht
+      erreicht. Die Zahl der betroffenen Kunden nennt keine Quelle.
+    en: >-
+      The Kommunix press release is available only as reproduced by the
+      district of Wolfenbüttel. According to the district, its online
+      appointment booking was unavailable from Monday, 31 August, until Friday
+      morning, 4 September 2026. The VISITVIS-Online service was also
+      temporarily unavailable; according to Kommunix, there were no
+      indications of an attack on it. According to Kommunix, the publicly
+      reachable infrastructure holds only reservation data that has not yet
+      been transferred to the respective backend. According to the service
+      provider, the aim of the attack was not achieved. No source states the
+      number of affected customers.
+related:
+  - organization: landkreis-wolfenbuettel
+    role: customer
+sources:
+  - title: "Aktualisierung: Online-Terminvergabe wieder möglich"
+    publisher: Landkreis Wolfenbüttel
+    url: https://www.lkwf.de/index.php?object=tx,3282.5&ModID=7&FID=3282.47413.1
+    kind: related-party
+    publishedOn: "2026-09-04"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheitsvorfall bei kommunaler Terminbuchungsplattform TEVIS-Online seit 26. August 2026"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/09/01/sicherheitsvorfall-tevis-online-am-26-august-2026/
+    kind: media
+    publishedOn: "2026-09-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

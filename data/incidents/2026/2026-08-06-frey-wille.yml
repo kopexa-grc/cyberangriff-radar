@@ -1,0 +1,64 @@
+id: 2026-08-06-frey-wille
+organization: frey-wille
+title:
+  de: Abfluss von Kunden- und Geschäftsdaten aus den IT-Systemen
+  en: Outflow of customer and business data from the IT systems
+summary:
+  de: >-
+    Der Wiener Schmuckhersteller Frey Wille teilte am 6. August 2026 mit, am
+    Abend des 2. August 2026 einen Cybervorfall festgestellt zu haben. Nach
+    Angaben des Unternehmens ist davon auszugehen, dass Daten aus den
+    IT-Systemen abgeflossen sind, darunter Informationen aus
+    Geschäftsbeziehungen sowie Kontakt-, Vertrags-, Kommunikations- und
+    Abrechnungsdaten von Kunden; der genaue Umfang wurde noch forensisch
+    untersucht. Das Unternehmen schloss nicht aus, dass auch personenbezogene
+    Daten aus früheren Beschäftigungsverhältnissen betroffen sind. Es
+    informierte die Datenschutzbehörde, erstattete Strafanzeige und zog
+    externe Spezialisten für Cybersecurity und IT-Forensik hinzu.
+  en: >-
+    The Vienna-based jewellery maker Frey Wille announced on 6 August 2026 that
+    it had detected a cyber incident on the evening of 2 August 2026.
+    According to the company, it must be assumed that data left its IT
+    systems, including information from business relationships as well as
+    contact, contract, communication and billing data of customers; the exact
+    scope was still under forensic investigation. The company did not rule out
+    that personal data from former employment relationships is also affected.
+    It informed the data protection authority, filed a criminal complaint and
+    brought in external specialists in cybersecurity and IT forensics.
+disclosedOn: "2026-08-06"
+attackTypes: [data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen spricht von einem Cybervorfall und nennt weder die Art
+      des Angriffs noch die Zahl der Betroffenen; den Datenabfluss bezeichnet
+      es als anzunehmen, nicht als abschließend festgestellt. Nach eigenen
+      Angaben lief der Geschäftsbetrieb vollumfänglich weiter, der Zugriff auf
+      einzelne Datenbestände war eingeschränkt und betroffene Systeme wurden
+      schrittweise wiederhergestellt. Laut BlackFog führte die
+      Ransomware-Gruppe Aurora das Unternehmen auf ihrer Leak-Seite; das
+      Unternehmen hat den Vorfall dieser Gruppe nicht zugeordnet.
+    en: >-
+      The company speaks of a cyber incident and states neither the type of
+      attack nor the number of people affected; it describes the outflow of
+      data as to be assumed, not as conclusively established. According to
+      the company, business operations continued in full, access to some data
+      sets was restricted and affected systems were being restored step by
+      step. According to BlackFog, the ransomware group Aurora listed the
+      company on its leak site; the company has not attributed the incident
+      to this group.
+sources:
+  - title: "\"FREY WILLE\" informiert über Cybervorfall und setzt umfassende Sicherheitsmaßnahmen"
+    publisher: FREY WILLE GmbH & Co. KG (APA-OTS)
+    url: https://www.ots.at/presseaussendung/OTS_20260806_OTS0089/frey-wille-informiert-ueber-cybervorfall-und-setzt-umfassende-sicherheitsmassnahmen
+    kind: organization
+    publishedOn: "2026-08-06"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: August 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-august-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

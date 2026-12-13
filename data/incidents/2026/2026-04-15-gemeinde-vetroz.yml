@@ -1,0 +1,93 @@
+id: 2026-04-15-gemeinde-vetroz
+organization: gemeinde-vetroz
+title:
+  de: Cyberangriff auf einen IT-Dienstleister der Gemeinde Vétroz
+  en: Cyberattack on an IT service provider of the municipality of Vétroz
+summary:
+  de: >-
+    Die Walliser Gemeinde Vétroz ist seit dem 12. April 2026 von einem
+    Cyberangriff auf einen ihrer IT-Dienstleister betroffen, wie Keystone-ATS
+    am 15. April 2026 berichtete; die Website war nicht erreichbar, Datenbanken
+    und Büroanwendungen der Verwaltung waren laut Gemeindepräsident nicht
+    zugänglich. In ihrer Mitteilung vom 23. April 2026 erklärte die Gemeinde,
+    die Gruppe Akira habe sich zu dem Angriff bekannt. Die Gemeinde reichte
+    Strafanzeige bei der Bundesanwaltschaft ein und informierte den kantonalen
+    Datenschutzbeauftragten und das Bundesamt für Cybersicherheit. Die Systeme
+    wurden nach Angaben der Gemeinde aus intakten Sicherungskopien
+    wiederhergestellt. Ob Dritte auf die beim Dienstleister gespeicherten Daten
+    zugegriffen haben, konnte die Gemeinde noch nicht feststellen.
+  en: >-
+    The municipality of Vétroz in the canton of Valais has been affected since
+    12 April 2026 by a cyberattack on one of its IT service providers, as
+    Keystone-ATS reported on 15 April 2026; the website was unreachable, and
+    according to the mayor the administration's databases and office
+    applications were inaccessible. In its press release of 23 April 2026, the
+    municipality stated that the Akira group had claimed the attack. The
+    municipality filed a criminal complaint with the Office of the Attorney
+    General of Switzerland and informed the cantonal data protection
+    commissioner and the Federal Office for Cybersecurity. According to the
+    municipality, the systems were restored from intact backups. The
+    municipality was not yet able to determine whether third parties accessed
+    the data stored with the service provider.
+disclosedOn: "2026-04-15"
+occurred:
+  from: "2026-04-12"
+attackTypes: [other]
+vector: third-party
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Den Dienstleister und die Art des Angriffs nennen die Quellen nicht. Die
+      Gemeinde spricht von rund zehn Tagen Beeinträchtigung der Verwaltung;
+      Datenbanken und wesentliche Software waren laut Keystone-ATS fast eine
+      Woche nicht zugänglich. Nach Angaben der Gemeinde gingen höchstens Daten
+      von etwa zwei Tagen verloren, und E-Mails aus den vorangegangenen
+      fünfzehn Tagen haben die Verwaltung möglicherweise nicht erreicht. Am 23.
+      April 2026 waren einzelne Zahlungs- und Fakturierungsvorgänge noch nicht
+      vollständig wiederhergestellt.
+    en: >-
+      The sources do not name the service provider or the type of attack. The
+      municipality speaks of about ten days of disruption to the
+      administration; according to Keystone-ATS, databases and essential
+      software were inaccessible for nearly a week. According to the
+      municipality, at most about two days of data were lost, and emails from
+      the preceding fifteen days may not have reached the administration. On 23
+      April 2026, some payment and invoicing operations had not yet been fully
+      restored.
+actor:
+  name: Akira
+  attributedBy: Akira (own claim), as stated by the municipality of Vétroz
+sources:
+  - title: "Communiqué de presse – Cyberattaque contre la Municipalité de Vétroz"
+    publisher: Commune de Vétroz
+    url: https://vetroz.ch/communique-de-presse-cyberattaque-contre-la-municipalite-de-vetroz/
+    kind: organization
+    publishedOn: "2026-04-23"
+    accessedOn: "2026-12-13"
+  - title: "La commune de Vétroz (VS) subit une cyberattaque"
+    publisher: La Télé (Keystone-ATS)
+    url: https://latele.ch/articles/la-commune-de-vetroz-vs-subit-une-cyberattaque
+    kind: media
+    publishedOn: "2026-04-15"
+    accessedOn: "2026-12-13"
+  - title: "Situation en cours de normalisation à Vétroz après une cyberattaque"
+    publisher: La Télé (Keystone-ATS)
+    url: https://latele.ch/articles/situation-en-cours-de-normalisation-a-vetroz-apres-une-cyberattaque
+    kind: media
+    publishedOn: "2026-04-21"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattaque à Vétroz: plainte pénale déposée contre le groupe Akira"
+    publisher: La Télé (Keystone-ATS)
+    url: https://latele.ch/articles/cyberattaque-a-vetroz-plainte-penale-deposee-contre-le-groupe-akira
+    kind: media
+    publishedOn: "2026-04-23"
+    accessedOn: "2026-12-13"
+  - title: "Walliser Gemeinde Vétroz erholt sich von einem Cyberangriff"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-04-27/walliser-gemeinde-vetroz-erholt-sich-von-einem-cyberangriff
+    kind: media
+    publishedOn: "2026-04-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

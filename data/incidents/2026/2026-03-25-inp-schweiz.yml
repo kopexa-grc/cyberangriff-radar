@@ -1,0 +1,59 @@
+id: 2026-03-25-inp-schweiz
+organization: inp-schweiz
+title:
+  de: Cyberangriff auf INP Schweiz mit Abfluss von Daten
+  en: Cyberattack on INP Schweiz with exfiltration of data
+summary:
+  de: >-
+    Der Engineering-Dienstleister INP Schweiz mit Sitz in Turgi meldete laut
+    Netzwoche vom 25. März 2026 auf seiner Website einen Cybervorfall in der
+    Nacht vom 25. auf den 26. Februar 2026. Das Unternehmen trennte seine
+    Systeme vorsorglich vom Netz und stellte sie mit externen
+    IT-Sicherheitspartnern wieder her; seit dem 28. Februar war es nach eigenen
+    Angaben wieder voll arbeitsfähig. Nach Angaben des Unternehmens flossen
+    Daten ab, darunter jedoch keine sensiblen Kunden-, Finanz- oder
+    Personaldaten. INP Schweiz informierte das Bundesamt für Cybersicherheit
+    und erstattete Strafanzeige gegen Unbekannt.
+  en: >-
+    According to Netzwoche of 25 March 2026, the engineering service provider
+    INP Schweiz, based in Turgi, reported on its website a cyber incident in
+    the night of 25 to 26 February 2026. The company disconnected its systems
+    from the network as a precaution and restored them with external IT
+    security partners; by its own account it had been fully operational again
+    since 28 February. According to the company, data was exfiltrated, but no
+    sensitive customer, financial or personnel data. INP Schweiz informed the
+    Federal Office for Cybersecurity and filed a criminal complaint against
+    persons unknown.
+disclosedOn: "2026-03-25"
+occurred:
+  from: "2026-02-25"
+  to: "2026-02-26"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung des Unternehmens selbst lag bei der Prüfung nicht vor;
+      alle Angaben stammen aus dem Bericht der Netzwoche, der sich auf die
+      Website des Unternehmens beruft. Wann das Unternehmen die Mitteilung
+      veröffentlichte, nennt der Bericht nicht. Art und Umfang der
+      abgeflossenen Daten sowie die Art des Angriffs nennt er ebenfalls nicht.
+      Der Vorfall wirkte sich laut Unternehmen nicht erheblich auf die
+      operative Tätigkeit aus.
+    en: >-
+      The company's own notice was not available for this review; all
+      information comes from the Netzwoche report, which refers to the
+      company's website.
+      The report does not say when the company published the notice. Nor does
+      it state the type and volume of the exfiltrated data or the type of
+      attack. According to the company, the incident did not significantly
+      affect its operations.
+sources:
+  - title: "INP Schweiz meldet Cyberangriff"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-03-25/inp-schweiz-meldet-cyberangriff
+    kind: media
+    publishedOn: "2026-03-25"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,56 @@
+id: 2026-10-16-dd-automation
+organization: dd-automation
+title:
+  de: Ransomware-Angriff auf den Steuerungshersteller DD-Automation
+  en: Ransomware attack on the control systems maker DD-Automation
+summary:
+  de: >-
+    Inside IT berichtete am 16. Oktober 2026, dass sich die Ransomware-Gruppe
+    Safepay Anfang Oktober zu einem Angriff auf DD-Automation mit Sitz in Aesch
+    (BL) bekannt hat. Laut dem Bericht veröffentlichten die Angreifer Daten des
+    Unternehmens, darunter einen Ordner mit dem Namen "Armasuisse". Nach
+    Angaben der Schweizer Armee enthält dieser Ordner keine kritischen Daten.
+    Das Unternehmen stellt Steuerungen her, die vor allem in der Logistik
+    eingesetzt werden.
+  en: >-
+    Inside IT reported on 16 October 2026 that the ransomware group Safepay had
+    claimed an attack on DD-Automation, based in Aesch (canton of
+    Basel-Landschaft), in early October. According to the report, the attackers
+    published data of the company, including a folder named "Armasuisse".
+    According to the Swiss Armed Forces, this folder does not contain critical
+    data. The company makes control systems that are mainly used in logistics.
+disclosedOn: "2026-10-16"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Stellungnahme des Unternehmens liegt in den frei lesbaren Teilen der
+      Berichte nicht vor. Umfang und Art der veröffentlichten Daten sowie den
+      Zeitpunkt des Angriffs nennen sie nicht. Den Tag, an dem sich Safepay
+      Anfang Oktober zu dem Angriff bekannte, nennt Inside IT nicht; als Tag
+      des Bekanntwerdens ist der Bericht vom 16. Oktober 2026 angesetzt.
+    en: >-
+      The freely readable parts of the reports contain no statement by the
+      company. They do not state the volume and type of the published data or
+      when the attack took place. Inside IT does not give the day in early
+      October on which Safepay claimed the attack; the report of 16 October
+      2026 is used as the day of disclosure.
+actor:
+  name: SafePay
+  attributedBy: SafePay (own claim), as reported by Inside IT
+sources:
+  - title: "Ransomware-Angriff trifft Sublieferanten der Armee"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/ransomware-angriff-trifft-sublieferanten-der-armee-20261016
+    kind: media
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+  - title: "Kritische Schweizer Infrastrukturen attackiert"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/kritische-schweizer-infrastrukturen-attackiert-20261027
+    kind: media
+    publishedOn: "2026-10-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

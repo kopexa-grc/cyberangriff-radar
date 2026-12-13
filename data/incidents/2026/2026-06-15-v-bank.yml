@@ -1,0 +1,76 @@
+id: 2026-06-15-v-bank
+organization: v-bank
+title:
+  de: Abfluss von Kundendaten der V-Bank über einen IT-Dienstleister
+  en: Theft of V-Bank customer data via an IT service provider
+summary:
+  de: >-
+    Finanz-Szene berichtete am 15. Juni 2026 über einen Cyberangriff bei der
+    Münchner V-Bank. Laut IT Finanzmagazin vom 16. Juni 2026 bestätigte die
+    Bank, dass Angreifer über einen externen IT-Dienstleister einzelne
+    personenbezogene Daten von Kunden und Geschäftspartnern entwendet haben.
+    Nach Angaben der Bank hatten die Täter keinen Zugriff auf Konten oder
+    Zugangsdaten, Gelder flossen nicht ab und der Geschäftsbetrieb lief ohne
+    Einschränkungen weiter. Den Namen des Dienstleisters nennen die Quellen
+    nicht. Am 16. Juli 2026 berichtete Finanz-Szene, das Datenleck sei größer
+    gewesen als zunächst kommuniziert.
+  en: >-
+    Finanz-Szene reported on 15 June 2026 on a cyberattack at the Munich-based
+    V-Bank. According to IT Finanzmagazin of 16 June 2026, the bank confirmed
+    that attackers had stolen individual personal data of customers and
+    business partners via an external IT service provider. According to the
+    bank, the perpetrators had no access to accounts or login credentials, no
+    funds were lost and business operations continued without restrictions.
+    The sources do not name the service provider. On 16 July 2026,
+    Finanz-Szene reported that the data leak had been larger than first
+    communicated.
+disclosedOn: "2026-06-15"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Eine Zahl der Betroffenen und den Zeitpunkt des Angriffs nennen die
+      Quellen nicht. Laut derimeter, das sich auf Finanz-Szene beruft,
+      umfassen die Daten Namen, Geburtsdaten, Post- und E-Mail-Adressen,
+      Telefonnummern sowie Angaben zu Vermögensstand, Transaktionen und
+      Referenzkonten. Die Mitteilung der Bank war bei der Prüfung nicht mehr
+      abrufbar; die Artikel von Finanz-Szene sind bis auf Überschrift und
+      Datum nicht frei zugänglich.
+    en: >-
+      The sources do not state the number of people affected or the time of
+      the attack. According to derimeter, which refers to Finanz-Szene, the
+      data includes names, dates of birth, postal and email addresses,
+      telephone numbers and information on asset status, transactions and
+      reference accounts. The bank's notice was no longer available at the
+      time of review; apart from headline and date, the Finanz-Szene articles
+      are not freely accessible.
+sources:
+  - title: "Hacker greifen Münchner V-Bank über IT-Dienstleister an – die Bank bestätigt Datenabfluss"
+    publisher: IT Finanzmagazin
+    url: https://www.it-finanzmagazin.de/hacker-greifen-v-bank-ueber-it-dienstleister-an-bank-bestaetigt-datenabfluss-246277/
+    kind: media
+    publishedOn: "2026-06-16"
+    accessedOn: "2026-12-13"
+  - title: "Hier kommen die Hintergründe des schweren Cyber-Angriffs bei der V-Bank"
+    publisher: Finanz-Szene
+    url: https://finanz-szene.de/digital-banking/cyber-angriff-bei-muenchener-v-bank-hacker-erbeuten-sensible-kundendaten/
+    kind: media
+    publishedOn: "2026-06-15"
+    accessedOn: "2026-12-13"
+  - title: "Datenleck nach Cyber-Angriff auf die V-Bank war größer als zunächst kommuniziert"
+    publisher: Finanz-Szene
+    url: https://finanz-szene.de/digital-banking/datenleck-nach-cyber-angriff-auf-die-v-bank-war-groesser-als-zunaechst-kommuniziert/
+    kind: media
+    publishedOn: "2026-07-16"
+    accessedOn: "2026-12-13"
+  - title: "Die V-Bank und die Kunst, ein Datenleck in Raten einzugestehen"
+    publisher: derimeter
+    url: https://www.derimeter.de/cyberangriffe/v-bank-datenleck-cyber-angriff-groesser-als-kommuniziert
+    kind: media
+    publishedOn: "2026-07-17"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,69 @@
+id: 2026-07-16-netze-bw
+organization: netze-bw
+title:
+  de: Unbefugter Zugriff auf Kundendaten von Netze BW und Stuttgart Netze bei einem Dienstleister
+  en: Unauthorized access to customer data of Netze BW and Stuttgart Netze at a service provider
+summary:
+  de: >-
+    Medien berichteten am 16. Juli 2026, dass Unbekannte Daten aus den
+    IT-Systemen eines Dienstleisters gestohlen haben, der im Auftrag der
+    Netzbetreiber Netze BW und Stuttgart Netze moderne Stromzähler in
+    Haushalten in Baden-Württemberg eingebaut hat. Laut it-daily.net, das sich
+    auf den SWR beruft, bestätigten beide Netzbetreiber den Angriff; die
+    Angreifer verschafften sich demnach über eine Schwachstelle in den
+    Systemen des Dienstleisters Zugriff auf Kundendatensätze. Betroffen sind
+    dem Bericht zufolge Namen, Adressen, E-Mail-Adressen, Telefonnummern und
+    Seriennummern der eingebauten Zähler sowie Aufnahmen der Zähler.
+    Zahlungsdaten und Bankverbindungen waren nach damaligem Kenntnisstand
+    nicht Teil der Daten. Netze BW riet Kunden zu Vorsicht bei unerwarteten
+    Kontaktaufnahmen.
+  en: >-
+    Media reported on 16 July 2026 that unknown persons had stolen data from
+    the IT systems of a service provider that installed modern electricity
+    meters in households in Baden-Württemberg on behalf of the grid operators
+    Netze BW and Stuttgart Netze. According to it-daily.net, which cites the
+    broadcaster SWR, both grid operators confirmed the attack; the attackers
+    gained access to customer records through a vulnerability in the service
+    provider's systems. According to the report, names, addresses, email
+    addresses, phone numbers and serial numbers of the installed meters as
+    well as images of the meters are affected. Payment data and bank details
+    were not part of the data according to the state of knowledge at the
+    time. Netze BW advised customers to be cautious about unexpected contact.
+disclosedOn: "2026-07-16"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Den Namen des Dienstleisters nennen die Quellen nicht; laut it-daily.net
+      hat er seinen Sitz im Raum München. it-daily.net spricht von Tausenden
+      betroffenen Haushalten, eine genaue Zahl und den Zeitpunkt des Angriffs
+      nennen die Quellen nicht. Die Netzbetreiber selbst wurden dem Bericht
+      zufolge nicht direkt angegriffen. Eine eigene Veröffentlichung von Netze
+      BW oder Stuttgart Netze und der Bericht des SWR wurden bei der Prüfung
+      nicht geöffnet; vom Artikel der Stuttgarter Zeitung war nur der Vorspann
+      zugänglich.
+    en: >-
+      The sources do not name the service provider; according to it-daily.net
+      it is based in the Munich area. it-daily.net speaks of thousands of
+      affected households; the sources give neither an exact number nor the
+      time of the attack. According to the report, the grid operators
+      themselves were not attacked directly. No publication by Netze BW or
+      Stuttgart Netze and not the SWR report were opened during the review;
+      only the lead of the Stuttgarter Zeitung article was accessible.
+sources:
+  - title: "Kundendaten von Netze BW und Stuttgart Netze abgeflossen"
+    publisher: it-daily.net
+    url: https://www.it-daily.net/shortnews/kundendaten-netze-bw-stuttgart-netze
+    kind: media
+    publishedOn: "2026-07-16"
+    accessedOn: "2026-12-13"
+  - title: "Bei Stuttgart Netze und Netze BW: „Massiver Vertrauensverlust“: Stromkunden nach Hackerangriff verunsichert"
+    publisher: Stuttgarter Zeitung
+    url: https://www.stuttgarter-zeitung.de/lokales/stuttgart/bei-stuttgart-netze-und-netze-bw-massiver-vertrauensverlust-stromkunden-nach-hackerangriff-verunsichert-79307285.html
+    kind: media
+    publishedOn: "2026-07-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

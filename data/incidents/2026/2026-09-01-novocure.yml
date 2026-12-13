@@ -1,0 +1,73 @@
+id: 2026-09-01-novocure
+organization: novocure
+title:
+  de: Unbefugter Zugriff auf Informationssysteme von Novocure
+  en: Unauthorized access to information systems of Novocure
+summary:
+  de: >-
+    Das Onkologieunternehmen Novocure gab am 1. September 2026 in einer Meldung
+    an die US-Börsenaufsicht SEC bekannt, dass es Mitte August 2026 über eine
+    Tochtergesellschaft von einem unbefugten Zugriff auf einige seiner
+    Informationssysteme erfahren hat. Nach Angaben des Unternehmens wurden
+    interne Patienten-Identifikationsnummern aus mehr als 1.400
+    US-Patientendatensätzen offengelegt, ohne Namen oder andere
+    identifizierende Angaben, außerdem Daten von weniger als 50 weiteren
+    Patienten mit zusätzlichen identifizierenden Angaben sowie allgemeine
+    Kontaktdaten von medizinischen Leistungserbringern und Beschäftigten. Ein
+    Zugriff auf die medizinischen Behandlungsgeräte erfolgte laut Novocure
+    nicht, der Betrieb ist nicht beeinträchtigt. Laut Inside IT reklamierte
+    die Gruppe ShinyHunters den Angriff für sich; Novocure hat das nicht
+    bestätigt.
+  en: >-
+    The oncology company Novocure disclosed on 1 September 2026 in a filing
+    with the US Securities and Exchange Commission that in mid-August 2026 it
+    had learned, through a subsidiary, of unauthorized access to some of its
+    information systems. According to the company, internal patient
+    identification numbers from more than 1,400 US patient records were
+    exposed, without names or other identifying data, as well as data of fewer
+    than 50 other patients that included additional identifying information,
+    and general contact information of healthcare providers and employees.
+    According to Novocure, no access to its medical treatment devices was
+    obtained and operations are not compromised. According to Inside IT, the
+    group ShinyHunters claimed the attack; Novocure has not confirmed this.
+disclosedOn: "2026-09-01"
+occurred:
+  from: "2026-08"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Novocure nennt mehr als 1.400 US-Patientendatensätze und weniger als 50
+      weitere Patienten; genaue Zahlen und die Zahl der betroffenen
+      Beschäftigten nennt das Unternehmen nicht. Laut Inside IT sollen die
+      Angreifer ein 33 Gigabyte großes Archiv veröffentlicht haben. Novocure
+      erwartet nach eigenen Angaben derzeit keine wesentlichen finanziellen
+      Auswirkungen. Die SEC-Meldung nennt als Sitz der Hauptverwaltung St.
+      Helier (Jersey); Inside IT nennt Baar im Kanton Zug als Hauptsitz.
+    en: >-
+      Novocure states more than 1,400 US patient records and fewer than 50
+      other patients; the company gives no exact figures and no number of
+      affected employees. According to Inside IT, the attackers are said to
+      have published a 33-gigabyte archive. Novocure says it does not
+      currently expect a material financial impact. The SEC filing gives St.
+      Helier (Jersey) as the address of the principal executive offices;
+      Inside IT names Baar in the canton of Zug as the headquarters.
+actor:
+  name: ShinyHunters
+  attributedBy: ShinyHunters (own claim), as reported by Inside IT
+sources:
+  - title: "Form 8-K (Item 8.01 Other Events)"
+    publisher: Novocure
+    url: https://www.sec.gov/Archives/edgar/data/1645113/000164511326000065/nvcr-20260901.htm
+    kind: organization
+    publishedOn: "2026-09-01"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff legt Patientendaten bei Novocure offen"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/cyberangriff-legt-patientendaten-bei-novocure-offen-20260902
+    kind: media
+    publishedOn: "2026-09-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

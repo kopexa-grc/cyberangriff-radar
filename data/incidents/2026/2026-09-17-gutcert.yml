@@ -1,0 +1,84 @@
+id: 2026-09-17-gutcert
+organization: gutcert
+title:
+  de: Unbefugter Zugriff auf IT-Systeme der GUTcert und Diebstahl von rund 640 GB Daten
+  en: Unauthorized access to GUTcert IT systems and theft of about 640 GB of data
+summary:
+  de: >-
+    Die Berliner Zertifizierungsstelle GUTcert teilte mit, dass sich
+    unbekannte Dritte am 5. September 2026 unbefugt Zugriff auf Teile ihrer
+    IT-Systeme verschafft und vom 6. bis 9. September 2026 rund 640 GB Daten
+    entwendet haben. Nach Angaben des Unternehmens wurde der Angriff in der
+    Nacht vom 9. auf den 10. September bemerkt; möglicherweise betroffen sind
+    Daten aus internen Projektablagen, darunter Auditberichte und
+    Auditnachweise von Kunden, sowie Daten von Mitarbeitenden. Am 12.
+    September ging ein erster Erpressungsversuch ein, auf den GUTcert nicht
+    einging; ab dem 20. September schrieben die Erpresser auch Kunden,
+    Auditoren und Mitarbeitende an. Kunden wurden am 14. September
+    informiert, die öffentliche Informationsseite ging am 17. September 2026
+    online. Der Energieversorger Entega teilte laut Medienberichten am 24.
+    September 2026 mit, dass bei GUTcert liegende Daten des Unternehmens
+    betroffen sein könnten.
+  en: >-
+    The Berlin certification body GUTcert announced that unknown third
+    parties gained unauthorized access to parts of its IT systems on 5
+    September 2026 and took about 640 GB of data between 6 and 9 September
+    2026. According to the company, the attack was noticed in the night from
+    9 to 10 September; data from internal project storage, including audit
+    reports and audit evidence of customers, as well as employee data may be
+    affected. A first extortion attempt arrived on 12 September, which
+    GUTcert did not respond to; from 20 September the extortionists also
+    wrote to customers, auditors and employees. Customers were informed on 14
+    September, and the public information page went online on 17 September
+    2026. According to media reports, the energy supplier Entega announced on
+    24 September 2026 that its data held by GUTcert may be affected.
+disclosedOn: "2026-09-17"
+occurred:
+  from: "2026-09-05"
+  to: "2026-09-10"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      GUTcert nennt rund 640 GB entwendete Daten; die Zahl ist gerundet.
+      Welche Unternehmen und Datensätze betroffen sind, wurde nach Angaben
+      von GUTcert noch forensisch untersucht. Die Arbeitsfähigkeit war nach
+      Angaben des Unternehmens sichergestellt. Weitere Erpressungs-E-Mails
+      gingen laut GUTcert bis zum 7. Oktober 2026 ein, teils mit
+      Download-Links zu entwendeten Daten; das Unternehmen erklärte, den
+      Forderungen nicht nachzukommen. Wie der Zugriff gelang, nennt die
+      Mitteilung nicht.
+    en: >-
+      GUTcert states about 640 GB of data taken; the figure is rounded.
+      According to GUTcert, which companies and data sets are affected was
+      still under forensic review. According to the company, its ability to
+      operate was ensured. According to GUTcert, further extortion emails
+      arrived until 7 October 2026, some with download links to stolen data;
+      the company said it would not meet the demands. The statement does not
+      say how access was gained.
+related:
+  - organization: entega
+    role: customer
+sources:
+  - title: "Aktuelle Informationen zum Hackerangriff auf die GUTcert am 05.09.2026"
+    publisher: GUTcert
+    url: https://www.gut-cert.de/de/service/sicherheitsvorfall
+    kind: organization
+    publishedOn: "2026-09-17"
+    accessedOn: "2026-12-13"
+  - title: "Hackerangriff auf die GUTcert; Kundendaten abgeflossen – ein KRITIS-Problem?"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/09/20/hackerangriff-auf-die-gutcert-kundendaten-abgeflossen/
+    kind: media
+    publishedOn: "2026-09-20"
+    accessedOn: "2026-12-13"
+  - title: "Cybervorfälle: Flink (Lieferservice), Entega (Energieversorger), Cleanfix (Reinigungstechnik)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/09/26/cybervorfaelle-flink-lieferservice-entega-energieversorger-cleanfix-reinigungstechnik/
+    kind: media
+    publishedOn: "2026-09-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

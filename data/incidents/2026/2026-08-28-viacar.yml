@@ -1,0 +1,97 @@
+id: 2026-08-28-viacar
+organization: viacar
+title:
+  de: Massenhafter automatisierter Abruf von Fahrzeughalterdaten aus dem eAutoIndex
+  en: Automated mass retrieval of vehicle holder data from eAutoIndex
+summary:
+  de: >-
+    Die Kantone Aargau, Luzern, Schaffhausen, Waadt und Zug teilten am 28.
+    August 2026 gemeinsam mit, dass Mitte August öffentlich zugängliche Daten
+    von Fahrzeughalterinnen und Fahrzeughaltern automatisiert über den
+    eAutoIndex abgerufen wurden. Nach Angaben der Kantone erfolgte der Abruf
+    über eine technische Schnittstelle, wobei Schutzmechanismen umgangen
+    wurden, die die Zahl der Abfragen begrenzen. Betroffen sind Kontrollschild,
+    Name und Adresse; gesperrte Daten sind nicht betroffen. Gegenüber der
+    Betreiberin des eAutoIndex und dem Kanton Waadt gab es
+    Erpressungsversuche. Die Kantone haben Anzeige erstattet oder angekündigt;
+    die Betreiberin, laut Aargauer Zeitung die Viacar AG in Aarau, führte
+    zusätzliche Zugriffsbeschränkungen ein.
+  en: >-
+    The cantons of Aargau, Lucerne, Schaffhausen, Vaud and Zug jointly
+    announced on 28 August 2026 that publicly accessible data of vehicle
+    holders had been retrieved automatically via eAutoIndex in mid-August.
+    According to the cantons, the retrieval took place through a technical
+    interface, bypassing protection mechanisms that limit the number of
+    queries. Licence plate number, name and address are affected; blocked data
+    is not affected. There were extortion attempts against the operator of
+    eAutoIndex and the canton of Vaud. The cantons have filed or announced
+    criminal complaints; the operator, according to Aargauer Zeitung Viacar AG
+    in Aarau, introduced additional access restrictions.
+disclosedOn: "2026-08-28"
+occurred:
+  from: "2026-08"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der abgerufenen Datensätze nennt keine Quelle; die Aargauer
+      Zeitung spricht von einer grossen Anzahl. Die Medienmitteilung der
+      Kantone nennt die Betreiberin nicht beim Namen; den Namen Viacar AG
+      nennt die Aargauer Zeitung. Laut Aargauer Zeitung legte der Täter nur
+      Musterdaten aus Luzern und Waadt vor; weil die Abfrage für alle Kantone
+      gleich funktioniert, gehen die Kantone davon aus, dass alle fünf
+      betroffen sind. Le Matin datiert den Abruf auf die Nacht vom 12. auf den
+      13. August 2026, nennt zusätzlich ungefähre Geburtsdaten und eine
+      Lösegeldforderung von mehreren tausend Franken und berichtet unter
+      Berufung auf den Walliser Boten, dass auch der Kanton Wallis betroffen
+      ist. Auf Forderungen wird nach Angaben der Kantone nicht eingegangen.
+    en: >-
+      No source states the number of records retrieved; Aargauer Zeitung
+      speaks of a large number. The cantons' media release does not name the
+      operator; the name Viacar AG is given by Aargauer Zeitung. According to
+      Aargauer Zeitung, the perpetrator presented only sample data from
+      Lucerne and Vaud; because the query works the same way for all cantons,
+      the cantons assume that all five are affected. Le Matin dates the
+      retrieval to the night of 12 to 13 August 2026, additionally mentions
+      approximate dates of birth and a ransom demand of several thousand
+      francs, and reports, citing Walliser Bote, that the canton of Valais is
+      also affected. According to the cantons, demands are not met.
+related:
+  - organization: kanton-aargau
+    role: customer
+  - organization: kanton-luzern
+    role: customer
+  - organization: kanton-schaffhausen
+    role: customer
+  - organization: kanton-waadt
+    role: customer
+  - organization: kanton-zug
+    role: customer
+sources:
+  - title: "Abfluss von Fahrzeughalterdaten: Kantone warnen vor möglichen Betrugsversuchen"
+    publisher: Kanton Zug
+    url: https://zg.ch/de/news/2026/August/Datenabfluss-Autoindex
+    kind: related-party
+    publishedOn: "2026-08-28"
+    accessedOn: "2026-12-13"
+  - title: "Fahrzeughalterdaten massenhaft abgerufen: Jetzt drohen täuschend echte Betrugsversuche"
+    publisher: Aargauer Zeitung
+    url: https://www.aargauerzeitung.ch/aargau/kanton-aargau/fahrzeughalterdaten-der-kantone-unrechtmaessig-abgerufen-ld.4224418
+    kind: media
+    publishedOn: "2026-08-28"
+    accessedOn: "2026-12-13"
+  - title: "«eAutoIndex» – Daten-Abruf: Fahrzeughalter in fünf Kantonen betroffen"
+    publisher: SRF
+    url: https://www.srf.ch/news/schweiz/eautoindex-daten-abruf-fahrzeughalter-in-fuenf-kantonen-betroffen
+    kind: media
+    publishedOn: "2026-08-28"
+    accessedOn: "2026-12-13"
+  - title: "Services des automobiles: Les cantons de Vaud et du Valais victimes d'une cyberattaque"
+    publisher: Le Matin
+    url: https://www.lematin.ch/story/services-des-automobiles-les-cantons-de-vaud-et-du-valais-victimes-d-une-cyberattaque-103624122
+    kind: media
+    publishedOn: "2026-08-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

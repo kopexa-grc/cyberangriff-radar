@@ -1,0 +1,83 @@
+id: 2026-05-07-appwork
+organization: appwork
+title:
+  de: Manipulierte Installer-Links auf der Website von JDownloader
+  en: Manipulated installer links on the JDownloader website
+summary:
+  de: >-
+    Angreifer änderten am 6. Mai 2026 über das Content-Management-System der
+    Website jdownloader.org mehrere Download-Links, sodass die Links
+    „Download Alternative Installer“ für Windows und der Link zum
+    Linux-Shell-Installer auf schädliche Dateien Dritter verwiesen. Nach
+    Angaben der Betreiber wurden sie am 7. Mai 2026 über Reddit auf das Problem
+    aufmerksam gemacht und schalteten den Server ab; in der Nacht vom 8. auf
+    den 9. Mai 2026 ging die Website wieder online. Die echten
+    Installationspakete, der integrierte Updater und Pakete aus anderen
+    Bezugsquellen waren nach Angaben der Betreiber nicht betroffen, ebenso
+    wenig der zugrunde liegende Server. Laut ComputerBase nannten die
+    Entwickler als Ursache eine ungepatchte Sicherheitslücke, über die sich
+    Zugriffsrechte ohne Authentifizierung ändern ließen.
+  en: >-
+    On 6 May 2026, attackers changed several download links via the content
+    management system of the website jdownloader.org so that the "Download
+    Alternative Installer" links for Windows and the link to the Linux shell
+    installer pointed to malicious third-party files. According to the
+    operators, they were alerted to the problem via Reddit on 7 May 2026 and
+    shut down the server; the website went back online in the night of 8 to 9
+    May 2026. According to the operators, the genuine installer packages, the
+    built-in updater and packages from other distribution channels were not
+    affected, nor was the underlying server. According to ComputerBase, the
+    developers named an unpatched vulnerability as the cause, through which
+    access rights could be changed without authentication.
+disclosedOn: "2026-05-07"
+occurred:
+  from: "2026-05-05"
+  to: "2026-05-07"
+attackTypes: [supply-chain, malware, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: false
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der Nutzer, die eine manipulierte Datei heruntergeladen haben,
+      nennt keine Quelle. Laut der Mitteilung der Betreiber testeten die
+      Angreifer ihr Vorgehen am 5. Mai 2026 gegen 23:55 Uhr UTC auf einer wenig
+      besuchten Seite und änderten die Links am 6. Mai gegen 00:01 Uhr UTC; der
+      Server wurde am 7. Mai um 17:24 Uhr UTC abgeschaltet. Ein Zugriff auf
+      personenbezogene Daten fand laut Mitteilung nicht statt. Heise online
+      beschreibt die Schaddateien als Python-basierten Fernzugriffstrojaner.
+    en: >-
+      No source states how many users downloaded a manipulated file. According
+      to the operators' notice, the attackers tested their approach on a
+      low-traffic page on 5 May 2026 at about 23:55 UTC and changed the links
+      on 6 May at about 00:01 UTC; the server was shut down on 7 May at 17:24
+      UTC. According to the notice, no personal data was accessed. Heise online
+      describes the malicious files as a Python-based remote access trojan.
+sources:
+  - title: "JDownloader website installer incident (May 2026)"
+    publisher: JDownloader
+    url: https://jdownloader.org/incident_8.5.2026.html
+    kind: organization
+    publishedOn: "2026-05-08"
+    accessedOn: "2026-12-13"
+  - title: "JDownloader verteilte Malware-Downloads"
+    publisher: heise online
+    url: https://www.heise.de/news/JDownloader-verteilte-Malware-Downloads-11288832.html
+    kind: media
+    publishedOn: "2026-05-11"
+    accessedOn: "2026-12-13"
+  - title: "Manipulierte Downloads: Website von JDownloader kompromittiert"
+    publisher: ComputerBase
+    url: https://www.computerbase.de/news/apps/manipulierte-downloads-website-von-jdownloader-kompromittiert-und-derzeit-offline.97262/
+    kind: media
+    publishedOn: "2026-05-08"
+    accessedOn: "2026-12-13"
+  - title: "Warnung: Die Webseite JDownloader ist kompromittiert worden"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/05/10/warnung-die-webseite-jdownloader-ist-kompromittiert-worden/
+    kind: media
+    publishedOn: "2026-05-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

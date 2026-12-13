@@ -1,0 +1,69 @@
+id: 2026-11-28-hazet-freak
+organization: hazet-freak
+title:
+  de: Unbefugter Zugriff auf das Shopsystem von hazet-freak.de und Abruf von Kundendaten
+  en: Unauthorized access to the shop system of hazet-freak.de and retrieval of customer data
+summary:
+  de: >-
+    Unbefugte verschafften sich zwischen dem 17. und dem 20. November 2026
+    Zugang zum Shopsystem des Werkzeug-Onlineshops hazet-freak.de, den die
+    Weiner GmbH & Co. KG aus Essen betreibt. Das geht aus einer
+    Kundeninformation des Betreibers vom 24. November 2026 hervor, die ein
+    Leser am 28. November 2026 in einem Kommentar in Borns IT- und
+    Windows-Blog wiedergab. Demnach wurden am 18. November 2026 Kundendaten aus
+    dem Shop abgerufen, und vom 18. bis zum 20. November 2026 wurde beim Besuch
+    des Shops ein Schadskript geladen, das ein gefälschtes CAPTCHA anzeigte.
+    Nach Angaben des Betreibers wurde der Shop vom Netz genommen, die
+    Passwörter aller Kundenkonten wurden zurückgesetzt und der Vorfall wurde
+    der zuständigen Datenschutzaufsichtsbehörde gemeldet.
+  en: >-
+    Unauthorized parties gained access to the shop system of the tool online
+    shop hazet-freak.de, operated by Weiner GmbH & Co. KG from Essen, between
+    17 and 20 November 2026. This is stated in a customer notice from the
+    operator dated 24 November 2026, which a reader reproduced on 28 November
+    2026 in a comment on Borns IT- und Windows-Blog. According to it, customer
+    data was retrieved from the shop on 18 November 2026, and from 18 to 20
+    November 2026 a malicious script that displayed a fake CAPTCHA was loaded
+    when the shop was visited. According to the operator, the shop was taken
+    offline, the passwords of all customer accounts were reset and the incident
+    was reported to the competent data protection supervisory authority.
+disclosedOn: "2026-11-28"
+occurred:
+  from: "2026-11-17"
+  to: "2026-11-20"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine öffentliche Stellungnahme des Betreibers lag nicht vor; die Angaben
+      stammen aus der Kundeninformation, die ein Leser in einem Kommentar in
+      Borns IT- und Windows-Blog wiedergab. Abgerufen wurden demnach Name,
+      E-Mail-Adresse, gegebenenfalls Telefonnummer, Kundennummer, Rechnungs-
+      und Lieferanschriften sowie Bestellungen mit Artikeln, Beträgen und
+      gewählter Zahlungsart. Passwörter sind nach Angaben des Betreibers nicht
+      betroffen, da sie nur als Hash gespeichert sind; Karten- und Kontonummern
+      sind nicht betroffen. Der Shop wird laut der Mitteilung auf einem neuen
+      System neu aufgebaut. Die Zahl der betroffenen Kunden und den Zugangsweg
+      nennt die Quelle nicht.
+    en: >-
+      No public statement by the operator was available; the information comes
+      from the customer notice that a reader reproduced in a comment on Borns
+      IT- und Windows-Blog. According to it, name, email address, phone number
+      where provided, customer number, billing and delivery addresses as well
+      as orders with items, amounts and chosen payment method were retrieved.
+      According to the operator, passwords are not affected because they are
+      stored only as hashes; card and account numbers are not affected.
+      According to the notice, the shop is being rebuilt on a new system. The
+      source does not state the number of affected customers or how access was
+      gained.
+sources:
+  - title: "Sammelbeitrag: Sicherheits-News zum 27.11.2026"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/27/sammelbeitrag-sicherheits-news-zum-27-11-2026/
+    kind: media
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

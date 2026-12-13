@@ -1,0 +1,76 @@
+id: 2026-04-23-gemeinde-vetroz
+organization: gemeinde-vetroz
+title:
+  de: Cyberangriff auf einen IT-Dienstleister der Gemeinde Vétroz
+  en: Cyberattack on an IT service provider of the municipality of Vétroz
+summary:
+  de: >-
+    Die Walliser Gemeinde Vétroz teilte in einer Medienmitteilung vom 23.
+    April 2026 mit, dass die Folgen eines Angriffs auf einen ihrer
+    IT-Dienstleister fast vollständig behoben sind. Die Verwaltung war nach
+    Angaben der Gemeinde rund zehn Tage lang beeinträchtigt; die
+    Dienstleistungen für die Bevölkerung stehen wieder zur Verfügung, an den
+    Zahlungs- und Fakturierungsfunktionen wurde noch gearbeitet. Nach Angaben
+    der Gemeinde hat sich die Gruppe Akira zu dem Angriff bekannt. Die Systeme
+    wurden aus Sicherungskopien wiederhergestellt. Ob Dritte Kenntnis von
+    Daten erlangt haben, ließ sich nach Angaben der Gemeinde noch nicht
+    feststellen. Die Gemeinde meldete den Vorfall dem kantonalen
+    Datenschutzbeauftragten und dem Bundesamt für Cybersicherheit und reichte
+    Strafanzeige bei der Bundesanwaltschaft ein.
+  en: >-
+    The municipality of Vétroz in the canton of Valais announced in a press
+    release dated 23 April 2026 that the consequences of an attack on one of
+    its IT service providers had been almost completely resolved. According to
+    the municipality, the administration was impaired for about ten days;
+    services for residents are available again, while work on the payment and
+    invoicing functions was still ongoing. According to the municipality, the
+    Akira group claimed the attack. The systems were restored from backups.
+    According to the municipality, it could not yet be established whether
+    third parties gained knowledge of data. The municipality reported the
+    incident to the cantonal data protection officer and the National Cyber
+    Security Centre and filed a criminal complaint with the Office of the
+    Attorney General of Switzerland.
+disclosedOn: "2026-04-23"
+attackTypes: [ransomware]
+vector: third-party
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Den Namen des IT-Dienstleisters und den Zeitpunkt des Angriffs nennen
+      die Quellen nicht. Die Gemeinde beschreibt Akira als Gruppe, die für
+      Ransomware-Angriffe bekannt ist; eine Verschlüsselung oder eine
+      Lösegeldforderung in diesem Fall bestätigt die Mitteilung nicht. Nach
+      ersten Analysen könnten nach Angaben der Gemeinde höchstens die Daten
+      von etwa zwei Tagen verloren sein; E-Mails der vorangegangenen rund
+      fünfzehn Tage sind möglicherweise nicht angekommen. Laut Netzwoche
+      erschien die Mitteilung vom 23. April rund zehn Tage nach Bekanntwerden
+      des Angriffs; eine frühere Mitteilung der Gemeinde liegt nicht vor.
+    en: >-
+      The sources do not state the name of the IT service provider or the
+      time of the attack. The municipality describes Akira as a group known
+      for ransomware attacks; the press release does not confirm encryption
+      or a ransom demand in this case. According to the municipality, first
+      analyses indicate that at most the data of about two days may have been
+      lost; emails from the preceding fifteen days or so may not have
+      arrived. According to Netzwoche, the press release of 23 April appeared
+      about ten days after the attack became known; an earlier statement by
+      the municipality is not available.
+actor:
+  name: Akira
+  attributedBy: Akira (own claim), according to the municipality of Vétroz
+sources:
+  - title: "Communiqué de presse – Cyberattaque contre la Municipalité de Vétroz"
+    publisher: Gemeinde Vétroz
+    url: https://vetroz.ch/communique-de-presse-cyberattaque-contre-la-municipalite-de-vetroz/
+    kind: organization
+    publishedOn: "2026-04-23"
+    accessedOn: "2026-12-13"
+  - title: "Walliser Gemeinde Vétroz erholt sich von einem Cyberangriff"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-04-27/walliser-gemeinde-vetroz-erholt-sich-von-einem-cyberangriff
+    kind: media
+    publishedOn: "2026-04-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

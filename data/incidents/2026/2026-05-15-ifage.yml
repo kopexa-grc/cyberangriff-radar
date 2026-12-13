@@ -1,0 +1,90 @@
+id: 2026-05-15-ifage
+organization: ifage
+title:
+  de: Abfluss von Personaldaten bei der Genfer Stiftung für Erwachsenenbildung Ifage
+  en: Exfiltration of staff data at the Geneva adult education foundation Ifage
+summary:
+  de: >-
+    Bei einem Angriff am 11. und 12. April 2026 auf die Genfer Stiftung für
+    Erwachsenenbildung Ifage wurden personenbezogene Daten aktueller und
+    ehemaliger Mitarbeitender entwendet. Die Stiftung bestätigte den Vorfall am
+    15. Mai 2026 gegenüber Keystone-ATS, nachdem die Tribune de Genève darüber
+    berichtet hatte. Nach Angaben der Stiftung wurden keine Systeme
+    verschlüsselt, der Betrieb lief weiter, und eine Lösegeldforderung ging
+    nicht ein; Lehrsysteme und Daten von Studierenden seien nicht betroffen.
+    Ifage meldete den Vorfall dem Eidgenössischen Datenschutz- und
+    Öffentlichkeitsbeauftragten und erstattete Strafanzeige. Im Juli 2026
+    teilte die Stiftung laut Keystone-ATS mit, dass auch Daten von Kunden,
+    Partnern und Lernenden entwendet wurden; laut Netzwoche veröffentlichte die
+    Gruppe Dragonforce im Juli einen Teil der Daten.
+  en: >-
+    In an attack on 11 and 12 April 2026 on the Geneva adult education
+    foundation Ifage, personal data of current and former employees was
+    stolen. The foundation confirmed the incident to Keystone-ATS on 15 May
+    2026 after the Tribune de Genève had reported on it. According to the
+    foundation, no systems were encrypted, operations continued and no ransom
+    demand was received; teaching systems and student data were not affected.
+    Ifage reported the incident to the Federal Data Protection and Information
+    Commissioner and filed a criminal complaint. In July 2026, according to
+    Keystone-ATS, the foundation announced that data of customers, partners
+    and learners had also been stolen; according to Netzwoche, the group
+    Dragonforce published part of the data in July.
+disclosedOn: "2026-05-15"
+occurred:
+  from: "2026-04-11"
+  to: "2026-04-12"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt keine Quelle. Laut Inside IT umfassen die
+      Daten unter anderem ärztliche Atteste, Angaben zur familiären Situation
+      sowie zu Betreibungen oder Verwaltungsstrafen. Der Angriff wurde am 13.
+      April 2026 entdeckt; aktuelle Mitarbeitende wurden Ende April informiert,
+      ehemalige laut Netzwoche am 9. Mai. Die später gemeldeten Daten von
+      Kunden, Partnern und Lernenden betreffen laut Mitteilung der Stiftung vor
+      allem den administrativen und geschäftlichen Austausch und die
+      Organisation der Kurse. Den Tag des ersten Berichts der Tribune de Genève
+      nennen die geöffneten Quellen nicht.
+    en: >-
+      No source states the number of people affected. According to Inside IT,
+      the data includes medical certificates, information on family
+      circumstances and on debt enforcement or administrative penalties. The
+      attack was detected on 13 April 2026; current employees were informed at
+      the end of April, former employees on 9 May according to Netzwoche. The
+      data of customers, partners and learners reported later mainly concerns
+      administrative and business exchanges and the organization of courses,
+      according to the foundation's statement. The sources opened do not give
+      the day of the first report by the Tribune de Genève.
+actor:
+  name: Dragonforce
+  attributedBy: Netzwoche (Veröffentlichung gestohlener Daten durch die Gruppe)
+sources:
+  - title: "Genfer Erwachsenenbildung verliert sensible Daten bei Cyberangriff"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/genfer-erwachsenenbildung-verliert-sensible-daten-bei-cyberangriff-20260515
+    kind: media
+    publishedOn: "2026-05-15"
+    accessedOn: "2026-12-13"
+  - title: "IFAGE Genève victime d'une cyberattaque : données du personnel piratées"
+    publisher: La Télé (Keystone-ATS)
+    url: https://latele.ch/articles/la-fondation-ifage-a-geneve-victime-d-une-cyberattaque
+    kind: media
+    publishedOn: "2026-05-15"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattaque à l'Ifage : davantage de données de clients et apprenants concernées"
+    publisher: La Télé (Keystone-ATS)
+    url: https://latele.ch/articles/cyberattaque-contre-l-ifage-davantage-de-donnees-concernees
+    kind: media
+    publishedOn: "2026-07-24"
+    accessedOn: "2026-12-13"
+  - title: "Update: Datenabfluss bei Genfer Stiftung für Erwachsenenbildung schwerer als gedacht"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-05-18/genfer-stiftung-fuer-erwachsenenbildung-verliert-personaldaten
+    kind: media
+    publishedOn: "2026-05-18"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

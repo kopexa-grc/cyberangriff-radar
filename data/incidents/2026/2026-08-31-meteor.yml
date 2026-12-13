@@ -1,0 +1,72 @@
+id: 2026-08-31-meteor
+organization: meteor
+title:
+  de: Ransomware-Angriff auf den Dichtungshersteller Meteor
+  en: Ransomware attack on the sealing manufacturer Meteor
+summary:
+  de: >-
+    Unbekannte griffen nach Angaben der Meteor GmbH in der Nacht zum 11. August
+    2026 die IT-Systeme des Unternehmens an, verschlüsselten Daten mit einer
+    Schadsoftware und kopierten Daten. Die Angreifer drohen laut Unternehmen
+    damit, die Daten im Internet zu veröffentlichen. Betroffen sind nach
+    Angaben des Unternehmens Kunden- und Lieferantendaten, Personaldaten und
+    Informationen zu Geschäftspartnern. Meteor trennte die betroffenen Systeme
+    vom Netz, beauftragte IT-Forensiker, nahm Kontakt mit dem Landeskriminalamt
+    auf, erstattete Strafanzeige und meldete den Vorfall der
+    Landesbeauftragten für den Datenschutz Niedersachsen. Die Chronik von
+    integrisec führt das Unternehmen unter dem 31. August 2026 als Eintrag der
+    Gruppe Play auf deren Leak-Seite; die Mitteilung des Unternehmens trägt den
+    Stand 7. September 2026.
+  en: >-
+    According to Meteor GmbH, unknown attackers attacked the company's IT
+    systems in the night leading to 11 August 2026, encrypted data with
+    malware and copied data. According to the company, the attackers are
+    threatening to publish the data on the internet. According to the company,
+    customer and supplier data, personnel data and information on business
+    partners are affected. Meteor disconnected the affected systems from the
+    network, commissioned IT forensics specialists, contacted the state
+    criminal police office, filed a criminal complaint and reported the
+    incident to the State Commissioner for Data Protection of Lower Saxony.
+    The chronicle by integrisec lists the company under 31 August 2026 as an
+    entry of the Play group on its leak site; the company's notice is dated
+    as of 7 September 2026.
+disclosedOn: "2026-08-31"
+occurred:
+  from: "2026-08-11"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen, eine Forderung der Angreifer und Auswirkungen
+      auf den Betrieb nennt die Mitteilung nicht. Die Untersuchung war zum
+      Stand der Mitteilung nicht abgeschlossen. Individuell erreichbare
+      Betroffene schrieb das Unternehmen nach eigenen Angaben direkt an. Die
+      Mitteilung nennt die Angreifer nicht; die Zuordnung zu Play beruht auf
+      der Angabe der Gruppe, wie sie integrisec aufführt. Die Nachrichtenliste
+      des Unternehmens führt die Mitteilung unter dem 10. September 2026.
+    en: >-
+      The notice does not state the number of people affected, any demand by
+      the attackers or effects on operations. The investigation had not been
+      completed as of the date of the notice. According to the company, it
+      wrote directly to affected persons who could be reached individually.
+      The notice does not name the attackers; the attribution to Play rests on
+      the group's own claim as listed by integrisec. The company's news list
+      carries the notice under 10 September 2026.
+actor:
+  name: Play
+  attributedBy: Play (own claim on its leak site), as listed by integrisec
+sources:
+  - title: "Information zu einem IT-Sicherheitsvorfall bei der Meteor GmbH"
+    publisher: Meteor GmbH
+    url: https://meteor-group.com/de/news-post/cyber-angriff/
+    kind: organization
+    publishedOn: "2026-09-10"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriffe auf deutsche Unternehmen"
+    publisher: integrisec
+    url: https://integrisec.de/cyberangriffe/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

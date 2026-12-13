@@ -1,0 +1,53 @@
+id: 2026-09-26-cleanfix
+organization: cleanfix
+title:
+  de: Cyberangriff auf Cleanfix mit Abfluss von Kunden- und Lieferantendaten
+  en: Cyberattack on Cleanfix with theft of customer and supplier data
+summary:
+  de: >-
+    Borns IT- und Windows-Blog berichtete am 26. September 2026, dass der
+    Schweizer Reinigungstechnik-Hersteller Cleanfix seine Kunden zum 23.
+    September 2026 per E-Mail über einen Cybervorfall informiert hat. Demnach
+    erkannten die Überwachungssysteme des IT-Dienstleisters einen
+    Angriffsversuch, blockierten ihn und isolierten die betroffenen Systeme;
+    eine Löschung von Sicherungsdaten und eine Verschlüsselung der IT-Systeme
+    seien verhindert worden. Die Untersuchung ergab dem Bericht zufolge, dass
+    Daten von Partnern, Kunden und Lieferanten abgeflossen sind und auf einen
+    externen Server übertragen wurden. Laut der E-Mail wurden die zuständigen
+    Datenschutzbehörden informiert und die Polizei eingeschaltet.
+  en: >-
+    Borns IT- und Windows-Blog reported on 26 September 2026 that the Swiss
+    cleaning technology manufacturer Cleanfix had informed its customers by
+    email as of 23 September 2026 about a cyber incident. According to the
+    report, the monitoring systems of the IT service provider detected an
+    attempted attack, blocked it and isolated the affected systems; deletion
+    of backup data and encryption of the IT systems were prevented. According
+    to the report, the investigation found that data of partners, customers
+    and suppliers was exfiltrated and transferred to an external server.
+    According to the email, the competent data protection authorities were
+    informed and the police were involved.
+disclosedOn: "2026-09-26"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind laut dem Bericht Kontaktdaten (Namen, Adressen,
+      Telefonnummern), Verträge, Bankdaten (IBAN), Bestellhistorien und
+      gespeicherte E-Mails. Die Zahl der Betroffenen und den Zeitpunkt des
+      Angriffs nennt die Quelle nicht. Eine öffentliche Mitteilung des
+      Unternehmens lag nicht vor.
+    en: >-
+      According to the report, contact data (names, addresses, phone numbers),
+      contracts, bank data (IBAN), order histories and stored emails are
+      affected. The source does not state the number of people affected or the
+      time of the attack. No public statement by the company was available.
+sources:
+  - title: "Cybervorfälle: Flink (Lieferservice), Entega (Energieversorger), Cleanfix (Reinigungstechnik)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/09/26/cybervorfaelle-flink-lieferservice-entega-energieversorger-cleanfix-reinigungstechnik/
+    kind: media
+    publishedOn: "2026-09-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

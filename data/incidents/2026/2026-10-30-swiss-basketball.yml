@@ -1,0 +1,72 @@
+id: 2026-10-30-swiss-basketball
+organization: swiss-basketball
+title:
+  de: Veröffentlichung von Personendaten aus einem Extranet des Schweizer Basketballverbands
+  en: Publication of personal data from an extranet of the Swiss basketball federation
+summary:
+  de: >-
+    Ein Forennutzer mit dem Pseudonym „Venus1337“ veröffentlichte am 30. Oktober
+    2026 in einem Hackerforum Daten, die nach seinen Angaben aus einem Extranet
+    des Schweizer Basketballverbands Swiss Basketball stammen, wie die Plattform
+    Frenchbreaches am selben Tag berichtete. Frenchbreaches wertete 96.252
+    Datensätze aus, darunter 52.344 Spielerprofile mit Namen, Geburtsdaten,
+    Kontaktdaten und teilweise AHV-Nummern. Laut Frenchbreaches bestätigte der
+    Verband einen Sicherheitsvorfall, der Personendaten seiner Lizenzierten
+    über die Plattform Basketplan betrifft. Nach einem Bericht von
+    SwissCybersecurity.net vom 3. November 2026 meldete der Verband den Vorfall
+    dem Bundesamt für Cybersicherheit und arbeitet mit IT-Dienstleistern und
+    Behörden zusammen.
+  en: >-
+    A forum user with the pseudonym "Venus1337" published data on a hacker
+    forum on 30 October 2026 which, according to the user, comes from an
+    extranet of the Swiss basketball federation Swiss Basketball, as the
+    platform Frenchbreaches reported on the same day. Frenchbreaches analysed
+    96,252 records, including 52,344 player profiles with names, dates of
+    birth, contact details and in some cases AHV numbers. According to
+    Frenchbreaches, the federation confirmed a security incident affecting
+    personal data of its licence holders via the platform Basketplan.
+    According to a report by SwissCybersecurity.net of 3 November 2026, the
+    federation reported the incident to the Federal Office for Cybersecurity
+    and is working with IT service providers and authorities.
+disclosedOn: "2026-10-30"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  recordsAffected: 96252
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von 96.252 Datensätzen stammt aus der Auswertung von
+      Frenchbreaches und entspricht nicht der Zahl der betroffenen Personen,
+      da eine Person in mehreren Dateien vorkommen kann. Davon entfallen
+      52.344 auf Lizenzierte, 5.696 auf Trainer, 1.523 auf Schiedsrichter und
+      36.689 auf Buchhaltung und Lizenzen; 21.648 Datensätze tragen
+      Geburtsdaten von Minderjährigen. Passwörter und Zahlungsdaten sind nach
+      bisherigem Kenntnisstand nicht betroffen. Wann und auf welchem Weg der
+      Zugriff erfolgte, nennt keine Quelle. Eine eigene Mitteilung des Verbands
+      lag nicht vor; seine Angaben sind über Frenchbreaches und
+      SwissCybersecurity.net wiedergegeben.
+    en: >-
+      The figure of 96,252 records comes from the analysis by Frenchbreaches
+      and does not equal the number of people affected, because one person can
+      appear in several files. Of these, 52,344 relate to licence holders,
+      5,696 to coaches, 1,523 to referees and 36,689 to accounting and
+      licences; 21,648 records carry dates of birth of minors. According to
+      current knowledge, passwords and payment data are not affected. No
+      source states when and how the access took place. No statement published
+      by the federation itself was available; its statements are relayed by
+      Frenchbreaches and SwissCybersecurity.net.
+sources:
+  - title: "Hacker stiehlt Daten des Schweizer Basketballverbands"
+    publisher: SwissCybersecurity.net
+    url: https://www.swisscybersecurity.net/news/2026-11-03/hacker-stiehlt-daten-des-schweizer-basketballverbands
+    kind: media
+    publishedOn: "2026-11-03"
+    accessedOn: "2026-12-13"
+  - title: "Fédération suisse de basketball piratée : les données de 52 000 licenciés et de milliers de mineurs exposées"
+    publisher: Frenchbreaches
+    url: https://frenchbreaches.com/alertes/federation-suisse-basketball-piratage-donnees-52000-licencies-mineurs-mvuxxch97tc2qxlgrdy
+    kind: researcher
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

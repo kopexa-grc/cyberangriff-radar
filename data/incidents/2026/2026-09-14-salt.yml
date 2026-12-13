@@ -1,0 +1,60 @@
+id: 2026-09-14-salt
+organization: salt
+title:
+  de: Möglicher Abfluss von Kundendaten über ein peripheres System von Salt
+  en: Possible leak of customer data via a peripheral system of Salt
+summary:
+  de: >-
+    Der Schweizer Telekommunikationsanbieter Salt informierte seine Kunden
+    laut Inside IT Ende der Woche vor dem 14. September 2026 per E-Mail über
+    einen möglichen Sicherheitsvorfall. Nach Angaben des Unternehmens gibt es
+    Hinweise auf die missbräuchliche Nutzung eines bestehenden Zugangs zu
+    einem peripheren System; Vor- und Nachname, Postadresse,
+    Mobiltelefonnummer, Geburtsdatum und E-Mail-Adresse könnten abgeflossen
+    sein. Einen Zugriff auf die Kernsysteme schloss Salt aus; Passwörter,
+    Bank- und Kundenverlaufsdaten seien nicht betroffen. Laut Inside IT war
+    Ende August 2026 in einem Hackerforum eine mutmassliche Datenbank von
+    Salt Mobile zum Verkauf angeboten worden.
+  en: >-
+    According to Inside IT, the Swiss telecommunications provider Salt
+    informed its customers by email at the end of the week before 14
+    September 2026 about a possible security incident. According to the
+    company, there are indications that an existing access to a peripheral
+    system was misused; first and last names, postal addresses, mobile phone
+    numbers, dates of birth and email addresses may have been exfiltrated.
+    Salt ruled out access to its core systems and said passwords, bank data
+    and customer history data were not affected. According to Inside IT, a
+    purported Salt Mobile database had been offered for sale in a hacker forum
+    at the end of August 2026.
+disclosedOn: "2026-09-14"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Salt nennt laut den Berichten keine Zahl betroffener Kunden und spricht
+      von einem möglichen Abfluss. Das von SOCRadar gefundene Angebot in einem
+      Hackerforum nennt mehr als 1,09 Millionen Einträge; die Echtheit ist
+      nicht bestätigt, und einen Zusammenhang mit der Mitteilung von Salt
+      stellt das Unternehmen in den Berichten nicht her. Den Zeitpunkt des
+      Zugriffs nennen die Quellen nicht.
+    en: >-
+      According to the reports, Salt gives no number of affected customers and
+      speaks of a possible leak. The offer in a hacker forum found by SOCRadar
+      states more than 1.09 million entries; its authenticity is not
+      confirmed, and in the reports the company does not link it to its
+      notice. The sources do not state when the access took place.
+sources:
+  - title: "Salt warnt vor möglichem Datenleck"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/salt-warnt-vor-moeglichem-datenleck-20260914
+    kind: media
+    publishedOn: "2026-09-14"
+    accessedOn: "2026-12-13"
+  - title: "Salt meldet möglichen Sicherheitsvorfall"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-09-15/salt-meldet-moeglichen-sicherheitsvorfall
+    kind: media
+    publishedOn: "2026-09-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

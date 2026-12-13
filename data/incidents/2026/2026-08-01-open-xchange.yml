@@ -1,0 +1,67 @@
+id: 2026-08-01-open-xchange
+organization: open-xchange
+title:
+  de: Unbefugter Zugriff auf die Datenbank des OX-Community-Forums
+  en: Unauthorized access to the database of the OX community forum
+summary:
+  de: >-
+    Borns IT- und Windows-Blog berichtete am 1. August 2026 über eine
+    Benachrichtigung des Open-Xchange Security Teams an Nutzer des
+    Community-Forums forum.open-xchange.com und gab sie im Wortlaut wieder.
+    Danach nutzte ein Angreifer am 28. Juli 2026 eine Sicherheitslücke in der
+    Forensoftware aus, verschaffte sich Zugriff auf die Forendatenbank und
+    extrahierte die Benutzertabelle. Betroffen sind laut Benachrichtigung
+    Benutzername und Anzeigename, E-Mail-Adresse, IP-Adresse sowie technische
+    Profildaten und Einstellungen der Konten; Passwörter waren als
+    argon2id-Hashes mit individuellem Salt gespeichert. Das Forum wurde nach
+    diesen Angaben am 28. Juli 2026 vom Netz genommen und wird dauerhaft
+    stillgelegt, die zuständige Datenschutzaufsichtsbehörde wurde informiert.
+    Das Forum wurde laut Benachrichtigung getrennt von den Produkt- und
+    Kundensystemen betrieben; Hinweise auf weitere betroffene Systeme gibt es
+    danach nicht.
+  en: >-
+    Borns IT- und Windows-Blog reported on 1 August 2026 on a notification
+    sent by the Open-Xchange Security Team to users of the community forum
+    forum.open-xchange.com and reproduced its wording. According to it, an
+    attacker exploited a vulnerability in the forum software on 28 July 2026,
+    gained access to the forum database and extracted the user table.
+    According to the notification, username and display name, email address,
+    IP address as well as technical profile details and settings of the
+    accounts are affected; passwords were stored as argon2id hashes with an
+    individual salt. According to this information, the forum was taken
+    offline on 28 July 2026 and will be decommissioned permanently, and the
+    competent data protection supervisory authority was informed. According
+    to the notification, the forum was operated separately from the product
+    and customer systems; it states no indications that other systems were
+    affected.
+disclosedOn: "2026-08-01"
+occurred:
+  from: "2026-07-28"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Konten nennt die Benachrichtigung nicht, ebenso
+      wenig die eingesetzte Forensoftware. Betroffen sind laut
+      Benachrichtigung auch einige Sitzungskennungen, die für ungültig erklärt
+      wurden; Zahlungsdaten sind nicht betroffen. Die Benachrichtigung ging
+      einem Blogleser am 31. Juli 2026 zu; eine eigene öffentliche Mitteilung
+      des Unternehmens lag bei der Prüfung nicht vor.
+    en: >-
+      The notification does not state the number of affected accounts, nor the
+      forum software in use. According to the notification, some session
+      identifiers are also affected and were invalidated; payment data is not
+      affected. A blog reader received the notification on 31 July 2026; a
+      public statement of its own by the company was not available at the time
+      of review.
+sources:
+  - title: "Sicherheitsvorfall bei Open-Xchange (OX) Community/Forum"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/08/01/sicherheitsvorfall-bei-open-xchange-ox-community-forum/
+    kind: media
+    publishedOn: "2026-08-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,54 @@
+id: 2026-09-19-atlantic-hotels
+organization: atlantic-hotels
+title:
+  de: Schadcode auf den Websites der ATLANTIC Hotels
+  en: Malicious code on the websites of ATLANTIC Hotels
+summary:
+  de: >-
+    Am 18. September 2026 wurde auf Websites der ATLANTIC Hotels Schadcode
+    platziert, der Besuchern eine gefälschte Cloudflare-Prüfung anzeigte und
+    sie zum Ausführen eines PowerShell-Befehls aufforderte (ClickFix). Borns
+    IT- und Windows-Blog berichtete am 19. September nach einem Leserhinweis
+    darüber. Die Zech Group bestätigte dem Blog am 21. September einen
+    Angriff auf die Websites der ATLANTIC Hotels und erklärte am 24.
+    September, der Schadcode sei am 18. September um 14:13 Uhr festgestellt
+    worden. Nach Angaben des Unternehmens wurden alle Websites der ATLANTIC
+    Hotels offline genommen und waren am 21. September um 23 Uhr wieder
+    erreichbar; Daten von Gästen oder des Unternehmens seien nicht entwendet
+    worden.
+  en: >-
+    On 18 September 2026, malicious code was placed on websites of ATLANTIC
+    Hotels that showed visitors a fake Cloudflare check and prompted them to
+    run a PowerShell command (ClickFix). Borns IT- und Windows-Blog reported
+    on it on 19 September following a reader's tip. Zech Group confirmed an
+    attack on the ATLANTIC Hotels websites to the blog on 21 September and
+    stated on 24 September that the malicious code had been detected on 18
+    September at 14:13. According to the company, all ATLANTIC Hotels
+    websites were taken offline and were back online on 21 September at
+    23:00; no data of guests or of the company was stolen.
+disclosedOn: "2026-09-19"
+occurred:
+  from: "2026-09-18"
+attackTypes: [malware, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: false
+  note:
+    de: >-
+      Die Stellungnahmen der Zech Group sind nur im Blogbeitrag
+      wiedergegeben. Ob Rechner von Website-Besuchern betroffen sind, konnte
+      das Unternehmen nach eigenen Angaben nicht feststellen. Wie der
+      Schadcode auf die Websites gelangte, nennt die Quelle nicht.
+    en: >-
+      The statements by Zech Group are reproduced only in the blog post.
+      According to the company, it could not determine whether computers of
+      website visitors were affected. The source does not say how the
+      malicious code got onto the websites.
+sources:
+  - title: "Cybervorfall bei Atlantic Hotel-Gruppe (18.9.2026)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/09/19/cybervorfall-bei-atlantic-hotel-gruppe-18-9-2026/
+    kind: media
+    publishedOn: "2026-09-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

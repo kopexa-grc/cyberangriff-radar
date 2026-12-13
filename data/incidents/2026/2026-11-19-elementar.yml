@@ -1,0 +1,63 @@
+id: 2026-11-19-elementar
+organization: elementar
+title:
+  de: Cyberangriff auf den Laborgerätehersteller Elementar Analysensysteme
+  en: Cyberattack on the laboratory equipment manufacturer Elementar Analysensysteme
+summary:
+  de: >-
+    Die Elementar Analysensysteme GmbH aus Langenselbold teilte auf ihrer
+    Website mit, Ziel eines professionell koordinierten Cyberangriffs geworden
+    zu sein. Nach Angaben des Unternehmens wurden die Systeme isoliert und
+    vorsorglich heruntergefahren; Anfragen von Kunden und Lieferanten können
+    nur eingeschränkt bearbeitet werden. Ob und in welchem Umfang Daten
+    kompromittiert wurden, untersucht das Unternehmen nach eigenen Angaben
+    noch. Laut DeXpose bekannte sich die Gruppe Cloak am 19. November 2026 zu
+    einem Angriff auf Elementar und nannte 410 GB Daten.
+  en: >-
+    Elementar Analysensysteme GmbH, based in Langenselbold, stated on its
+    website that it had been the target of a professionally coordinated
+    cyberattack. According to the company, the systems were isolated and shut
+    down as a precaution; inquiries from customers and suppliers can be
+    processed only to a limited extent. According to the company, it is still
+    investigating whether and to what extent data was compromised. According to
+    DeXpose, the group Cloak claimed responsibility for an attack on Elementar
+    on 19 November 2026 and stated 410 GB of data.
+disclosedOn: "2026-11-19"
+attackTypes: [other]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Mitteilung des Unternehmens trägt kein Datum und nennt weder den
+      Zeitpunkt noch die Art des Angriffs. Der 19. November 2026 ist der Tag
+      der Bekennung von Cloak laut DeXpose und des Eintrags bei
+      Security-Insider. Die Angabe von 410 GB stammt von den Angreifern; einen
+      Datenabfluss hat das Unternehmen nicht bestätigt.
+    en: >-
+      The company's statement is undated and gives neither the time nor the
+      type of the attack. 19 November 2026 is the day of Cloak's claim
+      according to DeXpose and of the entry at Security-Insider. The figure of
+      410 GB comes from the attackers; the company has not confirmed that data
+      was taken.
+actor:
+  name: Cloak
+  attributedBy: Cloak (own claim), as reported by DeXpose
+sources:
+  - title: "Information on Cyber Attack"
+    publisher: Elementar Analysensysteme
+    url: https://www.elementar.com/en/elementar-academy/information
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Cloak Ransomware Attack on Elementar GmbH: A Detailed Overview"
+    publisher: DeXpose
+    url: https://www.dexpose.io/cloak-ransomware-attack-on-elementar-gmbh-a-detailed-overview/
+    kind: researcher
+    publishedOn: "2026-11-19"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriffe auf Unternehmen in Deutschland 2026"
+    publisher: Security-Insider
+    url: https://www.security-insider.de/cyberangriffe-auf-deutsche-unternehmen-2026-aktuell-a-a5a23f3399455167641a185a6f28549b/
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

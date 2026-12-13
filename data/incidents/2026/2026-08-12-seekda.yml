@@ -1,0 +1,83 @@
+id: 2026-08-12-seekda
+organization: seekda
+title:
+  de: Unbefugter Zugriff auf Reservierungsdaten von Hotels
+  en: Unauthorized access to hotel reservation data
+summary:
+  de: >-
+    Der Wiener Anbieter von Hotel-Buchungssoftware Seekda teilte am 12. August
+    2026 mit, am 11. August 2026 einen unbefugten Zugriff auf
+    Reservierungsdaten auf seiner Plattform festgestellt und den Zugriffsweg
+    noch am selben Tag geschlossen zu haben. Nach Angaben des Unternehmens
+    sind nur einzelne Unterkünfte betroffen; Kartennummern, Ablaufdaten,
+    Sicherheitscodes und Bankdaten sind nicht betroffen. Seekda informierte
+    nach eigenen Angaben die zuständigen Behörden und ließ den Vorfall von
+    einem externen Forensikunternehmen untersuchen. Laut ORF vom 28. August
+    2026 erhielten Gäste von Dutzenden Hotelbetrieben betrügerische E-Mails
+    und WhatsApp-Nachrichten mit Zahlungsaufforderungen. Blick berichtete am
+    5. September 2026, dass das Hotel Schweizerhof in Lenzerheide rund 10.000
+    Adressaten vor solchen Nachrichten warnte; SwissCybersecurity.net bringt
+    diesen Fall mit dem Vorfall bei Seekda in Verbindung.
+  en: >-
+    The Vienna-based provider of hotel booking software Seekda announced on 12
+    August 2026 that it had detected unauthorized access to reservation data
+    on its platform on 11 August 2026 and had closed the access channel the
+    same day. According to the company, only individual properties are
+    affected; card numbers, expiration dates, security codes and bank details
+    are not affected. Seekda says it informed the relevant authorities and had
+    the incident investigated by an external forensics firm. According to ORF
+    on 28 August 2026, guests of dozens of hotels received fraudulent emails
+    and WhatsApp messages with payment requests. Blick reported on 5 September
+    2026 that the Hotel Schweizerhof in Lenzerheide warned about 10,000
+    recipients of such messages; SwissCybersecurity.net links this case to the
+    incident at Seekda.
+disclosedOn: "2026-08-12"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Seekda nennt weder die Zahl der betroffenen Unterkünfte noch die der
+      Gäste und nicht, wie der Zugriff zustande kam. Festgestellt wurde der
+      Zugriff am 11. August 2026; die Österreichische Hotelvereinigung erhielt
+      laut ORF erste Meldungen bereits Ende Juli. Laut Blick meldeten im
+      August rund zwei Dutzend Hotels in Österreich der Datenschutzbehörde
+      Zugriffe auf ihre Systeme. Blick nennt den IT-Dienstleister nicht beim
+      Namen; die Zuordnung des Falls Schweizerhof zu Seekda stammt von
+      SwissCybersecurity.net.
+    en: >-
+      Seekda states neither the number of affected properties nor of guests,
+      nor how the access came about. The access was detected on 11 August
+      2026; according to ORF, the Austrian Hotel Association received first
+      reports as early as the end of July. According to Blick, about two dozen
+      hotels in Austria reported access to their systems to the data
+      protection authority in August. Blick does not name the IT provider; the
+      link between the Schweizerhof case and Seekda is made by
+      SwissCybersecurity.net.
+sources:
+  - title: "Sicherheitsvorfall – Kundeninformation"
+    publisher: Seekda
+    url: https://www.seekda.com/post/sicherheitsvorfall-kundeninformation/
+    kind: organization
+    publishedOn: "2026-08-12"
+    accessedOn: "2026-12-13"
+  - title: "Datenleck beschert Hotels Probleme"
+    publisher: ORF Salzburg
+    url: https://salzburg.orf.at/stories/3368859/
+    kind: media
+    publishedOn: "2026-08-28"
+    accessedOn: "2026-12-13"
+  - title: "Betrüger haben es auf Hotelgäste abgesehen"
+    publisher: Blick
+    url: https://www.blick.ch/wirtschaft/cyberangriffe-auf-buchungssysteme-betrueger-haben-es-auf-hotelgaeste-in-lenzerheide-abgesehen-id22237070.html
+    kind: media
+    publishedOn: "2026-09-05"
+    accessedOn: "2026-12-13"
+  - title: "Hotel in Lenzerheide warnt Gäste vor Phishing"
+    publisher: SwissCybersecurity.net
+    url: https://www.swisscybersecurity.net/news/2026-09-08/hotel-in-lenzerheide-warnt-gaeste-vor-phishing
+    kind: media
+    publishedOn: "2026-09-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

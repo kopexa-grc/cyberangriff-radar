@@ -1,0 +1,62 @@
+id: 2026-05-28-gtf-freese
+organization: gtf-freese
+title:
+  de: Ransomware-Angriff auf den Schiffsausrüster GTF Freese
+  en: Ransomware attack on the ship equipment maker GTF Freese
+summary:
+  de: >-
+    Der Bremer Schiffsausrüster GTF Freese bestätigte auf Anfrage von buten un
+    binnen einen Ransomware-Angriff; der Sender berichtete darüber am 28. Mai
+    2026. Nach Angaben des Unternehmens wurden Teile der IT-Infrastruktur
+    verschlüsselt und Notfallpläne aktiviert. Die Produktion sei wieder
+    arbeitsfähig, Kunden würden weiter beliefert, und die zuständigen Behörden
+    seien informiert. Die Gruppe Payload behauptet laut buten un binnen, 200
+    Gigabyte Firmendaten erbeutet zu haben, und drohte mit der
+    Veröffentlichung; ob Daten abgeflossen sind, ließ das Unternehmen offen.
+  en: >-
+    The Bremen ship equipment maker GTF Freese confirmed a ransomware attack
+    in response to an inquiry by buten un binnen; the broadcaster reported on
+    it on 28 May 2026. According to the company, parts of its IT
+    infrastructure were encrypted and emergency plans were activated. It said
+    production was able to work again, customers continued to be supplied, and
+    the competent authorities had been informed. According to buten un binnen,
+    the group Payload claims to have taken 200 gigabytes of company data and
+    threatened to publish it; the company left open whether data was
+    exfiltrated.
+disclosedOn: "2026-05-28"
+attackTypes: [ransomware]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Den Zeitpunkt des Angriffs nennt der Bericht nicht. Die Angabe von 200
+      Gigabyte stammt allein von den Angreifern; ob und wie viele Daten
+      abflossen, bleibt laut buten un binnen offen. Die Website des
+      Unternehmens war am Tag des Berichts nicht erreichbar. Die Chronik von
+      Integrisec führt die Veröffentlichung auf der Leak-Seite von Payload
+      unter dem 21. Mai 2026. Eine
+      eigene öffentliche Mitteilung des Unternehmens wurde nicht gefunden.
+    en: >-
+      The report does not state when the attack took place. The figure of 200
+      gigabytes comes solely from the attackers; according to buten un binnen,
+      it remains open whether and how much data was exfiltrated. The company's
+      website was not reachable on the day of the report. The Integrisec
+      chronicle dates the publication on the Payload leak site to 21 May 2026. No public
+      statement by the company itself was found.
+actor:
+  name: Payload
+  attributedBy: Payload (own claim on the darknet), as reported by buten un binnen
+sources:
+  - title: "Bremer Schiffsausrüster von Hackergruppe angegriffen"
+    publisher: buten un binnen
+    url: https://www.butenunbinnen.de/nachrichten/bremen-cyber-hacker-angriff-attacke-gtf-freese-100.html
+    kind: media
+    publishedOn: "2026-05-28"
+    accessedOn: "2026-12-13"
+  - title: "Hackerangriffe und Cyberangriffe auf Unternehmen in Deutschland 2026"
+    publisher: Integrisec
+    url: https://integrisec.de/cyberangriffe/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

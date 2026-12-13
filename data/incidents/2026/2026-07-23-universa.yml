@@ -1,0 +1,66 @@
+id: 2026-07-23-universa
+organization: universa
+title:
+  de: Abruf von Kundendaten der uniVersa durch einen Webcrawler
+  en: Retrieval of uniVersa customer data by a web crawler
+summary:
+  de: >-
+    Bei der uniVersa fehlte nach Angaben des Unternehmens am 7. Juli 2026
+    infolge einer IT-Umstellung vorübergehend eine Sicherheitseinstellung,
+    sodass für wenige Stunden ein Zugriff auf Daten eines Servers möglich war.
+    In dieser Zeit rief laut uniVersa ein automatisierter Webcrawler des
+    US-Unternehmens OpenAI Daten von dem Server ab, der dem Datenaustausch mit
+    Vertriebspartnern diente. Betroffen sind Namen und Anschriften sowie
+    Vertragsdaten wie Versicherungsnummern und Tarifinformationen, bei einem
+    Teil der Kunden auch Bankverbindungsdaten (IBAN und BIC). Gesundheits-,
+    Login- und Kreditkartendaten sowie die zentralen Verwaltungssysteme und
+    das Kundenportal sind nach Angaben des Unternehmens nicht betroffen. heise
+    online berichtete am 23. Juli 2026; das Bayerische Landesamt für
+    Datenschutzaufsicht bestätigte dort den Eingang einer Meldung.
+  en: >-
+    According to uniVersa, a security setting was temporarily missing on 7
+    July 2026 as a result of an IT changeover, so that data on a server could
+    be accessed for a few hours. During this time, according to uniVersa, an
+    automated web crawler of the US company OpenAI retrieved data from the
+    server, which was used for data exchange with sales partners. Names and
+    addresses as well as contract data such as policy numbers and tariff
+    information are affected, and for some customers also bank details (IBAN
+    and BIC). According to the company, health, login and credit card data as
+    well as the central administration systems and the customer portal are not
+    affected. heise online reported on 23 July 2026; the Bavarian State Office
+    for Data Protection Supervision confirmed there that it had received a
+    report.
+disclosedOn: "2026-07-23"
+occurred:
+  from: "2026-07-07"
+  to: "2026-07-07"
+attackTypes: [data-breach, unauthorized-access]
+vector: misconfiguration
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden nennt keine Quelle. Nach Angaben der
+      uniVersa hat OpenAI bestätigt, dass die Daten nicht für das Training
+      von KI-Modellen verwendet wurden; die uniVersa hat OpenAI zur Löschung
+      aufgefordert. Die Mitteilung der uniVersa trägt kein
+      Veröffentlichungsdatum.
+    en: >-
+      No source states the number of affected customers. According to
+      uniVersa, OpenAI has confirmed that the data was not used to train AI
+      models; uniVersa has asked OpenAI to delete the data. The notice by
+      uniVersa bears no publication date.
+sources:
+  - title: "Aktuelle Information über einen IT-Sicherheitsvorfall"
+    publisher: uniVersa
+    url: https://www.universa.de/blog/information-zu-einem-it-sicherheitsvorfall-bei-universa/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Datenschutzvorfall bei uniVersa: Crawler von OpenAI griff Daten ab"
+    publisher: heise online
+    url: https://www.heise.de/news/uniVersa-KI-Crawler-von-OpenAI-griff-Kundendaten-ab-11372741.html
+    kind: media
+    publishedOn: "2026-07-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,74 @@
+id: 2026-05-19-zuther-hautmann
+organization: zuther-hautmann
+title:
+  de: Unbefugter Zugriff auf interne IT-Systeme von Zuther+Hautmann
+  en: Unauthorized access to internal IT systems of Zuther+Hautmann
+summary:
+  de: >-
+    Der Fachhändler für Arzt- und Krankenhausbedarf und Homecare-Dienstleister
+    Zuther+Hautmann wurde laut Krankenhaus-IT Journal im Mai 2026 auf der
+    Leak-Seite der Ransomware-Gruppe Play geführt; darüber berichtete der
+    IT-Sicherheitsdienstleister Wasacon am 19. Mai 2026. Borns IT- und
+    Windows-Blog berichtete am 2. Juni 2026 über ein Kundenschreiben des
+    Unternehmens vom 27. Mai 2026, das dem Blog vorliegt. Danach wurde am 11.
+    Mai 2026 festgestellt, dass Angreifer in die internen IT-Systeme
+    eingedrungen waren. Nach Einschätzung des Unternehmens wurden Kontakt- und
+    Stammdaten, Vertragsdaten sowie Bank- und Abrechnungsdaten entwendet. Ein
+    Hinweis auf der Website nannte das Unternehmen am 2. Juni 2026 wegen
+    technischer Störungen weder telefonisch noch per E-Mail erreichbar.
+  en: >-
+    According to Krankenhaus-IT Journal, Zuther+Hautmann, a specialist dealer
+    for medical practice and hospital supplies and homecare provider, was
+    listed on the leak site of the ransomware group Play in May 2026; the IT
+    security provider Wasacon reported on this on 19 May 2026. Borns IT- und
+    Windows-Blog reported on 2 June 2026 on a customer letter from the company
+    dated 27 May 2026 that the blog holds. According to the letter, it was
+    discovered on 11 May 2026 that attackers had broken into the internal IT
+    systems. According to the company's assessment, contact and master data,
+    contract data, and bank and billing data were stolen. On 2 June 2026, a
+    notice on the website said the company could be reached neither by phone
+    nor by email because of technical disruptions.
+disclosedOn: "2026-05-19"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Festgestellt wurde der Vorfall laut Kundenschreiben am 11. Mai 2026; den
+      Zeitpunkt des Eindringens nennen die Quellen nicht. Eine Verschlüsselung
+      von Systemen bestätigt keine Quelle; Borns IT- und Windows-Blog vermutet
+      sie wegen der anhaltenden Störungen. Die Zahl der Betroffenen nennen die
+      Quellen nicht. Den Umfang der auf der Leak-Seite genannten Daten gibt
+      Breachsense laut Krankenhaus-IT Journal als unbekannt an.
+    en: >-
+      According to the customer letter, the incident was discovered on 11 May
+      2026; the sources do not state when the intrusion took place. No source
+      confirms an encryption of systems; Borns IT- und Windows-Blog suspects
+      it because of the ongoing disruptions. The sources do not state the
+      number of people affected. According to Krankenhaus-IT Journal,
+      Breachsense gives the volume of the data named on the leak site as
+      unknown.
+actor:
+  name: Play
+  attributedBy: Play (own claim on its leak site), as reported by Krankenhaus-IT Journal
+sources:
+  - title: "Sicherheits-News: Cybervorfall bei Zuther+Hautmann; Altersverifikation bei Yoti und in Linux; US-Zugriff auf Online-Konten"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/06/02/sicherheits-news-cybervorfall-bei-zutherhautmann-altersverifikation-bei-yoti-und-in-linux-us-zugriff-auf-online-konten/
+    kind: media
+    publishedOn: "2026-06-02"
+    accessedOn: "2026-12-13"
+  - title: "Datenleck bei Zuther+Hautmann: Gesundheitsbranche erneut Ziel von Cyberangriffen"
+    publisher: Krankenhaus-IT Journal
+    url: https://www.krankenhaus-it.de/item.5523/index.php
+    kind: media
+    publishedOn: "2026-06-05"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriffe auf Unternehmen in Deutschland 2026"
+    publisher: Security-Insider
+    url: https://www.security-insider.de/cyberangriffe-auf-deutsche-unternehmen-2026-aktuell-a-a5a23f3399455167641a185a6f28549b/
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"
