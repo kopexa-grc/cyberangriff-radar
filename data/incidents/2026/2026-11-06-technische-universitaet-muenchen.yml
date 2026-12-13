@@ -1,0 +1,59 @@
+id: 2026-11-06-technische-universitaet-muenchen
+organization: technische-universitaet-muenchen
+title:
+  de: Angriff auf das Portal myTUM und Abgriff von Passwörtern
+  en: Attack on the myTUM portal and capture of passwords
+summary:
+  de: >-
+    Die Technische Universität München (TUM) teilte am 6. November 2026 mit,
+    dass Unbekannte das Portal myTUM angegriffen und Passwörter für die
+    zentrale Anmeldung an TUM-Systemen erbeutet haben. Darunter befanden sich
+    nach Angaben der Universität die Zugangsdaten eines Systemverwalters für
+    TUMonline, mit denen die Angreifer TUMonline angriffen; die Universität
+    nahm das System daraufhin vom Netz. Möglicherweise konnten die Angreifer
+    auf Namen, private Anschriften und Geburtsdaten zugreifen, bei
+    Beschäftigten zudem auf dienstliche Kontaktdaten und bei Studierenden auf
+    Angaben zum Studium. Die TUM meldete den Vorfall dem Bayerischen
+    Landesbeauftragten für den Datenschutz und erstattete Strafanzeige. Am 9.
+    November 2026 ging TUMonline wieder in Betrieb.
+  en: >-
+    The Technical University of Munich (TUM) announced on 6 November 2026 that
+    unknown attackers had attacked the myTUM portal and captured passwords for
+    the central login to TUM systems. According to the university, these
+    included the credentials of a system administrator for TUMonline, which
+    the attackers used to attack TUMonline; the university then took the
+    system offline. The attackers may have been able to access names, private
+    addresses and dates of birth, for employees also official contact details
+    and for students information on their studies. TUM reported the incident
+    to the Bavarian State Commissioner for Data Protection and filed a
+    criminal complaint. TUMonline went back into operation on 9 November 2026.
+disclosedOn: "2026-11-06"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Erbeutet wurden nach Angaben der TUM Passwörter; der Zugriff auf weitere
+      personenbezogene Daten ist laut Mitteilung nur möglich, nicht bestätigt.
+      Betroffen sein können alle Personen, die sich bei myTUM angemeldet
+      haben; eine Zahl nennt die Universität nicht. Den Zeitpunkt des Angriffs
+      und den genauen Zeitpunkt der Abschaltung von TUMonline nennt die
+      Mitteilung nicht. Nach Auswertung der Protokolle geht die TUM davon aus,
+      dass keine weiteren Daten aus TUMonline betroffen sind.
+    en: >-
+      According to TUM, passwords were captured; access to further personal
+      data is only possible, not confirmed, according to the notice. All
+      persons who logged in to myTUM may be affected; the university gives no
+      number. The notice does not state the time of the attack or the exact
+      time TUMonline was taken offline. Based on the logs, TUM assumes that no
+      further data from TUMonline is affected.
+sources:
+  - title: "TUMonline läuft wieder - IT-Sicherheitsvorfall an der TUM"
+    publisher: Technische Universität München
+    url: https://www.tum.de/aktuelles/alle-meldungen/pressemitteilungen/details/it-sicherheitsvorfall-an-der-tum
+    kind: organization
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

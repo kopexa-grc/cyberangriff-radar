@@ -1,0 +1,66 @@
+id: 2026-10-04-nikkei-microsoft-365
+organization: nikkei
+title:
+  de: Übernahme eines Microsoft-365-Kontos und Versand gefälschter E-Mails
+  en: Takeover of a Microsoft 365 account and sending of spoofed emails
+summary:
+  de: >-
+    Der japanische Medienkonzern Nikkei teilte am 4. Oktober 2026 mit, dass
+    das Microsoft-365-Konto eines Beschäftigten Ziel eines Cyberangriffs war
+    und darüber rund 9.000 gefälschte E-Mails verschickt wurden. Nach Angaben
+    des Unternehmens hat sich vermutlich ein Dritter unbefugt eingeloggt. Die
+    E-Mails wurden am 30. September 2026 intern sowie an Informanten und
+    weitere Kontakte gesendet und führten auf schädliche Websites.
+    E-Mail-Adressen und Namen der Empfänger sowie Inhalte einzelner E-Mails
+    sind laut Nikkei vermutlich abgeflossen. Das Unternehmen änderte das
+    Passwort, bat die Empfänger um Löschung der E-Mails und meldete den
+    Vorfall der japanischen Datenschutzkommission.
+  en: >-
+    The Japanese media group Nikkei announced on 4 October 2026 that an
+    employee's Microsoft 365 account had been the target of a cyberattack and
+    that about 9,000 spoofed emails had been sent from it. According to the
+    company, a third party presumably logged in without authorization. The
+    emails were sent on 30 September 2026 internally and to news sources and
+    other contacts and led to malicious websites. According to Nikkei, email
+    addresses and names of the recipients and the content of some emails were
+    presumably leaked. The company changed the password, asked the recipients
+    to delete the emails and reported the incident to Japan's Personal
+    Information Protection Commission.
+disclosedOn: "2026-10-04"
+occurred:
+  from: "2026-09-30"
+attackTypes: [account-takeover, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Nikkei nennt rund 9.000 versandte E-Mails; die Zahl ist gerundet. Die
+      Zahl der betroffenen personenbezogenen Daten wurde zum Zeitpunkt der
+      Mitteilung noch untersucht. Seit der Passwortänderung wurden nach
+      Angaben des Unternehmens keine unbefugten Anmeldungen mehr festgestellt.
+      Wie die Angreifer Zugang erhielten, nennt die Mitteilung nicht. Am
+      selben Tag meldete Nikkei getrennt einen unbefugten Zugriff auf ein
+      Google-Workspace-Konto; ob beide Vorfälle zusammenhängen, sagt keine der
+      Mitteilungen.
+    en: >-
+      Nikkei states about 9,000 emails sent; the figure is rounded. The number
+      of personal data records affected was still under investigation at the
+      time of the notice. According to the company, no unauthorized logins
+      have been detected since the password change. The notice does not say
+      how the attackers gained access. On the same day, Nikkei separately
+      reported unauthorized access to a Google Workspace account; neither
+      notice says whether the two incidents are connected.
+sources:
+  - title: "サイバー攻撃による情報漏洩、不審メールの送信について"
+    publisher: Nikkei
+    url: https://www.nikkei.co.jp/nikkeiinfo/news/information/1554.html
+    kind: organization
+    publishedOn: "2026-10-04"
+    accessedOn: "2026-12-13"
+  - title: "日本経済新聞社社員の「マイクロソフト365」のアカウントにサイバー攻撃、悪性サイトに誘導するメールを送信"
+    publisher: ScanNetSecurity
+    url: https://scan.netsecurity.ne.jp/article/2026/10/07/56401.html
+    kind: media
+    publishedOn: "2026-10-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

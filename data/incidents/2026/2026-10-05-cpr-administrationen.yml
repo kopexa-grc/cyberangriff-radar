@@ -1,0 +1,69 @@
+id: 2026-10-05-cpr-administrationen
+organization: cpr-administrationen
+title:
+  de: Unbefugter Zugriff auf CPR-Daten von rund 8,8 Millionen registrierten Personen
+  en: Unauthorized access to CPR data of about 8.8 million registered persons
+summary:
+  de: >-
+    Das dänische Ministerium für Forschung, Bildung und Digitalisierung teilte
+    am 5. Oktober 2026 mit, dass Unbefugte Zugriff unter anderem auf Namen,
+    Adressen und CPR-Nummern von rund 8,8 Millionen im dänischen
+    Personenregister (CPR) registrierten Personen erlangt haben. Nach Angaben
+    des Ministeriums missbrauchten sie den rechtmäßigen Zugang eines dänischen
+    Unternehmens zur Abfrage von Daten im CPR-System; das Unternehmen nennt
+    das Ministerium nicht. Die CPR-Verwaltung wurde am Abend des 2. Oktober
+    2026 auf den Vorfall aufmerksam, die auffälligen Abfragen fanden im
+    September statt. Sie sperrte den Zugang des Unternehmens und meldete den
+    Vorfall der Datenschutzbehörde Datatilsynet; die Polizei ermittelt.
+    Personen mit Namens- und Adressschutz sind nach Angaben des Ministeriums
+    nicht betroffen.
+  en: >-
+    The Danish Ministry of Research, Education and Digitalisation announced on
+    5 October 2026 that unauthorized persons had obtained access to, among
+    other things, names, addresses and CPR numbers of about 8.8 million
+    persons registered in the Danish civil registration system (CPR).
+    According to the ministry, they misused a Danish company's lawful access
+    to search data in the CPR system; the ministry does not name the company.
+    The CPR administration became aware of the incident on the evening of 2
+    October 2026; the irregular lookups took place in September. It stopped
+    the company's access and reported the incident to the data protection
+    authority Datatilsynet; the police are investigating. According to the
+    ministry, persons with name and address protection are not affected.
+disclosedOn: "2026-10-05"
+occurred:
+  from: "2026-09"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Ministerium nennt rund 8,8 Millionen registrierte Personen,
+      darunter lebende, ausgewanderte und verstorbene; die Zahl ist gerundet.
+      Wer hinter dem Zugriff steht, ist laut den Quellen nicht bekannt. Laut
+      The Next Web liefen die Abfragen im September über zehn Tage.
+    en: >-
+      The ministry states about 8.8 million registered persons, including
+      living, emigrated and deceased persons; the figure is rounded. According
+      to the sources, it is not known who is behind the access. According to
+      The Next Web, the lookups ran for ten days in September.
+sources:
+  - title: "Omfattende uautoriseret adgang til borgeres CPR-oplysninger"
+    publisher: Forsknings-, Uddannelses- og Digitaliseringsministeriet
+    url: https://via.ritzau.dk/pressemeddelelse/15205753/omfattende-uautoriseret-adgang-til-borgeres-cpr-oplysninger
+    kind: authority
+    publishedOn: "2026-10-05"
+    accessedOn: "2026-12-13"
+  - title: "8,8 millioner CPR-numre kompromitteret"
+    publisher: Ingeniøren
+    url: https://ing.dk/artikel/88-millioner-cpr-numre-kompromitteret
+    kind: media
+    accessedOn: "2026-12-13"
+  - title: "Denmark's CPR breach: 14 million lookups in ten days, found through a bill"
+    publisher: The Next Web
+    url: https://thenextweb.com/news/denmark-cpr-breach-8-8-million-records
+    kind: media
+    publishedOn: "2026-10-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

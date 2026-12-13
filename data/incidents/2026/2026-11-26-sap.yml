@@ -1,0 +1,60 @@
+id: 2026-11-26-sap
+organization: sap
+title:
+  de: Berichte über unbefugten Zugriff auf die GitHub-Umgebung
+  en: Reports of unauthorized access to the GitHub environment
+summary:
+  de: >-
+    Der Spiegel berichtete am 26. November 2026 unter Berufung auf ein
+    internes Memo über einen Angriff auf die GitHub-Umgebung von SAP. Laut dem
+    Bericht erbeuteten die Angreifer Authentifizierungstoken von
+    Beschäftigten und nutzten sie, um auf GitHub gespeicherten Quellcode zu
+    kopieren und zu verändern. SAP erklärte laut Medienberichten, verdächtige
+    Aktivitäten festgestellt und die nötigen Maßnahmen zum Schutz der Kunden
+    ergriffen zu haben; Hinweise auf einen unbefugten Zugriff auf
+    Geschäftsdaten von Kunden gebe es nicht. Den Diebstahl der Token und die
+    Veränderung von Quellcode bestätigte das Unternehmen laut The Next Web
+    nicht.
+  en: >-
+    Der Spiegel reported on 26 November 2026, citing an internal memo, an
+    attack on SAP's GitHub environment. According to the report, the attackers
+    stole authentication tokens of employees and used them to copy and modify
+    source code stored on GitHub. According to media reports, SAP said it had
+    identified suspicious activity and taken the necessary measures to protect
+    its customers; there was no evidence of unauthorized access to customer
+    business data. According to The Next Web, the company did not confirm the
+    theft of the tokens or the modification of source code.
+disclosedOn: "2026-11-26"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Den Zeitpunkt des Angriffs und den betroffenen Umfang nennt keine
+      Quelle. Laut Help Net Security war am 30. November 2026 unklar, ob der
+      Vorfall eingedämmt ist und ob veränderter Code in ausgelieferte
+      Software gelangt ist. Das Handelsblatt berichtete laut Help Net
+      Security, SAP habe den Zugriff auf GitHub vorübergehend eingeschränkt,
+      automatisierte Entwicklungsprozesse angehalten und Schlüssel zur
+      Codesignatur ausgetauscht.
+    en: >-
+      No source states the time of the attack or the scope affected.
+      According to Help Net Security, it was unclear on 30 November 2026
+      whether the incident was contained and whether modified code had
+      reached released software. According to Help Net Security, Handelsblatt
+      reported that SAP temporarily limited access to GitHub, halted automated
+      development processes and rotated code-signing keys.
+sources:
+  - title: "SAP stays tight-lipped on breach of its GitHub environment"
+    publisher: Help Net Security
+    url: https://www.helpnetsecurity.com/2026/11/30/sap-breach-github/
+    kind: media
+    publishedOn: "2026-11-30"
+    accessedOn: "2026-12-13"
+  - title: "SAP confirms security incident after reported GitHub breach"
+    publisher: The Next Web
+    url: https://thenextweb.com/news/sap-security-incident-github-breach
+    kind: media
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

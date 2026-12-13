@@ -1,0 +1,54 @@
+id: 2026-12-10-dhl-group
+organization: dhl-group
+title:
+  de: Unbefugter Zugriff auf interne Informationen über zwei Benutzerkonten
+  en: Unauthorized access to internal information via two user accounts
+summary:
+  de: >-
+    DHL Group teilte am 10. Dezember 2026 mit, einen Datenzugriff unbefugter
+    Dritter auf zwei interne Benutzerkonten zu untersuchen. Über die
+    kompromittierten Konten wurde auf interne Informationen zugegriffen, die
+    heruntergeladen wurden. Nach Angaben des Unternehmens handelt es sich um
+    Daten geringer Kritikalität, die für nahezu alle im Unternehmen tätigen
+    Personen zugänglich sind, sowie um eine begrenzte Menge an Daten von
+    Geschäftskunden und Beschäftigten. Der Zugriff wurde unterbunden; der
+    operative Betrieb und die Dienstleistungen waren nicht beeinträchtigt.
+  en: >-
+    DHL Group announced on 10 December 2026 that it was investigating data
+    access by unauthorized third parties to two internal user accounts.
+    Internal information was accessed and downloaded via the compromised
+    accounts. According to the company, this involves data of low criticality
+    that is accessible to almost everyone working at the company, as well as a
+    limited amount of data on business customers and employees. The access was
+    stopped; operations and services were not affected.
+disclosedOn: "2026-12-10"
+attackTypes: [data-breach, account-takeover]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Mitteilung nennt weder den Zeitpunkt des Zugriffs noch die Zahl der
+      Betroffenen oder wie die beiden Konten kompromittiert wurden. Das
+      Unternehmen erklärt, den geltenden Meldepflichten nachzukommen und
+      Betroffene, soweit erforderlich, zu informieren.
+    en: >-
+      The statement gives neither the time of the access nor the number of
+      people affected or how the two accounts were compromised. The company
+      says it is complying with the applicable reporting obligations and is
+      informing those affected where required.
+sources:
+  - title: "Statement zu einem unbefugten Datenzugriff durch Dritte"
+    publisher: DHL Group
+    url: https://group.dhl.com/de/presse/pressemitteilungen/2026/statement-zu-einem-unbefugten-datenzugriff-durch-dritte.html
+    kind: organization
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "DHL meldet Datenzugriff: Unbefugte nutzen Mitarbeiterkonten"
+    publisher: it-daily.net
+    url: https://www.it-daily.net/shortnews/dhl-meldet-unbefugten-datenzugriff
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

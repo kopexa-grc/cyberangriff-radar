@@ -1,0 +1,83 @@
+id: 2026-10-14-offerz
+organization: offerz
+title:
+  de: Unbefugter Zugriff auf eine Testumgebung mit Bestelldaten
+  en: Unauthorized access to a test environment containing order data
+summary:
+  de: >-
+    Am 14. Oktober 2026 wurde bekannt, dass Unbekannte auf eine Testumgebung
+    des Schweizer Onlinehändlers Offerz zugegriffen haben, in der eine Kopie
+    der Bestelldaten des Onlineshops aus dem Januar 2026 lag. Nach Angaben
+    des Unternehmens erfolgte der Zugriff in der Nacht des 7. Oktober 2026
+    und wurde am Morgen des 9. Oktober 2026 entdeckt. Die Kopie enthielt
+    Bestellnummern, Namen, Adressen, E-Mail-Adressen, Mobilnummern,
+    IP-Adressen und die Art des Zahlungsmittels; laut Medienberichten sind
+    rund 115.000 Kundinnen und Kunden betroffen. Ob Daten abgeflossen sind,
+    kann Offerz nach eigenen Angaben nicht gesichert nachweisen. Das
+    Unternehmen meldete den Vorfall dem Eidgenössischen Datenschutz- und
+    Öffentlichkeitsbeauftragten und dem Bundesamt für Cybersicherheit und
+    kündigte eine Strafanzeige an.
+  en: >-
+    On 14 October 2026 it became known that unknown persons had accessed a
+    test environment of the Swiss online retailer Offerz that held a copy of
+    the online shop's order data from January 2026. According to the company,
+    the access took place on the night of 7 October 2026 and was discovered
+    on the morning of 9 October 2026. The copy contained order numbers,
+    names, addresses, email addresses, mobile numbers, IP addresses and the
+    type of payment method; according to media reports, about 115,000
+    customers are affected. Offerz says it cannot prove with certainty
+    whether data was taken. The company reported the incident to the Federal
+    Data Protection and Information Commissioner and the Federal Office for
+    Cybersecurity and announced a criminal complaint.
+disclosedOn: "2026-10-14"
+occurred:
+  from: "2026-10-07"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl von rund 115.000 Kundinnen und Kunden nennen Medienberichte;
+      sie ist gerundet und steht nicht in den FAQ des Unternehmens. Karten-
+      und Kontodaten sind laut Offerz nicht Teil der Kopie. Nach den FAQ mit
+      Stand 16. Oktober 2026 sind zusätzlich Protokolldateien aus September
+      bis Oktober 2026 betroffen, die Passwörter von Kundinnen und Kunden
+      enthielten, die sich zwischen dem 9. September und dem 9. Oktober 2026
+      eingeloggt haben; frühere Medienberichte nannten Passwörter als nicht
+      betroffen. Laut IT Reseller beauftragte Offerz am 13. Oktober 2026 das
+      Unternehmen Infoguard mit einer forensischen Untersuchung.
+    en: >-
+      The figure of about 115,000 customers comes from media reports; it is
+      rounded and does not appear in the company's FAQ. According to Offerz,
+      card and account data are not part of the copy. According to the FAQ as
+      of 16 October 2026, log files from September to October 2026 are also
+      affected, which contained passwords of customers who logged in between
+      9 September and 9 October 2026; earlier media reports stated that
+      passwords were not affected. According to IT Reseller, Offerz
+      commissioned the company Infoguard with a forensic investigation on 13
+      October 2026.
+sources:
+  - title: "Häufige Fragen zum Datenschutzvorfall"
+    publisher: Offerz
+    url: https://offerz.ch/information/datenschutz-faq-de
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Hackerangriff auf Offerz: 115'000 Kundendaten betroffen"
+    publisher: watson
+    url: https://www.watson.ch/wirtschaft/schweiz/521440293-hackerangriff-auf-offerz-115-000-kundendaten-betroffen
+    kind: media
+    publishedOn: "2026-10-14"
+    accessedOn: "2026-12-13"
+  - title: "Hackerangriff auf Offerz betrifft 115'000 Kunden"
+    publisher: IT Reseller
+    url: https://www.itreseller.ch/Artikel/106410/Hackerangriff_auf_Offerz_betrifft_115000_Kunden.html
+    kind: media
+    publishedOn: "2026-10-15"
+    accessedOn: "2026-12-13"
+  - title: "Offerz wird Opfer eines Hackerangriffs"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-10-16/offerz-wird-opfer-eines-hackerangriffs
+    kind: media
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

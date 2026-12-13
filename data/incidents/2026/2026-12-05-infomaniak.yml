@@ -1,0 +1,71 @@
+id: 2026-12-05-infomaniak
+organization: infomaniak
+title:
+  de: Unbefugter Download von Datenbank-Backups von Kundenwebsites
+  en: Unauthorized download of database backups of customer websites
+summary:
+  de: >-
+    Infomaniak teilte am 5. Dezember 2026 mit, dass seine Sicherheitssysteme am
+    4. Dezember 2026 einen unbefugten Download eines Teils der Sicherungskopien
+    von Datenbanken von Kundenwebsites erkannt haben. Die Kopien waren nach
+    Angaben des Unternehmens verschlüsselt, der Angriff erreichte jedoch einen
+    Teil des Backup-Schutzes einschließlich des Schlüssels. Der Download
+    beschränkte sich auf einen einzigen Backup-Server; potenziell betroffen
+    sind weniger als 0,2 Prozent aller Kunden. Laut Infomaniak wurde eine
+    bereits vor dem Angriff bestehende Schwachstelle mithilfe fortgeschrittener
+    KI-Werkzeuge gefunden und ausgenutzt; sie ist behoben. Die Zugangsdaten der
+    Infomaniak-Konten sind nicht betroffen, die gehosteten Websites waren zu
+    keinem Zeitpunkt unterbrochen.
+  en: >-
+    Infomaniak announced on 5 December 2026 that its security systems had
+    detected an unauthorized download of part of the backup copies of customer
+    website databases on 4 December 2026. According to the company, the copies
+    were encrypted, but the attack reached part of the backup protection,
+    including the key. The download was limited to a single backup server; less
+    than 0.2 percent of all customers are potentially affected. According to
+    Infomaniak, a vulnerability that already existed before the attack was
+    found and exploited with the help of advanced AI tools; it has been fixed.
+    The login credentials of Infomaniak accounts are not affected, and the
+    hosted websites were not interrupted at any time.
+disclosedOn: "2026-12-05"
+occurred:
+  from: "2026-12-04"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Infomaniak nennt weniger als 0,2 Prozent aller Kunden als potenziell
+      betroffen; ein Sprecher sprach laut Netzwoche von einigen hundert Konten.
+      Die Datenmenge nennen die Quellen nicht. Je nach Website können die
+      Datenbanken Personendaten oder Zugangsdaten von Nutzern enthalten. Die
+      betroffenen Kunden wurden nach Angaben des Unternehmens am Abend des 4.
+      Dezember 2026 per E-Mail informiert. Bis zum 7. Dezember 2026 stellte
+      Infomaniak weder eine Lösegeldforderung noch eine Veröffentlichung der
+      Daten fest.
+    en: >-
+      Infomaniak states that less than 0.2 percent of all customers are
+      potentially affected; according to Netzwoche, a spokesperson spoke of a
+      few hundred accounts. The sources do not state the volume of data.
+      Depending on the website, the databases may contain personal data or
+      login data of users. According to the company, the affected customers
+      were informed by email on the evening of 4 December 2026. As of 7
+      December 2026, Infomaniak had observed neither a ransom demand nor a
+      publication of the data.
+sources:
+  - title: "Incident de sécurité sur des sauvegardes de bases de données"
+    publisher: Infomaniak
+    url: https://infomaniakstatus.com/l1jPWM4PEW
+    kind: organization
+    publishedOn: "2026-12-05"
+    accessedOn: "2026-12-13"
+  - title: "Hacker erbeuten Datenbank-Backups von Infomaniak-Kunden"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-12-08/hacker-erbeuten-datenbank-backups-von-infomaniak-kunden
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

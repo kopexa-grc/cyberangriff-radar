@@ -1,0 +1,55 @@
+id: 2026-12-10-meet5
+organization: meet5
+title:
+  de: Abgriff von Kontodaten und Passwort-Hashes von Mitgliedern
+  en: Retrieval of account data and password hashes of members
+summary:
+  de: >-
+    Die Freizeitplattform Meet5 teilte in einem Sicherheitshinweis mit Stand vom
+    10. Dezember 2026 mit, dass Kriminelle am 6. und 7. Dezember 2026 ihre
+    Sicherheitsvorkehrungen umgehen konnten. Betroffen sind Profildaten sowie
+    nicht öffentliche Angaben wie E-Mail-Adresse, Geburtsdatum, Geschlecht,
+    zuletzt gespeicherter Standort und Geräteinformationen sowie
+    Passwort-Hashes. Nach Angaben des Unternehmens meldeten sich die Angreifer
+    außerdem bei einer kleinen Zahl von Konten an. Meet5 stellte den Vorfall am
+    8. Dezember 2026 fest, stoppte den Zugriff und schloss die Lücke.
+    Zahlungsdaten sind nach Angaben des Unternehmens nicht betroffen; es
+    informierte die Behörden und erstattete Strafanzeige.
+  en: >-
+    The leisure platform Meet5 announced in a security notice as of 10 December
+    2026 that criminals were able to circumvent its security measures on 6 and
+    7 December 2026. Profile data as well as non-public information such as
+    email address, date of birth, gender, last saved location and device
+    information, and password hashes are affected. According to the company,
+    the attackers also logged into a small number of accounts. Meet5 detected
+    the incident on 8 December 2026, stopped the access and closed the gap.
+    According to the company, payment data is not affected; it informed the
+    authorities and filed a criminal complaint.
+disclosedOn: "2026-12-10"
+occurred:
+  from: "2026-12-06"
+  to: "2026-12-07"
+attackTypes: [data-breach, unauthorized-access, account-takeover]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Gesamtzahl der Betroffenen nennt der Sicherheitshinweis nicht; die
+      Angreifer meldeten sich bei einer „kleinen Zahl von Konten“ an, deren
+      Passwörter am 8. Dezember 2026 zurückgesetzt wurden. Private Nachrichten
+      sind nur bei diesen Konten betroffen. Technische Einzelheiten
+      veröffentlicht das Unternehmen während der laufenden Ermittlungen nicht.
+    en: >-
+      The security notice does not give a total number of people affected; the
+      attackers logged into a "small number of accounts", whose passwords were
+      reset on 8 December 2026. Private messages are affected only for these
+      accounts. The company does not publish technical details while the
+      investigation is ongoing.
+sources:
+  - title: "Sicherheitshinweis"
+    publisher: Meet5
+    url: https://www.meet5.de/sicherheitshinweis
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,51 @@
+id: 2026-11-18-metro
+organization: metro
+title:
+  de: Unbefugter Zugriff auf Kundendaten in einem System für Kundenkonten
+  en: Unauthorized access to customer data in a system for customer accounts
+summary:
+  de: >-
+    Metro informierte Kunden in einer laut Borns IT- und Windows-Blog auf den
+    18. November 2026 datierten E-Mail über einen Sicherheitsvorfall. Nach
+    Angaben des Unternehmens wurden am 19. Oktober 2026 unberechtigte
+    Aktivitäten in einem zentralen System festgestellt, das die Anmeldung zu
+    METRO-Kundenkonten verwaltet. Ein unbefugter Dritter konnte auf eine
+    begrenzte Anzahl von Kundendatensätzen zugreifen und sie kopieren.
+    Betroffen sind Vor- und Nachname, E-Mail-Adresse und METRO-Kartennummer;
+    Passwörter und Zahlungsdaten sind nach Angaben des Unternehmens nicht
+    betroffen.
+  en: >-
+    Metro informed customers about a security incident in an email dated 18
+    November 2026 according to Borns IT- und Windows-Blog. According to the
+    company, unauthorized activity was detected on 19 October 2026 in a
+    central system that manages the login to METRO customer accounts. An
+    unauthorized third party was able to access and copy a limited number of
+    customer records. First and last name, email address and METRO card number
+    are affected; according to the company, passwords and payment data are not
+    affected.
+disclosedOn: "2026-11-18"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Kundendatensätze nennt Metro nicht. Wann der
+      Zugriff begann, nennt die E-Mail nicht; festgestellt wurde er am 19.
+      Oktober 2026.
+    en: >-
+      Metro does not state the number of affected customer records. The email
+      does not say when the access began; it was detected on 19 October 2026.
+sources:
+  - title: "Kundeninformation zu einem Sicherheitsvorfall"
+    publisher: Metro
+    url: "https://news.metro.de/ov?mailing=73JXYWX4-417PFC&m2u=73NQVSLQ-73JXYWX4-10KLEYT"
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Cybervorfälle bei DHL, Metro AG, bunny.net (CDN) – Teil 1"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/18/cybervorfaelle-bei-dhl-metro-ag-bunny-net-cdn-teil-1/
+    kind: media
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

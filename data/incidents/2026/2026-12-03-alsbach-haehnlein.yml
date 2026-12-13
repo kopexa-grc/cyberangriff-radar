@@ -1,0 +1,73 @@
+id: 2026-12-03-alsbach-haehnlein
+organization: alsbach-haehnlein
+title:
+  de: Ransomware-Angriff auf die Gemeindeverwaltung Alsbach-Hähnlein
+  en: Ransomware attack on the municipal administration of Alsbach-Hähnlein
+summary:
+  de: >-
+    Die Gemeinde Alsbach-Hähnlein im Kreis Darmstadt-Dieburg teilte am 3.
+    Dezember 2026 mit, Ziel eines Cyberangriffs geworden zu sein, bei dem
+    Daten auf ihren Computersystemen verschlüsselt wurden; technische
+    Störungen bestanden seit dem Vortag. Am 7. Dezember erklärte die Gemeinde,
+    es handle sich um einen Ransomware-Angriff, ein erheblicher Teil der Daten
+    sei verschlüsselt oder gelöscht, Hinweise auf einen Datenabfluss lägen
+    nicht vor. Am 11. Dezember 2026 teilte sie mit, dass nach Informationen
+    des Hessischen Innenministeriums und des Landeskriminalamts Daten in
+    großem Umfang entwendet wurden und zumindest teilweise im Darknet zu
+    finden sind, darunter personenbezogene Daten. Nach Angaben der Gemeinde
+    setzten die Täter eine Frist für eine Zahlungsforderung und drohten mit
+    der Veröffentlichung aller entwendeten Daten.
+  en: >-
+    The municipality of Alsbach-Hähnlein in the district of Darmstadt-Dieburg
+    announced on 3 December 2026 that it had become the target of a
+    cyberattack in which data on its computer systems was encrypted; technical
+    disruptions had existed since the previous day. On 7 December, the
+    municipality stated that it was a ransomware attack, that a considerable
+    part of the data had been encrypted or deleted and that there were no
+    indications of data exfiltration. On 11 December 2026, it announced that,
+    according to information from the Hessian Ministry of the Interior and the
+    State Criminal Police Office, data had been stolen on a large scale and
+    can at least in part be found on the darknet, including personal data.
+    According to the municipality, the perpetrators set a deadline for a
+    payment demand and threatened to publish all stolen data.
+disclosedOn: "2026-12-03"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der Bürgermeister spricht von mehreren Hundert Gigabyte an Daten. Welche
+      Daten genau betroffen sind, die Zahl der Betroffenen und die Höhe der
+      Forderung nennen die Quellen nicht. Der Bürgermeister erklärte am 7.
+      Dezember 2026, die Gemeinde werde nicht zahlen. Die Verwaltung konnte
+      Anliegen nicht oder nur eingeschränkt bearbeiten; das Bürgerbüro bot nur
+      einen Teil seiner Leistungen nach Terminvereinbarung an.
+    en: >-
+      The mayor speaks of several hundred gigabytes of data. The sources do
+      not state exactly which data is affected, the number of people affected
+      or the amount demanded. The mayor stated on 7 December 2026 that the
+      municipality would not pay. The administration could process requests
+      not at all or only to a limited extent; the citizens' office offered
+      only part of its services by appointment.
+sources:
+  - title: "Update vom 7. Dezember - Cyberangriff auf die Gemeindeverwaltung"
+    publisher: Gemeinde Alsbach-Hähnlein
+    url: https://www.alsbach-haehnlein.de/rathaus-service/aktuelles/neuigkeiten/1190/update-vom-7-dezember-cyberangriff-auf-die-gemeindeverwaltung
+    kind: organization
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff-Update: Personenbezogene Daten im Darknet"
+    publisher: Gemeinde Alsbach-Hähnlein
+    url: https://www.alsbach-haehnlein.de/rathaus-service/aktuelles/neuigkeiten/1192/cyberangriff-update-personenbezogene-daten-im-darknet
+    kind: organization
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf Verwaltung in Alsbach-Hähnlein"
+    publisher: hessenschau.de
+    url: https://www.hessenschau.de/panorama/cyberangriff-auf-alsbach-haehnlein-verwaltung-stark-eingeschraenkt-v1,cyberangriff-alsbach-haehnlein-100.html
+    kind: media
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,78 @@
+id: 2026-10-31-feratel
+organization: feratel
+title:
+  de: Abgriff von Gästedaten aus Buchungssystemen österreichischer Tourismusverbände
+  en: Retrieval of guest data from booking systems of Austrian tourism associations
+summary:
+  de: >-
+    Unbekannte haben Gästedaten aus den Buchungssystemen mehrerer
+    Tourismusverbände in Tirol, Salzburg und der Steiermark abgegriffen und für
+    betrügerische Nachrichten an Gäste verwendet. Der Innsbrucker
+    IT-Dienstleister Feratel, der die Buchungsplattformen betreibt, bestätigte
+    den Vorfall am 31. Oktober 2026 gegenüber dem ORF. Nach Angaben von Feratel
+    wurden die Daten nicht direkt aus den eigenen Systemen entwendet, sondern
+    über die Zugangsdaten eines externen Schnittstellenpartners abgerufen; die
+    Sicherheitslücke sei geschlossen. Betroffen sind laut den Berichten Namen,
+    Adressen, E-Mail-Adressen und Reisedaten, nicht aber Kreditkarten- und
+    Bankdaten. Die Datenschutzbehörde wurde informiert, interne und externe
+    Forensiker untersuchen den Vorfall.
+  en: >-
+    Unknown attackers retrieved guest data from the booking systems of several
+    tourism associations in Tyrol, Salzburg and Styria and used it for
+    fraudulent messages to guests. The Innsbruck-based IT service provider
+    Feratel, which operates the booking platforms, confirmed the incident to
+    the Austrian broadcaster ORF on 31 October 2026. According to Feratel, the
+    data was not taken directly from its own systems but retrieved using the
+    login credentials of an external interface partner; the security gap has
+    been closed. According to the reports, names, addresses, email addresses
+    and travel details are affected, but not credit card or bank data. The data
+    protection authority was informed, and internal and external forensic
+    experts are investigating the incident.
+disclosedOn: "2026-10-31"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Gesamtzahl nennt keine Quelle. Laut ORF sind in Tirol bei fünf
+      Tourismusverbänden rund 1.700 Betriebe potenziell betroffen, Feratel geht
+      von einem Drittel davon aus. In Salzburg sind laut Salzburg24 97
+      Beherbergungsbetriebe in zwölf Tourismusverbänden betroffen; für die
+      Steiermark wird von rund 3.000 betroffenen Gästen ausgegangen. Den
+      Schnittstellenpartner und den Zeitpunkt des Zugriffs nennen die Quellen
+      nicht.
+    en: >-
+      No source gives a total. According to ORF, about 1,700 businesses in
+      five tourism associations in Tyrol are potentially affected, and Feratel
+      assumes one third of them. In Salzburg, according to Salzburg24, 97
+      accommodation businesses in twelve tourism associations are affected;
+      for Styria, about 3,000 affected guests are assumed. The sources do not
+      name the interface partner or state the time of the access.
+sources:
+  - title: "Hacker stahlen Daten von Hotelgästen"
+    publisher: ORF Tirol
+    url: https://tirol.orf.at/stories/3377559/
+    kind: media
+    publishedOn: "2026-10-31"
+    accessedOn: "2026-12-13"
+  - title: "Hackerangriff auf Buchungssysteme"
+    publisher: ORF
+    url: https://oesterreich.orf.at/stories/3377583/
+    kind: media
+    publishedOn: "2026-10-31"
+    accessedOn: "2026-12-13"
+  - title: "Daten von Urlaubern missbraucht"
+    publisher: ORF Steiermark
+    url: https://steiermark.orf.at/stories/3377549/
+    kind: media
+    publishedOn: "2026-10-31"
+    accessedOn: "2026-12-13"
+  - title: "Datenleck im Tourismus: 97 Salzburger Hotelbetriebe von Hackerangriff betroffen"
+    publisher: Salzburg24
+    url: https://www.salzburg24.at/news/salzburg/datenleck-im-tourismus-97-salzburger-hotelbetriebe-von-hackerangriff-betroffen-art-343111
+    kind: media
+    publishedOn: "2026-10-31"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

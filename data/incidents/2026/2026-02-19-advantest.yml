@@ -1,0 +1,74 @@
+id: 2026-02-19-advantest
+organization: advantest
+title:
+  de: Ransomware-Angriff auf Advantest
+  en: Ransomware attack on Advantest
+summary:
+  de: >-
+    Der japanische Hersteller von Halbleiter-Testsystemen Advantest teilte am
+    19. Februar 2026 mit, dass er am 15. Februar 2026 ungewöhnliche
+    Aktivitäten in seiner IT-Umgebung festgestellt hat. Nach vorläufigen
+    Erkenntnissen des Unternehmens hat sich ein unbefugter Dritter
+    möglicherweise Zugang zu Teilen des Netzwerks verschafft und Ransomware
+    eingesetzt; betroffene Systeme wurden isoliert und externe Spezialisten
+    hinzugezogen. Laut SecurityWeek vom 7. Oktober 2026 benachrichtigt
+    Advantest inzwischen Betroffene über den Diebstahl personenbezogener
+    Daten, darunter Namen, Geburtsdaten, Kontaktdaten, Sozialversicherungs-
+    und Ausweisnummern sowie medizinische und finanzielle Angaben. Nach
+    Angaben des Unternehmens gibt es keine Hinweise auf eine Veröffentlichung
+    oder einen Missbrauch der Daten.
+  en: >-
+    The Japanese maker of semiconductor test systems Advantest announced on 19
+    February 2026 that it had detected unusual activity in its IT environment
+    on 15 February 2026. According to the company's preliminary findings, an
+    unauthorized third party may have gained access to parts of the network
+    and deployed ransomware; affected systems were isolated and external
+    specialists were brought in. According to SecurityWeek of 7 October 2026,
+    Advantest is now notifying affected individuals of the theft of personal
+    data, including names, dates of birth, contact details, Social Security
+    and identity document numbers as well as medical and financial
+    information. According to the company, there is no indication that the
+    data has been published or misused.
+disclosedOn: "2026-02-19"
+occurred:
+  from: "2026-02"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Den Datendiebstahl belegt hier der Bericht von SecurityWeek über die
+      Benachrichtigungsschreiben; die Mitteilung vom 19. Februar ließ ihn
+      offen. Eine Gesamtzahl der Betroffenen nannte Advantest laut
+      SecurityWeek nicht; Meldungen an US-Bundesstaaten nennen mehr als 500
+      Einwohner Kaliforniens, 14 in Massachusetts und 8 in Vermont. Laut
+      SecurityWeek hat keine bekannte Ransomware-Gruppe den Angriff für sich
+      reklamiert.
+    en: >-
+      The data theft is evidenced here by SecurityWeek's report on the
+      notification letters; the statement of 19 February left it open.
+      According to SecurityWeek, Advantest did not give a total number of
+      affected individuals; filings with US states list more than 500
+      residents of California, 14 in Massachusetts and 8 in Vermont. According
+      to SecurityWeek, no known ransomware group has claimed the attack.
+sources:
+  - title: "Advantest Responds to Cybersecurity Incident"
+    publisher: Advantest
+    url: https://www.advantest.com/en/news/2026/20260219.html
+    kind: organization
+    publishedOn: "2026-02-19"
+    accessedOn: "2026-12-13"
+  - title: "Chip Testing Giant Advantest Hit by Ransomware"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/chip-testing-giant-advantest-hit-by-ransomware/
+    kind: media
+    publishedOn: "2026-02-20"
+    accessedOn: "2026-12-13"
+  - title: "Advantest Discloses Data Breach Months After Ransomware Attack"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/advantest-discloses-data-breach-months-after-ransomware-attack/
+    kind: media
+    publishedOn: "2026-10-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

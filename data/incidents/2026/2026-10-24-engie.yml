@@ -1,0 +1,68 @@
+id: 2026-10-24-engie
+organization: engie
+title:
+  de: Unbefugter Zugriff auf Kundendaten über ein Vertriebswerkzeug von Partnern
+  en: Unauthorized access to customer data through a sales tool used by partners
+summary:
+  de: >-
+    Der Energiekonzern ENGIE informierte im Oktober 2026 Kunden in Frankreich
+    per E-Mail über einen unbefugten Zugriff auf ihre personenbezogenen Daten;
+    das Portal Fuites Infos berichtete darüber am 24. Oktober 2026. Betroffen
+    war laut der Benachrichtigung ein Werkzeug, mit dem Vertriebspartner die
+    Strom- und Gasangebote von ENGIE vermarkten. Zugänglich waren Namen,
+    Post- und E-Mail-Adressen, Telefonnummern, Kunden- und Vertragsnummern
+    sowie die Kennungen der Strom- und Gaslieferstellen. Nach Angaben des
+    Unternehmens waren seine internen IT-Systeme und Bankdaten nicht
+    betroffen, und der Zugriff wurde unterbunden. Die Zahl der betroffenen
+    Kunden, den Partner und den Zeitpunkt des Zugriffs nannte ENGIE laut
+    Medienberichten nicht.
+  en: >-
+    In October 2026, the energy group ENGIE informed customers in France by
+    email of unauthorized access to their personal data; the portal Fuites
+    Infos reported on it on 24 October 2026. According to the notification, a
+    tool used by sales partners to market ENGIE's electricity and gas offers
+    was affected. Names, postal and email addresses, telephone numbers,
+    customer and contract numbers and the identifiers of electricity and gas
+    delivery points were accessible. According to the company, its internal IT
+    systems and banking data were not affected, and the access was stopped.
+    According to media reports, ENGIE did not state the number of affected
+    customers, the partner or the time of the access.
+disclosedOn: "2026-10-24"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Eine eigene Veröffentlichung von ENGIE war am Prüftag nicht auffindbar;
+      die Angaben stammen aus Berichten über die Kundenbenachrichtigung und
+      über Aussagen eines Unternehmenssprechers gegenüber BleepingComputer.
+      Laut Security Affairs informierte ENGIE die zuständigen Behörden. Bis
+      zum 29. Oktober 2026 hatte sich laut Security Affairs keine Gruppe zu
+      dem Angriff bekannt.
+    en: >-
+      No publication by ENGIE itself could be found on the day of review; the
+      information comes from reports on the customer notification and on
+      statements by a company spokesperson to BleepingComputer. According to
+      Security Affairs, ENGIE notified the relevant authorities. According to
+      Security Affairs, no group had claimed the attack by 29 October 2026.
+sources:
+  - title: "ENGIE : fuite de données via un outil de ses partenaires commerciaux"
+    publisher: Fuites Infos
+    url: https://fuitesinfos.fr/article/2026-10-23-engie
+    kind: media
+    publishedOn: "2026-10-24"
+    accessedOn: "2026-12-13"
+  - title: "ENGIE Data Breach Exposes Customer Details and Energy Contracts"
+    publisher: Security Affairs
+    url: https://securityaffairs.com/201985/data-breach/engie-data-breach-exposes-customer-details-and-energy-contracts.html
+    kind: media
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "Une cyberattaque expose les données personnelles de clients d'Engie"
+    publisher: Le Monde Informatique
+    url: https://www.lemondeinformatique.fr/actualites/lire-une-cyberattaque-expose-les-donnees-personnelles-de-clients-d-engie-100888.html
+    kind: media
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

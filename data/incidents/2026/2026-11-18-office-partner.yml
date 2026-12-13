@@ -1,0 +1,63 @@
+id: 2026-11-18-office-partner
+organization: office-partner
+title:
+  de: Unbefugter Zugriff auf Kundendaten von Office Partner bei einem Dienstleister
+  en: Unauthorized access to Office Partner customer data at a service provider
+summary:
+  de: >-
+    Der Büroausstatter Office Partner informierte seine Kunden laut Berichten
+    von heise online und ChannelPartner vom 18. November 2026 per E-Mail über
+    einen IT-Sicherheitsvorfall. Ab dem 7. November 2026 verschafften sich
+    Unbekannte demnach unautorisierten Zugriff auf Datensätze, die bei einem
+    externen Dienstleister gespeichert waren. Betroffen sind nach Angaben des
+    Unternehmens Namen, Rechnungs- und Lieferadressen, Telefonnummern,
+    Rechnungen, E-Mail-Adressen von Benutzerkonten und Passwörter in
+    verschlüsselter Form, nicht jedoch Zahlungs- und Kreditkartendaten. Die
+    eigenen Kernsysteme und Onlineshops sind laut Office Partner nicht
+    betroffen. Das Unternehmen erstattete laut heise online Strafanzeige und
+    informierte die Datenschutzaufsichtsbehörde.
+  en: >-
+    According to reports by heise online and ChannelPartner of 18 November
+    2026, the office supplier Office Partner informed its customers by email
+    about an IT security incident. From 7 November 2026, unknown parties
+    accordingly gained unauthorized access to records stored at an external
+    service provider. According to the company, names, billing and delivery
+    addresses, phone numbers, invoices, email addresses of user accounts and
+    passwords in encrypted form are affected, but not payment and credit card
+    data. According to Office Partner, its own core systems and online shops
+    are not affected. According to heise online, the company filed a criminal
+    complaint and informed the data protection supervisory authority.
+disclosedOn: "2026-11-18"
+occurred:
+  from: "2026-11-07"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden und den Namen des Dienstleisters nennen
+      die Quellen nicht. Das Datum der E-Mail an die Kunden nennen die
+      Berichte nicht; disclosedOn ist der Tag der ersten Berichte. Einen
+      Missbrauch der Daten hat das Unternehmen laut heise online bislang nicht
+      festgestellt.
+    en: >-
+      The sources do not state the number of affected customers or the name of
+      the service provider. The reports do not give the date of the email to
+      customers; disclosedOn is the day of the first reports. According to
+      heise online, the company has not detected any misuse of the data so
+      far.
+sources:
+  - title: "IT-Vorfälle bei Büroausstatter Office Partner und DHL Group"
+    publisher: heise online
+    url: https://www.heise.de/news/Datenlecks-bei-Bueroausstatter-Office-Partner-und-DHL-Group-11529484.html
+    kind: media
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf Office Partner"
+    publisher: ChannelPartner
+    url: https://www.channelpartner.de/article/4250099/cyberangriff-auf-office-partner.html
+    kind: media
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

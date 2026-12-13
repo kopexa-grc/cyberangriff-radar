@@ -1,0 +1,74 @@
+id: 2026-10-06-asos
+organization: asos
+title:
+  de: Unbefugter Zugriff auf Kundendaten über Kommunikationsplattformen von Drittanbietern
+  en: Unauthorized access to customer data via third-party communication platforms
+summary:
+  de: >-
+    Am 6. Oktober 2026 gegen 10 Uhr erhielten Kunden des britischen
+    Online-Modehändlers ASOS über die App eine nicht autorisierte
+    Benachrichtigung, in der Angreifer einen Zugriff auf Daten des
+    Unternehmens behaupteten. ASOS teilte am selben Tag in einer Mitteilung an
+    Investoren mit, unbefugte Aktivitäten auf Plattformen von Drittanbietern
+    zu untersuchen, die das Unternehmen zur Kommunikation mit Kunden nutzt,
+    und den Zugang zu diesen Plattformen eingeschränkt zu haben. Nach Angaben
+    des Unternehmens wurde möglicherweise auf grundlegende personenbezogene
+    Daten wie Namen und Kontaktdaten zugegriffen, nicht aber auf
+    Zahlungskartendaten oder Kontopasswörter. Laut Malwarebytes bestätigte
+    ASOS später, dass ein Mitarbeiter zur Herausgabe von Zugangsdaten verleitet
+    worden war.
+  en: >-
+    On 6 October 2026 at around 10am, customers of the British online fashion
+    retailer ASOS received an unauthorized notification through the app in
+    which attackers claimed to have accessed the company's data. On the same
+    day, ASOS said in an update to investors that it was investigating
+    unauthorized activity involving third-party platforms it uses to
+    communicate with customers and that it had restricted access to these
+    platforms. According to the company, basic personal information such as
+    names and contact details may have been accessed, but not payment card
+    information or account passwords. According to Malwarebytes, ASOS later
+    confirmed that an employee had been tricked into handing over login
+    credentials.
+disclosedOn: "2026-10-06"
+occurred:
+  from: "2026-10-06"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden nennt keine Quelle. Laut Malwarebytes
+      erhielt die BBC eine Stichprobe der Daten mit Namen, Wohnadressen,
+      Telefonnummern, E-Mail-Adressen, Kundennummern, Geburtsdaten und
+      Suchanfragen auf der ASOS-Website. Der 6. Oktober 2026 ist der Tag der
+      nicht autorisierten Benachrichtigung; den Beginn des Zugriffs nennen
+      die Quellen nicht.
+    en: >-
+      No source states the number of affected customers. According to
+      Malwarebytes, the BBC received a sample of the data containing names,
+      home addresses, phone numbers, email addresses, customer numbers, dates
+      of birth and searches made on the ASOS website. 6 October 2026 is the
+      day of the unauthorized notification; the sources do not state when the
+      access began.
+sources:
+  - title: "Update regarding cyber incident"
+    publisher: ASOS
+    url: https://tools.eurolandir.com/tools/Pressreleases/GetPressRelease/?ID=8153669&lang=en-GB&companycode=uk-asc&v=
+    kind: organization
+    publishedOn: "2026-10-06"
+    accessedOn: "2026-12-13"
+  - title: "ASOS confirms data breach after \"hacked\" app alert reaches shoppers"
+    publisher: Help Net Security
+    url: https://www.helpnetsecurity.com/2026/10/07/asos-data-breach-app-notification/
+    kind: media
+    publishedOn: "2026-10-07"
+    accessedOn: "2026-12-13"
+  - title: "ASOS breach update: Hackers stole customer details and shopping searches"
+    publisher: Malwarebytes
+    url: https://malwarebytes.com/blog/data-breaches/2026/10/asos-breach-update-hackers-stole-customer-details-and-shopping-searches
+    kind: media
+    publishedOn: "2026-10-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

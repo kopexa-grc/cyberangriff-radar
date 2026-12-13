@@ -1,0 +1,68 @@
+id: 2026-10-02-dtu
+organization: dtu
+title:
+  de: Unbefugter Zugriff auf das Identitätsverwaltungssystem DTUBasen
+  en: Unauthorized access to the identity management system DTUBasen
+summary:
+  de: >-
+    Die Technische Universität Dänemarks (DTU) teilte am 2. Oktober 2026 eine
+    schwerwiegende Verletzung des Schutzes personenbezogener Daten in ihrem
+    Identitäts- und Zugriffsverwaltungssystem DTUBasen mit. Nach Angaben der
+    Universität kompromittierten Unbefugte DTU-Profile, verschafften sich
+    damit Zugang zu DTUBasen und luden eine größere Menge Daten herunter. Das
+    System enthält personenbezogene Daten, die bis ins Jahr 2003 zurückreichen,
+    darunter CPR-Nummern, vollständige Namen, Wohnadressen und Profilbilder.
+    Laut der Zeitleiste der DTU begann der Angriff am 15. September 2026 und
+    wurde am 20. September entdeckt und gestoppt. Die Universität meldete den
+    Vorfall der dänischen Datenschutzbehörde und schaltete die Polizei ein.
+  en: >-
+    The Technical University of Denmark (DTU) announced on 2 October 2026 a
+    serious personal data breach involving its identity and access management
+    system DTUBasen. According to the university, unauthorized persons
+    compromised DTU profiles, used them to gain access to DTUBasen and
+    downloaded a large amount of data. The system contains personal data
+    dating back to 2003, including CPR numbers, full names, home addresses and
+    profile pictures. According to DTU's timeline, the attack began on 15
+    September 2026 and was discovered and stopped on 20 September. The
+    university reported the incident to the Danish Data Protection Agency and
+    contacted the police.
+disclosedOn: "2026-10-02"
+occurred:
+  from: "2026-09-15"
+  to: "2026-09-20"
+attackTypes: [data-breach, account-takeover]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die DTU kann nicht feststellen, wie viele Nutzer betroffen sind. Sie
+      legt zugrunde, dass Daten aller rund 200.000 aktiven und inaktiven
+      Nutzer abgeflossen sein können; die Mitteilung spricht von bis zu
+      200.000 heutigen und früheren Nutzern. Laut Zeitleiste wurden elf
+      Personen am 23. September 2026 per Brief unterrichtet.
+    en: >-
+      DTU cannot determine how many users are affected. It assumes that data
+      on all of the about 200,000 active and inactive users may have leaked;
+      the announcement speaks of up to 200,000 current and former users.
+      According to the timeline, eleven persons were notified by letter on 23
+      September 2026.
+sources:
+  - title: "Cyberattack on DTU: Notification of a personal data breach"
+    publisher: DTU
+    url: https://dtu.dk/english/newsarchive/2026/10/cyberattack-on-dtu_notification-of-a-personal-data-breach
+    kind: organization
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+  - title: "Hackerangreb mod DTU: Underretning om brud på persondatasikkerheden"
+    publisher: DTU
+    url: https://dtu.dk/newsarchive/2026/10/hackerangreb-mod-dtu_underretning-om-brud-paa-persondatasikkerheden
+    kind: organization
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+  - title: "Hackerangreb: Tidslinje"
+    publisher: DTU
+    url: https://www.dtu.dk/om-dtu/kontakt-og-besoeg/it-information/hackerangreb-tidslinje
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

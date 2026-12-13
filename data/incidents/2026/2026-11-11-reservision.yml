@@ -1,0 +1,83 @@
+id: 2026-11-11-reservision
+organization: reservision
+title:
+  de: Unbefugter Abruf von Gästedaten aus einem Reservierungssystem
+  en: Unauthorized retrieval of guest data from a reservation system
+summary:
+  de: >-
+    Am 11. November 2026 wurde bekannt, dass nach einem Cyberangriff auf den
+    Reservierungssystem-Anbieter RESERViSiON betrügerische E-Mails an
+    Restaurantgäste verschickt wurden; der Berliner Kurier nannte das Berliner
+    Restaurant Borchardt als betroffen. Das Unternehmen bestätigte am 12.
+    November 2026, dass sich ein Angreifer am 8. November 2026 über ein
+    Kundenkonto Zugang zur Anwendung verschafft hat und zwischen dem 8. und 9.
+    November 2026 Gästedaten in großem Umfang unbefugt abgerufen wurden. Nach
+    Angaben des Unternehmens können Namen, E-Mail-Adressen, Telefonnummern,
+    Firmenangaben sowie Reservierungsdatum, Uhrzeit und Personenzahl betroffen
+    sein. Die Daten wurden für E-Mails genutzt, in denen Gäste zu Zahlungen
+    oder zur Eingabe von Kreditkartendaten auf gefälschten Internetseiten
+    aufgefordert wurden. Das Unternehmen erstattete Anzeige und nahm die
+    Anwendung vorübergehend offline.
+  en: >-
+    On 11 November 2026 it became public that fraudulent emails had been sent
+    to restaurant guests after a cyberattack on the reservation system
+    provider RESERViSiON; Berliner Kurier named the Berlin restaurant
+    Borchardt as affected. The company confirmed on 12 November 2026 that an
+    attacker had gained access to the application through a customer account
+    on 8 November 2026 and that guest data had been retrieved without
+    authorization on a large scale between 8 and 9 November 2026. According to
+    the company, names, email addresses, telephone numbers, company details
+    and the date, time and party size of reservations may be affected. The
+    data was used for emails asking guests to make payments or to enter credit
+    card details on fake websites. The company filed a criminal complaint and
+    took the application offline temporarily.
+disclosedOn: "2026-11-11"
+occurred:
+  from: "2026-11-08"
+  to: "2026-11-09"
+attackTypes: [data-breach, unauthorized-access, fraud]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die genaue Menge der abgeflossenen Daten lässt sich nach Angaben des
+      Unternehmens nicht bestimmen; die Zahl der betroffenen Betriebe und
+      Gäste nennt keine Quelle. Laut Stand vom 17. November 2026 war die
+      Anwendung wieder online. Laut Tageskarte nahm das Restaurant Tim Raue
+      sein Reservierungssystem vorübergehend offline; bei mehreren Betrieben
+      wurden demnach Zugangsdaten für den E-Mail-Versand missbraucht.
+    en: >-
+      According to the company, the exact amount of exfiltrated data cannot be
+      determined; no source states the number of affected businesses and
+      guests. As of 17 November 2026, the application was online again.
+      According to Tageskarte, the restaurant Tim Raue took its reservation
+      system offline temporarily; at several businesses, credentials for
+      sending email were reportedly misused.
+sources:
+  - title: "Cyberangriff auf RESERViSiON: Phishing mit Reservierungsdaten"
+    publisher: RESERViSiON
+    url: https://reservision.world/cyberangriff-phishing-reservierungsdaten/
+    kind: organization
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+  - title: "Hackerangriff auf Reservierungsportal: Berliner Nobelrestaurant Borchardt betroffen"
+    publisher: Berliner Kurier
+    url: https://www.berliner-kurier.de/article/kriminelle-hacken-reservierungsdaten-borchardt-10587000
+    kind: media
+    publishedOn: "2026-11-11"
+    accessedOn: "2026-12-13"
+  - title: "Wichtige Information zum Datenschutz bei Online-Reservierungen"
+    publisher: Café Schmitt
+    url: https://www.cafe-dieburg.de/wichtige-information-zum-datenschutz-bei-online-reservierungen/
+    kind: related-party
+    publishedOn: "2026-11-11"
+    accessedOn: "2026-12-13"
+  - title: "Cyber-Angriff auf Reservision betrifft auch bekannte Restaurants"
+    publisher: Tageskarte
+    url: https://www.tageskarte.io/gastronomie/detail/cyber-angriff-auf-reservision-betrifft-auch-bekannte-restaurants.html
+    kind: media
+    publishedOn: "2026-11-13"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

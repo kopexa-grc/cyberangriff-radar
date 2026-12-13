@@ -1,0 +1,82 @@
+id: 2026-10-12-intermarche
+organization: intermarche
+title:
+  de: Manipulation vernetzter Kälteanlagen in mehreren hundert Supermärkten
+  en: Manipulation of connected refrigeration systems in several hundred supermarkets
+summary:
+  de: >-
+    In der Nacht vom 11. auf den 12. Oktober 2026 wurden in Frankreich
+    vernetzte Kälteregelungen des Herstellers Danfoss in Supermärkten aus der
+    Ferne manipuliert, sodass Märkte frische und tiefgekühlte Waren entsorgen
+    mussten. Am stärksten betroffen war laut Medienberichten Intermarché: Das
+    Unternehmen bestätigte der AFP zunächst 150 bis 200 Märkte, später war von
+    mindestens 300 Märkten der Marken Intermarché und Netto die Rede. Laut den
+    Berichten waren auch Märkte von Coopérative U, E.Leclerc, Monoprix und
+    Carrefour betroffen. Die Pariser Staatsanwaltschaft leitete laut AFP
+    Ermittlungen ein. Das CERT-FR veröffentlichte am 12. Oktober 2026 eine
+    Warnung zu zahlreichen Kompromittierungen von Fernsteuerungen für
+    Kälteanlagen.
+  en: >-
+    In the night of 11 to 12 October 2026, connected refrigeration controllers
+    made by Danfoss were manipulated remotely in supermarkets in France, so
+    that stores had to discard fresh and frozen goods. According to media
+    reports, Intermarché was affected most: the company initially confirmed
+    150 to 200 stores to AFP, and later reports spoke of at least 300 stores
+    of the Intermarché and Netto brands. According to the reports, stores of
+    Coopérative U, E.Leclerc, Monoprix and Carrefour were also affected.
+    According to AFP, the Paris public prosecutor's office opened an
+    investigation. CERT-FR published an alert on 12 October 2026 about
+    numerous compromises of remote controllers for refrigeration systems.
+disclosedOn: "2026-10-12"
+occurred:
+  from: "2026-10-11"
+  to: "2026-10-12"
+attackTypes: [other]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Angaben zur Zahl der Märkte laut Medienberichten: Intermarché 150 bis 200
+      (AFP, 12. Oktober), mindestens 300 Märkte von Intermarché und Netto (Le
+      Monde Informatique, 13. Oktober), Coopérative U weniger als 100,
+      Monoprix etwa 30, E.Leclerc mehrere; The Hacker News nennt zudem 80
+      Carrefour-Märkte. Intermarché nannte laut AFP Lebensmittelverluste und
+      finanzielle Schäden ohne Betrag. Die Warnung des CERT-FR nennt keine
+      betroffenen Unternehmen. Wer hinter dem Angriff steht, haben Behörden
+      laut den Quellen nicht mitgeteilt.
+    en: >-
+      Store figures according to media reports: Intermarché 150 to 200 (AFP,
+      12 October), at least 300 Intermarché and Netto stores (Le Monde
+      Informatique, 13 October), Coopérative U fewer than 100, Monoprix about
+      30, E.Leclerc several; The Hacker News also states 80 Carrefour stores.
+      According to AFP, Intermarché cited food losses and financial damage
+      without giving an amount. The CERT-FR alert does not name affected
+      companies. According to the sources, authorities have not said who is
+      behind the attack.
+sources:
+  - title: "\"Inédit et d'une extrême gravité\": de nombreux supermarchés contraints de jeter une grande quantité de produits frais et surgelés en France"
+    publisher: Paris Match Belgique
+    url: https://www.parismatch.be/actualites/monde/2026/10/12/inedit-et-dune-extreme-gravite-de-nombreux-supermarches-contraints-de-jeter-une-grande-quantite-de-produits-frais-et-surgeles-en-france-2K5XHP7LYFB6PCUIU56YP65GQA/
+    kind: media
+    publishedOn: "2026-10-12"
+    accessedOn: "2026-12-13"
+  - title: "Une cyberattaque perturbe les installations frigorifiques de centaines de supermarchés"
+    publisher: Le Monde Informatique
+    url: https://www.lemondeinformatique.fr/actualites/lire-une-cyberattaque-perturbe-les-installations-frigorifiques-de-centaines-de-supermarches-100850.html
+    kind: media
+    publishedOn: "2026-10-13"
+    accessedOn: "2026-12-13"
+  - title: "Attackers Heat French Supermarket Fridges Up to 50°C by Hijacking Danfoss Controllers"
+    publisher: The Hacker News
+    url: https://thehackernews.com/2026/10/attackers-heat-french-supermarket.html
+    kind: media
+    publishedOn: "2026-10-13"
+    accessedOn: "2026-12-13"
+  - title: "Incident de sécurité ciblant les contrôleurs à distance des installations de réfrigération"
+    publisher: CERT-FR
+    url: https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/
+    kind: authority
+    publishedOn: "2026-10-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

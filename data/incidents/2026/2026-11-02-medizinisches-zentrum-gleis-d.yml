@@ -1,0 +1,75 @@
+id: 2026-11-02-medizinisches-zentrum-gleis-d
+organization: medizinisches-zentrum-gleis-d
+title:
+  de: Cyberangriff und Abfluss von Patienten- und Mitarbeiterdaten
+  en: Cyberattack and outflow of patient and employee data
+summary:
+  de: >-
+    Das Medizinische Zentrum gleis d und die zugehörige Medi Porta in Chur
+    teilten in einer auf den 2. November 2026 datierten Medienmitteilung mit,
+    Ziel eines Cyberangriffs geworden zu sein. Nach Angaben des Zentrums waren
+    lokale Datenspeicherorte betroffen; abgeflossen sind Personendaten wie
+    Namen, Adressen, Rezepte und Röntgenbilder sowie Daten von Mitarbeitenden.
+    Die elektronische Patientendokumentation war nicht betroffen, und die
+    medizinische Versorgung blieb gewährleistet. Der Vorfall wurde dem
+    Bundesamt für Cybersicherheit und dem Eidgenössischen Datenschutz- und
+    Öffentlichkeitsbeauftragten gemeldet, zudem wurde Strafanzeige erstattet.
+    Der Angriff ereignete sich laut SRF nach Angaben des
+    Verwaltungsratspräsidenten am 12. Oktober 2026; laut Inside IT bekannte
+    sich die Ransomware-Gruppe Cloak dazu.
+  en: >-
+    The Medizinisches Zentrum gleis d and the affiliated Medi Porta in Chur
+    stated in a media release dated 2 November 2026 that they had been the
+    target of a cyberattack. According to the centre, local data storage
+    locations were affected; personal data such as names, addresses,
+    prescriptions and X-ray images as well as employee data flowed out. The
+    electronic patient records were not affected, and medical care remained
+    ensured. The incident was reported to the Federal Office for Cybersecurity
+    and the Federal Data Protection and Information Commissioner, and a
+    criminal complaint was filed. According to SRF, the chairman of the board
+    said the attack took place on 12 October 2026; according to Inside IT, the
+    ransomware group Cloak claimed responsibility.
+disclosedOn: "2026-11-02"
+occurred:
+  from: "2026-10-12"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen stand laut SRF noch nicht fest. Laut SRF fielen
+      Systeme des Zentrums aus und wurden vorübergehend heruntergefahren; das
+      Zentrum bezeichnet sich als voll betriebsfähig. Das Bekenntnis der
+      Gruppe Cloak und ihre Angabe, 87 Gigabyte Daten erbeutet zu haben,
+      stammen laut Inside IT aus dem Darknet und sind nicht bestätigt. Zu
+      einer Lösegeldforderung äußerte sich das Zentrum laut Inside IT nicht;
+      eine Verschlüsselung nennen die Quellen nicht.
+    en: >-
+      According to SRF, the number of people affected had not yet been
+      determined. According to SRF, systems of the centre failed and were
+      temporarily shut down; the centre describes itself as fully operational.
+      According to Inside IT, the claim by the Cloak group and its statement
+      that it obtained 87 gigabytes of data come from the darknet and are not
+      confirmed. According to Inside IT, the centre did not comment on a
+      ransom demand; the sources do not mention encryption.
+sources:
+  - title: "Medienmitteilung"
+    publisher: Medizinisches Zentrum gleis d
+    url: https://www.gleisd.ch/fileadmin/user_upload/gleisd.ch/web/news/Medienmitteilung.pdf
+    kind: organization
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf Bündner Gesundheitszentrum"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/cyberangriff-auf-buendner-gesundheitszentrum-20261106
+    kind: media
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf Churer Gesundheitszentrum"
+    publisher: SRF
+    url: https://www.srf.ch/news/schweiz/it-sicherheit-cyberangriff-auf-churer-gesundheitszentrum
+    kind: media
+    publishedOn: "2026-11-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

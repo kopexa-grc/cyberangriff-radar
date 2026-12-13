@@ -1,0 +1,63 @@
+id: 2026-11-13-world-triathlon
+organization: world-triathlon
+title:
+  de: Abgriff von Datenbanktabellen über ein Reporting-Werkzeug von World Triathlon
+  en: Extraction of database tables via a reporting tool of World Triathlon
+summary:
+  de: >-
+    Der irische Verband Triathlon Ireland veröffentlichte am 13. November 2026
+    eine Mitteilung von World Triathlon über einen Datensicherheitsvorfall
+    zwischen dem 6. und 8. November 2026. Demnach nutzte eine unbefugte
+    externe Partei eine Sicherheitslücke im Reporting-Werkzeug Metabase aus
+    und kopierte am 6. November vollständige Datenbanktabellen. Betroffen sind
+    laut der Mitteilung Namen, Kontaktdaten, Meldungen und Ergebnisse von
+    Athleten, für medizinische Delegierte bereitgestellte Gesundheitsangaben,
+    Daten von Kampfrichtern und Trainern sowie gehashte Passwörter;
+    Finanzdaten nicht. Am 7. November wurden die Daten in einem Hacking-Forum
+    zum Herunterladen angeboten, am 8. November wurde das Werkzeug
+    abgeschaltet. Der Vorfall wurde der Schweizer Polizei und dem
+    Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten gemeldet.
+  en: >-
+    The Irish federation Triathlon Ireland published on 13 November 2026 a
+    notice from World Triathlon about a data security incident between 6 and 8
+    November 2026. According to it, an unauthorised external party exploited a
+    security flaw in the reporting tool Metabase and copied complete database
+    tables on 6 November. According to the notice, names, contact details,
+    entries and results of athletes, health information provided for medical
+    delegates, data of technical officials and coaches and hashed passwords
+    are affected; financial data is not. On 7 November the data was offered
+    for download on a hacking forum, and on 8 November the tool was shut down.
+    The incident was reported to the Swiss police and the Swiss Federal Data
+    Protection and Information Commissioner.
+disclosedOn: "2026-11-13"
+occurred:
+  from: "2026-11-06"
+  to: "2026-11-08"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl betroffener Personen oder Datensätze nennt die Mitteilung
+      nicht. Die Angaben stammen aus dem von Triathlon Ireland veröffentlichten
+      Schreiben von World Triathlon an die nationalen Verbände; eine eigene
+      Veröffentlichung von World Triathlon wurde nicht gefunden. World
+      Triathlon setzte laut der Mitteilung die Passwörter der betroffenen
+      Konten zurück und beauftragte ein Unternehmen für Cybersicherheit.
+    en: >-
+      The notice gives no number of affected persons or records. The
+      information comes from World Triathlon's letter to the national
+      federations as published by Triathlon Ireland; no publication by World
+      Triathlon itself was found. According to the notice, World Triathlon
+      reset the passwords of the affected accounts and engaged a cybersecurity
+      firm.
+sources:
+  - title: "Data Security Incident at World Triathlon"
+    publisher: Triathlon Ireland
+    url: https://www.triathlonireland.com/news/data-security-incident-at-world-triathlon/
+    kind: related-party
+    publishedOn: "2026-11-13"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

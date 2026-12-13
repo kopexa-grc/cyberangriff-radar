@@ -1,0 +1,80 @@
+id: 2026-11-27-axess
+organization: axess
+title:
+  de: Diebstahl von Kundendaten aus Ticketshops des Dienstleisters Axess
+  en: Theft of customer data from ticket shops of the service provider Axess
+summary:
+  de: >-
+    Das Messezentrum Salzburg informierte am 27. November 2026 Betroffene
+    darüber, dass der von einem externen Dienstleister betriebene
+    Online-Ticketshop gehackt und Kundendaten gestohlen wurden. Laut Salzburg24
+    betreibt die Axess AG mit Sitz in Anif bei Salzburg das System; der
+    Datenschutzbeauftragte des Messezentrums bestätigte den Vorfall, Axess
+    äußerte sich auf Anfrage nicht. Betroffen sind laut den Salzburger
+    Nachrichten Daten von rund 18.000 Kunden, darunter Namen, Adressen,
+    E-Mail-Adressen, Telefonnummern, Benutzernamen und Passwörter;
+    Zahlungsinformationen wurden nicht entwendet. Der Angriff ereignete sich
+    laut Medienberichten am 23. November 2026. Laut it-daily vom 8. Dezember
+    2026 informierten auch die Messe Dortmund und die Messe Friedrichshafen
+    über gestohlene Daten aus ihren Ticketshops.
+  en: >-
+    On 27 November 2026, Messezentrum Salzburg informed those affected that its
+    online ticket shop, operated by an external service provider, had been
+    hacked and customer data stolen. According to Salzburg24, Axess AG, based
+    in Anif near Salzburg, operates the system; the data protection officer of
+    Messezentrum Salzburg confirmed the incident, and Axess did not comment
+    when asked. According to Salzburger Nachrichten, data of about 18,000
+    customers is affected, including names, addresses, email addresses, phone
+    numbers, usernames and passwords; payment information was not taken.
+    According to media reports, the attack took place on 23 November 2026.
+    According to it-daily of 8 December 2026, Messe Dortmund and Messe
+    Friedrichshafen also reported stolen data from their ticket shops.
+disclosedOn: "2026-11-27"
+occurred:
+  from: "2026-11-23"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von rund 18.000 Kunden bezieht sich nur auf das Messezentrum
+      Salzburg und ist gerundet. Die Messe Dortmund nannte laut it-daily keine
+      Zahl; wie viele Kunden von Axess insgesamt betroffen sind, ist nicht
+      bekannt. Eine eigene Stellungnahme von Axess liegt nicht vor. Laut der
+      Messe Dortmund hat Axess die betroffenen Systeme isoliert und neu
+      aufgebaut und die zuständige Datenschutzaufsichtsbehörde informiert.
+    en: >-
+      The figure of about 18,000 customers refers only to Messezentrum Salzburg
+      and is rounded. According to it-daily, Messe Dortmund gave no figure; how
+      many customers of Axess are affected in total is not known. There is no
+      statement by Axess itself. According to Messe Dortmund, Axess isolated
+      and rebuilt the affected systems and informed the competent data
+      protection supervisory authority.
+related:
+  - organization: messezentrum-salzburg
+    role: customer
+  - organization: messe-dortmund
+    role: customer
+  - organization: messe-friedrichshafen
+    role: customer
+sources:
+  - title: "Hacker-Angriff auf Messezentrum-Ticketshop: Daten von 18.000 Kunden gestohlen – Was Betroffene tun müssen"
+    publisher: Salzburg24
+    url: https://www.salzburg24.at/news/salzburg/stadt/hacker-angriff-auf-messezentrum-ticketshop-daten-von-18000-kunden-gestohlen-was-betroffene-tun-muessen-art-346040
+    kind: media
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+  - title: "Hacker stahlen Kundendaten des Salzburger Messezentrums"
+    publisher: Salzburger Nachrichten
+    url: https://www.sn.at/panorama/oesterreich/hacker-stahlen-kundendaten-des-salzburger-messezentrums-art-686484
+    kind: media
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+  - title: "Ticket-Hack weitet sich aus: Jetzt trifft es die Messe Dortmund"
+    publisher: it-daily
+    url: https://www.it-daily.net/shortnews/ticket-hack-messe-dortmund
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

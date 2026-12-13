@@ -1,0 +1,65 @@
+id: 2026-11-25-tpg
+organization: tpg
+title:
+  de: Datenleck im Webshop der Genfer Verkehrsbetriebe
+  en: Data leak in the webshop of Geneva's public transport operator
+summary:
+  de: >-
+    Die Genfer Verkehrsbetriebe (tpg) warnten ihre Kunden laut Keystone-ATS am
+    25. November 2026 vor einer Phishing-Kampagne per E-Mail und SMS in ihrem
+    Namen und erklärten, die Herkunft des Datenlecks zu untersuchen; ein
+    Eindringen sei bis dahin nicht festgestellt worden. Laut Netzwoche vom 1.
+    Dezember 2026 stellten die tpg bei den Untersuchungen ein Datenleck im
+    eigenen Webshop fest, über das Unbefugte nach Angaben des Unternehmens
+    möglicherweise auf personenbezogene Daten eines Teils der Kundschaft
+    zugreifen konnten. Genannt werden Vor- und Nachnamen, Geburtsdaten,
+    Geschlecht, bevorzugte Sprache, E-Mail-Adressen, Postadressen und
+    Telefonnummern. Die tpg nahmen den Webshop und vorsorglich die
+    Evomoov-Verwaltungsplattformen vom Netz, informierten das Bundesamt für
+    Cybersicherheit und den Eidgenössischen Datenschutz- und
+    Öffentlichkeitsbeauftragten und erstatteten Strafanzeige.
+  en: >-
+    According to Keystone-ATS, Geneva's public transport operator (tpg) warned
+    its customers on 25 November 2026 of a phishing campaign by email and SMS
+    in its name and said it was investigating the origin of the data leak; no
+    intrusion had been detected up to that point. According to Netzwoche of 1
+    December 2026, tpg found a data leak in its own webshop during the
+    investigation, through which, according to the company, unauthorized
+    persons may have been able to access personal data of some of its
+    customers. First and last names, dates of birth, gender, preferred
+    language, email addresses, postal addresses and phone numbers are named.
+    tpg took the webshop and, as a precaution, the Evomoov administration
+    platforms offline, informed the Federal Office for Cybersecurity and the
+    Federal Data Protection and Information Commissioner and filed a criminal
+    complaint.
+disclosedOn: "2026-11-25"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden nennt keine Quelle. Wie Unbefugte auf die
+      Daten zugreifen konnten und an welchem Tag die tpg das Datenleck im
+      Webshop mitteilten, geht aus den Quellen nicht hervor. App, Website,
+      Billettautomaten und Verkehrsbetrieb sind laut Netzwoche nicht betroffen.
+      Die Angaben der tpg liegen nur über Medienberichte vor.
+    en: >-
+      No source gives the number of affected customers. The sources do not
+      state how unauthorized persons were able to access the data or on which
+      day tpg announced the data leak in the webshop. According to Netzwoche,
+      the app, the website, ticket machines and transport operations are not
+      affected. tpg's statements are available only through media reports.
+sources:
+  - title: "Genfer Verkehrsbetriebe kämpfen mit Datenleck im Webshop"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-12-01/genfer-verkehrsbetriebe-kaempfen-mit-datenleck-im-webshop
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+  - title: "Les TPG alertent leurs abonnés contre une campagne d'hameçonnage-mails et SMS frauduleux"
+    publisher: La Télé (Keystone-ATS)
+    url: https://latele.ch/articles/les-tpg-alertent-sur-l-usurpation-de-leur-identite
+    kind: media
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

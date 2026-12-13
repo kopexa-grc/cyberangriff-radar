@@ -1,0 +1,76 @@
+id: 2026-12-05-clark
+organization: clark
+title:
+  de: Abfluss von Kunden- und Bankdaten über das Portal sach.clark.de
+  en: Leak of customer and bank data via the portal sach.clark.de
+summary:
+  de: >-
+    Der Versicherungsmakler CLARK informierte laut Medienberichten vom 5.
+    Dezember 2026 betroffene Kunden per E-Mail über einen Sicherheitsvorfall.
+    Demnach nutzten Unbekannte eine Sicherheitslücke in der Software eines
+    technischen Dienstleisters aus, der das Portal sach.clark.de betreibt; laut
+    it-daily geschah dies Anfang Dezember. Betroffen sind laut den Berichten
+    Stammdaten wie Name, Anschrift, Kundennummer, Geburtsdatum und
+    E-Mail-Adresse, IBAN und Beitragshöhe sowie Angebote, E-Mails mit Anhängen,
+    Versicherungsanträge und Maklermandate. CLARK schaltete laut Caschys Blog
+    die betroffenen Systeme ab und informierte die Datenschutzaufsichtsbehörde.
+    Die Zahl der betroffenen Kunden nannte das Unternehmen laut t-online nicht.
+  en: >-
+    According to media reports of 5 December 2026, the insurance broker CLARK
+    informed affected customers by email about a security incident. According
+    to the reports, unknown attackers exploited a vulnerability in the software
+    of a technical service provider that operates the portal sach.clark.de;
+    according to it-daily, this happened in early December. According to the
+    reports, master data such as name, address, customer number, date of birth
+    and email address, IBAN and premium amount as well as offers, emails with
+    attachments, insurance applications and broker mandates are affected.
+    According to Caschys Blog, CLARK shut down the affected systems and
+    informed the data protection supervisory authority. According to t-online,
+    the company did not state the number of affected customers.
+disclosedOn: "2026-12-05"
+occurred:
+  from: "2026-12"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine eigene öffentliche Mitteilung von CLARK lag bei der Prüfung nicht
+      vor; die Angaben stammen aus Medienberichten über die Kundeninformation.
+      Den Dienstleister nennen die Quellen nicht. Die Zugangsdaten zur CLARK-App
+      sind laut den Berichten nicht betroffen. Die Zahl der betroffenen Kunden
+      ist nicht bekannt.
+    en: >-
+      No public statement by CLARK itself was available at the time of review;
+      the information comes from media reports about the customer notification.
+      The sources do not name the service provider. According to the reports,
+      the login data for the CLARK app is not affected. The number of affected
+      customers is not known.
+sources:
+  - title: "CLARK: Sicherheitsvorfall betrifft Kunden- und Bankdaten"
+    publisher: Caschys Blog
+    url: https://stadt-bremerhaven.de/clark-sicherheitsvorfall-betrifft-kunden-und-bankdaten/
+    kind: media
+    publishedOn: "2026-12-05"
+    accessedOn: "2026-12-13"
+  - title: "Cybervorfall bei Versicherungsmakler CLARK"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/05/cybervorfall-bei-versicherungsmakler-clark/
+    kind: media
+    publishedOn: "2026-12-05"
+    accessedOn: "2026-12-13"
+  - title: "Angriffswelle auf deutsche Anbieter: Kontist, CLARK und webgo"
+    publisher: it-daily
+    url: https://www.it-daily.net/shortnews/angriffswelle-kontist-clark-webgo
+    kind: media
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+  - title: "Hacker erbeuten Kundendaten bei Versicherungsmakler Clark"
+    publisher: t-online
+    url: https://www.t-online.de/finanzen/ratgeber/versicherungen/id_101567176/hacker-erbeuten-kundendaten-bei-versicherungsmakler-clark.html
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

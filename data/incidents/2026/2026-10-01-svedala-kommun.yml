@@ -1,0 +1,69 @@
+id: 2026-10-01-svedala-kommun
+organization: svedala-kommun
+title:
+  de: Unbefugter Zugriff auf die IT-Umgebung und Diebstahl von Informationen
+  en: Unauthorized access to the IT environment and theft of information
+summary:
+  de: >-
+    Die schwedische Gemeinde Svedala wurde in der Nacht zum 1. Oktober 2026
+    Ziel eines Eindringens in ihre IT-Umgebung, das nach Angaben der Gemeinde
+    umfangreiche Störungen verursachte. Die Gemeinde ging in den Krisenmodus;
+    laut Hurbra schaltete sie ihre digitalen Systeme ab und vermutete einen
+    Ransomware-Angriff. Am 9. Oktober 2026 teilte die Gemeinde mit, dass
+    Protokolle, Beschlüsse, Sitzungseinladungen und weitere registrierte Dokumente sowie
+    Informationen von dem Server mit den persönlichen Ordnern der
+    Beschäftigten gestohlen wurden. Der Vorfall wurde bei der Polizei
+    angezeigt. Nach Angaben der Gemeinde ist das Eindringen behoben, die
+    E-Dienste sind wieder nutzbar.
+  en: >-
+    The Swedish municipality of Svedala was hit by an intrusion into its IT
+    environment in the night to 1 October 2026, which according to the
+    municipality caused extensive disruption. The municipality went into
+    crisis management; according to Hurbra, it shut down its digital systems
+    and suspected a ransomware attack. On 9 October 2026, the municipality
+    stated that minutes, decisions, meeting notices and other registered documents
+    as well as information from the server holding employees' personal folders
+    had been stolen. The incident was reported to the police. According to the
+    municipality, the intrusion has been resolved and the e-services can be
+    used again.
+disclosedOn: "2026-10-01"
+occurred:
+  from: "2026-10-01"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Gemeinde selbst spricht von einem Eindringen und nennt keine
+      Ransomware; den Verdacht auf Ransomware berichtet Hurbra. Angaben zu
+      einer Lösegeldforderung, zum Täter und zur Zahl der betroffenen Personen
+      enthalten die Quellen nicht. Am 9. Oktober 2026 war die reguläre
+      IT-Umgebung nach Angaben der Gemeinde noch außer Betrieb.
+    en: >-
+      The municipality itself speaks of an intrusion and does not mention
+      ransomware; the suspicion of ransomware is reported by Hurbra. The
+      sources contain no information on a ransom demand, the perpetrator or
+      the number of affected persons. On 9 October 2026, the regular IT
+      environment was still down according to the municipality.
+sources:
+  - title: "Lägesrapport om IT-intrånget"
+    publisher: Svedala kommun
+    url: https://www.svedala.se/paverka/nyheter/2026/oktober/lagesrapport-om-it-intranget/
+    kind: organization
+    publishedOn: "2026-10-09"
+    accessedOn: "2026-12-13"
+  - title: "Om IT-attacken"
+    publisher: Svedala kommun
+    url: https://www.svedala.se/paverka/kommun/om-it-attacken/
+    kind: organization
+    publishedOn: "2026-10-09"
+    accessedOn: "2026-12-13"
+  - title: "IT-attack mot Svedala kommun – digitala system stängda"
+    publisher: Hurbra
+    url: https://hurbra.se/svedala-kommun-it-attack/
+    kind: media
+    publishedOn: "2026-10-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

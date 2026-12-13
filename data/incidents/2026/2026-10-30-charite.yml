@@ -1,0 +1,66 @@
+id: 2026-10-30-charite
+organization: charite
+title:
+  de: Abgriff von Kontaktdaten bei Cyberangriff auf Webserver der Charité
+  en: Contact data obtained in cyberattack on Charité web server
+summary:
+  de: >-
+    Die Charité – Universitätsmedizin Berlin teilte am 30. Oktober 2026 mit,
+    dass auf den Webserver, auf dem auch ihre Website gehostet wird, ein
+    Cyberangriff verübt wurde. Dabei wurden nach Angaben der Charité
+    personenbezogene Daten von Mitarbeitenden, Studierenden und externen
+    Kontakten abgegriffen, die sich über das Webkontaktformular an die Charité
+    gewandt hatten. Die Krankenversorgung war nach Angaben der Charité nicht
+    beeinträchtigt. Die Charité steht mit den zuständigen Aufsichts- und
+    Ermittlungsbehörden in Kontakt und erstattete laut Deutschem Ärzteblatt
+    Strafanzeige. Die Betroffenen werden individuell informiert.
+  en: >-
+    Charité – Universitätsmedizin Berlin announced on 30 October 2026 that a
+    cyberattack had been carried out on the web server that also hosts its
+    website. According to Charité, personal data of employees, students and
+    external contacts who had contacted Charité via the web contact form was
+    obtained. According to Charité, patient care was not affected. Charité is
+    in contact with the competent supervisory and investigating authorities
+    and, according to Deutsches Ärzteblatt, filed a criminal complaint. The
+    affected persons are being informed individually.
+disclosedOn: "2026-10-30"
+attackTypes: [data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Charité nannte dem Deutschen Ärzteblatt gerundete Zahlen: rund
+      46.000 Mitarbeitende und Studierende, rund 1.500 Empfänger des Presse-
+      und Newsletterverteilers und rund 90.000 Personen, die das Kontaktformular
+      genutzt hatten. Betroffen sind laut Ärzteblatt Vor- und Nachnamen,
+      E-Mail-Adressen und gegebenenfalls Organisationszugehörigkeiten sowie
+      Freitextfelder der Kontaktformulare. Die Mitteilung der Charité nennt
+      keine Zahlen und keinen Zeitpunkt des Angriffs; laut Ärzteblatt war die
+      Website am 27. Oktober 2026 zeitweise nicht erreichbar. Nach Angaben der
+      Charité steht der Angriff nicht im Zusammenhang mit der
+      PHP-Sicherheitslücke.
+    en: >-
+      Charité gave Deutsches Ärzteblatt rounded figures: about 46,000
+      employees and students, about 1,500 recipients of the press and
+      newsletter mailing list and about 90,000 persons who had used the contact
+      form. According to Ärzteblatt, first and last names, email addresses and
+      possibly organizational affiliations as well as free-text fields of the
+      contact forms are affected. Charité's notice gives no figures and no
+      time of the attack; according to Ärzteblatt, the website was temporarily
+      unavailable on 27 October 2026. According to Charité, the attack is not
+      related to the PHP vulnerability.
+sources:
+  - title: "Cyberangriff auf Charité-Webserver"
+    publisher: Charité – Universitätsmedizin Berlin
+    url: https://www.charite.de/die_charite/themen/cyberangriff_auf_charite_webserver/
+    kind: organization
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+  - title: "Charité: Knapp 140.000 Kontaktdaten bei Cyberangriff abgeflossen"
+    publisher: Deutsches Ärzteblatt
+    url: https://www.aerzteblatt.de/news/charite-knapp-140000-kontaktdaten-bei-cyberangriff-abgeflossen-2c5a0f50-38aa-43f2-8fd9-1163f6deef74
+    kind: media
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

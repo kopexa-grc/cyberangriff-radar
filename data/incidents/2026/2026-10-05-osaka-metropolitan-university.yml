@@ -1,0 +1,99 @@
+id: 2026-10-05-osaka-metropolitan-university
+organization: osaka-metropolitan-university
+title:
+  de: Ransomware-Angriff auf die Osaka Metropolitan University
+  en: Ransomware attack on Osaka Metropolitan University
+summary:
+  de: >-
+    Die Osaka Metropolitan University meldete am 2. Oktober 2026 eine
+    großflächige Störung ihrer IT-Infrastruktur und sagte den Lehrbetrieb bis
+    zum 8. Oktober ab. Auf einer Pressekonferenz am 5. Oktober 2026 erklärte
+    die Universität, sie gehe von einem Ransomware-Angriff aus; betroffen
+    waren unter anderem das Campusnetz, E-Mail, Websites sowie Systeme für
+    Lehre, Finanzen, Personal und Bibliothek. Am 21. Oktober 2026 teilte sie
+    mit, ein Unterauftragnehmer ihres Dienstleisters NEC sei Ende September
+    2026 angegriffen worden und über dessen reguläres Konto sei unbefugt auf
+    die Systeme der Universität zugegriffen worden. Nach Angaben der
+    Universität vom 13. November 2026 flossen aus einem von NEC verwalteten
+    Cloud-Speicher personenbezogene Daten von Studierenden und Beschäftigten
+    ab; einen Abfluss aus den eigenen Systemen hat sie bislang nicht
+    eindeutig festgestellt, kann ihn aber nicht ausschließen.
+  en: >-
+    Osaka Metropolitan University reported a large-scale failure of its IT
+    infrastructure on 2 October 2026 and cancelled classes through 8 October.
+    At a press conference on 5 October 2026, the university said it believed
+    the cause was a ransomware attack; among others, the campus network,
+    email, websites and systems for teaching, finance, human resources and
+    the library were affected. On 21 October 2026, it said that a
+    subcontractor of its service provider NEC had been attacked in late
+    September 2026 and that the university's systems had been accessed
+    without authorization through that subcontractor's legitimate account.
+    According to the university's statement of 13 November 2026, personal
+    data of students and staff was leaked from a cloud storage managed by
+    NEC; it has not clearly established a leak from its own systems so far
+    but cannot rule one out.
+disclosedOn: "2026-10-05"
+occurred:
+  from: "2026-10-02"
+attackTypes: [ransomware, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Universität nennt für den von NEC verwalteten Cloud-Speicher rund
+      170.000 Datensätze mit Kennungen, Namen, E-Mail-Adressen und
+      Geburtsdaten sowie rund 1.400 Datensätze mit besonders sensiblen Angaben
+      wie Kontonummern, Gesundheitsdaten und Passdaten. Davon getrennt sind
+      rund 130.000 Datensätze des Lehrverwaltungssystems, bei denen ein
+      Abfluss aus den Systemen der Universität noch untersucht wird. Laut The
+      Record berichteten japanische Medien unter Berufung auf
+      Universitätsvertreter von rund 500 ausgefallenen Servern. Der
+      Präsenzunterricht sollte am 9. Oktober 2026 wieder beginnen. Zu einer
+      Lösegeldforderung machen die Quellen keine Angaben.
+    en: >-
+      For the cloud storage managed by NEC, the university states about
+      170,000 records with IDs, names, email addresses and dates of birth and
+      about 1,400 records with highly sensitive information such as bank
+      account numbers, health data and passport data. Separate from this are
+      about 130,000 records of the academic affairs system, for which a leak
+      from the university's systems is still under investigation. According to
+      The Record, Japanese media citing university officials reported about
+      500 servers out of operation. In-person classes were due to resume on 9
+      October 2026. The sources do not mention a ransom demand.
+related:
+  - organization: nec
+    role: supplier
+sources:
+  - title: "本学情報基盤システムにおける障害の発生について【第2報】"
+    publisher: Osaka Metropolitan University
+    url: https://www.omu.ac.jp/news/4876
+    kind: organization
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+  - title: "本学情報基盤システムにおける障害の発生について【第3報】"
+    publisher: Osaka Metropolitan University
+    url: https://www.omu.ac.jp/news/4873
+    kind: organization
+    publishedOn: "2026-10-06"
+    accessedOn: "2026-12-13"
+  - title: "本学情報基盤システムにおける障害の発生について【第5報】"
+    publisher: Osaka Metropolitan University
+    url: https://www.omu.ac.jp/news/4877
+    kind: organization
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+  - title: "本学情報基盤システムにおける障害の発生について【第6報】"
+    publisher: Osaka Metropolitan University
+    url: https://www.omu.ac.jp/news/12123
+    kind: organization
+    publishedOn: "2026-11-13"
+    accessedOn: "2026-12-13"
+  - title: "Osaka Metropolitan University cancels classes after suspected ransomware attack"
+    publisher: The Record
+    url: https://therecord.media/osaka-university-cancels-classes-ransomware
+    kind: media
+    publishedOn: "2026-10-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

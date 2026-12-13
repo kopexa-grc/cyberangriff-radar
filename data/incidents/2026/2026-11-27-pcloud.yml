@@ -1,0 +1,76 @@
+id: 2026-11-27-pcloud
+organization: pcloud
+title:
+  de: Unbefugter Zugriff auf Daten des Passwortmanagers pCloud Pass
+  en: Unauthorized access to data of the password manager pCloud Pass
+summary:
+  de: >-
+    Nachdem Nutzer Anmeldungen unbekannter Geräte gemeldet hatten, erklärte der
+    Schweizer Cloud-Anbieter pCloud laut Medienberichten am 27. November 2026,
+    es habe einen Cyberangriff auf seinen Passwortmanager pCloud Pass gegeben,
+    bei dem eine kleine Zahl von E-Mail-Adressen offengelegt und
+    Anmeldeversuche unternommen worden seien. In einer späteren Mitteilung an
+    die Nutzer erklärte das Unternehmen, die Angreifer hätten auf
+    E-Mail-Adressen und auf vollständig verschlüsselte Kopien von
+    pCloud-Pass-Daten zugreifen können. Nach Angaben des Unternehmens sind
+    diese Daten ohne das Master-Passwort nicht lesbar, Master-Passwörter
+    wurden nicht kompromittiert und der Cloud-Speicher von pCloud ist nicht
+    betroffen. pCloud gab an, die Schwachstelle behoben, alle aktiven Sitzungen
+    abgemeldet und Cybersicherheits- und Datenschutzbehörden informiert zu
+    haben.
+  en: >-
+    After users had reported logins from unknown devices, the Swiss cloud
+    provider pCloud said on 27 November 2026, according to media reports, that
+    there had been a cyberattack on its password manager pCloud Pass in which a
+    small number of email addresses were exposed and login attempts were made.
+    In a later notice to users, the company said the attackers had been able to
+    access email addresses and fully encrypted copies of pCloud Pass data.
+    According to the company, this data is unreadable without the master
+    password, master passwords were not compromised and pCloud's cloud storage
+    is not affected. pCloud stated that it had fixed the vulnerability, signed
+    out all active sessions and informed cybersecurity and data protection
+    authorities.
+disclosedOn: "2026-11-27"
+occurred:
+  from: "2026-11-27"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen Nutzer nennt keine Quelle; pCloud sprach
+      zunächst von einer kleinen Zahl offengelegter E-Mail-Adressen. Laut Help
+      Net Security ereignete sich der Angriff nach der Mitteilung von pCloud am
+      27. November 2026 und wurde am selben Tag innerhalb von Stunden gestoppt.
+      Wie die Schwachstelle ausgenutzt wurde und ob die verschlüsselten Daten
+      heruntergeladen wurden, ist laut den Berichten nicht bestätigt. Die
+      Erklärungen von pCloud liegen nur über Medienberichte vor.
+    en: >-
+      No source gives the number of affected users; pCloud initially spoke of
+      a small number of exposed email addresses. According to Help Net
+      Security, pCloud's notice says the attack took place on 27 November 2026
+      and was stopped within hours on the same day. According to the reports,
+      it is not confirmed how the vulnerability was exploited or whether the
+      encrypted data was downloaded. pCloud's statements are available only
+      through media reports.
+sources:
+  - title: "pCloud Says Hackers Accessed Encrypted Password Manager Data"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/
+    kind: media
+    publishedOn: "2026-11-30"
+    accessedOn: "2026-12-13"
+  - title: "pCloud Pass breach reached deeper than first disclosed"
+    publisher: Help Net Security
+    url: https://www.helpnetsecurity.com/2026/12/03/pcloud-pass-breach/
+    kind: media
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+  - title: "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts"
+    publisher: The Hacker News
+    url: https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html
+    kind: media
+    publishedOn: "2026-11-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

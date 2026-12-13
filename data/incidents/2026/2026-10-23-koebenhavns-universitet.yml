@@ -1,0 +1,57 @@
+id: 2026-10-23-koebenhavns-universitet
+organization: koebenhavns-universitet
+title:
+  de: Unbefugter Zugriff auf eine Testumgebung mit Daten von rund 525.000 Personen
+  en: Unauthorized access to a test environment holding data on about 525,000 people
+summary:
+  de: >-
+    Die Universität Kopenhagen teilte am 23. Oktober 2026 mit, dass Angreifer
+    Zugriff auf eine ihrer Testumgebungen und damit auf Informationen zu rund
+    525.000 Personen erlangt haben. Die Datenbank enthält vollständige Namen,
+    Personenkennnummern, dienstliche und private Telefonnummern sowie private
+    E-Mail-Adressen. Nach Angaben der Universität wurde der Angriff an einem
+    Dienstag entdeckt und anschließend unter Kontrolle gebracht; Hinweise
+    darauf, dass Systeme des laufenden Betriebs erreicht wurden, gibt es nicht.
+    In einer Aktualisierung vom 25. Oktober 2026 erklärte die Universität, dass
+    auch PIN-Codes von Ausweiskarten von Beschäftigten und Studierenden
+    kompromittiert wurden und rund 20.000 Personen neue Codes erhielten. Die
+    Universität meldete den Vorfall der dänischen Datenschutzbehörde.
+  en: >-
+    The University of Copenhagen announced on 23 October 2026 that attackers
+    had gained access to one of its test environments and thus to information
+    on about 525,000 people. The database contains full names, national
+    identity numbers, work and home telephone numbers and personal email
+    addresses. According to the university, the attack was detected on a
+    Tuesday and subsequently brought under control; there is no indication that
+    systems supporting day-to-day operations were reached. In an update of 25
+    October 2026, the university stated that PIN codes of ID cards of staff and
+    students had also been compromised and that about 20,000 people were issued
+    new codes. The university reported the incident to the Danish Data
+    Protection Agency.
+disclosedOn: "2026-10-23"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Universität nennt rund 525.000 Personen und rund 20.000 ersetzte
+      PIN-Codes; beide Zahlen sind gerundet. Das genaue Ausmaß wurde zum
+      Zeitpunkt der Mitteilung noch untersucht. Das Datum der Entdeckung und
+      den Zugriffsweg nennt die Mitteilung nicht. Am Abend des 23. Oktober
+      2026 beschränkte die Universität den physischen Zugang zu ausgewählten
+      kritischen Bereichen, bis die neuen PIN-Codes ausgegeben waren.
+    en: >-
+      The university states about 525,000 people and about 20,000 replaced PIN
+      codes; both figures are rounded. The precise extent was still being
+      analysed at the time of the announcement. The announcement does not give
+      the date of detection or how access was gained. On the evening of 23
+      October 2026, the university restricted physical access to selected
+      critical locations until the new PIN codes had been issued.
+sources:
+  - title: "UPDATED: University of Copenhagen hit by cyber attack"
+    publisher: University of Copenhagen
+    url: https://www.ku.dk/news/all-news/university-of-copenhagen-hit-by-cyber-attack
+    kind: organization
+    publishedOn: "2026-10-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

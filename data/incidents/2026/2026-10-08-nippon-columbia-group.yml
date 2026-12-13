@@ -1,0 +1,74 @@
+id: 2026-10-08-nippon-columbia-group
+organization: nippon-columbia-group
+title:
+  de: Malware-Befall eines Rechners mit Kundendaten von Daiichi Kosho
+  en: Malware infection of a computer holding Daiichi Kosho customer data
+summary:
+  de: >-
+    Der japanische Karaoke-Anbieter Daiichi Kosho teilte am 8. Oktober 2026
+    mit, dass bei seinem Auftragsverarbeiter Nippon Columbia Group zwischen
+    dem 1. und 2. Oktober 2026 Malware auf dem Rechner eines Beschäftigten
+    entdeckt wurde. Auf dem Gerät waren vorübergehend personenbezogene Daten
+    aus Aufträgen von Daiichi Kosho gespeichert; es wurde am 2. Oktober vom
+    Netz getrennt, Daiichi Kosho wurde am 5. Oktober informiert. Betroffen
+    sein können Namen, Geschlecht, Geburtsdaten, E-Mail-Adressen und
+    Telefonnummern, Passwörter nicht. Nach dem am 6. November 2026
+    veröffentlichten Untersuchungsergebnis wurden eine unzulässige
+    Kommunikation mit einem externen Server und eine Funktion der Malware zum
+    Versand von Daten festgestellt; welche Daten tatsächlich übertragen
+    wurden, ließ sich nicht bestimmen. Ein Abfluss oder Missbrauch der Daten
+    ist nach Angaben von Daiichi Kosho nicht bestätigt.
+  en: >-
+    The Japanese karaoke company Daiichi Kosho announced on 8 October 2026
+    that malware had been discovered on an employee's computer at its data
+    processor Nippon Columbia Group between 1 and 2 October 2026. Personal
+    data from work commissioned by Daiichi Kosho was temporarily stored on the
+    device; it was disconnected from the network on 2 October, and Daiichi
+    Kosho was informed on 5 October. Names, gender, dates of birth, email
+    addresses and phone numbers may be affected, passwords are not. According
+    to the investigation results published on 6 November 2026, unauthorized
+    communication with an external server and a function of the malware for
+    sending data were found; which data was actually transmitted could not be
+    determined. According to Daiichi Kosho, a leak or misuse of the data has
+    not been confirmed.
+disclosedOn: "2026-10-08"
+attackTypes: [malware]
+status: reported
+impact:
+  note:
+    de: >-
+      Daiichi Kosho nennt rund 8.631.000 Kundendatensätze (nach Abzug von
+      Dubletten) und rund 93.000 Beschäftigtendatensätze, zusammen rund
+      8.724.000; die Zahlen sind gerundet und bezeichnen Daten, deren Abfluss
+      nicht ausgeschlossen werden kann. Art der Malware und Infektionsweg
+      nennen die Quellen nicht. Eine eigene Mitteilung der Nippon Columbia
+      Group lag nicht vor.
+    en: >-
+      Daiichi Kosho states about 8,631,000 customer records (after deducting
+      duplicates) and about 93,000 employee records, about 8,724,000 in total;
+      the figures are rounded and refer to data whose leak cannot be ruled
+      out. The sources do not state the type of malware or the infection
+      route. No statement by Nippon Columbia Group itself was available.
+related:
+  - organization: daiichi-kosho
+    role: customer
+sources:
+  - title: "委託先における個人情報漏えいのおそれについて"
+    publisher: Daiichi Kosho
+    url: https://www.dkkaraoke.co.jp/news/newsletter/261008_2.html
+    kind: related-party
+    publishedOn: "2026-10-08"
+    accessedOn: "2026-12-13"
+  - title: "委託先における個人情報漏えいのおそれに関する外部専門機関による調査結果および今後の対応について"
+    publisher: Daiichi Kosho
+    url: https://www.dkkaraoke.co.jp/news/newsletter/261106_1.html
+    kind: related-party
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+  - title: "第一興商の委託先 日本コロムビアグループでマルウェア感染、約 872万4,000 件の情報が漏えいしたおそれを否定できず"
+    publisher: ScanNetSecurity
+    url: https://scan.netsecurity.ne.jp/article/2026/10/14/56449.html
+    kind: media
+    publishedOn: "2026-10-14"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

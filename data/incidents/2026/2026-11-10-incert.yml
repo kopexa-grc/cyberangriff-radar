@@ -1,0 +1,78 @@
+id: 2026-11-10-incert
+organization: incert
+title:
+  de: Unbefugter Zugriff auf einen Servercluster eines Gutscheinsystem-Anbieters
+  en: Unauthorized access to a server cluster of a voucher system provider
+summary:
+  de: >-
+    Das österreichische Technologieunternehmen Incert eTourismus, das
+    Gutschein- und Ticketsysteme für den Tourismus betreibt, teilte am 10.
+    November 2026 mit, am 5. November 2026 einen unbefugten Zugriff auf einen
+    Managed-Servercluster seines Hosting-Anbieters festgestellt zu haben. Nach
+    Angaben des Unternehmens wurden keine Daten verändert, gelöscht oder
+    verschlüsselt, und die Online-Systeme blieben verfügbar. Incert meldete
+    den Vorfall am 6. November 2026 der Datenschutzbehörde, erstattete
+    Strafanzeige beim Landeskriminalamt und informierte seine Geschäftskunden.
+    Laut Blick informierte der Kunde Zermatt Tourismus ab dem 10. November
+    2026 Käufer von Gutscheinen und erklärte, Incert habe den Abfluss von
+    Daten vom angegriffenen Server bestätigt.
+  en: >-
+    The Austrian technology company Incert eTourismus, which operates voucher
+    and ticket systems for the tourism industry, announced on 10 November 2026
+    that it had detected unauthorized access to a managed server cluster of
+    its hosting provider on 5 November 2026. According to the company, no data
+    was altered, deleted or encrypted, and the online systems remained
+    available. Incert reported the incident to the data protection authority
+    on 6 November 2026, filed a criminal complaint with the state criminal
+    police and informed its business customers. According to Blick, the
+    customer Zermatt Tourismus informed voucher buyers from 10 November 2026
+    and stated that Incert had confirmed that data was extracted from the
+    attacked server.
+disclosedOn: "2026-11-10"
+occurred:
+  from: "2026-11-05"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Den Abfluss von Daten nennt nur der Bericht von Blick unter Berufung auf
+      Zermatt Tourismus; die eigene Informationsseite von Incert äußert sich
+      dazu nicht. Laut Blick können Namen, Geburtsdaten, Postadressen,
+      E-Mail-Adressen und Telefonnummern sowie Angaben zu Beschenkten und
+      Aktivierungscodes von Gutscheinen betroffen sein; ob Profile von Kunden
+      von Zermatt Tourismus darunter sind, stand nicht fest. Nach Angaben von
+      Incert sind Logindaten und Kreditkartendaten nicht betroffen, und es
+      liegen keine Forderungen oder Kontaktversuche vor. Die Zahl der
+      Betroffenen nennt keine Quelle.
+    en: >-
+      Only the Blick report, citing Zermatt Tourismus, states that data was
+      extracted; Incert's own information page does not comment on this.
+      According to Blick, names, dates of birth, postal addresses, email
+      addresses and telephone numbers as well as details of gift recipients
+      and voucher activation codes may be affected; it was not established
+      whether profiles of customers of Zermatt Tourismus are among them.
+      According to Incert, login data and credit card data are not affected,
+      and there have been no demands or contact attempts. No source states the
+      number of people affected.
+sources:
+  - title: "Cyberangriff auf incert"
+    publisher: Incert eTourismus
+    url: https://www.incert.at/informationen-cyberangriff/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Incert: Online-Systeme nach Cyberangriff weiterhin in Betrieb — Aufklärung läuft"
+    publisher: Incert eTourismus
+    url: https://www.incert.at/wp-content/uploads/2026/11/Pressemitteilung-Incert-eTourismus.pdf
+    kind: organization
+    publishedOn: "2026-11-10"
+    accessedOn: "2026-12-13"
+  - title: "Zermatt Tourismus piraté: des données clients ont été volées"
+    publisher: Blick
+    url: https://www.blick.ch/fr/suisse/zermatt-tourismus-pirate-des-donnees-clients-ont-ete-volees/b3rmevz
+    kind: media
+    publishedOn: "2026-11-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

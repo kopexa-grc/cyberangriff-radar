@@ -1,0 +1,89 @@
+id: 2026-11-29-bazaarvoice
+organization: bazaarvoice
+title:
+  de: Unbefugter Zugriff auf Kundendaten von Händlern beim Bewertungsdienst Bazaarvoice
+  en: Unauthorized access to retailers' customer data at the review service Bazaarvoice
+summary:
+  de: >-
+    Die Drogeriemarktkette dm teilte am 29. November 2026 mit, dass ihr
+    Dienstleister für Produktbewertungen, Bazaarvoice, nach eigenen Angaben
+    Ziel eines Cyberangriffs geworden ist. Unbefugte verschafften sich laut dm
+    vom 15. bis 22. Oktober 2026 Zugriff auf dort gespeicherte Daten;
+    Bazaarvoice setzte dm in der Nacht zum 28. November 2026 davon in
+    Kenntnis. Bei Kunden, die in Deutschland online bestellt haben, sind
+    Vornamen, E-Mail-Adressen, Bestellnummern und Bestellwerte betroffen,
+    Passwörter und Zahlungsdaten nach Angaben von dm nicht. Die Systeme von dm
+    selbst wurden laut dm nicht angegriffen; der Angriff trifft demnach
+    zahlreiche Händler und Marken weltweit. dm informierte die zuständige
+    Datenschutzaufsichtsbehörde.
+  en: >-
+    The drugstore chain dm announced on 29 November 2026 that its service
+    provider for product reviews, Bazaarvoice, had by its own account become
+    the target of a cyberattack. According to dm, unauthorized parties gained
+    access to data stored there from 15 to 22 October 2026; Bazaarvoice
+    notified dm in the night of 28 November 2026. For customers who ordered
+    online in Germany, first names, email addresses, order numbers and order
+    values are affected; according to dm, passwords and payment data are not.
+    According to dm, its own systems were not attacked, and the attack affects
+    numerous retailers and brands worldwide. dm informed the competent data
+    protection authority.
+disclosedOn: "2026-11-29"
+occurred:
+  from: "2026-10-15"
+  to: "2026-10-22"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Eine Gesamtzahl der betroffenen Personen nennt keine Quelle; dm nennt
+      keine Zahl. Laut Help Net Security sind bei dm in Österreich und
+      Tschechien zusätzlich Nachnamen betroffen. Laut ChannelNews nannte der
+      neuseeländische Händler Noel Leeming rund 30.000 und Mitre 10 rund
+      25.000 betroffene Kunden. Bazaarvoice sperrte den Zugang der Angreifer
+      laut dm nach eigenen Angaben umgehend. Laut ChannelNews veröffentlichte
+      Bazaarvoice am 2. Dezember 2026 einen eigenen Hinweis, der den Weg der
+      Angreifer nicht nennt; dieser Hinweis lag bei der Prüfung nicht vor.
+      it-daily berichtet, Bazaarvoice habe erklärt, die forensische
+      Untersuchung habe keine Hinweise auf einen Angriff auf die eigenen
+      Systeme ergeben.
+    en: >-
+      No source gives a total number of affected people; dm gives no figure.
+      According to Help Net Security, last names are additionally affected at
+      dm in Austria and the Czech Republic. According to ChannelNews, the New
+      Zealand retailer Noel Leeming stated about 30,000 and Mitre 10 about
+      25,000 affected customers. According to dm, Bazaarvoice says it
+      immediately blocked the attackers' access. According to ChannelNews,
+      Bazaarvoice published a notice of its own on 2 December 2026 that does
+      not say how the attackers got in; this notice was not available at the
+      time of review. it-daily reports that Bazaarvoice stated the forensic
+      investigation had found no evidence of an attack on its own systems.
+related:
+  - organization: dm-drogerie-markt
+    role: customer
+sources:
+  - title: "Cyberangriff auf großen internationalen Dienstleister: dm informiert Kundinnen und Kunden"
+    publisher: dm-drogerie markt
+    url: https://newsroom.dm.de/pressreleases/cyberangriff-auf-grossen-internationalen-dienstleister-dm-informiert-kundinnen-und-kunden-3484428
+    kind: related-party
+    publishedOn: "2026-11-29"
+    accessedOn: "2026-12-13"
+  - title: "Hackers grab dm shoppers' personal data through Bazaarvoice breach"
+    publisher: Help Net Security
+    url: https://helpnetsecurity.com/2026/12/01/bazaarvoice-data-breach-dm
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+  - title: "dm: Datenleck beim Bewertungsdienst Bazaarvoice"
+    publisher: it-daily.net
+    url: https://www.it-daily.net/shortnews/dm-datenleck-bazaarvoice
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-13"
+  - title: "Five Weeks Of Silence: JB Hi-Fi, Officeworks Review Partner Sat On Customer Data Hack"
+    publisher: ChannelNews
+    url: https://www.channelnews.com.au/five-weeks-of-silence-jb-hi-fi-officeworks-review-partner-sat-on-customer-data-hack/
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

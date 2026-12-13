@@ -1,0 +1,67 @@
+id: 2026-12-10-nius
+organization: nius
+title:
+  de: Veröffentlichung von Kunden- und Bezahldaten des Portals NIUS
+  en: Publication of customer and payment data of the portal NIUS
+summary:
+  de: >-
+    Correctiv und heise online berichteten am 10. Dezember 2026, dass
+    Unbekannte Kunden- und Bezahldaten des Nachrichtenportals NIUS ins Netz
+    gestellt haben. Laut heise online erklärten Aktivisten in einem
+    Bekennerschreiben auf Indymedia, sie hätten am 6. Dezember 2026 die
+    Kundendatenbank des Portals kopiert und veröffentlicht. Der Datensatz
+    umfasst laut Correctiv rund 8.700 Kundendatensätze mit Namen, E-Mail-Adressen
+    und Anschriften, rund 800 vollständige IBAN, gut 2.000 PayPal-Adressen und
+    rund 4.800 Login-Daten zum Kundenportal. heise security konnte den Datensatz
+    einsehen, seine Echtheit aber nicht unabhängig überprüfen. NIUS reagierte
+    laut Correctiv nicht auf eine Anfrage.
+  en: >-
+    Correctiv and heise online reported on 10 December 2026 that unknown
+    persons had put customer and payment data of the news portal NIUS online.
+    According to heise online, activists stated in a claim of responsibility on
+    Indymedia that they had copied and published the portal's customer database
+    on 6 December 2026. According to Correctiv, the data set comprises about
+    8,700 customer records with names, email addresses and postal addresses,
+    about 800 complete IBANs, just over 2,000 PayPal addresses and about 4,800
+    login credentials for the customer portal. heise security was able to view
+    the data set but could not independently verify its authenticity. According
+    to Correctiv, NIUS did not respond to a request for comment.
+disclosedOn: "2026-12-10"
+occurred:
+  from: "2026-12-06"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahlen sind gerundete Angaben von Correctiv und heise online; heise
+      online nennt zudem gut 11.000 Rechnungen im PDF-Format. Das Datum des
+      Kopierens beruht auf Angaben der Aktivisten. Diese erklärten, eine
+      Produktions-API sei offen gewesen; Insider berichteten heise online von
+      einem ungesicherten Zugang im Content-Management-System Squidex. Bestätigt
+      ist der Zugriffsweg nicht. Die Berliner Datenschutzbeauftragte teilte
+      laut Correctiv mit, es sei eine Meldung der verantwortlichen Stelle
+      eingegangen.
+    en: >-
+      The figures are rounded statements by Correctiv and heise online; heise
+      online also mentions just over 11,000 invoices in PDF format. The date of
+      copying is based on the activists' statement. They stated that a
+      production API had been open; insiders told heise online of an unsecured
+      access in the content management system Squidex. The method of access is
+      not confirmed. According to Correctiv, the Berlin data protection
+      commissioner said that a report from the responsible body had been
+      received.
+sources:
+  - title: "Sechstes Datenleck bei Nius: Bankverbindungen und Login-Daten von Abonnenten im Netz"
+    publisher: Correctiv
+    url: https://correctiv.org/aktuelles/datenschutz/2026/12/10/sechster-datenleck-bei-nius-bankverbindungen-und-login-daten-von-abonnenten-im-netz/
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+  - title: "Kunden- und Bezahldaten abgeflossen: Neues Leck beim Portal NIUS"
+    publisher: heise online
+    url: https://www.heise.de/news/Neues-Leck-beim-Portal-NIUS-Kunden-und-Bezahldaten-abgeflossen-11556766.html
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

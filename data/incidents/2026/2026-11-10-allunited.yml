@@ -1,0 +1,74 @@
+id: 2026-11-10-allunited
+organization: allunited
+title:
+  de: Abfluss von Mitgliederdaten über ein Anmeldeformular bei AllUnited
+  en: Member data copied via a registration form at AllUnited
+summary:
+  de: >-
+    Der niederländische Anbieter von Vereinssoftware AllUnited teilte am
+    10. November 2026 mit, dass ein unbekannter Angreifer am Abend des
+    9. November 2026 einen Fehler in der Software ausgenutzt hat. Nach Angaben
+    des Unternehmens erhielt er über das Anmeldeformular auf einer
+    Vereinswebsite Zugriff auf einen Server von AllUnited und kopierte Daten
+    aller Vereine und Verbände, die AllUnited nutzen. Betroffen sind unter
+    anderem Namen, E-Mail-Adressen und Telefonnummern, in einigen Dateien auch
+    Geburtsdaten, Kontonummern (IBAN) oder gehashte Passwörter. AllUnited
+    entdeckte die Lücke am 10. November 2026, schloss sie am selben Tag,
+    erklärte alle Passwörter für ungültig, meldete den Vorfall der
+    niederländischen Datenschutzbehörde und kündigte eine Anzeige bei der
+    Polizei an. Laut NL Times gingen bei der Datenschutzbehörde bis zum
+    11. November 2026 Meldungen von mehr als 350 Vereinen ein.
+  en: >-
+    The Dutch provider of club administration software AllUnited announced on
+    10 November 2026 that an unknown attacker had exploited a flaw in its
+    software on the evening of 9 November 2026. According to the company, the
+    attacker gained access to an AllUnited server through the registration
+    form on a club website and copied data of all clubs and federations that
+    use AllUnited. Among other things, names, email addresses and phone
+    numbers are affected, and in some files also dates of birth, bank account
+    numbers (IBAN) or hashed passwords. AllUnited discovered the flaw on
+    10 November 2026, fixed it the same day, invalidated all passwords,
+    reported the incident to the Dutch data protection authority and said it
+    would file a police report. According to NL Times, the data protection
+    authority had received reports from more than 350 clubs by
+    11 November 2026.
+disclosedOn: "2026-11-10"
+occurred:
+  from: "2026-11-09"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl betroffener Personen nennt AllUnited nicht. Das Unternehmen
+      reichte nach eigenen Angaben im Namen von 478 Vereinen eine Sammelmeldung
+      bei der Datenschutzbehörde ein. Erste Mitteilungen nannten auch
+      Anschriften; laut der Aktualisierung vom 4. Dezember 2026 wurden
+      Anschriften nicht kopiert. Temporäre Passwörter, die Mitglieder noch
+      nicht geändert hatten, waren lesbar gespeichert. Nach Angaben des
+      Unternehmens wurden die Daten bislang nicht auf öffentlichen oder
+      kriminellen Plattformen gefunden.
+    en: >-
+      AllUnited does not state a number of affected persons. According to the
+      company, it filed a collective report with the data protection authority
+      on behalf of 478 clubs. Initial notices also mentioned home addresses;
+      according to the update of 4 December 2026, addresses were not copied.
+      Temporary passwords that members had not yet changed were stored in
+      readable form. According to the company, the data has not so far been
+      found on public or criminal platforms.
+sources:
+  - title: "Beveiligingsincident bij AllUnited"
+    publisher: AllUnited
+    url: https://www.allunited.nl/artikelen/datalek/
+    kind: organization
+    publishedOn: "2026-11-10"
+    accessedOn: "2026-12-13"
+  - title: "Hundreds of Dutch sports clubs report cyberattack exposing members' personal data"
+    publisher: NL Times
+    url: https://nltimes.nl/2026/11/11/hundreds-dutch-sports-clubs-report-cyberattack-exposing-members-personal-data
+    kind: media
+    publishedOn: "2026-11-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

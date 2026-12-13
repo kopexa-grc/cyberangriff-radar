@@ -1,0 +1,50 @@
+id: 2026-11-26-studysmarter
+organization: studysmarter
+title:
+  de: Abgriff von Nutzerdaten der Lernplattform StudySmarter
+  en: Retrieval of user data from the learning platform StudySmarter
+summary:
+  de: >-
+    Die Lernplattform StudySmarter informierte ihre Nutzer laut Techbook mit
+    einer E-Mail vom 26. November 2026 über einen Angriff, bei dem Daten aus
+    der App und dem Kundendienst kopiert wurden. Betroffen sind nach Angaben
+    des Unternehmens unter anderem Namen und E-Mail-Adressen sowie bei Nutzern
+    mit eigenem StudySmarter-Passwort dessen Hash-Wert; auch Daten von Kindern
+    und Jugendlichen sind darunter. Zahlungsdaten, Lernmaterialien und
+    hochgeladene Dateien wurden laut StudySmarter nicht entwendet. Das
+    Unternehmen meldete vorsorglich alle Nutzer ab und empfiehlt, das Passwort
+    zu ändern.
+  en: >-
+    According to Techbook, the learning platform StudySmarter informed its
+    users in an email dated 26 November 2026 about an attack in which data
+    from the app and from customer service was copied. According to the
+    company, the affected data includes names and email addresses and, for
+    users with their own StudySmarter password, its hash value; data of
+    children and young people is among it. According to StudySmarter, payment
+    data, learning materials and uploaded files were not taken. As a
+    precaution, the company logged out all users and recommends changing the
+    password.
+disclosedOn: "2026-11-26"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Nutzer ist nicht bekannt. Den Zeitpunkt und die
+      Art des Angriffs nennt der Bericht nicht. Eine öffentliche Mitteilung
+      des Unternehmens lag bei der Prüfung nicht vor; die Angaben stammen aus
+      dem Bericht über die E-Mail an die Nutzer.
+    en: >-
+      The number of affected users is not known. The report does not state the
+      time or the type of the attack. No public statement by the company was
+      available at the time of review; the information comes from the report
+      on the email to users.
+sources:
+  - title: "Hackerangriff auf StudySmarter betrifft auch Kinderdaten"
+    publisher: Techbook
+    url: https://www.techbook.de/pc-mac/web-pc-mac/studysmarter-hackerangriff
+    kind: media
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

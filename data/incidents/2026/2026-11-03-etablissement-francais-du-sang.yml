@@ -1,0 +1,65 @@
+id: 2026-11-03-etablissement-francais-du-sang
+organization: etablissement-francais-du-sang
+title:
+  de: Manipulation von Kühlräumen an drei Standorten des französischen Blutspendedienstes
+  en: Manipulation of cold rooms at three sites of the French blood service
+summary:
+  de: >-
+    Der Établissement français du sang (EFS) bestätigte laut Franceinfo in
+    einer am 3. November 2026 veröffentlichten Mitteilung einen Bericht des
+    Canard enchaîné, wonach die Steuerung von Kühlräumen an drei seiner
+    Standorte durch einen Angriff auf einen Dienstleister für Kälteanlagen
+    gestört wurde. Dabei wurden Temperatur- und Abtauschwellen auf sehr hohe
+    Werte gesetzt; laut Le Grand Continent geschah dies am 2. November 2026.
+    In den Kühlräumen lagerten Plasmabeutel. Nach Angaben des EFS wurde der
+    Vorfall schnell eingedämmt, eine gesundheitliche Auswirkung wurde nicht
+    festgestellt. Der Dienstleister ist laut Canard enchaîné Coolworld; das
+    Unternehmen erklärte, die Schwachstelle betreffe eine Komponente eines
+    Drittanbieters. Der EFS arbeitet nach eigenen Angaben mit der
+    Cybersicherheitsbehörde ANSSI und dem Gesundheitsministerium zusammen.
+  en: >-
+    According to Franceinfo, the Établissement français du sang (EFS)
+    confirmed in a statement published on 3 November 2026 a report by Le
+    Canard enchaîné that the controls of cold rooms at three of its sites were
+    disrupted by an attack on a refrigeration equipment contractor.
+    Temperature and defrost thresholds were set to very high values; according
+    to Le Grand Continent, this happened on 2 November 2026. The cold rooms
+    held plasma bags. According to the EFS, the incident was contained quickly
+    and no health impact was identified. According to Le Canard enchaîné, the
+    contractor is Coolworld; the company said the vulnerability concerns a
+    component supplied by a third party. The EFS says it is working with the
+    cybersecurity agency ANSSI and the health ministry.
+disclosedOn: "2026-11-03"
+occurred:
+  from: "2026-11-02"
+attackTypes: [unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Nach Angaben des EFS sind keine Verluste von Blutprodukten zu melden.
+      Die betroffenen Standorte und den Hersteller der Steuerungen nennt
+      Franceinfo nicht. Le Grand Continent ordnet den Vorfall einer zweiten
+      Welle von Angriffen auf Kälteanlagen in der Nacht vom 1. auf den
+      2. November 2026 zu.
+    en: >-
+      According to the EFS, no losses of blood products need to be reported.
+      Franceinfo does not name the affected sites or the manufacturer of the
+      controllers. Le Grand Continent attributes the incident to a second wave
+      of attacks on refrigeration systems in the night of 1 to
+      2 November 2026.
+sources:
+  - title: "Une cyberattaque touche des installations frigorifiques utilisées par l'Etablissement français du sang, « sans impact » sur les échantillons conservés"
+    publisher: Franceinfo
+    url: https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-cyberattaque-touche-des-installations-frigorifiques-utilisees-par-l-etablissement-francais-du-sang-sans-impact-sur-les-echantillons-conserves_8267426.html
+    kind: media
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+  - title: "Au moins 15 pays européens ont été touchés par les cyberattaques visant les réfrigérateurs de supermarchés"
+    publisher: Le Grand Continent
+    url: https://legrandcontinent.eu/fr/2026/11/04/au-moins-15-pays-europeens-ont-ete-touches-par-les-cyberattaques-visant-les-refrigerateurs-de-supermarches/
+    kind: media
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

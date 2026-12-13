@@ -1,0 +1,79 @@
+id: 2026-10-31-floin
+organization: floin
+title:
+  de: Unbefugter Zugriff auf Kundendatenbanken und Diebstahl von Kundenvermögen
+  en: Unauthorized access to customer databases and theft of customer assets
+summary:
+  de: >-
+    Die Kryptoplattform Floin aus Vaduz stoppte laut CryptoTicker am 30.
+    Oktober 2026 alle Transaktionen, nahm ihre Dienste vom Netz und informierte
+    ihre Kunden am 31. Oktober 2026 per E-Mail. Am 7. November 2026 bestätigte
+    das Unternehmen dem Bericht zufolge, dass Angreifer Vermögenswerte von
+    Kunden und von Floin selbst entwendet haben; am 12. November nannte es rund
+    3,9 Prozent der verwahrten Kundenvermögen und 26,5 Prozent der Kunden als
+    betroffen. Nach dem Abschlussbericht des Unternehmens vom 26. November 2026
+    hatten die Angreifer vom 28. bis 30. Oktober Zugriff auf Kundendatenbanken;
+    als Ursache nannte Floin eine Berechtigungslücke in der Software zur
+    Verwaltung von Identitäten und Zugriffen. Floin informierte nach eigenen
+    Angaben die Finanzmarktaufsicht, die Landespolizei und die
+    Datenschutzstelle Liechtenstein.
+  en: >-
+    According to CryptoTicker, the Vaduz-based crypto platform Floin stopped
+    all transactions and took its services offline on 30 October 2026 and
+    informed its customers by email on 31 October 2026. According to the
+    report, the company confirmed on 7 November 2026 that attackers had taken
+    assets belonging to customers and to Floin itself; on 12 November it stated
+    that around 3.9 percent of the customer assets it holds and 26.5 percent of
+    its customers were affected. According to the company's final report of 26
+    November 2026, the attackers had access to customer databases from 28 to 30
+    October; Floin named an authorization gap in the software used to manage
+    identities and access as the cause. Floin says it informed the Financial
+    Market Authority, the National Police and the Data Protection Authority of
+    Liechtenstein.
+disclosedOn: "2026-10-31"
+occurred:
+  from: "2026-10-28"
+  to: "2026-10-30"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Alle Angaben stammen aus dem Bericht von CryptoTicker über die
+      Mitteilungen des Unternehmens; die Statusseite von Floin war am
+      Prüftag nicht abrufbar. Den Gesamtschaden bezifferte Floin laut Bericht
+      als einstelligen Millionenbetrag in Schweizer Franken. Zu den
+      Datenkategorien in den Datenbanken gehören Profile, Kontaktdaten,
+      Adressen, Steuernummern, Angaben zu Einkommen und Vermögen sowie zur
+      Mittelherkunft. Welche Datensätze kopiert wurden, kann Floin nach
+      eigenen Angaben nicht feststellen und behandelt alle als möglicherweise
+      betroffen. Ausweiskopien, Selfies und eingereichte Dokumente waren laut
+      Floin nicht betroffen. Am 28. November 2026 waren Transaktionen laut
+      Bericht weiterhin nicht möglich.
+    en: >-
+      All statements come from CryptoTicker's report on the company's notices;
+      Floin's status page could not be retrieved on the day of review.
+      According to the report, Floin put the total loss at a single-digit
+      million amount in Swiss francs. The data categories in the databases
+      include profiles, contact details, addresses, tax numbers, declared
+      income and wealth, and source of funds. Floin says it cannot determine
+      which records were copied and treats all of them as potentially
+      affected. According to Floin, copies of ID documents, selfies and
+      submitted documents were not affected. According to the report,
+      transactions were still not possible on 28 November 2026.
+sources:
+  - title: "Floin: Cyberangriff legt MiCA-Kryptobörse aus Liechtenstein lahm"
+    publisher: CryptoTicker
+    url: https://cryptoticker.io/de/floin-cyberangriff-plattform-offline/
+    kind: media
+    publishedOn: "2026-10-31"
+    accessedOn: "2026-12-13"
+  - title: "Floin Cyberattack: MiCA Crypto Platform From Liechtenstein Goes Offline"
+    publisher: CryptoTicker
+    url: https://cryptoticker.io/en/floin-cyberattack-platform-offline/
+    kind: media
+    publishedOn: "2026-10-31"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

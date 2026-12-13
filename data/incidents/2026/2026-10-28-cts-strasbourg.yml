@@ -1,0 +1,61 @@
+id: 2026-10-28-cts-strasbourg
+organization: cts-strasbourg
+title:
+  de: Abgriff der Daten von rund 230.000 Kundenkonten
+  en: Extraction of data from about 230,000 customer accounts
+summary:
+  de: >-
+    Die Compagnie des transports strasbourgeois (CTS) teilte am 28. Oktober
+    2026 laut dem Sender ICI in einer Pressemitteilung mit, dass Daten von rund
+    230.000 Kundenkonten abgegriffen wurden. Betroffen sind laut Clubic Name,
+    Vorname, Geburtsdatum, Postanschrift und die Badgéo-Kennung des Kontos;
+    Passwörter und Bankdaten wurden nach Angaben des Unternehmens nicht
+    entwendet. Der Angriff ereignete sich laut dem von Clubic zitierten
+    Generaldirektor in der Nacht vom 18. auf den 19. Oktober 2026; die
+    Angreifer nutzten demnach eine Schnittstelle (API), die Lücke wurde
+    geschlossen. Die CTS informierte die Betroffenen per E-Mail, meldete den
+    Vorfall der Datenschutzbehörde CNIL und kündigte eine Strafanzeige an.
+  en: >-
+    According to the broadcaster ICI, the Compagnie des transports
+    strasbourgeois (CTS) announced in a press release on 28 October 2026 that
+    data from about 230,000 customer accounts had been extracted. According to
+    Clubic, last name, first name, date of birth, postal address and the
+    account's Badgéo identifier are affected; according to the company,
+    passwords and banking data were not taken. According to the managing
+    director quoted by Clubic, the attack took place in the night of 18 to 19
+    October 2026; the attackers used an interface (API), and the gap has been
+    closed. CTS informed those affected by email, reported the incident to the
+    data protection authority CNIL and announced a criminal complaint.
+disclosedOn: "2026-10-28"
+occurred:
+  from: "2026-10-18"
+  to: "2026-10-19"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Pressemitteilung der CTS war am Prüftag nicht auffindbar; die
+      Angaben stammen aus Medienberichten darüber. Die CTS nennt rund 230.000
+      Kundenkonten; die Zahl ist gerundet und entspricht laut Clubic knapp 40
+      Prozent der Kundenkonten.
+    en: >-
+      The CTS press release could not be found on the day of review; the
+      information comes from media reports on it. CTS states about 230,000
+      customer accounts; the figure is rounded and, according to Clubic,
+      corresponds to almost 40 percent of customer accounts.
+sources:
+  - title: "Strasbourg : la CTS victime d'un piratage, 230.000 clients concernés"
+    publisher: ICI
+    url: https://www.ici.fr/grand-est/alsace-cea/strasbourg-la-cts-victime-d-un-piratage-230-000-clients-concernes-2429359
+    kind: media
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-13"
+  - title: "Piratage à Strasbourg : les données de 230 000 clients de la CTS compromises"
+    publisher: Clubic
+    url: https://www.clubic.com/actualite-636553-piratage-a-strasbourg-les-donnees-de-230-000-clients-de-la-cts-compromises.html
+    kind: media
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

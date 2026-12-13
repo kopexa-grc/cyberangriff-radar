@@ -1,0 +1,77 @@
+id: 2026-11-25-planzer
+organization: planzer
+title:
+  de: Diebstahl von Sendungsdaten bei Planzer Paket
+  en: Theft of shipment data at Planzer Paket
+summary:
+  de: >-
+    Beim Schweizer Logistikunternehmen Planzer haben Angreifer Sendungsdaten
+    abgegriffen. Der Onlinehändler Digitec Galaxus machte am 25. November 2026
+    öffentlich, dass Daten aus seinen Bestellungen betroffen sind; Planzer
+    bestätigte den Vorfall laut Medienberichten am 26. November 2026. Nach
+    Angaben des Unternehmens sind nach bisherigem Kenntnisstand die
+    Sendungsdaten aller Pakete betroffen, die vom 1. Januar 2018 bis und mit
+    26. Februar 2023 mit Planzer Paket verschickt wurden, darunter Namen,
+    Adressen und Kontaktangaben von Absendern und Empfängern. Entwendet wurden
+    auch verschlüsselte Zugangsdaten zum Kundenportal für Versender, die
+    Planzer vorsorglich deaktivierte. Planzer informierte das Bundesamt für
+    Cybersicherheit und den Eidgenössischen Datenschutz- und
+    Öffentlichkeitsbeauftragten und kündigte eine Strafanzeige an.
+  en: >-
+    Attackers obtained shipment data from the Swiss logistics company Planzer.
+    The online retailer Digitec Galaxus made public on 25 November 2026 that
+    data from its orders is affected; according to media reports, Planzer
+    confirmed the incident on 26 November 2026. According to the company,
+    based on current knowledge the shipment data of all parcels sent with
+    Planzer Paket from 1 January 2018 up to and including 26 February 2023 is
+    affected, including names, addresses and contact details of senders and
+    recipients. Encrypted login credentials for the customer portal for
+    senders were also taken, which Planzer deactivated as a precaution.
+    Planzer informed the Federal Office for Cybersecurity and the Federal Data
+    Protection and Information Commissioner and announced a criminal
+    complaint.
+disclosedOn: "2026-11-25"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Zur Zahl der betroffenen Kunden und Sendungen machte Planzer keine
+      Angaben. Wann der unbefugte Zugriff begann und wann er bemerkt wurde,
+      ließ das Unternehmen offen. Bei Galaxus-Bestellungen sind laut
+      Medienberichten Paketnummern, Namen, Liefer- und E-Mail-Adressen sowie
+      teilweise Telefonnummern betroffen. Nicht betroffen sind nach Angaben von
+      Planzer Zugangsdaten zum Paket-Empfängerportal, Daten zu Pharmatransporten
+      sowie Lagerlogistik-, Zahlungs- und Finanzdaten.
+    en: >-
+      Planzer gave no figures on the number of affected customers and
+      shipments. The company left open when the unauthorized access began and
+      when it was noticed. According to media reports, parcel numbers, names,
+      delivery and email addresses and in some cases phone numbers from Galaxus
+      orders are affected. According to Planzer, login credentials for the
+      parcel recipient portal, data on pharmaceutical transports and warehouse
+      logistics, payment and financial data are not affected.
+related:
+  - organization: digitec-galaxus
+    role: customer
+sources:
+  - title: "Cyberkriminelle greifen Daten von Planzer ab"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-11-26/cyberkriminelle-greifen-daten-von-planzer-ab
+    kind: media
+    publishedOn: "2026-11-26"
+    accessedOn: "2026-12-13"
+  - title: "Hacker stehlen bei Planzer Paketdaten aus mehr als fünf Jahren"
+    publisher: cash.ch
+    url: https://www.cash.ch/news/hacker-stehlen-bei-planzer-paketdaten-aus-mehr-als-funf-jahren-988681
+    kind: media
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+  - title: "Hacker stehlen Paketdaten aus mehr als fünf Jahren"
+    publisher: Plattform J
+    url: https://www.plattformj.ch/artikel/248949/
+    kind: media
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

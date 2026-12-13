@@ -1,0 +1,63 @@
+id: 2026-10-04-nikkei-google-workspace
+organization: nikkei
+title:
+  de: Unbefugter Zugriff auf ein Google-Workspace-Konto eines Beschäftigten
+  en: Unauthorized access to an employee's Google Workspace account
+summary:
+  de: >-
+    Der japanische Medienkonzern Nikkei teilte am 4. Oktober 2026 mit, dass
+    sich Unbefugte seit Ende Juli 2026 von außen in das dienstlich genutzte
+    Google-Workspace-Konto eines Beschäftigten eingeloggt haben. Nach Angaben
+    des Unternehmens wurde der Vorfall Anfang August durch einen Hinweis von
+    Google bekannt; das Passwort wurde geändert, weitere unbefugte Anmeldungen
+    wurden seitdem nicht festgestellt. Möglicherweise abgeflossen sind
+    E-Mail-Adressen, Namen und ähnliche Angaben von 1.646 Personen, darunter
+    Beschäftigte und Geschäftspartner. Daten von Lesern und Informanten sind
+    laut Nikkei nicht enthalten. Das Unternehmen meldete den Vorfall der
+    japanischen Datenschutzkommission.
+  en: >-
+    The Japanese media group Nikkei announced on 4 October 2026 that
+    unauthorized parties had logged in from outside to an employee's Google
+    Workspace account used for work since late July 2026. According to the
+    company, the incident came to light in early August through a notification
+    from Google; the password was changed and no further unauthorized logins
+    have been detected since. Email addresses, names and similar details of
+    1,646 people, including employees and business partners, may have been
+    leaked. According to Nikkei, data on readers and news sources is not
+    included. The company reported the incident to Japan's Personal
+    Information Protection Commission.
+disclosedOn: "2026-10-04"
+occurred:
+  from: "2026-07"
+attackTypes: [account-takeover, data-breach]
+status: confirmed
+impact:
+  peopleAffected: 1646
+  note:
+    de: >-
+      Nikkei spricht von einem möglichen Abfluss der Daten von 1.646 Personen;
+      ein tatsächlicher Abfluss ist nicht bestätigt. Folgeschäden wurden nach
+      Angaben des Unternehmens nicht festgestellt. Wie die Angreifer Zugang
+      erhielten, nennt die Mitteilung nicht. Am selben Tag meldete Nikkei
+      getrennt einen Angriff auf ein Microsoft-365-Konto; ob beide Vorfälle
+      zusammenhängen, sagt keine der Mitteilungen.
+    en: >-
+      Nikkei speaks of a possible leak of data of 1,646 people; an actual leak
+      has not been confirmed. According to the company, no secondary harm has
+      been detected. The notice does not say how the attackers gained access.
+      On the same day, Nikkei separately reported an attack on a Microsoft 365
+      account; neither notice says whether the two incidents are connected.
+sources:
+  - title: "不正ログインによる情報漏洩について"
+    publisher: Nikkei
+    url: https://www.nikkei.co.jp/nikkeiinfo/news/information/1547.html
+    kind: organization
+    publishedOn: "2026-10-04"
+    accessedOn: "2026-12-13"
+  - title: "Nikkei discloses two employee account compromises, one used for phishing"
+    publisher: SC Media
+    url: https://www.scworld.com/brief/nikkei-discloses-two-employee-account-compromises-one-used-for-phishing
+    kind: media
+    publishedOn: "2026-10-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

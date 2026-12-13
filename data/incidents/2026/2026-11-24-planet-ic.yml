@@ -1,0 +1,93 @@
+id: 2026-11-24-planet-ic
+organization: planet-ic
+title:
+  de: Unbefugter Zugriff auf Server im Rechenzentrum
+  en: Unauthorized access to servers in the data center
+summary:
+  de: >-
+    Der Schweriner IT-Dienstleister Planet IC teilte am 24. November 2026 mit,
+    dass es am Abend des 21. November 2026 zu einem unbefugten Zugriff auf
+    Server seines Rechenzentrums gekommen ist. Das Unternehmen schaltete nach
+    eigenen Angaben externe Forensiker und das Landeskriminalamt ein und
+    informierte den Landesdatenschutzbeauftragten und das BSI. Websites
+    mehrerer Kunden waren in der Folge nicht erreichbar, darunter laut
+    Security-Insider die der Städte Schwerin, Greifswald und Waren; die
+    NRW.BANK schaltete ihre Website laut dpa-AFX vorsorglich ab. Die WEMAG
+    teilte am 25. November 2026 mit, dass Angreifer bei einem externen
+    Hosting-Dienstleister potenziell Zugriff auf Kundendaten in ihren
+    Kundenportalen hatten. Nach Angaben von Planet IC vom 10. Dezember 2026
+    gibt es keine konkreten Hinweise auf einen Abfluss personenbezogener
+    Daten.
+  en: >-
+    The Schwerin-based IT service provider Planet IC announced on 24 November
+    2026 that unauthorized access to servers in its data center had occurred
+    on the evening of 21 November 2026. According to the company, it called in
+    external forensic experts and the state criminal police office and
+    informed the state data protection commissioner and the BSI. As a result,
+    websites of several customers were unreachable, including, according to
+    Security-Insider, those of the cities of Schwerin, Greifswald and Waren;
+    according to dpa-AFX, NRW.BANK took its website offline as a precaution.
+    WEMAG announced on 25 November 2026 that attackers at an external hosting
+    provider potentially had access to customer data in its customer portals.
+    According to Planet IC on 10 December 2026, there is no concrete evidence
+    that personal data has been exfiltrated.
+disclosedOn: "2026-11-24"
+occurred:
+  from: "2026-11-21"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Planet IC erklärte am 2. Dezember 2026, die Analyse habe unbefugte
+      Zugriffe auf Systeme einzelner Kunden ergeben. Am 6. Dezember 2026
+      teilte das Unternehmen mit, der Angriff habe vor allem darauf gezielt,
+      Informationen für den Zugriff auf weitere Systeme zu gewinnen, und dabei
+      sei künstliche Intelligenz eingesetzt worden; einige Abschaltungen
+      seien vorsorglich erfolgt. Die Mitteilung der WEMAG nennt den
+      Dienstleister nicht namentlich; die Zuordnung zu Planet IC stammt von
+      Security-Insider. Als weitere betroffene Kunden nennt Security-Insider
+      die Ämter Rostocker Heide und Züssow, Wobau Wismar, DKB Grund und die
+      Ehrenamtsstiftung MV.
+    en: >-
+      Planet IC stated on 2 December 2026 that the analysis had found
+      unauthorized access to systems of individual customers. On 6 December
+      2026, the company said the attack had mainly aimed at gaining
+      information for access to further systems and that artificial
+      intelligence had been used; some shutdowns were precautionary. WEMAG's
+      release does not name the provider; the link to Planet IC comes from
+      Security-Insider. Security-Insider names the Ämter Rostocker Heide and
+      Züssow, Wobau Wismar, DKB Grund and Ehrenamtsstiftung MV as further
+      affected customers.
+related:
+  - organization: wemag
+    role: customer
+  - organization: nrw-bank
+    role: customer
+sources:
+  - title: "Aktuelle Information zu einem IT-Sicherheitsvorfall"
+    publisher: Planet IC
+    url: https://www.planet-ic.de/
+    kind: organization
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-13"
+  - title: "WEMAG-Unternehmensgruppe informiert über Cyberangriff auf Hosting-Dienstleister"
+    publisher: WEMAG
+    url: https://www.wemag.com/aktuelles-presse/wemag-unternehmensgruppe-informiert-ueber-cyberangriff-auf-hosting-dienstleister
+    kind: related-party
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf Planet IC: Viele Kunden-Websites offline"
+    publisher: Security-Insider
+    url: https://www.security-insider.de/cyberangriff-planet-ic-kunden-websites-offline-wemag-datenabfluss-a-a12ee7057dc60704e62f5d5203418ffd/
+    kind: media
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-13"
+  - title: "NRW.Bank-Seite nach Hackerangriff vorsorglich abgeschaltet"
+    publisher: WirtschaftsWoche
+    url: https://www.wiwo.de/unternehmen/banken/nrw.bank-seite-nach-hackerangriffvorsorglich-abgeschaltet/100273023.html
+    kind: media
+    publishedOn: "2026-11-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,62 @@
+id: 2026-11-12-dhl-group
+organization: dhl-group
+title:
+  de: Abfluss von Beschäftigtendaten bei einem Dienstleister für interne Befragungen
+  en: Exfiltration of employee data at a service provider for internal surveys
+summary:
+  de: >-
+    Am 12. November 2026 berichtete Teknoblog über eine bei der türkischen
+    Datenschutzbehörde KVKK gemeldete Datenschutzverletzung bei DHL, von der
+    10.622 in der Türkei beschäftigte Mitarbeiter betroffen sind. Laut heise
+    online vom 18. November 2026 informierte die DHL Group ihre Beschäftigten
+    per E-Mail, dass Angreifer am 2. November 2026 in IT-Systeme eines
+    externen Dienstleisters für interne Befragungen eingedrungen sind und
+    ausgewählte Stammdaten kopiert haben. Betroffen sind laut der E-Mail
+    Namen, Alter, geschäftliche und ausgewählte private E-Mail-Adressen sowie
+    Organisationsinformationen; Passwörter, Steuer-, Gehalts- und Bankdaten
+    sind demnach nicht betroffen. Der Dienstleister hat die Schwachstelle laut
+    der E-Mail behoben.
+  en: >-
+    On 12 November 2026, Teknoblog reported a data breach at DHL notified to
+    the Turkish data protection authority KVKK that affects 10,622 employees
+    employed in Turkey. According to heise online on 18 November 2026, DHL
+    Group informed its employees by email that attackers had broken into IT
+    systems of an external service provider for internal surveys on 2 November
+    2026 and copied selected master data. According to the email, names, age,
+    business and selected private email addresses and organizational
+    information are affected; passwords, tax, salary and bank data are not
+    affected. According to the email, the service provider has fixed the
+    vulnerability.
+disclosedOn: "2026-11-12"
+occurred:
+  from: "2026-11-02"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von 10.622 Betroffenen gilt nur für in der Türkei beschäftigte
+      Mitarbeiter; eine weltweite Gesamtzahl nennt keine Quelle. Den Namen des
+      Dienstleisters nennen die Quellen nicht. Laut Teknoblog wurde die
+      Verletzung am 2. November 2026 festgestellt.
+    en: >-
+      The figure of 10,622 affected people applies only to employees employed
+      in Turkey; no source gives a worldwide total. The sources do not name
+      the service provider. According to Teknoblog, the breach was detected on
+      2 November 2026.
+sources:
+  - title: "IT-Vorfälle bei Büroausstatter Office Partner und DHL Group"
+    publisher: heise online
+    url: https://www.heise.de/news/Datenlecks-bei-Bueroausstatter-Office-Partner-und-DHL-Group-11529484.html
+    kind: media
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-13"
+  - title: "DHL veri ihlalinde Türkiye'de 10.622 çalışan etkilendi"
+    publisher: Teknoblog
+    url: https://www.teknoblog.com/dhl-veri-ihlalinde-turkiyede-10-622-calisan-etkilendi/
+    kind: media
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

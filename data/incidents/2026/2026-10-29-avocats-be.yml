@@ -1,0 +1,72 @@
+id: 2026-10-29-avocats-be
+organization: avocats-be
+title:
+  de: Abgriff von Kontaktdaten aus der Verwaltungssoftware der belgischen Anwaltskammern
+  en: Retrieval of contact data from the administrative software of the Belgian bar associations
+summary:
+  de: >-
+    AVOCATS.BE, der Dachverband der französisch- und deutschsprachigen
+    Anwaltskammern Belgiens, teilte am 29. Oktober 2026 mit, dass Daten von
+    Anwälten abgegriffen und von noch nicht identifizierten Personen online
+    zum Verkauf angeboten wurden. Betroffen ist nach Angaben des Verbands
+    seine Software zur Verwaltung der Kammern (LGO); die Sicherheitslücke
+    wurde am selben Tag gemeinsam mit dem Dienstleister geschlossen. Bei den
+    Anwälten handelt es sich vor allem um berufliche Identifikationsdaten, bei
+    einigen auch um private E-Mail-Adressen, Postanschriften und
+    Mobilfunknummern. Am 6. November 2026 ergänzte der Verband, dass auch rund
+    27.500 Kontakte betroffen sind, die keine Anwälte sind. Der Vorfall wurde
+    der Datenschutzbehörde und dem Zentrum für Cybersicherheit Belgien
+    gemeldet; der Verband erstattete Anzeige.
+  en: >-
+    AVOCATS.BE, the umbrella organization of the French-speaking and
+    German-speaking bar associations of Belgium, announced on 29 October 2026
+    that data of lawyers had been obtained and offered for sale online by
+    persons not yet identified. According to the organization, its software
+    for managing the bar associations (LGO) is affected; the security gap was
+    closed the same day together with the service provider. For lawyers, the
+    data is mainly professional identification data, and for some also private
+    email addresses, postal addresses and mobile phone numbers. On 6 November
+    2026, the organization added that about 27,500 contacts who are not
+    lawyers are also affected. The incident was reported to the Data
+    Protection Authority and the Centre for Cybersecurity Belgium; the
+    organization filed a complaint.
+disclosedOn: "2026-10-29"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Der Verband nennt rund 27.500 betroffene Kontakte, die keine Anwälte
+      sind; die Zahl ist gerundet. Die Zahl der betroffenen Anwälte nennen die
+      Mitteilungen nicht. Nach Angaben des Verbands handelt es sich um
+      Kontakt- und Identifikationsdaten; Bankdaten und besondere Kategorien
+      personenbezogener Daten sind nach dem Stand der Analysen nicht
+      betroffen. Den Zeitpunkt des Angriffs nennen die Quellen nicht.
+    en: >-
+      The organization states about 27,500 affected contacts who are not
+      lawyers; the figure is rounded. The statements do not give the number of
+      affected lawyers. According to the organization, the data is contact and
+      identification data; based on the analyses so far, bank data and special
+      categories of personal data are not affected. The sources do not state
+      the time of the attack.
+sources:
+  - title: "Données d'avocats hackées et mises en vente sur le dark web : AVOCATS.BE a identifié et sécurisé la faille"
+    publisher: AVOCATS.BE
+    url: https://www.avocats.be/articles/donnees-davocats-hackees-et-mises-en-vente-sur-le-dark-web-avocatsbe-identifie-et-securise-la-faille
+    kind: organization
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "Cyber-attaque : AVOCATS.BE précise les données visées et informe les personnes concernées"
+    publisher: AVOCATS.BE
+    url: https://www.avocats.be/articles/cyber-attaque-avocatsbe-precise-les-donnees-visees-et-informe-les-personnes-concernees
+    kind: organization
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattaque chez Avocats.be : 27.500 contacts autre que des avocats concernés"
+    publisher: DH
+    url: https://www.dhnet.be/dernieres-depeches/2026/11/06/cyberattaque-chez-avocatsbe-27500-contacts-autre-que-des-avocats-concernes-ZNI5BRGTD5HKZIBLDVYFVRGGWI/
+    kind: media
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,69 @@
+id: 2026-12-02-ionos
+organization: ionos
+title:
+  de: Unbefugter Zugriff auf die Public Cloud und auf Systeme einzelner Kunden
+  en: Unauthorized access to the public cloud and to systems of individual customers
+summary:
+  de: >-
+    IONOS bestätigte laut it-daily.net am 2. Dezember 2026 gegenüber heise
+    online einen unbefugten Zugriff auf seine Public Cloud. In einer Mitteilung
+    vom 3. Dezember 2026 erklärte das Unternehmen, seine Sicherheitssysteme
+    hätten den Zugriff in der zweiten Novemberhälfte 2026 erkannt. Bestätigt
+    ist danach ein unbefugter Zugriff auf Zugangs- und Konfigurationsdaten in
+    Teilen der Plattform; bei einzelnen Kunden stellte IONOS zudem Zugriffe
+    auf deren Systeme fest. Vorsorglich schränkte das Unternehmen Funktionen
+    der Public Cloud sowie vereinzelte Bare-Metal- und VPS-Produkte ein. IONOS
+    erstattete Strafanzeige und informierte das BSI sowie die zuständigen
+    Datenschutzaufsichtsbehörden.
+  en: >-
+    According to it-daily.net, IONOS confirmed unauthorized access to its
+    public cloud to heise online on 2 December 2026. In a statement of 3
+    December 2026, the company said its security systems had detected the
+    access in the second half of November 2026. According to that statement,
+    unauthorized access to access and configuration data in parts of the
+    platform is confirmed; for individual customers, IONOS also found access
+    to their systems. As a precaution, the company restricted functions of the
+    public cloud and a few bare-metal and VPS products. IONOS filed a criminal
+    complaint and informed the BSI and the competent data protection
+    supervisory authorities.
+disclosedOn: "2026-12-02"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Ob Kundendaten eingesehen oder abgezogen wurden, wird nach Angaben des
+      Unternehmens noch untersucht; Hinweise auf eine Verschlüsselung, Löschung
+      oder Sabotage von Kundendaten gibt es danach nicht. Den Beginn des
+      Zugriffs, die Zahl der betroffenen Kunden und einen Termin für die
+      vollständige Wiederherstellung nennt IONOS nicht. Laut it-daily.net
+      begannen die Störungen am 29. November 2026 mit einem Ausfall von
+      VPN-Gateways.
+    en: >-
+      According to the company, it is still being investigated whether
+      customer data was viewed or taken; it says there are no indications of
+      encryption, deletion or sabotage of customer data. IONOS does not state
+      when the access began, how many customers are affected or a date for
+      full restoration. According to it-daily.net, the disruptions began on 29
+      November 2026 with an outage of VPN gateways.
+sources:
+  - title: "Angriff durch Cyberkriminelle bei IONOS: Schutzmaßnahmen für Kunden eingeleitet"
+    publisher: IONOS
+    url: https://www.ionos.de/newsroom/news/angriff-durch-cyberkriminelle-bei-ionos-schutzmassnahmen-fuer-kunden-eingeleitet/
+    kind: organization
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-13"
+  - title: "Unbefugter Zugriff: Ionos bestätigt Angriff auf Public Cloud"
+    publisher: it-daily.net
+    url: https://www.it-daily.net/shortnews/ionos-angriff-public-cloud
+    kind: media
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-13"
+  - title: "IONOS-Cloud-Sicherheitsvorfall und was Kunden tun sollten"
+    publisher: mecanik.dev
+    url: https://mecanik.dev/de/posts/ionos-cloud-security-incident/
+    kind: researcher
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

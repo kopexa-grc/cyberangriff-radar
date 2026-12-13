@@ -1,0 +1,95 @@
+id: 2026-10-29-binance
+organization: binance
+title:
+  de: Unbefugte Abhebungen von Kryptowährungen bei Binance
+  en: Unauthorized withdrawals of cryptocurrency at Binance
+summary:
+  de: >-
+    Bei der Kryptobörse Binance wurden am 29. Oktober 2026 unbefugt
+    Kryptowährungen abgezogen; das Unternehmen äußerte sich noch am selben
+    Abend öffentlich und setzte Abhebungen vorübergehend aus. In einer
+    Mitteilung vom 30. Oktober 2026 bezifferte Binance die geschätzte
+    Gesamtauswirkung auf rund 6,3 Milliarden US-Dollar. Nach der ersten
+    Untersuchung des Unternehmens könnte der kompromittierte Laptop eines
+    DevOps-Ingenieurs einem Angreifer Zugriff auf einen Service-Container
+    verschafft haben, über den unbefugte Abhebungen eingereicht wurden;
+    Hinweise auf ein Leck privater Wallet-Schlüssel fand Binance nicht. Nach
+    Angaben des Unternehmens sind die Gelder der Nutzer sicher, und alle
+    Verluste werden aus dem SAFU-Fonds und Unternehmensmitteln gedeckt. Laut
+    CSO Online ordnete das FBI den Angriff der nordkoreanischen Gruppe
+    TraderTraitor zu.
+  en: >-
+    On 29 October 2026, cryptocurrency was withdrawn without authorization
+    from the crypto exchange Binance; the company commented publicly the same
+    evening and temporarily suspended withdrawals. In an announcement of 30
+    October 2026, Binance put the estimated total impact at around 6.3 billion
+    US dollars. According to the company's initial investigation, a
+    compromised laptop of a DevOps engineer may have given an attacker access
+    to a service container through which unauthorized withdrawals were
+    submitted; Binance found no evidence of a leak of wallet private keys.
+    According to the company, user funds are safe and all losses will be
+    covered from the SAFU fund and company funds. According to CSO Online, the
+    FBI attributed the attack to the North Korean group TraderTraitor.
+disclosedOn: "2026-10-29"
+occurred:
+  from: "2026-10-29"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Binance nennt eine geschätzte Gesamtauswirkung von rund 6,3 Milliarden
+      US-Dollar; die Angabe ist eine Schätzung in US-Dollar und kein
+      bestätigter endgültiger Verlust. Nach Angaben des Unternehmens wurden
+      bislang Vermögenswerte im Wert von rund 3 Milliarden US-Dollar on-chain
+      eingefroren. Abhebungen waren vorübergehend ausgesetzt, Einzahlungen
+      blieben laut der Mitteilung vom 30. Oktober unberührt. TRM Labs schätzt
+      den Abfluss laut Malwarebytes auf rund 6,36 Milliarden US-Dollar über
+      zehn Blockchains. Die Zuordnung zu TraderTraitor hat Binance laut
+      Bitdefender nicht selbst bestätigt.
+    en: >-
+      Binance states an estimated total impact of around 6.3 billion US
+      dollars; the figure is an estimate in US dollars and not a confirmed
+      final loss. According to the company, assets worth around 3 billion US
+      dollars have been frozen on-chain so far. Withdrawals were temporarily
+      suspended, while deposits remained unaffected according to the
+      announcement of 30 October. According to Malwarebytes, TRM Labs
+      estimates the outflow at around 6.36 billion US dollars across ten
+      blockchains. According to Bitdefender, Binance has not itself confirmed
+      the attribution to TraderTraitor.
+actor:
+  name: TraderTraitor
+  attributedBy: "FBI, according to CSO Online; TRM Labs and Chainalysis, according to Malwarebytes"
+sources:
+  - title: "Security Incident Update (2026-10-30)"
+    publisher: Binance
+    url: https://www.binance.com/en/support/announcement/detail/c5a8729a97ac486d963784d96c5642d7
+    kind: organization
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+  - title: "A compromised DevOps laptop caused the $6.3B Binance breach"
+    publisher: CSO Online
+    url: https://www.csoonline.com/article/4243225/a-compromised-devops-laptop-caused-the-6-3b-binance-breach.html
+    kind: media
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-13"
+  - title: "Binance's $6.3 Billion Security Incident: What Happened, the Suspected DevOps Compromise, and How the Funds Moved"
+    publisher: SAFE Security
+    url: https://safe.security/resources/blog/binances-6-3-billion-security-incident-what-happened-the-suspected-devops-compromise-and-how-the-funds-moved/
+    kind: researcher
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+  - title: "Binance hit by largest-ever crypto theft, with $6.3 billion stolen"
+    publisher: Malwarebytes
+    url: https://www.malwarebytes.com/blog/news/2026/10/binance-hit-by-largest-ever-crypto-theft-with-6-3-billion-stolen
+    kind: media
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+  - title: "Binance hack: $6.3B theft may trace to engineer's laptop"
+    publisher: Bitdefender
+    url: https://www.bitdefender.com/en-us/blog/hotforsecurity/binance-hack-6-3-billion-laptop-breach
+    kind: media
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

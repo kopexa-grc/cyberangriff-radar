@@ -1,0 +1,49 @@
+id: 2026-11-11-maersk
+organization: maersk
+title:
+  de: Unbefugter Zugriff auf ein lokales Altsystem von Maersk
+  en: Unauthorised access to a local legacy system of Maersk
+summary:
+  de: >-
+    Das Logistikunternehmen A.P. Moller - Maersk meldete am 11. November 2026 einen
+    IT-Sicherheitsvorfall mit unbefugtem Zugriff und Datenabfluss. Nach
+    Angaben des Unternehmens ist der Vorfall auf ein lokales Altsystem aus
+    einer früheren Übernahme begrenzt. Die bisherigen Erkenntnisse deuten laut
+    Maersk stark darauf hin, dass keine sensiblen Daten offengelegt wurden.
+    Das Unternehmen erwartet keine Störung des Betriebs; Kunden können die
+    Plattformen weiter nutzen. Die Untersuchung dauerte zum Zeitpunkt der
+    Mitteilung an.
+  en: >-
+    The logistics company A.P. Moller - Maersk reported on 11 November 2026 an
+    IT security incident involving unauthorised access and data extraction.
+    According to the company, the incident is isolated to a local legacy
+    system from a previous acquisition. According to Maersk, the findings so
+    far strongly suggest that no sensitive data has been disclosed. The
+    company does not expect any disruption to operations; customers can
+    continue to use its platforms. The investigation was ongoing at the time
+    of the statement.
+disclosedOn: "2026-11-11"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Art und Umfang der abgeflossenen Daten, den Zeitpunkt des Zugriffs und
+      das betroffene übernommene Unternehmen nennt die Mitteilung nicht.
+      Maersk rät Kunden, unerwartete Nachrichten zu dem Vorfall mit Vorsicht
+      zu behandeln.
+    en: >-
+      The statement does not name the type and volume of the extracted data,
+      the time of the access or the acquired company concerned. Maersk advises
+      customers to treat unexpected communications about the incident with
+      caution.
+sources:
+  - title: "IT security incident"
+    publisher: A.P. Moller - Maersk
+    url: https://www.maersk.com/news/articles/2026/11/11/it-security-incident
+    kind: organization
+    publishedOn: "2026-11-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

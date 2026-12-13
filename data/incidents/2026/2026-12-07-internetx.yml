@@ -1,0 +1,74 @@
+id: 2026-12-07-internetx
+organization: internetx
+title:
+  de: Unbefugter Zugriff auf Systeme von InterNetX und Manipulation von DNS-Einträgen
+  en: Unauthorized access to InterNetX systems and manipulation of DNS records
+summary:
+  de: >-
+    Der Regensburger Domain-Registrar InterNetX informierte seine Kunden am 7.
+    Dezember 2026 über einen unbefugten Zugriff auf seine Systeme. Nach Angaben
+    des Unternehmens manipulierten die Angreifer DNS-Einträge einzelner Kunden;
+    eine kurzzeitige Änderung wurde rückgängig gemacht, weitere Versuche wurden
+    abgewehrt. Die betroffenen Kunden wurden direkt informiert. InterNetX
+    tauscht vorsorglich alle Auth-Codes aus, weshalb Domain-Transfers
+    vorübergehend nicht möglich waren, und schaltete einzelne Dienste
+    einschließlich des Logins zeitweise ab.
+  en: >-
+    The Regensburg-based domain registrar InterNetX informed its customers on 7
+    December 2026 of unauthorized access to its systems. According to the
+    company, the attackers manipulated DNS records of individual customers; a
+    brief change was reversed and further attempts were blocked. The affected
+    customers were informed directly. As a precaution, InterNetX is replacing
+    all auth codes, which is why domain transfers were temporarily not
+    possible, and it temporarily shut down individual services, including the
+    login.
+disclosedOn: "2026-12-07"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Den Zeitpunkt des Zugriffs, die betroffenen Systeme und die Zahl der
+      betroffenen Kunden nennt die Mitteilung nicht; ob Daten abgeflossen sind,
+      sagt keine Quelle. Laut Borns IT- und Windows-Blog betraf die
+      Manipulation die Plattform AutoDNS, und eine Kundenmail vom 8. Dezember
+      2026 nannte auch Teile der Infrastruktur als betroffen. InterNetX gehört
+      zur IONOS Group, die am 3. Dezember 2026 einen Angriff auf eigene Systeme
+      gemeldet hatte; heise online führt InterNetX unter den konzernweiten
+      Auswirkungen auf, einen Zusammenhang hat keines der Unternehmen
+      bestätigt.
+    en: >-
+      The notice does not state when the access took place, which systems were
+      affected or how many customers are affected; no source says whether data
+      was taken. According to Borns IT- und Windows-Blog, the manipulation
+      concerned the AutoDNS platform, and a customer email of 8 December 2026
+      also named parts of the infrastructure as affected. InterNetX belongs to
+      IONOS Group, which had reported an attack on its own systems on 3
+      December 2026; heise online lists InterNetX among the group-wide
+      effects, but neither company has confirmed a connection.
+sources:
+  - title: "Wichtige Information"
+    publisher: InterNetX
+    url: https://hub.internetx.com/wichtige-information
+    kind: organization
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+  - title: "InterNetX meldet Cybervorfall bei AutoDNS (7.12.2026)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/07/internetx-meldet-cybervorfall-bei-autodns-7-12-2026/
+    kind: media
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-13"
+  - title: "Domain Registrar InterNetX Hit by DNS Tampering"
+    publisher: webhosting.today
+    url: https://webhosting.today/2026/12/08/domain-registrar-internetx-hit-by-dns-tampering/
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-13"
+  - title: "Viele Konzernteile betroffen: So massiv war der Cyberangriff auf Ionos"
+    publisher: heise online
+    url: https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,71 @@
+id: 2026-10-21-digicert
+organization: digicert
+title:
+  de: Unbefugter Zugriff auf archivierte Kundendaten in einem Geschäftssystem von DigiCert
+  en: Unauthorized access to archived customer data in a DigiCert business system
+summary:
+  de: >-
+    Die Zertifizierungsstelle DigiCert meldete in einem am 21. Oktober 2026
+    eröffneten Vorfallsbericht bei Mozilla einen unbefugten Zugriff auf ein
+    internes Geschäftssystem. Nach Angaben des Unternehmens war das System
+    seit einer Infrastrukturmigration im Februar 2025 von außen erreichbar;
+    über eine Selbstregistrierung ohne Mehr-Faktor-Authentifizierung ließ sich
+    ein Konto mit Lesezugriff auf archivierte Daten anlegen. Über ein solches
+    Konto wurden vom 25. Juni bis 2. Juli 2026 archivierte Kundendaten
+    abgerufen, überwiegend geschäftliche Kontaktdaten, bei einer kleinen
+    Minderheit der Kundenkonten auch Ausweis- oder Adressdokumente. DigiCert
+    bestätigte den Zugriff nach eigenen Angaben am 19. Oktober 2026. Die
+    Zertifizierungssysteme waren laut DigiCert nicht betroffen, Zertifikate
+    wurden nicht ausgestellt, geändert oder widerrufen.
+  en: >-
+    The certificate authority DigiCert reported unauthorized access to an
+    internal business system in an incident report opened with Mozilla on
+    21 October 2026. According to the company, the system had been reachable
+    from outside since an infrastructure migration in February 2025; a
+    self-registration feature without multi-factor authentication made it
+    possible to create an account with read access to archived data. Through
+    such an account, archived customer data was retrieved from 25 June to
+    2 July 2026, mostly business contact information and, for a small minority
+    of customer accounts, also identity or address documents. According to
+    DigiCert, it confirmed the access on 19 October 2026. According to
+    DigiCert, the certificate authority systems were not affected and no
+    certificates were issued, modified or revoked.
+disclosedOn: "2026-10-21"
+occurred:
+  from: "2026-06-25"
+  to: "2026-07-02"
+attackTypes: [data-breach, unauthorized-access]
+vector: misconfiguration
+status: confirmed
+impact:
+  note:
+    de: >-
+      Eine Zahl betroffener Kunden nennt DigiCert nicht und verweist auf
+      laufende Ermittlungen der Strafverfolgungsbehörden. Der Bericht gab den
+      Beginn des Zugriffs zunächst mit dem 27. Juni 2026 an und korrigierte ihn
+      später auf den 25. Juni 2026; SecurityWeek nennt noch den 27. Juni. Die
+      abgerufenen Datensätze wurden laut DigiCert spätestens am
+      29. Januar 2025 archiviert und enthielten keine Zugangsdaten. Medien
+      berichteten ab dem 6. November 2026.
+    en: >-
+      DigiCert does not state a number of affected customers and refers to an
+      ongoing law enforcement investigation. The report initially gave
+      27 June 2026 as the start of the access and later corrected it to
+      25 June 2026; SecurityWeek still states 27 June. According to DigiCert,
+      the retrieved records were archived no later than 29 January 2025 and
+      did not contain account credentials. Media reported from
+      6 November 2026.
+sources:
+  - title: "DigiCert: Unauthorized access to business system"
+    publisher: DigiCert (Mozilla Bugzilla)
+    url: https://bugzilla.mozilla.org/show_bug.cgi?id=2084460
+    kind: organization
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+  - title: "DigiCert Data Breach Impacts Business Customer Information"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/digicert-data-breach-impacts-business-customer-information/
+    kind: media
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"
