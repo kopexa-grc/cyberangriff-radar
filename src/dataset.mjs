@@ -112,6 +112,25 @@ export function monthlyStats(incidents) {
   return [...months.values()].sort((a, b) => a.month.localeCompare(b.month));
 }
 
+/** Headquarters countries that make up the DACH region. */
+export const DACH = ["DE", "AT", "CH", "LI"];
+
+/**
+ * Monthly statistics for all incidents and, under `dach`, for those whose
+ * organization is headquartered in the DACH region.
+ */
+export function regionalStats(organizations, incidents) {
+  const country = new Map(organizations.map((o) => [o.slug, o.country]));
+  return {
+    months: monthlyStats(incidents),
+    dach: {
+      months: monthlyStats(
+        incidents.filter((i) => DACH.includes(country.get(i.organization))),
+      ),
+    },
+  };
+}
+
 /** Load, validate and assemble the whole dataset. Throws with every problem found. */
 export async function loadDataset(root, now = new Date()) {
   const problems = [];
@@ -148,7 +167,10 @@ export async function loadDataset(root, now = new Date()) {
       sourceKinds: taxonomy.SOURCE_KINDS,
       relatedRoles: taxonomy.RELATED_ROLES,
     },
-    stats: { months: monthlyStats(incidents.map(({ record }) => record)) },
+    stats: regionalStats(
+      organizations.map(({ record }) => record),
+      incidents.map(({ record }) => record),
+    ),
     organizations: organizations
       .map(({ record }) => record)
       .sort((a, b) => a.slug.localeCompare(b.slug)),

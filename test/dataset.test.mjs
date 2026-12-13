@@ -1,7 +1,12 @@
 import assert from "node:assert/strict";
 import path from "node:path";
 import { test } from "node:test";
-import { crossCheck, loadDataset, monthlyStats } from "../src/dataset.mjs";
+import {
+  crossCheck,
+  loadDataset,
+  monthlyStats,
+  regionalStats,
+} from "../src/dataset.mjs";
 import { incidentSchema } from "../src/schema.mjs";
 
 const root = path.resolve(import.meta.dirname, "..", "data");
@@ -120,4 +125,21 @@ test("the published statistics add up to the incidents", async () => {
   const dataset = await loadDataset(root);
   const total = dataset.stats.months.reduce((sum, m) => sum + m.total, 0);
   assert.equal(total, dataset.incidents.length);
+});
+
+test("regional statistics count only organizations headquartered in DACH", () => {
+  const stats = regionalStats(
+    [
+      { slug: "a", country: "DE" },
+      { slug: "b", country: "JP" },
+    ],
+    [
+      { organization: "a", disclosedOn: "2026-02-03", attackTypes: ["ddos"] },
+      { organization: "b", disclosedOn: "2026-02-04", attackTypes: ["ddos"] },
+    ],
+  );
+  assert.equal(stats.months[0].total, 2);
+  assert.deepEqual(stats.dach.months, [
+    { month: "2026-02", total: 1, attackTypes: { ddos: 1 } },
+  ]);
 });
