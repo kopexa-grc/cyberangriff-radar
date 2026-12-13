@@ -8,7 +8,7 @@ import {
   regionalStats,
 } from "../src/dataset.mjs";
 import { publicationFiles } from "../src/publish.mjs";
-import { incidentSchema } from "../src/schema.mjs";
+import { eventSchema, incidentSchema } from "../src/schema.mjs";
 
 const root = path.resolve(import.meta.dirname, "..", "data");
 
@@ -166,4 +166,33 @@ test("the published parts add up to the dataset and are addressed by content", a
   );
   assert.match(index.organizations.hash, /^[0-9a-f]{12}$/);
   assert.deepEqual(JSON.parse(files.get("radar.json")), dataset);
+});
+
+test("context events need a day, a known kind and a source; they are published oldest first", async () => {
+  const event = {
+    id: "2025-08-07-example-model",
+    date: "2025-08-07",
+    kind: "model",
+    vendor: "Example",
+    name: "Model 1",
+    source: {
+      title: "Introducing Model 1",
+      publisher: "Example",
+      url: "https://example.com/release",
+      accessedOn: "2026-12-13",
+    },
+  };
+  assert.equal(eventSchema.safeParse(event).success, true);
+  assert.equal(eventSchema.safeParse({ ...event, date: "2025-08" }).success, false);
+  assert.equal(eventSchema.safeParse({ ...event, kind: "rumour" }).success, false);
+  assert.equal(eventSchema.safeParse({ ...event, source: undefined }).success, false);
+  const { events } = await loadDataset(root);
+  assert.deepEqual(
+    events.map((entry) => entry.date),
+    events.map((entry) => entry.date).sort(),
+  );
+  const index = JSON.parse(
+    new Map(publicationFiles(await loadDataset(root))).get("index.json"),
+  );
+  assert.equal(index.events.length, events.length);
 });

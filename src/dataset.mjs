@@ -2,7 +2,11 @@ import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { parse } from "yaml";
 import { z } from "zod";
-import { incidentSchema, organizationSchema } from "./schema.mjs";
+import {
+  eventSchema,
+  incidentSchema,
+  organizationSchema,
+} from "./schema.mjs";
 import * as taxonomy from "./taxonomy.mjs";
 
 export const SCHEMA_VERSION = 1;
@@ -33,6 +37,42 @@ async function readRecords(directory, schema, problems) {
     else problems.push(`${file}:\n${z.prettifyError(result.error)}`);
   }
   return records;
+}
+
+/**
+ * Context events: every file under `events/` holds a list. The folder is
+ * optional, so a dataset without events stays valid.
+ */
+async function readEvents(directory, problems) {
+  let files;
+  try {
+    files = await yamlFiles(directory);
+  } catch (error) {
+    if (error.code === "ENOENT") return [];
+    throw error;
+  }
+  const events = [];
+  const ids = new Set();
+  for (const file of files) {
+    let raw;
+    try {
+      raw = parse(await readFile(file, "utf8"));
+    } catch (error) {
+      problems.push(`${file}: invalid YAML (${error.message})`);
+      continue;
+    }
+    const result = z.array(eventSchema).safeParse(raw);
+    if (!result.success) {
+      problems.push(`${file}:\n${z.prettifyError(result.error)}`);
+      continue;
+    }
+    for (const event of result.data) {
+      if (ids.has(event.id)) problems.push(`${file}: duplicate id ${event.id}`);
+      ids.add(event.id);
+      events.push({ file, record: event });
+    }
+  }
+  return events;
 }
 
 /** Cross-record rules: dangling references and double-counted attacks. */
@@ -144,8 +184,12 @@ export async function loadDataset(root, now = new Date()) {
     incidentSchema,
     problems,
   );
+  const events = await readEvents(path.join(root, "events"), problems);
   problems.push(...crossCheck(organizations, incidents));
   const today = now.toISOString().slice(0, 10);
+  for (const { file, record } of events)
+    if (record.date > today || record.source.accessedOn > today)
+      problems.push(`${file}: ${record.id}: dates must not lie in the future`);
   for (const { file, record } of incidents)
     if (record.disclosedOn > today || record.reviewedAt > today)
       problems.push(`${file}: dates must not lie in the future`);
@@ -171,6 +215,9 @@ export async function loadDataset(root, now = new Date()) {
       organizations.map(({ record }) => record),
       incidents.map(({ record }) => record),
     ),
+    events: events
+      .map(({ record }) => record)
+      .sort((a, b) => a.date.localeCompare(b.date) || a.id.localeCompare(b.id)),
     organizations: organizations
       .map(({ record }) => record)
       .sort((a, b) => a.slug.localeCompare(b.slug)),

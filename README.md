@@ -67,6 +67,10 @@ npm test
   separate and can still be totalled per group.
 - The year of an incident is the year it became public (`disclosedOn`).
 
+## Context events
+
+`data/events/` holds dated events that are shown next to the incident counts, such as releases of AI models and agents. Each file is a list; every entry needs the day of the release and the source that states it. Events are never counted as incidents. They are published in `index.json` and `radar.json` under `events`, oldest first.
+
 ## Daily research
 
 `.github/workflows/research.yml` runs once a day (and on demand). An agent

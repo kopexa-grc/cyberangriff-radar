@@ -146,3 +146,25 @@ export const incidentSchema = z
       ),
     "Source dates must not lie after the access or review date",
   );
+
+/** What an event marks on the timeline; more categories may follow. */
+export const EVENT_KINDS = ["model", "agent"];
+
+/**
+ * A dated event shown next to the incident counts for context, such as the
+ * release of an AI model. Events are not incidents and are never counted.
+ */
+export const eventSchema = z.strictObject({
+  id: slug,
+  /** Day of the public release or announcement, as the source states it. */
+  date: day,
+  kind: z.enum(EVENT_KINDS),
+  vendor: z.string().trim().min(1),
+  name: z.string().trim().min(1),
+  source: z.strictObject({
+    title: z.string().trim().min(1),
+    publisher: z.string().trim().min(1),
+    url: httpUrl,
+    accessedOn: day,
+  }),
+});
