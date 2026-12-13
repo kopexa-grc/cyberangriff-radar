@@ -1,0 +1,38 @@
+id: 2026-10-29-cursor
+organization: cursor
+title:
+  de: Manipulierte Claude-Code-Erweiterung im Cursor-Marketplace
+  en: Tampered Claude Code extension in the Cursor marketplace
+summary:
+  de: >-
+    Cursor teilte am 29. Oktober 2026 mit, dass in seinem
+    Erweiterungs-Marketplace an diesem Tag zwischen etwa 2:27 und 13:35 Uhr
+    Pacific Time eine böswillig veränderte Version der Claude-Code-Erweiterung
+    von Anthropic verfügbar war. Betroffen waren laut Cursor die Versionen
+    2.1.312 und 2.1.313 für Windows und macOS, die nicht von Anthropic
+    stammten. Der Schadcode versuchte nach Angaben des Unternehmens, eine
+    dauerhafte SSH-Hintertür einzurichten. Cursor entfernte die Versionen,
+    schaltete den Marketplace ab, rotierte Schlüssel und baute ihn neu auf.
+  en: >-
+    Cursor stated on 29 October 2026 that a maliciously modified version of
+    Anthropic's Claude Code extension had been available in its extension
+    marketplace that day between about 2:27am and 1:35pm Pacific Time.
+    According to Cursor, versions 2.1.312 and 2.1.313 for Windows and macOS
+    were affected and were not developed by Anthropic. According to the
+    company, the malicious code attempted to install a persistent SSH
+    backdoor. Cursor removed the versions, shut down the marketplace, rotated
+    keys and rebuilt it.
+disclosedOn: "2026-10-29"
+occurred:
+  from: "2026-10-29"
+attackTypes: [supply-chain, malware]
+status: confirmed
+sources:
+  - title: "Security notice — malicious version of Anthropic.claude-code (2.1.312 and 2.1.313) identified in the Cursor VS Code Extension Marketplace"
+    publisher: Cursor
+    url: https://cursor.com/blog/claude-code-extension-security-notice
+    kind: organization
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+blog: claude-code-cursor-ssh-backdoor
+reviewedAt: "2026-12-13"

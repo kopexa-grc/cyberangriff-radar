@@ -1,0 +1,64 @@
+id: 2026-11-04-credit-mutuel-arkea
+organization: credit-mutuel-arkea
+title:
+  de: Betrügerische Transaktionen nach Angriff über die Plattform eines Dienstleisters
+  en: Fraudulent transactions after an attack through a service provider's platform
+summary:
+  de: >-
+    Crédit Mutuel Arkéa gab am 4. November 2026 bekannt, Opfer eines Angriffs
+    geworden zu sein, der betrügerische Transaktionen ermöglichte. Nach
+    Angaben der Bank gelangten die Angreifer über die Plattform eines
+    Dienstleisters zu ihr und nutzten ein eigenes Konto der Bank für
+    Transaktionen an andere Banken; Kundenkonten wurden demnach nicht
+    verwendet, und Kundenguthaben waren nicht betroffen. Einige Transaktionen
+    wurden vorsorglich vorübergehend ausgesetzt, einzelne Überweisungen
+    verzögerten sich. Die Bank informierte die zuständigen Stellen und die
+    Aufsicht.
+  en: >-
+    Crédit Mutuel Arkéa announced on 4 November 2026 that it had been the
+    victim of an attack that enabled fraudulent transactions. According to
+    the bank, the attackers reached it through the platform of one of its
+    service providers and used the bank's own account for transactions to
+    other banks; customer accounts were not used and customer funds were not
+    affected. Some transactions were temporarily suspended as a precaution
+    and certain transfers were delayed. The bank informed the competent and
+    supervisory bodies.
+disclosedOn: "2026-11-04"
+attackTypes: [fraud, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Bank nennt keine Schadenssumme; sie bestätigte berichtete Zahlen
+      nicht, sondern nur deren Größenordnung, und erklärte, ein Teil der
+      betroffenen Gelder habe blockiert werden können. franceinfo berichtete
+      unter Berufung auf eine mit dem Fall vertraute Quelle von mehr als
+      100 Millionen Euro.
+    en: >-
+      The bank states no loss amount; it did not confirm reported figures,
+      only their order of magnitude, and said part of the funds concerned
+      could be blocked. franceinfo reported more than 100 million euros,
+      citing a source close to the case.
+sources:
+  - title: Crédit Mutuel Arkéa annonce avoir été victime d'une attaque
+    publisher: Crédit Mutuel Arkéa
+    url: https://www.cm-arkea.com/arkea/banque/assurances/pa_38367/fr/credit-mutuel-arkea-annonce-avoir-ete-victime-d-une-attaque
+    kind: organization
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+  - title: Informations complémentaires suite à l'attaque dont le Crédit Mutuel Arkéa a été victime
+    publisher: Crédit Mutuel Arkéa
+    url: https://www.cm-arkea.com/arkea/banque/assurances/pa_38386/fr/informations-complementaires-suite-a-l-attaque-dont-le-credit-mutuel-arkea-a-ete-victime
+    kind: organization
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+  - title: Le Crédit Mutuel Arkéa victime d'un piratage de plus de 100 millions d'euros sans répercussion pour les clients
+    publisher: franceinfo
+    url: https://www.franceinfo.fr/economie/fraude/le-credit-mutuel-arkea-bretagne-victime-d-un-piratage-de-plus-de-100-millions-d-euros-sans-repercussion-pour-les-clients_8267399.html
+    kind: media
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+blog: credit-mutuel-arkea-cyberangriff-dienstleister
+reviewedAt: "2026-12-13"

@@ -1,0 +1,76 @@
+id: 2026-10-07-idc-frontier
+organization: idc-frontier
+title:
+  de: Ransomware-Angriff auf den Cloud-Dienst IDCF Cloud
+  en: Ransomware attack on the IDCF Cloud service
+summary:
+  de: >-
+    IDC Frontier meldete am 7. Oktober 2026 einen unbefugten Zugriff auf Teile
+    seines Cloud-Dienstes IDCF Cloud und nannte am selben Tag Ransomware als
+    Ursache der Störung. Virtuelle Server in vier Zonen der Region Ostjapan 1
+    wurden gestoppt und verschlüsselt; betroffen waren 495 Unternehmen und
+    Kommunen. Laut Abschlussbericht vom 27. Oktober 2026 nutzten die Angreifer
+    eine Schwachstelle in einer Open-Source-Software des Kundenportals aus.
+    Nach Angaben des Unternehmens flossen keine Daten aus den virtuellen
+    Servern ab, und es wurde kein Lösegeld gezahlt oder verhandelt.
+  en: >-
+    On 7 October 2026, IDC Frontier reported unauthorized access to parts of
+    its IDCF Cloud service and on the same day named ransomware as the cause of
+    the outage. Virtual servers in four zones of the East Japan Region 1 were
+    stopped and encrypted; 495 companies and local governments were affected.
+    According to the final report of 27 October 2026, the attackers exploited a
+    vulnerability in open-source software used by the customer portal.
+    According to the company, no data left the virtual servers and no ransom
+    was paid or negotiated.
+disclosedOn: "2026-10-07"
+occurred:
+  from: "2026-10-07"
+attackTypes: [ransomware, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: false
+  operationsDisrupted: true
+  ransomPaid: false
+  note:
+    de: >-
+      Betroffen waren 495 Kundenorganisationen (Unternehmen und Kommunen). Über
+      das Kundenportal wurden Registrierungsdaten von bis zu 71 Kunden
+      unberechtigt abgefragt, bei bis zu 4 Kunden wurden Passwörter geändert;
+      Hinweise auf einen Abfluss dieser Daten fand das Unternehmen nicht. Für
+      206 Kunden mit Snapshot-Funktion waren Backup-Daten auslesbar. Stand der
+      Angaben ist der Bericht vom 27. Oktober 2026.
+    en: >-
+      495 customer organizations (companies and local governments) were
+      affected. Registration data of up to 71 customers was queried without
+      authorization through the customer portal, and passwords of up to 4
+      customers were changed; the company found no signs that this data was
+      taken out. Backup data was retrievable for 206 customers using the
+      snapshot function. The figures reflect the report of 27 October 2026.
+sources:
+  - title: "当社サービスの一部システムに対する不正アクセスについて"
+    publisher: IDC Frontier
+    url: https://www.idcf.jp/news/topics/20261007001
+    kind: organization
+    publishedOn: "2026-10-07"
+    accessedOn: "2026-12-13"
+  - title: "【第2報】当社サービスの一部システムに対する不正アクセスについて"
+    publisher: IDC Frontier
+    url: https://www.idcf.jp/news/topics/20261007002/
+    kind: organization
+    publishedOn: "2026-10-07"
+    accessedOn: "2026-12-13"
+  - title: "【第5報】不正アクセスによる障害に関する調査の進捗について"
+    publisher: IDC Frontier
+    url: https://www.idcf.jp/news/topics/20261014001
+    kind: organization
+    publishedOn: "2026-10-14"
+    accessedOn: "2026-12-13"
+  - title: "【第7報】不正アクセスに関する調査結果および今後の対応について"
+    publisher: IDC Frontier
+    url: https://www.idcf.jp/news/topics/20261027001
+    kind: organization
+    publishedOn: "2026-10-27"
+    accessedOn: "2026-12-13"
+blog: japan-idcf-ransomware-cloud
+reviewedAt: "2026-12-13"

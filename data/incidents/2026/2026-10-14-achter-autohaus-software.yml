@@ -1,0 +1,61 @@
+id: 2026-10-14-achter-autohaus-software
+organization: achter-autohaus-software
+title:
+  de: Unbefugter Zugriff auf die Autohaus-Software GeNesys
+  en: Unauthorized access to the GeNesys car dealership software
+summary:
+  de: >-
+    Nach einer Kundeninformation des Autohauses Kuhn & Witte verschafften sich
+    Unbekannte im September 2026 unbefugt Zugang zur IT-Infrastruktur der
+    Achter Autohaus Software GmbH und riefen Daten aus der Software GeNesys
+    ab. Der Zugriff erstreckte sich demnach vom 8. bis zum 29. September 2026;
+    der Dienstleister entdeckte den Vorfall am 30. September, erstattete am
+    1. Oktober Strafanzeige und meldete ihn dem Bayerischen Landesamt für
+    Datenschutzaufsicht. Die dpa berichtete am 14. Oktober 2026 über ein
+    Datenleck bei einem nicht namentlich genannten Anbieter von
+    Autohaus-Software im Raum Würzburg, das die Polizei als Cyberangriff
+    bestätigte.
+  en: >-
+    According to a customer notice by the car dealership Kuhn & Witte, unknown
+    parties gained unauthorized access to the IT infrastructure of Achter
+    Autohaus Software GmbH in September 2026 and retrieved data from the
+    GeNesys software. The notice says the access lasted from 8 to
+    29 September 2026; the provider discovered the incident on 30 September,
+    filed a criminal complaint on 1 October and reported it to the Bavarian
+    data protection authority. On 14 October 2026 dpa reported a data leak at
+    an unnamed provider of car dealership software in the Würzburg area, which
+    police confirmed as a cyberattack.
+disclosedOn: "2026-10-14"
+occurred:
+  from: "2026-09-08"
+  to: "2026-09-29"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Für den Mandanten Kuhn & Witte wurden laut dessen Schreiben bislang
+      mindestens 3.374 Datensätze festgestellt. Die Gesamtzahl betroffener
+      Autohäuser und Kunden war laut dpa noch nicht bekannt.
+    en: >-
+      According to its notice, at least 3,374 records have been identified so
+      far for the Kuhn & Witte tenant. According to dpa, the total number of
+      affected dealerships and customers was not yet known.
+related:
+  - organization: kuhn-witte
+    role: customer
+sources:
+  - title: "Wichtig: Sicherheitsvorfall bei unserem Software-Dienstleister GeNesys"
+    publisher: Autohaus Kuhn & Witte
+    url: https://9u1t7.r.a.d.sendibm1.com/mk/mr/sh/1t6AVsd2XFnIGLnGL9is6vQH4Sx85t/HQERX6-37y6p
+    kind: related-party
+    accessedOn: "2026-12-13"
+  - title: "Datenleck bei Autohaus-Software: Betrugsversuche befürchtet"
+    publisher: AUTOHAUS (dpa)
+    url: https://www.autohaus.de/nachrichten/autohandel/datenleck-bei-autohaus-software-betrugsversuche-befuerchtet-3917039
+    kind: media
+    publishedOn: "2026-10-14"
+    accessedOn: "2026-12-13"
+blog: autohaus-datenleck-lieferantenrisiken-tisax
+reviewedAt: "2026-12-13"

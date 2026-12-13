@@ -1,0 +1,59 @@
+id: 2026-10-13-meta
+organization: meta
+title:
+  de: Zugriff auf GitHub-Repositories über gestohlene Zugangsdaten
+  en: Access to GitHub repositories through stolen credentials
+summary:
+  de: >-
+    SecurityWeek berichtete am 13. Oktober 2026, dass eine externe Gruppe mit
+    den gestohlenen Zugangsdaten eines Mitarbeiters auf einige
+    GitHub-Repositories von Meta zugegriffen hat. Ein Sprecher von Meta
+    bestätigte den Vorfall gegenüber dem Medium. Meta benachrichtigt demnach
+    rund 1.500 Personen, überwiegend Beschäftigte in den USA. Nach Angaben von
+    Meta waren 99 Prozent der Daten Geschäftsdaten, vor allem Softwarecode, und
+    1 Prozent personenbezogene Daten, die entgegen den Unternehmensvorgaben in
+    den Repositories lagen. Meta erklärte, die eigenen internen Systeme seien
+    nicht kompromittiert worden.
+  en: >-
+    SecurityWeek reported on 13 October 2026 that an outside group accessed
+    some of Meta's GitHub repositories using an employee's stolen credentials.
+    A Meta spokesperson confirmed the incident to the outlet. According to the
+    report, Meta is notifying about 1,500 people, mostly employees in the
+    United States. According to Meta, 99 percent of the data was business data,
+    mainly software code, and 1 percent was personal data that had been stored
+    in the repositories against company policy. Meta said its own internal
+    systems were not breached.
+disclosedOn: "2026-10-13"
+attackTypes: [unauthorized-access, data-breach]
+vector: stolen-credentials
+status: reported
+impact:
+  peopleAffected: 1500
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von rund 1.500 benachrichtigten Personen ist eine gerundete
+      Angabe. Welche Arten personenbezogener Daten betroffen sind, hat Meta
+      nicht genannt; ein erheblicher Teil der scheinbar personenbezogenen Daten
+      war laut Meta synthetisch oder anonymisiert. Den Zeitpunkt des Zugriffs
+      nennt der Bericht nicht.
+    en: >-
+      The figure of about 1,500 notified people is a rounded number. Meta has
+      not said which types of personal data are affected; according to Meta, a
+      significant portion of the data that appeared personal was synthetic or
+      anonymized. The report does not give the date of the access.
+sources:
+  - title: "Meta Says Hackers Took Code, Personal Data of 1,500 in GitHub Breach"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/meta-says-hackers-took-code-personal-data-of-1500-in-github-breach/
+    kind: media
+    publishedOn: "2026-10-13"
+    accessedOn: "2026-12-13"
+  - title: "Hackers Breach Meta GitHub Repositories, Steal Source Code and Data of 1,500 People"
+    publisher: Cyber Security News
+    url: https://cybersecuritynews.com/hackers-breach-meta-github-repositories/
+    kind: media
+    publishedOn: "2026-10-14"
+    accessedOn: "2026-12-13"
+blog: meta-github-datenleck-zugriffsrechte
+reviewedAt: "2026-12-13"

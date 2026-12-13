@@ -1,0 +1,88 @@
+id: 2026-10-23-amadeus
+organization: amadeus
+title:
+  de: Unbefugter Zugriff auf Buchungsdaten mehrerer Fluggesellschaften
+  en: Unauthorized access to booking data of several airlines
+summary:
+  de: >-
+    Mehrere Fluggesellschaften meldeten ab dem 23. Oktober 2026 unbefugte
+    Zugriffe auf Buchungsdaten ihrer Kunden in Systemen des
+    Reisetechnologie-Anbieters Amadeus. Amadeus bestätigte eine Schwachstelle in
+    einer Umgebung zur Buchungsanzeige, über die bestimmte Buchungsdaten
+    zugänglich waren, und erklärte, sie behoben zu haben. Nach Angaben des
+    Unternehmens gibt es keine Hinweise auf einen Zugriff auf Zahlungsdaten
+    oder auf eine Ausnutzung für Ransomware. Japan Airlines nannte laut
+    Medienberichten rund 92.000 betroffene Kunden und Zugriffsspuren für den
+    Zeitraum vom 10. August 2023 bis zum 23. September 2026. Cathay Pacific
+    erklärte laut The Record, die Angreifer hätten Zugangsdaten eines
+    Systemkontos verwendet.
+  en: >-
+    From 23 October 2026, several airlines reported unauthorized access to
+    their customers' booking data in systems of the travel technology provider
+    Amadeus. Amadeus confirmed a vulnerability in a booking display environment
+    through which certain booking data was accessible and said it had fixed it.
+    According to the company, there is no evidence that payment data was
+    accessed or that the vulnerability was exploited for ransomware. According
+    to media reports, Japan Airlines stated that about 92,000 customers were
+    affected and that traces of access cover the period from 10 August 2023 to
+    23 September 2026. According to The Record, Cathay Pacific said the
+    attackers used login credentials of a system account.
+disclosedOn: "2026-10-23"
+occurred:
+  from: "2023-08-10"
+  to: "2026-09-23"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Eine Gesamtzahl nennt keine Quelle. Angaben je Fluggesellschaft laut
+      Medienberichten: Japan Airlines rund 92.000 Kunden (davon etwa 2.000 mit
+      Kontakt- und Passdaten), All Nippon Airways rund 37.800 Kunden, Cathay
+      Pacific 53.000 Datensätze, Singapore Airlines 46.000 Datensätze. Korean
+      Air und Asiana Airlines nannten keine Zahlen.
+    en: >-
+      No source gives a total. Figures per airline according to media reports:
+      Japan Airlines about 92,000 customers (about 2,000 of them with contact
+      and passport data), All Nippon Airways about 37,800 customers, Cathay
+      Pacific 53,000 records, Singapore Airlines 46,000 records. Korean Air and
+      Asiana Airlines gave no figures.
+related:
+  - organization: japan-airlines
+    role: customer
+  - organization: ana
+    role: customer
+  - organization: cathay-pacific
+    role: customer
+  - organization: korean-air
+    role: customer
+  - organization: asiana-airlines
+    role: customer
+  - organization: singapore-airlines
+    role: customer
+sources:
+  - title: "Amadeus Statement"
+    publisher: Amadeus
+    url: https://amadeus.com/en/industry-messaging/amadeus-statement-oct
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "More Asian airlines announce data breaches after attack on Spanish IT provider Amadeus"
+    publisher: The Record
+    url: https://therecord.media/asian-airlines-announce-data-breach-it-provider-incident
+    kind: media
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+  - title: "Amadeus cyberattack puts passenger data at risk at four airlines"
+    publisher: Escudo Digital
+    url: https://www.escudodigital.com/en/cybersecurity/amadeus-cyberattack-puts-passenger-data-at-risk-at-four-airlines.html
+    kind: media
+    publishedOn: "2026-10-29"
+    accessedOn: "2026-12-13"
+  - title: "Amadeus Breach Exposes Passport Numbers of Japan Airlines and ANA Customers"
+    publisher: ID Tech
+    url: https://idtechwire.com/amadeus-breach-exposes-passport-numbers-of-japan-airlines-and-ana-customers/
+    kind: media
+    publishedOn: "2026-10-30"
+    accessedOn: "2026-12-13"
+blog: japan-airlines-amadeus-datenleck-lieferanten
+reviewedAt: "2026-12-13"

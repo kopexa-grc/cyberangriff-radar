@@ -1,0 +1,63 @@
+id: 2024-03-13-france-travail
+organization: france-travail
+title:
+  de: Cyberangriff auf France Travail und Cap emploi
+  en: Cyberattack on France Travail and Cap emploi
+summary:
+  de: >-
+    France Travail und Cap emploi gaben am 13. März 2024 einen Cyberangriff
+    bekannt, bei dem nach ihren Angaben potenziell personenbezogene Daten von
+    43 Millionen Personen exfiltriert wurden, darunter Namen,
+    Sozialversicherungsnummern, Kennungen, E-Mail- und Postadressen sowie
+    Telefonnummern; Passwörter und Bankdaten waren demnach nicht betroffen.
+    Nach Feststellung der französischen Datenschutzaufsicht CNIL drangen die
+    Angreifer im ersten Quartal 2024 mittels Social Engineering über Konten
+    von Cap-emploi-Beratern in das Informationssystem ein. Die CNIL verhängte
+    am 22. Januar 2026 eine Geldbuße von fünf Millionen Euro gegen France
+    Travail.
+  en: >-
+    France Travail and Cap emploi disclosed a cyberattack on 13 March 2024 in
+    which, according to them, personal data of potentially 43 million people
+    was exfiltrated, including names, social security numbers, identifiers,
+    email and postal addresses and phone numbers; passwords and bank details
+    were stated as not affected. According to the French data protection
+    authority CNIL, the attackers entered the information system in the first
+    quarter of 2024 by social engineering through accounts of Cap emploi
+    advisers. On 22 January 2026 the CNIL imposed a fine of five million
+    euros on France Travail.
+disclosedOn: "2024-03-13"
+occurred:
+  from: "2024-01"
+  to: "2024-03"
+attackTypes: [data-breach, account-takeover]
+vector: social-engineering
+status: confirmed
+impact:
+  note:
+    de: >-
+      France Travail sprach von potenziell 43 Millionen betroffenen Personen;
+      die CNIL bezeichnete diese Zahl am 13. März 2024 als noch zu bestätigen.
+    en: >-
+      France Travail spoke of potentially 43 million people affected; on
+      13 March 2024 the CNIL described this number as still to be confirmed.
+sources:
+  - title: France Travail et Cap emploi victimes d'une cyberattaque
+    publisher: France Travail
+    url: https://www.francetravail.org/accueil/communiques/2024/france-travail-et-cap-emploi-victimes-dune-cyberattaque.html?type=article
+    kind: organization
+    publishedOn: "2024-03-13"
+    accessedOn: "2026-12-13"
+  - title: "France Travail : la CNIL enquête sur la fuite de données et donne des conseils pour se protéger"
+    publisher: CNIL
+    url: https://www.cnil.fr/fr/france-travail-la-cnil-enquete-sur-la-fuite-de-donnees-et-donne-des-conseils-pour-se-proteger
+    kind: authority
+    publishedOn: "2024-03-13"
+    accessedOn: "2026-12-13"
+  - title: "Violation de données : sanction de 5 millions d’euros à l’encontre de FRANCE TRAVAIL"
+    publisher: CNIL
+    url: https://www.cnil.fr/fr/violation-de-donnees-sanction-5millions-france-travail
+    kind: authority
+    publishedOn: "2026-01-29"
+    accessedOn: "2026-12-13"
+blog: france-travail-cnil-sicherheitsmassnahmen
+reviewedAt: "2026-12-13"

@@ -1,0 +1,62 @@
+id: 2026-10-21-railway
+organization: railway
+title:
+  de: Angriff auf interne Systeme und Abgriff von Kundenvariablen
+  en: Attack on internal systems and retrieval of customer variables
+summary:
+  de: >-
+    Railway machte am 21. Oktober 2026 einen Angriff auf interne Systeme
+    öffentlich. Laut dem Vorfallbericht vom 10. November 2026 dauerte der
+    unbefugte Zugriff vom 20. bis zum 21. Oktober. Der Angreifer nutzte nach
+    Angaben des Unternehmens eine zuvor unbekannte Schwachstelle in der
+    Build-Infrastruktur aus, gelangte in die Cloud-Umgebung und rief
+    verschlüsselte Umgebungsvariablen aus einer Produktionsdatenbank ab, wobei
+    er Schlüssel von KI-Anbietern priorisierte. Railway pausierte Builds und
+    Deployments, setzte Sitzungen und Tokens zurück und erstattete Anzeige beim
+    IC3 des FBI.
+  en: >-
+    On 21 October 2026, Railway disclosed an attack on internal systems.
+    According to the incident report of 10 November 2026, the unauthorized
+    access lasted from 20 to 21 October. According to the company, the attacker
+    exploited a previously unknown vulnerability in the build infrastructure,
+    reached the cloud environment and retrieved encrypted environment variables
+    from a production database, prioritizing AI provider keys. Railway paused
+    builds and deployments, reset sessions and tokens and filed a complaint
+    with the FBI's IC3.
+disclosedOn: "2026-10-21"
+occurred:
+  from: "2026-10-20"
+  to: "2026-10-21"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Railway nennt als Obergrenze bis zu 1,85 Prozent (rund 100.000) der
+      Workspaces, deren Variablen entschlüsselt worden sein könnten. Tokens
+      verknüpfter Konten von 1.852 Nutzern wurden offengelegt und
+      zurückgesetzt. Die unautorisierte Nutzung gestohlener Schlüssel schätzt
+      Railway auf rund 740.000 Dollar.
+    en: >-
+      As an upper bound, Railway states that variables of up to 1.85 percent
+      (about 100,000) of workspaces may have been decrypted. Linked-account
+      tokens of 1,852 users were exposed and reset. Railway estimates the
+      unauthorized spend on stolen keys at about 740,000 dollars.
+sources:
+  - title: "Incident Report: October 21st Security Attack"
+    publisher: Railway
+    url: https://blog.railway.com/p/incident-report-october-security-incident
+    kind: organization
+    publishedOn: "2026-11-10"
+    accessedOn: "2026-12-13"
+  - title: "Preliminary Report: Oct 21st Security Incident"
+    publisher: Railway
+    url: https://blog.railway.com/p/preliminary-report-october-security-incident
+    kind: organization
+    publishedOn: "2026-10-22"
+    accessedOn: "2026-12-13"
+blog: ki-api-schluessel-kompromittiert
+reviewedAt: "2026-12-13"

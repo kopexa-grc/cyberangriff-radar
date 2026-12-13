@@ -1,0 +1,59 @@
+id: 2026-11-16-optimizely
+organization: optimizely
+title:
+  de: Schadcode über Optimizely Web Experimentation auf Kundenwebsites
+  en: Malicious code on customer websites via Optimizely Web Experimentation
+summary:
+  de: >-
+    Am 16. November 2026 wurde über Optimizely Web Experimentation
+    schädliches JavaScript an Besucher von Kundenwebsites ausgeliefert. Laut
+    Optimizely nutzte eine unbefugte dritte Partei einen Fehler im
+    Registrierungsablauf aus, gab sich gegenüber ausgewählten Kundenkonten als
+    deren Nutzer aus und fügte Code in Kundenprojekte ein. Das Unternehmen
+    erklärt, die Lücke geschlossen und den Code aus allen betroffenen Projekten
+    entfernt zu haben; betroffen seien weniger als 5 Prozent der Kunden.
+    Report URI fand 188 infizierte Skripte von 178 Organisationen und
+    beschreibt unter anderem das Abgreifen von Kartendaten aus Formularen und
+    den Austausch von Kryptowährungsadressen.
+  en: >-
+    On 16 November 2026, malicious JavaScript was served to visitors of
+    customer websites through Optimizely Web Experimentation. According to
+    Optimizely, an unauthorized third party exploited a flaw in the signup
+    flow, impersonated users on targeted customer accounts and inserted code
+    into customer projects. The company says it closed the vulnerability and
+    removed the code from all affected projects; less than 5 percent of its
+    customers were impacted. Report URI found 188 infected snippets belonging
+    to 178 organisations and describes, among other things, the capture of card
+    data from forms and the swapping of cryptocurrency addresses.
+disclosedOn: "2026-11-16"
+occurred:
+  from: "2026-11-16"
+attackTypes: [supply-chain, malware]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Optimizely nennt weniger als 5 Prozent betroffene Kunden und keine
+      absolute Zahl. Die 178 Organisationen sind das Ergebnis der Stichprobe
+      von Report URI (1.611 geprüfte Skripte); die tatsächliche Zahl ist laut
+      Report URI wahrscheinlich höher.
+    en: >-
+      Optimizely states that less than 5 percent of customers were impacted and
+      gives no absolute number. The 178 organisations are the result of Report
+      URI's sample (1,611 snippets checked); according to Report URI, the true
+      number is likely higher.
+sources:
+  - title: "Security Advisory: Web Experimentation Security Incident (Updated November 19, 2026)"
+    publisher: Optimizely
+    url: https://support.optimizely.com/hc/en-us/articles/50521849710605-Security-Advisory-Web-Experimentation-Security-Incident-Updated-November-19-2026
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "World's Largest Brands Infected With Malware Via Optimizely"
+    publisher: Report URI
+    url: https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/
+    kind: researcher
+    publishedOn: "2026-11-16"
+    accessedOn: "2026-12-13"
+blog: optimizely-angriff-marketingtool-schadcode
+reviewedAt: "2026-12-13"

@@ -1,0 +1,46 @@
+id: 2026-10-16-connectwise
+organization: connectwise
+title:
+  de: Unbefugter Zugriff auf Anwendungsidentitäten von ConnectWise Cloud Backup
+  en: Unauthorized access to application identities of ConnectWise Cloud Backup
+summary:
+  de: >-
+    ConnectWise meldete am 16. Oktober 2026 Versuche unbefugten Zugriffs im
+    Zusammenhang mit Cloud Backup (ehemals SkyKick) und bestätigte am
+    17. Oktober 2026 unbefugten Zugriff auf Anwendungsidentitäten der
+    Cloud-Backup-Umgebung. Das Unternehmen deaktivierte sieben
+    Anwendungsidentitäten und setzte Cloud Backup sowie vorsorglich SaaS
+    Security und Cloud Management aus. Bestehende Backup-Archive blieben laut
+    ConnectWise verschlüsselt, isoliert und erhalten, ohne Hinweise auf eine
+    Kompromittierung; ob einzelne Microsoft-365-Tenants von Partnern oder
+    Kunden betroffen waren, konnte das Unternehmen nicht feststellen. Die
+    Wiederherstellung begann am 28. Oktober 2026 in Phasen und wurde am
+    19. November 2026 als abgeschlossen gemeldet.
+  en: >-
+    ConnectWise reported attempts of unauthorized access associated with
+    Cloud Backup (formerly SkyKick) on 16 October 2026 and confirmed
+    unauthorized access to application identities within the Cloud Backup
+    environment on 17 October 2026. The company disabled seven application
+    identities and suspended Cloud Backup and, as a precaution, SaaS Security
+    and Cloud Management. According to ConnectWise, existing backup archives
+    remained encrypted, isolated and preserved, with no indication of
+    compromise; the company could not determine whether individual partner or
+    customer Microsoft 365 tenants were affected. Restoration began in phases
+    on 28 October 2026 and was reported complete on 19 November 2026.
+disclosedOn: "2026-10-16"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+actor:
+  name: China state-aligned group (unnamed)
+  attributedBy: ConnectWise, citing Microsoft threat intelligence
+sources:
+  - title: "ConnectWise Trust Center: Security advisory on Cloud Backup (formerly SkyKick)"
+    publisher: ConnectWise
+    url: https://www.connectwise.com/company/trust/advisories
+    kind: organization
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-13"
+blog: connectwise-skykick-backup-wiederherstellung
+reviewedAt: "2026-12-13"

@@ -1,0 +1,79 @@
+id: 2026-10-09-fireworks-ai
+organization: fireworks-ai
+title:
+  de: Unbefugte Nutzung interner Zugangsdaten und Zugriff auf Kundendaten
+  en: Unauthorized use of internal credentials and access to customer data
+summary:
+  de: >-
+    Fireworks AI veröffentlichte am 9. Oktober 2026 einen Sicherheitshinweis
+    zur unbefugten Nutzung interner Zugangsdaten. Nach späteren Angaben des
+    Unternehmens dauerte der Vorfall vom 3. August bis zum 7. Oktober 2026;
+    der Angreifer nutzte gestohlene Fireworks-Zugangsdaten und eine
+    Schwachstelle in einem Dienst. Betroffen waren Konto- und
+    Abrechnungsinformationen sowie bei einer kleinen Zahl von Kunden
+    Datensätze, Modelle oder Secrets. Uber teilte Betroffenen in einem
+    Schreiben vom 10. November 2026 mit, ein Dienstleister habe am 9. Oktober
+    gemeldet, dass eine unbefugte Partei mit dessen internen Zugangsdaten auf
+    Ubers Konto beim Dienstleister zugegriffen habe; gegenüber TechCrunch
+    nannte Uber Fireworks AI als Dienstleister.
+  en: >-
+    On 9 October 2026, Fireworks AI published a security bulletin about the
+    unauthorized use of internal credentials. According to later statements by
+    the company, the incident lasted from 3 August to 7 October 2026; the
+    attacker used stolen Fireworks credentials and a vulnerability in one of
+    its services. Account and billing information was affected and, for a
+    small number of customers, datasets, models or secrets. In a letter dated
+    10 November 2026, Uber told affected individuals that a service provider
+    had notified it on 9 October that an unauthorized party had used the
+    provider's internal credentials to access Uber's account with the
+    provider; Uber named Fireworks AI as the provider to TechCrunch.
+disclosedOn: "2026-10-09"
+occurred:
+  from: "2026-08-03"
+  to: "2026-10-07"
+attackTypes: [unauthorized-access, data-breach]
+vector: stolen-credentials
+status: confirmed
+impact:
+  note:
+    de: >-
+      Fireworks nennt keine Zahl betroffener Kunden. Laut TechCrunch
+      benachrichtigt Uber insgesamt 149.346 Personen (Meldung an den
+      Generalstaatsanwalt von Oregon); betroffen sind Namen, Adressen,
+      Geburtsdaten und Führerscheinnummern von Fahrern. Uber nennt im Schreiben
+      rund 1.873 Betroffene in Rhode Island. Fireworks berichtete am 17.
+      November 2026 zusätzlich über einen zweiten, getrennten Vorfall vom 23.
+      bis 30. Oktober 2026; die Angaben des Unternehmens zu betroffenen Daten
+      trennen die beiden Vorfälle nicht durchgehend.
+    en: >-
+      Fireworks gives no number of affected customers. According to TechCrunch,
+      Uber is notifying 149,346 people in total (filing with Oregon's attorney
+      general); names, addresses, dates of birth and driver's license numbers
+      of drivers are affected. In its letter, Uber states that about 1,873
+      Rhode Island residents were affected. On 17 November 2026, Fireworks
+      additionally reported a second, separate incident from 23 to 30 October
+      2026; the company's statements on affected data do not consistently
+      separate the two incidents.
+related:
+  - organization: uber
+    role: customer
+sources:
+  - title: "Fireworks October 2026 security incident (Security bulletins, mit Aktualisierungen vom 9. und 17. November 2026)"
+    publisher: Fireworks AI
+    url: https://fireworks.ai/security/bulletins/october-2026-security-incident-update
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Notice of Security Incident (Uber Technologies, Inc.)"
+    publisher: Uber Technologies, veröffentlicht beim California Attorney General
+    url: https://oag.ca.gov/system/files/Multistate%20Template%20-%20Final.pdf
+    kind: organization
+    publishedOn: "2026-11-10"
+    accessedOn: "2026-12-13"
+  - title: "Uber says hackers stole information on close to 150,000 driver's licenses during data breach"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2026/11/13/uber-confirms-hackers-stole-thousands-of-drivers-license-information-in-data-breach/
+    kind: media
+    publishedOn: "2026-11-13"
+    accessedOn: "2026-12-13"
+blog: uber-datenleck-dienstleister-fireworks
+reviewedAt: "2026-12-13"

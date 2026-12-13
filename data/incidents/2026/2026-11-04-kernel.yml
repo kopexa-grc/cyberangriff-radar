@@ -1,0 +1,52 @@
+id: 2026-11-04-kernel
+organization: kernel
+title:
+  de: Zugriff auf Logging-Daten und Server über kompromittierte Zugangsdaten
+  en: Access to logging data and servers through compromised credentials
+summary:
+  de: >-
+    Kernel machte am 4. November 2026 einen Sicherheitsvorfall öffentlich, den
+    das Unternehmen am 2. November entdeckt hatte. Nach Angaben des
+    Unternehmens nutzte eine unbefugte Partei ab dem 24. Oktober einen
+    kompromittierten Kernel-API-Schlüssel, griff am 27. Oktober auf Daten beim
+    Logging-Anbieter zu und lud sie herunter. Darunter waren eine kleine Zahl
+    von Kernel-API-Schlüsseln und Secrets von Drittanbietern aus
+    App-Deployments. Am 3. November griff sie mit kompromittierten Zugangsdaten
+    für das Konto beim Hosting-Anbieter auf vier Server zu. Kernel nennt 0,28
+    Prozent betroffene Kunden.
+  en: >-
+    On 4 November 2026, Kernel disclosed a security incident that the company
+    had detected on 2 November. According to the company, an unauthorized party
+    used a compromised Kernel API key from 24 October and accessed and
+    downloaded data at the logging provider on 27 October. The data included a
+    small number of Kernel API keys and third-party secrets from app
+    deployments. On 3 November, the party used compromised credentials for the
+    hosting provider account to access four servers. Kernel states that 0.28
+    percent of its customers were affected.
+disclosedOn: "2026-11-04"
+occurred:
+  from: "2026-10-24"
+  to: "2026-11-03"
+attackTypes: [unauthorized-access, data-breach]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Kernel gibt den Anteil betroffener Kunden mit 0,28 Prozent an und nennt
+      keine absolute Zahl. Wie der API-Schlüssel kompromittiert wurde, nennt
+      die Mitteilung nicht.
+    en: >-
+      Kernel puts the share of affected customers at 0.28 percent and gives no
+      absolute number. The notice does not state how the API key was
+      compromised.
+sources:
+  - title: "November 4, 2026 Public Notice of Security Incident"
+    publisher: Kernel
+    url: https://dev.kernel.sh/blog/public-notice-of-security-incident-nov-4-2026
+    kind: organization
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-13"
+blog: kernel-api-schluessel-logs-sensitive-daten
+reviewedAt: "2026-12-13"

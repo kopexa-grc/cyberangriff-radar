@@ -1,0 +1,59 @@
+id: 2026-10-24-secra-bookings
+organization: secra-bookings
+title:
+  de: Cyberangriff mit Export von Gäste- und Gastgeberdaten
+  en: Cyberattack with export of guest and host data
+summary:
+  de: >-
+    Die HomeToGo SE meldete am 24. Oktober 2026 per Ad-hoc-Mitteilung einen
+    Cyberangriff auf die technische Infrastruktur ihrer Tochtergesellschaft
+    SECRA Bookings GmbH, einem Anbieter von Channel-Management-Software. SECRA
+    stellte den Vorfall nach eigenen Angaben am 23. Oktober 2026 fest; eine
+    unbefugte dritte Partei habe sich Zugriff auf die Systeme verschafft und
+    Daten exportiert. Betroffen sein können Gästedaten wie Name, Kontaktdaten,
+    Geburtsdatum und Staatsangehörigkeit, in einigen Fällen Bankdaten und
+    Ausweisnummern sowie Zugangscodes für Unterkünfte. SECRA meldete den
+    Vorfall der Datenschutzaufsicht Schleswig-Holstein und erstattete
+    Strafanzeige. Laut HomeToGo ist der Vorfall auf SECRA begrenzt.
+  en: >-
+    On 24 October 2026, HomeToGo SE reported in an ad hoc disclosure a
+    cyberattack on the technical infrastructure of its subsidiary SECRA
+    Bookings GmbH, a provider of channel management software. According to
+    SECRA, it discovered the incident on 23 October 2026; an unauthorized third
+    party had gained access to its systems and exported data. Guest data such
+    as name, contact details, date of birth and nationality may be affected, in
+    some cases bank details and ID numbers, as well as access codes for
+    accommodations. SECRA reported the incident to the data protection
+    authority of Schleswig-Holstein and filed a criminal complaint. According
+    to HomeToGo, the incident is isolated to SECRA.
+disclosedOn: "2026-10-24"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      SECRA nennt keine Zahl betroffener Personen oder Datensätze und kann
+      nach eigenen Angaben noch nicht bestätigen, welche Personen im Einzelnen
+      betroffen sind. Hinweise auf einen Missbrauch der Daten liegen dem
+      Unternehmen nach eigenen Angaben nicht vor. Die forensische Untersuchung
+      war zum Stand vom 13. Dezember 2026 nicht abgeschlossen.
+    en: >-
+      SECRA gives no number of affected people or records and says it cannot
+      yet confirm which individuals are affected. According to the company, it
+      has no indications that the data has been misused. The forensic
+      investigation had not been completed as of 13 December 2026.
+sources:
+  - title: "HomeToGo SE: Unauthorized data exfiltration at subsidiary SECRA Bookings GmbH"
+    publisher: HomeToGo SE
+    url: https://ir.hometogo.de/de/news/hometogo-se-unauthorized-data-exfiltration-at-subsidiary-secra-bookings-gmbh/9fc0e828-0ee8-429c-8a8a-65d0e422fa0f
+    kind: organization
+    publishedOn: "2026-10-24"
+    accessedOn: "2026-12-13"
+  - title: "Informationen zum Sicherheitsvorfall und häufig gestellte Fragen"
+    publisher: SECRA Bookings
+    url: https://www.secra.de/sicherheitsvorfall-und-faq
+    kind: organization
+    accessedOn: "2026-12-13"
+blog: secra-datenleck-zugangscodes-ferienunterkuenfte
+reviewedAt: "2026-12-13"

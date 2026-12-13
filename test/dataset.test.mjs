@@ -1,0 +1,101 @@
+import assert from "node:assert/strict";
+import path from "node:path";
+import { test } from "node:test";
+import { crossCheck, loadDataset } from "../src/dataset.mjs";
+import { incidentSchema } from "../src/schema.mjs";
+
+const root = path.resolve(import.meta.dirname, "..", "data");
+
+const incident = {
+  id: "2026-11-17-acme",
+  organization: "acme",
+  title: { de: "Angriff", en: "Attack" },
+  summary: { de: "Zusammenfassung", en: "Summary" },
+  disclosedOn: "2026-11-17",
+  attackTypes: ["ransomware"],
+  status: "confirmed",
+  sources: [
+    {
+      title: "Statement",
+      publisher: "Acme",
+      url: "https://example.com/statement",
+      kind: "organization",
+      accessedOn: "2026-11-18",
+    },
+  ],
+  reviewedAt: "2026-11-18",
+};
+const org = (slug, parent) => ({
+  file: `organizations/${slug}.yml`,
+  record: { slug, parent },
+});
+const entry = (record) => ({
+  file: `incidents/${record.disclosedOn.slice(0, 4)}/${record.id}.yml`,
+  record: { related: [], ...record },
+});
+
+test("the published dataset is valid and sorted newest first", async () => {
+  const dataset = await loadDataset(root);
+  assert.equal(dataset.schemaVersion, 1);
+  const days = dataset.incidents.map((item) => item.disclosedOn);
+  assert.deepEqual(days, [...days].sort().reverse());
+});
+
+test("a confirmed incident needs a non-media source", () => {
+  assert.equal(incidentSchema.safeParse(incident).success, true);
+  const mediaOnly = {
+    ...incident,
+    sources: [{ ...incident.sources[0], kind: "media" }],
+  };
+  assert.equal(incidentSchema.safeParse(mediaOnly).success, false);
+  assert.equal(
+    incidentSchema.safeParse({ ...mediaOnly, status: "reported" }).success,
+    true,
+  );
+});
+
+test("unknown fields, estimates in the wrong place and impossible dates are rejected", () => {
+  const invalid = [
+    { ...incident, severity: "high" },
+    { ...incident, impact: { peopleAffected: "up to 5000" } },
+    { ...incident, occurred: { from: "2026-12" } },
+    { ...incident, occurred: { from: "2026-10", to: "2026-09" } },
+    { ...incident, disclosedOn: "2026-02-30" },
+    { ...incident, reviewedAt: "2026-11-01" },
+    { ...incident, sources: [] },
+    { ...incident, title: { de: "Angriff" } },
+  ];
+  for (const candidate of invalid)
+    assert.equal(incidentSchema.safeParse(candidate).success, false);
+  assert.equal(
+    incidentSchema.safeParse({ ...incident, occurred: { from: "2026-11" } })
+      .success,
+    true,
+  );
+});
+
+test("references and double counting are checked across records", () => {
+  assert.deepEqual(crossCheck([org("acme")], [entry(incident)]), []);
+  const problems = crossCheck(
+    [org("acme", "holding"), org("loop-a", "loop-b"), org("loop-b", "loop-a")],
+    [
+      entry({ ...incident, organization: "unknown" }),
+      entry({ ...incident, id: "2026-11-17-acme-again" }),
+      entry({ ...incident, related: [{ organization: "acme" }] }),
+      entry({
+        ...incident,
+        id: "2026-11-17-acme-sources",
+        sources: [incident.sources[0], incident.sources[0]],
+      }),
+    ],
+  ).join("\n");
+  for (const expected of [
+    "unknown parent holding",
+    "circular parent chain",
+    "unknown organization unknown",
+    "id must start with 2026-11-17-unknown",
+    "organization listed twice: acme",
+    "duplicate source",
+  ])
+    assert.match(problems, new RegExp(expected));
+});

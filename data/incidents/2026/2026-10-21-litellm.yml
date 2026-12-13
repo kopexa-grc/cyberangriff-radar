@@ -1,0 +1,63 @@
+id: 2026-10-21-litellm
+organization: litellm
+title:
+  de: Kompromittierte Release-Pipeline und Schadcode in Version 1.107.0
+  en: Compromised release pipeline and malicious code in version 1.107.0
+summary:
+  de: >-
+    LiteLLM meldete am 21. Oktober 2026, dass die Release-Pipeline
+    kompromittiert und die Version 1.107.0 mit Schadsoftware auf PyPI, Docker
+    Hub und GHCR veröffentlicht wurde. Nach Angaben des Projekts stiehlt die
+    Schadsoftware Zugangsdaten und lädt Werkzeuge zur Codeausführung aus der
+    Ferne nach; die Artefakte waren etwa zwei Stunden verfügbar. Laut dem
+    Bericht vom 23. Oktober 2026 verwendete der Angreifer am 10. Oktober einen
+    seit dem 27. Mai in einem öffentlichen Repository liegenden, nicht
+    widerrufenen Administrationsschlüssel einer internen Plattform, erlangte
+    darüber GitHub-Tokens mehrerer Maintainer und ließ das Release aus einem
+    von ihm kontrollierten Repository bauen.
+  en: >-
+    On 21 October 2026, LiteLLM reported that its release pipeline had been
+    compromised and that version 1.107.0 had been published with malware to
+    PyPI, Docker Hub and GHCR. According to the project, the malware steals
+    credentials and loads remote code execution tools; the artifacts were
+    available for about two hours. According to the report of 23 October 2026,
+    the attacker used, on 10 October, an administrative key for an internal
+    platform that had been committed to a public repository on 27 May and never
+    revoked, obtained GitHub tokens of several maintainers through it and had
+    the release built from a repository under the attacker's control.
+disclosedOn: "2026-10-21"
+occurred:
+  from: "2026-10-10"
+  to: "2026-10-21"
+attackTypes: [supply-chain, malware, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Berichte nennen weder Downloadzahlen noch die Zahl betroffener
+      Nutzer. Betroffen sein kann, wer im Zeitfenster am 21. Oktober 2026 ohne
+      feste Versionsangabe von PyPI installierte oder die betroffenen
+      Container-Tags bezog. Kunden der privaten Enterprise-Version waren laut
+      LiteLLM nicht betroffen.
+    en: >-
+      The reports give neither download counts nor the number of affected
+      users. Anyone who installed from PyPI without a pinned version or pulled
+      the affected container tags during the window on 21 October 2026 may be
+      affected. According to LiteLLM, customers of the private enterprise
+      release were not affected.
+sources:
+  - title: "LiteLLM Incident Report"
+    publisher: LiteLLM
+    url: https://docs.litellm.ai/blog/security-incident-oct-21-2026
+    kind: organization
+    publishedOn: "2026-10-21"
+    accessedOn: "2026-12-13"
+  - title: "The attack chain behind the v1.107.0 LiteLLM release"
+    publisher: LiteLLM
+    url: https://docs.litellm.ai/blog/security-incident-oct-21-2026-attack-chain
+    kind: organization
+    publishedOn: "2026-10-23"
+    accessedOn: "2026-12-13"
+blog: litellm-vorfall-sichere-releases
+reviewedAt: "2026-12-13"

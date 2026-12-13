@@ -1,0 +1,52 @@
+id: 2026-11-10-universitaet-tuebingen
+organization: universitaet-tuebingen
+title:
+  de: Abgriff von rund 3.900 Datensätzen von Beschäftigten
+  en: Retrieval of about 3,900 employee records
+summary:
+  de: >-
+    Die Universität Tübingen teilte am 10. November 2026 mit, dass Unbekannte
+    rund 3.900 Datensätze von Beschäftigten abgegriffen haben. Betroffen sind
+    Vor- und Nachnamen, Geburtsdaten, dienstliche E-Mail-Adressen,
+    Benutzernamen und Angaben zur Dienststelle. Nach Angaben der Universität
+    erzeugten mehrere von einem Softwarehersteller empfohlene Einstellungen
+    zusammen eine Sicherheitslücke, über die Funktionen für den internen
+    Gebrauch erreichbar waren. Studierende sind nicht betroffen, Passwörter
+    wurden nicht abgegriffen. Die Universität informierte den
+    Landesbeauftragten für Datenschutz und erstattete Strafanzeige.
+  en: >-
+    The University of Tübingen announced on 10 November 2026 that unknown
+    attackers had obtained about 3,900 records of employees. First and last
+    names, dates of birth, official email addresses, usernames and information
+    on the department are affected. According to the university, several
+    settings recommended by a software vendor together created a security gap
+    through which functions intended for internal use could be reached.
+    Students are not affected, and passwords were not obtained. The university
+    informed the state data protection commissioner and filed a criminal
+    complaint.
+disclosedOn: "2026-11-10"
+attackTypes: [data-breach, unauthorized-access]
+vector: misconfiguration
+status: confirmed
+impact:
+  recordsAffected: 3900
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Universität nennt rund 3.900 Datensätze; die Zahl ist gerundet. Den
+      Zeitpunkt des Angriffs nennt die Mitteilung nicht. Nach Auswertung der
+      Zugriffsprotokolle geht die Universität davon aus, dass keine weiteren
+      Daten betroffen sind.
+    en: >-
+      The university states about 3,900 records; the figure is rounded. The
+      press release does not give the time of the attack. Based on the access
+      logs, the university assumes that no further data is affected.
+sources:
+  - title: "IT-Sicherheitsvorfall an der Universität Tübingen"
+    publisher: Universität Tübingen
+    url: https://uni-tuebingen.de/universitaet/aktuelles-und-publikationen/pressemitteilung/it-sicherheitsvorfall-an-der-universitaet-tuebingen/
+    kind: organization
+    publishedOn: "2026-11-10"
+    accessedOn: "2026-12-13"
+blog: zugriffsrechte-nach-softwareaenderungen-pruefen
+reviewedAt: "2026-12-13"
