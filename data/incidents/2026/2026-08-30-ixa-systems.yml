@@ -1,0 +1,94 @@
+id: 2026-08-30-ixa-systems
+organization: ixa-systems
+title:
+  de: Ransomware-Angriff auf den Sicherheitstechnik-Anbieter Ixa Systems
+  en: Ransomware attack on the security technology provider Ixa Systems
+summary:
+  de: >-
+    Die Ransomware-Gruppe The Gentlemen bekannte sich Ende August 2026 zu einem
+    Angriff auf die in Crissier ansässige Ixa Systems, die auf
+    Videoüberwachung, Zutrittskontrollen und Einbruchschutz spezialisiert ist;
+    der Threat-Intelligence-Anbieter DeXpose nennt dafür den 30. August 2026.
+    Wie AWP am 7. Oktober 2026 unter Berufung auf Le Temps berichtete, wurden
+    die gestohlenen Dokumente rund einen Monat später im Darknet zum Verkauf
+    angeboten, darunter Standorte von Überwachungskameras, Passwörter und
+    Pläne von Sicherheitseinrichtungen. Laut Netzwoche, die sich ebenfalls auf
+    Le Temps stützt und das Unternehmen nicht nennt, betreffen die Daten unter
+    anderem die Gefängnisse der Plaine de l'Orbe, Polizeieinrichtungen,
+    mehrere Banken und mehrere Dutzend Unternehmen. Das Unternehmen erklärte
+    demnach, kein Lösegeld bezahlt, Maßnahmen zur Begrenzung der Folgen
+    ergriffen und mehrere Kunden informiert zu haben.
+  en: >-
+    At the end of August 2026, the ransomware group The Gentlemen claimed an
+    attack on Crissier-based Ixa Systems, which specializes in video
+    surveillance, access control and intrusion protection; the threat
+    intelligence provider DeXpose gives 30 August 2026 as the date. As AWP
+    reported on 7 October 2026 with reference to Le Temps, the stolen
+    documents were offered for sale on the darknet about a month later,
+    including locations of surveillance cameras, passwords and plans of
+    security installations. According to Netzwoche, which also relies on Le
+    Temps and does not name the company, the data concerns, among others, the
+    prisons of Plaine de l'Orbe, police facilities, several banks and several
+    dozen companies. According to that report, the company said it had paid no
+    ransom, had taken measures to limit the consequences and had informed
+    several customers.
+disclosedOn: "2026-08-30"
+occurred:
+  from: "2026-08"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  ransomPaid: false
+  note:
+    de: >-
+      inside-it.ch nennt abweichend den 28. August 2026 als Tag des
+      Bekenntnisses. Laut Netzwoche wurden die Dokumente am 25. September 2026
+      im Darknet zum Verkauf angeboten; der Angriff ermöglichte nach Angaben
+      des Unternehmens keinen direkten Zugriff auf Kamerabilder. Der Kanton
+      Waadt wurde demnach am Tag der Entdeckung informiert; laut seinem
+      Cybersicherheitsbeauftragten ergaben die bisherigen Prüfungen keine
+      Gefährdung der betroffenen Einrichtungen. Die Waadtländer Kantonalbank
+      meldete keine besonderen Sicherheitsprobleme. Den Umfang der Daten nennen
+      die Quellen nicht. Eine eigene Mitteilung des Unternehmens liegt nicht
+      vor; der Bericht von Le Temps liegt hinter einer Bezahlschranke.
+    en: >-
+      inside-it.ch instead gives 28 August 2026 as the day of the claim.
+      According to Netzwoche, the documents were offered for sale on the
+      darknet on 25 September 2026; according to the company, the attack did
+      not give direct access to camera footage. According to that report, the
+      Canton of Vaud was informed on the day the attack was discovered;
+      according to its cybersecurity officer, the checks so far found no
+      danger to the affected facilities. Banque Cantonale Vaudoise reported no
+      particular security problems. The sources do not state the volume of
+      data. There is no statement published by the company itself; the Le
+      Temps report is behind a paywall.
+actor:
+  name: The Gentlemen
+  attributedBy: AWP unter Berufung auf Le Temps
+sources:
+  - title: "Hacker erbeuten Schweizer Sicherheitsdaten von Gefängnissen und Banken"
+    publisher: cash.ch (AWP)
+    url: https://www.cash.ch/news/presse-hacker-erbeuten-schweizer-sicherheitsdaten-von-gefangnissen-und-banken-974664
+    kind: media
+    publishedOn: "2026-10-07"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf Waadtländer Firma legt sensible Sicherheitsdaten offen"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-10-08/cyberangriff-auf-waadtlaender-firma-legt-sensible-sicherheitsdaten-offen
+    kind: media
+    publishedOn: "2026-10-08"
+    accessedOn: "2026-12-13"
+  - title: "Daten von Westschweizer Gefängnissen und Banken im Darknet"
+    publisher: inside-it.ch
+    url: https://www.inside-it.ch/daten-von-westschweizer-gefaengnissen-und-banken-im-darknet-20261007
+    kind: media
+    publishedOn: "2026-10-07"
+    accessedOn: "2026-12-13"
+  - title: "TheGentlemen Ransomware Strikes Swiss Security Firm Ixa Systems SA"
+    publisher: DeXpose
+    url: https://www.dexpose.io/thegentlemen-ransomware-strikes-swiss-security-firm-ixa-systems-sa/
+    kind: researcher
+    publishedOn: "2026-08-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

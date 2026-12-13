@@ -1,0 +1,57 @@
+id: 2026-09-21-manitu
+organization: manitu
+title:
+  de: DoS-Angriff auf das Rechenzentrum des Hosters manitu
+  en: DoS attack on the data center of the hosting provider manitu
+summary:
+  de: >-
+    Der Hoster manitu aus St. Wendel meldete am 21. September 2026 auf seiner
+    Status-Seite einen DoS-Angriff auf sein Rechenzentrum. Die Störung dauerte
+    nach Angaben des Unternehmens von 05:34 Uhr bis 08:36 Uhr und betraf die
+    Bereiche Webhosting, Root-Server und Housing sowie Sonstiges. Laut Borns
+    IT- und Windows-Blog meldete ein Leser massive Routingprobleme, auch die
+    Website von manitu selbst war betroffen. Einen Urheber nennen die Quellen
+    nicht.
+  en: >-
+    The hosting provider manitu, based in St. Wendel, reported a DoS attack on
+    its data center on its status page on 21 September 2026. According to the
+    company, the disruption lasted from 05:34 to 08:36 and affected the areas
+    web hosting, root servers and housing, and other services. According to
+    Borns IT- und Windows-Blog, a reader reported massive routing problems,
+    and manitu's own website was affected as well. The sources do not name a
+    perpetrator.
+disclosedOn: "2026-09-21"
+occurred:
+  from: "2026-09-21"
+  to: "2026-09-21"
+attackTypes: [ddos]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Status-Seite nennt eine Dauer von 3 Stunden und 1 Minute und spricht
+      von möglichen Einschränkungen bei der Erreichbarkeit. Das Unternehmen
+      bezeichnet den Vorfall als DoS-Angriff; Angaben zu Art, Umfang oder
+      Herkunft des Angriffs machen die Quellen nicht. Der Leser des Blogs
+      konnte HTTP und SFTP nach eigenen Angaben kaum nutzen.
+    en: >-
+      The status page states a duration of 3 hours and 1 minute and speaks of
+      possible limitations in reachability. The company describes the incident
+      as a DoS attack; the sources give no details on the type, scale or
+      origin of the attack. The blog's reader said HTTP and SFTP were almost
+      unusable for him.
+sources:
+  - title: "Störung: DoS-Angriff"
+    publisher: manitu
+    url: https://status.manitu.de/id/944/DoS-Angriff/
+    kind: organization
+    publishedOn: "2026-09-21"
+    accessedOn: "2026-12-13"
+  - title: "DOS-Angriff auf Manitu (21.9.2026)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/09/21/dos-angriff-auf-manitu-21-9-2026/
+    kind: media
+    publishedOn: "2026-09-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

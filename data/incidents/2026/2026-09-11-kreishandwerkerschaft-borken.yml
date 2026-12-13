@@ -1,0 +1,69 @@
+id: 2026-09-11-kreishandwerkerschaft-borken
+organization: kreishandwerkerschaft-borken
+title:
+  de: Cyberangriff auf die Kreishandwerkerschaft Borken legt EDV, Telefon und E-Mail lahm
+  en: Cyberattack on Kreishandwerkerschaft Borken takes down IT, telephone and email
+summary:
+  de: >-
+    Die Kreishandwerkerschaft Borken wurde laut Medienberichten in der Nacht
+    zum 11. September 2026 Opfer eines Cyberangriffs. Der Angriff legte
+    demnach die gesamte EDV, die Server, die Telefonie und den E-Mail-Verkehr
+    der Hauptgeschäftsstelle in Bocholt und der Geschäftsstelle in Ahaus lahm.
+    Die Kreishandwerkerschaft rechnete den Berichten zufolge mit einem Ausfall
+    mindestens bis zum 16. September 2026. Am 19. September 2026 bekannte sich
+    die Ransomware-Gruppe Rhysida zu dem Angriff und drohte mit der
+    Veröffentlichung von Daten.
+  en: >-
+    According to media reports, Kreishandwerkerschaft Borken, a district
+    association of craft guilds, became the victim of a cyberattack in the
+    night to 11 September 2026. According to the reports, the attack took down
+    the entire IT, the servers, the telephone system and email at the head
+    office in Bocholt and the office in Ahaus. According to the reports, the
+    association expected the outage to last at least until 16 September 2026.
+    On 19 September 2026, the ransomware group Rhysida claimed the attack and
+    threatened to publish data.
+disclosedOn: "2026-09-11"
+occurred:
+  from: "2026-09-11"
+attackTypes: [ransomware]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut Borns IT- und Windows-Blog waren vom Ausfall 31 Innungen mit rund
+      2.000 Mitgliedsunternehmen betroffen. Eine eigene Mitteilung der
+      Kreishandwerkerschaft lag nicht vor. Die Einordnung als
+      Ransomware-Angriff beruht allein auf dem Bekenntnis der Gruppe Rhysida;
+      eine Verschlüsselung oder einen Datenabfluss bestätigt keine Quelle. Die
+      tatsächliche Dauer des Ausfalls nennen die Quellen nicht.
+    en: >-
+      According to Borns IT- und Windows-Blog, the outage affected 31 guilds
+      with about 2,000 member companies. No statement by the association
+      itself was available. The classification as a ransomware attack rests
+      solely on the claim by the Rhysida group; no source confirms encryption
+      or a data outflow. The sources do not state the actual duration of the
+      outage.
+actor:
+  name: Rhysida
+  attributedBy: Rhysida (own claim), as reported by DeXpose
+sources:
+  - title: "Cybervorfälle: Fresenius, Stadtwerke Landsberg …"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/09/23/cybervorfaelle-fresenius-stadtwerke-landsberg/
+    kind: media
+    publishedOn: "2026-09-23"
+    accessedOn: "2026-12-13"
+  - title: "Hackers Attack Borken Crafts Association Server"
+    publisher: Hendry Adrian
+    url: https://www.hendryadrian.com/hackers-attack-borken-crafts-association-server/
+    kind: media
+    publishedOn: "2026-09-14"
+    accessedOn: "2026-12-13"
+  - title: "Rhysida Ransomware Strikes Kreishandwerkerschaft Borken"
+    publisher: DeXpose
+    url: https://www.dexpose.io/rhysida-ransomware-strikes-kreishandwerkerschaft-borken/
+    kind: researcher
+    publishedOn: "2026-09-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"
