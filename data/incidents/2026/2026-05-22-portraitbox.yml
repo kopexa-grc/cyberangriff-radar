@@ -1,0 +1,73 @@
+id: 2026-05-22-portraitbox
+organization: portraitbox
+title:
+  de: Unbefugter Zugriff und Löschung von Fotos und Kundendaten bei Portraitbox
+  en: Unauthorized access and deletion of photos and customer data at Portraitbox
+summary:
+  de: >-
+    heise online berichtete am 22. Mai 2026, dass sich Angreifer am Wochenende
+    des 16. und 17. Mai 2026 offenbar Zugriff auf die AWS-Konten des
+    Paderborner Fotogalerie-Anbieters Portraitbox verschafft, gespeicherte
+    Fotos und Kundendaten heruntergeladen und anschließend gelöscht haben.
+    Portraitbox informierte dem Bericht zufolge seine Fotostudio-Kunden am
+    20. Mai per E-Mail. In einer Mitteilung vom 27. Mai 2026 bestätigte das
+    Unternehmen einen Cyberangriff unbekannter Täter, bei dem Daten
+    unrechtmäßig gelöscht und möglicherweise beeinträchtigt wurden, darunter
+    personenbezogene Daten und gespeicherte Fotos. Nach Angaben des
+    Unternehmens wurde der Vorfall den zuständigen Behörden gemeldet; die
+    Fotos in den Onlinegalerien lassen sich nicht wiederherstellen.
+  en: >-
+    heise online reported on 22 May 2026 that, on the weekend of 16 and 17 May
+    2026, attackers had apparently gained access to the AWS accounts of the
+    Paderborn-based photo gallery provider Portraitbox, downloaded stored
+    photos and customer data and then deleted them. According to the report,
+    Portraitbox informed its photo studio customers by email on 20 May. In a
+    notice dated 27 May 2026, the company confirmed a cyberattack by unknown
+    perpetrators in which data was unlawfully deleted and possibly
+    compromised, including personal data and stored photos. According to the
+    company, the incident was reported to the competent authorities; the
+    photos in the online galleries cannot be restored.
+disclosedOn: "2026-05-22"
+occurred:
+  from: "2026-05-16"
+  to: "2026-05-17"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen bestätigt die Löschung und nennt als betroffene Daten
+      Fotos, Galerien und Bestellungen sowie Namen, E-Mail-Adressen,
+      Lieferadressen, Bestellhistorien und Galerie-Zugangsdaten von Endkunden;
+      Zahlungsdaten der Endkunden sind demnach nicht betroffen. Den Abfluss
+      der Daten und eine Drohung mit Veröffentlichung nennt nur heise online
+      unter Berufung auf Betroffene und anwalt.de; das Unternehmen bestätigt
+      beides nicht und erklärte am 6. Juli 2026, den Ermittlungsbehörden
+      lägen keine Erkenntnisse zu einer Veröffentlichung vor. Portraitbox hat
+      laut heise online rund 2.000 Kunden in der Fotobranche; eine Zahl
+      betroffener Personen nennt das Unternehmen nicht.
+    en: >-
+      The company confirms the deletion and lists as affected data photos,
+      galleries and orders as well as names, email addresses, delivery
+      addresses, order histories and gallery access credentials of end
+      customers; according to the company, end customers' payment data is not
+      affected. The outflow of data and a threat of publication are stated
+      only by heise online, citing affected persons and anwalt.de; the company
+      confirms neither and said on 6 July 2026 that the investigating
+      authorities had no findings pointing to a publication. According to
+      heise online, Portraitbox has about 2,000 customers in the photo
+      industry; the company gives no number of affected people.
+sources:
+  - title: "Updates zum Cybervorfall"
+    publisher: Portraitbox
+    url: https://www.portraitbox.com/updates
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Fotoanbieter Portraitbox: Erpressung nach Sicherheitsvorfall?"
+    publisher: heise online
+    url: https://www.heise.de/news/Sicherheitsvorfall-bei-Fotoanbieter-Wird-Portraitbox-erpresst-11304453.html
+    kind: media
+    publishedOn: "2026-05-22"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

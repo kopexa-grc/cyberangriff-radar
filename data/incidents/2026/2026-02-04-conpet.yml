@@ -1,0 +1,67 @@
+id: 2026-02-04-conpet
+organization: conpet
+title:
+  de: Cyberangriff auf die Unternehmens-IT des Pipelinebetreibers Conpet
+  en: Cyberattack on the business IT of the pipeline operator Conpet
+summary:
+  de: >-
+    Der rumänische Ölpipeline-Betreiber Conpet teilte am 4. Februar 2026 über
+    die Bukarester Börse mit, dass am 3. Februar 2026 ein Cyberangriff seine
+    geschäftliche IT-Infrastruktur getroffen hat. Die Betriebstechnik mit dem
+    SCADA-System und dem Telekommunikationssystem war nach Angaben des
+    Unternehmens nicht betroffen, der Transport von Rohöl und Benzin lief
+    normal weiter. Die Website des Unternehmens war zum Zeitpunkt der
+    Mitteilung nicht erreichbar. Conpet arbeitet nach eigenen Angaben mit den
+    nationalen Behörden für Cybersicherheit zusammen und erstattete
+    Strafanzeige bei der Ermittlungsbehörde DIICOT.
+  en: >-
+    The Romanian oil pipeline operator Conpet announced via the Bucharest
+    Stock Exchange on 4 February 2026 that a cyberattack had hit its business
+    IT infrastructure on 3 February 2026. According to the company, the
+    operational technology with the SCADA system and the telecommunications
+    system was not affected, and the transport of crude oil and gasoline
+    continued normally. The company's website could not be reached at the time
+    of the notice. Conpet says it is working with the national cybersecurity
+    authorities and filed a criminal complaint with the investigating
+    authority DIICOT.
+disclosedOn: "2026-02-04"
+occurred:
+  from: "2026-02-03"
+attackTypes: [other]
+status: confirmed
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Art des Angriffs nennt die Mitteilung des Unternehmens nicht.
+      CM-Alliance führt den Vorfall als Ransomware-Angriff der Gruppe Qilin;
+      die Angreifer behaupteten demnach, große Mengen interner Daten gestohlen
+      zu haben. Das Unternehmen hat das in der Mitteilung vom 4. Februar 2026
+      nicht bestätigt.
+    en: >-
+      The company's notice does not state the type of attack. CM-Alliance
+      lists the incident as a ransomware attack by the Qilin group; according
+      to it, the attackers claimed to have stolen large volumes of internal
+      data. The company did not confirm this in its notice of 4 February 2026.
+actor:
+  name: Qilin
+  attributedBy: Qilin (own claim), as reported by CM-Alliance
+sources:
+  - title: "Comunicat atac cibernetic"
+    publisher: CONPET S.A. (Bursa de Valori București)
+    url: https://m.bvb.ro/FinancialInstruments/SelectedData/NewsItem/COTE-Comunicat-atac-cibernetic/D1A70
+    kind: organization
+    publishedOn: "2026-02-04"
+    accessedOn: "2026-12-13"
+  - title: "Cyberhebdo du 6 février 2026 : comme un air de reprise dans la douleur"
+    publisher: LeMagIT
+    url: https://www.lemagit.fr/actualites/366638849/Cyberhebdo-du-6-fevrier-2026-comme-un-air-de-reprise-dans-la-douleur
+    kind: media
+    publishedOn: "2026-02-06"
+    accessedOn: "2026-12-13"
+  - title: "February 2026: Recent Cyber Attacks, Data Breaches, Ransomware Attacks"
+    publisher: CM-Alliance
+    url: https://www.cm-alliance.com/cybersecurity-blog/february-2026-recent-cyber-attacks-data-breaches-ransomware-attacks
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

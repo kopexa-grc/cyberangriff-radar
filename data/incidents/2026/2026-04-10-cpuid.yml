@@ -1,0 +1,59 @@
+id: 2026-04-10-cpuid
+organization: cpuid
+title:
+  de: Manipulierte Download-Links auf der Website von CPUID
+  en: Manipulated download links on the CPUID website
+summary:
+  de: >-
+    Am 10. April 2026 wurde bekannt, dass Download-Links auf der Website von
+    CPUID, dem Anbieter der Programme CPU-Z und HWMonitor, Schadsoftware statt
+    der regulären Dateien auslieferten. Nutzer erhielten laut igor'sLAB beim
+    Download von HWMonitor eine Datei mit dem Namen
+    „HWiNFO_Monitor_Setup.exe“. Nach einer von Borns IT- und Windows-Blog
+    zitierten Stellungnahme des Entwicklers war eine Nebenfunktion der Website
+    (eine sekundäre API) zwischen dem 9. und 10. April für etwa sechs Stunden
+    kompromittiert, sodass die Hauptseite zufällig schädliche Links anzeigte.
+    Die signierten Originaldateien waren demnach nicht betroffen, die Lücke
+    sei geschlossen.
+  en: >-
+    On 10 April 2026 it became known that download links on the website of
+    CPUID, the provider of the programs CPU-Z and HWMonitor, delivered malware
+    instead of the regular files. According to igor'sLAB, users downloading
+    HWMonitor received a file named "HWiNFO_Monitor_Setup.exe". According to a
+    statement by the developer quoted by Borns IT- und Windows-Blog, a
+    secondary feature of the website (a side API) was compromised for about
+    six hours between 9 and 10 April, causing the main website to randomly
+    display malicious links. According to the statement, the signed original
+    files were not affected and the breach has been fixed.
+disclosedOn: "2026-04-10"
+occurred:
+  from: "2026-04-09"
+  to: "2026-04-10"
+attackTypes: [supply-chain, malware]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Dauer von etwa sechs Stunden stammt aus der zitierten Stellungnahme
+      des Entwicklers. Wie viele Nutzer die manipulierten Dateien
+      heruntergeladen haben, nennen die Quellen nicht. Eine Mitteilung auf der
+      Website von CPUID lag den Quellen zufolge nicht vor.
+    en: >-
+      The duration of about six hours comes from the quoted statement by the
+      developer. The sources do not state how many users downloaded the
+      manipulated files. According to the sources, there was no notice on the
+      CPUID website.
+sources:
+  - title: "Malware: Website, die CPUID, HWMonitor, CPU-Z etc. hostet, gehackt"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/04/10/malware-website-die-cpuid-hwmonitor-cpu-z-etc-hostet-gehackt/
+    kind: media
+    publishedOn: "2026-04-10"
+    accessedOn: "2026-12-13"
+  - title: "Warnung: CPUID unter Virus-Verdacht, verdächtige HWMonitor-Downloads sorgen für Alarm"
+    publisher: igor'sLAB
+    url: https://www.igorslab.de/warnung-cpuid-unter-virus-verdacht-verdaechtige-hwmonitor-downloads-sorgen-fuer-alarm/
+    kind: media
+    publishedOn: "2026-04-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

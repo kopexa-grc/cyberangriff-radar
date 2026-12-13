@@ -1,0 +1,59 @@
+id: 2026-09-30-scribd
+organization: scribd
+title:
+  de: Unbefugter Zugriff auf interne Systeme und Nutzerdaten von Scribd
+  en: Unauthorized access to internal systems and user data of Scribd
+summary:
+  de: >-
+    Das US-Unternehmen Scribd teilte mit, dass sich ein unbefugter Dritter
+    Zugang zu seinen Systemen verschafft, darüber weitere interne Systeme
+    erreicht und bestimmte Nutzerdaten erlangt hat. Nach Angaben des
+    Unternehmens handelt es sich bei den meisten Konten um grundlegende
+    Kontoinformationen, bei einer kleineren Zahl von Konten um sensiblere
+    Daten. Scribd erklärte, den Zugang gesperrt, die Schwachstelle geschlossen,
+    externe Forensiker beauftragt sowie Strafverfolgungs- und
+    Datenschutzbehörden informiert zu haben. Betroffene werden schrittweise
+    benachrichtigt; das Unternehmen empfiehlt, die Passwörter für Scribd,
+    Slideshare, Everand und Fable zurückzusetzen. Die französische
+    Datenleck-Übersicht Bonjour la fuite führt den Vorfall unter dem 30.
+    September 2026.
+  en: >-
+    The US company Scribd announced that an unauthorized third party gained
+    access to its systems, used it to reach further internal systems and
+    obtained certain user information. According to the company, most accounts
+    involve basic account information and a smaller number of accounts involve
+    more sensitive data. Scribd said it had shut down the access, closed the
+    vulnerability, engaged external forensic experts and notified law
+    enforcement and data protection authorities. Affected users are being
+    notified in phases; the company recommends resetting the passwords for
+    Scribd, Slideshare, Everand and Fable. The French data leak tracker
+    Bonjour la fuite lists the incident under 30 September 2026.
+disclosedOn: "2026-09-30"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen Konten, die Art der sensibleren Daten und den
+      Zeitpunkt des Zugriffs nennt das Unternehmen nicht. Die Mitteilung
+      trägt kein Veröffentlichungsdatum, nur einen Aktualisierungsstand; der
+      Tag der Bekanntgabe folgt Bonjour la fuite.
+    en: >-
+      The company does not state the number of affected accounts, the type of
+      the more sensitive data or the time of the access. The notice carries
+      no publication date, only an update timestamp; the day of disclosure
+      follows Bonjour la fuite.
+sources:
+  - title: "Informations concernant l'incident de sécurité récent"
+    publisher: Scribd
+    url: https://support.scribd.com/hc/fr/articles/53787421531284-Informations-concernant-l-incident-de-s%C3%A9curit%C3%A9-r%C3%A9cent
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite: Scribd"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    publishedOn: "2026-09-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,72 @@
+id: 2026-03-10-asb-saarland
+organization: asb-saarland
+title:
+  de: Unbefugter Zugriff auf einen Server des ASB Saarland
+  en: Unauthorized access to a server of ASB Saarland
+summary:
+  de: >-
+    Der ASB Landesverband Saarland teilte am 10. März 2026 mit, dass er und
+    seine Tochtergesellschaften Opfer eines Cyberangriffs einer kriminellen
+    Gruppe geworden sind. Die Täter verschafften sich nach Angaben des
+    Verbands Zugang zu einem Server mit Daten von aktuellen und ehemaligen
+    Beschäftigten, Bewerbern und Kunden, darunter Arbeitsverträge,
+    Gehaltsunterlagen, Bewerbungsunterlagen, Vertrags- und Zahlungsdaten sowie
+    möglicherweise Pflegegrade und Allergiehinweise. Eine Verschlüsselung
+    wurde nach Angaben des ASB verhindert; die Täter hätten vermutlich einen
+    Teil der Daten heruntergeladen und drohten mit der Veröffentlichung.
+    Rettungsdienst, ambulante Pflege und Hausnotruf waren demnach zu keinem
+    Zeitpunkt beeinträchtigt. Der ASB informierte die zuständigen
+    Datenschutz- und Sicherheitsbehörden. Laut BlackFog beansprucht die Gruppe
+    Qilin den Angriff für sich.
+  en: >-
+    The ASB Saarland regional association announced on 10 March 2026 that it
+    and its subsidiaries had become the victim of a cyberattack by a criminal
+    group. According to the association, the perpetrators gained access to a
+    server holding data of current and former employees, applicants and
+    customers, including employment contracts, payroll records, application
+    documents, contract and payment data and possibly care levels and allergy
+    notes. According to the ASB, encryption was prevented; the perpetrators
+    had probably downloaded part of the data and threatened to publish it.
+    Emergency medical services, outpatient care and the home emergency call
+    service were not affected at any time, the ASB said. The ASB informed the
+    competent data protection and security authorities. According to
+    BlackFog, the group Qilin claims the attack.
+disclosedOn: "2026-03-10"
+attackTypes: [unauthorized-access, data-breach, ransomware]
+status: confirmed
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Den Zeitpunkt des Angriffs und die Zahl der Betroffenen nennt die
+      Mitteilung nicht. Der ASB geht davon aus, dass die Täter vermutlich
+      einen Teil der Daten heruntergeladen haben, und kann nicht ausschließen,
+      dass weitere Daten betroffen sind. Betroffen sind neben dem
+      Landesverband die ASB-Sozial- und Pflegedienste gGmbH, die GHG Illingen
+      im ASB mbH und die gem. Heimbetriebsgesellschaft des ASB mbH. Laut
+      BlackFog behauptet die Gruppe Qilin, 72 GB an Daten gestohlen zu haben;
+      der ASB nennt weder die Gruppe noch eine Datenmenge.
+    en: >-
+      The notice does not state the time of the attack or the number of people
+      affected. The ASB assumes that the perpetrators probably downloaded part
+      of the data and cannot rule out that further data is affected. Besides
+      the regional association, ASB-Sozial- und Pflegedienste gGmbH, GHG
+      Illingen im ASB mbH and gem. Heimbetriebsgesellschaft des ASB mbH are
+      affected. According to BlackFog, the group Qilin claims to have stolen
+      72 GB of data; the ASB names neither the group nor a data volume.
+actor:
+  name: Qilin
+  attributedBy: Qilin (own claim on its leak site), as reported by BlackFog
+sources:
+  - title: "Cyberangriff auf den ASB Saarland"
+    publisher: ASB Landesverband Saarland
+    url: https://www.asb-saarland.de/news/cyberangriff-auf-den-asb-saarland
+    kind: organization
+    publishedOn: "2026-03-10"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: March 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-march-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

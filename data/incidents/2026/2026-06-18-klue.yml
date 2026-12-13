@@ -1,0 +1,99 @@
+id: 2026-06-18-klue
+organization: klue
+title:
+  de: Unbefugter Zugriff auf Salesforce-Daten von Kunden über Integrationen von Klue
+  en: Unauthorized access to customers' Salesforce data through Klue integrations
+summary:
+  de: >-
+    Der Marktanalyse-Anbieter Klue teilte am 18. Juni 2026 mit, am 12. Juni
+    unbefugte Aktivitäten in einem Teil seiner Integrationsinfrastruktur
+    festgestellt zu haben. Nach Angaben des Unternehmens verschaffte sich ein
+    Angreifer über kompromittierte Alt-Zugangsdaten eines Integrationsdienstes
+    Zugang, erlangte OAuth-Token für angebundene Drittplattformen, darunter
+    Salesforce, und griff auf Daten in einer Reihe von Kundenumgebungen zu.
+    Hinweise auf betroffene Kundeninhalte in der Klue-Plattform selbst gibt es
+    laut Klue nicht; das Unternehmen widerrief Zugangsdaten und Token,
+    deaktivierte Integrationen und informierte die Strafverfolgungsbehörden.
+    Der Angriff begann laut SecurityWeek am 11. Juni 2026. Unter anderem
+    Huntress, HackerOne, Recorded Future, Jamf, OneTrust, Snyk und Tanium
+    gaben laut SecurityWeek an, betroffen zu sein. Huntress ordnet den Angriff
+    der Erpressergruppe Icarus zu, die Klue laut SecurityWeek später auf ihrer
+    Leak-Seite aufführte.
+  en: >-
+    The market intelligence provider Klue announced on 18 June 2026 that it
+    had identified unauthorized activity in part of its integration
+    infrastructure on 12 June. According to the company, an attacker gained
+    access through a compromised legacy credential of an integration service,
+    obtained OAuth tokens for connected third-party platforms, including
+    Salesforce, and accessed data in a number of customer environments.
+    According to Klue, there is no evidence that customer content in the Klue
+    platform itself was affected; the company revoked credentials and tokens,
+    disabled integrations and notified law enforcement. According to
+    SecurityWeek, the attack began on 11 June 2026. According to SecurityWeek,
+    Huntress, HackerOne, Recorded Future, Jamf, OneTrust, Snyk and Tanium,
+    among others, stated that they were affected. Huntress attributes the
+    attack to the extortion group Icarus, which, according to SecurityWeek,
+    later listed Klue on its leak site.
+disclosedOn: "2026-06-18"
+occurred:
+  from: "2026-06-11"
+  to: "2026-06-12"
+attackTypes: [supply-chain, data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Klue nennt keine Zahl betroffener Kunden. Laut SecurityWeek wurden aus
+      den Salesforce-Umgebungen der Kunden Vertriebs- und geschäftliche
+      Kontaktdaten wie Namen, E-Mail-Adressen, Berufsbezeichnungen,
+      Telefonnummern und Geschäftsadressen kopiert. HackerOne und Huntress
+      bestätigten in eigenen Mitteilungen, dass über die Klue-Integration
+      CRM-Daten aus ihren Salesforce-Instanzen kopiert wurden. Klue hatte
+      Kunden laut SecurityWeek bereits am 12. Juni informiert; Huntress und
+      Recorded Future machten ihre Betroffenheit am 18. Juni öffentlich.
+    en: >-
+      Klue does not state the number of affected customers. According to
+      SecurityWeek, sales account data and business contact information such
+      as names, email addresses, job titles, phone numbers and business
+      addresses were copied from the customers' Salesforce environments.
+      HackerOne and Huntress confirmed in their own notices that CRM data was
+      copied from their Salesforce instances through the Klue integration.
+      According to SecurityWeek, Klue had already informed customers on 12
+      June; Huntress and Recorded Future made their exposure public on 18
+      June.
+actor:
+  name: Icarus
+  attributedBy: Huntress
+sources:
+  - title: "An Update on the Recent Klue Security Incident"
+    publisher: Klue
+    url: https://klue.com/blog/an-update-on-recent-klue-security-incident
+    kind: organization
+    publishedOn: "2026-06-18"
+    accessedOn: "2026-12-13"
+  - title: "Cybercrime Breaches Klue: Salesforce Data Impacted for Many Victims, including Huntress"
+    publisher: Huntress
+    url: https://www.huntress.com/blog/klue-breach-investigation
+    kind: related-party
+    publishedOn: "2026-06-18"
+    accessedOn: "2026-12-13"
+  - title: "Security Advisory: HackerOne's Response to the Klue Breach"
+    publisher: HackerOne
+    url: https://www.hackerone.com/security-updates/klue-2026-06
+    kind: related-party
+    accessedOn: "2026-12-13"
+  - title: "Cybersecurity Firms Impacted by Klue Supply Chain Attack"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/cybersecurity-firms-impacted-by-klue-supply-chain-attack/
+    kind: media
+    publishedOn: "2026-06-19"
+    accessedOn: "2026-12-13"
+  - title: "More Cybersecurity Firms Disclose Impact From Klue Hack"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/more-cybersecurity-firms-disclose-impact-from-klue-hack/
+    kind: media
+    publishedOn: "2026-06-22"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,52 @@
+id: 2026-02-25-sportdeal24
+organization: sportdeal24
+title:
+  de: Unbefugter Zugriff auf die Datenbank des Online-Shops Sportdeal24
+  en: Unauthorized access to the database of the online shop Sportdeal24
+summary:
+  de: >-
+    Borns IT- und Windows-Blog veröffentlichte am 25. Februar 2026 eine
+    Benachrichtigung des Online-Shops Sportdeal24 an seine Kunden nach Art. 34
+    DSGVO. Demnach kam es vom 5. bis zum 12. Februar 2026 zu einem unbefugten
+    Zugriff auf die Datenbank des Online-Shops; der Vorfall wurde am 12.
+    Februar 2026 entdeckt. Nach Angaben des Unternehmens wurde die
+    Kundentabelle nach derzeitigem Stand vollständig exportiert. Sie enthält
+    Namen, Anschrift, E-Mail-Adresse sowie, sofern hinterlegt, Telefonnummer
+    und Umsatzsteuer-Identifikationsnummer. Zahlungsdaten waren nach Angaben
+    des Unternehmens nicht betroffen.
+  en: >-
+    Borns IT- und Windows-Blog published on 25 February 2026 a notification by
+    the online shop Sportdeal24 to its customers under Art. 34 GDPR. According
+    to it, there was unauthorized access to the database of the online shop
+    from 5 to 12 February 2026; the incident was discovered on 12 February
+    2026. According to the company, the customer table was exported in full as
+    far as currently known. It contains names, address, email address and,
+    where stored, phone number and VAT identification number. According to the
+    company, payment data was not affected.
+disclosedOn: "2026-02-25"
+occurred:
+  from: "2026-02-05"
+  to: "2026-02-12"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden nennt die Benachrichtigung nicht.
+      Nachname und Straße waren laut der Benachrichtigung verschlüsselt
+      gespeichert. Wie der Zugriff erfolgte und an welchem Tag die Kunden
+      benachrichtigt wurden, nennt die Quelle nicht.
+    en: >-
+      The notification does not state the number of affected customers.
+      According to the notification, last name and street were stored
+      encrypted. The source does not state how the access took place or on
+      which day the customers were notified.
+sources:
+  - title: "Datenschutzvorfall bei Sportdeal24"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/02/25/datenschutzvorfall-bei-sportdeal24/
+    kind: media
+    publishedOn: "2026-02-25"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

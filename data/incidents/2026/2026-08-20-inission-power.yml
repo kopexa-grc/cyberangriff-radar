@@ -1,0 +1,65 @@
+id: 2026-08-20-inission-power
+organization: inission-power
+title:
+  de: Ransomware-Angriff auf Inission Power mit Abfluss von Beschäftigtendaten
+  en: Ransomware attack on Inission Power with leak of employee data
+summary:
+  de: >-
+    Die Gesellschaften Inission Power Finland Oy und Inission Power Oy (früher
+    Enedo) teilten am 20. August 2026 mit, dass sie von einem am 22. Juni 2026
+    entdeckten Datenvorfall betroffen waren. Die Untersuchung ergab nach
+    Angaben des Unternehmens, dass es sich um einen Ransomware-Angriff
+    handelte. Betroffen sind personenbezogene Daten von derzeitigen und
+    früheren Beschäftigten, früheren Aktionären und Personen aus dem Umfeld
+    von Verwaltungsratsmitgliedern, darunter Namen, Kontaktdaten, Adressen,
+    Personenkennzahlen, Bank- und Gehaltsdaten, Gesundheitsdaten und
+    Aktienbesitz. Teile der betroffenen Datenbanken wurden später im Internet
+    gefunden. Die betroffene Serverumgebung wurde nach Angaben des
+    Unternehmens isoliert und am selben Tag wieder in den Normalbetrieb
+    gebracht.
+  en: >-
+    The companies Inission Power Finland Oy and Inission Power Oy (formerly
+    Enedo) announced on 20 August 2026 that they had been affected by a data
+    breach discovered on 22 June 2026. According to the company, the
+    investigation established that it was a ransomware attack. Personal data
+    of current and former employees, former shareholders and persons close to
+    board members is affected, including names, contact details, addresses,
+    personal identity numbers, bank and salary details, health data and
+    shareholdings. Parts of the affected databases were later found on the
+    internet. According to the company, the affected server environment was
+    isolated and restored to normal operation on the same day.
+disclosedOn: "2026-08-20"
+occurred:
+  from: "2026-06"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung nennt keine Zahl betroffener Personen. Sie nennt den 22.
+      Juni 2026 als Tag der Entdeckung, nicht den Beginn des Angriffs. Nach
+      Angaben des Unternehmens hatte der Vorfall keine wesentlichen
+      Auswirkungen auf den Geschäftsbetrieb; es kann nicht ausschließen, dass
+      weitere Daten an Dritte gelangt oder veröffentlicht worden sind. Eine
+      Tätergruppe, eine Forderung oder eine Zahlung nennen die Quellen nicht.
+    en: >-
+      The notice gives no number of affected persons. It states 22 June 2026
+      as the day of discovery, not the start of the attack. According to the
+      company, the incident had no material impact on its operations; it
+      cannot rule out that further data reached third parties or was
+      published. The sources name no threat group, demand or payment.
+sources:
+  - title: "Dataintrång hos Inission Power (tidigare Enedo)"
+    publisher: Inission
+    url: https://www.inission.com/sv/2026/08/dataintrang-hos-inission-power-tidigare-enedo/
+    kind: organization
+    publishedOn: "2026-08-20"
+    accessedOn: "2026-12-13"
+  - title: "Inission Power drabbades av ransomware-attack i juni"
+    publisher: Evertiq
+    url: https://evertiq.se/news/2026-08-20-inission-power-drabbades-av-ransomware-attack-i-juni
+    kind: media
+    publishedOn: "2026-08-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

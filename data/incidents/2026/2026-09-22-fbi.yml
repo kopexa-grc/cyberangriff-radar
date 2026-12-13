@@ -1,0 +1,80 @@
+id: 2026-09-22-fbi
+organization: fbi
+title:
+  de: Erpressergruppe ShinyHunters behauptet Einbruch in das FBI-Jobportal FBIJobs.gov
+  en: Extortion group ShinyHunters claims breach of the FBI job portal FBIJobs.gov
+summary:
+  de: >-
+    Die Erpressergruppe ShinyHunters behauptete am 22. September 2026, in das
+    Jobportal FBIJobs.gov der US-Bundespolizei FBI eingedrungen zu sein und
+    Daten zu nahezu allen FBI-Agenten sowie zu Bewerbern gestohlen zu haben,
+    wie heise online unter Berufung auf Reuters berichtet. Das FBI erklärte am
+    23. September 2026 laut NBC News, ihm sei die Behauptung einer
+    Kompromittierung des Portals bekannt und es untersuche sie; wo der
+    Einbruch erfolgt sei, sei noch nicht geklärt. Einen Einbruch in eigene
+    Systeme bestätigte das FBI nicht; es arbeite mit den Dienstleistern
+    zusammen, die das Portal unterstützen. Reuters glich laut heise online
+    einen Teil einer Stichprobe mit rund 5.000 Einträgen mit anderen
+    Datenbeständen ab und fand in mindestens zehn Fällen übereinstimmende
+    Angaben. Das Portal war laut den Berichten nicht erreichbar.
+  en: >-
+    The extortion group ShinyHunters claimed on 22 September 2026 to have
+    breached FBIJobs.gov, the job portal of the US Federal Bureau of
+    Investigation, and to have stolen data on nearly all FBI agents and on
+    applicants, as heise online reports with reference to Reuters. According
+    to NBC News, the FBI said on 23 September 2026 that it was aware of the
+    claim of a compromise of the portal and was investigating it; the point of
+    the breach was still undetermined. The FBI did not confirm a breach of its
+    own systems and said it was working with the service providers that
+    support the portal. According to heise online, Reuters compared part of a
+    sample of about 5,000 entries with other data sets and found matching
+    details in at least ten cases. According to the reports, the portal was
+    not accessible.
+disclosedOn: "2026-09-22"
+attackTypes: [data-breach, unauthorized-access]
+status: claimed
+impact:
+  note:
+    de: >-
+      Alle Angaben zum Umfang stammen von der Gruppe und sind nicht bestätigt:
+      Gegenüber NBC News erklärte sie, das Portal am 21. September 2026
+      gehackt, danach auf weitere Programme der Behörde zugegriffen und 2 bis
+      3 Terabyte an Dateien entwendet zu haben; laut BBC spricht sie von rund
+      60.000 aktuellen und ehemaligen FBI-Beschäftigten und gibt an, eine
+      Schwachstelle in einem Oracle-Cloud-Speichersystem ausgenutzt zu haben
+      (jeweils laut heise online). Die Stichprobe enthielt laut heise online
+      Namen, Wohnanschriften, Sozialversicherungsnummern und Arbeitsbereiche.
+      Eine frühere FBI-Beamtin bestätigte gegenüber NBC News die Echtheit
+      eines Beispieldokuments.
+    en: >-
+      All statements on the scope come from the group and are unconfirmed: it
+      told NBC News that it hacked the portal on 21 September 2026, then
+      accessed other programs of the agency and took 2 to 3 terabytes of
+      files; according to the BBC, it speaks of about 60,000 current and
+      former FBI employees and says it exploited a vulnerability in an Oracle
+      cloud storage system (both as reported by heise online). According to
+      heise online, the sample contained names, home addresses, Social
+      Security numbers and areas of work. A former FBI official confirmed the
+      authenticity of a sample document to NBC News.
+actor:
+  name: ShinyHunters
+  attributedBy: ShinyHunters (own claim), as reported by NBC News
+sources:
+  - title: "FBI investigating hacking group's claim of massive breach of agent info"
+    publisher: NBC News
+    url: https://www.nbcnews.com/tech/security/fbi-investigating-hacking-groups-claim-massive-breach-agent-info-rcna599370
+    kind: media
+    publishedOn: "2026-09-23"
+    accessedOn: "2026-12-13"
+  - title: "Cybergang ShinyHunters behauptet Einbruch in FBI-Jobportal"
+    publisher: heise online
+    url: https://www.heise.de/news/Cybergang-ShinyHunters-behauptet-Einbruch-in-FBI-Jobportal-11463968.html
+    kind: media
+    publishedOn: "2026-09-24"
+    accessedOn: "2026-12-13"
+  - title: "ShinyHunters: Niederländisches Mitglied der FBI-Datendiebe festgenommen"
+    publisher: heise online
+    url: https://www.heise.de/news/ShinyHunters-weiter-aktiv-Details-zu-FBI-Datendiebstahl-11469449.html
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

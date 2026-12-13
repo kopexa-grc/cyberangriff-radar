@@ -1,0 +1,68 @@
+id: 2026-09-11-revolut
+organization: revolut
+title:
+  de: Herausgabe von Kundendaten an Betrüger nach gefälschten Behördenanfragen
+  en: Customer data handed to fraudsters after fake requests from an authority
+summary:
+  de: >-
+    Die Neobank Revolut gab Kundendaten an Betrüger heraus, die über eine
+    echte E-Mail-Domain einer Behörde gefälschte Auskunftsersuchen gestellt
+    hatten. Der Sicherheitsforscher ZachXBT machte die Benachrichtigung der
+    betroffenen Kunden laut heise online am Abend des 11. September 2026
+    öffentlich. Revolut sprach von einem ausgeklügelten externen
+    Betrugsversuch und bestätigte den Vorfall gegenüber Medien. Betroffen
+    sind laut den Berichten Identitäts- und Kontaktdaten, Transaktionsdaten
+    einschließlich Bitcoin-Transaktionen sowie Kopien von Ausweisdokumenten
+    wie Reisepässen und Führerscheinen. Nach Angaben des Unternehmens waren
+    die eigenen IT-Systeme und Kundengelder nicht betroffen; Revolut sperrte
+    die Absenderadresse und informierte die Behörde, die Polizei und die
+    Aufsichtsbehörden.
+  en: >-
+    The neobank Revolut handed customer data to fraudsters who had sent fake
+    information requests via a genuine email domain of an authority.
+    According to heise online, the security researcher ZachXBT made the
+    notification of the affected customers public on the evening of 11
+    September 2026. Revolut spoke of a sophisticated external fraud attempt
+    and confirmed the incident to media. According to the reports, identity
+    and contact data, transaction data including Bitcoin transactions and
+    copies of identity documents such as passports and driving licences are
+    affected. According to the company, its own IT systems and customer funds
+    were not affected; Revolut blocked the sender address and informed the
+    authority, the police and the regulators.
+disclosedOn: "2026-09-11"
+attackTypes: [fraud, data-breach]
+vector: social-engineering
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut heise online sind wohl einige hundert Kundinnen und Kunden
+      betroffen, eine kleine Zahl auch in Deutschland; eine genaue Zahl nennt
+      keine Quelle. Die Behörde und den Zeitraum der Datenherausgabe nennt
+      Revolut nicht. Passwörter, Zugangsdaten und biometrische Daten wurden
+      laut Revolut nicht offengelegt. Berichte über eine Erpressung und die
+      Veröffentlichung von Ausweisdokumenten in einer Telegram-Gruppe sind
+      laut heise online nicht verifiziert.
+    en: >-
+      According to heise online, probably a few hundred customers are
+      affected, a small number of them in Germany; no source gives an exact
+      figure. Revolut names neither the authority nor the period in which the
+      data was handed over. According to Revolut, passwords, login
+      credentials and biometric data were not exposed. According to heise
+      online, reports of extortion and of the publication of identity
+      documents in a Telegram group are not verified.
+sources:
+  - title: "Revolut-Datenleck: Hacker nutzen echte Behörden-Domain für Diebstahl"
+    publisher: heise online
+    url: https://www.heise.de/news/Revolut-Datenleck-Hacker-nutzen-echte-Behoerden-Domain-fuer-Diebstahl-11453866.html
+    kind: media
+    publishedOn: "2026-09-15"
+    accessedOn: "2026-12-13"
+  - title: "Revolut confirme avoir envoyé des données de passeport et de Bitcoin à une fausse adresse gouvernementale"
+    publisher: BeInCrypto (via Yahoo Finance France)
+    url: https://fr.finance.yahoo.com/actualites/revolut-confirme-avoir-envoy%C3%A9-donn%C3%A9es-092043291.html
+    kind: media
+    publishedOn: "2026-09-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

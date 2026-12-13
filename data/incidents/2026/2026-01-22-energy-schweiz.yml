@@ -1,0 +1,62 @@
+id: 2026-01-22-energy-schweiz
+organization: energy-schweiz
+title:
+  de: Unbefugter Zugriff auf eine Datenbank mit Gäste- und Ticketingdaten
+  en: Unauthorized access to a database with guest and ticketing data
+summary:
+  de: >-
+    Am 22. Januar 2026 berichtete 20 Minuten über einen unbefugten Zugriff auf
+    eine Datenbank des Schweizer Radiosenders Energy, der am 20. Januar 2026
+    entdeckt wurde. Die laut Netzwoche extern geführte Datenbank enthielt
+    Gästedaten und das Ticketing vergangener Events. Nach Angaben einer
+    Sprecherin der Eigentümerin Ringier wurden Personendaten von rund 85'000
+    Ticketgewinnerinnen und -gewinnern gelöscht und angeblich auch kopiert;
+    Passwörter, Zahlungsdaten und andere technische Systeme von Energy seien
+    nicht betroffen. Energy erstattete laut den Berichten Anzeige bei der
+    Polizei, informierte den Eidgenössischen Datenschutz- und
+    Öffentlichkeitsbeauftragten sowie das Bundesamt für Cybersicherheit und
+    benachrichtigte die Betroffenen.
+  en: >-
+    On 22 January 2026, 20 Minuten reported unauthorized access to a database
+    of the Swiss radio broadcaster Energy that was discovered on 20 January
+    2026. According to Netzwoche, the externally operated database contained
+    guest data and the ticketing of past events. According to a spokesperson
+    for the owner Ringier, personal data of about 85,000 ticket winners was
+    deleted and allegedly also copied; passwords, payment data and other
+    technical systems of Energy were said not to be affected. According to the
+    reports, Energy filed a complaint with the police, informed the Federal
+    Data Protection and Information Commissioner and the Federal Office for
+    Cybersecurity, and notified those affected.
+disclosedOn: "2026-01-22"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Ringier-Sprecherin nennt laut 20 Minuten rund 85'000 betroffene
+      Personen; die Zahl ist gerundet. Gespeichert waren je nach Person Name,
+      Adresse, E-Mail, Mobilnummer, Geschlecht, Geburtsdatum und OneLog-ID.
+      Die Daten wurden gelöscht und laut Sprecherin angeblich auch kopiert.
+      Den Zeitpunkt des Zugriffs und den Betreiber der Datenbank nennen die
+      Quellen nicht.
+    en: >-
+      According to 20 Minuten, the Ringier spokesperson states about 85,000
+      affected people; the figure is rounded. Depending on the person, name,
+      address, email, mobile number, gender, date of birth and OneLog ID were
+      stored. The data was deleted and, according to the spokesperson,
+      allegedly also copied. The sources state neither the time of the access
+      nor the operator of the database.
+sources:
+  - title: "Datenklau bei Energy: 85'000 Ticketgewinner betroffen"
+    publisher: 20 Minuten
+    url: https://www.20min.ch/story/zuerich-datenklau-bei-energy-85-000-ticketgewinner-betroffen-103491385
+    kind: media
+    publishedOn: "2026-01-22"
+    accessedOn: "2026-12-13"
+  - title: "Hacker erbeuten Daten von Energy-Schweiz-Nutzern"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-01-23/hacker-erbeuten-daten-von-energy-schweiz-nutzern
+    kind: media
+    publishedOn: "2026-01-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

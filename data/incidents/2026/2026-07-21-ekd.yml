@@ -1,0 +1,71 @@
+id: 2026-07-21-ekd
+organization: ekd
+title:
+  de: Unbefugter Zugriff auf die Betroffenen-Vernetzungsplattform BeNe
+  en: Unauthorized access to the survivors' networking platform BeNe
+summary:
+  de: >-
+    Die Evangelische Kirche in Deutschland (EKD) teilte am 21. Juli 2026 mit,
+    dass ihre Vernetzungsplattform BeNe für Betroffene sexualisierter Gewalt
+    aus Sicherheitsgründen offline ist, nachdem das Bundesamt für Sicherheit in
+    der Informationstechnik Sicherheitslücken in WordPress gemeldet hatte. Am
+    22. Juli 2026 erklärte die EKD, die Sicherheitslücken seien für einen
+    unbefugten Zugriff auf die Plattform genutzt worden; dabei wurden
+    unberechtigte Administratorenkonten angelegt, die identifiziert und
+    entfernt wurden. Am 23. Juli 2026 teilte sie mit, es sei mit hoher
+    Wahrscheinlichkeit davon auszugehen, dass Daten in größerem Ausmaß aus der
+    Datenbank abgeflossen sind, möglicherweise verschlüsselte Passwörter sowie
+    verschlüsselte Beiträge aus privaten Foren und private Nachrichten. Nach
+    Angaben der EKD deutet das Muster auf einen automatisierten und nicht auf
+    einen gezielten Angriff hin. Die EKD erstattete Strafanzeige gegen
+    Unbekannt.
+  en: >-
+    The Evangelical Church in Germany (EKD) announced on 21 July 2026 that its
+    networking platform BeNe for survivors of sexualized violence was offline
+    for security reasons after the Federal Office for Information Security had
+    reported vulnerabilities in WordPress. On 22 July 2026, the EKD stated that
+    the vulnerabilities had been used for unauthorized access to the platform;
+    in the process, unauthorized administrator accounts were created, which
+    were identified and removed. On 23 July 2026, it said it had to be assumed
+    with high probability that data had left the database on a larger scale,
+    possibly encrypted passwords as well as encrypted posts from private forums
+    and private messages. According to the EKD, the pattern points to an
+    automated rather than a targeted attack. The EKD filed a criminal complaint
+    against persons unknown.
+disclosedOn: "2026-07-21"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Einen Datenabfluss hält die EKD für sehr wahrscheinlich, aber nicht für
+      gesichert; welche Daten genau abgerufen wurden, steht nach ihren Angaben
+      nicht fest. Die Zahl der betroffenen Nutzerinnen und Nutzer und den
+      Zeitpunkt des Zugriffs nennt sie nicht. Die Plattform blieb bis auf
+      Weiteres offline.
+    en: >-
+      The EKD considers a data outflow very likely but not certain; according
+      to it, it is not established exactly which data was retrieved. It does
+      not state the number of affected users or the time of the access. The
+      platform remained offline until further notice.
+sources:
+  - title: "Sicherheitsvorfall auf BeNe - Aktualisierung"
+    publisher: Evangelische Kirche in Deutschland
+    url: https://www.ekd.de/sicherheitsvorfall-auf-bene-aktualisierung-97133.htm
+    kind: organization
+    publishedOn: "2026-07-28"
+    accessedOn: "2026-12-13"
+  - title: "Vernetzungsplattform BeNe vorübergehend Offline"
+    publisher: Evangelische Kirche in Deutschland
+    url: https://www.ekd.de/vernetzungsplattform-bene-voruebergehend-offline-97082.htm
+    kind: organization
+    publishedOn: "2026-07-21"
+    accessedOn: "2026-12-13"
+  - title: "Missbrauchs-Betroffene von Sicherheitslücke in Netzwerk verunsichert"
+    publisher: evangelisch.de
+    url: https://www.evangelisch.de/inhalte/257523/24-07-2026/missbrauchs-betroffene-von-sicherheitsluecke-netzwerk-verunsichert
+    kind: media
+    publishedOn: "2026-07-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

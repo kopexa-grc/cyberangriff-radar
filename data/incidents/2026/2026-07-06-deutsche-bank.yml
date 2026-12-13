@@ -1,0 +1,67 @@
+id: 2026-07-06-deutsche-bank
+organization: deutsche-bank
+title:
+  de: Cybersicherheitsvorfall bei einem externen Dienstleister der Deutschen Bank
+  en: Cybersecurity incident at an external service provider of Deutsche Bank
+summary:
+  de: >-
+    Borns IT- und Windows-Blog berichtete am 6. Juli 2026, dass die Gruppe
+    UnSafe die Deutsche Bank auf ihrer Leak-Seite als Opfer führt; der Eintrag
+    zeigt laut dem Blog Daten vom 4. Juli 2026. Ein Sprecher der Bank erklärte
+    auf Anfrage des Blogs, die Bank sei über einen Cybersicherheitsvorfall bei
+    einem externen Dienstleister in Deutschland informiert worden. Nach
+    Angaben der Bank gibt es keine Anhaltspunkte dafür, dass ihre internen
+    Systeme oder Netzwerke betroffen sind oder dass unbefugt auf ihr Netzwerk
+    zugegriffen wurde. Die Bank prüft den Sachverhalt nach eigenen Angaben
+    gemeinsam mit dem Dienstleister.
+  en: >-
+    Borns IT- und Windows-Blog reported on 6 July 2026 that the group UnSafe
+    lists Deutsche Bank as a victim on its leak site; according to the blog,
+    the entry shows data dated 4 July 2026. In response to the blog's inquiry,
+    a spokesperson for the bank said the bank had been informed of a
+    cybersecurity incident at an external service provider in Germany.
+    According to the bank, there are no indications that its internal systems
+    or networks are affected or that its network was accessed without
+    authorization. The bank says it is reviewing the matter together with the
+    service provider.
+disclosedOn: "2026-07-06"
+attackTypes: [other]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Den Namen des Dienstleisters nennen die Quellen nicht; laut der
+      Wochenübersicht von Kaseya betreibt er eine Marketing- und
+      Incentive-Plattform für Vertriebspartner. Die Angaben zum Umfang (laut
+      Blog ein Hauptordner von 5,5 GB) und zum Inhalt der Daten stammen von
+      den Angreifern und sind nicht bestätigt; einen Abfluss von Daten der
+      Bank hat die Deutsche Bank nach den geöffneten Quellen nicht bestätigt.
+      An welchem Tag die Bank ihre Stellungnahme abgab, nennt der Blog nicht;
+      sie wurde dem Beitrag vom 6. Juli 2026 nachträglich hinzugefügt.
+    en: >-
+      The sources do not name the service provider; according to Kaseya's
+      weekly roundup, it operates a marketing and incentive platform for sales
+      partners. The information on the volume (according to the blog, a main
+      folder of 5.5 GB) and the content of the data comes from the attackers
+      and is unconfirmed; according to the sources opened, Deutsche Bank has
+      not confirmed that data of the bank was taken. The blog does not say on
+      which day the bank gave its statement; it was added to the post of 6
+      July 2026 afterwards.
+actor:
+  name: UnSafe
+  attributedBy: UnSafe (own claim on its leak site), as reported by Borns IT- und Windows-Blog
+sources:
+  - title: "Deutsche Bank Opfer der UnSafe Ransomware-Gruppe?"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/07/06/deutsche-bank-opfer-der-unsafe-ransomware-gruppe/
+    kind: media
+    publishedOn: "2026-07-06"
+    accessedOn: "2026-12-13"
+  - title: "The week in breach news Jul 15, 2026"
+    publisher: Kaseya
+    url: https://www.kaseya.com/blog/the-week-in-breach-news-07-15-26/
+    kind: media
+    publishedOn: "2026-07-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

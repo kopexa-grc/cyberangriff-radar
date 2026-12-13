@@ -1,0 +1,70 @@
+id: 2026-06-11-novo-nordisk
+organization: novo-nordisk
+title:
+  de: Unbefugter Zugriff auf interne IT-Systeme und Abfluss von Studiendaten
+  en: Unauthorized access to internal IT systems and copying of clinical trial data
+summary:
+  de: >-
+    Novo Nordisk teilte auf seiner Website mit, einen unbefugten Zugriff auf
+    eine begrenzte Zahl interner IT-Systeme festgestellt zu haben. Laut einem
+    Reuters-Bericht vom 11. Juni 2026 erklärte das Unternehmen, dass bestimmte
+    Informationen, darunter Daten von Teilnehmern einiger klinischer Studien,
+    ohne Genehmigung nach außen kopiert wurden. Nach Angaben des Unternehmens
+    sind die Studiendaten nicht über Namen oder andere direkte Merkmale mit
+    einzelnen Personen verknüpft. Einige interne IT-Systeme wurden
+    vorübergehend vom Netz genommen; das Kerngeschäft ist nach Angaben des
+    Unternehmens nicht beeinträchtigt. Novo Nordisk zog externe
+    Sicherheitsfachleute hinzu und steht mit den zuständigen Behörden in
+    Kontakt.
+  en: >-
+    Novo Nordisk announced on its website that it had identified unauthorized
+    access to a limited number of internal IT systems. According to a Reuters
+    report of 11 June 2026, the company said that certain information,
+    including data of participants in some clinical trials, was copied
+    externally without authorization. According to the company, the trial data
+    is not linked to individuals by name or other direct identifiers. Some
+    internal IT systems were taken offline temporarily; according to the
+    company, its core business operations are not affected. Novo Nordisk
+    brought in external security experts and is in contact with the relevant
+    authorities.
+disclosedOn: "2026-06-11"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen nennt keine Zahlen und keinen Zeitpunkt des Zugriffs. Als
+      Datenarten der Studienteilnehmer nennt es unter anderem Patienten-ID,
+      Geschlecht, Geburtsjahr, Biomarker, Gesundheits- und
+      Immunogenitätsdaten sowie Lebensstilfaktoren. Laut SecurityWeek können
+      zudem Kontaktdaten von medizinischen Fachkräften betroffen sein. Die
+      Mitteilung des Unternehmens ist undatiert und wurde mehrfach
+      aktualisiert; eine frühere Fassung nannte nur den unbefugten Zugriff.
+    en: >-
+      The company gives no figures and no time of the access. As data types of
+      trial participants it lists, among others, patient ID, sex, year of
+      birth, biomarkers, health and immunogenicity data and lifestyle factors.
+      According to SecurityWeek, contact details of healthcare professionals
+      may also be affected. The company's notice is undated and was updated
+      several times; an earlier version mentioned only the unauthorized
+      access.
+sources:
+  - title: "Incident update"
+    publisher: Novo Nordisk
+    url: https://www.novonordisk.com/content/nncorp/global/en/news-and-media/latest-news/incident-update.html
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Novo Nordisk flags patient data breach from some clinical trials in cyberattack"
+    publisher: The Star (Reuters)
+    url: https://www.thestar.com.my/tech/tech-news/2026/06/11/novo-nordisk-hit-by-cyber-incident-probes-data-breach
+    kind: media
+    publishedOn: "2026-06-11"
+    accessedOn: "2026-12-13"
+  - title: "Ozempic Maker Novo Nordisk Says Hackers Breached IT Systems"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/ozempic-maker-novo-nordisk-says-hackers-breached-it-systems/
+    kind: media
+    publishedOn: "2026-06-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

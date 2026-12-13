@@ -1,0 +1,75 @@
+id: 2026-03-20-aqua-security
+organization: aqua-security
+title:
+  de: Schadcode in Trivy-Release 0.69.4 und in GitHub Actions von Aqua Security
+  en: Malicious code in Trivy release 0.69.4 and in GitHub Actions of Aqua Security
+summary:
+  de: >-
+    Aqua Security meldete am 20. März 2026, dass ein Angreifer am 19. März 2026
+    mit kompromittierten Zugangsdaten eine manipulierte Version 0.69.4 des
+    Sicherheitsscanners Trivy sowie manipulierte Versionen der GitHub Actions
+    trivy-action und setup-trivy veröffentlicht hat. Nach dem
+    Sicherheitshinweis vom 21. März 2026 wurden 76 von 77 Versions-Tags von
+    trivy-action und alle 7 Tags von setup-trivy auf Schadcode umgelenkt, der
+    Zugangsdaten aus CI/CD-Umgebungen ausliest und an die Angreifer überträgt.
+    Am 22. März 2026 wurden zudem manipulierte Images der Versionen 0.69.5 und
+    0.69.6 auf Docker Hub veröffentlicht. Nach Angaben des Projekts ist der
+    Vorfall eine Folge eines Angriffs vom 1. März 2026, dessen Eindämmung
+    unvollständig war.
+  en: >-
+    On 20 March 2026, Aqua Security reported that on 19 March 2026 an attacker
+    had used compromised credentials to publish a manipulated version 0.69.4
+    of the security scanner Trivy as well as manipulated versions of the
+    GitHub Actions trivy-action and setup-trivy. According to the security
+    advisory of 21 March 2026, 76 of 77 version tags of trivy-action and all 7
+    tags of setup-trivy were repointed to malicious code that reads
+    credentials from CI/CD environments and transmits them to the attackers.
+    On 22 March 2026, manipulated images of versions 0.69.5 and 0.69.6 were
+    also published on Docker Hub. According to the project, the incident is a
+    consequence of an attack on 1 March 2026 whose containment was incomplete.
+disclosedOn: "2026-03-20"
+occurred:
+  from: "2026-03-19"
+  to: "2026-03-23"
+attackTypes: [supply-chain, malware, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Quellen nennen weder Downloadzahlen noch die Zahl betroffener
+      Nutzer. Die manipulierten Artefakte waren laut Aqua Security zeitweise
+      verfügbar: Trivy 0.69.4 etwa drei Stunden am 19. März 2026, trivy-action
+      etwa zwölf Stunden bis zum 20. März, setup-trivy etwa vier Stunden und
+      die Docker-Hub-Images 0.69.5 und 0.69.6 etwa zehn Stunden vom 22. bis
+      zum 23. März 2026. Die Docker-Hub-Images wurden laut Sicherheitshinweis
+      mit gesondert kompromittierten Docker-Hub-Zugangsdaten veröffentlicht.
+    en: >-
+      The sources give neither download counts nor the number of affected
+      users. According to Aqua Security, the manipulated artifacts were
+      available temporarily: Trivy 0.69.4 for about three hours on 19 March
+      2026, trivy-action for about twelve hours until 20 March, setup-trivy
+      for about four hours and the Docker Hub images 0.69.5 and 0.69.6 for
+      about ten hours from 22 to 23 March 2026. According to the security
+      advisory, the Docker Hub images were published with separately
+      compromised Docker Hub credentials.
+sources:
+  - title: "Trivy Security incident 2026-03-19"
+    publisher: Aqua Security
+    url: https://github.com/aquasecurity/trivy/discussions/10425
+    kind: organization
+    publishedOn: "2026-03-20"
+    accessedOn: "2026-12-13"
+  - title: "Trivy ecosystem supply chain temporarily compromised"
+    publisher: Aqua Security
+    url: https://github.com/aquasecurity/trivy/security/advisories/GHSA-69fq-xp46-6x23
+    kind: organization
+    publishedOn: "2026-03-21"
+    accessedOn: "2026-12-13"
+  - title: "LeakWatch 2026 – Sicherheitsvorfälle, Datenlecks und IT-Zwischenfälle der aktuellen Kalenderwoche 12"
+    publisher: igor'sLAB
+    url: https://www.igorslab.de/leakwatch-2026-sicherheitsvorfaelle-datenlecks-und-it-zwischenfaelle-der-aktuellen-kalenderwoche-12/
+    kind: media
+    publishedOn: "2026-03-22"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

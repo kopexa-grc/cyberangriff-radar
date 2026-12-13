@@ -1,0 +1,72 @@
+id: 2026-02-03-hosokawa-micron
+organization: hosokawa-micron
+title:
+  de: Unbefugter Zugriff auf ein Cloud-Speicherkonto und Veröffentlichung von Dateien
+  en: Unauthorized access to a cloud storage account and publication of files
+summary:
+  de: >-
+    Die Hosokawa Micron Corporation teilte am 3. Februar 2026 mit, am 2.
+    Februar 2026 einen Vorfall festgestellt zu haben, der auf einen
+    Cyberangriff hindeuten könnte. Am 16. Februar 2026 erklärte das
+    Unternehmen, am 15. Februar seien im Internet Dateien veröffentlicht
+    worden, die mutmaßlich Informationen aus seinen Systemen enthalten. Nach
+    dem Abschlussbericht vom 27. März 2026 gab es einen unbefugten Zugriff auf
+    ein Konto bei einem ergänzend genutzten Cloud-Speicherdienst; dort
+    gespeicherte Dateien mit personenbezogenen Daten von Beschäftigten sowie
+    von Ansprechpartnern bei Kunden und Geschäftspartnern wurden abgegriffen.
+    Nach Angaben des Unternehmens gab es keine Betriebsunterbrechung. Es
+    informierte die Polizei und die japanische Datenschutzbehörde.
+  en: >-
+    Hosokawa Micron Corporation announced on 3 February 2026 that it had
+    confirmed an incident on 2 February 2026 that may indicate a cyberattack.
+    On 16 February 2026, the company stated that files suspected to contain
+    information from its systems had been published on the internet on 15
+    February. According to the final report of 27 March 2026, there was
+    unauthorized access to one account on a cloud storage service used on a
+    supplementary basis; files stored there containing personal data of
+    employees and of contacts at customers and business partners were leaked.
+    According to the company, there was no business interruption. It informed
+    the police and the Japanese Personal Information Protection Commission.
+disclosedOn: "2026-02-03"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Eine Gesamtzahl nennt das Unternehmen nicht. Betroffen sind laut
+      Abschlussbericht 257 Personen bei Kunden und Geschäftspartnern, 1.470
+      Beschäftigte einschließlich ehemaliger Beschäftigter und ein
+      Familienangehöriger. Das Unternehmen geht davon aus, dass der Angreifer
+      eine abgeflossene oder erratene Kombination aus Benutzerkennung und
+      Passwort verwendete. Den Zeitpunkt des Zugriffs nennen die Mitteilungen
+      nicht. Einen Missbrauch der Daten hat das Unternehmen bislang nicht
+      festgestellt.
+    en: >-
+      The company does not give a total. According to the final report, 257
+      persons at customers and business partners, 1,470 employees including
+      former employees and one family member are affected. The company
+      believes the attacker used a leaked or guessed ID and password. The
+      notices do not state when the access took place. The company has not
+      found any misuse of the data so far.
+sources:
+  - title: "Notice Regarding Potential Cyber Security Incident"
+    publisher: Hosokawa Micron Corporation
+    url: https://www.hosokawamicron.co.jp/en/news/2026/0203.html
+    kind: organization
+    publishedOn: "2026-02-03"
+    accessedOn: "2026-12-13"
+  - title: "Notice Regarding Potential Cybersecurity Incident (Second Report)"
+    publisher: Hosokawa Micron Corporation
+    url: https://www.hosokawamicron.co.jp/en/news/2026/0216.html
+    kind: organization
+    publishedOn: "2026-02-16"
+    accessedOn: "2026-12-13"
+  - title: "Notice Regarding Potential Cybersecurity Incident (Final Report)"
+    publisher: Hosokawa Micron Corporation
+    url: https://www.hosokawamicron.co.jp/en/news/2026/0327.html
+    kind: organization
+    publishedOn: "2026-03-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,59 @@
+id: 2026-08-06-beacon-crm
+organization: beacon-crm
+title:
+  de: Unbefugter Zugriff auf Datenbank-Backups von Kunden des CRM-Anbieters Beacon
+  en: Unauthorized access to database backups of customers of the CRM provider Beacon
+summary:
+  de: >-
+    Hereford Cathedral und der Hereford Cathedral Perpetual Trust
+    informierten am 6. August 2026 Spender und Mitglieder über einen
+    Sicherheitsvorfall bei Beacon, dem Anbieter ihrer Software zur
+    Spenderverwaltung. Nach Angaben der Kathedrale stellte Beacon den Vorfall
+    am 29. Juli 2026 fest und unterrichtete sie am 3. August. Den bisherigen
+    Erkenntnissen zufolge nutzten die Angreifer kompromittierte Zugangsdaten,
+    um auf Beacon zuzugreifen und Datenbank-Backups zu kopieren. Betroffen
+    sein können Namen, Adressen, E-Mail-Adressen, Telefonnummern sowie
+    Spenden- und Mitgliedschaftsdaten; Bank- und Kartendaten werden in Beacon
+    nicht gespeichert. Die Kathedrale meldet den Vorfall der Datenschutzbehörde
+    ICO und der Charity Commission.
+  en: >-
+    On 6 August 2026, Hereford Cathedral and the Hereford Cathedral Perpetual
+    Trust informed donors and members about a security incident at Beacon, the
+    provider of their donor management software. According to the cathedral,
+    Beacon discovered the incident on 29 July 2026 and informed it on 3
+    August. According to the findings so far, the attackers used compromised
+    credentials to access Beacon and copy database backups. Names, addresses,
+    email addresses, telephone numbers and donation and membership history may
+    be affected; bank and card details are not held in Beacon. The cathedral
+    is reporting the incident to the data protection authority ICO and the
+    Charity Commission.
+disclosedOn: "2026-08-06"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Alle Angaben stammen aus der Mitteilung eines Kunden; eine eigene
+      öffentliche Stellungnahme von Beacon liegt dem Eintrag nicht zugrunde.
+      Die Zahl der betroffenen Kunden und Personen nennt die Quelle nicht.
+      Nach Angaben der Kathedrale gab es zum Zeitpunkt der Mitteilung keine
+      Hinweise auf einen Missbrauch oder eine Veröffentlichung der Daten.
+    en: >-
+      All information comes from a customer's notice; the record is not based
+      on a public statement by Beacon itself. The source does not state the
+      number of affected customers or individuals. According to the
+      cathedral, there was no evidence at the time of the notice that the
+      data had been misused or published.
+related:
+  - organization: hereford-cathedral
+    role: customer
+sources:
+  - title: "Beacon Security Incident"
+    publisher: Hereford Cathedral
+    url: https://www.herefordcathedral.org/news/beacon-security-incident
+    kind: related-party
+    publishedOn: "2026-08-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

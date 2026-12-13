@@ -1,0 +1,64 @@
+id: 2026-08-12-mydr
+organization: mydr
+title:
+  de: Cyberangriff auf den medizinischen Dienstleister MyDr und Diebstahl von Patientendaten
+  en: Cyberattack on the medical services company MyDr and theft of patient data
+summary:
+  de: >-
+    Der polnische Vizepremier und Digitalminister Krzysztof Gawkowski
+    bestätigte laut Polskie Radio am 12. August 2026 einen Cyberangriff auf
+    das Unternehmen MyDr, einen Anbieter medizinischer Dienstleistungen. Nach
+    dem Bericht wurden mehr als zwei Terabyte Daten gestohlen, darunter Namen,
+    PESEL-Nummern, Telefonnummern, E-Mail-Adressen und Gesundheitsdaten von
+    Patienten. Ministerpräsident Tusk sprach von einem mutmaßlichen
+    Versuch, von dem Unternehmen Lösegeld zu erpressen. Die Bezirksstaatsanwaltschaft
+    Warschau teilte am 13. August mit, sie beaufsichtige ein
+    Ermittlungsverfahren des Zentralbüros zur Bekämpfung der
+    Cyberkriminalität. Das Digitalministerium stellt auf
+    bezpiecznedane.gov.pl eine Abfrage bereit, ob die eigene PESEL-Nummer in
+    dem Datenabfluss enthalten ist.
+  en: >-
+    According to Polskie Radio, Poland's Deputy Prime Minister and Digital
+    Affairs Minister Krzysztof Gawkowski confirmed on 12 August 2026 a
+    cyberattack on MyDr, a medical services company. According to the report,
+    more than two terabytes of data was stolen, including patients' names,
+    PESEL numbers, telephone numbers, email addresses and health information.
+    Prime Minister Tusk spoke of an apparent attempt to extort a ransom
+    from the company. The Warsaw District Prosecutor's Office said on 13
+    August that it was supervising an investigation by the Central Bureau for
+    Combating Cybercrime. On bezpiecznedane.gov.pl, the Ministry of Digital
+    Affairs offers a check of whether one's own PESEL number is contained in
+    the leak.
+disclosedOn: "2026-08-12"
+attackTypes: [data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut Polskie Radio wurden mehr als zwei Terabyte Daten gestohlen;
+      betroffen sein könnten medizinische Informationen von knapp 19 Millionen
+      Menschen. Ob Lösegeld gefordert wurde, bezeichnete der Minister als
+      Verschlusssache. Den Zeitpunkt des Angriffs und die Täter nennen die
+      Quellen nicht. Nach Angaben auf bezpiecznedane.gov.pl haben die Behörden
+      bislang keine Veröffentlichung der Daten festgestellt.
+    en: >-
+      According to Polskie Radio, more than two terabytes of data was stolen;
+      medical information of nearly 19 million people may be affected. The
+      minister said that whether a ransom had been demanded was classified.
+      The sources do not state the time of the attack or the perpetrators.
+      According to bezpiecznedane.gov.pl, the authorities have so far not
+      found the data to have been published.
+sources:
+  - title: "Strona Główna - Bezpieczne dane"
+    publisher: Ministerstwo Cyfryzacji
+    url: https://bezpiecznedane.gov.pl/
+    kind: authority
+    accessedOn: "2026-12-13"
+  - title: "Major Polish data breach aimed at extorting ransom, PM says"
+    publisher: Polskie Radio
+    url: https://www.polskieradio.pl/395/7784/Artykul/3719734,major-polish-data-breach-aimed-at-extorting-ransom-pm-says
+    kind: media
+    publishedOn: "2026-08-13"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

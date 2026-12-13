@@ -1,0 +1,62 @@
+id: 2026-03-05-wikimedia-foundation
+organization: wikimedia-foundation
+title:
+  de: Schädliches Benutzerskript löscht Seiten im Meta-Wiki
+  en: Malicious user script deletes pages on Meta-Wiki
+summary:
+  de: >-
+    Die Wikimedia Foundation teilte am 5. März 2026 mit, dass Beschäftigte bei
+    einer Sicherheitsprüfung von Benutzerskripten versehentlich ruhenden
+    Schadcode aktiviert haben. Der Code war nach Angaben der Stiftung 23
+    Minuten aktiv und löschte Seiten im Meta-Wiki, die inzwischen
+    wiederhergestellt sind. Um die weitere Ausbreitung zu verhindern, wurden
+    die Wikimedia-Projekte für etwa zwei Stunden in den Nur-Lese-Modus versetzt
+    und Benutzer-JavaScript für den größten Teil des Tages deaktiviert. Die
+    Stiftung hat nach eigenen Angaben keinen Grund zu der Annahme, dass
+    personenbezogene Daten betroffen sind, und geht nicht von bleibenden
+    Schäden aus.
+  en: >-
+    The Wikimedia Foundation announced on 5 March 2026 that staff had
+    inadvertently activated dormant malicious code during a security review of
+    user scripts. According to the foundation, the code was active for 23
+    minutes and deleted pages on Meta-Wiki, which have since been restored. To
+    prevent it from spreading further, the Wikimedia projects were set to
+    read-only for about two hours and user JavaScript was disabled for most of
+    the day. The foundation says it has no reason to believe that personal
+    information was breached and does not expect permanent damage.
+disclosedOn: "2026-03-05"
+occurred:
+  from: "2026-03-05"
+  to: "2026-03-05"
+attackTypes: [malware]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der gelöschten Seiten nennt die Stiftung nicht. Laut Kaseya
+      handelte es sich um einen sich selbst verbreitenden JavaScript-Wurm, der
+      Benutzerskripte veränderte; das Skript lag demnach in der russischen
+      Wikipedia und wurde erstmals im März 2024 hochgeladen. Die Stiftung hat
+      nach eigenen Angaben keinen Grund zu der Annahme, dass Wikipedia aktiv
+      angegriffen wurde.
+    en: >-
+      The foundation does not state the number of deleted pages. According to
+      Kaseya, it was a self-propagating JavaScript worm that modified user
+      scripts; the script was reportedly hosted on Russian Wikipedia and first
+      uploaded in March 2024. The foundation says it has no reason to believe
+      that Wikipedia was actively under attack.
+sources:
+  - title: "March 2026 User Script Incident"
+    publisher: Wikimedia Foundation
+    url: https://meta.wikimedia.org/wiki/Wikimedia_Foundation/Product_and_Technology/Product_Safety_and_Integrity/March_2026_User_Script_Incident
+    kind: organization
+    publishedOn: "2026-03-05"
+    accessedOn: "2026-12-13"
+  - title: "Die Woche in den Nachrichten zu Datenschutzverletzungen: 11. März 2026"
+    publisher: Kaseya
+    url: https://www.kaseya.com/de/blog/the-week-in-breach-news-03-11-26/
+    kind: media
+    publishedOn: "2026-03-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

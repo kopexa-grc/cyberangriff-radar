@@ -1,0 +1,58 @@
+id: 2026-03-03-akzonobel
+organization: akzonobel
+title:
+  de: Unbefugter Zugriff auf das Netzwerk eines US-Standorts
+  en: Unauthorized access to the network of a US site
+summary:
+  de: >-
+    Der Farben- und Lackhersteller AkzoNobel bestätigte laut Medienberichten
+    vom 3. und 4. März 2026 gegenüber BleepingComputer, dass in das Netzwerk
+    eines seiner US-Standorte eingedrungen wurde. Nach Angaben des Unternehmens
+    ist der Vorfall eingedämmt und die Auswirkung begrenzt. Die
+    Ransomware-Gruppe Anubis beansprucht den Angriff für sich und gibt laut SC
+    Media an, rund 170 GB an Daten entwendet zu haben, darunter vertrauliche
+    Kundenvereinbarungen, Kontaktdaten von Beschäftigten, private E-Mails,
+    Passscans und technische Dokumente.
+  en: >-
+    According to media reports of 3 and 4 March 2026, the paints and coatings
+    maker AkzoNobel confirmed to BleepingComputer that the network of one of
+    its US sites had been breached. According to the company, the incident has
+    been contained and the impact is limited. The Anubis ransomware group has
+    claimed the attack and, according to SC Media, says it stole about 170 GB
+    of data, including confidential client agreements, employee contact
+    information, private emails, passport scans and technical documents.
+disclosedOn: "2026-03-03"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Bestätigung des Unternehmens liegt nur über Medienberichte vor; der
+      ursprüngliche Bericht von BleepingComputer vom 3. März 2026 war nicht
+      abrufbar, eine eigene Veröffentlichung von AkzoNobel wurde nicht
+      gefunden. Die Angaben von rund 170 GB beziehungsweise 170.000 Dateien
+      stammen von Anubis. Den betroffenen Standort, den Zeitpunkt des Angriffs
+      und eine Verschlüsselung von Systemen nennen die Quellen nicht.
+    en: >-
+      The company's confirmation is available only through media reports; the
+      original BleepingComputer report of 3 March 2026 could not be retrieved,
+      and no publication by AkzoNobel itself was found. The figures of about
+      170 GB and 170,000 files come from Anubis. The sources do not state the
+      affected site, the time of the attack or any encryption of systems.
+actor:
+  name: Anubis
+  attributedBy: Anubis (own claim), as reported by SC Media
+sources:
+  - title: "Anubis ransomware claims responsibility for AkzoNobel network breach"
+    publisher: SC Media
+    url: https://www.scworld.com/brief/akzonobel-network-breached-by-anubis-ransomware
+    kind: media
+    publishedOn: "2026-03-04"
+    accessedOn: "2026-12-13"
+  - title: "Biggest Cyber Attacks, Data Breaches, Ransomware Attacks of March 2026"
+    publisher: Cyber Management Alliance
+    url: https://www.cm-alliance.com/cybersecurity-blog/biggest-cyber-attacks-data-breaches-ransomware-attacks-of-march-2026
+    kind: researcher
+    publishedOn: "2026-04-01"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

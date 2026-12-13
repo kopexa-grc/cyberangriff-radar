@@ -1,0 +1,57 @@
+id: 2026-07-20-lecos
+organization: lecos
+title:
+  de: Unbefugter lesender Zugriff auf interne Systeme über ein VPN-Portal
+  en: Unauthorized read access to internal systems via a VPN portal
+summary:
+  de: >-
+    Die Lecos GmbH teilte am 20. Juli 2026 mit, dass sich unbekannte Angreifer
+    lesenden Zugriff auf einige interne Systeme verschafft haben. Der Vorfall
+    wurde nach Angaben des Unternehmens am 16. Juli 2026 intern entdeckt; der
+    Zugriff erfolgte über ein VPN-Portal, das nur von Mitarbeitenden der Lecos
+    genutzt wurde. Betroffen sind Namen und dienstliche Kontaktdaten wie
+    E-Mail-Adressen von Mitarbeitenden der Kunden sowie Bezeichnungen
+    technischer Komponenten wie Endgeräte-Nummern. Laut Lecos wurden weder
+    interne Systeme noch Kundensysteme verschlüsselt, und die Angreifer hatten
+    zu keinem Zeitpunkt Zugriff auf Systeme der Kunden. Das Unternehmen
+    informierte die zuständigen Landes- und Bundesbehörden und beauftragte
+    einen externen Dienstleister mit der forensischen Untersuchung.
+  en: >-
+    Lecos GmbH announced on 20 July 2026 that unknown attackers had gained read
+    access to some internal systems. According to the company, the incident
+    was discovered internally on 16 July 2026; the access took place via a VPN
+    portal that was used only by Lecos employees. Names and business contact
+    details such as email addresses of customers' employees are affected, as
+    well as designations of technical components such as device numbers.
+    According to Lecos, neither internal systems nor customer systems were
+    encrypted, and the attackers did not have access to customer systems at any
+    time. The company informed the competent state and federal authorities and
+    commissioned an external service provider with the forensic investigation.
+disclosedOn: "2026-07-20"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Eine Zahl der betroffenen Personen oder Kunden nennt Lecos nicht. Ob und
+      welche Schwachstelle im VPN-Portal ausgenutzt wurde und wie der zweite
+      Faktor überwunden wurde, war laut Mitteilung Gegenstand der forensischen
+      Untersuchung. Nach Angaben des Unternehmens kam es zu keiner Zeit zu
+      Ausfällen von IT-Systemen der Kunden; das betroffene interne System
+      wurde offline genommen.
+    en: >-
+      Lecos does not state a number of affected persons or customers.
+      According to the notice, whether a vulnerability in the VPN portal was
+      exploited, and which one, and how the second factor was overcome was the
+      subject of the forensic investigation. According to the company, there
+      were no outages of customers' IT systems at any time; the affected
+      internal system was taken offline.
+sources:
+  - title: "Cyberangriff auf Lecos GmbH: Keine systemischen Ausfälle, Sicherheitsmaßnahmen weiter verschärft"
+    publisher: Lecos GmbH
+    url: https://www.lecos.de/cyberangriff-auf-lecos-gmbh-keine-systemischen-ausfaelle-sicherheitsmassnahmen-weiter-verschaerft/
+    kind: organization
+    publishedOn: "2026-07-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

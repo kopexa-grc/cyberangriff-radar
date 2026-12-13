@@ -1,0 +1,71 @@
+id: 2026-08-06-metabase
+organization: metabase
+title:
+  de: Angriff auf Metabase Cloud über eine Zero-Day-Schwachstelle
+  en: Attack on Metabase Cloud through a zero-day vulnerability
+summary:
+  de: >-
+    Der Softwareanbieter Metabase teilte am 6. August 2026 mit, dass sein
+    Cloud-Dienst Metabase Cloud über eine bis dahin unbekannte Schwachstelle
+    angegriffen wurde. Nach Angaben des Unternehmens konnte ein Angreifer nach
+    dem Zugriff auf eine Instanz Administratorrechte erlangen, gespeicherte
+    Zugangsdaten angebundener Datenbanken stehlen sowie Daten lesen und
+    exportieren. Metabase erklärte, die für den Angriff genutzten Endpunkte
+    gesperrt und die Schwachstelle behoben zu haben. Der Computerhersteller
+    Framework informierte laut TechCrunch seine Kunden, dass über den Vorfall
+    bei Metabase Namen, E-Mail-Adressen, Telefonnummern und Anschriften
+    abgeflossen sind; Zahlungsdaten seien nach Angaben von Framework nicht
+    betroffen.
+  en: >-
+    The software vendor Metabase announced on 6 August 2026 that its cloud
+    service Metabase Cloud had been attacked through a previously unknown
+    vulnerability. According to the company, an attacker who had gained access
+    to an instance could obtain administrator rights, steal stored credentials
+    of connected databases, and read and export data. Metabase said it had
+    blocked the endpoints used in the attack and fixed the vulnerability.
+    According to TechCrunch, the computer maker Framework informed its
+    customers that names, email addresses, phone numbers and physical
+    addresses were taken through the incident at Metabase; according to
+    Framework, payment data was not affected.
+disclosedOn: "2026-08-06"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Metabase nennt weder den Zeitpunkt des Angriffs noch die Zahl der
+      betroffenen Kunden und beschreibt nur, was ein Angreifer tun konnte.
+      Framework erklärte laut TechCrunch, es seien alle Kunden betroffen,
+      nannte aber keine Zahl. Die Cloud-Instanzen sind laut Metabase bereits
+      abgesichert; selbst betriebene Instanzen können weiterhin verwundbar
+      sein.
+    en: >-
+      Metabase states neither the time of the attack nor the number of affected
+      customers and only describes what an attacker was able to do. According
+      to TechCrunch, Framework said all customers were affected but gave no
+      figure. According to Metabase, cloud instances are already patched;
+      self-hosted instances may still be vulnerable.
+related:
+  - organization: framework-computer
+    role: customer
+sources:
+  - title: "Security update available for Metabase - Please upgrade now"
+    publisher: Metabase
+    url: https://www.metabase.com/blog/security-update
+    kind: organization
+    publishedOn: "2026-08-06"
+    accessedOn: "2026-12-13"
+  - title: "Computer maker Framework notifies 'all customers' of a data breach"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2026/08/07/computer-maker-framework-notifies-all-customers-of-a-data-breach/
+    kind: media
+    publishedOn: "2026-08-07"
+    accessedOn: "2026-12-13"
+  - title: "Data Breach Roundup (August 7 - 13, 2026)"
+    publisher: Privacy Guides
+    url: https://www.privacyguides.org/news/2026/08/14/data-breach-roundup-august-7-13-2026/
+    kind: media
+    publishedOn: "2026-08-14"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

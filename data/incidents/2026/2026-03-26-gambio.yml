@@ -1,0 +1,71 @@
+id: 2026-03-26-gambio
+organization: gambio
+title:
+  de: Auslesen von Kundendatenbanken in Gambio-Cloud-Shops
+  en: Customer databases read out in Gambio cloud shops
+summary:
+  de: >-
+    Angreifer nutzten laut wortfilter.de ab dem 23. März 2026 eine
+    Schwachstelle in der Shopsoftware von Gambio aus. Nach Angaben von Gambio
+    gegenüber heise security wurden rund 160 Shops in der Gambio-Cloud
+    angegriffen; ausgelesen wurden laut heise online Kundendatenbanken mit
+    Kontaktdaten, Bestellhistorien und Passwort-Hashes. Laut wortfilter.de
+    veröffentlichte Gambio am 26. März 2026 einen Sicherheitshinweis in seinem
+    Forum und informierte Kunden per E-Mail. Am 30. März 2026 erklärte Gambio
+    im eigenen Forum zu dem Sicherheitsvorfall, die Systeme seien bereinigt und
+    Sicherheitsupdates stünden bereit. Zahlungsdaten wurden laut heise online
+    nicht ausgelesen, da Zahlungen über externe Anbieter laufen.
+  en: >-
+    According to wortfilter.de, attackers exploited a vulnerability in Gambio's
+    shop software from 23 March 2026. According to Gambio's statement to heise
+    security, about 160 shops in the Gambio cloud were attacked; according to
+    heise online, customer databases with contact details, order histories and
+    password hashes were read out. According to wortfilter.de, Gambio published
+    a security notice in its forum on 26 March 2026 and informed customers by
+    email. On 30 March 2026, Gambio stated in its own forum regarding the
+    security incident that the systems had been cleaned up and that security
+    updates were available. According to heise online, payment data was not
+    read out because payments are handled by external providers.
+disclosedOn: "2026-03-26"
+occurred:
+  from: "2026-03-23"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Gambio nannte laut heise online rund 160 angegriffene Shops in der
+      Gambio-Cloud; die Zahl ist gerundet. Für selbst gehostete Shops und für
+      betroffene Endkunden nennen die Quellen keine Zahl. Die Schwachstelle war
+      laut heise online eine SQL-Injection, die ohne Anmeldung ausnutzbar war.
+      Gambio meldete den Vorfall laut wortfilter.de der
+      Datenschutzaufsichtsbehörde.
+    en: >-
+      According to heise online, Gambio stated that about 160 shops in the
+      Gambio cloud were attacked; the figure is rounded. The sources give no
+      figure for self-hosted shops or for affected end customers. According to
+      heise online, the vulnerability was an SQL injection that could be
+      exploited without logging in. According to wortfilter.de, Gambio reported
+      the incident to the data protection supervisory authority.
+sources:
+  - title: "Update zum Sicherheitsvorfall: Status Quo & Gemeinsamer Weg zurück zur Normalität"
+    publisher: Gambio
+    url: https://www.gambio.de/forum/threads/update-zum-sicherheitsvorfall-status-quo-gemeinsamer-weg-zurueck-zur-normalitaet.52782/
+    kind: organization
+    publishedOn: "2026-03-30"
+    accessedOn: "2026-12-13"
+  - title: "Angreifer knacken Gambio-Webshops – Updates verfügbar"
+    publisher: heise online
+    url: https://www.heise.de/news/Updaten-Angriffe-auf-Gambio-Webshops-11229519.html
+    kind: media
+    publishedOn: "2026-03-30"
+    accessedOn: "2026-12-13"
+  - title: "Gambio gehackt: 160 Cloud-Shops von Datenleck betroffen"
+    publisher: wortfilter.de
+    url: https://wortfilter.de/gambio-gehackt-160-cloud-shops-von-datenleck-betroffen/
+    kind: media
+    publishedOn: "2026-03-29"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

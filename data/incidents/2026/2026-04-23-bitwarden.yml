@@ -1,0 +1,66 @@
+id: 2026-04-23-bitwarden
+organization: bitwarden
+title:
+  de: Schadhafte Version des Bitwarden-CLI im npm-Verzeichnis
+  en: Malicious version of the Bitwarden CLI in the npm registry
+summary:
+  de: >-
+    Bitwarden teilte am 23. April 2026 mit, dass am 22. April 2026 zwischen
+    17:57 und 19:30 Uhr (Eastern Time) eine schadhafte Version 2026.4.0 des
+    Pakets @bitwarden/cli über npm verteilt wurde. Nach Angaben des
+    Unternehmens steht der Vorfall im Zusammenhang mit dem
+    Lieferkettenvorfall bei Checkmarx. Bitwarden erklärte, es gebe keine
+    Hinweise auf einen Zugriff auf Tresordaten von Nutzern oder auf eine
+    Kompromittierung von Produktivsystemen; betroffen sei der Verteilweg über
+    npm, nicht der Quellcode des CLI. Das Unternehmen entzog die
+    kompromittierten Zugänge, kennzeichnete die Version als veraltet und
+    stellte die Version 2026.4.1 bereit.
+  en: >-
+    Bitwarden announced on 23 April 2026 that a malicious version 2026.4.0 of
+    the package @bitwarden/cli was distributed via npm on 22 April 2026 between
+    5:57 PM and 7:30 PM (Eastern Time). According to the company, the incident
+    is connected to the supply chain incident at Checkmarx. Bitwarden stated
+    that there is no evidence that users' vault data was accessed or that
+    production systems were compromised; the npm distribution path was
+    affected, not the source code of the CLI. The company revoked the
+    compromised access, deprecated the release and provided version 2026.4.1.
+disclosedOn: "2026-04-23"
+occurred:
+  from: "2026-04-22"
+  to: "2026-04-22"
+attackTypes: [supply-chain, malware]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Betroffen sind nach Angaben von Bitwarden Nutzer, die das CLI in der
+      Version 2026.4.0 im genannten Zeitraum über npm installiert haben; ihnen
+      rät das Unternehmen unter anderem, Zugangsdaten wie API-Token und
+      SSH-Schlüssel zu erneuern. The Hacker News nennt eine Schätzung von 334
+      Downloads der Version, ohne deren Urheber anzugeben. Laut The Hacker
+      News begann der Angriff mit einer kompromittierten GitHub Action in der
+      CI/CD-Pipeline von Bitwarden, und die Schadsoftware las Zugangsdaten von
+      Entwicklern aus.
+    en: >-
+      According to Bitwarden, users who installed version 2026.4.0 of the CLI
+      via npm during the stated period are affected; the company advises them,
+      among other things, to rotate secrets such as API tokens and SSH keys.
+      The Hacker News cites an estimate of 334 downloads of the version
+      without saying who made it. According to The Hacker News, the attack
+      began with a compromised GitHub Action in Bitwarden's CI/CD pipeline,
+      and the malware collected developer credentials.
+sources:
+  - title: "Bitwarden Statement on Checkmarx Supply Chain Incident"
+    publisher: Bitwarden
+    url: https://community.bitwarden.com/t/bitwarden-statement-on-checkmarx-supply-chain-incident/96127
+    kind: organization
+    publishedOn: "2026-04-23"
+    accessedOn: "2026-12-13"
+  - title: "Bitwarden CLI Compromised in Ongoing Checkmarx Supply Chain Campaign"
+    publisher: The Hacker News
+    url: https://thehackernews.com/2026/04/bitwarden-cli-compromised-in-ongoing.html
+    kind: media
+    publishedOn: "2026-04-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

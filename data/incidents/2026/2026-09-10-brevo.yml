@@ -1,0 +1,54 @@
+id: 2026-09-10-brevo
+organization: brevo
+title:
+  de: Unbefugter Zugriff auf 138 Kundenkonten über eine SSO-Schwachstelle
+  en: Unauthorized access to 138 client accounts through an SSO flaw
+summary:
+  de: >-
+    Brevo stellte nach eigenen Angaben am 10. September 2026 um 6:30 Uhr UTC
+    ein Sicherheitsproblem fest, bei dem ein Angreifer Zugriff auf Kundenkonten
+    erlangt hatte. Der Angreifer nutzte laut Unternehmen einen Fehler in der
+    Verarbeitung von SAML-SSO aus, indem er ein eigenes Konto mit Single
+    Sign-on anlegte und legitime Brevo-Nutzer in diese SSO-Konfiguration
+    einlud. So erhielt er Zugriff auf 138 Brevo-Konten; aus 43 Konten
+    exportierte er die Kontakte, und 6 Konten wurden zum Versand von
+    Phishing-E-Mails an die dort gespeicherten Kontakte verwendet. Brevo
+    schloss den Zugang nach eigenen Angaben am selben Tag um 8:30 Uhr UTC,
+    meldete alle Nutzer der Plattform ab und kündigte eine Strafanzeige an.
+  en: >-
+    According to its own statement, Brevo identified a security issue on 10
+    September 2026 at 6:30 AM UTC in which an attacker had gained access to
+    client accounts. According to the company, the attacker exploited a flaw in
+    the handling of SAML SSO by creating an account of their own with single
+    sign-on and inviting legitimate Brevo users into that SSO configuration.
+    This gave the attacker access to 138 Brevo accounts; the contacts were
+    exported from 43 accounts, and 6 accounts were used to send phishing emails
+    to the contacts stored there. Brevo said it closed the entry point on the
+    same day at 8:30 AM UTC, signed out every user on the platform and
+    announced that it would file a legal complaint.
+disclosedOn: "2026-09-10"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Brevo nennt 138 Konten mit Zugriff, davon 43 mit exportierten Kontakten,
+      6 mit Phishing-Versand und 93 ohne nennenswerte Aktivität. Die Zahl der
+      exportierten Kontakte und den Beginn des Zugriffs nennt die Mitteilung
+      nicht. Die Statusseite führt den Vorfall mit Datum 10. September 2026;
+      wann der Bericht dort veröffentlicht wurde, ist nicht angegeben.
+    en: >-
+      Brevo states 138 accounts accessed, of which 43 had contacts exported, 6
+      were used to send phishing emails and 93 show no meaningful activity. The
+      statement does not give the number of exported contacts or the time the
+      access began. The status page lists the incident under 10 September
+      2026; it does not state when the write-up was published there.
+sources:
+  - title: "Attacker gained access to client accounts"
+    publisher: Brevo
+    url: https://status.brevo.com/incidents/01M266V1CZKJQNGZRNEGFD5CQE/write-up
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

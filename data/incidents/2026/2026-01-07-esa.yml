@@ -1,0 +1,61 @@
+id: 2026-01-07-esa
+organization: esa
+title:
+  de: Abfluss technischer Daten der Europäischen Weltraumorganisation ESA
+  en: Exfiltration of technical data of the European Space Agency ESA
+summary:
+  de: >-
+    The Register berichtete am 7. Januar 2026, die Europäische
+    Weltraumorganisation ESA habe einen weiteren Sicherheitsvorfall bestätigt.
+    Die ESA erklärte gegenüber The Register, sie informiere die zuständigen
+    Justizbehörden über den Cybervorfall, um strafrechtliche Ermittlungen
+    einzuleiten; Fragen zu den Angaben der Angreifer beantwortete sie nicht.
+    Angreifer, die sich als Scattered Lapsus$ Hunters bezeichnen, gaben an,
+    rund 500 GB an Daten entwendet zu haben, darunter Betriebsverfahren,
+    Raumfahrzeug- und Missionsdetails sowie Daten von Auftragnehmern. Laut
+    CERT-EU ist der Vorfall von dem am 30. Dezember 2025 bekannt gewordenen
+    Vorfall getrennt.
+  en: >-
+    The Register reported on 7 January 2026 that the European Space Agency ESA
+    had confirmed a further security breach. ESA told The Register that it was
+    informing the competent judicial authorities about the cyber incident in
+    order to initiate a criminal inquiry; it did not answer questions about
+    the attackers' claims. Attackers calling themselves Scattered Lapsus$
+    Hunters said they had taken about 500 GB of data, including operational
+    procedures, spacecraft and mission details and contractor data. According
+    to CERT-EU, the incident is separate from the one that became known on 30
+    December 2025.
+disclosedOn: "2026-01-07"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Umfang und Inhalt der Daten beruhen auf Angaben der Angreifer; die ESA
+      hat sie nicht bestätigt. Die Angreifer gaben laut The Register an, im
+      September 2025 über eine öffentlich bekannte Schwachstelle Zugriff
+      erlangt zu haben und weiterhin Zugriff zu haben. Genannt werden Daten
+      von Partnern wie SpaceX, Airbus Group und Thales Alenia Space. Eine
+      eigene öffentliche Mitteilung der ESA zu diesem Vorfall wurde nicht
+      geprüft.
+    en: >-
+      The volume and content of the data are based on the attackers' claims;
+      ESA has not confirmed them. According to The Register, the attackers
+      said they gained access in September 2025 through a publicly known
+      vulnerability and still had access. Data of partners such as SpaceX,
+      Airbus Group and Thales Alenia Space is mentioned. A public statement of
+      ESA's own on this incident was not checked.
+sources:
+  - title: "ESA calls cops as crims lift off 500 GB of files, say security black hole still open"
+    publisher: The Register
+    url: https://www.theregister.com/security/2026/01/07/european-space-agency-initiates-criminal-probe-into-breach/4906912
+    kind: media
+    publishedOn: "2026-01-07"
+    accessedOn: "2026-12-13"
+  - title: "Cyber Brief 26-02 - January 2026"
+    publisher: CERT-EU
+    url: https://www.cert.europa.eu/publications/threat-intelligence/cb26-02/
+    kind: authority
+    publishedOn: "2026-02-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,59 @@
+id: 2026-07-17-ecopetrol
+organization: ecopetrol
+title:
+  de: Unbefugter Zugriff auf Cloud-Dateispeicher der Ecopetrol-Gruppe
+  en: Unauthorized access to cloud file storage of the Ecopetrol group
+summary:
+  de: >-
+    Der kolumbianische Energiekonzern Ecopetrol teilte am 17. Juli 2026 mit,
+    dass ein nicht identifizierter externer Akteur unbefugt auf digitale
+    Ressourcen des Unternehmens und seiner Tochtergesellschaften zugegriffen
+    hat. Betroffen sind nach Angaben des Unternehmens cloudbasierte
+    Dateispeicher von etwa 15 Gesellschaften der Gruppe einschließlich
+    Ecopetrol selbst; Daten zu etwa 3.300 Benutzerkonten wurden unbefugt
+    heruntergeladen. Ein versuchter Ransomware-Angriff wurde laut Ecopetrol
+    von den Sicherheitskontrollen blockiert. Der Akteur stellte
+    Erpressungsforderungen und drohte mit der Veröffentlichung der Daten.
+    Ecopetrol erstattete Strafanzeige bei der kolumbianischen
+    Generalstaatsanwaltschaft und stellte nach eigenen Angaben keine
+    wesentliche Störung seiner kritischen Betriebsabläufe fest.
+  en: >-
+    The Colombian energy group Ecopetrol announced on 17 July 2026 that an
+    unidentified external actor had gained unauthorized access to digital
+    resources of the company and its subsidiaries. According to the company,
+    cloud-based file storage environments of approximately 15 group companies
+    including Ecopetrol itself are affected; data associated with
+    approximately 3,300 user accounts was downloaded without authorization.
+    According to Ecopetrol, an attempted ransomware attack was blocked by its
+    security controls. The actor made extortion demands and threatened to
+    publish the data. Ecopetrol filed a criminal complaint with the Office of
+    the Attorney General of Colombia and said it had not identified any
+    material disruption to its critical operations.
+disclosedOn: "2026-07-17"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Ecopetrol nennt etwa 15 betroffene Gesellschaften und etwa 3.300
+      Benutzerkonten; beide Zahlen sind Näherungswerte. Welche Daten
+      heruntergeladen wurden, prüfte das Unternehmen noch; eine
+      Veröffentlichung der Daten hatte es zum Zeitpunkt der Mitteilung nicht
+      festgestellt. Den Zeitpunkt des Angriffs und die Höhe der Forderung
+      nennt die Mitteilung nicht.
+    en: >-
+      Ecopetrol states approximately 15 affected companies and approximately
+      3,300 user accounts; both figures are approximations. The company was
+      still assessing which data was downloaded; at the time of the
+      announcement it had not identified any disclosure of the data. The
+      announcement does not give the time of the attack or the amount
+      demanded.
+sources:
+  - title: "Ecopetrol Reports Cybersecurity Incident (Form 6-K, Exhibit 99.1)"
+    publisher: Ecopetrol
+    url: https://www.sec.gov/Archives/edgar/data/1444406/000129281426003810/ex99-1.htm
+    kind: organization
+    publishedOn: "2026-07-17"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

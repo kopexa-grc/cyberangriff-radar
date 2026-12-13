@@ -1,0 +1,64 @@
+id: 2026-09-29-ftapi
+organization: ftapi
+title:
+  de: Ransomware-Angriff auf einen internen Server von FTAPI
+  en: Ransomware attack on an internal server of FTAPI
+summary:
+  de: >-
+    Die Gruppe The Gentlemen führte den Münchner Datenaustausch-Anbieter FTAPI
+    auf ihrer Leak-Seite im Darknet auf, wie heise online am 29. September
+    2026 berichtete. FTAPI bestätigte gegenüber heise online einen
+    IT-Sicherheitsvorfall, der am 14. September festgestellt wurde: Unbefugte
+    hätten sich Zugriff auf einen einzelnen, lokal betriebenen internen Server
+    verschafft und dort Ransomware eingebracht. Nach Angaben des Unternehmens
+    waren die FTAPI-Plattform, Kundensysteme und darüber ausgetauschte Daten
+    nicht betroffen, der Betrieb war zu keinem Zeitpunkt eingeschränkt. FTAPI
+    isolierte die betroffenen Systeme, zog ein externes Forensik-Team hinzu,
+    informierte Kunden, Partner und Aufsichtsbehörden und erstattete
+    Strafanzeige.
+  en: >-
+    The group The Gentlemen listed the Munich-based data exchange provider
+    FTAPI on its darknet leak site, as heise online reported on 29 September
+    2026. FTAPI confirmed to heise online an IT security incident that was
+    detected on 14 September: unauthorized persons had gained access to a
+    single, locally operated internal server and deployed ransomware there.
+    According to the company, the FTAPI platform, customer systems and data
+    exchanged through them were not affected, and operations were not
+    restricted at any time. FTAPI isolated the affected systems, brought in an
+    external forensics team, informed customers, partners and supervisory
+    authorities and filed a criminal complaint.
+disclosedOn: "2026-09-29"
+attackTypes: [ransomware]
+status: reported
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Wie die Angreifer eindrangen, teilte FTAPI laut heise online nicht mit.
+      Die Gruppe nannte auf ihrer Leak-Seite keine Einzelheiten zu erbeuteten
+      Daten. Festgestellt wurde der Vorfall am 14. September 2026; den Beginn
+      des Zugriffs nennt die Quelle nicht. Die forensischen Untersuchungen
+      dauerten zum Zeitpunkt des Berichts an.
+    en: >-
+      According to heise online, FTAPI did not say how the attackers got in.
+      On its leak site the group gave no details about any data obtained. The
+      incident was detected on 14 September 2026; the source does not state
+      when the access began. The forensic investigations were still ongoing at
+      the time of the report.
+actor:
+  name: The Gentlemen
+  attributedBy: The Gentlemen (own claim on its leak site), as reported by heise online
+sources:
+  - title: "Cyberangriff auf Datenaustauschdienst FTAPI"
+    publisher: heise online
+    url: https://www.heise.de/news/Cyberangriff-auf-Datenaustauschdienst-FTAPI-11469629.html
+    kind: media
+    publishedOn: "2026-09-29"
+    accessedOn: "2026-12-13"
+  - title: "Cyber attack on data exchange service FTAPI"
+    publisher: heise online
+    url: https://www.heise.de/en/news/Cyber-attack-on-data-exchange-service-FTAPI-11469688.html
+    kind: media
+    publishedOn: "2026-09-29"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

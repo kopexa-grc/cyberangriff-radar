@@ -1,0 +1,67 @@
+id: 2026-04-02-hims-hers
+organization: hims-hers
+title:
+  de: Unbefugter Zugriff auf Kundendienst-Tickets
+  en: Unauthorized access to customer service tickets
+summary:
+  de: >-
+    Der Telemedizin-Anbieter Hims & Hers meldete am 2. April 2026 der
+    Generalstaatsanwaltschaft von Kalifornien einen Datenschutzvorfall. Nach
+    Angaben des Unternehmens wurden vom 4. bis 7. Februar 2026 Tickets auf
+    seiner Kundendienst-Plattform eines Drittanbieters unbefugt eingesehen
+    oder abgegriffen; verdächtige Aktivitäten bemerkte es am 5. Februar 2026.
+    Betroffen sein können Namen, Kontaktdaten und weitere, im veröffentlichten
+    Musterschreiben geschwärzte Angaben. Medizinische Kundenakten und die
+    Kommunikation mit Behandlern waren laut Unternehmen nicht betroffen. Ein
+    Unternehmenssprecher sprach gegenüber TechCrunch von einem
+    Social-Engineering-Angriff.
+  en: >-
+    The telehealth provider Hims & Hers reported a data security incident to
+    the California attorney general on 2 April 2026. According to the company,
+    tickets on its third-party customer service platform were accessed or
+    acquired without authorization from 4 to 7 February 2026; it became aware
+    of suspicious activity on 5 February 2026. Names, contact information and
+    further details that are redacted in the published sample notice may be
+    affected. According to the company, customer medical records and
+    communications with health care providers were not affected. A company
+    spokesperson told TechCrunch it was a social engineering attack.
+disclosedOn: "2026-04-02"
+occurred:
+  from: "2026-02-04"
+  to: "2026-02-07"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl der Betroffenen nennt keine Quelle; das Unternehmen spricht von
+      einer begrenzten Gruppe von Personen und nennt etwa 13 möglicherweise
+      betroffene Einwohner von Rhode Island. Laut dem Benachrichtigungsschreiben
+      wurden die Tickets "eingesehen oder abgegriffen". Ob die Angreifer
+      Forderungen stellten, sagte das Unternehmen laut TechCrunch nicht.
+    en: >-
+      No source states the number of people affected; the company speaks of a
+      limited set of individuals and mentions approximately 13 Rhode Island
+      residents who may be affected. According to the notification letter, the
+      tickets were "accessed or acquired". According to TechCrunch, the company
+      would not say whether the attackers made any demands.
+sources:
+  - title: "Hims & Hers, Inc. - Notice of Data Event - CA"
+    publisher: Hims & Hers
+    url: https://oag.ca.gov/system/files/Hims%20%26%20Hers%2C%20Inc.%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf
+    kind: organization
+    publishedOn: "2026-04-02"
+    accessedOn: "2026-12-13"
+  - title: "Submitted Breach Notification Sample: Hims & Hers, Inc."
+    publisher: State of California Department of Justice, Office of the Attorney General
+    url: https://oag.ca.gov/ecrime/databreach/reports/sb24-621205
+    kind: authority
+    accessedOn: "2026-12-13"
+  - title: "Telehealth giant Hims & Hers says its customer support system was hacked"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2026/04/02/telehealth-giant-hims-hers-says-its-customer-support-system-was-hacked/
+    kind: media
+    publishedOn: "2026-04-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

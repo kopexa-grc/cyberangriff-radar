@@ -1,0 +1,59 @@
+id: 2026-05-11-notin
+organization: notin
+title:
+  de: Ransomware-Angriff auf den Notariats-IT-Dienstleister Notin
+  en: Ransomware attack on Notin, an IT provider for notaries
+summary:
+  de: >-
+    Escudo Digital berichtete am 11. Mai 2026, dass Notin, ein spanischer
+    Anbieter von Software, Hardware und Verwaltungsdiensten für Notariate,
+    erneut Ziel eines Ransomware-Angriffs wurde. Nach exklusiven Informationen
+    des Mediums steht die Gruppe Crypto24 hinter dem Angriff und setzte die
+    Schadsoftware LockBit 5.0 ein. Laut einer vertraulichen Quelle des Mediums
+    sind rund 15 Notariate in Spanien betroffen, deren E-Mail-Dienst
+    unterbrochen war; die Website notin.es war zum Zeitpunkt des Berichts
+    nicht erreichbar. Das Unternehmen hatte sich auf Anfrage von Escudo
+    Digital nicht geäußert.
+  en: >-
+    Escudo Digital reported on 11 May 2026 that Notin, a Spanish provider of
+    software, hardware and management services for notaries, had again been
+    the target of a ransomware attack. According to the outlet's exclusive
+    information, the group Crypto24 is behind the attack and used the LockBit
+    5.0 malware. According to a confidential source of the outlet, about 15
+    notary offices in Spain are affected, whose email service was interrupted;
+    the website notin.es was not reachable at the time of the report. The
+    company had not commented in response to Escudo Digital's enquiry.
+disclosedOn: "2026-05-11"
+attackTypes: [ransomware]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Angabe von rund 15 betroffenen Notariaten stammt aus einer
+      vertraulichen Quelle von Escudo Digital. Den Zeitpunkt des Angriffs und
+      einen Datenabfluss nennt die Quelle nicht. Escudo Digital verweist auf
+      einen früheren Ransomware-Angriff auf Notin um Weihnachten 2025, zu dem
+      sich die Gruppe Everest bekannt hatte; dieser ist ein eigener Vorfall.
+    en: >-
+      The figure of about 15 affected notary offices comes from a confidential
+      source of Escudo Digital. The source does not state when the attack took
+      place or whether data was exfiltrated. Escudo Digital refers to an
+      earlier ransomware attack on Notin around Christmas 2025 that the group
+      Everest had claimed; that is a separate incident.
+actor:
+  name: Crypto24
+  attributedBy: Escudo Digital (own research)
+sources:
+  - title: "El proveedor de TI de notarías Notin, víctima de un nuevo ataque de ransomware cinco meses después"
+    publisher: Escudo Digital
+    url: https://www.escudodigital.com/ciberseguridad/notin-proveeedor-ti-notarias-ataque-ransomware.html
+    kind: media
+    publishedOn: "2026-05-11"
+    accessedOn: "2026-12-13"
+  - title: "Ransomware roundup: May 2026"
+    publisher: Comparitech
+    url: https://comparitech.com/news/ransomware-roundup-may-2026
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

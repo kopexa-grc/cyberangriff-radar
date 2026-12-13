@@ -1,0 +1,75 @@
+id: 2026-02-27-manomano
+organization: manomano
+title:
+  de: Diebstahl von Kundendaten über einen Kundenservice-Dienstleister
+  en: Theft of customer data via a customer service subcontractor
+summary:
+  de: >-
+    Der französische Online-Marktplatz für Heimwerkerbedarf ManoMano begann
+    laut SecurityWeek in der letzten Februarwoche 2026, Kunden über einen
+    Datendiebstahl zu informieren. Der Angriff fand dem Bericht zufolge im
+    Januar 2026 statt und ging nach Angaben des Unternehmens auf einen
+    kompromittierten Dienstleister im Kundenservice zurück. Betroffen sind
+    laut SecurityWeek Namen, E-Mail-Adressen, Telefonnummern und der
+    Schriftverkehr mit dem Kundenservice. Ein Angreifer behauptet in einem
+    Forum, Daten zu 37,8 Millionen Nutzerkonten entwendet zu haben; ManoMano
+    hat diese Zahl nicht bestätigt.
+  en: >-
+    According to SecurityWeek, the French online DIY marketplace ManoMano
+    began notifying customers of a data theft in the last week of February
+    2026. According to the report, the attack took place in January 2026 and,
+    according to the company, stemmed from a compromised subcontractor in its
+    customer service. According to SecurityWeek, names, email addresses, phone
+    numbers and exchanges with customer service are affected. An attacker
+    claims in a forum to have taken data tied to 37.8 million user accounts;
+    ManoMano has not confirmed this figure.
+disclosedOn: "2026-02-27"
+occurred:
+  from: "2026-01"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine bestätigte Zahl der Betroffenen gibt es nicht. Der Angreifer
+      behauptet laut SecurityWeek, rund 43 GB Daten entwendet zu haben,
+      darunter Daten zu 37,8 Millionen Nutzerkonten in Frankreich,
+      Deutschland, Italien, Spanien und dem Vereinigten Königreich, mehr als
+      900.000 Service-Tickets und mehr als 13.000 Anhänge. Laut En-Contact
+      spricht ManoMano von Tausenden betroffenen Kunden. Den Dienstleister
+      nennen die Quellen nicht; laut En-Contact handelt es sich um ein
+      Callcenter in Tunesien. Den genauen Tag der ersten Benachrichtigungen
+      nennen die Quellen nicht; das Bekanntgabedatum ist der Tag des Berichts
+      von SecurityWeek.
+    en: >-
+      There is no confirmed number of people affected. According to
+      SecurityWeek, the attacker claims to have taken about 43 GB of data,
+      including data tied to 37.8 million user accounts in France, Germany,
+      Italy, Spain and the United Kingdom, more than 900,000 service tickets
+      and more than 13,000 attachments. According to En-Contact, ManoMano
+      speaks of thousands of affected customers. The sources do not name the
+      subcontractor; according to En-Contact, it is a call center in Tunisia.
+      The sources do not state the exact day of the first notifications; the
+      disclosure date is the day of the SecurityWeek report.
+sources:
+  - title: "38 Million Allegedly Impacted by ManoMano Data Breach"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/38-million-allegedly-impacted-by-manomano-data-breach/
+    kind: media
+    publishedOn: "2026-02-27"
+    accessedOn: "2026-12-13"
+  - title: "The Week in Breach News: March 4, 2026"
+    publisher: Kaseya
+    url: https://www.kaseya.com/blog/the-week-in-breach-news-03-04-26/
+    kind: media
+    publishedOn: "2026-03-04"
+    accessedOn: "2026-12-13"
+  - title: "Data breaches of thousands of ManoMano customer data records, reportedly extracted from Zendesk"
+    publisher: En-Contact
+    url: https://en-contact.com/data-breaches-of-thousands-of-manomano-customer-data-records-reportedly-extracted-from-zendesk
+    kind: media
+    publishedOn: "2026-03-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

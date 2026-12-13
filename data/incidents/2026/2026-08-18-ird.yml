@@ -1,0 +1,70 @@
+id: 2026-08-18-ird
+organization: ird
+title:
+  de: Eindringen in das Informationssystem und Offenlegung personenbezogener Daten
+  en: Intrusion into the information system and exposure of personal data
+summary:
+  de: >-
+    Das französische Institut de recherche pour le développement (IRD) teilte
+    am 18. August 2026 mit, dass es am 24. Juli 2026 ein Eindringen von außen
+    in sein Informationssystem festgestellt hat. Nach Angaben des Instituts
+    ergab die Untersuchung am 6. August 2026, dass ein betroffener Server
+    personenbezogene Daten von Beschäftigten, Partnern und externen
+    Mitwirkenden offengelegt hatte, darunter Identitäts- und Kontaktdaten,
+    berufliche Angaben und bei Beschäftigten auch Geburtsort und
+    Sozialversicherungsnummer. Ob die Daten abgeflossen sind, kann das Institut
+    nach eigenen Angaben nicht bestätigen. Das IRD isolierte die betroffenen
+    Server, meldete den Vorfall der Datenschutzbehörde CNIL und erstattete
+    Anzeige bei der Polizei.
+  en: >-
+    The French Institut de recherche pour le développement (IRD) announced on
+    18 August 2026 that it had detected an external intrusion into its
+    information system on 24 July 2026. According to the institute, the
+    investigation established on 6 August 2026 that an affected server had
+    exposed personal data of staff, partners and external contributors,
+    including identity and contact data, professional details and, for staff,
+    also place of birth and social security number. According to the institute,
+    it cannot confirm whether the data was exfiltrated. The IRD isolated the
+    affected servers, notified the data protection authority CNIL and filed a
+    complaint with the police.
+disclosedOn: "2026-08-18"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Mitteilung des IRD nennt keine Zahl der Betroffenen. Laut Next nannte
+      die Präsidentin des Instituts in einem Schreiben an die Beschäftigten
+      vom 18. August 2026 die Offenlegung der Daten von 7.500 Personen;
+      Cyberattaque.org gibt die Zahl mit etwa 7.500 wieder. Bankdaten,
+      Passwörter und Ausweiskopien sind nach Angaben des Instituts nach
+      bisherigem Stand nicht betroffen. Den Beginn des Eindringens nennt das
+      Institut nicht, nur den Tag der Feststellung.
+    en: >-
+      The IRD's notice does not state a number of people affected. According to
+      Next, the institute's president cited the exposure of the data of 7,500
+      people in a letter to staff dated 18 August 2026; Cyberattaque.org gives
+      the figure as about 7,500. According to the institute, bank details,
+      passwords and copies of identity documents have not been found to be
+      affected so far. The institute does not state when the intrusion began,
+      only the day it was detected.
+sources:
+  - title: "Incident de sécurité : information sur l'exposition de données à caractère personnel"
+    publisher: Institut de recherche pour le développement (IRD)
+    url: https://www.ird.fr/incident-de-securite-information-sur-lexposition-de-donnees-caractere-personnel
+    kind: organization
+    publishedOn: "2026-08-18"
+    accessedOn: "2026-12-13"
+  - title: "L'IRD confirme un piratage, les données de 7 500 personnes exposées"
+    publisher: Next
+    url: https://next.ink/brief-article/lird-confirme-un-piratage-les-donnees-de-7-500-personnes-exposees/
+    kind: media
+    publishedOn: "2026-08-21"
+    accessedOn: "2026-12-13"
+  - title: "IRD : 7 500 personnes exposées après une intrusion dans son système d'information"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/ird-7-500-personnes-exposees-apres-une-intrusion-dans-son-systeme-dinformation/
+    kind: media
+    publishedOn: "2026-08-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

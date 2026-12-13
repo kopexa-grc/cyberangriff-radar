@@ -1,0 +1,55 @@
+id: 2026-06-15-europarat
+organization: europarat
+title:
+  de: Erpressergruppe ShinyHunters behauptet Diebstahl von Personal- und Gehaltsdaten des Europarats
+  en: Extortion group ShinyHunters claims theft of HR and payroll data of the Council of Europe
+summary:
+  de: >-
+    Die Erpressergruppe ShinyHunters behauptete laut The Register vom 15. Juni
+    2026, in Systeme des Europarats eingedrungen zu sein und mehr als 297
+    Gigabyte Daten gestohlen zu haben. Nach Darstellung der Gruppe nutzte sie
+    dafür eine Zero-Day-Schwachstelle in Oracle PeopleSoft (CVE-2026-35273),
+    über die sie nach eigenen Angaben mehr als 100 Organisationen kompromittiert
+    hat. Ein Sprecher des Europarats erklärte gegenüber The Register, die
+    Organisation untersuche die Angelegenheit und bewerte die Lage, und
+    äußerte sich nicht weiter. Einen Datenabfluss bestätigte der Europarat
+    nicht.
+  en: >-
+    According to The Register of 15 June 2026, the extortion group ShinyHunters
+    claimed to have breached systems of the Council of Europe and to have
+    stolen more than 297 gigabytes of data. By the group's account, it
+    exploited a zero-day vulnerability in Oracle PeopleSoft (CVE-2026-35273),
+    through which it says it compromised more than 100 organizations. A
+    spokesperson for the Council of Europe told The Register that the
+    organization was investigating the matter and assessing the situation, and
+    declined to comment further. The Council of Europe did not confirm that
+    data had been taken.
+disclosedOn: "2026-06-15"
+attackTypes: [data-breach]
+status: claimed
+impact:
+  note:
+    de: >-
+      Nach eigenen Angaben auf ihrer Leak-Seite erbeutete ShinyHunters rund
+      429.000 Dateien, darunter Personal- und Gehaltsunterlagen,
+      Gehaltsabrechnungen, Bestellunterlagen, Lebensläufe sowie Gehalts-,
+      Bank-, Steuer- und Gesundheitsdaten von Beschäftigten; die Angaben
+      stammen von der Gruppe und wurden vom Europarat nicht bestätigt. Den
+      Zeitpunkt des Angriffs nennt die Quelle nicht.
+    en: >-
+      By its own account on its leak site, ShinyHunters obtained roughly
+      429,000 files, including HR and payroll records, payslips, purchase-order
+      records, CVs and staff salary, banking, tax and medical records; the
+      figures come from the group and were not confirmed by the Council of
+      Europe. The source does not state when the attack took place.
+actor:
+  name: ShinyHunters
+  attributedBy: ShinyHunters (own claim on its leak site), as reported by The Register
+sources:
+  - title: "Council of Europe hacked in ShinyHunters' PeopleSoft heist"
+    publisher: The Register
+    url: https://theregister.com/cyber-crime/2026/06/15/council-of-europe-hacked-in-shinyhunters-peoplesoft-heist/5255757
+    kind: media
+    publishedOn: "2026-06-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,69 @@
+id: 2026-03-08-spwsz-szczecin
+organization: spwsz-szczecin
+title:
+  de: Cyberangriff mit Datenverschlüsselung auf das Woiwodschaftskrankenhaus Stettin
+  en: Cyberattack with data encryption on the regional hospital in Szczecin
+summary:
+  de: >-
+    Das Woiwodschaftskrankenhaus in Stettin (Samodzielny Publiczny Wojewódzki
+    Szpital Zespolony w Szczecinie) teilte am 8. März 2026 mit, dass es in der
+    Nacht vom 7. auf den 8. März 2026 Ziel eines Cyberangriffs geworden ist.
+    Nach Angaben des Krankenhauses infizierten die Angreifer das IT-System,
+    verschlüsselten einen Teil der Daten und blockierten den Zugriff darauf.
+    Das Krankenhaus setzte Notfallverfahren in Kraft und stellte auf
+    papiergestützte Abläufe um; Gesundheit und Leben der Patienten seien nicht
+    gefährdet. Aufnahmen wurden nicht ausgesetzt, medizinische und
+    administrative Abläufe dauerten jedoch länger, und Patienten wurden
+    gebeten, sich nach Möglichkeit an andere Einrichtungen zu wenden. Das
+    Krankenhaus informierte nach eigenen Angaben die zuständigen Stellen.
+  en: >-
+    The regional hospital in Szczecin (Samodzielny Publiczny Wojewódzki Szpital
+    Zespolony w Szczecinie) announced on 8 March 2026 that it had been the
+    target of a cyberattack in the night of 7 to 8 March 2026. According to the
+    hospital, the attackers infected the IT system, encrypted part of the data
+    and blocked access to it. The hospital activated emergency procedures and
+    switched to paper-based workflows; it said that patients' health and lives
+    were not at risk. Admissions were not suspended, but medical and
+    administrative procedures took longer, and patients were asked to go to
+    other facilities where possible. According to the hospital, it informed
+    the competent authorities.
+disclosedOn: "2026-03-08"
+occurred:
+  from: "2026-03-07"
+  to: "2026-03-08"
+attackTypes: [ransomware]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Krankenhaus selbst spricht von Verschlüsselung und blockiertem
+      Zugriff, nicht ausdrücklich von Ransomware; Comparitech führt den Fall
+      unter den bestätigten Ransomware-Angriffen im März 2026 mit unbekannten
+      Tätern. Eine Lösegeldforderung, einen Datenabfluss oder die Dauer der
+      Störung nennen die Quellen nicht.
+    en: >-
+      The hospital itself speaks of encryption and blocked access, not
+      explicitly of ransomware; Comparitech lists the case among the confirmed
+      ransomware attacks in March 2026 with unknown perpetrators. The sources
+      do not state a ransom demand, a data outflow or the duration of the
+      disruption.
+sources:
+  - title: "Cyberatak na SPWSZ. Zdrowie i życie pacjentów niezagrożone"
+    publisher: Samodzielny Publiczny Wojewódzki Szpital Zespolony w Szczecinie
+    url: https://www.spwsz.szczecin.pl/news/cyberatak-na-spwsz.-zdrowie-i-zycie-pacjentow-niezagrozone
+    kind: organization
+    publishedOn: "2026-03-08"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattack Forces Polish Hospital Revert to Paper-Based Operations"
+    publisher: The Cyber Express
+    url: https://thecyberexpress.com/szczecin-public-regional-hospital-cyberattack/
+    kind: media
+    publishedOn: "2026-03-10"
+    accessedOn: "2026-12-13"
+  - title: "Ransomware roundup: March 2026"
+    publisher: Comparitech
+    url: https://www.comparitech.com/news/ransomware-roundup-march-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

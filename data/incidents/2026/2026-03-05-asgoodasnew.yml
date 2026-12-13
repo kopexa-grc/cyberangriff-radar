@@ -1,0 +1,74 @@
+id: 2026-03-05-asgoodasnew
+organization: asgoodasnew
+title:
+  de: Unbefugter Zugriff auf die Kundendatenbank des Onlineshops asgoodasnew
+  en: Unauthorized access to the customer database of the online shop asgoodasnew
+summary:
+  de: >-
+    Der Onlinehändler für gebrauchte Elektronik asgoodasnew informierte seine
+    Kunden per E-Mail darüber, dass sein Onlineshop am 1. März 2026 durch
+    einen gezielten Cyberangriff kompromittiert wurde; Borns IT- und
+    Windows-Blog und heise online berichteten am 5. März 2026. Laut den
+    Berichten erklärte das Unternehmen, die Angreifer hätten über eine
+    Sicherheitslücke in einem Zahlungsmodul eines Drittanbieters Zugriff auf
+    die Datenbank erlangt. Betroffen sind demnach Stammdaten wie Name und
+    Anschrift, E-Mail-Adressen, der Bestellverlauf und Passwort-Hashes. Das
+    Unternehmen setzte laut Borns Blog die Passwörter zurück und informierte
+    die zuständige Datenschutzbehörde. Deutschland sicher im Netz berichtete
+    am 12. März 2026 von rund 1,8 Millionen möglicherweise betroffenen Kunden.
+  en: >-
+    The online retailer for used electronics asgoodasnew informed its
+    customers by email that its online shop was compromised in a targeted
+    cyberattack on 1 March 2026; Borns IT- und Windows-Blog and heise online
+    reported on 5 March 2026. According to the reports, the company said the
+    attackers gained access to the database through a vulnerability in a
+    third-party payment module. Master data such as name and address, email
+    addresses, the order history and password hashes are said to be affected.
+    According to Born's blog, the company reset the passwords and informed the
+    competent data protection authority. On 12 March 2026, Deutschland sicher
+    im Netz reported about 1.8 million customers possibly affected.
+disclosedOn: "2026-03-05"
+occurred:
+  from: "2026-03-01"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Die Angaben des Unternehmens liegen nur über Medienberichte vor, die die
+      Kunden-E-Mail wiedergeben; auf der Website des Unternehmens fand sich
+      laut heise online kein Hinweis. Deutschland sicher im Netz nennt rund
+      1,8 Millionen möglicherweise betroffene Kunden; die Zahl ist gerundet.
+      Zahlungsdaten wie Kreditkarteninformationen sind demnach nicht
+      betroffen. Der Hersteller Oxid nannte gegenüber heise online eine
+      Schwachstelle im Klarna-Zahlungsmodul; asgoodasnew selbst nennt das
+      Modul nicht.
+    en: >-
+      The company's statements are available only through media reports that
+      reproduce the customer email; according to heise online, the company's
+      website carried no notice. Deutschland sicher im Netz states about 1.8
+      million customers possibly affected; the figure is rounded. Payment data
+      such as credit card information is said not to be affected. The vendor
+      Oxid told heise online of a vulnerability in the Klarna payment module;
+      asgoodasnew itself does not name the module.
+sources:
+  - title: "IT-Einbrüche bei asgoodasnew und Kirstein: Mögliche Angriffswelle auf Oxid eShop"
+    publisher: heise online
+    url: https://www.heise.de/news/IT-Einbrueche-bei-asgoodasnew-und-Kirstein-Moegliche-Angriffswelle-auf-Oxid-eShop-11199884.html
+    kind: media
+    publishedOn: "2026-03-05"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheitsvorfälle bei kirstein.de und AsGoodAsNew"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/03/05/sicherheitsvorfaelle-bei-kirstein-de-und-asgoodasnew/
+    kind: media
+    publishedOn: "2026-03-05"
+    accessedOn: "2026-12-13"
+  - title: "Datenleck beim Online-Händler asgoodasnew – Millionen Kundendaten möglicherweise betroffen"
+    publisher: Deutschland sicher im Netz
+    url: https://www.sicher-im-netz.de/datenleck-beim-online-haendler-asgoodasnew-millionen-kundendaten-moeglicherweise-betroffen/
+    kind: media
+    publishedOn: "2026-03-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

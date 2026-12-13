@@ -1,0 +1,65 @@
+id: 2026-09-21-academie-de-creteil
+organization: academie-de-creteil
+title:
+  de: Unbefugter Zugriff auf Schüler- und Personaldaten der Académie de Créteil
+  en: Unauthorized access to student and staff data of the Académie de Créteil
+summary:
+  de: >-
+    Die Leitung der französischen Schulbehörde Académie de Créteil teilte
+    laut eWatchers in einem Kommuniqué vom 21. September mit, dass Ende Juli
+    in ihre Informationssysteme eingedrungen wurde und anschließend Daten
+    extrahiert wurden. Die Daten stammen nach Angaben der Behörde aus den
+    Schülerdatenbanken und dem Personalverzeichnis und betreffen Schüler,
+    deren gesetzliche Vertreter und Beschäftigte in den Schuljahren 2025-2026
+    und 2026-2027. Genannt werden Namen, Geburtsdaten, die nationale
+    Schülerkennung, private E-Mail-Adressen, Mobilfunknummern, Postanschriften
+    sowie Beurteilungen und Noten. Die Untersuchung erfolgte laut Kommuniqué
+    mit der Cybersicherheitsbehörde ANSSI, die Datenschutzbehörde CNIL wurde
+    informiert, und ein gerichtliches Ermittlungsverfahren läuft.
+  en: >-
+    According to eWatchers, the management of the French school authority
+    Académie de Créteil stated in a communiqué of 21 September that its
+    information systems were intruded at the end of July and that data was
+    subsequently extracted. According to the authority, the data comes from
+    the student databases and the staff directory and concerns students,
+    their legal representatives and staff in the school years 2025-2026 and
+    2026-2027. Names, dates of birth, the national student identifier,
+    personal email addresses, mobile phone numbers, postal addresses as well
+    as assessments and grades are named. According to the communiqué, the
+    investigation was carried out with the cybersecurity agency ANSSI, the
+    data protection authority CNIL was notified, and a judicial investigation
+    is under way.
+disclosedOn: "2026-09-21"
+occurred:
+  from: "2026-07"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen nennen die Quellen nicht. Das Kommuniqué nennt
+      als Zeitpunkt nur das Ende des Monats Juli ohne Jahr. eWatchers datiert
+      das Kommuniqué auf den 21.09.2023 und die eigene Meldung auf den 22.
+      September 2026; Bonjour la fuite führt den Vorfall unter dem 21.
+      September 2026. Das Kommuniqué auf der Website der Académie war bei der
+      Prüfung nicht abrufbar.
+    en: >-
+      The sources do not state the number of people affected. The communiqué
+      gives only the end of July, without a year, as the time. eWatchers dates
+      the communiqué 21/09/2023 and its own report 22 September 2026; Bonjour
+      la fuite lists the incident under 21 September 2026. The communiqué on
+      the académie's website could not be retrieved during the review.
+sources:
+  - title: "MINISTÈRE DE L'ÉDUCATION – Les données des élèves, de leurs représentants légaux et des personnels de l’académie de Créteil dérobées"
+    publisher: eWatchers
+    url: https://ewatchers.org/info/2026-09-22-ministere-de-l-education-les-donnees-des-eleves-de-leurs-representants-legaux-et-des-personnels-de-l-academie-de-creteil-derobees-254
+    kind: media
+    publishedOn: "2026-09-22"
+    accessedOn: "2026-12-13"
+  - title: "Bonjour la fuite"
+    publisher: Bonjour la fuite
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

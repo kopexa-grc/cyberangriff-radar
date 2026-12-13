@@ -1,0 +1,70 @@
+id: 2026-01-09-betterment
+organization: betterment
+title:
+  de: Unbefugter Zugriff auf Kundendaten und gefälschte Krypto-Nachricht an Kunden
+  en: Unauthorized access to customer data and fake crypto message to customers
+summary:
+  de: >-
+    Der US-Finanzdienstleister Betterment teilte am 9. Januar 2026 mit, dass
+    über ein Drittsystem für Marketing und Kundenkommunikation eine nicht
+    autorisierte Nachricht mit einem angeblichen Krypto-Angebot an Kunden
+    verschickt wurde. Am 12. Januar 2026 erklärte das Unternehmen, eine
+    unbefugte Person habe sich am 9. Januar durch Social Engineering Zugang zu
+    bestimmten Betterment-Systemen verschafft und auf Namen, E-Mail-Adressen,
+    Postanschriften, Telefonnummern und Geburtsdaten von Kunden zugegriffen.
+    Nach Angaben des Unternehmens wurde auf keine Kundenkonten zugegriffen,
+    und es wurden keine Passwörter oder anderen Zugangsdaten kompromittiert.
+    Der Zugriff wurde nach Angaben von Betterment umgehend entzogen.
+  en: >-
+    The US financial services firm Betterment announced on 9 January 2026 that
+    an unauthorized message with a purported crypto offer had been sent to
+    customers through a third-party system used for marketing and customer
+    communications. On 12 January 2026, the company said an unauthorized
+    individual had gained access to certain Betterment systems through social
+    engineering on 9 January and had accessed names, email addresses, physical
+    addresses, phone numbers and dates of birth of customers. According to the
+    company, no customer accounts were accessed and no passwords or other
+    login credentials were compromised. According to Betterment, the access
+    was revoked immediately.
+disclosedOn: "2026-01-09"
+occurred:
+  from: "2026-01-09"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden nennen die Quellen nicht. Laut der
+      Aktualisierung vom 3. Februar 2026 betraf der Vorfall vor allem
+      Kontaktdaten wie Namen und E-Mail-Adressen, in einem Teil der Fälle
+      zusätzlich Anschriften, Telefonnummern oder Geburtsdaten; dabei wurden
+      auch Daten geprüft, die eine Gruppe, die sich zu dem Angriff bekannte,
+      online veröffentlicht hatte. Die gefälschte Nachricht versprach laut
+      TechCrunch eine Verdreifachung von Krypto-Guthaben gegen eine Zahlung
+      von 10.000 US-Dollar. Eine Störung von Website und App am 13. Januar
+      2026 führt Betterment auf einen separaten DDoS-Angriff zurück.
+    en: >-
+      The sources do not state the number of affected customers. According to
+      the update of 3 February 2026, the incident mainly involved contact
+      information such as names and email addresses, in a subset of cases
+      together with addresses, phone numbers or dates of birth; the review
+      also covered data posted online by a group that claimed responsibility
+      for the attack. According to TechCrunch, the fake message promised to
+      triple crypto holdings in return for a payment of 10,000 US dollars.
+      Betterment attributes an outage of its website and app on 13 January
+      2026 to a separate DDoS attack.
+sources:
+  - title: "Customer update"
+    publisher: Betterment
+    url: https://www.betterment.com/customer-update
+    kind: organization
+    publishedOn: "2026-01-09"
+    accessedOn: "2026-12-13"
+  - title: "Fintech firm Betterment confirms data breach after hackers send fake crypto scam notification to users"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2026/01/12/fintech-firm-betterment-confirms-data-breach-after-hackers-send-fake-crypto-scam-notification-to-users/
+    kind: media
+    publishedOn: "2026-01-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

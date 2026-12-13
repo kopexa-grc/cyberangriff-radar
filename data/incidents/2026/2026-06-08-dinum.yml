@@ -1,0 +1,70 @@
+id: 2026-06-08-dinum
+organization: dinum
+title:
+  de: Unbefugter Zugriff auf den staatlichen Messenger Tchap über ein kompromittiertes Nutzerkonto
+  en: Unauthorized access to the state messaging service Tchap through a compromised user account
+summary:
+  de: >-
+    Die französische Digitaldirektion DINUM teilte am 8. Juni 2026 mit, dass
+    am 7. Juni 2026 ein Nutzerkonto des staatlichen Messengers Tchap durch
+    eine Kontoübernahme kompromittiert wurde. Der Vorfall wurde nach Angaben
+    der DINUM in Abstimmung mit der Cybersicherheitsbehörde ANSSI analysiert,
+    das Konto wurde gesperrt. Nach Angaben der DINUM beschränken sich die
+    möglicherweise eingesehenen Inhalte auf öffentliche Unterhaltungen; der
+    Verlauf privater, verschlüsselter Unterhaltungen ist nicht zugänglich.
+    Die DINUM meldete den Vorfall der Datenschutzbehörde CNIL. Laut
+    Medienberichten behauptet ein Angreifer, rund 643.000 Nachrichten
+    erbeutet zu haben; diese Angaben sind nicht bestätigt.
+  en: >-
+    The French interministerial digital directorate DINUM announced on 8 June
+    2026 that a user account of the state messaging service Tchap had been
+    compromised through an account takeover on 7 June 2026. According to
+    DINUM, the incident was analysed in coordination with the cybersecurity
+    agency ANSSI, and the account was blocked. According to DINUM, the content
+    that may have been viewed is limited to public conversations; the history
+    of private, encrypted conversations is not accessible. DINUM notified the
+    data protection authority CNIL of the incident. According to media
+    reports, an attacker claims to have obtained about 643,000 messages; these
+    claims are not confirmed.
+disclosedOn: "2026-06-08"
+occurred:
+  from: "2026-06-07"
+attackTypes: [account-takeover, unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Nach Angaben der DINUM wären von mehr als 825.000 registrierten
+      Beschäftigten 73.467 von dem Vorfall betroffen, weniger als 9 Prozent
+      der registrierten Nutzer; zu den möglicherweise betroffenen Daten zählen
+      Name, Vorname und E-Mail-Adresse. Wie das Konto übernommen wurde, nennt
+      die DINUM nicht. Laut teiss behauptet der Angreifer, 13,5 GB Daten mit
+      643.459 Nachrichten erbeutet zu haben; unabhängig bestätigt ist das
+      nicht.
+    en: >-
+      According to DINUM, of more than 825,000 registered agents, 73,467
+      would be affected by the incident, less than 9 percent of registered
+      users; the data possibly affected includes last name, first name and
+      email address. DINUM does not state how the account was taken over.
+      According to teiss, the attacker claims to have obtained 13.5 GB of
+      data with 643,459 messages; this has not been independently confirmed.
+sources:
+  - title: "Incident de sécurité sur Tchap : la DINUM sécurise la plateforme et informe les usagers après une intrusion maîtrisée"
+    publisher: DINUM
+    url: https://www.numerique.gouv.fr/sinformer/espace-presse/incident-tchap/
+    kind: organization
+    publishedOn: "2026-06-08"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattaque Tchap : un pirate s'est introduit sur la messagerie chiffrée de l'État"
+    publisher: IT-Connect
+    url: https://www.it-connect.fr/cyberattaque-tchap-un-pirate-sest-introduit-sur-la-messagerie-chiffree-de-letat/
+    kind: media
+    publishedOn: "2026-06-09"
+    accessedOn: "2026-12-13"
+  - title: "French government messaging app Tchap suffers security breach, hundreds of thousands of messages allegedly stolen"
+    publisher: teiss
+    url: https://www.teiss.co.uk/news/french-government-messaging-app-tchap-suffers-security-breach-hundreds-of-thousands-of-messages-allegedly-stolen-17641
+    kind: media
+    publishedOn: "2026-06-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

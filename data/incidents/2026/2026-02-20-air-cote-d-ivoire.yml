@@ -1,0 +1,65 @@
+id: 2026-02-20-air-cote-d-ivoire
+organization: air-cote-d-ivoire
+title:
+  de: Unbefugter Zugriff auf Teile des Informationssystems von Air Côte d'Ivoire
+  en: Unauthorized access to parts of Air Côte d'Ivoire's information system
+summary:
+  de: >-
+    Die Fluggesellschaft Air Côte d'Ivoire bestätigte laut The Record in einer
+    am 20. Februar 2026 veröffentlichten Erklärung, dass Angreifer am 8.
+    Februar 2026 in ihre Systeme eingedrungen sind. Nach Angaben des
+    Unternehmens waren Teile des Informationssystems betroffen; es setzte
+    Notfallpläne zur Fortführung des Betriebs in Kraft und zog technische
+    Teams zur Unterstützung des Flugbetriebs hinzu. Laut The Record meldete
+    die Fluggesellschaft den Vorfall der französischen Behörde ANSSI und der
+    ivorischen Regulierungsbehörde ARTCI. Die Ransomware-Gruppe INC
+    behauptete, 208 GB Daten erbeutet zu haben; diesen Umfang bestätigte die
+    Fluggesellschaft nicht, das Ausmaß des Datenabflusses wurde noch
+    untersucht.
+  en: >-
+    According to The Record, the airline Air Côte d'Ivoire confirmed in a
+    statement released on 20 February 2026 that attackers had breached its
+    systems on 8 February 2026. According to the company, parts of its
+    information system were affected; it activated business continuity plans
+    and called in technical teams to support flight operations. According to
+    The Record, the airline notified the French agency ANSSI and the Ivorian
+    regulator ARTCI of the incident. The ransomware group INC claimed to have
+    stolen 208 GB of data; the airline did not confirm this volume, and the
+    extent of the data breach was still being investigated.
+disclosedOn: "2026-02-20"
+occurred:
+  from: "2026-02-08"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Erklärung der Fluggesellschaft konnte nicht im Original geöffnet
+      werden; ihre Inhalte sind nach The Record wiedergegeben. Die Angabe von
+      208 GB stammt allein von der Gruppe INC. Laut The Record räumte die
+      Fluggesellschaft Risiken durch den Datenabfluss für Partner, Passagiere
+      und Beschäftigte ein und verwies auf die Stabilität ihres Flugplans. Art
+      und Zahl der betroffenen Daten nennen die Quellen nicht.
+    en: >-
+      The airline's statement could not be opened in the original; its content
+      is given as reported by The Record. The figure of 208 GB comes solely
+      from the INC group. According to The Record, the airline acknowledged
+      risks from the data leak for partners, passengers and employees and
+      pointed to the stability of its flight schedule. The sources do not
+      state the type or number of data affected.
+actor:
+  name: INC
+  attributedBy: INC (own claim), as reported by The Record
+sources:
+  - title: "Air Côte d'Ivoire confirms cyberattack following ransomware claims"
+    publisher: The Record
+    url: https://therecord.media/air-cote-divoire-confirms-cyberattack
+    kind: media
+    publishedOn: "2026-02-23"
+    accessedOn: "2026-12-13"
+  - title: "The Week In Breach News: February 25, 2026"
+    publisher: Kaseya
+    url: https://www.kaseya.com/blog/the-week-in-breach-news-02-25-26/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

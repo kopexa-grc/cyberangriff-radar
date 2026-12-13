@@ -1,0 +1,68 @@
+id: 2025-05-28-arcona-hotels-resorts
+organization: arcona-hotels-resorts
+title:
+  de: Ransomware-Angriff auf arcona Hotels & Resorts
+  en: Ransomware attack on arcona Hotels & Resorts
+summary:
+  de: >-
+    Die arcona Hotels & Resorts sind nach einem Bericht von Tageskarte vom 28.
+    Mai 2025 Opfer eines Cyberangriffs geworden, nachdem das Unternehmen am
+    Freitag der Vorwoche Unregelmäßigkeiten in einzelnen IT-Systemen
+    festgestellt hatte. Einschränkungen gab es demnach in den Hotels Vju und
+    Koopmanns auf Rügen, im Hotel Elephant in Weimar und in der Zentrale in
+    Rostock; der allgemeine Hotelbetrieb lief weiter. Der Vorfall wurde den
+    Strafverfolgungsbehörden und der Landesdatenschutzbehörde
+    Mecklenburg-Vorpommern gemeldet. In einer Mitteilung vom 10. Juni 2025
+    erklärte das Unternehmen, es handle sich um Ransomware der Gruppe Akira,
+    die Angreifer hätten über das VPN zugegriffen und am Standort Rostock sei
+    ein Datenabfluss nachgewiesen worden.
+  en: >-
+    According to a report by Tageskarte of 28 May 2025, arcona Hotels &
+    Resorts became the victim of a cyberattack after the company had detected
+    irregularities in individual IT systems on the Friday of the previous
+    week. According to the report, there were restrictions at the hotels Vju
+    and Koopmanns on Rügen, at the Hotel Elephant in Weimar and at the head
+    office in Rostock; general hotel operations continued. The incident was
+    reported to the law enforcement authorities and to the state data
+    protection authority of Mecklenburg-Vorpommern. In a statement of 10 June
+    2025, the company said that the ransomware was that of the Akira group,
+    that the attackers had gained access via the VPN and that data
+    exfiltration had been detected at the Rostock site.
+disclosedOn: "2025-05-28"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut Tageskarte waren einige Kassensysteme und die Telefonanlage der
+      Zentrale in Rostock nur eingeschränkt nutzbar; Reservierungen waren
+      ohne Einschränkungen möglich. Welche Personen und Unternehmen vom
+      Datenabfluss betroffen sind, wurde nach Angaben des Unternehmens vom
+      10. Juni 2025 noch geprüft. Das genaue Einfallstor wurde zu diesem
+      Zeitpunkt noch gesucht.
+    en: >-
+      According to Tageskarte, some point-of-sale systems and the telephone
+      system of the head office in Rostock could only be used to a limited
+      extent; reservations were possible without restrictions. According to
+      the company's statement of 10 June 2025, it was still being assessed
+      which people and companies are affected by the data exfiltration. The
+      exact entry point was still being sought at that time.
+actor:
+  name: Akira
+  attributedBy: arcona Hotels & Resorts
+sources:
+  - title: "Update Cyberangriff auf arcona Hotels & Resorts: Neue Erkenntnisse, forensische Fortschritte und Ausblick"
+    publisher: arcona Hotels & Resorts
+    url: https://arcona.de/ueber-uns/presse-news/cyberangriff
+    kind: organization
+    publishedOn: "2025-06-10"
+    accessedOn: "2026-12-13"
+  - title: "Cyber-Angriff auf die Arcona Hotels & Resorts"
+    publisher: Tageskarte
+    url: https://www.tageskarte.io/hotellerie/detail/cyber-angriff-auf-die-arcona-hotels-resorts.html
+    kind: media
+    publishedOn: "2025-05-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

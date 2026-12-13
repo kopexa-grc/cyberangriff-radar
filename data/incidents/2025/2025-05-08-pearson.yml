@@ -1,0 +1,58 @@
+id: 2025-05-08-pearson
+organization: pearson
+title:
+  de: Unbefugter Zugriff auf Systeme und Abfluss von Daten
+  en: Unauthorized access to systems and download of data
+summary:
+  de: >-
+    Am 8. Mai 2025 berichtete BleepingComputer über einen Cyberangriff auf den
+    Bildungskonzern Pearson. Pearson bestätigte laut Medienberichten, dass ein
+    unbefugter Akteur Zugriff auf einen Teil seiner Systeme erlangt hat und
+    nach bisherigem Stand überwiegend Altdaten heruntergeladen hat. Nach
+    Angaben des Unternehmens wurde der Zugriff gestoppt, die Ermittlungen der
+    Strafverfolgungsbehörden wurden unterstützt, und Kunden und Partner sollen
+    direkt informiert werden. Laut TechRadar wurde die Entwicklungsumgebung im
+    Januar 2025 über ein offen zugängliches GitLab-Zugriffstoken
+    kompromittiert; Mitarbeiterdaten seien nicht unter den entwendeten Daten.
+  en: >-
+    On 8 May 2025, BleepingComputer reported a cyberattack on the education
+    group Pearson. According to media reports, Pearson confirmed that an
+    unauthorized actor had gained access to a portion of its systems and, as
+    far as known, had downloaded largely legacy data. According to the
+    company, the access was stopped, the investigation by law enforcement was
+    supported, and customers and partners are to be informed directly.
+    According to TechRadar, the development environment was compromised in
+    January 2025 through an exposed GitLab access token; employee information
+    was not among the data taken.
+disclosedOn: "2025-05-08"
+occurred:
+  from: "2025-01"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Pearson nannte laut TechRadar weder die Zahl der Betroffenen noch die
+      Art der Daten. Zeitpunkt und Einfallstor stammen aus der
+      Berichterstattung, nicht aus der Stellungnahme des Unternehmens. Zu dem
+      Angriff hatte sich laut TechRadar niemand bekannt.
+    en: >-
+      According to TechRadar, Pearson stated neither the number of people
+      affected nor the type of data. The time and the entry point come from
+      the reporting, not from the company's statement. According to TechRadar,
+      nobody had claimed responsibility for the attack.
+sources:
+  - title: "Textbook and testing giant Pearson hit by cyberattack, customer data leaked"
+    publisher: TechRadar
+    url: https://www.techradar.com/pro/security/textbook-and-testing-giant-pearson-hit-by-cyberattack-customer-data-leaked
+    kind: media
+    publishedOn: "2025-05-09"
+    accessedOn: "2026-12-13"
+  - title: "May 2025: Biggest Cyber Attacks, Ransomware Attacks and Data Breaches"
+    publisher: Cyber Management Alliance
+    url: https://www.cm-alliance.com/cybersecurity-blog/may-2025-biggest-cyber-attacks-ransomware-attacks-and-data-breaches
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

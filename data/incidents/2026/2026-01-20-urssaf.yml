@@ -1,0 +1,51 @@
+id: 2026-01-20-urssaf
+organization: urssaf
+title:
+  de: Unbefugter Zugriff auf Daten aus Einstellungsmeldungen
+  en: Unauthorized access to data from pre-hiring declarations
+summary:
+  de: >-
+    Die französische Sozialversicherungsorganisation Urssaf stellte laut
+    einem Bericht von Localtis vom 20. Januar 2026 am 19. Januar 2026 einen
+    unbefugten Zugriff auf eine Schnittstelle (API) fest, die bestimmte Daten
+    der Meldung vor der Einstellung (déclaration préalable à l'embauche)
+    enthält. Der Zugriff erfolgte demnach über ein Partnerkonto mit zuvor
+    gestohlenen Zugangsdaten; dabei wurden laut Localtis Kontaktdaten von 12
+    Millionen Beschäftigten entwendet. Nach Angaben der Urssaf wurde ihr
+    eigenes Informationssystem nicht kompromittiert, das Meldeverfahren blieb
+    funktionsfähig.
+  en: >-
+    According to a report by Localtis of 20 January 2026, the French social
+    security body Urssaf detected on 19 January 2026 unauthorized access to an
+    interface (API) containing certain data from the pre-hiring declaration
+    (déclaration préalable à l'embauche). According to the report, the access
+    took place through a partner account using previously stolen credentials;
+    Localtis states that contact details of 12 million employees were taken.
+    According to Urssaf, its own information system was not compromised and
+    the declaration procedure remained functional.
+disclosedOn: "2026-01-20"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Localtis nennt Kontaktdaten von 12 Millionen Beschäftigten; die Zahl ist
+      gerundet und stammt aus einem Medienbericht. Welche Datenfelder genau
+      betroffen sind, nennt der Bericht nicht. Die eigene Mitteilung der
+      Urssaf konnte nicht geprüft werden.
+    en: >-
+      Localtis states contact details of 12 million employees; the figure is
+      rounded and comes from a media report. The report does not say exactly
+      which data fields are affected. Urssaf's own statement could not be
+      checked.
+sources:
+  - title: "Fuite de données personnelles : la série noire continue pour l'Etat"
+    publisher: Localtis (Banque des Territoires)
+    url: https://www.banquedesterritoires.fr/fuite-de-donnees-personnelles-la-serie-noire-continue-pour-letat
+    kind: media
+    publishedOn: "2026-01-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

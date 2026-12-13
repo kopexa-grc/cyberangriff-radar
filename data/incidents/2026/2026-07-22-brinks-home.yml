@@ -1,0 +1,60 @@
+id: 2026-07-22-brinks-home
+organization: brinks-home
+title:
+  de: Unbefugter Zugriff auf IT-Systeme von Brinks Home
+  en: Unauthorized access to IT systems of Brinks Home
+summary:
+  de: >-
+    Der US-amerikanische Anbieter von Smart-Home-Sicherheitssystemen Brinks
+    Home gab laut einem Bericht von teiss am 22. Juli 2026 bekannt, dass
+    Angreifer in einen Teil seiner internen IT-Systeme eingedrungen sind. Den
+    unbefugten Zugriff stellte das Unternehmen nach eigenen Angaben am 20.
+    Juli 2026 fest. Dem Bericht zufolge sieht sich das Unternehmen einer
+    Forderung im Zusammenhang mit gestohlenen Daten gegenüber; der Angreifer
+    habe angekündigt, die Informationen zu veröffentlichen. Welche Daten
+    betroffen sind, wurde nach Angaben des Unternehmens noch ermittelt. Die
+    Alarmüberwachung für Kunden lief demnach ohne Unterbrechung weiter.
+  en: >-
+    According to a report by teiss, the US smart home security provider Brinks
+    Home disclosed on 22 July 2026 that attackers had breached a portion of
+    its internal IT systems. According to the company, it detected the
+    unauthorized access on 20 July 2026. The report says the company faces a
+    demand tied to stolen data and that the attacker has announced its
+    intention to release the information. According to the company, it was
+    still determining which data was affected. Alarm monitoring for customers
+    continued without disruption, the company said.
+disclosedOn: "2026-07-22"
+occurred:
+  from: "2026-07-20"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Der 20. Juli 2026 ist der Tag der Entdeckung; den Beginn des Zugriffs
+      nennen die Quellen nicht. Umfang und Art der betroffenen Daten nennt das
+      Unternehmen nicht. Laut BlackFog reklamierte die Erpressergruppe
+      ShinyHunters den Angriff für sich und behauptete, über einen
+      Vishing-Angriff auf Microsoft Entra 4,9 Millionen Salesforce-Datensätze
+      erbeutet zu haben; das Unternehmen hat dies nicht bestätigt.
+    en: >-
+      20 July 2026 is the day of detection; the sources do not state when the
+      access began. The company does not state the volume or type of the
+      affected data. According to BlackFog, the extortion group ShinyHunters
+      claimed responsibility and alleged it had stolen 4.9 million Salesforce
+      records through a vishing attack on Microsoft Entra; the company has not
+      confirmed this.
+sources:
+  - title: "Brinks Home discloses cyberattack, says attacker threatens to release stolen data"
+    publisher: teiss
+    url: https://www.teiss.co.uk/news/brinks-home-discloses-cyberattack-says-attacker-threatens-to-release-stolen-data-17888
+    kind: media
+    publishedOn: "2026-07-24"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: July 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-july-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

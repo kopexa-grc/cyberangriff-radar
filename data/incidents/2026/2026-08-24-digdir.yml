@@ -1,0 +1,76 @@
+id: 2026-08-24-digdir
+organization: digdir
+title:
+  de: DDoS-Angriff auf digitale Dienste der norwegischen Digitalisierungsbehörde Digdir
+  en: DDoS attack on digital services of the Norwegian Digitalisation Agency Digdir
+summary:
+  de: >-
+    Die norwegische Digitalisierungsbehörde Digdir meldete am 24. August 2026
+    auf ihrer Statusseite Betriebsstörungen bei mehreren Diensten; ihr
+    Betriebspartner Vivicta bestätigte demnach einen
+    Denial-of-Service-Angriff. Nach Angaben von Digdir begann der Angriff in
+    der Nacht zum Montag, 24. August, um 3.38 Uhr und endete am Mittwochabend,
+    26. August, gegen 19.30 Uhr. Laut NRK waren zehn Dienste betroffen,
+    darunter ID-porten, MinID, Altinn und eInnsyn. Nach Angaben des
+    Digdir-Direktors gegenüber NRK gibt es keine Hinweise auf einen
+    Sicherheitsbruch oder auf abgeflossene personenbezogene Daten; zu den
+    Tätern äußerte sich Digdir nicht. Laut The Record richtete sich der
+    Angriff gegen die Infrastruktur von Vivicta.
+  en: >-
+    The Norwegian Digitalisation Agency Digdir reported operational problems
+    with several services on its status page on 24 August 2026; according to
+    the page, its operations partner Vivicta confirmed a denial-of-service
+    attack. According to Digdir, the attack began in the night to Monday, 24
+    August, at 3:38 a.m. and ended on Wednesday evening, 26 August, at around
+    7:30 p.m. According to NRK, ten services were affected, including
+    ID-porten, MinID, Altinn and eInnsyn. According to Digdir's director as
+    quoted by NRK, there are no indications of a security breach or of leaked
+    personal data; Digdir did not comment on who was behind the attack.
+    According to The Record, the attack targeted the infrastructure of
+    Vivicta.
+disclosedOn: "2026-08-24"
+occurred:
+  from: "2026-08-24"
+  to: "2026-08-26"
+attackTypes: [ddos]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Statusmeldung nennt als betroffen unter anderem ID-porten, MinID,
+      Maskinporten, eInnsyn, Digital postkasse, eSignering und Ansattporten.
+      Eine Ausfalldauer in Tagen nennt keine Quelle; die Dienste waren
+      zeitweise ganz ausgefallen und zeitweise eingeschränkt verfügbar. Laut
+      NRK war es nach Angaben von Digdir der dritte und stärkste
+      Denial-of-Service-Angriff innerhalb von neun Wochen; die norwegische
+      Kriminalpolizei Kripos ermittelt, die Datenschutzaufsicht wurde
+      informiert.
+    en: >-
+      The status notice lists ID-porten, MinID, Maskinporten, eInnsyn, Digital
+      postkasse, eSignering and Ansattporten among the affected services. No
+      source gives a downtime in days; the services were at times completely
+      down and at times available with limitations. According to NRK, Digdir
+      said it was the third and strongest denial-of-service attack within nine
+      weeks; the Norwegian criminal police Kripos is investigating, and the
+      data protection authority was informed.
+sources:
+  - title: "Driftsproblem på flere løsninger"
+    publisher: Digitaliseringsdirektoratet (Digdir)
+    url: https://testmiljo.status.digdir.no/incidents/ntvftz0nwhl6
+    kind: organization
+    publishedOn: "2026-08-24"
+    accessedOn: "2026-12-13"
+  - title: "Kripos starter etterforskning etter dataangrep"
+    publisher: NRK
+    url: https://www.nrk.no/norge/dataangrepet-mot-offentlige-tjenester-fortsetter-1.18000459
+    kind: media
+    publishedOn: "2026-08-25"
+    accessedOn: "2026-12-13"
+  - title: "Large DDoS attack knocks Norwegian public services offline"
+    publisher: The Record
+    url: https://therecord.media/norway-cyberattack-ddos-government
+    kind: media
+    publishedOn: "2026-08-25"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

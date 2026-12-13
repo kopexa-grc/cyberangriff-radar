@@ -1,0 +1,87 @@
+id: 2026-09-21-drivewealth
+organization: drivewealth
+title:
+  de: Unbefugter Zugriff auf Kundendaten beim US-Broker DriveWealth
+  en: Unauthorized access to customer data at the US broker DriveWealth
+summary:
+  de: >-
+    Der US-Broker DriveWealth, über den unter anderem Revolut, Stake und
+    Hatch den Handel mit US-Aktien abwickelten, bestätigte einen unbefugten
+    Zugriff auf sein Netzwerk am 4. und 5. September 2026, bei dem
+    personenbezogene Daten abgeflossen sind. Laut The Next Web warnte der
+    australische Broker Stake seine Kunden am 21. September 2026, Hatch aus
+    Neuseeland einen Tag später; DriveWealth und Revolut schrieben
+    betroffene Kunden am 24. September an. Nach Angaben von DriveWealth ging
+    der Zugriff laut The Next Web auf eine Social-Engineering-Kampagne
+    unbekannter Dritter zurück. Passwörter und Zahlungsdaten wurden nach
+    Angaben des Unternehmens nicht kompromittiert, die Handelssysteme und
+    die Kundenplattform waren nicht betroffen. Revolut erklärte laut The
+    Next Web, dass in Europa nur ältere Daten betroffen sind, weil Kunden im
+    EWR im Dezember 2023 umgestellt wurden.
+  en: >-
+    The US broker DriveWealth, through which Revolut, Stake and Hatch among
+    others handled trading in US stocks, confirmed unauthorized access to
+    its network on 4 and 5 September 2026 in which personal information was
+    exfiltrated. According to The Next Web, the Australian broker Stake
+    warned its customers on 21 September 2026 and Hatch of New Zealand a day
+    later; DriveWealth and Revolut emailed affected customers on 24
+    September. According to The Next Web, DriveWealth said the access
+    resulted from a social engineering campaign by unknown third parties.
+    According to the company, passwords and payment information were not
+    compromised, and the trading systems and the client-facing platform
+    were not affected. According to The Next Web, Revolut stated that only
+    older data is affected in Europe because customers in the EEA were
+    moved in December 2023.
+disclosedOn: "2026-09-21"
+occurred:
+  from: "2026-09-04"
+  to: "2026-09-05"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Gesamtzahl nennt keine Quelle. DriveWealth nennt rund 62.000
+      betroffene Einwohner des US-Bundesstaats Rhode Island. Laut The Next
+      Web können Namen, E-Mail-Adressen, Telefonnummern, Postanschriften,
+      Angaben zur Beschäftigung, Staatsangehörigkeit, Alter, Geschlecht und
+      ein Teil der DriveWealth-Kontonummer betroffen sein, bei Kunden von
+      Stake und Hatch auch Depotwerte und Barguthaben. Unbefugte
+      Kontobewegungen stellte DriveWealth nicht fest. Laut The Next Web
+      meldete DriveWealth den Vorfall der litauischen Datenschutzbehörde.
+    en: >-
+      No source gives a total. DriveWealth states about 62,000 affected
+      residents of the US state of Rhode Island. According to The Next Web,
+      names, email addresses, phone numbers, postal addresses, employment
+      details, country of citizenship, age, gender and a partial DriveWealth
+      account number may be affected, and for customers of Stake and Hatch
+      also portfolio values and cash balances. DriveWealth identified no
+      unauthorized account activity. According to The Next Web, DriveWealth
+      reported the incident to the Lithuanian data protection authority.
+related:
+  - organization: revolut
+    role: customer
+  - organization: stake
+    role: customer
+  - organization: hatch
+    role: customer
+sources:
+  - title: "Non-US Customer Notification"
+    publisher: DriveWealth
+    url: https://legal.drivewealth.com/cyber-response-nonuscustomers
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "US Customer Notification"
+    publisher: DriveWealth
+    url: https://legal.drivewealth.com/cyber-response-us
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "DriveWealth breach exposes data of Revolut customers who traded US stocks"
+    publisher: The Next Web
+    url: https://thenextweb.com/news/drivewealth-breach-revolut-customers-us-stocks
+    kind: media
+    publishedOn: "2026-09-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

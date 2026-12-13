@@ -1,0 +1,88 @@
+id: 2025-05-05-global-crossing-airlines
+organization: global-crossing-airlines
+title:
+  de: Unbefugter Zugriff auf Systeme der Charterfluggesellschaft GlobalX
+  en: Unauthorized access to systems of the charter airline GlobalX
+summary:
+  de: >-
+    404 Media berichtete am 5. Mai 2025, dass die Website der
+    US-Charterfluggesellschaft Global Crossing Airlines (GlobalX) mit einer
+    mit „Anonymous“ unterzeichneten Botschaft verändert wurde und Angreifer
+    nach eigenen Angaben Flugdaten und Passagierlisten entwendet haben. Die
+    Fluggesellschaft führt nach Medienberichten Abschiebeflüge für die
+    US-Regierung durch. In einer am 9. Mai 2025 bei der US-Börsenaufsicht SEC
+    eingereichten Meldung erklärte das Unternehmen, es habe am 5. Mai 2025
+    unbefugte Aktivitäten in Netzwerken und Systemen festgestellt, die Teile
+    seiner Geschäftsanwendungen unterstützen. Nach Angaben des Unternehmens
+    wurden die betroffenen Server isoliert, externe Sicherheitsfachleute
+    hinzugezogen und die Strafverfolgungsbehörden informiert; der Betrieb sei
+    nicht gestört worden. Einen Datendiebstahl bestätigte das Unternehmen in
+    der Meldung nicht.
+  en: >-
+    404 Media reported on 5 May 2025 that the website of the US charter
+    airline Global Crossing Airlines (GlobalX) had been defaced with a message
+    signed "Anonymous" and that attackers said they had taken flight records
+    and passenger manifests. According to media reports, the airline operates
+    deportation flights for the US government. In a report filed with the US
+    Securities and Exchange Commission on 9 May 2025, the company stated that
+    on 5 May 2025 it had discovered unauthorized activity in networks and
+    systems supporting portions of its business applications. According to the
+    company, the affected servers were isolated, external security experts
+    were engaged and law enforcement was notified; operations were not
+    disrupted. The company did not confirm a theft of data in the filing.
+disclosedOn: "2025-05-05"
+occurred:
+  from: "2025-05-05"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Das Unternehmen bestätigte den unbefugten Zugriff, nicht aber einen
+      Datenabfluss. Den Diebstahl von Flugdaten und Passagierlisten behaupten
+      die Angreifer; 404 Media erhielt nach eigenen Angaben eine Kopie mit
+      Daten vom 19. Januar bis zum 1. Mai 2025 und glich sie mit bekannten
+      Angaben zu Abschiebeflügen ab. Eine Zahl betroffener Personen nennt
+      keine Quelle. Der 5. Mai 2025 ist der Tag der Entdeckung laut
+      SEC-Meldung; den Beginn des Zugriffs nennt keine Quelle. Das Unternehmen
+      erwartet nach eigenen Angaben keine wesentlichen finanziellen
+      Auswirkungen.
+    en: >-
+      The company confirmed the unauthorized access but not an outflow of
+      data. The theft of flight records and passenger manifests is claimed by
+      the attackers; 404 Media says it received a copy with data from 19
+      January to 1 May 2025 and cross-checked it against known information on
+      deportation flights. No source gives a number of people affected. 5 May
+      2025 is the day of discovery according to the SEC filing; no source
+      states when the access began. The company says it does not expect a
+      material financial effect.
+actor:
+  name: Anonymous
+  attributedBy: Anonymous (own claim in a defacement message), as reported by 404 Media
+sources:
+  - title: "Form 8-K: Discovery of and Response to Cybersecurity Incident"
+    publisher: Global Crossing Airlines Group (filed with the U.S. Securities and Exchange Commission)
+    url: https://www.sec.gov/Archives/edgar/data/1846084/000095017025068004/jetmf-20250505.htm
+    kind: organization
+    publishedOn: "2025-05-09"
+    accessedOn: "2026-12-13"
+  - title: "GlobalX, Airline for Trump's Deportations, Hacked"
+    publisher: 404 Media
+    url: https://www.404media.co/globalx-airline-for-trumps-deportations-hacked/
+    kind: media
+    publishedOn: "2025-05-05"
+    accessedOn: "2026-12-13"
+  - title: "Airline carrying out deportation flights confirms cyberattack to SEC"
+    publisher: The Record
+    url: https://therecord.media/airline-carrying-out-deportation-flights-confirms-cyberattack-sec
+    kind: media
+    publishedOn: "2025-05-12"
+    accessedOn: "2026-12-13"
+  - title: "US Deportation Airline GlobalX Confirms Hack"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/us-deportation-airline-globalx-confirms-hack/
+    kind: media
+    publishedOn: "2025-05-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

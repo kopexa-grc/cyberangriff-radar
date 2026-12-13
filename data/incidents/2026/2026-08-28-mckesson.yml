@@ -1,0 +1,70 @@
+id: 2026-08-28-mckesson
+organization: mckesson
+title:
+  de: Unbefugter Zugriff auf Drittanbieter-Anwendungen und Abfluss von Kundendaten
+  en: Unauthorized access to third-party applications and exfiltration of customer data
+summary:
+  de: >-
+    Der Pharmagroßhändler McKesson teilte am 28. August 2026 in einer Meldung
+    an die US-Börsenaufsicht SEC mit, am 25. August 2026 einen
+    Cybersicherheitsvorfall in seinen Informationssystemen entdeckt zu haben.
+    Nach Angaben des Unternehmens betrifft der Vorfall Anwendungen von
+    Drittanbietern, auf die unbefugt zugegriffen wurde und aus denen Daten
+    abflossen. Am 21. September 2026 erklärte McKesson, betroffen sei ein Teil
+    der Kunden des Geschäftsbereichs Oncology & Multispecialty; es handele
+    sich überwiegend um geschäftliche Kontakt- und Bestelldaten mit Bezug zum
+    Geschäftsbereich Medical-Surgical. Laut The Record bekannte sich die
+    Gruppe ShinyHunters zu dem Angriff und drohte mit der Veröffentlichung
+    von Daten.
+  en: >-
+    The pharmaceutical distributor McKesson stated in a filing with the US
+    Securities and Exchange Commission on 28 August 2026 that on 25 August
+    2026 it had discovered a cybersecurity incident affecting its information
+    systems. According to the company, the incident involves third-party
+    applications that were accessed without authorization and from which data
+    was exfiltrated. On 21 September 2026, McKesson said a subset of customers
+    of its Oncology & Multispecialty business was affected and that the data
+    was primarily business contact and order data relating to its
+    Medical-Surgical business. According to The Record, the group ShinyHunters
+    claimed the attack and threatened to publish data.
+disclosedOn: "2026-08-28"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Zahlen zu betroffenen Kunden oder Datensätzen nennt das Unternehmen
+      nicht; die Drittanbieter-Anwendungen sind nicht benannt. Nach Angaben
+      von McKesson vom 29. August 2026 blieben die Distributionszentren in
+      Betrieb und Bestellungen wurden weiter angenommen. Laut The Record wies
+      das Unternehmen Kunden auf mögliche zeitweise Beeinträchtigungen von
+      Diensten hin.
+    en: >-
+      The company gives no figures for affected customers or records; the
+      third-party applications are not named. According to McKesson on 29
+      August 2026, its distribution centers remained operational and orders
+      continued to be accepted. According to The Record, the company told
+      customers they might experience intermittent service degradation.
+actor:
+  name: ShinyHunters
+  attributedBy: ShinyHunters (own claim), as reported by The Record
+sources:
+  - title: "Form 8-K, Item 7.01 Regulation FD Disclosure"
+    publisher: McKesson (filing with the SEC)
+    url: https://www.sec.gov/Archives/edgar/data/927653/000092765326000247/mck-20260825.htm
+    kind: organization
+    publishedOn: "2026-08-28"
+    accessedOn: "2026-12-13"
+  - title: "Cybersecurity"
+    publisher: McKesson
+    url: https://www.mckesson.com/cybersecurity
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Pharmaceutical giant McKesson warns of 'service degradation' following cyberattack"
+    publisher: The Record
+    url: https://therecord.media/mckesson-cyberattack-ransomware-pharma
+    kind: media
+    publishedOn: "2026-08-31"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,64 @@
+id: 2026-01-29-geoplin
+organization: geoplin
+title:
+  de: Cybersicherheitsvorfall mit Veröffentlichung interner Daten
+  en: Cybersecurity incident with publication of internal data
+summary:
+  de: >-
+    Der slowenische Gasversorger Geoplin teilte am 29. Januar 2026 mit, einen
+    Cybersicherheitsvorfall festgestellt zu haben, der einen begrenzten Teil
+    seiner IT-Umgebung betraf. Nach Angaben des Unternehmens wurden die
+    betroffenen Systeme isoliert, eine forensische Untersuchung eingeleitet
+    und die Polizei, das nationale Reaktionszentrum SI-CERT sowie das Büro des
+    Informationsbeauftragten informiert. Dem Unternehmen ist bekannt, dass
+    Material aus seiner Umgebung veröffentlicht oder weitergegeben wurde;
+    Umfang und Inhalt wurden noch geprüft. Der Geschäftsbetrieb lief nach
+    Angaben von Geoplin ungestört weiter. CERT-EU spricht von einem
+    wahrscheinlichen Ransomware-Angriff, bei dem die Angreifer mutmaßlich 6,8
+    Millionen Euro für gestohlene Daten forderten.
+  en: >-
+    The Slovenian gas supplier Geoplin announced on 29 January 2026 that it
+    had detected a cybersecurity incident affecting a limited part of its IT
+    environment. According to the company, the affected systems were isolated,
+    a forensic investigation was started and the police, the national response
+    centre SI-CERT and the Information Commissioner's Office were informed. The company
+    is aware that material from its environment has been published or shared;
+    scope and content were still being verified. According to Geoplin,
+    business operations continued without disruption. CERT-EU describes a
+    likely ransomware attack in which the attackers allegedly demanded 6.8
+    million euros in exchange for stolen data.
+disclosedOn: "2026-01-29"
+attackTypes: [data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Geoplin nennt weder die Art des Angriffs noch den Zeitpunkt, Art und
+      Umfang der Daten oder eine Forderung. Die Einordnung als wahrscheinlicher
+      Ransomware-Angriff, die mutmaßliche Forderung von 6,8 Millionen Euro und
+      die Angabe, die Daten umfassten Berichten zufolge Beschäftigtendaten,
+      vertrauliche interne Dokumente und Finanzdaten, stammen aus dem
+      Lagebericht von CERT-EU.
+    en: >-
+      Geoplin states neither the type of attack nor its time, the type and
+      volume of the data or any demand. The classification as a likely
+      ransomware attack, the alleged demand of 6.8 million euros and the
+      statement that the data reportedly includes employee data, confidential
+      internal documents and financial data come from the CERT-EU threat
+      brief.
+sources:
+  - title: "Kibernetski varnostni incident omejenega obsega"
+    publisher: Geoplin
+    url: https://www.geoplin.si/sl/novice-in-porocila/kibernetski-varnostni-incident-omejenega-obsega
+    kind: organization
+    publishedOn: "2026-01-29"
+    accessedOn: "2026-12-13"
+  - title: "Cyber Brief 26-02 - January 2026"
+    publisher: CERT-EU
+    url: https://cert.europa.eu/publications/threat-intelligence/cb26-02/
+    kind: authority
+    publishedOn: "2026-02-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

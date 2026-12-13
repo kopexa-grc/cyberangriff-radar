@@ -1,0 +1,70 @@
+id: 2026-08-04-bundesamt-fuer-informatik-und-telekommunikation
+organization: bundesamt-fuer-informatik-und-telekommunikation
+title:
+  de: Cyberangriff auf SharePoint-Server der Schweizer Bundesverwaltung
+  en: Cyberattack on SharePoint servers of the Swiss federal administration
+summary:
+  de: >-
+    Die Schweizer Bundesverwaltung teilte am 4. August 2026 mit, dass die vom
+    Bundesamt für Informatik und Telekommunikation (BIT) betriebenen
+    SharePoint-Server Ziel eines Cyberangriffs wurden. Sicherheitsfachleute
+    hatten am 28. Juli 2026 Auffälligkeiten festgestellt. Nach Angaben der
+    Mitteilung sind rund 200 Konten betroffen, darunter Benutzer- und
+    technische Konten; der Angriff wurde mutmaßlich durch die Ausnutzung von
+    Schwachstellen in SharePoint ermöglicht, die Microsoft Mitte Juli bekannt
+    gegeben hatte. Anzeichen für einen Abfluss von Daten gibt es laut
+    Mitteilung bislang nicht. Das BIT blockierte den Zugriff auf SharePoint
+    über das Internet, setzte die Passwörter zurück und setzt die betroffenen
+    Server neu auf.
+  en: >-
+    The Swiss federal administration announced on 4 August 2026 that the
+    SharePoint servers operated by the Federal Office of Information
+    Technology, Systems and Telecommunication (FOITT) had been the target of a
+    cyberattack. Security specialists had noticed anomalies on 28 July 2026.
+    According to the announcement, about 200 accounts are affected, including
+    user and technical accounts; the attack was presumably made possible by
+    the exploitation of vulnerabilities in SharePoint that Microsoft had
+    disclosed in mid-July. According to the announcement, there are so far no
+    signs that data was exfiltrated. The office blocked access to SharePoint
+    via the internet, reset the passwords and is rebuilding the affected
+    servers.
+disclosedOn: "2026-08-04"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Mitteilung nennt rund 200 betroffene Konten; die Zahl ist gerundet
+      und gibt den Stand vom 4. August 2026 wieder. Die Ausnutzung der
+      SharePoint-Schwachstellen bezeichnet die Mitteilung als mutmaßlich. Den
+      Zeitpunkt des Angriffs nennt sie nicht, nur die Feststellung von
+      Auffälligkeiten am 28. Juli 2026. Wer hinter dem Angriff steht, ist laut
+      Netzwoche unbekannt.
+    en: >-
+      The announcement states about 200 affected accounts; the figure is
+      rounded and reflects the status on 4 August 2026. The announcement
+      describes the exploitation of the SharePoint vulnerabilities as
+      presumed. It does not give the time of the attack, only the detection of
+      anomalies on 28 July 2026. According to Netzwoche, it is unknown who is
+      behind the attack.
+sources:
+  - title: "Cyberangriff auf SharePoint-Server"
+    publisher: Schweizerische Bundesverwaltung (admin.ch)
+    url: https://www.admin.ch/de/newnsb/1CjmpBBHQaMV82PjKEpcL
+    kind: organization
+    publishedOn: "2026-08-04"
+    accessedOn: "2026-12-13"
+  - title: "Swiss IT agency hacked, 200 accounts compromised, SharePoint vulns suspected"
+    publisher: The Record
+    url: https://therecord.media/swiss-bit-foitt-hacked-possibly-sharepoint-vulnerabilities
+    kind: media
+    publishedOn: "2026-08-04"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf Sharepoint-Server des Bundes"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-08-05/cyberangriff-auf-sharepoint-server-des-bundes
+    kind: media
+    publishedOn: "2026-08-05"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

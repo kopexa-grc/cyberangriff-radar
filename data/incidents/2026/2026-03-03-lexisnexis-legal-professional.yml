@@ -1,0 +1,75 @@
+id: 2026-03-03-lexisnexis-legal-professional
+organization: lexisnexis-legal-professional
+title:
+  de: Unbefugter Zugriff auf Server mit Altdaten von LexisNexis Legal & Professional
+  en: Unauthorized access to servers holding legacy data of LexisNexis Legal & Professional
+summary:
+  de: >-
+    LexisNexis Legal & Professional bestätigte am 3. März 2026 laut The Record,
+    dass ein Angreifer auf eine begrenzte Zahl von Servern zugegriffen hat,
+    nachdem Unbekannte Daten in einem kriminellen Forum veröffentlicht hatten.
+    Nach Angaben des Unternehmens enthielten die Server überwiegend veraltete
+    Daten aus der Zeit vor 2020, darunter Kundennamen, Benutzerkennungen,
+    geschäftliche Kontaktdaten, IP-Adressen von Umfrageteilnehmern und
+    Support-Tickets. Sozialversicherungsnummern, Finanzdaten und Suchanfragen
+    von Kunden waren demnach nicht enthalten. Das Unternehmen hält den Vorfall
+    für eingedämmt, sieht keine Hinweise auf Auswirkungen auf seine Produkte
+    und Dienste und hat nach eigenen Angaben die Strafverfolgungsbehörden sowie
+    betroffene Kunden informiert.
+  en: >-
+    According to The Record, LexisNexis Legal & Professional confirmed on 3
+    March 2026 that an attacker had accessed a limited number of servers, after
+    unknown persons had published data on a criminal forum. According to the
+    company, the servers contained mostly legacy data from before 2020,
+    including customer names, user IDs, business contact information, IP
+    addresses of survey respondents and support tickets. Social Security
+    numbers, financial data and customer search queries were not included,
+    the company said. The company believes the matter is contained, sees no
+    evidence of an impact on its products and services and says it has informed
+    law enforcement and affected customers.
+disclosedOn: "2026-03-03"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen bestätigte laut The Record, dass die veröffentlichten
+      Daten echt sind und aus dem Vorfall stammen. Die Angreifer behaupten laut
+      SecurityWeek, mehr als 2 GB Daten mit Millionen Datensätzen und
+      personenbezogenen Daten von 400.000 Personen entwendet, eine
+      React2Shell-Schwachstelle und unzureichend gesicherte AWS-Instanzen
+      ausgenutzt und das Unternehmen erfolglos erpresst zu haben; diese Angaben
+      bestätigte das Unternehmen nicht. Der Angriff fand nach Darstellung der
+      Angreifer in der Woche vor der Veröffentlichung statt. Kaseya nennt die
+      Gruppe Fulcrumsec als Urheberin der Behauptung.
+    en: >-
+      According to The Record, the company confirmed that the published data is
+      genuine and stems from the incident. According to SecurityWeek, the
+      attackers claim to have stolen more than 2 GB of data with millions of
+      records and personal information on 400,000 people, to have exploited a
+      React2Shell vulnerability and improperly secured AWS instances, and to
+      have unsuccessfully extorted the company; the company did not confirm
+      these statements. According to the attackers, the attack took place in
+      the week before the publication. Kaseya names the group Fulcrumsec as the
+      source of the claim.
+sources:
+  - title: "LexisNexis says hackers accessed legacy data in contained breach"
+    publisher: The Record
+    url: https://therecord.media/lexisnexis-says-hackers-accessed-legacy-data
+    kind: media
+    publishedOn: "2026-03-03"
+    accessedOn: "2026-12-13"
+  - title: "New LexisNexis Data Breach Confirmed After Hackers Leak Files"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/new-lexisnexis-data-breach-confirmed-after-hackers-leak-files/
+    kind: media
+    publishedOn: "2026-03-04"
+    accessedOn: "2026-12-13"
+  - title: "Die Woche in den Nachrichten zu Datenschutzverletzungen: 11. März 2026"
+    publisher: Kaseya
+    url: https://www.kaseya.com/de/blog/the-week-in-breach-news-03-11-26/
+    kind: media
+    publishedOn: "2026-03-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,80 @@
+id: 2026-09-19-lmu-muenchen
+organization: lmu-muenchen
+title:
+  de: Unbefugter Zugriff auf Immatrikulationsdaten von Studierenden
+  en: Unauthorized access to student enrolment data
+summary:
+  de: >-
+    Die Ludwig-Maximilians-Universität München teilte am 19. September 2026
+    mit, dass ein unbefugter Angreifer auf Stammdaten zu Immatrikulationen in
+    einem ihrer IT-Systeme zugegriffen hat; die Universität geht davon aus,
+    dass die Daten auch abgerufen wurden. Nach Angaben der Universität wurde
+    der Vorfall am 16. September 2026 festgestellt, der betroffene Server vom
+    Netz getrennt und die Immatrikulation bis zum 22. September unterbrochen.
+    Am 28. September 2026 nannte die Universität ca. 600.000 betroffene
+    Datensätze aktueller und ehemaliger Studierender aus einem Zeitraum von
+    ca. 50 Jahren. Betroffen sind Stamm- und Immatrikulationsdaten, ab dem
+    Jahr 2005 teilweise auch Bankdaten. Hinweise auf eine Veröffentlichung
+    oder einen Missbrauch der Daten lagen der Universität nicht vor.
+  en: >-
+    Ludwig-Maximilians-Universität München announced on 19 September 2026 that
+    an unauthorized attacker had accessed enrolment master data in one of its
+    IT systems; the university assumes that the data was also retrieved.
+    According to the university, the incident was identified on 16 September
+    2026, the affected server was disconnected from the network and enrolment
+    was interrupted until 22 September. On 28 September 2026, the university
+    stated that about 600,000 records of current and former students from a
+    period of about 50 years are affected. Master and enrolment data are
+    affected, and from 2005 onwards in part also bank details. The university
+    had no indications that the data had been published or misused.
+disclosedOn: "2026-09-19"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Universität nennt ca. 600.000 Datensätze; die Zahl ist gerundet,
+      eine Personenzahl nennt sie nicht. Zu Beginn und Dauer des Zugriffs
+      machte die Universität keine abschließenden Angaben. Je nach Einzelfall
+      können auch Krankenversicherungsnummer, BAföG-Nummer, Angaben zum
+      Studienverlauf, zu früheren Abschlüssen und zu Beurlaubungsgründen
+      betroffen sein. Passwörter und Prüfungsinformationen sind nach Angaben
+      der Universität nicht betroffen. Der Studienbetrieb war laut Universität
+      nicht beeinträchtigt; weitere Systeme wurden vorsorglich
+      heruntergefahren.
+    en: >-
+      The university states about 600,000 records; the figure is rounded, and
+      it gives no number of persons. The university gave no conclusive
+      information on the start and duration of the access. Depending on the
+      individual case, health insurance number, BAföG number, information on
+      the course of studies, on earlier degrees and on reasons for leave of
+      absence may also be affected. According to the university, passwords and
+      examination information are not affected. According to the university,
+      teaching was not impaired; further systems were shut down as a
+      precaution.
+sources:
+  - title: "Information über einen Datenschutzvorfall"
+    publisher: Ludwig-Maximilians-Universität München
+    url: https://www.lmu.de/de/newsroom/newsuebersicht/news/information-ueber-einen-datenschutzvorfall-f446c16e.html
+    kind: organization
+    publishedOn: "2026-09-19"
+    accessedOn: "2026-12-13"
+  - title: "Fragen zum Datenschutzvorfall"
+    publisher: Ludwig-Maximilians-Universität München
+    url: https://www.lmu.de/de/newsroom/newsuebersicht/news/fragen-zum-datenschutzvorfall-b4a040bd.html
+    kind: organization
+    publishedOn: "2026-09-28"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf LMU München: Daten von Studierenden abgeflossen"
+    publisher: heise online
+    url: https://www.heise.de/news/Cyberangriff-auf-LMU-Muenchen-Daten-von-Studierenden-abgeflossen-11459343.html
+    kind: media
+    publishedOn: "2026-09-20"
+    accessedOn: "2026-12-13"
+  - title: "LMU München: Daten von 600.000 Studierenden abgeflossen"
+    publisher: heise online
+    url: https://www.heise.de/news/LMU-Muenchen-Daten-von-600-000-Studierenden-abgeflossen-11470683.html
+    kind: media
+    publishedOn: "2026-09-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

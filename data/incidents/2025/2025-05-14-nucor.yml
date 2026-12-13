@@ -1,0 +1,53 @@
+id: 2025-05-14-nucor
+organization: nucor
+title:
+  de: Unbefugter Zugriff auf IT-Systeme und vorübergehender Produktionsstopp
+  en: Unauthorized access to IT systems and temporary production halt
+summary:
+  de: >-
+    Der Stahlhersteller Nucor machte am 14. Mai 2025 in einer Meldung an die
+    US-Börsenaufsicht SEC einen Cybersicherheitsvorfall mit unbefugtem Zugriff
+    Dritter auf bestimmte IT-Systeme bekannt. Nach Angaben des Unternehmens
+    wurden möglicherweise betroffene Systeme vorsorglich vom Netz genommen und
+    bestimmte Produktionsabläufe an verschiedenen Standorten vorübergehend
+    angehalten. Nucor schaltete externe Cybersicherheitsexperten ein und
+    informierte die Bundesstrafverfolgungsbehörden. Zum Zeitpunkt der Meldung
+    wurden die betroffenen Abläufe nach Unternehmensangaben wieder angefahren.
+  en: >-
+    On 14 May 2025, the steel manufacturer Nucor disclosed in a filing with
+    the US Securities and Exchange Commission a cybersecurity incident
+    involving unauthorized third-party access to certain IT systems. According
+    to the company, potentially affected systems were proactively taken
+    offline and certain production operations at various locations were
+    temporarily halted. Nucor engaged external cybersecurity experts and
+    notified federal law enforcement authorities. At the time of the filing,
+    the company said it was in the process of restarting the affected
+    operations.
+disclosedOn: "2025-05-14"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Meldung nennt weder den Zeitpunkt der Entdeckung noch die Art des
+      Angriffs, die betroffenen Standorte oder die Dauer des Produktionsstopps.
+      Zu Daten macht sie keine Angaben.
+    en: >-
+      The filing states neither the time of detection nor the type of attack,
+      the affected locations or the duration of the production halt. It makes
+      no statement about data.
+sources:
+  - title: "Form 8-K, Item 1.05 Material Cybersecurity Incidents"
+    publisher: Nucor Corporation (SEC EDGAR)
+    url: https://www.sec.gov/Archives/edgar/data/73309/000119312525119311/d795264d8k.htm
+    kind: organization
+    publishedOn: "2025-05-14"
+    accessedOn: "2026-12-13"
+  - title: "Steelmaker Nucor Shuts Down Some Output After Cyberattack (1)"
+    publisher: Bloomberg Law
+    url: https://news.bloomberglaw.com/privacy-and-data-security/steelmaker-nucor-shuts-down-some-output-after-cyberattack-1
+    kind: media
+    publishedOn: "2025-05-14"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

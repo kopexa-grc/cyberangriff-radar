@@ -1,0 +1,52 @@
+id: 2026-04-23-fraport
+organization: fraport
+title:
+  de: Unbefugte Zugriffe auf Kundenkonten mit andernorts gestohlenen Passwörtern
+  en: Unauthorized access to customer accounts using passwords stolen elsewhere
+summary:
+  de: >-
+    Fraport informierte Kunden laut Borns IT- und Windows-Blog in einer auf
+    den 23. April 2026 datierten Benachrichtigung darüber, dass es zwischen
+    dem 22. März und dem 17. April 2026 in Einzelfällen zu unbefugten
+    Zugriffen auf Kundenkonten gekommen sein könnte. Demnach verwendeten
+    Dritte Passwörter, die aus anderen Quellen gestohlen worden waren.
+    Möglicherweise betroffen sind Name, Geburtsdatum, Kontaktdaten,
+    Miles-&-More-Kartennummer, Bestellhistorie des Onlineshops und
+    Parkbuchungen; Zahlungsdaten sind laut der Benachrichtigung nicht
+    betroffen. Der Blog stützt sich auf die von einem Leser übermittelte
+    Benachrichtigung.
+  en: >-
+    According to Borns IT- und Windows-Blog, Fraport informed customers in a
+    notification dated 23 April 2026 that unauthorized access to customer
+    accounts may have occurred in individual cases between 22 March and 17
+    April 2026. According to the notification, third parties used passwords
+    that had been stolen from other sources. Name, date of birth, contact
+    details, Miles & More card number, order history of the online shop and
+    parking bookings may be affected; according to the notification, payment
+    data is not affected. The blog relies on the notification passed on by a
+    reader.
+disclosedOn: "2026-04-23"
+occurred:
+  from: "2026-03-22"
+  to: "2026-04-17"
+attackTypes: [account-takeover]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      Die Benachrichtigung spricht von Einzelfällen; eine Zahl betroffener
+      Konten nennt die Quelle nicht. Eine eigene öffentliche Mitteilung von
+      Fraport lag nicht vor.
+    en: >-
+      The notification speaks of individual cases; the source does not give a
+      number of affected accounts. No public statement by Fraport itself was
+      available.
+sources:
+  - title: "Sicherheitsvorfälle und -Warnungen der Woche: ANTS, Großbritannien, Fraport, Rituals usw."
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/04/24/sicherheitsvorfaelle-und-warnungen-der-woche-ants-bitwarden-fraport-usw/
+    kind: media
+    publishedOn: "2026-04-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

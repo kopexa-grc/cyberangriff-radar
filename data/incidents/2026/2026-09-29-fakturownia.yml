@@ -1,0 +1,82 @@
+id: 2026-09-29-fakturownia
+organization: fakturownia
+title:
+  de: Unbefugter Zugriff auf die Systeme der Rechnungsplattform Fakturownia
+  en: Unauthorized access to the systems of the invoicing platform Fakturownia
+summary:
+  de: >-
+    Der polnische Anbieter der Rechnungsplattform Fakturownia teilte am 29.
+    September 2026 mit, am 28. September 2026 einen unbefugten Zugriff auf
+    seine Server entdeckt zu haben. Nach Angaben des Unternehmens dauerte der
+    Zugriff vom 27. September 2026, etwa 3:20 Uhr, bis zum 28. September
+    2026, etwa 17:45 Uhr; eine unbefugte Person nutzte eine Lücke im System
+    und kopierte einen großen Teil der Datenbank auf eigene Server. Betroffen
+    sind unter anderem Firmen- und Nutzerdaten, Passwort-Hashes, API-Token
+    und Integrationsschlüssel sowie Daten zu Geschäftspartnern und
+    Rechnungen. Der Vorfall betrifft nach Angaben des Unternehmens jedes
+    Konto. Fakturownia meldete ihn am 29. September 2026 der
+    Datenschutzbehörde UODO, CERT Polska und der Polizei. Laut eWatchers ist
+    auch die französische Plattform VosFactures.fr der Tochtergesellschaft
+    Factuali betroffen.
+  en: >-
+    The Polish provider of the invoicing platform Fakturownia announced on 29
+    September 2026 that it had detected unauthorized access to its servers on
+    28 September 2026. According to the company, the access lasted from 27
+    September 2026, about 3:20 a.m., to 28 September 2026, about 5:45 p.m.;
+    an unauthorized person exploited a gap in the system and copied a large
+    part of the database to their own servers. Among other things, company
+    and user data, password hashes, API tokens and integration keys as well
+    as data on contractors and invoices are affected. According to the
+    company, the incident concerns every account. Fakturownia reported it on
+    29 September 2026 to the data protection authority UODO, CERT Polska and
+    the police. According to eWatchers, the French platform VosFactures.fr of
+    the subsidiary Factuali is also affected.
+disclosedOn: "2026-09-29"
+occurred:
+  from: "2026-09-27"
+  to: "2026-09-28"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Gesamtzahl der betroffenen Konten oder Personen nennt das
+      Unternehmen nicht. Bei etwa 2.250 Konten wurden nach Angaben des
+      Unternehmens alle im System verfügbaren Daten der Jahre 2022 bis 2026
+      kopiert; bei den übrigen Konten ist der Umfang geringer. Nicht
+      betroffen sind laut Fakturownia KSeF-Zertifikate, Zugangsdaten zu
+      Banken und Zahlungskartendaten. Nach Kenntnis des Unternehmens wurden
+      die Daten bis zum 1. Oktober 2026 nicht veröffentlicht. Die Angabe zur
+      ausgenutzten Lücke stammt aus der ersten Fassung der Mitteilung vom 29.
+      September 2026; laut eWatchers nennt die französische Plattform den
+      Mechanismus zur Erzeugung von PDF-Dateien aus Rechnungsvorlagen.
+    en: >-
+      The company does not give a total number of affected accounts or
+      people. According to the company, for about 2,250 accounts all data
+      available in the system for the years 2022 to 2026 was copied; for the
+      remaining accounts the scope is smaller. According to Fakturownia, KSeF
+      certificates, bank login credentials and payment card data are not
+      affected. To the company's knowledge, the data had not been published
+      as of 1 October 2026. The statement on the exploited gap comes from the
+      first version of the notice of 29 September 2026; according to
+      eWatchers, the French platform names the mechanism for generating PDF
+      files from invoice templates.
+related:
+  - organization: factuali
+    role: subsidiary
+sources:
+  - title: "Incydent bezpieczeństwa w Fakturowni"
+    publisher: Fakturownia
+    url: https://fakturownia.pl/incydent
+    kind: organization
+    publishedOn: "2026-09-29"
+    accessedOn: "2026-12-13"
+  - title: "FACTUALI – La plateforme agréée de facturation électronique VosFactures.fr compromise"
+    publisher: eWatchers
+    url: https://ewatchers.org/info/2026-09-29-factuali-la-plateforme-agreee-de-facturation-electronique-vosfactures-fr-compromise-261
+    kind: media
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

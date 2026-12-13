@@ -1,0 +1,85 @@
+id: 2026-02-18-dgfip
+organization: dgfip
+title:
+  de: Unbefugter Zugriff auf das französische Bankkontenregister FICOBA
+  en: Unauthorized access to the French bank account register FICOBA
+summary:
+  de: >-
+    Das französische Wirtschaftsministerium teilte am 18. Februar 2026 mit,
+    dass ein Angreifer seit Ende Januar 2026 unbefugt auf einen Teil des
+    nationalen Bankkontenregisters FICOBA zugegriffen hat, das die
+    Generaldirektion für öffentliche Finanzen (DGFiP) führt. Nach Angaben des
+    Ministeriums nutzte er die Zugangsdaten eines Beamten, der im Rahmen des
+    Informationsaustauschs zwischen Ministerien Zugriff hatte. Betroffen sind
+    laut Mitteilung Bankverbindungen (RIB/IBAN), die Identität der
+    Kontoinhaber und Adressen zu rund 1,2 Millionen Konten. Der Zugriff wurde
+    nach der Entdeckung eingeschränkt. Das Ministerium meldete den Vorfall der
+    Datenschutzbehörde CNIL, erstattete Strafanzeige und kündigte an, die
+    Betroffenen einzeln zu informieren.
+  en: >-
+    The French Ministry of the Economy announced on 18 February 2026 that,
+    from the end of January 2026, an attacker had gained unauthorized access
+    to part of the national bank account register FICOBA, which is kept by the
+    Directorate General of Public Finances (DGFiP). According to the ministry,
+    the attacker used the credentials of a civil servant who had access as
+    part of the exchange of information between ministries. According to the
+    press release, bank details (RIB/IBAN), the identity of the account
+    holders and addresses relating to about 1.2 million accounts are affected.
+    Access was restricted after the discovery. The ministry reported the
+    incident to the data protection authority CNIL, filed a criminal complaint
+    and announced that those affected would be informed individually.
+disclosedOn: "2026-02-18"
+occurred:
+  from: "2026-01"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Ministerium schreibt, der Vorfall betreffe voraussichtlich 1,2
+      Millionen Konten ("concernerait"); die Zahl ist gerundet und bezieht
+      sich auf Konten, nicht auf Personen. Die Mitteilung spricht von
+      eingesehenen und aus der Datenbank extrahierten Daten, ohne deren Umfang
+      zu nennen. Kontostände und Kontobewegungen sind über das Register laut
+      The Record nicht einsehbar. Die am 13. Dezember 2026 abgerufene Fassung
+      der Mitteilung erklärt, die Steuer-Identifikationsnummer sei nicht
+      eingesehen worden; The Record, SecurityWeek und heise online berichteten
+      am 19. Februar 2026, in einigen Fällen sei auch sie betroffen.
+    en: >-
+      The ministry writes that the incident is expected to concern 1.2 million
+      accounts ("concernerait"); the figure is rounded and refers to accounts,
+      not to people. The press release speaks of data consulted and extracted
+      from the database without stating its volume. According to The Record,
+      account balances and transactions cannot be viewed through the register.
+      The version of the press release retrieved on 13 December 2026 states
+      that the tax identification number was not consulted; The Record,
+      SecurityWeek and heise online reported on 19 February 2026 that in some
+      cases it was affected as well.
+sources:
+  - title: "Accès illégitimes au fichier national des comptes bancaires (FICOBA)"
+    publisher: Ministère de l'Économie et des Finances
+    url: https://presse.economie.gouv.fr/acces-illegitimes-au-fichier-national-des-comptes-bancaires-ficoba/
+    kind: organization
+    publishedOn: "2026-02-18"
+    accessedOn: "2026-12-13"
+  - title: "Attackers breach France's national bank account database"
+    publisher: The Record
+    url: https://therecord.media/attackers-breach-france-national-bank-account-database
+    kind: media
+    publishedOn: "2026-02-19"
+    accessedOn: "2026-12-13"
+  - title: "French Government Says 1.2 Million Bank Accounts Exposed in Breach"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/french-government-says-1-2-million-bank-accounts-exposed-in-breach/
+    kind: media
+    publishedOn: "2026-02-19"
+    accessedOn: "2026-12-13"
+  - title: "France: Attackers accessed data from 1.2 million bank accounts"
+    publisher: heise online
+    url: https://www.heise.de/en/news/France-Attackers-accessed-data-from-1-2-million-bank-accounts-11182568.html
+    kind: media
+    publishedOn: "2026-02-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

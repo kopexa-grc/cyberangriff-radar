@@ -1,0 +1,65 @@
+id: 2026-04-01-cisco
+organization: cisco
+title:
+  de: Unbefugter Zugriff auf die interne Entwicklungsumgebung und Diebstahl von Quellcode
+  en: Unauthorized access to the internal development environment and theft of source code
+summary:
+  de: >-
+    Laut einem Bericht von BleepingComputer, den Borns IT- und Windows-Blog am
+    1. April 2026 wiedergab, drangen Angreifer in die interne
+    Entwicklungsumgebung von Cisco ein und stahlen Quellcode von Cisco und von
+    dessen Kunden. Der Zugriff gelang den Berichten zufolge über Zugangsdaten,
+    die beim Lieferkettenangriff auf den Open-Source-Schwachstellenscanner
+    Trivy über eine bösartige GitHub Action gestohlen worden waren. Nach dem
+    Wochenrückblick von Kaseya wurden zudem mehrere AWS-Schlüssel gestohlen und
+    für unbefugte Aktivitäten in einer begrenzten Anzahl von AWS-Konten von
+    Cisco verwendet. Cisco isolierte den Berichten zufolge die betroffenen
+    Systeme, leitete die Neuinstallation der Betriebssysteme ein und begann,
+    Zugangsdaten zu ändern. Eine eigene Stellungnahme von Cisco liegt in den
+    ausgewerteten Quellen nicht vor.
+  en: >-
+    According to a report by BleepingComputer, relayed by Borns IT- und
+    Windows-Blog on 1 April 2026, attackers entered Cisco's internal
+    development environment and stole source code belonging to Cisco and its
+    customers. According to the reports, access was gained through credentials
+    stolen via a malicious GitHub Action in the supply-chain attack on the
+    open-source vulnerability scanner Trivy. According to Kaseya's weekly
+    review, several AWS keys were also stolen and used for unauthorized
+    activity in a limited number of Cisco's AWS accounts. According to the
+    reports, Cisco isolated the affected systems, started reinstalling the
+    operating systems and began changing credentials. The evaluated sources
+    contain no statement by Cisco itself.
+disclosedOn: "2026-04-01"
+attackTypes: [unauthorized-access, supply-chain, data-breach]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Quellen nennen weder den Zeitpunkt des Angriffs noch den Umfang des
+      gestohlenen Quellcodes oder die Zahl der AWS-Schlüssel und -Konten.
+      Betroffen waren laut Kaseya mehrere Systeme, darunter Entwickler- und
+      Labor-Arbeitsplätze. Laut Borns IT- und Windows-Blog reklamiert die
+      Gruppe ShinyHunters den Angriff für sich; eine Bestätigung dafür nennen
+      die Quellen nicht.
+    en: >-
+      The sources state neither the time of the attack nor the volume of the
+      stolen source code or the number of AWS keys and accounts. According to
+      Kaseya, several systems were affected, including developer and lab
+      workstations. According to Borns IT- und Windows-Blog, the group
+      ShinyHunters claims the attack; the sources give no confirmation of
+      this.
+sources:
+  - title: "Absturz oder Kernschmelze: Cisco Source Code gestohlen; Anthropic Claude Code geleakt; ChatGPT-Schwachstelle etc."
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/04/01/absturz-oder-kernschmelze-cisco-source-code-gestohlen-anthropic-claude-code-geleakt-chatgpt-0-click-schwachstelle-etc/
+    kind: media
+    publishedOn: "2026-04-01"
+    accessedOn: "2026-12-13"
+  - title: "Die Woche in den Nachrichten zu Datenschutzverletzungen 8. April 2026"
+    publisher: Kaseya
+    url: https://www.kaseya.com/de/blog/the-week-in-breach-news-04-08-26/
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

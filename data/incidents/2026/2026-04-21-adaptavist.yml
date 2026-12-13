@@ -1,0 +1,62 @@
+id: 2026-04-21-adaptavist
+organization: adaptavist
+title:
+  de: Unbefugter Zugriff auf Systeme mit gestohlenen Zugangsdaten
+  en: Unauthorized access to systems using stolen credentials
+summary:
+  de: >-
+    The Adaptavist Group teilte in einem Schreiben an Kunden mit, Ende März
+    2026 einen IT-Sicherheitsvorfall entdeckt zu haben, bei dem ein unbefugter
+    Dritter mit gestohlenen Zugangsdaten auf einige Systeme zugriff. Nach
+    Angaben des Unternehmens enthielten die Systeme übliche Geschäftsdaten wie
+    geschäftliche Kontaktdaten, Verträge und Vertraulichkeitsvereinbarungen;
+    Hinweise auf einen Zugriff auf weitere personenbezogene Daten von Kunden
+    oder Partnern gebe es derzeit nicht. Laut The Register vom 21. April 2026
+    behauptet die Ransomware-Gruppe The Gentlemen, unter anderem
+    Hunderttausende Kundendatensätze und Quellcode erbeutet zu haben. Das
+    Unternehmen warnte zudem, dass ein unbekannter Dritter in seinem Namen
+    irreführende Nachrichten zu dem Vorfall an Kunden und Partner verschickt
+    hat.
+  en: >-
+    The Adaptavist Group said in a letter to customers that it had discovered
+    an IT security incident in late March 2026 in which an unauthorized third
+    party used stolen credentials to access some of its systems. According to
+    the company, the systems contained typical business data such as business
+    contact information, contracts and non-disclosure agreements; there is
+    currently no evidence that other personal data of customers or partners
+    was accessed. According to The Register of 21 April 2026, the ransomware
+    group The Gentlemen claims to have obtained, among other things, hundreds
+    of thousands of customer records and source code. The company also warned
+    that an unknown third party had sent misleading messages about the
+    incident to customers and partners while impersonating it.
+disclosedOn: "2026-04-21"
+attackTypes: [unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  note:
+    de: >-
+      Zahlen nennt das Unternehmen nicht. Die Angaben der Gruppe The Gentlemen
+      zum Umfang stammen von deren Leak-Seite und sind laut The Register nicht
+      bestätigt; das Schreiben des Unternehmens nennt weder die Gruppe noch
+      Ransomware. Das Schreiben trägt den Stand 28. April 2026; das Datum der
+      Erstveröffentlichung nennt es nicht.
+    en: >-
+      The company gives no figures. The statements by the group The Gentlemen
+      about the scope come from its leak site and, according to The Register,
+      are unverified; the company's letter mentions neither the group nor
+      ransomware. The letter is marked as last updated on 28 April 2026 and
+      does not give the date of first publication.
+sources:
+  - title: "Security incident March 2026"
+    publisher: The Adaptavist Group
+    url: https://www.theadaptavistgroup.com/letters/april-2026
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Adaptavist Group breach spawns imposter emails as ransomware crew claims mega-haul"
+    publisher: The Register
+    url: https://www.theregister.com/2026/04/21/adaptavist_group_breach_spawns_impostor/
+    kind: media
+    publishedOn: "2026-04-21"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

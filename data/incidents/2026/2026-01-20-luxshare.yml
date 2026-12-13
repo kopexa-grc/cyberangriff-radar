@@ -1,0 +1,64 @@
+id: 2026-01-20-luxshare
+organization: luxshare
+title:
+  de: Behaupteter Ransomware-Angriff auf den Auftragsfertiger Luxshare
+  en: Claimed ransomware attack on the contract manufacturer Luxshare
+summary:
+  de: >-
+    Die Erpressergruppe RansomHouse führte den chinesischen Auftragsfertiger
+    Luxshare Precision Industry auf ihrer Leak-Seite im Darknet als Opfer auf,
+    wie Hackread am 20. Januar 2026 berichtete. Die Gruppe behauptet, Zugriff
+    auf 3D-CAD-Modelle, PCB-Designdateien und interne Dokumentation zu haben,
+    und nennt Kunden wie Apple, Nvidia, Meta und Qualcomm. Laut heise online
+    vom 23. Januar 2026 erwähnen die veröffentlichten Auszüge Apple-Produkte im
+    Zusammenhang mit einem Reparaturprojekt, das von 2019 bis 2025 gelaufen
+    sein soll. Weder Luxshare noch Apple hatten sich laut heise online zu der
+    Behauptung geäußert; Hackread bezeichnete den Vorfall als nicht
+    verifiziert.
+  en: >-
+    The extortion group RansomHouse listed the Chinese contract manufacturer
+    Luxshare Precision Industry as a victim on its dark web leak site, as
+    Hackread reported on 20 January 2026. The group claims to have access to
+    3D CAD models, PCB design files and internal documentation, and names
+    customers such as Apple, Nvidia, Meta and Qualcomm. According to heise
+    online of 23 January 2026, the published excerpts mention Apple products
+    in connection with a repair project said to have run from 2019 to 2025.
+    According to heise online, neither Luxshare nor Apple had commented on the
+    claim; Hackread described the incident as unverified.
+disclosedOn: "2026-01-20"
+attackTypes: [ransomware, data-breach]
+status: claimed
+impact:
+  note:
+    de: >-
+      Alle Angaben zu den Daten stammen von den Angreifern; den Umfang nennen
+      die Quellen nicht. Luxshare hat einen Angriff in den geöffneten Quellen
+      nicht bestätigt. Laut Hackread zeigt ein Screenshot der Leak-Seite das
+      Datum 15.12.2025, an dem die Daten nach Darstellung der Gruppe
+      verschlüsselt wurden; die beiden dort genannten Download-Links waren
+      laut Hackread offline. Wann die Gruppe den Eintrag veröffentlichte,
+      nennen die Quellen nicht.
+    en: >-
+      All statements about the data come from the attackers; the sources do
+      not state the volume. In the sources opened, Luxshare has not confirmed
+      an attack. According to Hackread, a screenshot of the leak site shows
+      the date 15/12/2025, on which the data was encrypted according to the
+      group; the two download links given there were offline according to
+      Hackread. The sources do not state when the group published the listing.
+actor:
+  name: RansomHouse
+  attributedBy: RansomHouse (own claim on its leak site), as reported by Hackread
+sources:
+  - title: "RansomHouse Claims Data Breach at Major Apple Contractor Luxshare"
+    publisher: Hackread
+    url: https://hackread.com/ransomhouse-data-breach-apple-contractor-luxshare/
+    kind: media
+    publishedOn: "2026-01-20"
+    accessedOn: "2026-12-13"
+  - title: "Fertiger Luxshare: Ransomware-Gruppe will Apple-Daten erbeutet haben"
+    publisher: heise online
+    url: https://www.heise.de/news/Fertiger-Luxshare-Ransomware-Gruppe-will-Apple-Daten-erbeutet-haben-11151231.html
+    kind: media
+    publishedOn: "2026-01-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

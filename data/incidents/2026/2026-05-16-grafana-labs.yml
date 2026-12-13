@@ -1,0 +1,74 @@
+id: 2026-05-16-grafana-labs
+organization: grafana-labs
+title:
+  de: Unbefugter Zugriff auf die GitHub-Umgebung und Kopie des Quellcodes
+  en: Unauthorized access to the GitHub environment and copying of the source code
+summary:
+  de: >-
+    Grafana Labs teilte laut Cybersecurity Dive am 16. Mai 2026 auf X und
+    LinkedIn mit, dass sich ein Unbefugter mit einem gestohlenen Token Zugriff
+    auf die GitHub-Umgebung des Unternehmens verschafft und den Quellcode
+    heruntergeladen hat. Die Angreifer drohten mit der Veröffentlichung des
+    Codes und forderten ein Lösegeld; Grafana Labs lehnte die Zahlung unter
+    Verweis auf die Empfehlung des FBI ab. Nach Angaben des Unternehmens wurde
+    nicht auf Kundendaten oder personenbezogene Daten zugegriffen, und es gibt
+    keine Hinweise auf Auswirkungen auf Kundensysteme oder den Betrieb. Das
+    Unternehmen erklärte, die Quelle des Zugangsdaten-Lecks gefunden und die
+    betroffenen Zugangsdaten für ungültig erklärt zu haben. Laut Forschern von
+    Sophos reklamierte die Gruppe Coinbase Cartel den Angriff für sich.
+  en: >-
+    According to Cybersecurity Dive, Grafana Labs announced on X and LinkedIn
+    on 16 May 2026 that an unauthorized party had used a stolen token to gain
+    access to the company's GitHub environment and had downloaded the source
+    code. The attackers threatened to publish the code and demanded a ransom;
+    Grafana Labs refused to pay, referring to the recommendation of the FBI.
+    According to the company, no customer data or personal information was
+    accessed, and there is no evidence of an impact on customer systems or
+    operations. The company said it had found the source of the credential
+    leak and invalidated the affected credentials. According to researchers at
+    Sophos, the group Coinbase Cartel claimed the attack.
+disclosedOn: "2026-05-16"
+attackTypes: [unauthorized-access, data-breach]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  ransomPaid: false
+  note:
+    de: >-
+      Den Zeitpunkt des Angriffs, die Dauer des Zugriffs und die Höhe der
+      Forderung nennen die Quellen nicht. Wie die Angreifer an das Token
+      gelangten, erklärte Grafana Labs laut heise online nicht. Das Unternehmen
+      selbst ordnete den Angriff laut The Hacker News keiner Gruppe zu.
+    en: >-
+      The sources do not state the time of the attack, the duration of the
+      access or the amount demanded. According to heise online, Grafana Labs
+      did not explain how the attackers obtained the token. According to The
+      Hacker News, the company itself did not attribute the attack to any
+      group.
+sources:
+  - title: "Grafana Labs says hacker gained access to codebase through leaked token"
+    publisher: Cybersecurity Dive
+    url: https://www.cybersecuritydive.com/news/grafana-labs-says-hacker-gained-access-to-codebase-through-leaked-token/820485/
+    kind: media
+    publishedOn: "2026-05-18"
+    accessedOn: "2026-12-13"
+  - title: "Grafana GitHub Token Breach Led to Codebase Download and Extortion Attempt"
+    publisher: The Hacker News
+    url: https://thehackernews.com/2026/05/grafana-github-token-breach-led-to.html
+    kind: media
+    publishedOn: "2026-05-17"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattack: Attackers copy Grafana source code"
+    publisher: heise online
+    url: https://www.heise.de/en/news/Cyberattack-Attackers-copy-Grafana-source-code-11298745.html
+    kind: media
+    publishedOn: "2026-05-19"
+    accessedOn: "2026-12-13"
+  - title: "Grafana says hackers hit its GitHub environment, demand ransom to prevent codebase release — but it's refusing to pay"
+    publisher: TechRadar
+    url: https://www.techradar.com/pro/security/grafana-says-hackers-hit-its-github-environment-demand-ransom-to-prevent-codebase-release-but-its-refusing-to-pay
+    kind: media
+    publishedOn: "2026-05-18"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

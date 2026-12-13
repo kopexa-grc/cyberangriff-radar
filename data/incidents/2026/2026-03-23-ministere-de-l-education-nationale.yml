@@ -1,0 +1,64 @@
+id: 2026-03-23-ministere-de-l-education-nationale
+organization: ministere-de-l-education-nationale
+title:
+  de: Unbefugter Zugriff auf das Personalsystem COMPAS des französischen Bildungsministeriums
+  en: Unauthorized access to the COMPAS staff system of the French Ministry of National Education
+summary:
+  de: >-
+    Laut Medienberichten wurde am 23. März 2026 ein unbefugter Zugriff auf
+    COMPAS bekannt, ein System des französischen Bildungsministeriums zur
+    Personalverwaltung. Der Zugriff erfolgte laut Next am 15. März 2026 über
+    ein übernommenes externes Konto; das Sicherheitszentrum des Ministeriums
+    schlug am Abend des 19. März 2026 Alarm. Das Ministerium bestätigte laut
+    Next, über einen betrügerischen Zugriff auf die Datenbank hinter COMPAS
+    informiert worden zu sein. Abgeflossen sind laut Next Daten von rund
+    243.000 Beschäftigten, darunter Angaben zur Identität, Adressen,
+    Telefonnummern und Abwesenheitszeiten ohne Gesundheitsangaben.
+  en: >-
+    According to media reports, unauthorized access to COMPAS, a staff
+    management system of the French Ministry of National Education, became
+    public on 23 March 2026. According to Next, the access took place on 15
+    March 2026 through a taken-over external account; the ministry's security
+    operations centre raised the alarm on the evening of 19 March 2026.
+    According to Next, the ministry confirmed that it had been alerted to
+    fraudulent access to the database behind COMPAS. According to Next, data
+    of about 243,000 staff members was taken, including identity details,
+    addresses, telephone numbers and periods of absence without health
+    information.
+disclosedOn: "2026-03-23"
+occurred:
+  from: "2026-03-15"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Medien nennen rund 243.000 Beschäftigte, Referendare und verbeamtete
+      Lehrkräfte; die Zahl ist gerundet. IT-Connect nennt den 23. März 2026
+      als Tag des Bekanntwerdens, Next berichtet am 24. März 2026 von einer
+      Bestätigung des Ministeriums am Dienstagmorgen. Laut Next erschien in
+      einem Forum eine Anzeige mit einer Datenprobe. Die Mitteilung des
+      Ministeriums selbst war bei der Prüfung nicht abrufbar.
+    en: >-
+      The media state about 243,000 staff members, trainees and tenured
+      teachers; the figure is rounded. IT-Connect gives 23 March 2026 as the
+      day the incident became public, Next reports on 24 March 2026 that the
+      ministry confirmed it on Tuesday morning. According to Next, a post with
+      a data sample appeared in a forum. The ministry's own notice could not
+      be retrieved during the review.
+sources:
+  - title: "Cyber : vols de données à l'Éducation nationale et à l'Enseignement catholique"
+    publisher: Next
+    url: https://next.ink/230358/cyber-vols-de-donnees-a-leducation-nationale-et-a-lenseignement-catholique/
+    kind: media
+    publishedOn: "2026-03-24"
+    accessedOn: "2026-12-13"
+  - title: "Piratage Éducation nationale : le portail COMPAS piraté, 243 000 enseignants touchés"
+    publisher: IT-Connect
+    url: https://www.it-connect.fr/piratage-education-nationale-le-portail-compas-pirate-243-000-enseignants-touches/
+    kind: media
+    publishedOn: "2026-03-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

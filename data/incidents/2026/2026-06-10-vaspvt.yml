@@ -1,0 +1,63 @@
+id: 2026-06-10-vaspvt
+organization: vaspvt
+title:
+  de: Abgriff von Daten über medizinisches Fachpersonal bei litauischer Akkreditierungsbehörde
+  en: Theft of data on health professionals from Lithuanian accreditation agency
+summary:
+  de: >-
+    Die litauische Gesundheitsministerin Marija Jakubauskienė bestätigte am
+    10. Juni 2026 auf einer Pressekonferenz im Seimas, dass bei der staatlichen
+    Akkreditierungsbehörde für Tätigkeiten im Gesundheitswesen Daten über
+    medizinisches Fachpersonal gestohlen wurden. Laut LRT nutzten die
+    Angreifer in der Zeit von Sonntag auf Montag eine Schwachstelle in der
+    Open-Source-Software Apache Superset aus; der Vorfall wurde in der Nacht
+    auf Dienstag entdeckt und 41 Stunden nach seinem Beginn eingedämmt.
+    Betroffen sind berufliche Daten und Kontaktdaten von Fachkräften. Nach
+    Angaben der Ministerin wurde das Hauptsystem nicht kompromittiert; auch das
+    E-Health-System war laut dem Registerzentrum nicht betroffen. Informiert
+    wurden unter anderem das Nationale Zentrum für Cybersicherheit, die
+    staatliche Datenschutzinspektion und die Generalstaatsanwaltschaft.
+  en: >-
+    Lithuania's health minister Marija Jakubauskienė confirmed at a press
+    conference in the Seimas on 10 June 2026 that data on health professionals
+    had been stolen from the State Health Care Accreditation Agency. According
+    to LRT, the attackers exploited a vulnerability in the open-source
+    software Apache Superset in the period from Sunday to Monday; the incident
+    was detected in the night to Tuesday and contained 41 hours after it
+    began. Professional and contact data of specialists is affected. According
+    to the minister, the main system was not compromised; according to the
+    Centre of Registers, the e-health system was not affected either. Among
+    others, the National Cyber Security Centre, the State Data Protection
+    Inspectorate and the Prosecutor General's Office were informed.
+disclosedOn: "2026-06-10"
+occurred:
+  from: "2026-06"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut LRT wurden mehr als 62.000 Datensätze gestohlen, bei denen es sich
+      um Berichte des betroffenen Teilsystems handelt, darunter Angaben zu
+      rund 156 Administratoren medizinischer Einrichtungen. Neben beruflichen
+      Daten und Kontaktdaten sind Daten zu Qualifizierungen und technische
+      Metadaten des Systems betroffen. Die Bestätigung der Ministerin lag nur
+      in der Wiedergabe durch LRT vor; eine eigene Mitteilung der Behörde
+      konnte nicht eingesehen werden.
+    en: >-
+      According to LRT, more than 62,000 records were stolen, which are
+      reports of the affected subsystem, including information on about 156
+      administrators of medical institutions. Besides professional and contact
+      data, data on qualification training and technical metadata of the
+      system is affected. The minister's confirmation was available only as
+      reproduced by LRT; no notice by the agency itself could be viewed.
+sources:
+  - title: "Из службы по надзору за деятельностью в сфере здравоохранения похищены данные о медиках"
+    publisher: LRT
+    url: https://www.lrt.lt/ru/novosti/17/2956115/iz-sluzhby-po-nadzoru-za-deiatel-nost-iu-v-sfere-zdravookhraneniia-pokhishcheny-dannye-o-medikakh
+    kind: media
+    publishedOn: "2026-06-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

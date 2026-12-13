@@ -1,0 +1,55 @@
+id: 2026-05-07-cyber-power-systems
+organization: cyber-power-systems
+title:
+  de: Unbefugter Zugriff und Verschlüsselung von Serverdaten bei Cyber Power Systems
+  en: Unauthorized access and encryption of server data at Cyber Power Systems
+summary:
+  de: >-
+    Der taiwanische Hersteller von unterbrechungsfreien Stromversorgungen
+    Cyber Power Systems meldete am 7. Mai 2026 in einer Börsenmitteilung
+    einen Cybersicherheitsvorfall. Nach Angaben des Unternehmens verschafften
+    sich unbekannte Angreifer unbefugt Zugriff auf Hosts des Unternehmens und
+    verschlüsselten einen Teil der Serverdaten. Das Unternehmen aktivierte
+    seine Abwehr- und Wiederherstellungsverfahren und zog externe
+    Sicherheitsfirmen und Fachleute hinzu. Es erwartet nach eigener
+    Einschätzung keine wesentlichen Auswirkungen auf Finanzlage und
+    Geschäftsbetrieb.
+  en: >-
+    The Taiwanese maker of uninterruptible power supplies Cyber Power Systems
+    reported a cybersecurity incident in a stock exchange filing on 7 May
+    2026. According to the company, unidentified attackers gained unauthorized
+    access to the company's hosts and encrypted some of the server data. The
+    company activated its defense and recovery procedures and brought in
+    external security firms and experts. By its own assessment, it expects no
+    material impact on its financial condition and business operations.
+disclosedOn: "2026-05-07"
+occurred:
+  from: "2026-05-07"
+attackTypes: [ransomware, unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Börsenmitteilung nennt als Ereignisdatum den 7. Mai 2026. Eine
+      Lösegeldforderung, einen Datenabfluss, die Zahl der betroffenen Systeme
+      und die Angreifer nennt sie nicht. Kaspersky ICS CERT führt den Vorfall
+      mit dem Merkmal Ausfall von IT-Systemen.
+    en: >-
+      The stock exchange filing gives 7 May 2026 as the date of occurrence. It
+      does not mention a ransom demand, a data outflow, the number of affected
+      systems or the attackers. Kaspersky ICS CERT lists the incident with the
+      feature denial of IT systems.
+sources:
+  - title: "Explanation of the Company's cybersecurity incident"
+    publisher: Cyber Power Systems (Taiwan Stock Exchange, Market Observation Post System)
+    url: https://emops.twse.com.tw/server-java/t05sr01_1_e?&isNew=Y&seq_no=1&spoke_time=160511&spoke_date=20260507&co_id=3617
+    kind: organization
+    publishedOn: "2026-05-07"
+    accessedOn: "2026-12-13"
+  - title: "A brief overview of the main incidents in industrial cybersecurity. Q2 2026"
+    publisher: Kaspersky ICS CERT
+    url: https://ics-cert.kaspersky.com/?p=17329
+    kind: researcher
+    publishedOn: "2026-08-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,84 @@
+id: 2026-01-10-eurail
+organization: eurail
+title:
+  de: Unbefugter Zugriff auf Kundendaten von Eurail und Interrail
+  en: Unauthorized access to customer data of Eurail and Interrail
+summary:
+  de: >-
+    Eurail B.V. gab am 10. Januar 2026 eine Sicherheitsverletzung in den
+    eigenen Systemen bekannt, die zu einem unbefugten Zugriff auf Kundendaten
+    führte. Nach Angaben des Unternehmens können Bestell- und
+    Reservierungsdaten mit Identitäts- und Kontaktdaten sowie, soweit
+    angegeben, Passdaten und Angaben zu Mitreisenden betroffen sein. Betroffen
+    sind auch Teilnehmende des Programms DiscoverEU der Europäischen
+    Kommission; die Kommission nennt für sie zusätzlich Ausweiskopien,
+    Bankverbindungen (IBAN) und Gesundheitsdaten. In der aktualisierten
+    Mitteilung vom 13. Februar 2026 erklärte Eurail, dass Daten aus der
+    Datenbank kopiert, im Darknet zum Verkauf angeboten und in einem Auszug
+    auf Telegram veröffentlicht wurden. Die Zahl der Betroffenen nennt das
+    Unternehmen nicht.
+  en: >-
+    On 10 January 2026, Eurail B.V. disclosed a security breach within its own
+    systems that resulted in unauthorized access to customer data. According
+    to the company, order and reservation data with identity and contact
+    details and, where provided, passport details and information about travel
+    companions may be affected. Participants of the European Commission's
+    DiscoverEU programme are also affected; for them the Commission
+    additionally names ID photocopies, bank account references (IBAN) and
+    health data. In its updated release of 13 February 2026, Eurail stated that
+    data was copied from the database, offered for sale on the dark web and
+    published as a sample on Telegram. The company does not state the number
+    of people affected.
+disclosedOn: "2026-01-10"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt keine Quelle; Eurail erklärte, sie werde
+      noch ermittelt. Nach Angaben des Unternehmens speichert Eurail für direkt
+      gekaufte Pässe keine Bank- oder Kartendaten und keine Passkopien. Wie die
+      Angreifer Zugriff erhielten und wann der Zugriff stattfand, nennen die
+      Quellen nicht. Eurail meldete den Vorfall einer Datenschutzbehörde in der
+      EU; laut The Register ist es die niederländische. Die Kommission
+      informierte den Europäischen Datenschutzbeauftragten. Laut The Register
+      wurden Kunden ab dem 13. Januar 2026 per E-Mail informiert.
+    en: >-
+      No source gives a number of people affected; Eurail said it was still
+      being determined. According to the company, Eurail does not store bank
+      or card details or passport copies for passes bought directly. The
+      sources do not state how the attackers gained access or when the access
+      took place. Eurail reported the incident to a data protection authority
+      in the EU; according to The Register it is the Dutch one. The Commission
+      notified the European Data Protection Supervisor. According to The
+      Register, customers were informed by email from 13 January 2026.
+related:
+  - organization: europaeische-kommission
+    role: customer
+sources:
+  - title: "Data security incident (updated release)"
+    publisher: Eurail B.V.
+    url: https://www.interrail.com/en/ni/data-security-incident
+    kind: organization
+    publishedOn: "2026-01-10"
+    accessedOn: "2026-12-13"
+  - title: "UPDATED: Data Security Incident affecting DiscoverEU travellers"
+    publisher: European Commission, European Youth Portal
+    url: https://youth.europa.eu/news/data-security-incident-affecting-discovereu-travellers_en
+    kind: related-party
+    publishedOn: "2026-01-13"
+    accessedOn: "2026-12-13"
+  - title: "Eurail passengers taken for a ride as data breach spills passports, bank details"
+    publisher: The Register
+    url: https://www.theregister.com/2026/01/14/eurail_breach/
+    kind: media
+    publishedOn: "2026-01-14"
+    accessedOn: "2026-12-13"
+  - title: "Cyber Brief 26-02 - January 2026"
+    publisher: CERT-EU
+    url: https://www.cert.europa.eu/publications/threat-intelligence/cb26-02/
+    kind: authority
+    publishedOn: "2026-02-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

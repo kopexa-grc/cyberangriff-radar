@@ -1,0 +1,68 @@
+id: 2026-08-17-sakura-internet
+organization: sakura-internet
+title:
+  de: Unbefugter Zugriff auf Mietserver-Umgebungen und das Vertriebsverwaltungssystem
+  en: Unauthorized access to rental server environments and the sales management system
+summary:
+  de: >-
+    Der japanische Cloud- und Rechenzentrumsanbieter Sakura Internet teilte am
+    17. August 2026 mit, dass Dritte über eine vom Unternehmen verwaltete
+    Umgebung auf einen Teil der Kundenumgebungen seines Mietserver-Dienstes
+    zugegriffen und auf einigen Servern Schadsoftware installiert haben. Nach
+    Angaben des Unternehmens wurde die Auffälligkeit am 9. August 2026
+    entdeckt; unbefugte Anmeldungen betrafen 583 Konten. Am 19. August 2026
+    ergänzte Sakura Internet, dass möglicherweise auch auf das
+    Vertriebsverwaltungssystem mit Vertrags- und Mitgliedsdaten zugegriffen
+    wurde und bis zu 1.360.563 Konten betroffen sein können. Ein Abfluss von
+    Daten war nach Angaben des Unternehmens zu diesem Zeitpunkt nicht
+    bestätigt. Das Unternehmen meldete den Vorfall den zuständigen Behörden und
+    beauftragte eine externe forensische Untersuchung.
+  en: >-
+    The Japanese cloud and data center provider Sakura Internet announced on
+    17 August 2026 that third parties had accessed part of the customer
+    environments of its rental server service through an environment managed
+    by the company and installed malware on some servers. According to the
+    company, the anomaly was detected on 9 August 2026; unauthorized logins
+    affected 583 accounts. On 19 August 2026, Sakura Internet added that the
+    sales management system holding contract and membership data may also have
+    been accessed and that up to 1,360,563 accounts may be affected. According
+    to the company, no exfiltration of data had been confirmed at that time.
+    The company reported the incident to the competent authorities and
+    commissioned an external forensic investigation.
+disclosedOn: "2026-08-17"
+attackTypes: [unauthorized-access, malware]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Das Unternehmen nennt 583 Konten mit unbefugten Anmeldungen im
+      Mietserver-Dienst und bis zu 1.360.563 möglicherweise betroffene
+      Mitgliedskonten; die zweite Zahl ist laut Unternehmen nicht endgültig.
+      Möglicherweise wurde auch auf gehashte Passwörter eines Teils der Kunden
+      zugegriffen; Kreditkartendaten speichert das Unternehmen nach eigenen
+      Angaben nicht. Der Zugriff auf das Vertriebsverwaltungssystem lag nach
+      Angaben des Unternehmens vermutlich vor dem 9. August 2026; der
+      Zusammenhang mit dem Zugriff auf die Mietserver wurde noch untersucht.
+    en: >-
+      The company states 583 accounts with unauthorized logins in the rental
+      server service and up to 1,360,563 possibly affected membership
+      accounts; according to the company, the second figure is not final.
+      Hashed passwords of some customers may also have been accessed; the
+      company says it does not store credit card data. According to the
+      company, the access to the sales management system probably took place
+      before 9 August 2026; its relationship to the access to the rental
+      servers was still under investigation.
+sources:
+  - title: "当社レンタルサーバーサービスの一部環境に対する不正なアクセスについて"
+    publisher: Sakura Internet
+    url: https://www.sakura.ad.jp/corporate/information/newsreleases/2026/08/17/1968225614/
+    kind: organization
+    publishedOn: "2026-08-17"
+    accessedOn: "2026-12-13"
+  - title: "当社システムへの不正アクセスに関するお知らせ（第二報）"
+    publisher: Sakura Internet
+    url: https://www.sakura.ad.jp/corporate/information/newsreleases/2026/08/19/1968225633/
+    kind: organization
+    publishedOn: "2026-08-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

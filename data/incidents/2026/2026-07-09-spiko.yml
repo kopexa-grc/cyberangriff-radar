@@ -1,0 +1,54 @@
+id: 2026-07-09-spiko
+organization: spiko
+title:
+  de: Unbefugter Zugriff auf ein Konto von Spiko bei einem Dienstleister für Identitätsprüfung
+  en: Unauthorized access to a Spiko account at an identity verification provider
+summary:
+  de: >-
+    Das französische Finanzunternehmen Spiko informierte laut einem Bericht
+    von Cyberattaque.org vom 9. Juli 2026 einen Teil seiner Kunden über eine
+    mögliche Verletzung des Schutzes personenbezogener Daten. Demnach soll ein
+    unbefugter Dritter Zugangsdaten erlangt haben, mit denen ein Konto von
+    Spiko auf der Plattform des Identitätsprüfungs-Dienstleisters Onfido
+    erreichbar war, der inzwischen zu Entrust gehört. Der Zugriff soll
+    zwischen dem 26. August und dem 6. September 2025 bestanden haben.
+    Möglicherweise eingesehen wurden Kopien von Ausweisdokumenten, die darauf
+    enthaltenen Angaben und das bei der Identitätsprüfung verwendete Selfie.
+    Nach Angaben des Unternehmens ist die eigene Plattform nicht betroffen.
+  en: >-
+    According to a report by Cyberattaque.org of 9 July 2026, the French
+    financial company Spiko informed some of its clients of a possible
+    personal data breach. According to the report, an unauthorized third party
+    is said to have obtained login credentials that gave access to a Spiko
+    account on the platform of the identity verification provider Onfido,
+    which is now part of Entrust. The access is said to have existed between
+    26 August and 6 September 2025. Copies of identity documents, the
+    information contained in them and the selfie used for identity
+    verification may have been accessed. According to the company, its own
+    platform is not affected.
+disclosedOn: "2026-07-09"
+occurred:
+  from: "2025-08-26"
+  to: "2025-09-06"
+attackTypes: [account-takeover, data-breach]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen Personen nennt die Quelle nicht. Der Bericht
+      stützt sich auf die Benachrichtigung an die Betroffenen; an welchem Tag
+      sie versandt wurde, ist nicht angegeben. Der Zugriff auf die Daten wird
+      als möglich, nicht als nachgewiesen beschrieben.
+    en: >-
+      The source does not state the number of people affected. The report is
+      based on the notice sent to those affected; the day it was sent is not
+      given. Access to the data is described as possible, not as established.
+sources:
+  - title: "Spiko : pièces d'identité et selfies de clients exposés après une cyberattaque chez Onfido"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/spiko-pieces-didentite-et-selfies-de-clients-exposes-apres-une-cyberattaque-chez-onfido/
+    kind: media
+    publishedOn: "2026-07-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

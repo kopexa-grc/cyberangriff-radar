@@ -1,0 +1,64 @@
+id: 2026-04-19-vercel
+organization: vercel
+title:
+  de: Unbefugter Zugriff auf interne Systeme über ein kompromittiertes KI-Tool
+  en: Unauthorized access to internal systems via a compromised AI tool
+summary:
+  de: >-
+    Vercel veröffentlichte am 19. April 2026 ein Sicherheitsbulletin über einen
+    unbefugten Zugriff auf bestimmte interne Systeme. Nach Angaben des
+    Unternehmens ging der Vorfall von einer Kompromittierung des KI-Tools
+    Context.ai aus, das ein Beschäftigter nutzte; darüber übernahm der
+    Angreifer dessen Google-Workspace-Konto und anschließend dessen
+    Vercel-Konto. Der Angreifer konnte als nicht sensibel eingestufte
+    Umgebungsvariablen einer begrenzten Zahl von Kunden auslesen und
+    entschlüsseln. Später stellte Vercel nach eigenen Angaben eine kleine Zahl
+    weiterer kompromittierter Konten fest. Das Unternehmen zog Google Mandiant
+    hinzu und informierte die Strafverfolgungsbehörden; am 16. Oktober 2026
+    erklärte es den Vorfall für abgeschlossen.
+  en: >-
+    On 19 April 2026, Vercel published a security bulletin about unauthorized
+    access to certain internal systems. According to the company, the incident
+    originated with a compromise of the AI tool Context.ai, which an employee
+    used; through it the attacker took over the employee's Google Workspace
+    account and then the employee's Vercel account. The attacker was able to
+    enumerate and decrypt environment variables classified as non-sensitive of
+    a limited number of customers. Vercel later said it had identified a small
+    number of additional compromised accounts. The company engaged Google
+    Mandiant and notified law enforcement; on 16 October 2026 it declared the
+    incident closed.
+disclosedOn: "2026-04-19"
+occurred:
+  from: "2026-04"
+attackTypes: [unauthorized-access, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Eine Zahl betroffener Kunden nennt Vercel nicht. Den Beginn des Zugriffs
+      nennt das Bulletin nicht; TechCrunch spricht von einem Vorfall Anfang
+      April. Eine kleine Zahl von Kundenkonten mit Anzeichen einer früheren
+      Kompromittierung steht nach Angaben von Vercel offenbar nicht im
+      Zusammenhang mit diesem Vorfall. Einen Angreifer nennt das Unternehmen
+      nicht.
+    en: >-
+      Vercel does not state a number of affected customers. The bulletin does
+      not say when the access began; TechCrunch refers to a breach in early
+      April. According to Vercel, a small number of customer accounts with
+      signs of prior compromise appear to be unrelated to this incident. The
+      company does not name an attacker.
+sources:
+  - title: "Vercel April 2026 security incident"
+    publisher: Vercel
+    url: https://vercel.com/kb/bulletin/vercel-april-2026-security-incident
+    kind: organization
+    publishedOn: "2026-04-19"
+    accessedOn: "2026-12-13"
+  - title: "Vercel says some of its customers' data was stolen prior to its recent hack"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2026/04/23/vercel-says-some-of-its-customers-data-was-stolen-prior-to-its-recent-hack/
+    kind: media
+    publishedOn: "2026-04-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

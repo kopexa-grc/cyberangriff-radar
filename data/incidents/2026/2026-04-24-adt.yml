@@ -1,0 +1,66 @@
+id: 2026-04-24-adt
+organization: adt
+title:
+  de: Unbefugter Zugriff auf Daten von Kunden und Interessenten
+  en: Unauthorized access to data of customers and prospective customers
+summary:
+  de: >-
+    Der Sicherheitsdienstleister ADT teilte am 24. April 2026 in einer
+    Meldung an die US-Börsenaufsicht SEC mit, dass er am 20. April 2026 einen
+    unbefugten Zugriff auf bestimmte cloudbasierte Umgebungen festgestellt
+    hat. Nach Angaben des Unternehmens wurde der Zugriff beendet; abgerufen
+    wurden demnach nur in begrenztem Umfang Daten von Kunden und
+    Interessenten. ADT schaltete externe Sicherheitsfachleute ein und
+    informierte die Strafverfolgungsbehörden. Have I Been Pwned verzeichnet zu
+    dem Vorfall 5,5 Millionen eindeutige E-Mail-Adressen und nennt die Gruppe
+    ShinyHunters, die ADT im Rahmen eines Erpressungsversuchs auf ihrer
+    Website aufgeführt hatte.
+  en: >-
+    The security services provider ADT stated on 24 April 2026 in a filing
+    with the US Securities and Exchange Commission that it became aware of
+    unauthorized access to certain cloud-based environments on 20 April 2026.
+    According to the company, the access was terminated; only limited customer
+    and prospective customer data was accessed. ADT engaged external
+    cybersecurity experts and notified law enforcement. Have I Been Pwned
+    lists 5.5 million unique email addresses for the incident and names the
+    group ShinyHunters, which had listed ADT on its website as part of an
+    extortion attempt.
+disclosedOn: "2026-04-24"
+occurred:
+  from: "2026-04"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die SEC-Meldung nennt weder Zahlen noch Datenarten. Have I Been Pwned
+      gibt 5,5 Millionen eindeutige E-Mail-Adressen an (gerundet) und nennt
+      Namen, E-Mail-Adressen, Telefonnummern, Anschriften sowie in einem
+      kleinen Teil der Fälle Geburtsdaten und Teile von
+      Sozialversicherungs- oder Steuernummern. ADT erwartet laut der Meldung
+      keine wesentlichen Auswirkungen auf Finanzlage und Geschäftsbetrieb.
+    en: >-
+      The SEC filing gives neither figures nor data types. Have I Been Pwned
+      states 5.5 million unique email addresses (rounded) and lists names,
+      email addresses, phone numbers, physical addresses and, in a small
+      percentage of cases, dates of birth and partial Social Security or tax
+      ID numbers. According to the filing, ADT does not expect a material
+      impact on its financial condition or business operations.
+actor:
+  name: ShinyHunters
+  attributedBy: Have I Been Pwned
+sources:
+  - title: "Form 8-K, Item 8.01 (ADT Inc.)"
+    publisher: ADT
+    url: https://www.sec.gov/Archives/edgar/data/1703056/000170305626000038/adt-20260420.htm
+    kind: organization
+    publishedOn: "2026-04-24"
+    accessedOn: "2026-12-13"
+  - title: "ADT Data Breach"
+    publisher: Have I Been Pwned
+    url: https://haveibeenpwned.com/Breach/ADT
+    kind: researcher
+    publishedOn: "2026-04-27"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,62 @@
+id: 2026-07-08-accenture
+organization: accenture
+title:
+  de: Sicherheitsvorfall in internen IT-Systemen von Accenture
+  en: Security incident in internal IT systems of Accenture
+summary:
+  de: >-
+    Der IT-Dienstleister Accenture bestätigte laut BleepingComputer, über das
+    CERT.at am 8. Juli 2026 und Borns IT- und Windows-Blog am 11. Juli 2026
+    berichteten, einen Sicherheitsvorfall. Laut Borns IT- und Windows-Blog
+    betrifft er interne IT-Systeme des Unternehmens. Zuvor hatte ein Angreifer
+    35 GB angeblich gestohlene Daten zum Verkauf angeboten. Nach eigener
+    Darstellung des Angreifers, der unter dem Namen 888 auftritt, enthalten
+    die Daten Quellcode, RSA- und SSH-Schlüssel sowie Azure-Token.
+  en: >-
+    According to BleepingComputer, as relayed by CERT.at on 8 July 2026 and by
+    Born's IT and Windows blog on 11 July 2026, the IT services provider
+    Accenture confirmed a security incident. According to Born's IT and
+    Windows blog, it concerns the company's internal IT systems. Before that,
+    an attacker had offered 35 GB of allegedly stolen data for sale. According
+    to the attacker, who goes by the name 888, the data contains source code,
+    RSA and SSH keys and Azure tokens.
+disclosedOn: "2026-07-08"
+attackTypes: [other]
+status: reported
+impact:
+  note:
+    de: >-
+      Umfang und Inhalt der Daten (35 GB, Quellcode, Schlüssel, Azure-Token)
+      sind Angaben des Angreifers; ob Accenture den Abfluss dieser Daten
+      bestätigt hat, geht aus den geöffneten Quellen nicht hervor. Den
+      Wortlaut der Stellungnahme von Accenture, die Art des Angriffs und den
+      Zeitpunkt nennen die geöffneten Quellen nicht.
+    en: >-
+      The volume and content of the data (35 GB, source code, keys, Azure
+      tokens) are claims by the attacker; the opened sources do not show
+      whether Accenture confirmed that this data was taken. The opened sources
+      do not give the wording of Accenture's statement, the type of attack or
+      its time.
+actor:
+  name: "888"
+  attributedBy: 888 (own claim), as reported by Privacy Guides
+sources:
+  - title: "Tageszusammenfassung - 08.07.2026"
+    publisher: CERT.at
+    url: https://www.cert.at/de/tagesberichte/2026/7/tagesberichte-08072026
+    kind: media
+    publishedOn: "2026-07-08"
+    accessedOn: "2026-12-13"
+  - title: "Data Breach Roundup (July 3 - 9, 2026)"
+    publisher: Privacy Guides
+    url: https://www.privacyguides.org/news/2026/07/10/data-breach-roundup-july-3-9-2026/
+    kind: media
+    publishedOn: "2026-07-10"
+    accessedOn: "2026-12-13"
+  - title: "Cybervorfälle bei Accenture, EU-Kommission, Lidl, Stadtwerke Kamen und Sicherheitswarnungen"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/07/11/cybervorfaelle-bei-accenture-eu-kommission-lidl-stadtwerke-kamen-und-sicherheitswarnungen/
+    kind: media
+    publishedOn: "2026-07-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,74 @@
+id: 2026-08-02-amt-fuer-justiz-liechtenstein
+organization: amt-fuer-justiz-liechtenstein
+title:
+  de: Unbefugter Zugriff auf das Verzeichnis wirtschaftlich berechtigter Personen
+  en: Unauthorized access to the register of beneficial owners
+summary:
+  de: >-
+    Die Regierung des Fürstentums Liechtenstein teilte laut SRF vom 2. August
+    2026 an einer kurzfristig einberufenen Medienkonferenz mit, dass sich eine
+    unbekannte Täterschaft Zugriff auf das Verzeichnis wirtschaftlich
+    berechtigter Personen (VwbP) verschafft hat. Nach Angaben der Regierung
+    erfolgte der Zugriff in der Nacht auf den 30. Juli 2026; dabei wurden
+    Datenkopien von rund 31.000 Rechtsträgern abgegriffen. Im Verlauf des 30.
+    Juli fielen beim Amt für Justiz Unregelmäßigkeiten auf. Hinweise darauf,
+    dass Daten im System verändert oder gelöscht wurden, gibt es nach Angaben
+    der Regierung nicht. Das Verzeichnis war für externe Nutzer vorerst nicht
+    verfügbar, weitere Systeme mit sensiblen Daten wurden vorsorglich
+    vorübergehend vom Netz genommen.
+  en: >-
+    According to an SRF report of 2 August 2026, the government of the
+    Principality of Liechtenstein announced at a media conference convened at
+    short notice that an unknown perpetrator had gained access to the register
+    of beneficial owners (VwbP). According to the government, the access took
+    place in the night leading to 30 July 2026; copies of data on about 31,000
+    legal entities were obtained. In the course of 30 July, the Office of
+    Justice noticed irregularities. According to the government, there are no
+    indications that data in the system was altered or deleted. The register
+    was unavailable to external users for the time being, and further systems
+    holding sensitive data were temporarily taken offline as a precaution.
+disclosedOn: "2026-08-02"
+occurred:
+  from: "2026-07-30"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Regierung nennt Datenkopien von rund 31.000 Rechtsträgern; die Zahl
+      ist gerundet. Laut SRF umfassen die Daten Personalien,
+      Staatsangehörigkeit und Wohnsitzland; Lösegeldforderungen gab es
+      demnach bislang nicht. Die Regierung spricht von einem ersten Hinweis
+      auf ein mögliches Einfallstor, nennt es aber nicht. Laut Netzwoche
+      wurde das Verzeichnis im Oktober 2026 teilweise wieder in Betrieb
+      genommen.
+    en: >-
+      The government states copies of data on about 31,000 legal entities;
+      the figure is rounded. According to SRF, the data comprises personal
+      details, nationality and country of residence; according to that
+      report, there had been no ransom demands so far. The government speaks
+      of a first indication of a possible point of entry but does not name
+      it. According to Netzwoche, the register was partly put back into
+      operation in October 2026.
+sources:
+  - title: "Im Fokus: Cyberangriff auf das VwbP – Was ist passiert?"
+    publisher: Regierung des Fürstentums Liechtenstein
+    url: https://www.regierung.li/thema/17104/vwbp?id=234656
+    kind: authority
+    publishedOn: "2026-08-03"
+    accessedOn: "2026-12-13"
+  - title: "Hackerangriff - Cyberangriff auf Wirtschaftsdaten im Fürstentum Liechtenstein"
+    publisher: SRF
+    url: https://www.srf.ch/news/international/hackerangriff-cyberangriff-auf-wirtschaftsdaten-im-fuerstentum-liechtenstein
+    kind: media
+    publishedOn: "2026-08-02"
+    accessedOn: "2026-12-13"
+  - title: "Update: Liechtensteiner Justizbehörde nimmt Register nach Cyberangriff wieder in Betrieb"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-08-03/hacker-kopieren-sensible-daten-von-liechtensteiner-justizbehoerde
+    kind: media
+    publishedOn: "2026-08-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

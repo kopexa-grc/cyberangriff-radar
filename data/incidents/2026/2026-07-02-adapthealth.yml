@@ -1,0 +1,79 @@
+id: 2026-07-02-adapthealth
+organization: adapthealth
+title:
+  de: Unbefugter Zugriff auf Cloud-Anwendungen und Patientendaten
+  en: Unauthorized access to cloud applications and patient data
+summary:
+  de: >-
+    Der US-amerikanische Anbieter von Medizintechnik für die häusliche
+    Versorgung AdaptHealth meldete am 2. Juli 2026 in einer Pflichtmitteilung
+    an die US-Börsenaufsicht SEC einen Cybersicherheitsvorfall. Nach Angaben
+    des Unternehmens erhielt es am 15. Juni 2026 eine Nachricht eines
+    Angreifers, der behauptete, Daten erlangt zu haben. Ein
+    Social-Engineering-Angriff hatte demnach eine Benutzersitzung eines
+    externen Dienstleisters kompromittiert und Zugriff auf cloudbasierte
+    Geschäftsanwendungen ermöglicht, darunter interne Systeme zur
+    Patientenverwaltung und Dokumentenablagen. Abgeflossen sind laut
+    Unternehmen unter anderem eine gespeicherte Passwortdatei aus der
+    Abrechnung mit Versicherungen sowie personenbezogene Daten und
+    Gesundheitsdaten von Patienten. In einem Hinweis vom 14. August 2026 nennt
+    AdaptHealth den 5. Juni 2026 als Tag des Angriffs.
+  en: >-
+    The US provider of home medical equipment AdaptHealth reported a
+    cybersecurity incident on 2 July 2026 in a mandatory filing with the US
+    Securities and Exchange Commission. According to the company, it received
+    a message on 15 June 2026 from a threat actor claiming to have obtained
+    data. A social engineering attack had compromised a user session of a
+    third-party contractor and given access to cloud-based business
+    applications, including internal patient management systems and document
+    storage platforms. According to the company, the exfiltrated data includes
+    a stored password file associated with insurance billing as well as
+    personally identifiable information and protected health information of
+    patients. In a notice dated 14 August 2026, AdaptHealth gives 5 June 2026
+    as the day of the attack.
+disclosedOn: "2026-07-02"
+occurred:
+  from: "2026-06-05"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennen weder die SEC-Mitteilung noch der
+      Hinweis des Unternehmens; der Umfang der Daten stand laut SEC-Mitteilung
+      noch nicht fest. Laut Hinweis vom 14. August 2026 können Namen,
+      Kontaktdaten, demografische Angaben, Krankenversicherungs- und
+      Gesundheitsdaten betroffen sein, nicht aber Sozialversicherungsnummern
+      oder Finanz- und Kontodaten. Die Versorgung der Patienten war nach
+      Angaben des Unternehmens nicht beeinträchtigt.
+    en: >-
+      Neither the SEC filing nor the company's notice gives a number of people
+      affected; according to the SEC filing, the volume of data had not yet
+      been determined. According to the notice of 14 August 2026, names,
+      contact information, demographic information, health insurance
+      information and health information may be affected, but not Social
+      Security numbers or financial and bank account information. According to
+      the company, its ability to service patients was not affected.
+sources:
+  - title: "Form 8-K, Item 1.05 Material Cybersecurity Incidents"
+    publisher: AdaptHealth Corp. (SEC EDGAR)
+    url: https://www.sec.gov/Archives/edgar/data/1725255/000110465926080297/ahco-20260627x8k.htm
+    kind: organization
+    publishedOn: "2026-07-02"
+    accessedOn: "2026-12-13"
+  - title: "AdaptHealth Notice of Cybersecurity Incident"
+    publisher: AdaptHealth
+    url: https://adapthealth.com/blogs/notices/adapthealth-notice-of-cybersecurity-incident-1
+    kind: organization
+    publishedOn: "2026-08-14"
+    accessedOn: "2026-12-13"
+  - title: "The Week in Breach News: July 8, 2026"
+    publisher: Kaseya
+    url: https://www.kaseya.com/blog/the-week-in-breach-news-07-08-26/
+    kind: media
+    publishedOn: "2026-07-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

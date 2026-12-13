@@ -1,0 +1,68 @@
+id: 2026-06-03-dentaquest
+organization: dentaquest
+title:
+  de: Unbefugter Zugriff auf das Netzwerk und Veröffentlichung von Versichertendaten
+  en: Unauthorized access to the network and publication of member data
+summary:
+  de: >-
+    Die Erpressergruppe ShinyHunters veröffentlichte laut SecurityWeek ein
+    rund 234 Gigabyte großes Archiv mit Daten, die sie beim
+    Zahnversicherungs-Verwalter DentaQuest, einer Tochter von Sun Life,
+    entwendet haben will. Der Dienst Have I Been Pwned nahm den Datensatz am
+    3. Juni 2026 auf und zählt 2,6 Millionen eindeutige E-Mail-Adressen.
+    DentaQuest erklärte laut SecurityWeek in einem Sicherheitshinweis, einen
+    Vorfall mit unbefugtem Zugriff auf einen begrenzten Teil seines Netzwerks
+    zu bearbeiten, den Angriff eingedämmt und die zuständigen Behörden
+    informiert zu haben. Wie es zu dem Vorfall kam und wer dahintersteht,
+    teilte das Unternehmen nicht mit.
+  en: >-
+    According to SecurityWeek, the extortion group ShinyHunters published an
+    archive of roughly 234 gigabytes of data it claims to have stolen from the
+    dental benefits administrator DentaQuest, a subsidiary of Sun Life. The
+    service Have I Been Pwned added the data set on 3 June 2026 and counts 2.6
+    million unique email addresses. According to SecurityWeek, DentaQuest said
+    in a security update that it was managing an incident involving
+    unauthorized access to a limited portion of its network, had contained the
+    attack and had notified the relevant authorities. The company did not say
+    how the incident occurred or who was behind it.
+disclosedOn: "2026-06-03"
+occurred:
+  from: "2026-05"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Have I Been Pwned nennt 2,6 Millionen eindeutige E-Mail-Adressen und als
+      Zeitpunkt Mai 2026; die Zahl ist gerundet und stammt nicht vom
+      Unternehmen. Der Datensatz enthält laut Have I Been Pwned Namen,
+      Anschriften, E-Mail-Adressen, Telefonnummern, Geburtsdaten, Geschlecht,
+      staatliche Ausweisnummern und Angaben zur Krankenversicherung. Der
+      Sicherheitshinweis von DentaQuest war bei der Prüfung nicht abrufbar; er
+      ist nur über SecurityWeek und Have I Been Pwned belegt.
+    en: >-
+      Have I Been Pwned states 2.6 million unique email addresses and gives
+      May 2026 as the time of the breach; the figure is rounded and does not
+      come from the company. According to Have I Been Pwned, the data set
+      contains names, physical addresses, email addresses, phone numbers,
+      dates of birth, genders, government-issued IDs and health insurance
+      information. DentaQuest's security update could not be retrieved
+      during review; it is evidenced only through SecurityWeek and Have I Been
+      Pwned.
+actor:
+  name: ShinyHunters
+  attributedBy: ShinyHunters (own claim on its leak site), as reported by SecurityWeek
+sources:
+  - title: "Hackers Leak DentaQuest Information Impacting 2.6 Million"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/hackers-leak-dentaquest-information-impacting-2-6-million/
+    kind: media
+    publishedOn: "2026-06-05"
+    accessedOn: "2026-12-13"
+  - title: "DentaQuest Data Breach"
+    publisher: Have I Been Pwned
+    url: https://haveibeenpwned.com/Breach/DentaQuest
+    kind: researcher
+    publishedOn: "2026-06-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

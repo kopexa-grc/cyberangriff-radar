@@ -1,0 +1,54 @@
+id: 2026-02-28-gvv-kommunal
+organization: gvv-kommunal
+title:
+  de: Unbefugter Zugriff auf IT-Systeme und Abfluss von Kundendaten
+  en: Unauthorized access to IT systems and removal of customer data
+summary:
+  de: >-
+    Borns IT- und Windows-Blog berichtete am 28. Februar 2026 über ein
+    Kundenschreiben des Kommunalversicherers GVV Kommunal, das dem Autor in
+    Kopie vorlag. Demnach bemerkte das Unternehmen zum 2. Februar 2026, dass
+    ein unbefugter Dritter auf seine IT-Systeme zugegriffen hatte. Laut dem
+    Schreiben wurden personenbezogene Kundendaten aus einer Datenbank
+    abgezogen, die nicht die aktiv genutzte Kundendatenbank ist: Kontaktdaten
+    (Vor- und Nachname, Anschrift, gegebenenfalls E-Mail-Adresse) und
+    Bankverbindung (IBAN, BIC). Nach Angaben des Unternehmens wurden die
+    Sicherheitslücke geschlossen, Forensiker hinzugezogen sowie
+    Strafverfolgungsbehörden und Datenschutzaufsicht informiert.
+  en: >-
+    Borns IT- und Windows-Blog reported on 28 February 2026 on a customer
+    letter from the municipal insurer GVV Kommunal, a copy of which was
+    available to the author. According to the letter, the company noticed as
+    of 2 February 2026 that an unauthorized third party had accessed its IT
+    systems. According to the letter, personal customer data was taken from a
+    database that is not the actively used customer database: contact data
+    (first and last name, address, where applicable email address) and bank
+    details (IBAN, BIC). According to the company, the security gap was
+    closed, forensic experts were consulted, and law enforcement and the data
+    protection authority were informed.
+disclosedOn: "2026-02-28"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden nennt das Schreiben laut dem Bericht
+      nicht. Zugangsdaten und Ausweisdaten sind laut dem Schreiben nicht
+      betroffen. Den Zeitpunkt des Zugriffs nennt die Quelle nicht, nur den
+      Tag der Feststellung. Eine öffentliche Mitteilung des Unternehmens wurde
+      nicht gefunden.
+    en: >-
+      According to the report, the letter does not state the number of
+      affected customers. According to the letter, login credentials and
+      identity document data are not affected. The source does not state the
+      time of the access, only the day it was noticed. No public statement by
+      the company was found.
+sources:
+  - title: "Cybervorfall bei GVV Kommunal (Versicherung); Autohaus nach Cybervorfall pleite"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/02/28/cybervorfall-bei-gvv-kommunal-versicherung-autohaus-nach-cybervorfall-pleite/
+    kind: media
+    publishedOn: "2026-02-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

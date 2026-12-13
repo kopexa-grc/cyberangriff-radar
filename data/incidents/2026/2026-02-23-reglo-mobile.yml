@@ -1,0 +1,58 @@
+id: 2026-02-23-reglo-mobile
+organization: reglo-mobile
+title:
+  de: Unbefugter Zugriff auf Kundendaten über einen Dienstleister
+  en: Unauthorized access to customer data via a subcontractor
+summary:
+  de: >-
+    Der französische Mobilfunkanbieter Réglo Mobile, die Mobilfunkmarke von
+    E.Leclerc, informierte laut Journal du Geek vom 23. Februar 2026 in einer
+    Mitteilung und per SMS über einen Angriff vom 13. Februar 2026. Der
+    Angreifer gelangte dem Bericht zufolge über einen verwundbaren
+    Dienstleister in die Systeme; das Eindringen wurde am 18. Februar entdeckt
+    und behoben. Entwendet wurden persönliche Daten von rund 358.000 Kunden,
+    darunter 123.000 PUK-Codes und 124.000 IBAN oder teilweise maskierte
+    Kartennummern. Passwörter der Kundenkonten sind dem Bericht zufolge nicht
+    betroffen. Das Unternehmen informierte die Datenschutzbehörde CNIL und
+    erstattete Anzeige.
+  en: >-
+    According to Journal du Geek of 23 February 2026, the French mobile
+    operator Réglo Mobile, the mobile brand of E.Leclerc, informed about an
+    attack of 13 February 2026 in a statement and by text message. According
+    to the report, the attacker got into the systems through a vulnerable
+    subcontractor; the intrusion was detected on 18 February and fixed.
+    Personal data of about 358,000 customers was taken, including 123,000 PUK
+    codes and 124,000 IBANs or partially masked card numbers. According to the
+    report, passwords of customer accounts are not affected. The company
+    informed the data protection authority CNIL and filed a complaint.
+disclosedOn: "2026-02-23"
+occurred:
+  from: "2026-02-13"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Journal du Geek nennt rund 358.000 betroffene Kunden; die Zahl ist
+      gerundet. Zu den Daten gehören laut Bericht Name, Anschrift,
+      E-Mail-Adresse, Telefonnummer, Geburtsdatum und Kennungen der SIM-Karten.
+      Den Dienstleister nennt der Bericht nicht. An welchem Tag das Unternehmen
+      seine Mitteilung veröffentlichte, nennt der Bericht nicht; das
+      Bekanntgabedatum ist der Tag des Berichts.
+    en: >-
+      Journal du Geek states about 358,000 affected customers; the figure is
+      rounded. According to the report, the data includes name, address, email
+      address, phone number, date of birth and SIM card identifiers. The
+      report does not name the subcontractor. It does not state on which day
+      the company published its statement; the disclosure date is the day of
+      the report.
+sources:
+  - title: "Un autre opérateur français a été piraté, vous êtes peut-être concerné"
+    publisher: Journal du Geek
+    url: https://www.journaldugeek.com/2026/02/23/un-autre-operateur-francais-a-ete-pirate-vous-etes-peut-etre-concerne/
+    kind: media
+    publishedOn: "2026-02-23"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

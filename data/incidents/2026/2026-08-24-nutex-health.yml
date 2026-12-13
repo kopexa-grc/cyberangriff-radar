@@ -1,0 +1,61 @@
+id: 2026-08-24-nutex-health
+organization: nutex-health
+title:
+  de: Unbefugter Zugriff auf Server und Abfluss von Daten
+  en: Unauthorized access to servers and exfiltration of data
+summary:
+  de: >-
+    Der US-Klinikbetreiber Nutex Health teilte am 24. August 2026 in einer
+    Pflichtmitteilung an die US-Börsenaufsicht SEC mit, dass ein unbefugter
+    Dritter auf bestimmte Informationen auf Servern des Unternehmens
+    zugegriffen und sie abgezogen hat. Nach Angaben des Unternehmens wurden
+    externe Sicherheits- und Forensikfachleute beauftragt und die
+    Strafverfolgungsbehörden informiert. In einer weiteren Mitteilung vom 31.
+    August 2026 erklärte Nutex Health, der Dritte habe gedroht, die
+    Informationen zu veröffentlichen; betroffen seien unter anderem Patienten-,
+    Beschäftigten-, Behandler-, Geschäfts- und Finanzinformationen. Wesentliche
+    Auswirkungen auf den Geschäftsbetrieb hat das Unternehmen nach eigenen
+    Angaben nicht festgestellt.
+  en: >-
+    The US hospital operator Nutex Health stated on 24 August 2026 in a
+    filing with the US Securities and Exchange Commission (SEC) that an
+    unauthorized third party had accessed and exfiltrated certain information
+    on the company's servers. According to the company, external security and
+    forensic experts were engaged and law enforcement was notified. In a
+    further filing dated 31 August 2026, Nutex Health said the third party had
+    threatened to publish the information; among other things, patient,
+    employee, credentialed provider, business and financial information is
+    affected. According to the company, it has not identified any material
+    impact on its business operations.
+disclosedOn: "2026-08-24"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilungen nennen weder den Zeitpunkt des Zugriffs noch die Zahl
+      der betroffenen Personen; der Umfang der betroffenen Daten wurde noch
+      untersucht. Einen Angreifer nennen sie nicht. Laut der Mitteilung vom 31.
+      August 2026 wurde am 27. August 2026 eine Sammelklage gegen das
+      Unternehmen eingereicht.
+    en: >-
+      The filings state neither the time of the access nor the number of
+      people affected; the scope of the affected data was still under
+      investigation. They do not name an attacker. According to the filing of
+      31 August 2026, a class action was filed against the company on 27
+      August 2026.
+sources:
+  - title: "Form 8-K, Item 8.01 Other Events"
+    publisher: Nutex Health
+    url: https://www.sec.gov/Archives/edgar/data/1479681/000162828026058606/nutx-20260824.htm
+    kind: organization
+    publishedOn: "2026-08-24"
+    accessedOn: "2026-12-13"
+  - title: "Form 8-K, Item 1.05 Material Cybersecurity Incidents"
+    publisher: Nutex Health
+    url: https://www.sec.gov/Archives/edgar/data/1479681/000162828026059602/nutx-20260831.htm
+    kind: organization
+    publishedOn: "2026-08-31"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,74 @@
+id: 2026-09-17-crowdsec
+organization: crowdsec
+title:
+  de: Abfluss des privaten Quellcodes von CrowdSec aus GitHub-Repositories
+  en: Leak of CrowdSec's private source code from GitHub repositories
+summary:
+  de: >-
+    Der Sicherheitsanbieter CrowdSec teilte am 17. September 2026 mit, dass er
+    am 16. September von einem Abfluss von Quellcode aus seinen
+    GitHub-Repositories erfahren hat. Nach Angaben des Unternehmens wurde im
+    Mai 2026 der private Teil des Quellcodes kopiert, darunter die
+    SaaS-Konsole, einige AWS-Cloud-Routinen, Konnektoren und
+    Automatisierungen. Als Weg nennt CrowdSec sehr wahrscheinlich die
+    Kompromittierung von TanStack: Eine im Mai eingesetzte
+    TanStack-Komponente habe offenbar einen API-Schlüssel der
+    CI/CD-Komponente ausgelesen, mit dem der private Code lesbar war. Nach
+    Angaben des Unternehmens sind keine Kundendaten, Zugangsdaten, Namen oder
+    Organisationen abgeflossen; alle erforderlichen Token und Zugangsdaten
+    wurden erneuert.
+  en: >-
+    The security vendor CrowdSec announced on 17 September 2026 that it had
+    learned on 16 September of a leak of source code from its GitHub
+    repositories. According to the company, the private part of the source
+    code was copied in May 2026, including the SaaS console, some AWS cloud
+    routines, connectors and automations. CrowdSec names the compromise of
+    TanStack as the very likely route: a TanStack component used in May
+    appears to have extracted an API key of the CI/CD component with which
+    the private code could be read. According to the company, no customer
+    data, login credentials, names or organizations were leaked; all required
+    tokens and credentials were rotated.
+disclosedOn: "2026-09-17"
+occurred:
+  from: "2026-05"
+attackTypes: [supply-chain, data-breach]
+vector: malicious-package
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      CrowdSec bezeichnet TanStack als sehr wahrscheinlichen, nicht als
+      gesicherten Weg. Die genannte Zahl von 300 Repositories trifft laut
+      CrowdSec nur zu, wenn die mehr als 130 öffentlichen Repositories
+      mitgezählt werden. Die öffentliche Security Engine ist nicht betroffen.
+      Das Unternehmen fand nach eigenen Angaben bislang keine Token oder
+      Zugangsdaten, die eine weitere Ausbreitung ermöglichen; heise online
+      berichtet dagegen, dass auch Zugriffstoken für verschiedene APIs und
+      Dienste abgeflossen sind. Einen Täter nennt keine Quelle.
+    en: >-
+      CrowdSec describes TanStack as the very likely route, not as an
+      established one. According to CrowdSec, the cited figure of 300
+      repositories is accurate only when the more than 130 public
+      repositories are included. The public Security Engine is not affected.
+      The company says it has so far found no tokens or credentials that
+      would allow lateral movement; heise online, by contrast, reports that
+      access tokens for various APIs and services were also taken. No source
+      names an attacker.
+related:
+  - organization: tanstack
+    role: supplier
+sources:
+  - title: "CrowdSec Statement: Source Code Exposure in May 2026"
+    publisher: CrowdSec
+    url: https://www.crowdsec.net/blog/crowdsec-statement-source-code-exposure
+    kind: organization
+    publishedOn: "2026-09-17"
+    accessedOn: "2026-12-13"
+  - title: "Quellcode geklaut: Unbekannte steigen per Supply-Chain-Angriff bei CrowdSec ein"
+    publisher: heise online
+    url: https://www.heise.de/news/Supply-Chain-Angriff-Quellcode-von-CrowdSec-durch-Unbekannte-ausgeleitet-11458857.html
+    kind: media
+    publishedOn: "2026-09-18"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

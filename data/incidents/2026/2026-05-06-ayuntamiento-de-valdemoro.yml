@@ -1,0 +1,74 @@
+id: 2026-05-06-ayuntamiento-de-valdemoro
+organization: ayuntamiento-de-valdemoro
+title:
+  de: Cyberangriff auf die Server der Stadtverwaltung Valdemoro
+  en: Cyberattack on the servers of the Valdemoro town council
+summary:
+  de: >-
+    Die Zeitung Al Cabo de la Calle berichtete am 6. Mai 2026 über eine am
+    Nachmittag des Vortags festgestellte Netzwerkstörung bei der
+    Stadtverwaltung Valdemoro in der Region Madrid, die nach deren Angaben auf
+    einen Cyberangriff zurückgehen konnte. Die Server wurden vorsorglich
+    getrennt, Verwaltungsvorgänge mit IT-Systemen waren nicht möglich; die
+    Stadt informierte das Centro Criptológico Nacional. Laut einem späteren
+    Bericht derselben Zeitung setzte die Stadt per Dekret die
+    Verwaltungsfristen wegen des am 5. Mai 2026 festgestellten Cyberangriffs
+    aus. Nach Angaben von Comparitech forderte die Gruppe Kairos ein Lösegeld,
+    das die Stadt nicht zahlte.
+  en: >-
+    The newspaper Al Cabo de la Calle reported on 6 May 2026 a network
+    incident at the town council of Valdemoro in the Madrid region, detected
+    on the afternoon of the previous day, which according to the council could
+    be due to a cyberattack. The servers were disconnected as a precaution and
+    administrative procedures requiring IT systems were not possible; the
+    council informed the Centro Criptológico Nacional. According to a later
+    report by the same newspaper, the council suspended administrative
+    deadlines by decree because of the cyberattack detected on 5 May 2026.
+    According to Comparitech, the group Kairos demanded a ransom, which the
+    council did not pay.
+disclosedOn: "2026-05-06"
+attackTypes: [ransomware]
+status: reported
+impact:
+  operationsDisrupted: true
+  ransomPaid: false
+  note:
+    de: >-
+      Die eigene Mitteilung der Stadt war bei der Prüfung nicht mehr abrufbar;
+      ihre Angaben sind nur über Medien belegt. Die Stadt schloss laut Al Cabo
+      de la Calle einen Zugriff auf personenbezogene Daten nicht aus. Laut
+      Comparitech nahm Kairos die Stadt später auf seine Leak-Seite auf und
+      behauptete, 1,8 TB Daten entwendet zu haben; das ist eine Angabe der
+      Angreifer. Die Lösegeldforderung und die Zuordnung zu Kairos nennt nur
+      Comparitech. Die Fristen waren ab dem 5. Mai 2026, 15:15 Uhr, ausgesetzt;
+      die Wiederherstellung dauerte laut Bericht vom Mai 2026 noch an.
+    en: >-
+      The council's own notice was no longer available at the time of review;
+      its statements are documented only via media. According to Al Cabo de la
+      Calle, the council did not rule out access to personal data. According
+      to Comparitech, Kairos later added the council to its leak site and
+      claimed to have stolen 1.8 TB of data; this is a claim by the attackers.
+      Only Comparitech mentions the ransom demand and the attribution to
+      Kairos. Deadlines were suspended from 5 May 2026, 15:15; according to
+      the report of May 2026, recovery was still ongoing.
+actor:
+  name: Kairos
+  attributedBy: Comparitech
+sources:
+  - title: "Un posible ciberataque afecta a los servidores del Ayuntamiento de Valdemoro e impide realizar trámites"
+    publisher: Al Cabo de la Calle
+    url: https://alcabodelacalle.es/en-portada/un-posible-ciberataque-afecta-a-los-servidores-del-ayuntamiento-de-valdemoro-e-impide-realizar-tramites/
+    kind: media
+    publishedOn: "2026-05-06"
+    accessedOn: "2026-12-13"
+  - title: "Valdemoro suspende los plazos administrativos mientras se recuperan los sistemas informáticos del ciberataque"
+    publisher: Al Cabo de la Calle
+    url: https://alcabodelacalle.es/municipios/valdemoro-suspende-los-plazos-administrativos-mientras-se-recuperan-los-sistemas-informaticos-del-ciberataque/
+    kind: media
+    accessedOn: "2026-12-13"
+  - title: "Ransomware roundup: May 2026"
+    publisher: Comparitech
+    url: https://comparitech.com/news/ransomware-roundup-may-2026
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

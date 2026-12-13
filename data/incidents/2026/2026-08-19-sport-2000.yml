@@ -1,0 +1,76 @@
+id: 2026-08-19-sport-2000
+organization: sport-2000
+title:
+  de: Unbefugter Zugriff auf das Reservierungssystem für den Skiverleih
+  en: Unauthorized access to the ski rental reservation system
+summary:
+  de: >-
+    Am 19. August 2026 veröffentlichte ein Akteur mit dem Namen ZeroBytes laut
+    Cyberattaque.org 17.851 Reservierungen aus dem internen
+    Skiverleih-Reservierungssystem von Sport 2000. Sport 2000 erklärte in einer
+    am 21. August 2026 veröffentlichten Mitteilung, am 20. August 2026 erfahren
+    zu haben, dass ein unbefugter Dritter auf das interne System zugegriffen
+    und Reservierungsdaten eingesehen und exportiert hat. Betroffen sind nach
+    Angaben des Unternehmens Kunden-, Reservierungs- und Produktdaten wie Name,
+    E-Mail-Adresse, Wohnort sowie Alter, Größe, Gewicht und Schuhgröße der
+    Skifahrer; Bankdaten und Passwörter sind nicht betroffen. Am 5. Oktober
+    2026 wurde das Unternehmen nach eigenen Angaben informiert, dass alle
+    abgeflossenen Daten offenbar in einem Forum veröffentlicht wurden. Sport
+    2000 meldete den Vorfall der Datenschutzbehörde CNIL und erstattete Anzeige
+    bei der Gendarmerie.
+  en: >-
+    On 19 August 2026, an actor calling itself ZeroBytes published 17,851
+    reservations from Sport 2000's internal ski rental reservation system,
+    according to Cyberattaque.org. Sport 2000 stated in a notice published on
+    21 August 2026 that it had learned on 20 August 2026 that an unauthorized
+    third party had accessed the internal system and viewed and exported
+    reservation data. According to the company, customer, reservation and
+    product data such as name, email address, place of residence and the
+    skiers' age, height, weight and shoe size are affected; bank details and
+    passwords are not affected. On 5 October 2026, the company was informed,
+    according to its own statement, that all exfiltrated data appeared to have
+    been published on a forum. Sport 2000 notified the data protection
+    authority CNIL and filed a complaint with the Gendarmerie.
+disclosedOn: "2026-08-19"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Sport 2000 nennt keine Zahl der Betroffenen. Laut Cyberattaque.org
+      veröffentlichte ZeroBytes am 19. August 2026 17.851 Reservierungen,
+      hinter denen das Portal etwas mehr als 9.000 verschiedene Kunden zählte.
+      Laut Ostraca umfasste die am 5. Oktober 2026 veröffentlichte Datei
+      483.953 Datensätze; das sind Zeilen, nicht Personen. Wie der Zugriff
+      zustande kam, nennt das Unternehmen nicht.
+    en: >-
+      Sport 2000 does not state a number of people affected. According to
+      Cyberattaque.org, ZeroBytes published 17,851 reservations on 19 August
+      2026, behind which the outlet counted just over 9,000 distinct customers.
+      According to Ostraca, the file published on 5 October 2026 comprised
+      483,953 records; these are rows, not people. The company does not state
+      how the access came about.
+actor:
+  name: ZeroBytes
+  attributedBy: ZeroBytes (own claim), as reported by Cyberattaque.org
+sources:
+  - title: "Incident de sécurité des données"
+    publisher: Sport 2000
+    url: https://location-ski.sport2000.fr/informations-legales/4328-incident-de-securite-des-donnees
+    kind: organization
+    publishedOn: "2026-08-21"
+    accessedOn: "2026-12-13"
+  - title: "Sport 2000 : ZeroBytes publie 17 851 réservations de son outil interne Pilot"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/sport-2000-zerobytes-publie-17-851-reservations-de-son-outil-interne-pilot/
+    kind: media
+    publishedOn: "2026-08-19"
+    accessedOn: "2026-12-13"
+  - title: "Sport 2000 : intrusion confirmée dans l'outil de location de ski, puis nouvelle diffusion de 483 953 enregistrements en octobre"
+    publisher: Ostraca
+    url: https://ostraca.fr/fuites-de-donnees/fuite-sport-2000-location-ski-2026/
+    kind: media
+    publishedOn: "2026-08-19"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

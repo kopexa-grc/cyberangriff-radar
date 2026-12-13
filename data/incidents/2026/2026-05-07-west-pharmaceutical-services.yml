@@ -1,0 +1,75 @@
+id: 2026-05-07-west-pharmaceutical-services
+organization: west-pharmaceutical-services
+title:
+  de: Cyberangriff mit Datenabfluss und Verschlüsselung von Systemen bei West Pharmaceutical Services
+  en: Cyberattack with data exfiltration and encryption of systems at West Pharmaceutical Services
+summary:
+  de: >-
+    West Pharmaceutical Services teilte am 7. Mai 2026 mit, dass eine am
+    4. Mai 2026 festgestellte Störung der Netzwerksysteme auf einen
+    Cyberangriff zurückgeht. In einer Pflichtmitteilung an die
+    US-Börsenaufsicht SEC (Form 8-K) erklärte das Unternehmen, bei dem als
+    wesentlich eingestuften Angriff habe ein Unbefugter bestimmte Daten
+    abgezogen und bestimmte Systeme verschlüsselt. Nach Angaben des
+    Unternehmens wurden Systeme weltweit vorsorglich vom Netz genommen, was
+    den Geschäftsbetrieb weltweit vorübergehend störte; die
+    Strafverfolgungsbehörden wurden informiert. Am 20. Mai 2026 erklärte
+    West, alle Standorte für Fertigung, Lieferkette und Vertrieb seien
+    weltweit wieder voll in Betrieb.
+  en: >-
+    West Pharmaceutical Services announced on 7 May 2026 that a network
+    systems issue detected on 4 May 2026 was caused by a cyberattack. In a
+    filing with the US Securities and Exchange Commission (Form 8-K), the
+    company stated that in the attack, which it classified as material, an
+    unauthorized party had exfiltrated certain data and encrypted certain
+    systems. According to the company, systems were taken offline globally as
+    a precaution, which temporarily disrupted business operations globally;
+    law enforcement was notified. On 20 May 2026, West stated that all
+    manufacturing, supply chain and commercial sites were fully operational
+    again globally.
+disclosedOn: "2026-05-07"
+occurred:
+  from: "2026-05-04"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Art und Umfang der abgezogenen Daten nennt das Unternehmen nicht; der
+      Umfang wurde laut Form 8-K noch untersucht. Eine Lösegeldforderung, eine
+      Zahlung oder einen Angreifer nennen die Quellen nicht. Die finanziellen
+      Auswirkungen waren laut Form 8-K zum Zeitpunkt der Einreichung nicht
+      bestimmt. Die Mitteilungen des Unternehmens nennen als Tag der
+      Entdeckung den 4. Mai 2026; spätere Aktualisierungen beziehen sich auf
+      den 5. Mai 2026 als letzten Tag mit beobachteter unbefugter Aktivität.
+      Hinweise auf eine Kompromittierung der E-Mail-Systeme gibt es laut West
+      nicht.
+    en: >-
+      The company does not state the type and volume of the exfiltrated data;
+      according to the Form 8-K, the extent was still under investigation. The
+      sources do not mention a ransom demand, a payment or an attacker.
+      According to the Form 8-K, the financial impact had not been determined
+      at the time of filing. The company's notices give 4 May 2026 as the day
+      of detection; later updates refer to 5 May 2026 as the last day on which
+      unauthorized activity was observed. According to West, there is no
+      evidence that its email systems were compromised.
+sources:
+  - title: "Form 8-K, Item 1.05 Material Cybersecurity Incidents (date of report 7 May 2026)"
+    publisher: West Pharmaceutical Services (U.S. Securities and Exchange Commission, EDGAR)
+    url: https://www.sec.gov/Archives/edgar/data/105770/000010577026000068/wst-20260507.htm
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Company Impact Updates: May 2026 cyberattack"
+    publisher: West Pharmaceutical Services
+    url: https://www.westpharma.com/support/cyberattack-updates
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "LeakWatch 2026: Sicherheitsvorfälle, Datenpannen und IT-Lage für die aktuelle Kalenderwoche 20"
+    publisher: "igor'sLAB"
+    url: https://www.igorslab.de/leakwatch-2026-sicherheitsvorfaelle-datenpannen-und-it-lage-fuer-die-aktuelle-kalenderwoche-20/
+    kind: media
+    publishedOn: "2026-05-17"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

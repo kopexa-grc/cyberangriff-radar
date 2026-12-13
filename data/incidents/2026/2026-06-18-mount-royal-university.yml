@@ -1,0 +1,66 @@
+id: 2026-06-18-mount-royal-university
+organization: mount-royal-university
+title:
+  de: Ransomware-Angriff auf die Mount Royal University
+  en: Ransomware attack on Mount Royal University
+summary:
+  de: >-
+    Die Mount Royal University in Calgary bestätigte am 18. Juni 2026, dass
+    die am Vortag festgestellten Störungen ihrer Website, des Portals MyMRU,
+    des Internetzugangs auf dem Campus und der Telefonie auf einen
+    Cybervorfall zurückgehen, und schaltete die Strafverfolgungsbehörden ein.
+    Am 7. Juli 2026 teilte die Universität mit, dass Daten aus bestimmten
+    Ordnern ihres H-Laufwerks von einem Unbefugten abgerufen und entwendet
+    wurden; betroffen sind Daten von Beschäftigten und Studierenden. Nach
+    Angaben der Universität war ein Ransomware-Akteur beteiligt, der zudem
+    Daten des H-Laufwerks und das J-Laufwerk mit Abteilungsdaten löschte.
+    Beide Laufwerke wurden nach Angaben der Universität wiederhergestellt,
+    die meisten Systeme sind wieder in Betrieb.
+  en: >-
+    Mount Royal University in Calgary confirmed on 18 June 2026 that the
+    disruptions to its website, the MyMRU portal, on-campus internet access
+    and telephone services identified the day before were the result of a
+    cyber incident, and reported it to law enforcement. On 7 July 2026, the
+    university announced that data within certain folders on its H drive had
+    been accessed and taken by an unauthorized actor; data of employees and
+    students is affected. According to the university, a ransomware threat
+    actor was involved, who also deleted H drive data and the J drive
+    containing departmental data. According to the university, both drives
+    have been restored and most systems are back in operation.
+disclosedOn: "2026-06-18"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt die Universität nicht. Sie stellte den
+      Vorfall am 17. Juni 2026 fest; die unbefugten Aktivitäten können nach
+      ihren Angaben früher begonnen haben. Für einen Zugriff auf Daten des
+      J-Laufwerks gibt es nach Angaben der Universität keine Hinweise. Laut
+      SecurityWeek führte die Gruppe CMD Organization die Universität auf
+      ihrer Leak-Seite und behauptete, mehr als 10 TB Daten erbeutet zu haben,
+      bei einer Forderung von 1,9 Millionen US-Dollar; diese Angaben sind
+      nicht bestätigt.
+    en: >-
+      The university gives no number of people affected. It identified the
+      incident on 17 June 2026; according to the university, the unauthorized
+      activity may have started earlier. According to the university, there is
+      no evidence that J drive data was accessed. According to SecurityWeek,
+      the group CMD Organization listed the university on its leak site and
+      claimed to have stolen more than 10 TB of data, with a demand of 1.9
+      million US dollars; these claims are not confirmed.
+sources:
+  - title: "2026 Cyber incident"
+    publisher: Mount Royal University
+    url: https://www.mtroyal.ca/CyberIncident
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Mount Royal University Confirms Data Stolen in Ransomware Attack"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/mount-royal-university-confirms-data-stolen-in-ransomware-attack/
+    kind: media
+    publishedOn: "2026-07-09"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

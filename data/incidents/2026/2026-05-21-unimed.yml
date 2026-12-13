@@ -1,0 +1,105 @@
+id: 2026-05-21-unimed
+organization: unimed
+title:
+  de: Diebstahl von Patientendaten beim Abrechnungsdienstleister unimed
+  en: Theft of patient data at the billing service provider unimed
+summary:
+  de: >-
+    Das Universitätsklinikum Freiburg und weitere Universitätskliniken teilten
+    am 21. Mai 2026 mit, dass bei einem Cyberangriff auf einen externen
+    Abrechnungsdienstleister Mitte April Patientendaten gestohlen wurden;
+    Medien nannten am 22. Mai 2026 das Unternehmen unimed. unimed erklärte am
+    22. Mai 2026, der Angriff habe nach eigener Einschätzung die
+    Verschlüsselung der Systeme zum Ziel gehabt, die nicht gelang; zuvor
+    hätten die Angreifer Daten aus einem begrenzten Bereich entwendet.
+    Betroffen sind nach Angaben des Unternehmens ausschließlich Daten von
+    Privatpatienten und Selbstzahlern. unimed erkannte den Angriff nach
+    eigenen Angaben am 14. April 2026, meldete ihn der Datenschutzbehörde und
+    der Polizei und trennte vorsorglich die Datenschnittstellen zu seinen
+    Kunden. Hinweise auf eine Veröffentlichung der Daten liegen dem
+    Unternehmen laut Mitteilung vom 29. Mai 2026 nicht vor.
+  en: >-
+    On 21 May 2026, the University Medical Center Freiburg and further
+    university hospitals announced that patient data had been stolen in a
+    cyberattack on an external billing service provider in mid-April; on 22
+    May 2026, media named the company unimed. unimed stated on 22 May 2026
+    that, in its assessment, the attack was aimed at encrypting its systems,
+    which did not succeed; before that, the attackers had taken data from a
+    limited area. According to the company, only data of private patients and
+    self-payers is affected. By its own account, unimed detected the attack on
+    14 April 2026, reported it to the data protection authority and the police
+    and disconnected the data interfaces to its customers as a precaution.
+    According to its statement of 29 May 2026, the company has no indication
+    that the data has been published.
+disclosedOn: "2026-05-21"
+occurred:
+  from: "2026-04"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Gesamtzahl nennt unimed nicht. Angaben der Kliniken laut Deutschem
+      Ärzteblatt, ZDFheute und heise online: Freiburg rund 54.000 Personen
+      (Stammdaten, in rund 900 Fällen Abrechnungsdaten), Heidelberg rund
+      11.000, Tübingen rund 5.000, Ulm rund 1.600, Köln rund 30.000,
+      Universitätsklinikum des Saarlandes 1.266. heise online nennt zudem
+      Düsseldorf, Mainz und Mannheim. Betroffen sind Stammdaten wie Name,
+      Geburtsdatum und Adresse, teils Abrechnungsdaten mit Rückschluss auf
+      Diagnose und Behandlung, in Einzelfällen Bankdaten. Wer hinter dem
+      Angriff steht, nennt keine Quelle.
+    en: >-
+      unimed gives no total. Figures from the hospitals according to
+      Deutsches Ärzteblatt, ZDFheute and heise online: Freiburg about 54,000
+      people (master data, billing data in about 900 cases), Heidelberg about
+      11,000, Tübingen about 5,000, Ulm about 1,600, Cologne about 30,000,
+      Saarland University Medical Center 1,266. heise online also names
+      Düsseldorf, Mainz and Mannheim. Master data such as name, date of birth
+      and address is affected, in some cases billing data that allows
+      conclusions about diagnosis and treatment, and bank data in isolated
+      cases. No source says who is behind the attack.
+related:
+  - organization: universitaetsklinikum-freiburg
+    role: customer
+  - organization: universitaetsklinikum-heidelberg
+    role: customer
+  - organization: universitaetsklinikum-tuebingen
+    role: customer
+  - organization: universitaetsklinikum-ulm
+    role: customer
+  - organization: uniklinik-koeln
+    role: customer
+  - organization: universitaetsklinikum-des-saarlandes
+    role: customer
+sources:
+  - title: "Presse: Presseinformation vom 22. Mai 2026 und Update vom 29. Mai 2026"
+    publisher: unimed
+    url: https://www.unimed.de/presse/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf externen Dienstleister betrifft auch Daten von Patient*innen des Universitätsklinikums Freiburg"
+    publisher: Universitätsklinikum Freiburg
+    url: https://www.uniklinik-freiburg.de/presse/pressemitteilungen/detailansicht/6807-cyberangriff-auf-externen-dienstleister-betrifft-auch-daten-von-patientinnen-des-universitaetsklinikums-freiburg.html
+    kind: related-party
+    publishedOn: "2026-05-21"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff: Daten zehntausender Uniklinik-Patienten entwendet"
+    publisher: Deutsches Ärzteblatt
+    url: https://www.aerzteblatt.de/news/cyberangriff-daten-zehntausender-uniklinik-patienten-entwendet-70314d03-4a55-40f5-9ecf-1111c29dfd22
+    kind: media
+    publishedOn: "2026-05-21"
+    accessedOn: "2026-12-13"
+  - title: "Hacker stehlen tausende Patientendaten bei Unikliniken"
+    publisher: ZDFheute
+    url: https://www.zdfheute.de/panorama/kriminalitaet/cyberangriff-uniklinik-patientendaten-100.html
+    kind: media
+    publishedOn: "2026-05-22"
+    accessedOn: "2026-12-13"
+  - title: "Patient data affected: Cyberattack on billing service provider for clinics"
+    publisher: heise online
+    url: https://www.heise.de/en/news/Patient-data-affected-Cyberattack-on-billing-service-provider-for-clinics-11305015.html
+    kind: media
+    publishedOn: "2026-05-22"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

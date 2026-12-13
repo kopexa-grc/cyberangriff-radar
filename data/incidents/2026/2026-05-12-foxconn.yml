@@ -1,0 +1,81 @@
+id: 2026-05-12-foxconn
+organization: foxconn
+title:
+  de: Cyberangriff auf nordamerikanische Werke von Foxconn
+  en: Cyberattack on North American plants of Foxconn
+summary:
+  de: >-
+    Hon Hai Precision Industry (Foxconn) bestätigte laut Focus Taiwan und
+    Taipei Times am 12. Mai 2026 einen Cyberangriff auf einige seiner
+    nordamerikanischen Standorte. Nach Angaben des Unternehmens aktivierte
+    das IT-Sicherheitsteam die Notfallmaßnahmen, und die betroffenen Werke
+    kehrten schrittweise zum Normalbetrieb zurück; Hon Hai räumte
+    vorübergehende Störungen einiger Produktionslinien ein, machte aber keine
+    Angaben zum Umfang oder zu betroffenen Daten. Zuvor hatten Medien über
+    einen IT-Vorfall im Werk in Wisconsin berichtet. Die Ransomware-Gruppe
+    Nitrogen behauptet laut Taipei Times, 8 Terabyte Daten mit mehr als
+    11 Millionen internen Dokumenten erbeutet zu haben; eine Bestätigung des
+    Unternehmens dafür nennen die Quellen nicht.
+  en: >-
+    According to Focus Taiwan and the Taipei Times, Hon Hai Precision
+    Industry (Foxconn) confirmed on 12 May 2026 a cyberattack on some of its
+    North American facilities. According to the company, its cybersecurity
+    team activated the response mechanism and the affected factories were
+    gradually returning to normal operation; Hon Hai acknowledged temporary
+    disruptions to some production lines but gave no details on the scope or
+    on affected data. Media had previously reported an IT incident at the
+    plant in Wisconsin. According to the Taipei Times, the ransomware group
+    Nitrogen claims to have taken 8 terabytes of data including more than
+    11 million internal documents; the sources do not mention a confirmation
+    of this by the company.
+disclosedOn: "2026-05-12"
+attackTypes: [ransomware]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Den Datendiebstahl behauptet nur die Gruppe Nitrogen (8 Terabyte, mehr
+      als 11 Millionen Dokumente); das Unternehmen hat ihn laut den Quellen
+      nicht bestätigt. Hon Hai sprach von einem Cyberangriff; die Einordnung
+      als Ransomware stammt von Kaspersky ICS CERT und aus Medienberichten.
+      Laut Kaspersky ICS CERT berichtete DysruptionHub unter Berufung auf
+      einen Beschäftigten über Netzwerkprobleme im Werk in Wisconsin ab dem
+      1. Mai 2026 und über den Ausfall der ersten Schicht am 5. Mai 2026;
+      Hon Hai meldete den Angriff demnach am 12. Mai 2026 auch über das
+      Portal der Börse Taiwan. Die Dauer der Störung nennen die Quellen
+      nicht.
+    en: >-
+      The data theft is claimed only by the group Nitrogen (8 terabytes, more
+      than 11 million documents); according to the sources, the company has
+      not confirmed it. Hon Hai spoke of a cyberattack; the classification as
+      ransomware comes from Kaspersky ICS CERT and from media reports.
+      According to Kaspersky ICS CERT, DysruptionHub reported, citing an
+      employee, network problems at the Wisconsin plant from 1 May 2026 and
+      the cancellation of the first shift on 5 May 2026; according to the same
+      source, Hon Hai also reported the attack on 12 May 2026 via the Taiwan
+      Stock Exchange portal. The sources do not state the duration of the
+      disruption.
+actor:
+  name: Nitrogen
+  attributedBy: Nitrogen (own claim on its leak site), as reported by the Taipei Times and Kaspersky ICS CERT
+sources:
+  - title: "Foxconn confirms cyberattack on North American facilities"
+    publisher: Focus Taiwan (CNA)
+    url: https://focustaiwan.tw/business/202605130008
+    kind: media
+    publishedOn: "2026-05-13"
+    accessedOn: "2026-12-13"
+  - title: "Hon Hai confirms cyberattack on N American plants"
+    publisher: Taipei Times
+    url: https://www.taipeitimes.com/News/biz/archives/2026/05/14/2003857285
+    kind: media
+    publishedOn: "2026-05-14"
+    accessedOn: "2026-12-13"
+  - title: "A brief overview of the main incidents in industrial cybersecurity. Q2 2026"
+    publisher: Kaspersky ICS CERT
+    url: https://ics-cert.kaspersky.com/?p=17329
+    kind: researcher
+    publishedOn: "2026-08-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

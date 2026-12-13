@@ -1,0 +1,76 @@
+id: 2026-09-25-flink
+organization: flink
+title:
+  de: Diebstahl von Kunden- und Mitarbeiterdaten und Erpressung von Kunden
+  en: Theft of customer and employee data and extortion of customers
+summary:
+  de: >-
+    Kunden des Lieferdienstes Flink erhielten am 25. September 2026
+    Erpresser-E-Mails, in denen eine Gruppe mit dem Namen „LPG Group“ erklärte,
+    Daten von Flink gestohlen zu haben, und Zahlungen in der Kryptowährung ETH
+    forderte. Flink bestätigte gegenüber Medien einen unbefugten Zugriff auf
+    ein internes Bestellsystem, bei dem Name, Lieferadresse, E-Mail-Adresse und
+    Telefonnummer von Kunden und Mitarbeitern kopiert wurden. Laut einem
+    Sprecher drangen die Angreifer über Zugangsdaten eines ehemaligen
+    Mitarbeiters ein; Passwörter und Zahlungsdaten seien nicht betroffen. Nach
+    Angaben des Unternehmens hatten sich die Angreifer zuvor an Flink gewandt,
+    das nicht reagierte. Flink informierte die Datenschutzbehörden, erstattete
+    Strafanzeige und zog externe IT-Forensiker hinzu.
+  en: >-
+    On 25 September 2026, customers of the delivery service Flink received
+    extortion emails in which a group calling itself "LPG Group" said it had
+    stolen data from Flink and demanded payments in the cryptocurrency ETH.
+    Flink confirmed to media an unauthorized access to an internal order
+    system in which names, delivery addresses, email addresses and phone
+    numbers of customers and employees were copied. According to a
+    spokesperson, the attackers got in using login credentials of a former
+    employee; passwords and payment data were said not to be affected.
+    According to the company, the attackers had first approached Flink, which
+    did not respond. Flink informed the data protection authorities, filed a
+    criminal complaint and engaged external IT forensics experts.
+disclosedOn: "2026-09-25"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Angreifer behaupten laut Tagesspiegel und NL Times, Daten von einer
+      Million Kunden und 13.000 Mitarbeitern zu besitzen; Flink bestätigte
+      diese Zahlen nicht. Laut Flink gingen in den Niederlanden bei mindestens
+      10.000 Kunden Erpresser-E-Mails ein (heise online). Gefordert wurden
+      0,005 ETH je Empfänger und insgesamt 100 ETH. Im Einzelfall können laut
+      Flink auch Lieferhinweise und Bestelldetails betroffen sein. Den
+      Zeitpunkt des Zugriffs nennen die Quellen nicht.
+    en: >-
+      According to Tagesspiegel and NL Times, the attackers claim to hold data
+      of one million customers and 13,000 employees; Flink did not confirm
+      these figures. According to Flink, at least 10,000 customers in the
+      Netherlands received extortion emails (heise online). The demand was
+      0.005 ETH per recipient and 100 ETH in total. According to Flink,
+      delivery notes and order details may also be affected in individual
+      cases. The sources do not state when the access took place.
+actor:
+  name: LPG Group
+  attributedBy: LPG Group (own claim in extortion emails), as reported by heise online and NL Times
+sources:
+  - title: "Hackerangriff auf Flink: Kunden des Lieferdienstes werden per Mail erpresst – und sollen zahlen"
+    publisher: Tagesspiegel
+    url: https://www.tagesspiegel.de/berlin/hackerangriff-auf-flink-kunden-des-lieferdienstes-werden-per-mail-erpresst--und-sollen-zahlen-16095514.html
+    kind: media
+    publishedOn: "2026-09-25"
+    accessedOn: "2026-12-13"
+  - title: "Individuals sent ransom notes after cybercriminals steal Flink customer & worker data"
+    publisher: NL Times
+    url: https://nltimes.nl/2026/09/25/individuals-sent-ransom-notes-cybercriminals-steal-flink-customer-worker-data
+    kind: media
+    publishedOn: "2026-09-25"
+    accessedOn: "2026-12-13"
+  - title: "Kunden und Mitarbeiter von Lieferdienst Flink werden erpresst"
+    publisher: heise online
+    url: https://www.heise.de/news/Kunden-und-Mitarbeiter-von-Lieferdienst-Flink-werden-erpresst-11467086.html
+    kind: media
+    publishedOn: "2026-09-26"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

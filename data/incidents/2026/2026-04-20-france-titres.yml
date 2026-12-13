@@ -1,0 +1,71 @@
+id: 2026-04-20-france-titres
+organization: france-titres
+title:
+  de: Sicherheitsvorfall am Portal ants.gouv.fr mit möglicher Offenlegung von Kontodaten
+  en: Security incident at the ants.gouv.fr portal with possible disclosure of account data
+summary:
+  de: >-
+    Das französische Innenministerium machte am 20. April 2026 einen
+    Sicherheitsvorfall am Portal ants.gouv.fr der Behörde für sichere
+    Dokumente (ANTS, France Titres) öffentlich, der am 15. April 2026
+    festgestellt wurde. Nach Angaben des Ministeriums können Daten aus
+    privaten und beruflichen Konten offengelegt worden sein, darunter
+    Anmeldekennungen, Namen, E-Mail-Adressen, Geburtsdaten und
+    Kontokennungen, möglicherweise auch Postanschriften, Geburtsorte und
+    Telefonnummern. Bei Anträgen hochgeladene Dokumente sind demnach nicht
+    betroffen, und die Daten ermöglichen keinen Zugriff auf die Konten. Laut
+    CERT-EU wurde die Pariser Staatsanwaltschaft eingeschaltet, und am 25.
+    April 2026 wurde ein Minderjähriger wegen des Verdachts der Beteiligung
+    in Gewahrsam genommen.
+  en: >-
+    On 20 April 2026, the French Interior Ministry made public a security
+    incident at the ants.gouv.fr portal of the agency for secure documents
+    (ANTS, France Titres) that was detected on 15 April 2026. According to
+    the ministry, data from individual and professional accounts may have
+    been disclosed, including login identifiers, names, email addresses,
+    dates of birth and account identifiers, and possibly postal addresses,
+    places of birth and telephone numbers. Documents uploaded with
+    applications are not affected according to the ministry, and the data
+    does not allow access to the accounts. According to CERT-EU, the Paris
+    prosecutor was notified, and on 25 April 2026 a minor was taken into
+    custody on suspicion of involvement.
+disclosedOn: "2026-04-20"
+occurred:
+  from: "2026-04"
+attackTypes: [data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl der Betroffenen nannte die Regierung nicht. In einem
+      Cybercrime-Forum wurde ein Datensatz zum Verkauf angeboten, der nach
+      Angaben des Anbieters 18 bis 19 Millionen Datensätze umfasst; die Zahl
+      ist unbestätigt. Der Zeitpunkt des Zugriffs ist nicht genannt, nur die
+      Feststellung am 15. April 2026. Wie die Angreifer Zugang erhielten,
+      teilten die Behörden nicht mit.
+    en: >-
+      The government did not state the number of people affected. A dataset
+      was offered for sale on a cybercrime forum which, according to the
+      seller, comprises 18 to 19 million records; the figure is unverified.
+      The time of the access is not stated, only the detection on 15 April
+      2026. The authorities did not say how the attackers gained access.
+sources:
+  - title: "Cyber Brief (April 2026)"
+    publisher: CERT-EU
+    url: https://cert.europa.eu/publications/threat-intelligence/cb26-05/pdf
+    kind: authority
+    publishedOn: "2026-05-04"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattack at French identity document agency may have exposed personal data"
+    publisher: The Record
+    url: https://therecord.media/france-cyberattack-agency-passports
+    kind: media
+    publishedOn: "2026-04-20"
+    accessedOn: "2026-12-13"
+  - title: "France's 'Secure' ID agency probes breach as crooks claim 19M records"
+    publisher: The Register
+    url: https://tollbit.theregister.com/2026/04/22/frances_secure_id_agency_probes/
+    kind: media
+    publishedOn: "2026-04-22"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

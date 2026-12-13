@@ -1,0 +1,65 @@
+id: 2026-08-14-philips
+organization: philips
+title:
+  de: Versuchte Kompromittierung eines internen Unternehmensservers
+  en: Attempted compromise of an internal enterprise server
+summary:
+  de: >-
+    Die Erpressergruppe Clop führte Philips laut DutchNews vom 14. August 2026
+    auf ihrer Website unter knapp 50 Unternehmen auf und gab an, rund 13,5
+    Gigabyte an Daten erbeutet zu haben, überwiegend Diagramme und
+    Konstruktionspläne. Philips erklärte laut DutchNews, einen versuchten
+    Angriff auf einen bestimmten Unternehmensserver mit internen Daten
+    festgestellt und eingedämmt zu haben. Ein Sprecher sagte dem Sender NOS,
+    der Vorfall sei unter Kontrolle und habe keine Auswirkungen auf Kunden.
+    Wie die Angreifer vorgingen, teilte Philips nicht mit.
+  en: >-
+    According to DutchNews of 14 August 2026, the extortion group Clop listed
+    Philips on its website among nearly 50 companies and claimed to have
+    obtained about 13.5 gigabytes of data, mostly diagrams and blueprints.
+    According to DutchNews, Philips said it had identified and contained an
+    attempted compromise of a specific enterprise server holding internal
+    data. A spokesperson told the broadcaster NOS that the incident was under
+    control and had no impact on customers. Philips did not say how the
+    attackers proceeded.
+disclosedOn: "2026-08-14"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Angabe von rund 13,5 Gigabyte stammt von Clop und ist nicht
+      bestätigt; einen Datenabfluss hat Philips nach den geöffneten Quellen
+      nicht bestätigt. Laut DutchNews bringen Sicherheitsforscher die Kampagne
+      mit einer am 17. Juni behobenen Schwachstelle in der Software Windchill
+      von PTC in Verbindung; Philips hat den Angriffsweg nicht genannt. Die Höhe
+      einer Lösegeldforderung nennt DutchNews nicht.
+    en: >-
+      The figure of about 13.5 gigabytes comes from Clop and is unconfirmed;
+      according to the sources opened, Philips has not confirmed that data was
+      taken. According to DutchNews, security researchers link the campaign to
+      a vulnerability in PTC's Windchill software that was patched on 17 June;
+      Philips has not named the attack path. DutchNews does not state the
+      amount of any ransom demand.
+actor:
+  name: Clop
+  attributedBy: Clop (own claim on its leak site), as reported by DutchNews
+sources:
+  - title: "Shell and Philips hit by Russian ransomware attack"
+    publisher: DutchNews
+    url: https://www.dutchnews.nl/2026/08/shell-and-philips-hit-by-russian-ransomware-attack/
+    kind: media
+    publishedOn: "2026-08-14"
+    accessedOn: "2026-12-13"
+  - title: "Tageszusammenfassung - 17.08.2026"
+    publisher: CERT.at
+    url: https://www.cert.at/de/tagesberichte/2026/8/tagesberichte-17082026
+    kind: media
+    publishedOn: "2026-08-17"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: August 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-august-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

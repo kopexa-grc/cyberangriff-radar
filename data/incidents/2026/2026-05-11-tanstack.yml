@@ -1,0 +1,82 @@
+id: 2026-05-11-tanstack
+organization: tanstack
+title:
+  de: Veröffentlichung von 84 schädlichen Versionen von npm-Paketen des Projekts TanStack
+  en: Publication of 84 malicious versions of npm packages of the TanStack project
+summary:
+  de: >-
+    Das Open-Source-Projekt TanStack teilte am 11. Mai 2026 mit, dass ein
+    Angreifer an diesem Tag zwischen 19:20 und 19:26 Uhr UTC 84 schädliche
+    Versionen von 42 npm-Paketen des Projekts veröffentlicht hat. Nach
+    Angaben des Projekts verband der Angreifer dafür einen über einen Pull
+    Request ausgelösten GitHub-Actions-Workflow, die Manipulation des
+    Actions-Caches und das Auslesen eines OIDC-Tokens aus dem Speicher des
+    Runners; npm-Token wurden nicht gestohlen. Die schädlichen Versionen
+    sammeln laut TanStack bei der Installation Zugangsdaten, unter anderem
+    für Cloud-Dienste, npm, GitHub und SSH, und versuchen, weitere Pakete
+    des Opfers neu zu veröffentlichen. Ein externer Sicherheitsforscher
+    meldete den Vorfall rund 26 Minuten nach der ersten Veröffentlichung;
+    alle 84 Versionen wurden bis 21:03 Uhr UTC als veraltet markiert, und
+    npm entfernte die Pakete bis 23:55 Uhr UTC. CERT-EU ordnet den Angriff
+    der Gruppe TeamPCP zu.
+  en: >-
+    The open-source project TanStack announced on 11 May 2026 that an
+    attacker had published 84 malicious versions of 42 of the project's npm
+    packages between 19:20 and 19:26 UTC that day. According to the project,
+    the attacker combined a GitHub Actions workflow triggered by a pull
+    request, poisoning of the Actions cache and extraction of an OIDC token
+    from the memory of the runner; no npm tokens were stolen. According to
+    TanStack, the malicious versions harvest credentials on installation,
+    including those for cloud services, npm, GitHub and SSH, and try to
+    republish other packages maintained by the victim. An external security
+    researcher reported the incident about 26 minutes after the first
+    publication; all 84 versions were marked as deprecated by 21:03 UTC, and
+    npm removed the packages by 23:55 UTC. CERT-EU attributes the attack to
+    the group TeamPCP.
+disclosedOn: "2026-05-11"
+occurred:
+  from: "2026-05-11"
+  to: "2026-05-11"
+attackTypes: [supply-chain, malware]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Wie viele Nutzer die betroffenen Versionen installiert haben, nennt
+      TanStack nicht und bezeichnet dies als offene Frage. Nach einer
+      Überprüfung erklärte das Projekt am 15. Mai 2026, dass nur das
+      Repository Router/Start betroffen war und alle verfügbaren Versionen
+      sicher sind. TanStack selbst nennt keine Gruppe; laut CERT-EU war der
+      Angriff Teil einer Kampagne, die mehr als 160 npm- und PyPI-Pakete
+      kompromittierte und auch Mistral AI, UiPath und OpenSearch betraf.
+    en: >-
+      TanStack does not state how many users installed the affected versions
+      and calls this an open question. After a review, the project stated on
+      15 May 2026 that only the Router/Start repository was affected and that
+      all available versions are safe. TanStack itself does not name a group;
+      according to CERT-EU, the attack was part of a campaign that compromised
+      more than 160 npm and PyPI packages and also affected Mistral AI, UiPath
+      and OpenSearch.
+actor:
+  name: TeamPCP
+  attributedBy: CERT-EU
+sources:
+  - title: "Postmortem: TanStack npm supply-chain compromise"
+    publisher: TanStack
+    url: https://tanstack.com/blog/npm-supply-chain-compromise-postmortem
+    kind: organization
+    publishedOn: "2026-05-11"
+    accessedOn: "2026-12-13"
+  - title: "Cyber Brief 26-06 - May 2026"
+    publisher: CERT-EU
+    url: https://cert.europa.eu/publications/threat-intelligence/cb26-06/
+    kind: authority
+    publishedOn: "2026-06-02"
+    accessedOn: "2026-12-13"
+  - title: "Tagesbericht vom 12.05.2026"
+    publisher: CERT.at
+    url: https://www.cert.at/de/tagesberichte/2026/5/tagesberichte-12052026
+    kind: authority
+    publishedOn: "2026-05-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

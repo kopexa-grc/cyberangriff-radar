@@ -1,0 +1,74 @@
+id: 2026-03-05-musikhaus-kirstein
+organization: musikhaus-kirstein
+title:
+  de: Cyberangriff auf den Onlineshop von Musikhaus Kirstein
+  en: Cyberattack on the online shop of Musikhaus Kirstein
+summary:
+  de: >-
+    Das Musikhaus Kirstein stellte nach eigenen Angaben am 27. Februar 2026 um
+    17:05 Uhr eine sicherheitsrelevante Auffälligkeit an seinem Onlineshop fest
+    und nahm den Shop um 17:20 Uhr vollständig offline. Das Unternehmen
+    spricht von einem Cyberangriff im Zusammenhang mit einem Modul des
+    Onlineshops; die Schwachstelle sei geschlossen. Nach Angaben des
+    Unternehmens kann nicht ausgeschlossen werden, dass Zugangsdaten zu
+    Shopkonten betroffen sind, also E-Mail-Adressen und als Hash gespeicherte
+    Passwörter; Adress-, Bestell- und Zahlungsdaten seien nach aktuellem Stand
+    nicht betroffen. Kirstein setzte die Kunden-Logins zurück und informierte
+    den Datenschutzbeauftragten, die Polizei und die
+    Datenschutzaufsichtsbehörde. Am 5. März 2026 berichteten Borns IT- und
+    Windows-Blog und heise online über den Vorfall.
+  en: >-
+    According to its own statement, Musikhaus Kirstein noticed a
+    security-relevant anomaly in its online shop on 27 February 2026 at 17:05
+    and took the shop fully offline at 17:20. The company speaks of a
+    cyberattack related to a module of the online shop and says the
+    vulnerability has been closed. According to the company, it cannot be
+    ruled out that login data for shop accounts is affected, meaning email
+    addresses and passwords stored as hashes; address, order and payment data
+    are not affected as things stand. Kirstein reset the customer logins and
+    informed its data protection officer, the police and the data protection
+    supervisory authority. On 5 March 2026, Borns IT- und Windows-Blog and
+    heise online reported on the incident.
+disclosedOn: "2026-03-05"
+occurred:
+  from: "2026-02-27"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Der Hinweis des Unternehmens trägt kein Veröffentlichungsdatum; als Tag
+      des Bekanntwerdens gilt der erste Medienbericht vom 5. März 2026. Einen
+      Abfluss von Zugangsdaten schließt das Unternehmen nicht aus, bestätigt
+      ihn aber nicht. Eine Zahl betroffener Kundenkonten nennt keine Quelle.
+      Laut heise online läuft der Shop auf Oxid eShop Enterprise Edition 6;
+      der Hersteller Oxid nannte gegenüber heise eine Schwachstelle im
+      Klarna-Zahlungsmodul, Kirstein selbst nennt das Modul nicht.
+    en: >-
+      The company's notice carries no publication date; the first media
+      report of 5 March 2026 is taken as the day of disclosure. The company
+      does not rule out that login data was obtained, but does not confirm it.
+      No source gives a number of affected customer accounts. According to
+      heise online, the shop runs on Oxid eShop Enterprise Edition 6; the
+      vendor Oxid told heise of a vulnerability in the Klarna payment module,
+      while Kirstein itself does not name the module.
+sources:
+  - title: "security-info"
+    publisher: Musikhaus Kirstein
+    url: https://www.kirstein.de/security-info/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "IT-Einbrüche bei asgoodasnew und Kirstein: Mögliche Angriffswelle auf Oxid eShop"
+    publisher: heise online
+    url: https://www.heise.de/news/IT-Einbrueche-bei-asgoodasnew-und-Kirstein-Moegliche-Angriffswelle-auf-Oxid-eShop-11199884.html
+    kind: media
+    publishedOn: "2026-03-05"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheitsvorfälle bei kirstein.de und AsGoodAsNew"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/03/05/sicherheitsvorfaelle-bei-kirstein-de-und-asgoodasnew/
+    kind: media
+    publishedOn: "2026-03-05"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

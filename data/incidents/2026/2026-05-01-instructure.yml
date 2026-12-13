@@ -1,0 +1,87 @@
+id: 2026-05-01-instructure
+organization: instructure
+title:
+  de: Unbefugter Zugriff auf die Lernplattform Canvas und Abfluss von Nutzerdaten
+  en: Unauthorized access to the learning platform Canvas and theft of user data
+summary:
+  de: >-
+    Instructure, Anbieter der Lernplattform Canvas, stellte nach eigenen
+    Angaben am 29. April 2026 unbefugte Aktivitäten in Canvas fest; laut
+    CERT-EU bestätigte das Unternehmen am 1. Mai 2026 einen Datendiebstahl.
+    Betroffen sind nach Angaben des Unternehmens Benutzernamen,
+    E-Mail-Adressen, Kursnamen, Einschreibungsdaten und Nachrichten. Am 7. Mai
+    2026 verschaffte sich derselbe Akteur über eine zweite Schwachstelle
+    erneut Zugang und veränderte Seiten, die einigen Nutzern angezeigt wurden;
+    Instructure versetzte Canvas in den Wartungsmodus und meldete die
+    Plattform am 9. Mai wieder als verfügbar. Beide Zugriffe erfolgten laut
+    Instructure über ein Free-for-Teacher-Konto. Am 11. Mai 2026 teilte das
+    Unternehmen mit, eine Vereinbarung mit dem Akteur getroffen zu haben; die
+    Daten seien zurückgegeben und ihre Vernichtung digital bestätigt worden.
+  en: >-
+    Instructure, the provider of the learning platform Canvas, says it
+    detected unauthorized activity in Canvas on 29 April 2026; according to
+    CERT-EU, the company confirmed on 1 May 2026 that data had been stolen.
+    According to the company, usernames, email addresses, course names,
+    enrolment information and messages are affected. On 7 May 2026, the same
+    actor gained access again through a second vulnerability and altered pages
+    shown to some users; Instructure put Canvas into maintenance mode and
+    reported the platform as available again on 9 May. According to
+    Instructure, both intrusions were carried out using a Free-for-Teacher
+    account. On 11 May 2026, the company said it had reached an agreement with
+    the actor; the data had been returned and its destruction digitally
+    confirmed.
+disclosedOn: "2026-05-01"
+occurred:
+  from: "2026-04-29"
+  to: "2026-05-07"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Instructure nennt keine Zahl betroffener Einrichtungen oder Personen.
+      Laut CERT-EU behauptete die Gruppe ShinyHunters, 280 Millionen
+      Datensätze von 8.809 Einrichtungen erbeutet zu haben. Ob im Rahmen der
+      Vereinbarung gezahlt wurde, nennt Instructure nicht. Beim zweiten
+      Zugriff am 7. Mai wurden laut Instructure keine weiteren Daten
+      abgerufen. Die Universiteit van Amsterdam teilte mit, dass Basisdaten
+      von Studierenden und Beschäftigten an sieben niederländischen
+      Universitäten betroffen sind, und nahm Canvas vom 8. bis 13. Mai 2026
+      vorsorglich offline.
+    en: >-
+      Instructure gives no number of affected institutions or people.
+      According to CERT-EU, the group ShinyHunters claimed to have taken 280
+      million records from 8,809 institutions. Instructure does not state
+      whether a payment was made under the agreement. According to
+      Instructure, no additional data was accessed in the second intrusion on
+      7 May. The Universiteit van Amsterdam said that basic details of
+      students and staff at seven Dutch universities are affected and took
+      Canvas offline as a precaution from 8 to 13 May 2026.
+actor:
+  name: ShinyHunters
+  attributedBy: ShinyHunters (own claim), as reported by CERT-EU
+related:
+  - organization: universiteit-van-amsterdam
+    role: customer
+sources:
+  - title: "Security Incident Update & FAQs"
+    publisher: Instructure
+    url: https://www.instructure.com/incident_update
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Cyber Brief 26-06 - May 2026"
+    publisher: CERT-EU
+    url: https://cert.europa.eu/publications/threat-intelligence/cb26-06/
+    kind: authority
+    publishedOn: "2026-06-02"
+    accessedOn: "2026-12-13"
+  - title: "Update on the data breach at the Canvas provider"
+    publisher: Universiteit van Amsterdam
+    url: https://www.uva.nl/shared-content/uva/en/news/news/2026/05/update-on-the-data-breach-at-the-canvas-provider.html
+    kind: related-party
+    publishedOn: "2026-05-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

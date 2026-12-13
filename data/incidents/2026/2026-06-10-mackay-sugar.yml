@@ -1,0 +1,74 @@
+id: 2026-06-10-mackay-sugar
+organization: mackay-sugar
+title:
+  de: Cyberangriff auf Mackay Sugar mit Stillstand der Zuckerrohrverarbeitung
+  en: Cyberattack on Mackay Sugar halting sugar cane processing
+summary:
+  de: >-
+    Der australische Zuckerhersteller Mackay Sugar teilte am 10. Juni 2026
+    mit, auf einen Cybersicherheitsvorfall zu reagieren, der Teile des
+    Betriebs beeinträchtigt. Nach Angaben des Unternehmens wurden externe
+    Sicherheitsspezialisten hinzugezogen und die zuständigen Behörden
+    eingeschaltet. Laut SecurityWeek nahm das Unternehmen am 12. Juni 2026 in
+    einer Mühle einen begrenzten manuellen Betrieb wieder auf und nahm
+    zunächst kein weiteres Zuckerrohr an. Am 15. Juni 2026 meldete Mackay
+    Sugar laufende Dampftests und kündigte eine schrittweise Wiederaufnahme
+    von Ernte und Verarbeitung im Lauf der Woche an. Am selben Tag führte die
+    Ransomware-Gruppe The Gentlemen das Unternehmen laut SecurityWeek auf
+    ihrer Leak-Seite auf.
+  en: >-
+    The Australian sugar producer Mackay Sugar announced on 10 June 2026 that
+    it was responding to a cyber security incident affecting some of its
+    operations. According to the company, external security specialists were
+    engaged and the relevant authorities involved. According to SecurityWeek,
+    the company restarted a limited manual operation at one mill on 12 June
+    2026 and initially accepted no additional cane. On 15 June 2026, Mackay
+    Sugar reported that steam trials were underway and announced a staged
+    resumption of harvesting and crushing during that week. On the same day,
+    according to SecurityWeek, the ransomware group The Gentlemen listed the
+    company on its leak site.
+disclosedOn: "2026-06-10"
+attackTypes: [ransomware]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Mackay Sugar spricht von einem Cybersicherheitsvorfall und nennt weder
+      die Art des Angriffs noch einen möglichen Datenabfluss; die Einordnung
+      als Ransomware beruht auf der Eigenangabe der Gruppe The Gentlemen und
+      dem Bericht von SecurityWeek. Laut SecurityWeek betreibt das Unternehmen
+      drei Mühlen in Queensland, von denen offenbar zwei betroffen waren; die
+      Gruppe hatte bis zum 15. Juni 2026 keine Daten veröffentlicht. Die Dauer
+      des Stillstands nennen die Quellen nicht.
+    en: >-
+      Mackay Sugar speaks of a cyber security incident and states neither the
+      type of attack nor any possible data theft; the classification as
+      ransomware rests on the own claim of the group The Gentlemen and on the
+      SecurityWeek report. According to SecurityWeek, the company operates
+      three mills in Queensland, two of which were apparently affected; the
+      group had not published any data by 15 June 2026. The sources do not
+      state the duration of the shutdown.
+actor:
+  name: The Gentlemen
+  attributedBy: The Gentlemen (own claim on its leak site), as reported by SecurityWeek
+sources:
+  - title: "Mackay Sugar Cyber Security Incident"
+    publisher: Mackay Sugar
+    url: https://www.mkysugar.com.au/news-updates-circulars/mackay-sugar-cyber-security-incident
+    kind: organization
+    publishedOn: "2026-06-10"
+    accessedOn: "2026-12-13"
+  - title: "Mackay Sugar Cyber Security Incident Update 3"
+    publisher: Mackay Sugar
+    url: https://www.mkysugar.com.au/news-updates-circulars/mackay-sugar-cyber-security-incident-akm6l-g5bpl
+    kind: organization
+    publishedOn: "2026-06-15"
+    accessedOn: "2026-12-13"
+  - title: "Ransomware Attack Shuts Down Mills of Australia's Second-Largest Sugar Producer"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/ransomware-attack-shuts-down-mills-of-australias-second-largest-sugar-producer/
+    kind: media
+    publishedOn: "2026-06-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

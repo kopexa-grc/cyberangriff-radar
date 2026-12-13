@@ -1,0 +1,65 @@
+id: 2026-09-10-sinovo
+organization: sinovo
+title:
+  de: Unbefugter Zugriff auf Server mit Kontodaten der mylife App und mylife Cloud
+  en: Unauthorized access to server with account data of the mylife App and mylife Cloud
+summary:
+  de: >-
+    Ein Server des IT-Dienstleisters SINOVO health solutions, der die
+    Benutzerkonten der mylife App und der mylife Cloud von mylife Diabetes
+    Care verwaltet, war am 3. September 2026 Ziel eines Cyberangriffs. Das
+    geht laut Borns IT- und Windows-Blog aus einer Mitteilung an Nutzer vom
+    10. September 2026 hervor. Möglicherweise betroffen sind dem Bericht
+    zufolge Vor- und Nachnamen, Geburtsdaten und E-Mail-Adressen sowie
+    gegebenenfalls pseudonymisierte technische Protokolle der App. Der
+    Angreifer drohte laut dem Bericht mit der Veröffentlichung der Daten.
+    Passwörter waren nur verschlüsselt gespeichert und wurden nach
+    bisherigem Kenntnisstand nicht abgerufen; der Vorfall wurde den
+    zuständigen Datenschutzbehörden gemeldet.
+  en: >-
+    A server of the IT service provider SINOVO health solutions that manages
+    the user accounts of the mylife App and the mylife Cloud of mylife
+    Diabetes Care was the target of a cyberattack on 3 September 2026.
+    According to Borns IT- und Windows-Blog, this follows from a notice to
+    users dated 10 September 2026. According to the report, first and last
+    names, dates of birth and email addresses may be affected, and possibly
+    pseudonymized technical logs of the app. According to the report, the
+    attacker threatened to publish the data. Passwords were stored only in
+    encrypted form and, as far as is known, were not retrieved; the incident
+    was reported to the competent data protection authorities.
+disclosedOn: "2026-09-10"
+occurred:
+  from: "2026-09-03"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt die Quelle nicht. Der Blog schreibt, es
+      sehe so aus, dass eine Ransomware-Gruppe auf den Server zugegriffen und
+      Benutzerdaten teilweise kopiert habe; eine Gruppe wird nicht genannt,
+      eine Verschlüsselung nicht berichtet. Die technischen Protokolle können
+      laut Bericht einzelne Therapieeinträge wie Bolusdaten oder
+      Glukosewerte enthalten. Vollständige Therapietagebücher,
+      Postanschriften und Zahlungsdaten lagen nicht auf dem Server. Die
+      Mitteilung selbst liegt nur als Bildschirmfoto im Blogbeitrag vor.
+    en: >-
+      The source gives no number of affected people. The blog writes that it
+      appears a ransomware group accessed the server and copied part of the
+      user data; no group is named and no encryption is reported. According
+      to the report, the technical logs may contain individual therapy
+      entries such as bolus data or glucose values. Complete therapy diaries,
+      postal addresses and payment data were not stored on the server. The
+      notice itself is available only as a screenshot in the blog post.
+related:
+  - organization: mylife-diabetes-care
+    role: customer
+sources:
+  - title: "Cyberangriff auf mylife App und mylife Cloud (Diabetes-Care)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/09/25/cyberangriff-auf-mylife-app-und-mylife-cloud-diabetes-care/
+    kind: media
+    publishedOn: "2026-09-25"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

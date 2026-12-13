@@ -1,0 +1,49 @@
+id: 2026-02-18-cfdt
+organization: cfdt
+title:
+  de: Unbefugter Download von Dateien mit Mitgliederdaten
+  en: Illegal download of files containing member data
+summary:
+  de: >-
+    Die französische Gewerkschaft CFDT teilte laut IT-Connect am 18. Februar
+    2026 in einer Pressemitteilung und einer E-Mail an ihre Mitglieder mit,
+    Opfer eines Angriffs geworden zu sein, bei dem Dateien illegal
+    heruntergeladen wurden. Betroffen sind nach Angaben der Gewerkschaft Vor-
+    und Nachnamen, Kontaktdaten, das Beitrittsdatum und die zugehörige
+    Einzelgewerkschaft; Bankdaten sind nicht betroffen. Der Server, auf dem die
+    Anwendungen liefen, wurde nach Entdeckung des Eindringens isoliert und
+    anschließend abgeschaltet.
+  en: >-
+    According to IT-Connect, the French trade union CFDT announced on 18
+    February 2026 in a press release and an email to its members that it had
+    been the victim of an attack in which files were illegally downloaded.
+    According to the union, first and last names, contact details, the date of
+    joining and the affiliated union are affected; banking data is not
+    affected. The server hosting the applications was isolated after the
+    intrusion was detected and then shut down.
+disclosedOn: "2026-02-18"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt die Gewerkschaft laut IT-Connect nicht.
+      Laut IT-Connect behauptet ein Angreifer in einem Forum, Daten von 1,4
+      Millionen Personen entwendet zu haben; diese Angabe ist nicht bestätigt.
+      Den Zeitpunkt des Angriffs nennt der Bericht nicht. Die Pressemitteilung
+      der CFDT selbst war bei der Prüfung nicht abrufbar.
+    en: >-
+      According to IT-Connect, the union does not state a number of people
+      affected. According to IT-Connect, an attacker claims in a forum to have
+      taken data of 1.4 million people; this figure is not confirmed. The
+      report does not give the time of the attack. The CFDT press release
+      itself could not be retrieved when the record was checked.
+sources:
+  - title: "La CFDT victime d’une fuite de données qui affecte ses adhérents"
+    publisher: IT-Connect
+    url: https://www.it-connect.fr/la-cfdt-victime-dune-fuite-de-donnees-qui-affecte-ses-adherents/
+    kind: media
+    publishedOn: "2026-02-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

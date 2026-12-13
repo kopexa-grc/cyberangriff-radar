@@ -1,0 +1,58 @@
+id: 2026-06-23-naic
+organization: naic
+title:
+  de: Unbefugter Zugriff auf Oracle-PeopleSoft-Systeme der NAIC
+  en: Unauthorized access to Oracle PeopleSoft systems of the NAIC
+summary:
+  de: >-
+    Die National Association of Insurance Commissioners (NAIC) machte laut
+    Insurance Business am 23. Juni 2026 einen Cyberangriff auf ihre
+    Oracle-PeopleSoft-Systeme öffentlich, der am 11. Juni 2026 festgestellt
+    worden war. Demnach nutzte ein Unbefugter eine Schwachstelle in PeopleSoft
+    (CVE-2026-35273) aus, um Zugangsdaten zu erlangen, die vorübergehend
+    Zugriff auf bestimmte Datenspeicherbereiche gaben. Betroffen waren dem
+    Bericht zufolge öffentlich verfügbare Finanzberichtsdaten und Daten von
+    Ratingagenturen; nach Angaben der NAIC wurde nicht auf personenbezogene
+    Daten, Zahlungs-, Kreditkarten- oder Bankdaten zugegriffen. Der Zugriff
+    wurde gesperrt und die betroffenen Systeme wurden bereinigt.
+  en: >-
+    According to Insurance Business, the National Association of Insurance
+    Commissioners (NAIC) made public on 23 June 2026 a cyberattack on its
+    Oracle PeopleSoft systems that had been identified on 11 June 2026.
+    According to the report, an unauthorized party exploited a flaw in
+    PeopleSoft (CVE-2026-35273) to obtain credentials that gave temporary
+    access to certain data storage areas. The report says publicly available
+    statutory financial reporting information and credit rating agency data
+    were affected; according to the NAIC, no personally identifiable
+    information, payment, credit card or banking data was accessed. The access
+    was blocked and the affected systems were remediated.
+disclosedOn: "2026-06-23"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Laut Insurance Business wird die Kampagne gegen PeopleSoft-Systeme
+      ShinyHunters zugeschrieben, was Mandiant und die Google Threat
+      Intelligence Group bestätigt hätten; die Zuschreibung bezieht sich auf
+      die Kampagne insgesamt. Die NAIC geht dem Bericht zufolge nicht davon
+      aus, dass die Gruppe Daten im öffentlich behaupteten Umfang besitzt; bis
+      zum 23. Juni 2026 waren keine NAIC-Daten veröffentlicht worden. Die
+      Mitteilung der NAIC selbst konnte nicht geöffnet werden.
+    en: >-
+      According to Insurance Business, the campaign against PeopleSoft systems
+      has been attributed to ShinyHunters, which Mandiant and the Google
+      Threat Intelligence Group are said to have confirmed; the attribution
+      refers to the campaign as a whole. According to the report, the NAIC
+      does not believe the group holds data of the volume it publicly claimed;
+      as of 23 June 2026 no NAIC data had been published. The NAIC's own
+      statement could not be opened.
+sources:
+  - title: "NAIC confirms PeopleSoft breach as cybercriminals target insurance regulators"
+    publisher: Insurance Business
+    url: https://www.insurancebusinessmag.com/us/news/cyber/naic-confirms-peoplesoft-breach-as-cybercriminals-target-insurance-regulators-580134.aspx
+    kind: media
+    publishedOn: "2026-06-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

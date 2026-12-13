@@ -1,0 +1,66 @@
+id: 2026-03-23-crunchyroll
+organization: crunchyroll
+title:
+  de: Unbefugter Zugriff auf Daten aus Kundenservice-Tickets
+  en: Unauthorized access to customer service ticket data
+summary:
+  de: >-
+    In der Woche ab dem 23. März 2026 wurde die Behauptung eines Angreifers
+    öffentlich, Daten von Nutzern des Anime-Streamingdienstes Crunchyroll
+    erbeutet zu haben. Crunchyroll bestätigte am 24. März 2026 gegenüber
+    TechCrunch einen Datenschutzvorfall mit Informationen aus
+    Kundenservice-Tickets nach einem Vorfall bei einem Drittanbieter. Nach
+    Angaben des Unternehmens dauert die Untersuchung mit externen
+    Sicherheitsfachleuten an; Hinweise auf einen fortdauernden unbefugten
+    Zugriff gebe es nicht. Der Angreifer gab laut Medienberichten an, über das
+    Okta-SSO-Konto eines Support-Mitarbeiters Zugriff erlangt und rund acht
+    Millionen Support-Tickets heruntergeladen zu haben; diese Angaben sind
+    nicht unabhängig bestätigt.
+  en: >-
+    In the week starting 23 March 2026, a claim by an attacker to have
+    obtained data of users of the anime streaming service Crunchyroll became
+    public. On 24 March 2026, Crunchyroll confirmed to TechCrunch a data
+    breach involving customer service ticket information following an incident
+    with a third-party vendor. According to the company, the investigation
+    with external security experts is ongoing, and there is no evidence of
+    ongoing unauthorized access. According to media reports, the attacker
+    stated that access was gained through the Okta SSO account of a support
+    agent and that about eight million support tickets were downloaded; these
+    statements have not been independently verified.
+disclosedOn: "2026-03-23"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Crunchyroll nennt keine Zahl der Betroffenen. Die Angaben von rund acht
+      Millionen Support-Tickets mit etwa 6,8 Millionen eindeutigen
+      E-Mail-Adressen stammen vom Angreifer und sind laut TechCrunch nicht
+      unabhängig bestätigt. Als Zeitpunkt des Zugriffs nannte der Angreifer
+      laut TechCrunch den 12. März; TechCrunch vorliegende Unterlagen deuten
+      dagegen auf einen Datenabfluss bis Anfang 2025 hin. Die Unterlagen
+      nennen als Dienstleister Telus Digital; Crunchyroll bestätigte den Namen
+      des Dienstleisters nicht.
+    en: >-
+      Crunchyroll gives no number of people affected. The figures of about
+      eight million support tickets with roughly 6.8 million unique email
+      addresses come from the attacker and, according to TechCrunch, have not
+      been independently verified. According to TechCrunch, the attacker named
+      12 March as the time of access; materials seen by TechCrunch, however,
+      point to data being taken until early 2025. The materials name Telus
+      Digital as the vendor; Crunchyroll did not confirm the vendor's name.
+sources:
+  - title: "Crunchyroll confirms data breach after hacker claims unauthorized access"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2026/03/24/crunchyroll-confirms-data-breach-after-hacker-claims-unauthorized-access/
+    kind: media
+    publishedOn: "2026-03-24"
+    accessedOn: "2026-12-13"
+  - title: "LeakWatch 2026 – Sicherheitsvorfälle, Datenlecks und IT-Zwischenfälle der aktuellen Kalenderwoche 13"
+    publisher: igor'sLAB
+    url: https://www.igorslab.de/leakwatch-2026-sicherheitsvorfaelle-datenlecks-und-it-zwischenfaelle-der-aktuellen-kalenderwoche-12-2/
+    kind: media
+    publishedOn: "2026-03-29"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

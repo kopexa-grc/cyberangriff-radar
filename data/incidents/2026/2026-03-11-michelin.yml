@@ -1,0 +1,60 @@
+id: 2026-03-11-michelin
+organization: michelin
+title:
+  de: Unbefugter Zugriff auf Dateien über eine Oracle-E-Business-Suite-Schwachstelle
+  en: Unauthorized access to files through an Oracle E-Business Suite vulnerability
+summary:
+  de: >-
+    SecurityWeek berichtete am 11. März 2026, dass Michelin einen
+    Sicherheitsvorfall im Zusammenhang mit der Angriffskampagne auf Oracle
+    E-Business Suite bestätigt hat. Nach Angaben eines Unternehmenssprechers
+    gegenüber SecurityWeek wurde bei dem Angriff eine Zero-Day-Schwachstelle in
+    Oracle E-Business Suite ausgenutzt, und die Angreifer griffen auf einige
+    Dateien zu. Betroffen sei ein kleines, lokal begrenztes Datenvolumen ohne
+    sensible oder technische IT-Informationen; Ransomware sei nicht eingesetzt
+    worden, und die globalen Systeme seien nicht beeinträchtigt. Die Gruppe
+    Cl0p, die die Kampagne für sich beansprucht, führt Michelin laut
+    SecurityWeek auf ihrer Website und veröffentlichte mehr als 315 GB an
+    Archiven, die angeblich von Michelin stammen.
+  en: >-
+    SecurityWeek reported on 11 March 2026 that Michelin had confirmed a
+    security incident linked to the attack campaign against Oracle E-Business
+    Suite. According to a company spokesperson speaking to SecurityWeek, a
+    zero-day vulnerability in Oracle E-Business Suite was exploited in the
+    attack, and the attackers accessed some files. The spokesperson said a
+    small, localized volume of data with no sensitive or technical IT
+    information was affected, no ransomware was involved and the global
+    systems were not impacted. According to SecurityWeek, the Cl0p group, which
+    has taken credit for the campaign, lists Michelin on its website and
+    published more than 315 GB of archives allegedly taken from Michelin.
+disclosedOn: "2026-03-11"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Die Bestätigung liegt nur als Aussage eines Sprechers gegenüber
+      SecurityWeek vor; eine eigene Veröffentlichung von Michelin wurde nicht
+      gefunden. Den Zeitpunkt des Angriffs nennt die Quelle nicht. Die Angabe
+      von mehr als 315 GB stammt von Cl0p; SecurityWeek hat die Daten nicht
+      heruntergeladen, die Metadaten deuten laut SecurityWeek aber darauf hin,
+      dass zumindest einige Dateien aus einer Oracle-EBS-Umgebung stammen.
+    en: >-
+      The confirmation exists only as a spokesperson's statement to
+      SecurityWeek; no publication by Michelin itself was found. The source
+      does not state when the attack took place. The figure of more than 315 GB
+      comes from Cl0p; SecurityWeek did not download the data, but according to
+      SecurityWeek the metadata suggests that at least some files came from an
+      Oracle EBS environment.
+actor:
+  name: Cl0p
+  attributedBy: Cl0p (own claim), as reported by SecurityWeek
+sources:
+  - title: "Michelin Confirms Data Breach Linked to Oracle EBS Attack"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/michelin-confirms-data-breach-linked-to-oracle-ebs-attack/
+    kind: media
+    publishedOn: "2026-03-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

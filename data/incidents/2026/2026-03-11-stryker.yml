@@ -1,0 +1,87 @@
+id: 2026-03-11-stryker
+organization: stryker
+title:
+  de: Cyberangriff mit weltweiter Störung der Microsoft-Umgebung
+  en: Cyberattack with global disruption of the Microsoft environment
+summary:
+  de: >-
+    Der US-Medizintechnikhersteller Stryker teilte am 11. März 2026 mit, dass
+    ein Cyberangriff eine weltweite Netzwerkstörung in seiner
+    Microsoft-Umgebung verursacht hat. Nach Angaben des Unternehmens waren
+    Auftragsabwicklung, Fertigung und Versand gestört, vernetzte Produkte waren
+    nicht betroffen, und es handelte sich nicht um einen Ransomware-Angriff. Am
+    23. März 2026 erklärte Stryker, die Angreifer hätten eine schädliche Datei
+    eingesetzt, um Befehle auszuführen und ihre Aktivität zu verbergen. Die
+    Gruppe Handala bekannte sich laut Krebs on Security zu dem Angriff; nach
+    Medienberichten wurden Geräte von Beschäftigten aus der Ferne gelöscht,
+    unter anderem in Irland. Am 1. April 2026 meldete Stryker, das weltweite
+    Fertigungsnetz sei wieder vollständig in Betrieb.
+  en: >-
+    The US medical technology manufacturer Stryker announced on 11 March 2026
+    that a cyberattack had caused a global network disruption in its Microsoft
+    environment. According to the company, order processing, manufacturing and
+    shipping were disrupted, connected products were not affected, and it was
+    not a ransomware attack. On 23 March 2026, Stryker said the attackers had
+    used a malicious file to run commands and conceal their activity. According
+    to Krebs on Security, the group Handala claimed responsibility for the
+    attack; according to media reports, employees' devices were wiped remotely,
+    including in Ireland. On 1 April 2026, Stryker reported that its global
+    manufacturing network was fully operational again.
+disclosedOn: "2026-03-11"
+occurred:
+  from: "2026-03-11"
+attackTypes: [other]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Stryker nennt keine Zahl betroffener Geräte und keine Ausfalldauer.
+      Handala behauptet laut Krebs on Security, mehr als 200.000 Systeme,
+      Server und Mobilgeräte gelöscht zu haben; die Angabe ist nicht
+      bestätigt. Laut einer von Krebs on Security zitierten Quelle wurde der
+      Löschbefehl über Microsoft Intune ausgelöst. Irische Medien berichteten
+      laut Krebs on Security, Stryker habe in Irland mehr als 5.000
+      Beschäftigte nach Hause geschickt. Handala behauptet laut Borns IT- und
+      Windows-Blog außerdem, rund 50 TB Daten entwendet zu haben. Stryker
+      erklärte, es gebe keine Hinweise auf gegen Kunden, Lieferanten oder
+      Partner gerichtete Aktivitäten.
+    en: >-
+      Stryker gives no number of affected devices and no duration of the
+      outage. According to Krebs on Security, Handala claims to have wiped
+      more than 200,000 systems, servers and mobile devices; the figure is not
+      confirmed. According to a source cited by Krebs on Security, the wipe
+      command was issued through Microsoft Intune. According to Krebs on
+      Security, Irish media reported that Stryker sent home more than 5,000
+      employees in Ireland. According to Borns IT- und Windows-Blog, Handala
+      also claims to have stolen about 50 TB of data. Stryker stated that
+      there is no evidence of activity directed at customers, suppliers or
+      partners.
+actor:
+  name: Handala
+  attributedBy: Handala (own claim), as reported by Krebs on Security
+sources:
+  - title: "Customer Updates: Stryker Network Disruption"
+    publisher: Stryker
+    url: https://www.stryker.com/us/en/about/news/2026/a-message-to-our-customers-03-2026.html
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Iran-Backed Hackers Claim Wiper Attack on Medtech Firm Stryker"
+    publisher: Krebs on Security
+    url: https://krebsonsecurity.com/2026/03/iran-backed-hackers-claim-wiper-attack-on-medtech-firm-stryker/
+    kind: media
+    publishedOn: "2026-03-11"
+    accessedOn: "2026-12-13"
+  - title: "Stryker: IT-Systeme nach Cyberangriff vermutlich iranischer Akteure gelöscht"
+    publisher: heise online
+    url: https://www.heise.de/news/Stryker-IT-Systeme-nach-Cyberangriff-vermutlich-iranischer-Akteure-geloescht-11209682.html
+    kind: media
+    publishedOn: "2026-03-13"
+    accessedOn: "2026-12-13"
+  - title: "US Medizintechnik-Anbieter Stryker nach iranischem Cyberangriff digital ausgeknipst"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/03/13/us-medizintechnik-anbieter-stryker-nach-iranischem-cyberangriff-digital-ausgeknipst/
+    kind: media
+    publishedOn: "2026-03-13"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,53 @@
+id: 2026-09-14-centerpoint-energy
+organization: centerpoint-energy
+title:
+  de: Unbefugter Zugriff auf personenbezogene Kundendaten
+  en: Unauthorized access to personal customer data
+summary:
+  de: >-
+    Der US-Energieversorger CenterPoint Energy teilte am 14. September 2026 in
+    einer Meldung an die US-Börsenaufsicht SEC mit, dass ein unbefugter Dritter
+    personenbezogene Daten eines Teils seiner Kunden erlangt hat. Der Zugriff
+    erfolgte nach Angaben des Unternehmens über eines seiner von außen
+    erreichbaren Systeme. Das Unternehmen wurde im September 2026 auf einen
+    Online-Beitrag aufmerksam, in dem ein Dritter behauptete, einen Datensatz
+    mit Kundendaten zu besitzen. Die Strom- und Gasversorgung war nach Angaben
+    des Unternehmens nicht beeinträchtigt. CenterPoint Energy schaltete
+    externe Fachleute ein, erstattete Anzeige bei den Strafverfolgungsbehörden
+    und informierte Aufsichtsbehörden.
+  en: >-
+    The US energy utility CenterPoint Energy stated on 14 September 2026 in a
+    filing with the US Securities and Exchange Commission that an unauthorized
+    third party had obtained personal information of a portion of its
+    customers. According to the company, the access took place through one of
+    its external-facing systems. In September 2026 the company became aware of
+    an online post in which a third party claimed to hold a data set with
+    customer information. According to the company, the delivery of
+    electricity and gas was not affected. CenterPoint Energy engaged external
+    experts, reported the matter to law enforcement and notified regulatory
+    authorities.
+disclosedOn: "2026-09-14"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden und die Art der Daten nennt die Meldung
+      nicht; das Unternehmen ermittelte den Umfang zum Zeitpunkt der Meldung
+      noch. Den Zeitpunkt des Zugriffs nennt die Meldung nicht. Das
+      Unternehmen rechnet nicht mit wesentlichen finanziellen Auswirkungen.
+    en: >-
+      The filing does not state the number of affected customers or the type
+      of data; the company was still determining the scope at the time of the
+      filing. The filing does not give the time of the access. The company
+      does not expect a material financial impact.
+sources:
+  - title: "Form 8-K, Item 8.01 Other Events"
+    publisher: CenterPoint Energy
+    url: https://www.sec.gov/Archives/edgar/data/48732/000110465926107560/tm2625326d1_8k.htm
+    kind: organization
+    publishedOn: "2026-09-14"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

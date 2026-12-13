@@ -1,0 +1,67 @@
+id: 2026-07-16-hugging-face
+organization: hugging-face
+title:
+  de: Unbefugter Zugriff auf Teile der Produktionsinfrastruktur von Hugging Face
+  en: Unauthorized access to parts of Hugging Face's production infrastructure
+summary:
+  de: >-
+    Die KI-Plattform Hugging Face teilte am 16. Juli 2026 mit, dass sie in
+    derselben Woche einen Einbruch in einen Teil ihrer Produktionsinfrastruktur
+    entdeckt hat. Nach Angaben des Unternehmens nutzte ein präparierter
+    Datensatz zwei Wege zur Codeausführung in der Datensatzverarbeitung aus;
+    der Angreifer erlangte Zugriff auf Knotenebene, sammelte Cloud- und
+    Cluster-Zugangsdaten und drang in interne Cluster vor. Dabei kam es zu
+    unbefugtem Zugriff auf eine begrenzte Zahl interner Datensätze und auf
+    mehrere von den Diensten genutzte Zugangsdaten. Hinweise auf eine
+    Manipulation öffentlicher Modelle, Datensätze oder Spaces fand das
+    Unternehmen nicht. Hugging Face tauschte die betroffenen Zugangsdaten aus
+    und meldete den Vorfall den Strafverfolgungsbehörden.
+  en: >-
+    The AI platform Hugging Face announced on 16 July 2026 that it had detected
+    an intrusion into part of its production infrastructure earlier that week.
+    According to the company, a malicious dataset abused two code-execution
+    paths in its dataset processing; the attacker gained node-level access,
+    harvested cloud and cluster credentials and moved into internal clusters.
+    This resulted in unauthorized access to a limited set of internal datasets
+    and to several credentials used by its services. The company found no
+    evidence of tampering with public models, datasets or Spaces. Hugging Face
+    rotated the affected credentials and reported the incident to law
+    enforcement agencies.
+disclosedOn: "2026-07-16"
+occurred:
+  from: "2026-07"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Ob Daten von Partnern oder Kunden betroffen sind, prüfte das Unternehmen
+      zum Zeitpunkt der Mitteilung noch. Nach Angaben von Hugging Face lief
+      die Kampagne über ein Wochenende, umfasste viele tausend Einzelaktionen
+      und nutzte offenbar ein agentisches Werkzeug für Sicherheitsforschung;
+      einen Urheber nennt das Unternehmen nicht. Die Software-Lieferkette
+      (Container-Images und veröffentlichte Pakete) wurde laut Unternehmen
+      als unverändert bestätigt.
+    en: >-
+      At the time of the announcement, the company was still assessing whether
+      any partner or customer data was affected. According to Hugging Face,
+      the campaign ran over a weekend, involved many thousands of individual
+      actions and appears to have used an agentic security-research harness;
+      the company does not name an actor. According to the company, the
+      software supply chain (container images and published packages) was
+      verified clean.
+sources:
+  - title: "Security incident disclosure — July 2026"
+    publisher: Hugging Face
+    url: https://huggingface.co/blog/security-incident-july-2026
+    kind: organization
+    publishedOn: "2026-07-16"
+    accessedOn: "2026-12-13"
+  - title: "Cyber Brief 26-08 - July 2026"
+    publisher: CERT-EU
+    url: https://cert.europa.eu/publications/threat-intelligence/cb26-08/
+    kind: authority
+    publishedOn: "2026-08-03"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,86 @@
+id: 2026-07-16-fairlife
+organization: fairlife
+title:
+  de: Ransomware-Angriff auf die Coca-Cola-Tochter fairlife
+  en: Ransomware attack on Coca-Cola subsidiary fairlife
+summary:
+  de: >-
+    The Coca-Cola Company teilte am 16. Juli 2026 in einer Meldung an die
+    US-Börsenaufsicht SEC mit, dass ihre Molkereitochter fairlife im
+    Zusammenhang mit einem Ransomware-Vorfall einen unbefugten Zugriff auf
+    einen Teil ihrer Systeme festgestellt hat, darunter produktionsbezogene
+    Systeme. Die Produktion von fairlife in den USA wurde vorübergehend
+    ausgesetzt; die Produktion in Kanada war nach Angaben des Unternehmens
+    nicht betroffen. Am 27. Juli 2026 erklärte Coca-Cola, dass der Dritte
+    bestimmte Daten entwendet hat und dass fairlife den Großteil der
+    Produktion in seinen vier US-Werken wieder aufgenommen hat. Produktqualität
+    und -sicherheit waren nach Angaben des Unternehmens nicht beeinträchtigt.
+    Laut Help Net Security reklamierte die Ransomware-Gruppe Anubis den
+    Angriff am 20. Juli für sich.
+  en: >-
+    The Coca-Cola Company stated on 16 July 2026 in a filing with the US
+    Securities and Exchange Commission that its dairy subsidiary fairlife had
+    identified unauthorized access by a third party to a portion of its
+    systems, including production-related systems, in connection with a
+    ransomware event. fairlife's production in the United States was
+    temporarily suspended; according to the company, production in Canada was
+    not affected. On 27 July 2026, Coca-Cola said that the third party had
+    taken certain data and that fairlife had resumed the majority of
+    production at its four US facilities. According to the company, product
+    quality and safety were not impacted. According to Help Net Security, the
+    ransomware group Anubis claimed the attack on 20 July.
+disclosedOn: "2026-07-16"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Art und Umfang der entwendeten Daten nennt Coca-Cola nicht. Anubis
+      behauptet laut Help Net Security, Server verschlüsselt und 1 Terabyte
+      vertrauliche Daten gestohlen zu haben; diese Angaben sind nicht
+      unabhängig bestätigt. Die Dauer der Produktionsunterbrechung, den
+      Zeitpunkt des Angriffs und eine Lösegeldforderung nennen die Quellen
+      nicht. Nach Angaben von Coca-Cola hatte der Vorfall nach damaligem
+      Kenntnisstand keine wesentlichen Auswirkungen auf die Finanzlage; die
+      Verfügbarkeit im Handel war wegen vorhandener Lagerbestände weitgehend
+      nicht beeinträchtigt.
+    en: >-
+      Coca-Cola does not state the type or volume of the data taken. According
+      to Help Net Security, Anubis claims to have encrypted servers and stolen
+      1 terabyte of confidential data; these claims are not independently
+      verified. The sources do not state the duration of the production
+      suspension, the time of the attack or a ransom demand. According to
+      Coca-Cola, based on the information then available the incident had no
+      material impact on its financial condition; retail availability was
+      largely unimpacted because of existing inventory.
+actor:
+  name: Anubis
+  attributedBy: Anubis (own claim on its leak site), as reported by Help Net Security
+sources:
+  - title: "Form 8-K, Item 8.01 Other Events (16 July 2026)"
+    publisher: The Coca-Cola Company
+    url: https://www.sec.gov/Archives/edgar/data/21344/000162828026048466/ko-20260716.htm
+    kind: organization
+    publishedOn: "2026-07-16"
+    accessedOn: "2026-12-13"
+  - title: "The Coca-Cola Company Announces Significant Progress in Restoring fairlife Operations Following Technology Disruption"
+    publisher: The Coca-Cola Company
+    url: https://investors.coca-colacompany.com/news-events/press-releases/detail/1167/the-coca-cola-company-announces-significant-progress-in-restoring-fairlife-operations-following-technology-disruption
+    kind: organization
+    publishedOn: "2026-07-27"
+    accessedOn: "2026-12-13"
+  - title: "Ransomware attack halts Coca-Cola’s Fairlife US milk production"
+    publisher: Help Net Security
+    url: https://www.helpnetsecurity.com/2026/07/17/coca-cola-fairlife-ransomware-attack/
+    kind: media
+    publishedOn: "2026-07-17"
+    accessedOn: "2026-12-13"
+  - title: "Coca-Cola confirms hackers stole data in Fairlife ransomware attack"
+    publisher: Help Net Security
+    url: https://www.helpnetsecurity.com/2026/07/28/coca-cola-fairlife-dairy-subsidiary-ransomware-attack/
+    kind: media
+    publishedOn: "2026-07-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

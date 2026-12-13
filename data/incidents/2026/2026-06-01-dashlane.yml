@@ -1,0 +1,66 @@
+id: 2026-06-01-dashlane
+organization: dashlane
+title:
+  de: Brute-Force-Angriff auf Nutzerkonten und Abruf verschlüsselter Passwort-Tresore
+  en: Brute-force attack on user accounts and download of encrypted password vaults
+summary:
+  de: >-
+    Der Passwortmanager-Anbieter Dashlane teilte am 1. Juni 2026 mit, dass ein
+    Angreifer ab dem 31. Mai 2026 einen Brute-Force-Angriff auf bestimmte
+    Nutzerkonten geführt hat, um die Zwei-Faktor-Authentifizierung zu
+    überwinden und neue Geräte in bestehenden Konten zu registrieren. Nach
+    Angaben des Unternehmens konnte der Angreifer bei weniger als 20 Nutzern
+    von Privattarifen eine Kopie des verschlüsselten Tresors herunterladen;
+    diese Nutzer wurden direkt informiert. Zahlreiche Konten wurden durch
+    automatische Sperren vorübergehend gesperrt und später wieder
+    freigeschaltet. Dashlane erklärte, die Tresore ließen sich ohne das
+    Master-Passwort nicht öffnen und es gebe keine Hinweise auf eine
+    Beeinträchtigung der internen Systeme. Am 4. Juni 2026 meldete das
+    Unternehmen den Abschluss der Untersuchung ohne weitere festgestellte
+    Auswirkungen.
+  en: >-
+    The password manager provider Dashlane announced on 1 June 2026 that,
+    starting on 31 May 2026, an attacker had launched a brute-force attack
+    against certain user accounts in order to overcome two-factor
+    authentication and register new devices on existing accounts. According to
+    the company, the attacker was able to download a copy of the encrypted
+    vault of fewer than 20 personal plan users; these users were notified
+    directly. Numerous accounts were temporarily suspended by automatic
+    lockouts and later reactivated. Dashlane said the vaults cannot be opened
+    without the master password and that there is no evidence that its
+    internal systems were impacted. On 4 June 2026, the company reported that
+    its investigation was complete with no additional impact identified.
+disclosedOn: "2026-06-01"
+occurred:
+  from: "2026-05-31"
+attackTypes: [account-takeover, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Dashlane nennt „weniger als 20“ Nutzer von Privattarifen, deren
+      verschlüsselte Tresore heruntergeladen wurden; TechCrunch spricht von
+      rund 20 Konten. Die Zahl der vorübergehend gesperrten Konten nennt das
+      Unternehmen nicht. Der Angriff richtete sich laut Dashlane gegen die
+      API-Endpunkte der Geräteregistrierung.
+    en: >-
+      Dashlane states "fewer than 20" personal plan users whose encrypted
+      vaults were downloaded; TechCrunch speaks of about 20 accounts. The
+      company does not state the number of temporarily suspended accounts.
+      According to Dashlane, the attack targeted the API endpoints for device
+      registration.
+sources:
+  - title: "Security advisory: Brute force attack on Dashlane user accounts"
+    publisher: Dashlane
+    url: https://support.dashlane.com/hc/en-us/articles/36038764990866-Security-advisory-Brute-force-attack-on-Dashlane-user-accounts
+    kind: organization
+    publishedOn: "2026-06-01"
+    accessedOn: "2026-12-13"
+  - title: "Password manager Dashlane says hackers stole some customers' password vaults"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2026/06/02/password-manager-dashlane-says-hackers-stole-some-customers-password-vaults/
+    kind: media
+    publishedOn: "2026-06-02"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

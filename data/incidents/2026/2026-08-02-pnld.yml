@@ -1,0 +1,60 @@
+id: 2026-08-02-pnld
+organization: pnld
+title:
+  de: Veröffentlichung von Kontaktdaten aus der Police National Legal Database im Darknet
+  en: Publication of contact data from the Police National Legal Database on the dark web
+summary:
+  de: >-
+    Die britische Police National Legal Database (PNLD) teilte in einem Hinweis
+    vom 2. August 2026 mit, dass sie einen am 26. Juli 2026 festgestellten
+    Datensicherheitsvorfall weiter untersucht. Namen, Organisationen und
+    dienstliche E-Mail-Adressen von Polizeibeamten, Polizeibeschäftigten,
+    Fachleuten der Strafjustiz, Regierungspartnern und Kunden wurden
+    kompromittiert und im Darknet veröffentlicht. Betroffen sind auch Namen
+    und E-Mail-Adressen von Personen, die Fragen an den Dienst Ask the Police
+    gerichtet hatten. Nach Angaben der PNLD gibt es keine Hinweise darauf,
+    dass Passwörter oder andere Zugangsdaten kompromittiert wurden. Die PNLD
+    arbeitet mit Cybersicherheitsfirmen und der National Crime Agency zusammen
+    und hat die Datenschutzbehörde ICO informiert.
+  en: >-
+    The UK's Police National Legal Database (PNLD) stated in a notice dated 2
+    August 2026 that it is still investigating a data security incident
+    identified on 26 July 2026. Names, organisations and work email addresses
+    of police officers, police staff, criminal justice professionals,
+    government partners and customers were compromised and published on the
+    dark web. Names and email addresses of people who had submitted questions
+    to the Ask the Police service are also affected. According to PNLD, there
+    is no evidence that passwords or other security credentials were
+    compromised. PNLD is working with cyber-security organisations and the
+    National Crime Agency and has notified the data protection authority ICO.
+disclosedOn: "2026-08-02"
+attackTypes: [data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die PNLD nennt keine Zahl der Betroffenen, keinen Angreifer und keinen
+      Angriffsweg. Laut einem von Privacy Guides zitierten Bericht von
+      BleepingComputer veröffentlichte eine Gruppe namens ExfilSquad
+      Kontaktdaten von mehr als 100.000 Polizeibeamten und weiteren
+      Fachleuten der Strafjustiz.
+    en: >-
+      PNLD does not state the number of people affected, an attacker or the
+      way access was gained. According to a BleepingComputer report quoted by
+      Privacy Guides, a group called ExfilSquad published contact data of more
+      than 100,000 police officers and other criminal justice professionals.
+sources:
+  - title: "IMPORTANT: PNLD Data Breach"
+    publisher: Police National Legal Database
+    url: https://www.pnld.co.uk/article/?id=7ebf3c0e-598e-f111-8077-7ced8d3aa78f
+    kind: organization
+    publishedOn: "2026-08-02"
+    accessedOn: "2026-12-13"
+  - title: "Data Breach Roundup (July 31 - August 6, 2026)"
+    publisher: Privacy Guides
+    url: https://www.privacyguides.org/news/2026/08/07/data-breach-roundup-july-31-august-6-2026/
+    kind: media
+    publishedOn: "2026-08-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

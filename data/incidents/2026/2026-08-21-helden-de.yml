@@ -1,0 +1,58 @@
+id: 2026-08-21-helden-de
+organization: helden-de
+title:
+  de: Unbefugter Zugriff auf Kundendaten in einem System zur Vertragsverwaltung
+  en: Unauthorized access to customer data in a contract administration system
+summary:
+  de: >-
+    Die Hamburger Versicherungsplattform helden.de informierte laut Borns
+    IT- und Windows-Blog am 21. August 2026 Kunden per E-Mail über einen
+    Sicherheitsvorfall bei einem IT-System zur Verwaltung von Verträgen. Nach
+    Angaben des Unternehmens bestand in der Standardsoftware eines
+    spezialisierten IT-Unternehmens eine Sicherheitslücke, über die Unbefugte
+    auf gespeicherte Daten zugreifen konnten; sie sei nach Bekanntwerden
+    geschlossen worden. Betroffen sein können Namen, Kontakt- und Adressdaten,
+    Namen mitversicherter Personen, die mit einem PayPal-Konto verknüpfte
+    E-Mail-Adresse, Vertragsart und Vertragsnummer sowie gemeldete Schäden.
+    Passwörter und Kreditkartendaten sind laut der Mitteilung nicht betroffen.
+    Das Unternehmen meldete den Vorfall der zuständigen
+    Datenschutzaufsichtsbehörde.
+  en: >-
+    According to Borns IT- und Windows-Blog, the Hamburg insurance platform
+    helden.de informed customers by email on 21 August 2026 about a security
+    incident in an IT system used for administering contracts. According to
+    the company, the standard software of a specialized IT company had a
+    vulnerability through which unauthorized parties could access stored data;
+    it was closed after it became known. Names, contact and address data,
+    names of co-insured persons, the email address linked to a PayPal account,
+    contract type and contract number as well as reported claims may be
+    affected. According to the notice, passwords and credit card data are not
+    affected. The company reported the incident to the competent data
+    protection supervisory authority.
+disclosedOn: "2026-08-21"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Den Zeitpunkt des Vorfalls, die Zahl der betroffenen Kunden und den Namen
+      des IT-Unternehmens nennt die Kundeninformation nicht. Die Untersuchung
+      zu Ursache und Umfang dauerte bei Veröffentlichung des Berichts an.
+    en: >-
+      The customer notice does not state the time of the incident, the number
+      of affected customers or the name of the IT company. The investigation
+      into cause and scope was still ongoing when the report was published.
+sources:
+  - title: "Sicherheitsvorfall bei helden.de (Versicherungen)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/08/26/sicherheitsvorfall-bei-helden-de-versicherungen/
+    kind: media
+    publishedOn: "2026-08-26"
+    accessedOn: "2026-12-13"
+  - title: "Hacker attacks in Germany"
+    publisher: KonBriefing
+    url: https://konbriefing.com/en-topics/hacker-attacks-germany.html
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

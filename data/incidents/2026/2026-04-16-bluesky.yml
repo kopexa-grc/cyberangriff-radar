@@ -1,0 +1,71 @@
+id: 2026-04-16-bluesky
+organization: bluesky
+title:
+  de: DDoS-Angriff auf die Social-Media-Plattform Bluesky
+  en: DDoS attack on the social media platform Bluesky
+summary:
+  de: >-
+    Bluesky teilte am 16. April 2026 auf der eigenen Plattform mit, dass ein
+    DDoS-Angriff zeitweise Ausfälle der App verursacht. Nach Angaben des
+    Unternehmens ging am 15. April 2026 gegen 23:40 Uhr (PDT) eine erste
+    Meldung über Ausfälle ein; betroffen waren laut SecurityWeek und CERT-EU
+    Feeds, Benachrichtigungen, Threads und die Suche. Bluesky erklärte, es
+    gebe keine Hinweise auf einen unbefugten Zugriff auf private Nutzerdaten.
+    Die Gruppe 313 Team reklamierte den Angriff laut SecurityWeek für sich;
+    Bluesky nannte keinen Urheber. Laut CERT-EU lief der Dienst am 16. April
+    2026 wieder stabil, obwohl die Angriffe andauerten.
+  en: >-
+    Bluesky announced on its own platform on 16 April 2026 that a DDoS attack
+    was causing intermittent outages of the app. According to the company, a
+    first report of outages was received on 15 April 2026 at about 11:40 pm
+    (PDT); according to SecurityWeek and CERT-EU, feeds, notifications,
+    threads and search were affected. Bluesky said there was no evidence of
+    unauthorized access to private user data. According to SecurityWeek, the
+    group 313 Team claimed responsibility for the attack; Bluesky did not name
+    anyone as responsible. According to CERT-EU, the service was stable again
+    on 16 April 2026 although the attacks continued.
+disclosedOn: "2026-04-16"
+occurred:
+  from: "2026-04-15"
+attackTypes: [ddos]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Bluesky beziffert die Dauer der Ausfälle nicht. SecurityWeek schließt
+      aus den Statusmeldungen von Bluesky auf eine Angriffsdauer von rund 24
+      Stunden; die Gruppe 313 Team hatte laut SecurityWeek drei Stunden
+      angekündigt, ihre Behauptung ist nicht unabhängig bestätigt. CERT-EU
+      nennt den 20. April 2026 als Tag der Bekanntgabe; die Mitteilung von
+      Bluesky stammt vom 16. April 2026.
+    en: >-
+      Bluesky does not quantify the duration of the outages. From Bluesky's
+      status updates, SecurityWeek infers that the attack lasted roughly 24
+      hours; according to SecurityWeek, the group 313 Team had announced three
+      hours, and its claim has not been independently verified. CERT-EU gives
+      20 April 2026 as the day of disclosure; Bluesky's post dates from 16
+      April 2026.
+actor:
+  name: 313 Team
+  attributedBy: 313 Team (own claim), as reported by SecurityWeek
+sources:
+  - title: "Bluesky post on intermittent app outages and a DDoS attack"
+    publisher: Bluesky
+    url: https://bsky.app/profile/bsky.app/post/3mjnlu7smsk2w
+    kind: organization
+    publishedOn: "2026-04-16"
+    accessedOn: "2026-12-13"
+  - title: "Bluesky Disrupted by Sophisticated DDoS Attack"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/bluesky-disrupted-by-sophisticated-ddos-attack/
+    kind: media
+    publishedOn: "2026-04-20"
+    accessedOn: "2026-12-13"
+  - title: "Cyber Brief 26-05 - April 2026"
+    publisher: CERT-EU
+    url: https://cert.europa.eu/publications/threat-intelligence/cb26-05/pdf
+    kind: authority
+    publishedOn: "2026-05-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

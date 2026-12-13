@@ -1,0 +1,61 @@
+id: 2026-05-01-trellix
+organization: trellix
+title:
+  de: Unbefugter Zugriff auf Quellcode-Repositorys von Trellix
+  en: Unauthorized access to source code repositories of Trellix
+summary:
+  de: >-
+    Der IT-Sicherheitsanbieter Trellix machte nach Angaben von CERT-EU am
+    1. Mai 2026 einen unbefugten Zugriff auf einen Teil seiner
+    Quellcode-Repositorys öffentlich. Laut heise online erklärte das
+    Unternehmen auf seiner Website, Forensik-Experten hinzugezogen und die
+    Strafverfolgungsbehörden informiert zu haben. Nach Angaben des
+    Unternehmens gibt es bislang keine Hinweise darauf, dass
+    Quellcode-Releases oder der Verteilungsprozess betroffen waren oder der
+    Quellcode missbraucht wurde. Laut CERT-EU reklamierte die Gruppe
+    RansomHouse den Angriff für sich.
+  en: >-
+    According to CERT-EU, the cybersecurity vendor Trellix disclosed on
+    1 May 2026 unauthorized access to a portion of its source code
+    repositories. According to heise online, the company stated on its
+    website that it had engaged forensic experts and informed law
+    enforcement. According to the company, there is so far no evidence that
+    source code releases or the distribution process were affected or that
+    the source code was misused. According to CERT-EU, the group RansomHouse
+    claimed responsibility for the attack.
+disclosedOn: "2026-05-01"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Den Zeitpunkt und den Weg des Zugriffs nennen die Quellen nicht. Ob
+      Quellcode kopiert wurde, sagen die Quellen nicht ausdrücklich. Als
+      heise online am 4. Mai 2026 berichtete, hatte sich noch keine Gruppe zu
+      dem Angriff bekannt; die Selbstbezichtigung von RansomHouse nennt der
+      später erschienene Bericht von CERT-EU. Die Stellungnahme des
+      Unternehmens selbst war bei der Prüfung nicht abrufbar.
+    en: >-
+      The sources do not state the time or the method of the access. The
+      sources do not explicitly say whether source code was copied. When
+      heise online reported on 4 May 2026, no group had yet claimed the
+      attack; the claim by RansomHouse is mentioned in the later report by
+      CERT-EU. The company's own statement could not be retrieved during the
+      review.
+actor:
+  name: RansomHouse
+  attributedBy: RansomHouse (own claim), as reported by CERT-EU
+sources:
+  - title: "Cyber Brief 26-06 - May 2026"
+    publisher: CERT-EU
+    url: https://cert.europa.eu/publications/threat-intelligence/cb26-06/
+    kind: authority
+    publishedOn: "2026-06-02"
+    accessedOn: "2026-12-13"
+  - title: "Trellix: Angreifer erlangten Zugriff auf Quellcode"
+    publisher: heise online
+    url: https://www.heise.de/news/Trellix-Angreifer-erlangten-Zugriff-auf-Quellcode-11280743.html
+    kind: media
+    publishedOn: "2026-05-04"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

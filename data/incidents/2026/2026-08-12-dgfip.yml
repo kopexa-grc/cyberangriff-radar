@@ -1,0 +1,87 @@
+id: 2026-08-12-dgfip
+organization: dgfip
+title:
+  de: Unbefugter Zugriff auf das Informationssystem der französischen Steuerverwaltung
+  en: Unauthorized access to the information system of the French tax administration
+summary:
+  de: >-
+    Am 12. und 13. August 2026 behauptete ein Akteur, sich unbefugt Zugang zum
+    Informationssystem der französischen Generaldirektion für öffentliche
+    Finanzen (DGFiP) verschafft zu haben. Das französische
+    Wirtschaftsministerium bestätigte in einer Mitteilung vom 14. August 2026
+    Zugriffe im Juni und Juli 2026, bei denen Daten von insgesamt 678.000
+    Privatpersonen und Gewerbetreibenden entwendet wurden. Betroffen sind nach
+    Angaben des Ministeriums Steuerdaten wie das Referenzeinkommen und der
+    Familienquotient sowie bei Unternehmen Firmenname und SIREN-Nummer; zudem
+    wurden Katasterdaten eingesehen. Die Zugriffe beruhten laut Ministerium
+    auf missbräuchlich verwendeten Zugangsdaten eines DGFiP-Beschäftigten und
+    eines berechtigten Dritten. Die DGFiP schaltete die Datenschutzbehörde
+    CNIL ein und kündigte eine Strafanzeige an.
+  en: >-
+    On 12 and 13 August 2026, an actor claimed to have gained unauthorized
+    access to the information system of the French Directorate General of
+    Public Finances (DGFiP). In a press release dated 14 August 2026, the
+    French Ministry of the Economy confirmed intrusions in June and July 2026
+    in which data of a total of 678,000 individuals and professionals was
+    stolen. According to the ministry, tax data such as the reference tax
+    income and the family quotient and, for businesses, the company name and
+    SIREN number are affected; cadastral data was also viewed. According to
+    the ministry, the intrusions relied on misused credentials of a DGFiP
+    employee and of an authorized third party. The DGFiP referred the matter
+    to the data protection authority CNIL and announced a criminal complaint.
+disclosedOn: "2026-08-12"
+occurred:
+  from: "2026-05"
+  to: "2026-08"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Ministerium nennt insgesamt 678.000 betroffene Privatpersonen und
+      Gewerbetreibende; die Untersuchungen zu Art und Umfang der Daten liefen
+      bei Veröffentlichung noch. Die Nutzerkonten der Steuerpflichtigen und
+      deren Zugangsdaten wurden laut Ministerium nicht kompromittiert. Das
+      Ministerium nannte am 14. August Zugriffe im Juni und Juli 2026; laut
+      IT-Connect beschreibt ein späterer Bericht der Cybersicherheitsbehörde
+      ANSSI Angriffe zwischen Mai und August 2026, darunter einen Abfluss von
+      Katasterdaten vom 27. Juli bis 8. August. Laut IT-Connect betrifft der
+      Datensatz aus der Anwendung E-Contact nach Angaben des Angreifers knapp
+      353.000 Privatpersonen und 252.000 Gewerbetreibende.
+    en: >-
+      The ministry states a total of 678,000 affected individuals and
+      professionals; investigations into the nature and volume of the data
+      were still ongoing at the time of publication. According to the
+      ministry, taxpayers' user accounts and their login credentials were not
+      compromised. On 14 August, the ministry referred to intrusions in June
+      and July 2026; according to IT-Connect, a later report by the
+      cybersecurity agency ANSSI describes attacks between May and August
+      2026, including an exfiltration of cadastral data from 27 July to 8
+      August. According to IT-Connect, the data set from the E-Contact
+      application concerns, by the attacker's account, almost 353,000
+      individuals and 252,000 professionals.
+actor:
+  name: ZeroBytes
+  attributedBy: ZeroBytes (own claim), as reported by IT-Connect
+sources:
+  - title: "Accès illégitimes au système d'information de la Direction générale des Finances publiques"
+    publisher: Ministère de l'Économie et des Finances
+    url: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-des-finances-publiques/
+    kind: organization
+    publishedOn: "2026-08-14"
+    accessedOn: "2026-12-13"
+  - title: "Cyberattaque DGFiP de l'été 2026 : ce que révèle le rapport de l'ANSSI"
+    publisher: IT-Connect
+    url: https://www.it-connect.fr/rapport-anssi-cyberattaque-dgfip/
+    kind: media
+    publishedOn: "2026-09-30"
+    accessedOn: "2026-12-13"
+  - title: "Cybersécurité : ce qu'il faut retenir du mois d'août 2026"
+    publisher: Solutions Numériques
+    url: https://www.solutions-numeriques.com/cyber-securite-ce-quil-faut-retenir-du-mois-daout-2026/
+    kind: media
+    publishedOn: "2026-08-31"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

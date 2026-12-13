@@ -1,0 +1,78 @@
+id: 2026-01-23-crunchbase
+organization: crunchbase
+title:
+  de: Abfluss von Dokumenten aus dem Unternehmensnetzwerk von Crunchbase
+  en: Exfiltration of documents from the corporate network of Crunchbase
+summary:
+  de: >-
+    Die Gruppe ShinyHunters veröffentlichte am 23. Januar 2026 Daten, die nach
+    ihren Angaben vom US-Datenanbieter Crunchbase stammen. Crunchbase erklärte
+    laut SecurityWeek, das Unternehmen habe einen Cybersicherheitsvorfall
+    festgestellt, bei dem ein Angreifer bestimmte Dokumente aus dem
+    Unternehmensnetzwerk abgezogen habe; der Geschäftsbetrieb sei nicht
+    beeinträchtigt. Nach Angaben des Unternehmens wurden externe
+    Sicherheitsexperten hinzugezogen und Bundesstrafverfolgungsbehörden
+    informiert. ShinyHunters gab gegenüber The Register an, sich den Zugang
+    durch Voice-Phishing von Okta-Single-Sign-on-Codes verschafft zu haben;
+    Crunchbase bestätigte diesen Weg in den geöffneten Quellen nicht.
+  en: >-
+    On 23 January 2026, the group ShinyHunters published data that it says
+    comes from the US data provider Crunchbase. According to SecurityWeek,
+    Crunchbase said it had detected a cybersecurity incident in which a threat
+    actor exfiltrated certain documents from its corporate network; business
+    operations were not disrupted. According to the company, external security
+    experts were engaged and federal law enforcement was contacted.
+    ShinyHunters told The Register that it had gained access by voice phishing
+    of Okta single sign-on codes; Crunchbase did not confirm this method in
+    the sources opened.
+disclosedOn: "2026-01-23"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      ShinyHunters spricht von mehr als 2 Millionen Datensätzen mit
+      personenbezogenen Daten; die Zahl stammt von der Gruppe und wurde von
+      Crunchbase nicht bestätigt. Laut SecurityWeek stellte die Gruppe mehr als
+      400 MB komprimierte Dateien bereit, nachdem Crunchbase eine Zahlung
+      abgelehnt hatte. Alon Gal von Hudson Rock erklärte, die Dateien
+      enthielten personenbezogene Daten, unterzeichnete Verträge und weitere
+      Unternehmensdaten. Crunchbase prüft nach eigenen Angaben, ob
+      Benachrichtigungen erforderlich sind. Den Zeitpunkt des Angriffs nennen
+      die Quellen nicht. Die Bestätigung des Unternehmens liegt nur als
+      Medienbericht vor.
+    en: >-
+      ShinyHunters speaks of more than 2 million records containing personal
+      data; the figure comes from the group and was not confirmed by
+      Crunchbase. According to SecurityWeek, the group made more than 400 MB of
+      compressed files available after Crunchbase refused to pay. Alon Gal of
+      Hudson Rock said the files contained personal data, signed contracts and
+      other corporate data. Crunchbase says it is reviewing whether
+      notifications are required. The sources do not state when the attack
+      took place. The company's confirmation is available only as a media
+      report.
+actor:
+  name: ShinyHunters
+  attributedBy: ShinyHunters (own claim), as reported by The Register
+sources:
+  - title: "Crunchbase Confirms Data Breach After Hacking Claims"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/crunchbase-confirms-data-breach-after-hacking-claims/
+    kind: media
+    publishedOn: "2026-01-26"
+    accessedOn: "2026-12-13"
+  - title: "ShinyHunters claims Okta customer breaches, leaks data belonging to 3 orgs"
+    publisher: The Register
+    url: https://www.theregister.com/2026/01/23/shinyhunters_claims_okta_customer_breaches/
+    kind: media
+    publishedOn: "2026-01-23"
+    accessedOn: "2026-12-13"
+  - title: "ShinyHunters will Okta-Kunden (Betterment, SoundCloud, Crunchbase) gehackt haben"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/01/24/shinyhunters-will-okta-kunden-gehackt-haben/
+    kind: media
+    publishedOn: "2026-01-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

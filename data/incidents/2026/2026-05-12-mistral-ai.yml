@@ -1,0 +1,74 @@
+id: 2026-05-12-mistral-ai
+organization: mistral-ai
+title:
+  de: Manipulierte Version 2.4.6 des PyPI-Pakets mistralai mit Schadcode
+  en: Tampered version 2.4.6 of the mistralai PyPI package containing malicious code
+summary:
+  de: >-
+    Mistral AI veröffentlichte am 12. Mai 2026 einen Sicherheitshinweis,
+    wonach die Version 2.4.6 des Python-Pakets mistralai auf PyPI Schadcode
+    enthält. Nach Angaben des Unternehmens gibt es zu dieser Version weder
+    einen Tag noch einen Commit oder einen Release-Lauf im offiziellen
+    Repository; der Upload umging den regulären Veröffentlichungsprozess. Der
+    Code lädt auf Linux-Systemen beim Import des Client-Moduls eine zweite
+    Stufe von einer fest hinterlegten IP-Adresse nach und startet sie. Mistral
+    AI empfahl, betroffene Linux-Umgebungen als möglicherweise kompromittiert
+    zu behandeln und Zugangsdaten zu erneuern. Laut CERT-EU war der Vorfall
+    Teil der Lieferkettenkampagne Mini Shai-Hulud der Gruppe TeamPCP.
+  en: >-
+    Mistral AI published a security advisory on 12 May 2026 stating that
+    version 2.4.6 of the Python package mistralai on PyPI contains malicious
+    code. According to the company, this version has no matching tag, commit
+    or release workflow run in the official repository; the upload bypassed
+    the regular release process. On Linux systems, the code downloads a second
+    stage from a hardcoded IP address when the client module is imported and
+    launches it. Mistral AI recommended treating affected Linux environments
+    as potentially compromised and rotating credentials. According to CERT-EU,
+    the incident was part of the Mini Shai-Hulud supply-chain campaign of the
+    group TeamPCP.
+disclosedOn: "2026-05-12"
+occurred:
+  from: "2026-05-11"
+attackTypes: [supply-chain, malware]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Wie die Angreifer die Version veröffentlichen konnten und wie viele
+      Nutzer sie installiert haben, nennt der Hinweis von Mistral AI nicht.
+      Versionen bis 2.4.5 gelten laut Hinweis als nicht betroffen; das
+      PyPI-Projekt wurde unter Quarantäne gestellt. CERT-EU und Datadog
+      datieren die Kampagne auf den 11. Mai 2026; der Hinweis empfiehlt, Logs
+      ab etwa 12. Mai 2026, 00:05 UTC, zu prüfen. Laut CERT-EU kompromittierte
+      die Kampagne insgesamt über 160 npm- und PyPI-Pakete.
+    en: >-
+      Mistral AI's advisory does not state how the attackers were able to
+      publish the version or how many users installed it. According to the
+      advisory, versions up to 2.4.5 are not known to be affected; the PyPI
+      project was quarantined. CERT-EU and Datadog date the campaign to 11 May
+      2026; the advisory recommends reviewing logs from about 12 May 2026,
+      00:05 UTC. According to CERT-EU, the campaign compromised over 160 npm
+      and PyPI packages in total.
+actor:
+  name: TeamPCP
+  attributedBy: CERT-EU
+sources:
+  - title: "Malicious dropper in mistralai 2.4.6 PyPI package (GHSA-wx9m-wx4f-4cmg)"
+    publisher: Mistral AI
+    url: https://github.com/mistralai/client-python/security/advisories/GHSA-wx9m-wx4f-4cmg
+    kind: organization
+    publishedOn: "2026-05-12"
+    accessedOn: "2026-12-13"
+  - title: "Cyber Brief 26-06 - May 2026"
+    publisher: CERT-EU
+    url: https://cert.europa.eu/publications/threat-intelligence/cb26-06/
+    kind: authority
+    publishedOn: "2026-06-02"
+    accessedOn: "2026-12-13"
+  - title: "Backdoored Cemu release linked to TanStack and Mistral supply chain campaign"
+    publisher: Datadog Security Labs
+    url: https://securitylabs.datadoghq.com/articles/backdoored-cemu-release-teampcp-supply-chain-campaign/
+    kind: researcher
+    publishedOn: "2026-05-14"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

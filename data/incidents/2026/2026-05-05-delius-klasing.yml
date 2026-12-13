@@ -1,0 +1,48 @@
+id: 2026-05-05-delius-klasing
+organization: delius-klasing
+title:
+  de: Unbefugter Zugriff auf Kundendaten bei einem Dienstleister des Verlags Delius Klasing
+  en: Unauthorized access to customer data at a service provider of the publisher Delius Klasing
+summary:
+  de: >-
+    Der Verlag Delius Klasing informierte Kunden per E-Mail darüber, dass
+    personenbezogene Kundendaten bei einem seiner Dienstleister unbefugt
+    offengelegt wurden; darüber berichtete heise online am 5. Mai 2026. Laut
+    dem Bericht konnten kriminelle Täter Daten einsehen und abziehen. Betroffen
+    sind Namen, E-Mail-Adressen und möglicherweise Postanschriften. Den
+    Dienstleister nennt der Verlag nicht. Nach Angaben des Verlags wurde der
+    Vorfall der zuständigen Datenschutzbehörde gemeldet; auf eine Anfrage von
+    heise online hatte der Verlag bis zur Veröffentlichung nicht reagiert.
+  en: >-
+    The publisher Delius Klasing informed customers by email that personal
+    customer data had been disclosed without authorization at one of its
+    service providers; heise online reported this on 5 May 2026. According to
+    the report, criminal perpetrators were able to view and extract data.
+    Names, email addresses and possibly postal addresses are affected. The
+    publisher does not name the service provider. According to the publisher,
+    the incident was reported to the competent data protection authority; the
+    publisher had not responded to an inquiry from heise online by the time of
+    publication.
+disclosedOn: "2026-05-05"
+attackTypes: [data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen und den Zeitpunkt des Vorfalls nennt der Bericht
+      nicht. Der Dienstleister, bei dem die Daten offengelegt wurden, ist nicht
+      benannt. Die Untersuchung dauerte laut heise online noch an.
+    en: >-
+      The report states neither the number of people affected nor the time of
+      the incident. The service provider at which the data was disclosed is not
+      named. According to heise online, the investigation was still ongoing.
+sources:
+  - title: "Datenschutzvorfall bei Verlag Delius Klasing"
+    publisher: heise online
+    url: https://www.heise.de/news/Datenschutzvorfall-bei-Verlag-Delius-Klasing-11281800.html
+    kind: media
+    publishedOn: "2026-05-05"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

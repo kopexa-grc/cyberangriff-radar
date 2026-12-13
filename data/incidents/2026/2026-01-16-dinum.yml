@@ -1,0 +1,66 @@
+id: 2026-01-16-dinum
+organization: dinum
+title:
+  de: Unbefugter Zugriff auf die Dokumentenaustausch-Plattform HubEE
+  en: Unauthorized access to the document exchange platform HubEE
+summary:
+  de: >-
+    Die französische Direction interministérielle du numérique (DINUM) teilte
+    am 16. Januar 2026 mit, dass sie am 9. Januar 2026 ein Eindringen in die
+    von ihr betriebene Dokumentenaustausch-Plattform HubEE festgestellt hat.
+    Nach Angaben der DINUM wurden rund 70.000 Vorgänge mit insgesamt 160.000
+    Dokumenten abgezogen, von denen einige personenbezogene Daten enthalten.
+    Hauptsächlich betroffen sind die Verwaltungen DILA, DGCS, DGS und CNAF,
+    die die Plattform unter anderem für Online-Verfahren auf
+    service-public.gouv.fr nutzen. Die DINUM ergriff nach eigenen Angaben am
+    9. Januar Maßnahmen zur Eindämmung, stellte den Dienst am 12. Januar 2026
+    wieder her, meldete den Vorfall der CNIL und der ANSSI und erstattete
+    Anzeige. Eine Veröffentlichung der Daten war der Behörde zufolge nicht
+    festgestellt worden.
+  en: >-
+    The French Direction interministérielle du numérique (DINUM) announced on
+    16 January 2026 that on 9 January 2026 it had detected an intrusion into
+    HubEE, the document exchange platform it operates. According to DINUM,
+    about 70,000 case files comprising 160,000 documents were exfiltrated,
+    some of which contain personal data. The administrations mainly affected
+    are DILA, DGCS, DGS and CNAF, which use the platform among other things
+    for online procedures on service-public.gouv.fr. DINUM said it took
+    containment measures on 9 January, restored the service on 12 January
+    2026, notified CNIL and ANSSI and filed a criminal complaint. According
+    to the authority, no publication of the data had been detected.
+disclosedOn: "2026-01-16"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die DINUM nennt rund 70.000 Vorgänge mit 160.000 Dokumenten; die Zahlen
+      sind eine Schätzung der Ermittlungen. Eine Zahl betroffener Personen und
+      die Art der personenbezogenen Daten nennt die Mitteilung nicht. Die
+      Vorgehensweise der Angreifer wurde nicht mitgeteilt.
+    en: >-
+      DINUM states about 70,000 case files comprising 160,000 documents; the
+      figures are an estimate from the investigation. The statement gives
+      neither a number of affected people nor the type of personal data. The
+      attackers' method was not disclosed.
+sources:
+  - title: "Incident de sécurité sur HubEE : la DINUM sécurise la plateforme et informe les usagers après une intrusion maîtrisée"
+    publisher: Direction interministérielle du numérique (DINUM)
+    url: https://www.numerique.gouv.fr/sinformer/espace-presse/incident-hubee/
+    kind: organization
+    publishedOn: "2026-01-16"
+    accessedOn: "2026-12-13"
+  - title: "Piratage HubEE : l'État confirme la fuite de 160 000 documents avec des données sensibles"
+    publisher: IT-Connect
+    url: https://www.it-connect.fr/piratage-hubee-letat-confirme-la-fuite-de-160-000-documents-avec-des-donnees-sensibles/
+    kind: media
+    publishedOn: "2026-01-16"
+    accessedOn: "2026-12-13"
+  - title: "Fuite de données personnelles : la série noire continue pour l'Etat"
+    publisher: Localtis (Banque des Territoires)
+    url: https://www.banquedesterritoires.fr/fuite-de-donnees-personnelles-la-serie-noire-continue-pour-letat
+    kind: media
+    publishedOn: "2026-01-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

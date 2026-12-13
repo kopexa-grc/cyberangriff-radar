@@ -1,0 +1,75 @@
+id: 2026-06-10-university-of-nottingham
+organization: university-of-nottingham
+title:
+  de: Unbefugter Zugriff auf Daten aus dem Studierendenverwaltungssystem
+  en: Unauthorized access to data from the student records system
+summary:
+  de: >-
+    Die University of Nottingham stellte am 9. Juni 2026 unbefugte Aktivitäten
+    in ihrer Studierendenverwaltung Campus Solutions (PeopleSoft) fest und nahm
+    die betroffenen Systeme vom Netz. Am 10. Juni 2026 bestätigte sie laut
+    SecurityWeek, dass auf eine erhebliche Menge an Daten zugegriffen wurde,
+    nachdem die Gruppe ShinyHunters die Universität auf ihrer Leak-Seite
+    aufgeführt und Dateien veröffentlicht hatte. Nach Angaben der Universität
+    nutzte ein externer Angreifer eine Schwachstelle in Oracle WebLogic aus und
+    erhielt Zugriff auf einen Zwischenspeicherbereich des Systems; die
+    Hauptdatenbank wurde nicht kompromittiert. Betroffen sind Daten von
+    Studierenden sowie von einigen Alumni und Bewerbern, ein Teil davon wurde
+    veröffentlicht. Die Universität meldete den Vorfall unter anderem dem
+    Information Commissioner's Office, dem National Cyber Security Centre und
+    Action Fraud.
+  en: >-
+    The University of Nottingham identified unauthorized activity in its
+    student records platform Campus Solutions (PeopleSoft) on 9 June 2026 and
+    took the affected systems offline. On 10 June 2026 it confirmed, according
+    to SecurityWeek, that a significant amount of data had been accessed, after
+    the group ShinyHunters had listed the university on its leak site and
+    published files. According to the university, an external attacker
+    exploited a vulnerability in Oracle WebLogic and gained access to a holding
+    area connected to the system; the main database was not compromised. Data
+    of students and of some alumni and applicants is affected, and part of it
+    was published. The university reported the incident to, among others, the
+    Information Commissioner's Office, the National Cyber Security Centre and
+    Action Fraud.
+disclosedOn: "2026-06-10"
+occurred:
+  from: "2026-06"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Universität nennt keine Zahl der Betroffenen und arbeitet nach
+      eigenen Angaben vorsorglich mit dem ungünstigsten Fall. Laut SecurityWeek
+      fand Have I Been Pwned in den veröffentlichten Dateien rund 455.000
+      eindeutige E-Mail-Adressen. Als mögliche Datenarten nennt die Universität
+      Kontaktdaten, Angaben zum Studium, Finanzdaten einschließlich
+      Bankverbindungen sowie Geburtsdatum, Staatsangehörigkeit, Passdaten,
+      Sozialversicherungsnummern und besondere Kategorien wie Gesundheit oder
+      Religion; nicht jede Kategorie betrifft jede Person. Die Universität
+      nennt die Angreifergruppe nicht beim Namen.
+    en: >-
+      The university gives no number of people affected and says it is working
+      on a precautionary worst-case basis. According to SecurityWeek, Have I
+      Been Pwned found about 455,000 unique email addresses in the published
+      files. As possible data types the university lists contact details,
+      course details, financial details including bank details, and date of
+      birth, nationality, passport details, National Insurance numbers and
+      special categories such as health or religion; not every category
+      applies to every person. The university does not name the attacker
+      group.
+sources:
+  - title: "Cyber attack incident"
+    publisher: University of Nottingham
+    url: https://www.nottingham.ac.uk/home/alerts/cyber-attack-incident.aspx
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "University of Nottingham Confirms Breach After Hackers Leak Data"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/university-of-nottingham-confirms-breach-after-hackers-leak-data/
+    kind: media
+    publishedOn: "2026-06-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

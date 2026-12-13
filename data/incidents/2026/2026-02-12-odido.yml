@@ -1,0 +1,73 @@
+id: 2026-02-12-odido
+organization: odido
+title:
+  de: Diebstahl von Kundendaten aus dem Kundenkontaktsystem von Odido
+  en: Theft of customer data from Odido's customer contact system
+summary:
+  de: >-
+    Der niederländische Telekommunikationsanbieter Odido bestätigte am 12.
+    Februar 2026 laut NL Times einen Zugriff auf personenbezogene Daten aus
+    einem Kundenkontaktsystem und meldete den Vorfall der niederländischen
+    Datenschutzbehörde. Nach Angaben des Unternehmens war es am 5. und 6.
+    Februar Ziel eines Cyberangriffs der kriminellen Organisation ShinyHunters;
+    der Angreifer kontaktierte das Service-Team und gab sich als Mitarbeiter
+    der IT-Abteilung aus. Odido nennt insgesamt circa 6,39 Millionen betroffene
+    Personen, darunter aktive und inaktive Kunden von Odido und Ben. Dienste
+    wie Telefonie, Internet und Fernsehen waren nach Angaben des Unternehmens
+    nicht betroffen. Odido zahlte nach eigenen Angaben kein Lösegeld.
+  en: >-
+    According to NL Times, the Dutch telecommunications provider Odido
+    confirmed on 12 February 2026 that personal data from a customer contact
+    system had been accessed and reported the incident to the Dutch data
+    protection authority. According to the company, it was the target of a
+    cyberattack by the criminal organization ShinyHunters on 5 and 6 February;
+    the attacker contacted the service team and posed as an employee of the IT
+    department. Odido states that about 6.39 million people in total are
+    affected, including active and inactive customers of Odido and Ben. According
+    to the company, services such as telephony, internet and television were
+    not affected. Odido states that it did not pay a ransom.
+disclosedOn: "2026-02-12"
+occurred:
+  from: "2026-02-05"
+  to: "2026-02-06"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  ransomPaid: false
+  note:
+    de: >-
+      Odido nennt circa 6,39 Millionen betroffene Personen; die Zahl ist
+      gerundet. Am 12. Februar 2026 war laut NL Times von möglicherweise 6,2
+      Millionen Personen die Rede. Betroffen sein können nach Angaben des
+      Unternehmens je nach Person Name, Adresse, Mobilnummer, Kundennummer,
+      E-Mail-Adresse, IBAN, Geburtsdatum, Ausweisdaten, Nationalität und
+      Geschlecht; Passwörter, Gesprächs- und Standortdaten, Rechnungsdaten und
+      Ausweiskopien dagegen nicht. Kunden der Marke Simpel sind nicht
+      betroffen.
+    en: >-
+      Odido states about 6.39 million people affected; the figure is rounded.
+      On 12 February 2026, NL Times reported potentially 6.2 million people.
+      According to the company, depending on the person, name, address, mobile
+      number, customer number, email address, IBAN, date of birth,
+      identification details, nationality and gender may be affected, but not
+      passwords, call and location data, billing data or scans of identity
+      documents. Customers of the Simpel brand are not affected.
+actor:
+  name: ShinyHunters
+  attributedBy: Odido
+sources:
+  - title: "Update over de cyberaanval"
+    publisher: Odido
+    url: https://www.odido.nl/veiligheid/cyberaanval
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Odido cyber attack: Hackers gained access to 6.2 million people's data"
+    publisher: NL Times
+    url: https://nltimes.nl/2026/02/12/odido-cyber-attack-hackers-gained-access-62-million-peoples-data
+    kind: media
+    publishedOn: "2026-02-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

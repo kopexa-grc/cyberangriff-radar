@@ -1,0 +1,77 @@
+id: 2026-08-23-solimut
+organization: solimut
+title:
+  de: Cyberangriff auf einen Online-Dienst mit Abfluss sensibler Mitgliederdaten
+  en: Cyberattack on an online service with a leak of sensitive member data
+summary:
+  de: >-
+    Die französische Krankenzusatzversicherung Solimut Mutuelle de France
+    stellte nach eigenen Angaben am 23. August 2026 einen Cyberangriff fest,
+    der zu einer Verletzung des Schutzes personenbezogener Daten führte. Laut
+    einer am 27. August 2026 veröffentlichten Mitteilung wurde ein
+    Online-Dienst von Unbekannten missbraucht, wodurch sensible Daten
+    abflossen; der betroffene Dienst wurde abgeschaltet und der
+    Mitgliederbereich für einige Tage gesperrt. Erstattungen an die Mitglieder
+    waren nach Angaben der Versicherung nicht beeinträchtigt. Laut
+    Medienberichten bestätigte Solimut den Angriff bereits am 23. August 2026
+    und informierte die Aufsichtsbehörde ACPR. Die von einem Angreifer
+    genannten Zahlen von 1.244.445 Versicherten und 770.467 Bankverbindungen
+    hat Solimut nicht bestätigt.
+  en: >-
+    The French supplementary health insurer Solimut Mutuelle de France says it
+    identified a cyberattack on 23 August 2026 that led to a personal data
+    breach. According to a notice published on 27 August 2026, an online
+    service was misused by unknown persons, which led to a leak of sensitive
+    data; the affected service was shut down and the member area was blocked
+    for a few days. According to the insurer, reimbursements to members were
+    not affected. According to media reports, Solimut confirmed the attack as
+    early as 23 August 2026 and informed the supervisory authority ACPR.
+    Solimut has not confirmed the figures of 1,244,445 insured persons and
+    770,467 bank details given by an attacker.
+disclosedOn: "2026-08-23"
+occurred:
+  from: "2026-08"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Solimut nennt weder eine Zahl der Betroffenen noch die Datenkategorien;
+      betroffene Mitglieder wurden per E-Mail informiert. Die Zahlen 1.244.445
+      Versicherte und 770.467 Bankverbindungen stammen laut Cyberattaque.org
+      von einem Akteur mit dem Namen misere und sind nicht bestätigt. Ein
+      zweiter Akteur, ZeroBytes, behauptete laut Cyberattaque.org, über eine
+      SQL-Injection 4.401.062 Zeilen ausgelesen zu haben; auch das hat Solimut
+      nicht bestätigt.
+    en: >-
+      Solimut states neither a number of people affected nor the data
+      categories; affected members were informed by email. According to
+      Cyberattaque.org, the figures of 1,244,445 insured persons and 770,467
+      bank details come from an actor calling itself misere and are
+      unconfirmed. A second actor, ZeroBytes, claimed according to
+      Cyberattaque.org to have extracted 4,401,062 rows through an SQL
+      injection; Solimut has not confirmed this either.
+actor:
+  name: misere
+  attributedBy: misere (own claim), as reported by Cyberattaque.org
+sources:
+  - title: "Foire aux questions sur la cyberattaque du 23 août 2026"
+    publisher: Solimut Mutuelle de France
+    url: https://www.solimut-mutuelle.fr/solimag/solimut-actu/foire-aux-questions-sur-la-cyberattaque-du-23-aout-2026/
+    kind: organization
+    publishedOn: "2026-08-27"
+    accessedOn: "2026-12-13"
+  - title: "Solimut Mutuelle : près de 1,25 million d'assurés dans une fuite massive de données"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/solimut-mutuelle-pres-de-125-million-dassures-dans-une-fuite-massive-de-donnees/
+    kind: media
+    publishedOn: "2026-08-23"
+    accessedOn: "2026-12-13"
+  - title: "Assurances : trois fuites de données en quinze jours"
+    publisher: L'Assurance en mouvement
+    url: https://www.lassuranceenmouvement.com/2026/08/24/assurances-trois-fuites-de-donnees-en-quinze-jours
+    kind: media
+    publishedOn: "2026-08-24"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

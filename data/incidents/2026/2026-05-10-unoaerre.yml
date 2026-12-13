@@ -1,0 +1,73 @@
+id: 2026-05-10-unoaerre
+organization: unoaerre
+title:
+  de: Ransomware-Angriff auf den Schmuckhersteller Unoaerre
+  en: Ransomware attack on the jewellery maker Unoaerre
+summary:
+  de: >-
+    Die Zeitung La Nazione berichtete am 10. Mai 2026 über einen
+    Ransomware-Angriff auf den Schmuckhersteller Unoaerre Industries in
+    Arezzo. Nach Angaben des Unternehmens wurden seine IT-Systeme am 8. Mai
+    2026 angegriffen; der Zugriff auf die Systeme war vorübergehend blockiert
+    und ein Teil der gespeicherten Daten wurde kopiert. Laut La Nazione
+    forderten die Angreifer 3,8 Millionen Euro in Bitcoin, die Beschäftigten
+    wurden vorsorglich nach Hause geschickt. Das Unternehmen stellte die
+    Systeme nach eigenen Angaben aus Backups wieder her, erstattete Anzeige
+    und meldete den Vorfall der Datenschutzbehörde Garante und dem CSIRT
+    Italia.
+  en: >-
+    The newspaper La Nazione reported on 10 May 2026 a ransomware attack on
+    the jewellery maker Unoaerre Industries in Arezzo. According to the
+    company, its IT systems were attacked on 8 May 2026; access to the systems
+    was temporarily blocked and part of the stored data was copied. According
+    to La Nazione, the attackers demanded 3.8 million euros in Bitcoin, and
+    employees were sent home as a precaution. According to the company, it
+    restored the systems from backups, filed a criminal complaint and
+    reported the incident to the data protection authority Garante and to
+    CSIRT Italia.
+disclosedOn: "2026-05-10"
+occurred:
+  from: "2026-05-08"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen sind nach der seit dem 29. Mai 2026 veröffentlichten
+      Mitteilung des Unternehmens Daten von Beschäftigten und Mitarbeitenden
+      (Stamm- und Kontaktdaten, E-Mail-Kommunikation, Ausweisdokumente) sowie
+      Kontaktdaten und Geschäftskommunikation von Partnern, Lieferanten und
+      Geschäftskunden; eine Zahl nennt sie nicht. Die Forderung von 3,8
+      Millionen Euro nennt nur La Nazione; laut La Nazione wurde sie ohne
+      Verhandlungen abgelehnt, das Unternehmen äußert sich dazu in seiner
+      Mitteilung nicht.
+    en: >-
+      According to the company's notice, published from 29 May 2026, data of
+      employees and collaborators (personal and contact details, email
+      communications, identity documents) and contact details and business
+      communications of partners, suppliers and business customers are
+      affected; it gives no number. Only La Nazione mentions the demand of 3.8
+      million euros; according to La Nazione it was rejected without
+      negotiations, and the company's notice does not comment on this.
+sources:
+  - title: "Comunicazione sulla violazione dei dati personali"
+    publisher: Unoaerre Industries S.p.A.
+    url: https://www.unoaerrecorporate.it/comunicazione-sulla-violazione-dei-dati-personali/
+    kind: organization
+    publishedOn: "2026-05-29"
+    accessedOn: "2026-12-13"
+  - title: "Blitz dei pirati informatici. Attacco alla Unoaerre: 'Dateci 3,8 milioni in bitcoin'"
+    publisher: La Nazione
+    url: https://www.lanazione.it/arezzo/cronaca/attacco-hacker-unoaerre-p5f5bo2d
+    kind: media
+    publishedOn: "2026-05-10"
+    accessedOn: "2026-12-13"
+  - title: "A brief overview of the main incidents in industrial cybersecurity. Q2 2026"
+    publisher: Kaspersky ICS CERT
+    url: https://ics-cert.kaspersky.com/?p=17329
+    kind: researcher
+    publishedOn: "2026-08-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

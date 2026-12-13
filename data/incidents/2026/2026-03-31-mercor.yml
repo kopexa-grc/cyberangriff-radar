@@ -1,0 +1,73 @@
+id: 2026-03-31-mercor
+organization: mercor
+title:
+  de: Sicherheitsvorfall nach Lieferkettenangriff auf LiteLLM
+  en: Security incident following the supply chain attack on LiteLLM
+summary:
+  de: >-
+    Das KI-Start-up Mercor bestätigte am 31. März 2026 gegenüber TechCrunch
+    einen Sicherheitsvorfall im Zusammenhang mit dem Lieferkettenangriff auf
+    das Open-Source-Projekt LiteLLM. Nach Angaben des Unternehmens war es
+    eines von Tausenden betroffenen Unternehmen; es habe den Vorfall
+    eingedämmt und lasse ihn mit externen Forensikern untersuchen. Die
+    Erpressergruppe Lapsus$ behauptete auf ihrer Leak-Seite, auf Daten von
+    Mercor zugegriffen zu haben, und veröffentlichte Proben. Ob der Vorfall
+    mit dieser Behauptung zusammenhängt und ob Daten von Kunden oder
+    Auftragnehmern betroffen sind, ließ Mercor laut TechCrunch offen.
+  en: >-
+    On 31 March 2026, the AI startup Mercor confirmed to TechCrunch a security
+    incident linked to the supply chain attack on the open source project
+    LiteLLM. According to the company, it was one of thousands of companies
+    affected; it said it had contained the incident and was having it
+    investigated with third-party forensics experts. The extortion group
+    Lapsus$ claimed on its leak site to have accessed Mercor's data and
+    published samples. According to TechCrunch, Mercor did not say whether the
+    incident is connected to that claim or whether customer or contractor data
+    was accessed.
+disclosedOn: "2026-03-31"
+attackTypes: [supply-chain]
+vector: malicious-package
+status: reported
+impact:
+  note:
+    de: >-
+      Lapsus$ behauptet laut Fortune, bis zu vier Terabyte an Daten erbeutet
+      zu haben, darunter Quellcode und Datenbankeinträge; die Proben verweisen
+      laut TechCrunch auf Slack- und Ticketdaten sowie zwei Videos. Mercor hat
+      einen Datenabfluss gegenüber den Medien nicht bestätigt. Die Berichte
+      bringen den Angriff auf LiteLLM mit der Gruppe TeamPCP in Verbindung;
+      wie Lapsus$ an die Daten gelangt sein will, ist laut den Berichten
+      unklar. Laut Borns IT- und Windows-Blog, der sich auf Wired beruft,
+      setzte Meta die Zusammenarbeit mit Mercor aus.
+    en: >-
+      According to Fortune, Lapsus$ claims to have obtained as much as four
+      terabytes of data, including source code and database records; according
+      to TechCrunch, the samples refer to Slack and ticketing data and two
+      videos. Mercor has not confirmed any data exfiltration to the media. The
+      reports link the attack on LiteLLM to the group TeamPCP; according to
+      the reports, it is unclear how Lapsus$ claims to have obtained the data.
+      According to Borns IT- und Windows-Blog, citing Wired, Meta paused its
+      work with Mercor.
+related:
+  - organization: litellm
+    role: supplier
+sources:
+  - title: "Mercor says it was hit by cyberattack tied to compromise of open source LiteLLM project"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2026/03/31/mercor-says-it-was-hit-by-cyberattack-tied-to-compromise-of-open-source-litellm-project/
+    kind: media
+    publishedOn: "2026-03-31"
+    accessedOn: "2026-12-13"
+  - title: "Mercor, a $10 billion AI startup that works with companies including OpenAI and Anthropic, confirms major data breach"
+    publisher: Fortune
+    url: https://fortune.com/2026/04/02/mercor-ai-startup-security-incident-10-billion/
+    kind: media
+    publishedOn: "2026-04-02"
+    accessedOn: "2026-12-13"
+  - title: "Meta pausiert Zusammenarbeit mit Mercor nach Sicherheitsvorfall"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/04/06/meta-pausiert-zusammenarbeit-mit-mercor-nach-sicherheitsvorfall/
+    kind: media
+    publishedOn: "2026-04-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,76 @@
+id: 2026-03-24-litellm
+organization: litellm
+title:
+  de: Schadcode in den LiteLLM-Versionen 1.82.7 und 1.82.8 auf PyPI
+  en: Malicious code in LiteLLM versions 1.82.7 and 1.82.8 on PyPI
+summary:
+  de: >-
+    LiteLLM meldete am 24. März 2026, dass die Versionen 1.82.7 und 1.82.8 mit
+    Schadsoftware auf PyPI veröffentlicht wurden. Nach Angaben des Projekts
+    wurden die Pakete an den offiziellen CI/CD-Abläufen vorbei direkt auf PyPI
+    hochgeladen; die Schadsoftware liest unter anderem Umgebungsvariablen,
+    SSH-Schlüssel, Cloud-Zugangsdaten, Kubernetes-Tokens und
+    Datenbankpasswörter aus und überträgt sie an eine fremde Domain. PyPI
+    stellte die Pakete unter Quarantäne, sie wurden entfernt. LiteLLM geht
+    davon aus, dass die Kompromittierung von dem in der eigenen CI/CD-Prüfung
+    eingesetzten Scanner Trivy ausging, und vermutet ein kompromittiertes
+    PyPI-Konto eines Maintainers. Laut heise online ordnet das
+    Sicherheitsunternehmen Snyk den Angriff dem Akteur TeamPCP zu.
+  en: >-
+    On 24 March 2026, LiteLLM reported that versions 1.82.7 and 1.82.8 had
+    been published with malware to PyPI. According to the project, the
+    packages were uploaded directly to PyPI, bypassing the official CI/CD
+    workflows; the malware reads, among other things, environment variables,
+    SSH keys, cloud credentials, Kubernetes tokens and database passwords and
+    transmits them to a third-party domain. PyPI quarantined the packages, and
+    they were removed. LiteLLM believes that the compromise originated from
+    the scanner Trivy used in its own CI/CD checks and suspects a compromised
+    PyPI account of a maintainer. According to heise online, the security
+    company Snyk attributes the attack to the actor TeamPCP.
+disclosedOn: "2026-03-24"
+occurred:
+  from: "2026-03-24"
+  to: "2026-03-24"
+attackTypes: [supply-chain, malware, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Quellen nennen keine Zahl betroffener Nutzer oder Installationen.
+      LiteLLM gibt an, die Pakete seien ab 10:39 Uhr UTC etwa 40 Minuten
+      verfügbar gewesen, und nennt für mögliche Betroffene zugleich das
+      Zeitfenster von 10:39 bis 16:00 Uhr UTC am 24. März 2026. Nicht
+      betroffen sind laut LiteLLM Nutzer von LiteLLM Cloud, des offiziellen
+      Docker-Images und der Versionen bis 1.82.6. Laut heise online verzeichnet
+      LiteLLM nach Angaben von Snyk täglich rund 3,4 Millionen Downloads; das
+      ist keine Zahl der Betroffenen.
+    en: >-
+      The sources give no number of affected users or installations. LiteLLM
+      states that the packages were available for about 40 minutes from 10:39
+      UTC and at the same time names the window from 10:39 to 16:00 UTC on 24
+      March 2026 for those possibly affected. According to LiteLLM, users of
+      LiteLLM Cloud, of the official Docker image and of versions up to 1.82.6
+      are not affected. According to heise online, citing Snyk, LiteLLM sees
+      about 3.4 million downloads per day; this is not a number of those
+      affected.
+actor:
+  name: TeamPCP
+  attributedBy: Snyk (laut heise online)
+related:
+  - organization: aqua-security
+    role: supplier
+sources:
+  - title: "Security Update: Suspected Supply Chain Incident"
+    publisher: LiteLLM
+    url: https://docs.litellm.ai/blog/security-update-march-2026
+    kind: organization
+    publishedOn: "2026-03-24"
+    accessedOn: "2026-12-13"
+  - title: "Supply-Chain-Attacke auf LiteLLM: Betroffene sollen Credentials sofort ändern"
+    publisher: heise online
+    url: https://www.heise.de/news/Supply-Chain-Attacke-auf-LiteLLM-Betroffene-sollen-Credentials-sofort-aendern-11223618.html
+    kind: media
+    publishedOn: "2026-03-25"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

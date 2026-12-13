@@ -1,0 +1,69 @@
+id: 2026-05-07-groupe-3r
+organization: groupe-3r
+title:
+  de: Ransomware-Angriff auf das Westschweizer Radiologienetzwerk Groupe 3R
+  en: Ransomware attack on the Western Swiss radiology network Groupe 3R
+summary:
+  de: >-
+    Die Groupe 3R, die laut Netzwoche 20 Radiologiezentren in sieben Kantonen
+    betreibt, wurde nach eigenen Angaben am 30. April 2026 Opfer eines
+    Ransomware-Angriffs, bei dem Daten verschlüsselt wurden. Alle Zentren
+    blieben geöffnet, einzelne Untersuchungen mussten verschoben oder
+    umgeleitet werden. Nach Angaben der Gruppe wurden administrative Daten
+    verschlüsselt und gestohlen, darunter Personendaten aktueller und
+    ehemaliger Mitarbeitender; ob auch medizinische Patientendaten gestohlen
+    wurden, konnte sie nicht bestätigen. Die Gruppe meldete den Vorfall dem
+    Bundesamt für Cybersicherheit, erstattete Strafanzeige und erklärte, kein
+    Lösegeld zu zahlen. Gegenüber der Netzwoche schrieb sie den Angriff der
+    Ransomware-Gruppe Akira zu.
+  en: >-
+    Groupe 3R, which according to Netzwoche operates 20 radiology centres in
+    seven cantons, was by its own account the victim of a ransomware attack on
+    30 April 2026 in which data was encrypted. All centres remained open, while
+    some examinations had to be postponed or redirected. According to the
+    group, administrative data was encrypted and stolen, including personal
+    data of current and former employees; it could not confirm whether medical
+    patient data was also stolen. The group reported the incident to the
+    National Cyber Security Centre, filed a criminal complaint and stated that
+    it would not pay a ransom. To Netzwoche, it attributed the attack to the
+    ransomware group Akira.
+disclosedOn: "2026-05-07"
+occurred:
+  from: "2026-04-30"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der 7. Mai 2026 ist der Tag des frühesten geöffneten Berichts; die
+      Mitteilung der Gruppe trägt kein Datum und kann älter sein. Nach Angaben
+      der Gruppe waren die Tage 1. und 2. Mai 2026 für die Patientenversorgung
+      am stärksten betroffen; am 26. Juni 2026 verfügten alle Zentren über eine
+      neu aufgebaute IT-Infrastruktur. Ergebnisse medizinischer Untersuchungen
+      wurden verschlüsselt und sind nicht nutzbar. Die Gruppe sieht keinen
+      Zusammenhang mit dem Angriff von 2025.
+    en: >-
+      7 May 2026 is the day of the earliest report opened; the group's notice
+      is undated and may be older. According to the group, 1 and 2 May 2026
+      were the days on which patient care was most affected; on 26 June 2026
+      all centres had a rebuilt IT infrastructure. Results of medical
+      examinations were encrypted and cannot be used. The group sees no
+      connection with the attack of 2025.
+actor:
+  name: Akira
+  attributedBy: Groupe 3R (laut Netzwoche)
+sources:
+  - title: "Informations sur la cyberattaque d'avril 2026"
+    publisher: Groupe 3R
+    url: https://www.groupe3r.ch/fr/informations-importantes/infos-cyberattaque-avril-2026-7268/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Update: Westschweizer Radiologienetzwerk bestätigt Datendiebstahl nach Cyberangriff"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-05-07/cyberangriff-legt-westschweizer-radiologie-netzwerk-erneut-lahm
+    kind: media
+    publishedOn: "2026-05-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

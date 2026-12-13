@@ -1,0 +1,74 @@
+id: 2026-07-10-lidl
+organization: lidl
+title:
+  de: Unbefugter Zugriff auf Kundendaten des Lidl-Onlineshops bei einem IT-Dienstleister
+  en: Unauthorized access to Lidl online shop customer data at an IT service provider
+summary:
+  de: >-
+    heise online berichtete am 10. Juli 2026, dass Lidl betroffene Kunden
+    seines Onlineshops per E-Mail über einen Sicherheitsvorfall bei einem
+    IT-Dienstleister informiert hat. Nach Angaben des Unternehmens griffen
+    Unbekannte für kurze Zeit auf eine separat gespeicherte Datei mit
+    Kundendaten zu und entwendeten einen Teil dieser Daten. Betroffen sind
+    Anrede, Vor- und Nachname, Telefonnummer, E-Mail-Adresse, Geburtsdatum und
+    Kundennummer. Passwörter, Postanschriften und Zahlungsinformationen sind
+    laut einem Sprecher nicht betroffen, die Kundenkonten wurden nicht
+    kompromittiert. Lidl informierte die zuständige Datenschutzbehörde, der
+    Dienstleister erstattete Strafanzeige.
+  en: >-
+    heise online reported on 10 July 2026 that Lidl had informed affected
+    customers of its online shop by email about a security incident at an IT
+    service provider. According to the company, unknown persons briefly
+    accessed a separately stored file containing customer data and took part
+    of this data. Salutation, first and last name, phone number, email
+    address, date of birth and customer number are affected. According to a
+    spokesperson, passwords, postal addresses and payment information are not
+    affected, and the customer accounts were not compromised. Lidl informed
+    the competent data protection authority, and the service provider filed a
+    criminal complaint.
+disclosedOn: "2026-07-10"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Den Namen des Dienstleisters, den Zeitpunkt des Zugriffs und die Zahl der
+      betroffenen Kunden nennen die Quellen nicht. Das eigentliche System des
+      Onlineshops war laut der von Borns IT- und Windows-Blog wiedergegebenen
+      Kundenmitteilung nicht betroffen; dem Blog lag eine Mitteilung von Lidl
+      Polen vor. Laut Privacy Guides wurden Kunden in Deutschland, Belgien und
+      den Niederlanden benachrichtigt. Eine eigene Veröffentlichung von Lidl
+      wurde bei der Prüfung nicht geöffnet; die Angaben stammen aus
+      Medienberichten über die Kundenmitteilung und die Auskunft eines
+      Sprechers.
+    en: >-
+      The sources do not state the name of the service provider, the time of
+      the access or the number of affected customers. According to the
+      customer notice reproduced by Borns IT- und Windows-Blog, the online
+      shop's actual system was not affected; the blog had a notice from Lidl
+      Poland. According to Privacy Guides, customers in Germany, Belgium and
+      the Netherlands were notified. No publication by Lidl itself was opened
+      during the review; the information comes from media reports about the
+      customer notice and a spokesperson's statement.
+sources:
+  - title: "Kundendaten bei Dienstleister abgeflossen: Datenschutzvorfall beim Lidl-Shop"
+    publisher: heise online
+    url: https://www.heise.de/news/Kundendaten-bei-Dienstleister-abgeflossen-Datenschutzvorfall-beim-Lidl-Shop-11361337.html
+    kind: media
+    publishedOn: "2026-07-10"
+    accessedOn: "2026-12-13"
+  - title: "Cybervorfälle bei Accenture, EU-Kommission, Lidl, Stadtwerke Kamen und Sicherheitswarnungen"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/07/11/cybervorfaelle-bei-accenture-eu-kommission-lidl-stadtwerke-kamen-und-sicherheitswarnungen/
+    kind: media
+    publishedOn: "2026-07-11"
+    accessedOn: "2026-12-13"
+  - title: "Data Breach Roundup (July 10 - 16, 2026)"
+    publisher: Privacy Guides
+    url: https://privacyguides.org/news/2026/07/17/data-breach-roundup-july-10-16-2026
+    kind: media
+    publishedOn: "2026-07-17"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

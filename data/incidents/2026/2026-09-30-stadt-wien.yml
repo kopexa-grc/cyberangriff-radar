@@ -1,0 +1,72 @@
+id: 2026-09-30-stadt-wien
+organization: stadt-wien
+title:
+  de: Unbefugter Zugriff auf interne Dokumentationsplattform des Magistrats
+  en: Unauthorized access to an internal documentation platform of the city administration
+summary:
+  de: >-
+    Die Stadt Wien teilte am 30. September 2026 mit, dass ein Angreifer
+    zwischen dem 3. und dem 11. September 2026 über einen Webzugang auf Teile
+    einer internen Dokumentationsplattform des Magistrats zugreifen konnte und
+    dort gespeicherte Informationen kopierte. Nach Angaben der Stadt wurden
+    rund 26.000 Dokumente und Seiten mit etwa neun Gigabyte kopiert, darunter
+    technische Dokumentationen und personenbezogene Daten. Auslöser war ein
+    Hinweis von CERT.at vom 9. September 2026 auf ein Angebot in einem
+    Onlineforum zum Kauf einer Schwachstelle in einem System der Stadt; die
+    Sicherheitslücke wurde geschlossen. Die Stadt gab am 10. September eine
+    Vorfallsmeldung gemäß NIS-Gesetz ab und meldete den Vorfall am 15.
+    September der Datenschutzbehörde. Hinweise auf eine Veröffentlichung der
+    Daten lagen nach Angaben der Stadt nicht vor.
+  en: >-
+    The City of Vienna announced on 30 September 2026 that an attacker had
+    access to parts of an internal documentation platform of the city
+    administration via a web access between 3 and 11 September 2026 and copied
+    information stored there. According to the city, about 26,000 documents
+    and pages with roughly nine gigabytes were copied, including technical
+    documentation and personal data. The investigation was triggered by a
+    notice from CERT.at on 9 September 2026 about an offer in an online forum
+    to buy a vulnerability in a system of the city; the vulnerability was
+    closed. The city submitted an incident report under the NIS Act on 10
+    September and reported the incident to the data protection authority on 15
+    September. According to the city, there were no indications that the data
+    had been published.
+disclosedOn: "2026-09-30"
+occurred:
+  from: "2026-09-03"
+  to: "2026-09-11"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Stadt nennt 2.885 betroffene Bürgerinnen und Bürger, 2.083
+      betroffene Mitarbeiterinnen und Mitarbeiter der Stadt und 856
+      Auftragnehmerinnen und Auftragnehmer des Magistrats; eine Gesamtzahl
+      nennt sie nicht. Kopiert wurden rund 26.000 Dokumente und Seiten (etwa
+      neun Gigabyte). In einzelnen Bereichen können besondere Kategorien
+      personenbezogener Daten betroffen sein. Der Angreifer hatte nach Angaben
+      der Stadt zu keinem Zeitpunkt Kontrolle über IT-Systeme oder
+      Benutzerkonten.
+    en: >-
+      The city states 2,885 affected citizens, 2,083 affected city employees
+      and 856 contractors of the city administration; it gives no total. About
+      26,000 documents and pages (roughly nine gigabytes) were copied. In some
+      areas, special categories of personal data may be affected. According to
+      the city, the attacker at no time had control over IT systems or user
+      accounts.
+sources:
+  - title: "Wien: Datensicherheit hat hohen Stellenwert - Sicherheitslücke umgehend geschlossen"
+    publisher: Stadt Wien
+    url: https://www.ots.at/presseaussendung/OTS_20260930_OTS0034/wien-datensicherheit-hat-hohen-stellenwert-sicherheitsluecke-umgehend-geschlossen
+    kind: organization
+    publishedOn: "2026-09-30"
+    accessedOn: "2026-12-13"
+  - title: "Stadt Wien entdeckt Einbruch in Online-Speicher"
+    publisher: heise online
+    url: https://www.heise.de/news/Stadt-Wien-entdeckt-Einbruch-in-Online-Speicher-11471899.html
+    kind: media
+    publishedOn: "2026-09-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,48 @@
+id: 2026-09-08-kleinanzeigen
+organization: kleinanzeigen
+title:
+  de: Unbefugte Abfragen über eine technische Schnittstelle von Kleinanzeigen
+  en: Unauthorized queries via a technical interface of Kleinanzeigen
+summary:
+  de: >-
+    Borns IT- und Windows-Blog berichtete am 8. September 2026 über eine
+    Benachrichtigung, die Kleinanzeigen an Nutzer verschickt hatte und die
+    ein Leser dem Blog weiterleitete. Demnach stellte das
+    Sicherheitsmonitoring des Unternehmens vermehrte Zugriffe auf eine
+    technische Schnittstelle fest. Unbefugte konnten darüber prüfen, ob eine
+    E-Mail-Adresse registriert ist, und sie mit einem öffentlichen Profil
+    verknüpfen. Zu den verknüpften Angaben gehören Profilname, Nutzer-ID,
+    Zahl der Anzeigen und Registrierungsdatum. Passwörter wurden laut der
+    Benachrichtigung nicht offengelegt; das Unternehmen erklärte, die
+    Zugriffsmöglichkeit geschlossen zu haben.
+  en: >-
+    On 8 September 2026, Borns IT- und Windows-Blog reported on a
+    notification that Kleinanzeigen had sent to users and that a reader
+    forwarded to the blog. According to it, the company's security monitoring
+    detected increased access to a technical interface. Unauthorized parties
+    could use it to check whether an email address was registered and link it
+    to a public profile. The linked details include profile name, user ID,
+    number of listings and registration date. According to the notification,
+    passwords were not disclosed; the company said it had closed the access
+    option.
+disclosedOn: "2026-09-08"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen Konten, den Zeitraum der Zugriffe und das
+      Versanddatum der Benachrichtigung nennt die Quelle nicht. Die
+      Benachrichtigung liegt nur als Wiedergabe im Blogbeitrag vor.
+    en: >-
+      The source does not state the number of affected accounts, the period
+      of the access or the date the notification was sent. The notification
+      is available only as reproduced in the blog post.
+sources:
+  - title: "Fake-Mails auf Kleinanzeigen wurden durch Sicherheitsproblem ermöglicht"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/09/08/fake-mails-auf-kleinanzeigen-wurden-durch-sicherheitsproblem-ermoeglicht/
+    kind: media
+    publishedOn: "2026-09-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

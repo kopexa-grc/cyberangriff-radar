@@ -1,0 +1,61 @@
+id: 2026-02-20-hegelmann-express
+organization: hegelmann-express
+title:
+  de: Ransomware-Angriff auf Hegelmann Express
+  en: Ransomware attack on Hegelmann Express
+summary:
+  de: >-
+    Das Logistikunternehmen Hegelmann Express teilte in einer Mitteilung vom
+    20. Februar 2026 mit, dass Cyberkriminelle am 19. Februar 2026 in sein
+    IT-System eingedrungen sind und die dort gespeicherten Daten verschlüsselt
+    haben. Betroffen sind nach Angaben des Unternehmens personenbezogene Daten
+    aller aktuellen und ehemaligen Beschäftigten, darunter Ausweisnummern,
+    Steuer-Identifikationsnummern, Bankverbindungen und Gehaltsdaten, sowie
+    Daten von Auftragnehmern und Geschäftspartnern. Das Unternehmen meldete
+    den Vorfall den Strafverfolgungsbehörden und den
+    Datenschutzaufsichtsbehörden. Laut Comparitech reklamierte die Gruppe Lynx
+    den Angriff für sich.
+  en: >-
+    The logistics company Hegelmann Express announced in a notice dated 20
+    February 2026 that cybercriminals broke into its IT system on 19 February
+    2026 and encrypted the data stored there. According to the company,
+    personal data of all current and former employees is affected, including
+    ID numbers, tax identification numbers, bank details and salary data, as
+    well as data of contractors and business partners. The company reported
+    the incident to law enforcement authorities and to the data protection
+    supervisory authorities. According to Comparitech, the group Lynx claimed
+    the attack.
+disclosedOn: "2026-02-20"
+occurred:
+  from: "2026-02-19"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Das Unternehmen spricht von einem Verlust der Vertraulichkeit,
+      Integrität und Verfügbarkeit personenbezogener Daten; einen Abfluss oder
+      eine Veröffentlichung der Daten bestätigt die Mitteilung nicht
+      ausdrücklich. Die Zahl der Betroffenen, eine Lösegeldforderung und
+      Auswirkungen auf den Betrieb nennen die Quellen nicht.
+    en: >-
+      The company speaks of a loss of confidentiality, integrity and
+      availability of personal data; the notice does not expressly confirm
+      that data was exfiltrated or published. The sources do not state the
+      number of people affected, a ransom demand or effects on operations.
+actor:
+  name: Lynx
+  attributedBy: Lynx (own claim), as reported by Comparitech
+sources:
+  - title: "Data breach information"
+    publisher: Hegelmann Express
+    url: https://www.hegelmann.com/data-breach-information/
+    kind: organization
+    publishedOn: "2026-02-20"
+    accessedOn: "2026-12-13"
+  - title: "Ransomware roundup: February 2026"
+    publisher: Comparitech
+    url: https://www.comparitech.com/news/ransomware-roundup-february-2026
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

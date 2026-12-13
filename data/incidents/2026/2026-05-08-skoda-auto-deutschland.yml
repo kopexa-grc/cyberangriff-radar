@@ -1,0 +1,73 @@
+id: 2026-05-08-skoda-auto-deutschland
+organization: skoda-auto-deutschland
+title:
+  de: Unbefugter Zugriff auf den Zubehör-Online-Shop von Škoda Auto Deutschland
+  en: Unauthorized access to the accessories online shop of Škoda Auto Deutschland
+summary:
+  de: >-
+    Škoda Auto Deutschland machte im Mai 2026 bekannt, dass Unbefugte
+    zeitweise Zugriff auf das System seines Zubehör-Online-Shops hatten. Nach
+    Angaben des Unternehmens nutzten sie eine Schwachstelle in der eingesetzten
+    Shop-Standardsoftware aus; festgestellt wurde der Vorfall bei der
+    technischen Sicherheitsüberwachung. Im Shop gespeichert sind Namen,
+    Adressen, E-Mail-Adressen, gegebenenfalls Telefonnummern,
+    Bestellinformationen und Zugangsdaten mit als Hash gespeicherten
+    Passwörtern. Ob Daten kopiert oder abgerufen wurden, lässt sich nach
+    Angaben des Unternehmens nicht vollständig nachvollziehen. Der Shop wurde
+    vom Netz genommen, die Schwachstelle behoben und der Vorfall der
+    Datenschutzaufsichtsbehörde gemeldet.
+  en: >-
+    Škoda Auto Deutschland announced in May 2026 that unauthorized parties had
+    temporary access to the system of its accessories online shop. According
+    to the company, they exploited a vulnerability in the standard shop
+    software in use; the incident was detected by technical security
+    monitoring. The shop stores names, addresses, email addresses, in some
+    cases phone numbers, order information and login credentials with
+    passwords stored as hashes. According to the company, it cannot be fully
+    reconstructed whether data was copied or retrieved. The shop was taken
+    offline, the vulnerability was fixed and the incident was reported to the
+    data protection supervisory authority.
+disclosedOn: "2026-05-08"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Mitteilung des Unternehmens trägt kein Datum und nennt weder den
+      Zeitpunkt des Zugriffs noch die Zahl der betroffenen Kunden. Den 8. Mai
+      2026 als Tag der Bekanntgabe nennt Kaspersky ICS CERT; Medienberichte
+      folgten ab dem 11. Mai 2026. Vollständige Kreditkartendaten werden nach
+      Angaben des Unternehmens nicht im Shop-System gespeichert; konkrete
+      Hinweise auf einen Missbrauch von Kundendaten lagen ihm nicht vor.
+    en: >-
+      The company's notice is undated and states neither the time of the
+      access nor the number of customers affected. Kaspersky ICS CERT gives
+      8 May 2026 as the day of disclosure; media reports followed from 11 May
+      2026. According to the company, full credit card data is not stored in
+      the shop system; it had no concrete evidence of misuse of customer data.
+sources:
+  - title: "Information zum IT-Sicherheitsvorfall im Škoda Online-Shop – Fragen und Antworten"
+    publisher: Škoda Auto Deutschland
+    url: https://www.skoda-auto.de/unternehmen/sicherheitsvorfall-skoda-shop
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "A brief overview of the main incidents in industrial cybersecurity. Q2 2026"
+    publisher: Kaspersky ICS CERT
+    url: https://ics-cert.kaspersky.com/?p=17329
+    kind: researcher
+    publishedOn: "2026-08-20"
+    accessedOn: "2026-12-13"
+  - title: "Skoda Data Breach Hits Online Shop Customers"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/skoda-data-breach-hits-online-shop-customers/
+    kind: media
+    publishedOn: "2026-05-11"
+    accessedOn: "2026-12-13"
+  - title: "Škoda confirms unauthorized access to its online shop"
+    publisher: Help Net Security
+    url: https://www.helpnetsecurity.com/2026/05/12/skoda-online-shop-breach-access/
+    kind: media
+    publishedOn: "2026-05-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

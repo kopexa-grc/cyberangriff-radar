@@ -1,0 +1,75 @@
+id: 2026-08-05-ceva-logistics
+organization: ceva-logistics
+title:
+  de: Cyberangriff auf europäische Lagerstandorte von CEVA Logistics
+  en: Cyberattack on European warehouse sites of CEVA Logistics
+summary:
+  de: >-
+    Der niederländische Onlinehändler bol meldete am 5. August 2026 einen
+    Sicherheitsvorfall bei einem Logistikpartner und nannte am 6. August CEVA
+    Logistics als betroffenes Unternehmen. Nach Angaben von bol betrifft der
+    Vorfall zwei Systeme zur Auftragsabwicklung eines Fulfilment-Centers;
+    Daten von Kunden, deren Bestellungen dort bearbeitet wurden, könnten
+    eingesehen oder kopiert worden sein. CEVA bestätigte laut TechCrunch vom
+    10. August 2026 ein Eindringen in Systeme, das einen Teil des europäischen
+    Kontraktlogistikgeschäfts betrifft, und erklärte, die betrieblichen
+    Auswirkungen seien auf acht Lagerstandorte begrenzt. Laut TechCrunch
+    meldeten mehrere Kunden von CEVA, dass Namen, Anschriften, Telefonnummern
+    und E-Mail-Adressen ihrer Kunden entwendet wurden; CEVA machte dazu keine
+    Angaben.
+  en: >-
+    The Dutch online retailer bol reported a security incident at a logistics
+    partner on 5 August 2026 and named CEVA Logistics as the affected company
+    on 6 August. According to bol, the incident involves two systems used for
+    processing orders of one fulfilment centre; data of customers whose orders
+    were processed there may have been viewed or copied. According to
+    TechCrunch of 10 August 2026, CEVA confirmed an intrusion into systems
+    affecting part of its European contract logistics operations and said the
+    operational impact was limited to eight warehouses. According to
+    TechCrunch, several customers of CEVA reported that names, home addresses,
+    phone numbers and email addresses of their customers were taken; CEVA
+    gave no information on this.
+disclosedOn: "2026-08-05"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine Zahl betroffener Personen nennt keine Quelle. Den Diebstahl von
+      Daten melden laut TechCrunch die Kunden von CEVA, darunter bol, De
+      Bijenkorf, Ajax, ING, Ace & Tate und Valve; CEVA selbst bestätigte nur
+      das Eindringen. Die niederländische Datenschutzbehörde erhielt laut
+      TechCrunch Meldungen von zehn Organisationen. Laut einem von TechCrunch
+      zitierten Bericht von FreightWaves begann der Angriff am 29. Juli 2026;
+      bol wurde nach eigenen Angaben am 1. August informiert. Der Verkauf von
+      Artikeln aus dem betroffenen Lager von bol lief nach Angaben von bol ab
+      dem 20. August 2026 wieder an.
+    en: >-
+      No source gives a number of affected people. According to TechCrunch,
+      the theft of data is reported by customers of CEVA, including bol, De
+      Bijenkorf, Ajax, ING, Ace & Tate and Valve; CEVA itself confirmed only
+      the intrusion. According to TechCrunch, the Dutch data protection
+      authority received reports from ten organizations. According to a
+      FreightWaves report cited by TechCrunch, the attack began on 29 July
+      2026; bol says it was informed on 1 August. According to bol, sales of
+      items from its affected warehouse resumed from 20 August 2026.
+related:
+  - organization: bol
+    role: customer
+  - organization: de-bijenkorf
+    role: customer
+sources:
+  - title: "Security incident at a logistics warehousing partner of bol"
+    publisher: bol
+    url: https://partnerplatform.bol.com/en/nadp/security-incident-logistics-partner-of-bol
+    kind: related-party
+    publishedOn: "2026-08-05"
+    accessedOn: "2026-12-13"
+  - title: "A data breach at shipping giant Ceva Logistics is rippling across banks, retailers, Steam gamers, and beyond"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2026/08/10/a-data-breach-at-shipping-giant-ceva-logistics-is-rippling-across-banks-retailers-steam-gamers-and-beyond/
+    kind: media
+    publishedOn: "2026-08-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

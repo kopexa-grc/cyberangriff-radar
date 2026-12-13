@@ -1,0 +1,57 @@
+id: 2025-05-15-bvg
+organization: bvg
+title:
+  de: Unbefugter Zugriff auf Kundendaten der BVG bei einem externen Dienstleister
+  en: Unauthorized access to BVG customer data at an external service provider
+summary:
+  de: >-
+    Die Berliner Verkehrsbetriebe (BVG) teilten am 15. Mai 2025 mit, dass ein
+    externer Dienstleister Ziel eines IT-Angriffs wurde und dabei bis zu ca.
+    180.000 Kundendaten der BVG betroffen sind. Nach Angaben der BVG handelt
+    es sich um Name, Postanschrift, E-Mail-Adresse, Kundennummer und
+    Vertragsnummer des Berlin-Abos; Kontodaten und Passwörter sind nach
+    damaligem Stand nicht in die Hände der Angreifer gelangt. Der
+    Dienstleister informierte die BVG Ende April, die BVG meldete den Vorfall
+    am 30. April 2025 der Berliner Datenschutzbehörde und begann am 9. Mai
+    2025 mit dem Versand der Informationsschreiben an die Betroffenen.
+    Dienstleister und BVG erstatteten Anzeige bei der Polizei.
+  en: >-
+    Berliner Verkehrsbetriebe (BVG) announced on 15 May 2025 that an external
+    service provider had been the target of an IT attack and that up to about
+    180,000 BVG customer records are affected. According to BVG, the data
+    comprises name, postal address, email address, customer number and the
+    contract number of the Berlin subscription; as things stood at the time,
+    account data and passwords did not fall into the hands of the attackers.
+    The service provider informed BVG at the end of April, BVG reported the
+    incident to the Berlin data protection authority on 30 April 2025 and
+    began sending information letters to those affected on 9 May 2025. The
+    service provider and BVG filed a complaint with the police.
+disclosedOn: "2025-05-15"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die BVG nennt „bis zu ca. 180.000 Kundendaten“; die Zahl ist eine
+      Obergrenze. Den externen Dienstleister, die Art und den Zeitpunkt des
+      Angriffs nennen die Quellen nicht. Die Informationsschreiben wurden ab
+      dem 9. Mai 2025 versandt, die Pressemitteilung datiert vom 15. Mai 2025.
+    en: >-
+      BVG states "up to about 180,000 customer records"; the figure is an
+      upper limit. The sources do not name the external service provider, the
+      type of attack or its time. The information letters were sent from 9 May
+      2025; the press statement is dated 15 May 2025.
+sources:
+  - title: "Statement der BVG zu einem IT-Angriff bei einem Dienstleister"
+    publisher: Berliner Verkehrsbetriebe (BVG)
+    url: https://www.bvg.de/de/unternehmen/medienportal/pressemitteilungen/2025-05-15-statment-it-angriff-dienstleister
+    kind: organization
+    publishedOn: "2025-05-15"
+    accessedOn: "2026-12-13"
+  - title: "Datenschutzvorfall"
+    publisher: Berliner Verkehrsbetriebe (BVG)
+    url: https://www.bvg.de/de/datenschutzvorfall
+    kind: organization
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

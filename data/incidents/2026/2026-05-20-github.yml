@@ -1,0 +1,69 @@
+id: 2026-05-20-github
+organization: github
+title:
+  de: Abfluss interner Repositories bei GitHub über manipulierte VS-Code-Erweiterung
+  en: Exfiltration of internal GitHub repositories via a poisoned VS Code extension
+summary:
+  de: >-
+    GitHub teilte am 20. Mai 2026 mit, am 18. Mai 2026 die Kompromittierung
+    eines Mitarbeitergeräts durch eine manipulierte, von einem Dritten
+    veröffentlichte VS-Code-Erweiterung erkannt und eingedämmt zu haben. Nach
+    derzeitiger Einschätzung des Unternehmens wurden ausschließlich
+    GitHub-interne Repositories abgezogen. Nach Angaben von GitHub gibt es
+    keine Hinweise auf Auswirkungen auf Kundendaten außerhalb der internen
+    Repositories; einige interne Repositories enthalten jedoch
+    Kundeninformationen wie Auszüge aus Supportvorgängen. GitHub tauschte
+    vorsorglich Schlüssel aus, darunter den Signaturschlüssel von GitHub
+    Enterprise Server. Laut heise online und Help Net Security bekannte sich
+    die Gruppe TeamPCP zu dem Angriff und bot die Daten zum Verkauf an.
+  en: >-
+    GitHub announced on 20 May 2026 that on 18 May 2026 it had detected and
+    contained the compromise of an employee device through a poisoned VS Code
+    extension published by a third party. According to the company's current
+    assessment, only GitHub-internal repositories were exfiltrated. According
+    to GitHub, there is no evidence of impact to customer information stored
+    outside the internal repositories; some internal repositories, however,
+    contain customer information such as excerpts of support interactions. As
+    a precaution, GitHub rotated keys, including the GitHub Enterprise Server
+    signing key. According to heise online and Help Net Security, the group
+    TeamPCP claimed the attack and offered the data for sale.
+disclosedOn: "2026-05-20"
+attackTypes: [supply-chain, data-breach, unauthorized-access]
+vector: malicious-package
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine eigene Zahl nennt GitHub nicht; die Angabe der Angreifer von rund
+      3.800 Repositories stimmt laut GitHub in der Größenordnung mit dem
+      bisherigen Stand der Untersuchung überein. Den Zeitpunkt des Zugriffs
+      nennt GitHub nicht, nur die Erkennung am 18. Mai 2026.
+    en: >-
+      GitHub gives no figure of its own; according to GitHub, the attackers'
+      claim of about 3,800 repositories is directionally consistent with its
+      investigation so far. GitHub does not state when the access took place,
+      only that it was detected on 18 May 2026.
+actor:
+  name: TeamPCP
+  attributedBy: TeamPCP (own claim in a cybercrime forum), as reported by heise online
+sources:
+  - title: "Investigation update: GitHub Enterprise Server signing key rotation"
+    publisher: GitHub
+    url: https://github.blog/security/investigating-unauthorized-access-to-githubs-internal-repositories/
+    kind: organization
+    publishedOn: "2026-05-20"
+    accessedOn: "2026-12-13"
+  - title: "Angriff auf GitHub: Daten aus 3800 internen Repositories abgegriffen"
+    publisher: heise online
+    url: https://www.heise.de/news/Angriff-auf-GitHub-Daten-aus-3800-internen-Repositories-abgegriffen-11300422.html
+    kind: media
+    publishedOn: "2026-05-20"
+    accessedOn: "2026-12-13"
+  - title: "TeamPCP breached GitHub's internal codebase via poisoned VS Code extension"
+    publisher: Help Net Security
+    url: https://www.helpnetsecurity.com/2026/05/20/github-breached-teampcp/
+    kind: media
+    publishedOn: "2026-05-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

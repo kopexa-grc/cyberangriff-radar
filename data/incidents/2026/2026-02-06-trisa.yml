@@ -1,0 +1,59 @@
+id: 2026-02-06-trisa
+organization: trisa
+title:
+  de: Ransomware-Angriff auf Trisa mit Kopie von Unternehmensdaten
+  en: Ransomware attack on Trisa with copying of company data
+summary:
+  de: >-
+    Der Zahnbürstenhersteller Trisa teilte am 6. Februar 2026 mit, dass es
+    einem Ransomware-Angreifer für kurze Zeit gelang, in eng limitierte
+    Bereiche des IT-Systems einzudringen. Dabei wurde nach Angaben des
+    Unternehmens ein klar begrenzter Teil von Unternehmensdaten kopiert. Der
+    laufende Betrieb und die Lieferfähigkeit waren demnach nicht
+    beeinträchtigt. Trisa kam nach eigenen Angaben den Meldepflichten nach und
+    erstattete Anzeige. Laut Netzwoche bekannte sich die Ransomware-Gruppe Lynx
+    am 4. Februar 2026 zu dem Angriff und drohte mit der Veröffentlichung von 1
+    Terabyte an Unternehmensdaten.
+  en: >-
+    The toothbrush manufacturer Trisa announced on 6 February 2026 that a
+    ransomware attacker had briefly managed to enter narrowly limited areas of
+    its IT system. According to the company, a clearly limited part of company
+    data was copied. It said ongoing operations and its ability to deliver were
+    not affected. Trisa stated that it met its reporting obligations and filed
+    a criminal complaint. According to Netzwoche, the ransomware group Lynx
+    claimed the attack on 4 February 2026 and threatened to publish 1 terabyte
+    of company data.
+disclosedOn: "2026-02-06"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Den Zeitpunkt des Angriffs, Art und Umfang der kopierten Daten und eine
+      Lösegeldforderung nennt die Mitteilung nicht. Die Angabe von 1 Terabyte
+      stammt laut Netzwoche von der Gruppe Lynx; Trisa spricht von einem klar
+      begrenzten Teil der Unternehmensdaten.
+    en: >-
+      The notice does not state the time of the attack, the type and volume of
+      the copied data or a ransom demand. According to Netzwoche, the figure of
+      1 terabyte comes from the Lynx group; Trisa speaks of a clearly limited
+      part of its company data.
+actor:
+  name: Lynx
+  attributedBy: Lynx (own claim), as reported by Netzwoche
+sources:
+  - title: "TRISA: IT-Sicherheitsvorfall eingedämmt"
+    publisher: Trisa
+    url: https://www.trisa.ch/de/neuigkeiten/2026/02/trisa-it-sicherheitsvorfall-eingedaemmt
+    kind: organization
+    publishedOn: "2026-02-06"
+    accessedOn: "2026-12-13"
+  - title: "Hackergruppe erpresst Zahnbürstenhersteller Trisa"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-02-10/hackergruppe-erpresst-zahnbuerstenhersteller-trisa
+    kind: media
+    publishedOn: "2026-02-10"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

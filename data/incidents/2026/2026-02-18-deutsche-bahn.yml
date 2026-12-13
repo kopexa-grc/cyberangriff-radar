@@ -1,0 +1,68 @@
+id: 2026-02-18-deutsche-bahn
+organization: deutsche-bahn
+title:
+  de: DDoS-Angriff auf die Auskunfts- und Buchungssysteme der Deutschen Bahn
+  en: DDoS attack on Deutsche Bahn's information and booking systems
+summary:
+  de: >-
+    Die Deutsche Bahn meldete am 17. Februar 2026 Störungen ihrer Auskunfts-
+    und Buchungssysteme und nannte am 18. Februar 2026 eine DDoS-Attacke als
+    Ursache. Betroffen waren nach Angaben des Unternehmens bahn.de und die App
+    DB Navigator; am Abend des 17. Februar liefen die Systeme wieder
+    weitgehend stabil, am Morgen des 18. Februar kam es erneut zu
+    Auswirkungen. Nach Angaben der Deutschen Bahn erfolgte der Angriff in
+    Wellen und richtete sich gezielt gegen das Unternehmen; die
+    Abwehrmaßnahmen hätten gegriffen. Das Unternehmen steht nach eigenen
+    Angaben im Austausch mit den Bundesbehörden und äußerte sich nicht zu
+    möglichen Urhebern.
+  en: >-
+    Deutsche Bahn reported disruptions to its information and booking systems
+    on 17 February 2026 and named a DDoS attack as the cause on 18 February
+    2026. According to the company, bahn.de and the DB Navigator app were
+    affected; the systems were largely stable again on the evening of 17
+    February, and further effects occurred on the morning of 18 February.
+    According to Deutsche Bahn, the attack came in waves and was specifically
+    directed at the company; the defensive measures had taken effect. The
+    company says it is in contact with the federal authorities and did not
+    comment on who might be behind the attack.
+disclosedOn: "2026-02-18"
+occurred:
+  from: "2026-02-17"
+  to: "2026-02-18"
+attackTypes: [ddos]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Gestört waren die Auskunfts- und Buchungssysteme; eine Beeinträchtigung
+      des Zugverkehrs nennen die Quellen nicht. Die Dauer der Ausfälle
+      beziffert die Deutsche Bahn nicht. Einen Abfluss von Kundendaten nennen
+      die Mitteilungen nicht. Die Störung selbst meldete die Deutsche Bahn
+      bereits am 17. Februar 2026 um 16:45 Uhr, zunächst ohne Angabe der
+      Ursache.
+    en: >-
+      The information and booking systems were disrupted; the sources do not
+      mention any effect on train services. Deutsche Bahn does not quantify
+      the duration of the outages. The notices do not mention any leak of
+      customer data. Deutsche Bahn reported the disruption itself as early as
+      17 February 2026 at 4:45 pm, initially without stating the cause.
+sources:
+  - title: "Newsblog: Nach DDoS-Attacke: IT-Systeme laufen"
+    publisher: Deutsche Bahn
+    url: https://www.deutschebahn.com/de/presse/Newsblog-12829716
+    kind: organization
+    publishedOn: "2026-02-18"
+    accessedOn: "2026-12-13"
+  - title: "Germany's national rail operator Deutsche Bahn hit by a DDoS attack"
+    publisher: Security Affairs
+    url: https://securityaffairs.com/188254/breaking-news/germanys-national-rail-operator-deutsche-bahn-hit-by-a-ddos-attack.html
+    kind: media
+    publishedOn: "2026-02-19"
+    accessedOn: "2026-12-13"
+  - title: "Cyber Brief 26-03 - February 2026"
+    publisher: CERT-EU
+    url: https://cert.europa.eu/publications/threat-intelligence/cb26-03/
+    kind: authority
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

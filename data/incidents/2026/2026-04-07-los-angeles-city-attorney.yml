@@ -1,0 +1,61 @@
+id: 2026-04-07-los-angeles-city-attorney
+organization: los-angeles-city-attorney
+title:
+  de: Unbefugter Zugriff auf ein Speichersystem mit Unterlagen der Polizei von Los Angeles
+  en: Unauthorized access to a storage system holding Los Angeles police documents
+summary:
+  de: >-
+    Unbekannte haben interne Unterlagen des Los Angeles Police Department
+    (LAPD) entwendet und veröffentlicht, wie TechCrunch am 8. April 2026 unter
+    Berufung auf die Los Angeles Times berichtete. Nach Angaben des LAPD
+    waren nicht seine eigenen Systeme betroffen, sondern ein digitales
+    Speichersystem der Staatsanwaltschaft der Stadt Los Angeles (City
+    Attorney's Office). Ein Sprecher der Behörde erklärte laut TechCrunch,
+    sie habe von einem unbefugten Zugriff auf ein Werkzeug eines
+    Drittanbieters erfahren; die Anwendung habe keine Verbindung zu anderen
+    Unterlagen oder Systemen. Laut Los Angeles Times enthalten die Daten
+    Personalakten von Polizisten, Unterlagen interner Ermittlungen und
+    Dokumente aus Gerichtsverfahren.
+  en: >-
+    Unknown attackers stole and published internal documents of the Los
+    Angeles Police Department (LAPD), TechCrunch reported on 8 April 2026,
+    citing the Los Angeles Times. According to the LAPD, its own systems were
+    not affected, but a digital storage system of the Los Angeles City
+    Attorney's Office. According to TechCrunch, a spokesperson for the office
+    said it had become aware of unauthorized access to a third-party tool; the
+    application had no links to other records or systems. According to the
+    Los Angeles Times, the data includes police officer personnel files,
+    internal affairs investigations and discovery documents.
+disclosedOn: "2026-04-07"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut TechCrunch umfasst der Datensatz Berichten zufolge 7,7 Terabyte in
+      mehr als 337.000 Dateien. Den Zeitpunkt des Zugriffs und das betroffene
+      Werkzeug nennen die Quellen nicht. Die Zuordnung zur Gruppe World Leaks
+      stammt von Emma Best, Gründerin von Distributed Denial of Secrets; die
+      Behörden haben sie nicht bestätigt. Der Bericht der Los Angeles Times,
+      auf den TechCrunch verlinkt, trägt das Datum 7. April 2026 in der
+      Adresse und konnte nicht geöffnet werden.
+    en: >-
+      According to TechCrunch, the data set reportedly comprises 7.7 terabytes
+      in more than 337,000 files. The sources do not state when the access
+      took place or which tool was affected. The attribution to the group
+      World Leaks comes from Emma Best, founder of Distributed Denial of
+      Secrets; the authorities have not confirmed it. The Los Angeles Times
+      report that TechCrunch links to carries the date 7 April 2026 in its
+      address and could not be opened.
+actor:
+  name: World Leaks
+  attributedBy: Emma Best (Distributed Denial of Secrets)
+sources:
+  - title: "Hackers steal and leak sensitive LAPD police documents"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2026/04/08/hackers-steal-and-leak-sensitive-lapd-police-documents/
+    kind: media
+    publishedOn: "2026-04-08"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

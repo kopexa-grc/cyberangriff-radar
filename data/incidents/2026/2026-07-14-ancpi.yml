@@ -1,0 +1,87 @@
+id: 2026-07-14-ancpi
+organization: ancpi
+title:
+  de: Unbefugter Zugriff auf die IT-Systeme der rumänischen Kataster- und Grundbuchbehörde ANCPI
+  en: Unauthorized access to the IT systems of the Romanian cadastre and land registry agency ANCPI
+summary:
+  de: >-
+    Die Apps und Websites der rumänischen Kataster- und Grundbuchbehörde ANCPI
+    sind laut Medienberichten seit dem 14. Juli 2026 offline. Die Behörde
+    sprach zunächst von technischen Problemen und räumte später einen
+    Cyberangriff ein. Laut heise online verschaffte sich ein Angreifer mit
+    gültigen Zugangsdaten Zugang; unter dem Namen ByteToBreach behauptet er,
+    nach einem gescheiterten Erpressungsversuch alle Systeme und Backups
+    gelöscht zu haben. Die ANCPI erklärte laut Berliner Zeitung am 20. Juli
+    2026, die zentralen Kataster- und Eigentumsdaten seien nicht dauerhaft
+    kompromittiert oder gelöscht und es gebe mehrere Sicherungskopien. Notare
+    konnten laut den Berichten keine Verträge beurkunden, Bürger keine
+    Grundbuchauszüge abrufen.
+  en: >-
+    According to media reports, the apps and websites of the Romanian cadastre
+    and land registry agency ANCPI have been offline since 14 July 2026. The
+    agency first spoke of technical problems and later acknowledged a
+    cyberattack. According to heise online, an attacker gained access with
+    valid credentials; under the name ByteToBreach, he claims to have deleted
+    all systems and backups after a failed extortion attempt. According to
+    Berliner Zeitung, ANCPI stated on 20 July 2026 that the central cadastral
+    and ownership data had not been permanently compromised or deleted and
+    that several backup copies exist. According to the reports, notaries were
+    unable to certify contracts and citizens could not retrieve land register
+    extracts.
+disclosedOn: "2026-07-14"
+attackTypes: [unauthorized-access, data-breach]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Löschung der Datenbank und der Backups ist eine Behauptung des
+      Angreifers, der die ANCPI widerspricht. Laut Berliner Zeitung wurden
+      einen Tag nach Bekanntwerden des Angriffs gestohlene Daten in einem
+      Onlineforum zum Kauf angeboten, darunter Zugangsdaten von Beschäftigten
+      und interne Dokumente; nach Angaben der rumänischen
+      Cybersicherheitsbehörde DNSC gibt es bislang keine Hinweise auf einen
+      Diebstahl von Grundbuchbescheinigungen oder personenbezogenen Daten von
+      Eigentümern. Der Direktor der DNSC sagte laut Berliner Zeitung, es seien
+      bekannte Schwachstellen und geleakte Zugangsdaten ausgenutzt worden. Am
+      22. Juli 2026 lief laut Berliner Zeitung die Migration der Anwendungen
+      in die rumänische Regierungs-Cloud; die Dauer des Ausfalls nennen die
+      Quellen nicht. Die Pressemitteilung der ANCPI wurde bei der Prüfung
+      nicht geöffnet; die Angaben stammen aus Medienberichten darüber.
+    en: >-
+      The deletion of the database and the backups is a claim by the attacker
+      which ANCPI disputes. According to Berliner Zeitung, one day after the
+      attack became known, stolen data was offered for sale in an online
+      forum, including employee credentials and internal documents; according
+      to the Romanian cybersecurity agency DNSC, there is so far no evidence
+      that land register certificates or personal data of owners were stolen.
+      According to Berliner Zeitung, the director of DNSC said that known
+      vulnerabilities and leaked credentials had been exploited. On 22 July
+      2026, according to Berliner Zeitung, the applications were being
+      migrated to the Romanian government cloud; the sources do not state the
+      duration of the outage. ANCPI's press release was not opened during the
+      review; the information comes from media reports about it.
+actor:
+  name: ByteToBreach
+  attributedBy: ByteToBreach (own claim), as reported by heise online and Berliner Zeitung
+sources:
+  - title: "Rumänien: Cyberkrimineller löscht die gesamte Grundbuchdatenbank des Landes"
+    publisher: heise online
+    url: https://www.heise.de/news/Rumaenien-Cyberkrimineller-loescht-die-gesamte-Grundbuchdatenbank-des-Landes-11371451.html
+    kind: media
+    publishedOn: "2026-07-21"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff aufs Grundbuch: Können auch unsere Daten in Deutschland von Kriminellen gestohlen werden?"
+    publisher: Berliner Zeitung
+    url: https://www.berliner-zeitung.de/article/10221382
+    kind: media
+    publishedOn: "2026-07-22"
+    accessedOn: "2026-12-13"
+  - title: "Ransomware roundup: July 2026"
+    publisher: Comparitech
+    url: https://www.comparitech.com/news/ransomware-roundup-july-2026/
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

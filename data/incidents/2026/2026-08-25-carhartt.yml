@@ -1,0 +1,72 @@
+id: 2026-08-25-carhartt
+organization: carhartt
+title:
+  de: Veröffentlichung mutmaßlicher Kundendaten durch ShinyHunters
+  en: Publication of alleged customer data by ShinyHunters
+summary:
+  de: >-
+    Die Erpressergruppe ShinyHunters veröffentlichte im August 2026 Daten, die
+    nach ihren Angaben vom Bekleidungshersteller Carhartt stammen. Der
+    Benachrichtigungsdienst Have I Been Pwned nahm den Datensatz am 25. August
+    2026 auf und zählte rund 12,9 Millionen eindeutige E-Mail-Adressen sowie
+    Namen, Telefonnummern und Anschriften. Nach Angaben der Gruppe erfolgte
+    der Zugriff am 13. August 2026, wie Privacy Guides unter Berufung auf
+    BleepingComputer berichtet. Eine Bestätigung durch Carhartt liegt in den
+    geöffneten Quellen nicht vor.
+  en: >-
+    In August 2026, the extortion group ShinyHunters published data that it
+    says comes from the apparel maker Carhartt. The notification service Have
+    I Been Pwned added the data set on 25 August 2026 and counted about 12.9
+    million unique email addresses as well as names, phone numbers and
+    physical addresses. According to the group, the access took place on 13
+    August 2026, as Privacy Guides reports with reference to
+    BleepingComputer. The sources opened contain no confirmation by Carhartt.
+disclosedOn: "2026-08-25"
+occurred:
+  from: "2026-08"
+attackTypes: [data-breach]
+status: claimed
+impact:
+  note:
+    de: >-
+      Have I Been Pwned nennt rund 12,9 Millionen eindeutige E-Mail-Adressen;
+      die Zahl ist gerundet. Der veröffentlichte Datenbestand enthielt laut
+      Have I Been Pwned zusätzlich Millionen synthetischer Datensätze, die
+      nicht mitgezählt wurden. Die Gruppe gibt an, mehr als 50 Gigabyte
+      erbeutet zu haben; das ist nicht bestätigt. Laut BlackFog hat Carhartt
+      den Vorfall nicht öffentlich bestätigt.
+    en: >-
+      Have I Been Pwned states about 12.9 million unique email addresses; the
+      figure is rounded. According to Have I Been Pwned, the published corpus
+      also contained millions of synthetic records, which were not counted.
+      The group claims to have taken more than 50 gigabytes; this is
+      unconfirmed. According to BlackFog, Carhartt has not publicly confirmed
+      the incident.
+actor:
+  name: ShinyHunters
+  attributedBy: ShinyHunters (own claim), as reported by Have I Been Pwned
+sources:
+  - title: "Carhartt Data Breach"
+    publisher: Have I Been Pwned
+    url: https://haveibeenpwned.com/Breach/Carhartt
+    kind: researcher
+    publishedOn: "2026-08-25"
+    accessedOn: "2026-12-13"
+  - title: "Data Breach Roundup (August 21 - 27, 2026)"
+    publisher: Privacy Guides
+    url: https://www.privacyguides.org/news/2026/08/28/data-breach-roundup-august-21-27-2026/
+    kind: media
+    publishedOn: "2026-08-28"
+    accessedOn: "2026-12-13"
+  - title: "Tageszusammenfassung - 27.08.2026"
+    publisher: CERT.at
+    url: https://www.cert.at/de/tagesberichte/2026/8/tagesberichte-27082026
+    kind: media
+    publishedOn: "2026-08-27"
+    accessedOn: "2026-12-13"
+  - title: "The State of Ransomware: August 2026"
+    publisher: BlackFog
+    url: https://www.blackfog.com/the-state-of-ransomware-august-2026/
+    kind: researcher
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

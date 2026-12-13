@@ -1,0 +1,74 @@
+id: 2025-05-15-coinbase
+organization: coinbase
+title:
+  de: Abfluss von Kundendaten über bestochene Support-Mitarbeiter und Erpressungsversuch
+  en: Customer data taken via bribed support staff and extortion attempt
+summary:
+  de: >-
+    Coinbase machte am 15. Mai 2025 in einer Meldung an die US-Börsenaufsicht
+    SEC bekannt, dass das Unternehmen am 11. Mai 2025 eine E-Mail eines
+    unbekannten Täters erhalten hatte, der angab, Informationen über
+    Kundenkonten und interne Dokumente erlangt zu haben. Nach Angaben des
+    Unternehmens beschaffte der Täter die Daten offenbar, indem er mehrere
+    Auftragnehmer oder Beschäftigte in Support-Funktionen außerhalb der USA
+    bezahlte. Betroffen sind unter anderem Namen, Adressen, Telefonnummern,
+    E-Mail-Adressen, die letzten vier Ziffern von Sozialversicherungsnummern,
+    maskierte Bankkontonummern, Bilder von Ausweisdokumenten sowie Kontostände
+    und Transaktionsverläufe. Passwörter und private Schlüssel waren laut
+    Coinbase nicht betroffen, die Forderung des Täters zahlte das Unternehmen
+    nicht. Laut The Record verlangte der Täter 20 Millionen US-Dollar;
+    betroffen seien nach Unternehmensangaben weniger als 1 Prozent der
+    monatlich handelnden Nutzer.
+  en: >-
+    On 15 May 2025, Coinbase disclosed in a filing with the US Securities and
+    Exchange Commission that on 11 May 2025 it had received an email from an
+    unknown threat actor who claimed to have obtained information about
+    customer accounts and internal documents. According to the company, the
+    threat actor appears to have obtained the data by paying multiple
+    contractors or employees working in support roles outside the United
+    States. Affected data includes names, addresses, phone numbers, email
+    addresses, the last four digits of Social Security numbers, masked bank
+    account numbers, images of government IDs, and account balances and
+    transaction histories. According to Coinbase, passwords and private keys
+    were not compromised, and the company did not pay the threat actor's
+    demand. According to The Record, the threat actor demanded 20 million US
+    dollars; the company said less than 1 percent of monthly transacting users
+    were affected.
+disclosedOn: "2025-05-15"
+attackTypes: [data-breach]
+vector: insider
+status: confirmed
+impact:
+  dataExfiltrated: true
+  ransomPaid: false
+  note:
+    de: >-
+      Coinbase schätzt die Kosten für Behebung und freiwillige Erstattungen an
+      Kunden vorläufig auf etwa 180 bis 400 Millionen US-Dollar. Eine absolute
+      Zahl betroffener Kunden nennt das Unternehmen nicht; laut The Record
+      spricht es von weniger als 1 Prozent der monatlich handelnden Nutzer. Die
+      unzulässigen Zugriffe wurden laut Meldung in den Vormonaten von der
+      eigenen Sicherheitsüberwachung erkannt; einen genauen Zeitraum nennt die
+      Meldung nicht.
+    en: >-
+      Coinbase preliminarily estimates expenses for remediation and voluntary
+      customer reimbursements at approximately 180 to 400 million US dollars.
+      The company gives no absolute number of affected customers; according to
+      The Record it speaks of less than 1 percent of monthly transacting users.
+      According to the filing, the instances of improper access were detected
+      by the company's own security monitoring in the previous months; the
+      filing does not give an exact period.
+sources:
+  - title: "Form 8-K, Item 1.05 Material Cybersecurity Incidents"
+    publisher: Coinbase Global (SEC EDGAR)
+    url: https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/coin-20250514.htm
+    kind: organization
+    publishedOn: "2025-05-15"
+    accessedOn: "2026-12-13"
+  - title: "Coinbase offers $20 million bounty after extortion attempt with stolen data"
+    publisher: The Record
+    url: https://therecord.media/coinbase-extortion-attempt-company-offers-20million-reward
+    kind: media
+    publishedOn: "2025-05-15"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

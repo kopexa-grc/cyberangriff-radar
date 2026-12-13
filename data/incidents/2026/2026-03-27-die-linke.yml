@@ -1,0 +1,70 @@
+id: 2026-03-27-die-linke
+organization: die-linke
+title:
+  de: Ransomware-Angriff auf das IT-Netzwerk der Partei Die Linke
+  en: Ransomware attack on the IT network of the party Die Linke
+summary:
+  de: >-
+    Die Partei Die Linke teilte am 27. März 2026 mit, dass ihr IT-Netzwerk am
+    26. März 2026 von einem Cyberangriff getroffen wurde. Betroffen ist die
+    Bundesgeschäftsstelle; Teile der IT-Infrastruktur wurden nach Angaben der
+    Partei vorsorglich vom Netz genommen, und sie erstattete Strafanzeige. Der
+    Partei liegen nach eigenen Angaben Hinweise vor, dass es sich um einen
+    Ransomware-Angriff der Gruppe Qilin handelt. Ob interne Daten der Partei
+    und persönliche Daten von Beschäftigten abgeflossen sind, konnte die Partei
+    nicht einschätzen; die Mitgliederdatenbank ist nach ihren Angaben nicht
+    betroffen. Laut The Record bekannte sich Qilin später zu dem Angriff und
+    drohte mit der Veröffentlichung von Daten.
+  en: >-
+    The party Die Linke announced on 27 March 2026 that its IT network had been
+    hit by a cyberattack on 26 March 2026. The federal party office is
+    affected; according to the party, parts of the IT infrastructure were taken
+    offline as a precaution, and it filed a criminal complaint. According to
+    the party, it has indications that this is a ransomware attack by the
+    group Qilin. The party could not assess whether internal party data and
+    personal data of employees were taken; according to the party, the
+    membership database is not affected. According to The Record, Qilin later
+    claimed responsibility for the attack and threatened to publish data.
+disclosedOn: "2026-03-27"
+occurred:
+  from: "2026-03-26"
+attackTypes: [ransomware]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Welche Daten betroffen sind, nennen die Quellen nicht. Die Partei
+      erklärte, die Angreifer zielten auf die Veröffentlichung interner Daten
+      und persönlicher Daten von Beschäftigten der Parteizentrale; ob das
+      gelungen ist, konnte sie nicht einschätzen. Zu einer Lösegeldforderung
+      oder Zahlung äußerte sich die Partei laut The Record nicht.
+    en: >-
+      The sources do not state which data is affected. The party said the
+      attackers aimed to publish internal data and personal data of employees
+      at the party headquarters; it could not assess whether they succeeded.
+      According to The Record, the party did not comment on a ransom demand or
+      payment.
+actor:
+  name: Qilin
+  attributedBy: Die Linke (indications, according to its own statement); Qilin (own claim on its leak site), as reported by The Record
+sources:
+  - title: "Cyberangriff auf die Partei Die Linke"
+    publisher: Die Linke
+    url: https://www.die-linke.de/start/presse/detail/news/cyberangriff-auf-die-partei-die-linke/
+    kind: organization
+    publishedOn: "2026-03-27"
+    accessedOn: "2026-12-13"
+  - title: "Qilin: Left Party reports Russian ransomware attack"
+    publisher: heise online
+    url: https://heise.de/-11227232
+    kind: media
+    publishedOn: "2026-03-27"
+    accessedOn: "2026-12-13"
+  - title: "Hackers threaten to leak data after cyberattack on German party Die Linke"
+    publisher: The Record
+    url: https://therecord.media/hackers-threaten-to-leak-german-political-party-data
+    kind: media
+    publishedOn: "2026-04-06"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

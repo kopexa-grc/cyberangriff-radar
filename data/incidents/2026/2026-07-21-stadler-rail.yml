@@ -1,0 +1,81 @@
+id: 2026-07-21-stadler-rail
+organization: stadler-rail
+title:
+  de: Datendiebstahl über die Datenaustauschplattform mit einem Zulieferer und Lösegeldforderung
+  en: Data theft via the data exchange platform with a supplier and ransom demand
+summary:
+  de: >-
+    Stadler teilte am 21. Juli 2026 mit, dass sich Cyberkriminelle Mitte Juli
+    2026 illegal Zugriff auf die Datenaustauschplattform mit einem Zulieferer
+    verschafft haben. Der Zugriff erfolgte nach Angaben des Unternehmens über
+    kompromittierte Zugangsdaten der Plattform; gestohlen wurden technische
+    Informationen eines Zulieferbetriebs, die nicht sicherheitsrelevant seien,
+    und keine relevanten personenbezogenen Daten. Die eigenen IT-Systeme wurden
+    laut Stadler nicht kompromittiert, die Produktion lief normal weiter. In
+    einem Erpresserschreiben bekannte sich die Everest Group zum Datendiebstahl
+    und forderte 10 Millionen Schweizer Franken Lösegeld. Stadler erklärte,
+    unter keinen Umständen zu zahlen, und erstattete Strafanzeige bei der
+    Kantonspolizei Thurgau.
+  en: >-
+    Stadler announced on 21 July 2026 that cybercriminals had illegally gained
+    access to the data exchange platform with a supplier in mid-July 2026.
+    According to the company, the access took place via compromised login
+    credentials of the platform; technical information of a supplier that is
+    not security-relevant was stolen, and no relevant personal data. According
+    to Stadler, its own IT systems were not compromised and production
+    continued as normal. In an extortion letter, the Everest Group claimed
+    responsibility for the data theft and demanded a ransom of 10 million
+    Swiss francs. Stadler stated that it would not pay under any circumstances
+    and filed a criminal complaint with the Thurgau cantonal police.
+disclosedOn: "2026-07-21"
+occurred:
+  from: "2026-07"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  ransomPaid: false
+  note:
+    de: >-
+      Die Forderung beträgt nach Angaben von Stadler 10 Millionen Schweizer
+      Franken. Den Zulieferer und den Umfang der Daten nennt das Unternehmen
+      nicht. Stadler erklärte, durch den Vorfall keine Daten verloren zu
+      haben. Laut Inside IT vom 30. Juli 2026 bekannte sich die Everest Group
+      inzwischen offiziell zu dem Angriff.
+    en: >-
+      According to Stadler, the demand amounts to 10 million Swiss francs. The
+      company does not name the supplier or the volume of the data. Stadler
+      stated that it had not lost any data through the incident. According to
+      Inside IT of 30 July 2026, the Everest Group has since officially claimed
+      responsibility for the attack.
+actor:
+  name: Everest
+  attributedBy: Everest (own claim in an extortion letter), according to Stadler
+sources:
+  - title: "Cybervorfall: IT-Systeme von Stadler nicht kompromittiert"
+    publisher: Stadler Rail
+    url: https://www.stadlerrail.com/de/medien/medienmitteilungen/cybervorfall
+    kind: organization
+    publishedOn: "2026-07-21"
+    accessedOn: "2026-12-13"
+  - title: "Stadler gibt Entwarnung nach Cyberangriff"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/stadler-gibt-entwarnung-nach-cyberangriff-20260721
+    kind: media
+    publishedOn: "2026-07-21"
+    accessedOn: "2026-12-13"
+  - title: "Swiss train maker Stadler refuses Everest $12 million ransomware demand"
+    publisher: The Record
+    url: https://therecord.media/stadler-refuses-everest-ransom-demand
+    kind: media
+    publishedOn: "2026-07-22"
+    accessedOn: "2026-12-13"
+  - title: "Cyberkriminelle veröffentlichen Daten von Stadler Rail"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/cyberkriminelle-veroeffentlichen-daten-von-stadler-rail-20260730
+    kind: media
+    publishedOn: "2026-07-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

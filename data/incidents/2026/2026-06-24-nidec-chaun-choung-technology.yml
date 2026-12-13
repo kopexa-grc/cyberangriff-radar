@@ -1,0 +1,80 @@
+id: 2026-06-24-nidec-chaun-choung-technology
+organization: nidec-chaun-choung-technology
+title:
+  de: Ransomware-Angriff auf Nidec Chaun Choung Technology
+  en: Ransomware attack on Nidec Chaun Choung Technology
+summary:
+  de: >-
+    Die Nidec Corporation teilte am 24. Juni 2026 mit, dass ihre taiwanische
+    Tochtergesellschaft Nidec Chaun Choung Technology am 22. Juni 2026 Opfer
+    eines Ransomware-Angriffs wurde; der Schaden wurde auf einem Teil der
+    Server der Tochtergesellschaft festgestellt. Nach Angaben des Unternehmens
+    wurden der betroffene Server und das Netzwerk abgeschaltet sowie externe
+    Fachstellen und zuständige Behörden eingeschaltet. Die Tochtergesellschaft
+    betreibt laut Nidec ein eigenständiges Netzwerk, andere Gesellschaften der
+    Gruppe sind nicht betroffen. Im zweiten Bericht vom 4. August 2026 erklärte
+    Nidec, die forensische Untersuchung habe keinen eindeutigen Beleg für einen
+    Datenabfluss ergeben; da die Angreifer einen Teil einer Liste von Ordner-
+    und Dateinamen im Darknet veröffentlichten, lasse sich ein Abfluss jedoch
+    nicht ausschließen. Laut Kaseya bekannte sich die Gruppe Blackfield zu dem
+    Angriff und forderte 2 Millionen US-Dollar.
+  en: >-
+    Nidec Corporation announced on 24 June 2026 that its Taiwanese subsidiary
+    Nidec Chaun Choung Technology was hit by a ransomware attack on 22 June
+    2026; the damage was found on part of the subsidiary's servers. According
+    to the company, the affected server and the network were shut down, and
+    external specialized agencies and the relevant authorities were involved.
+    According to Nidec, the subsidiary operates an independent network, and
+    other group companies are not affected. In its second report of 4 August
+    2026, Nidec said the forensic investigation had found no explicit evidence
+    of a data leak; however, because the attackers published part of a list of
+    folder and file names on the dark web, a leak cannot be ruled out.
+    According to Kaseya, the Blackfield group claimed responsibility for the
+    attack and demanded 2 million US dollars.
+disclosedOn: "2026-06-24"
+occurred:
+  from: "2026-06-22"
+attackTypes: [ransomware]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Nach Angaben von Nidec vom 4. August 2026 hatte der Angriff keine
+      wesentlichen Auswirkungen auf Produktion, Versand oder andere
+      Geschäftstätigkeiten der Tochtergesellschaft; für das Konzernergebnis
+      erwartet Nidec nur geringfügige Auswirkungen. Ein Datenabfluss ist weder
+      belegt noch ausgeschlossen; bis zum 4. August 2026 wurden laut Nidec
+      keine Dateien aus der Liste im Darknet veröffentlicht. Die Forderung von
+      2 Millionen US-Dollar nennt Kaseya als Angabe der Angreifer; Nidec nennt
+      weder die Gruppe noch eine Forderung oder eine Zahlung.
+    en: >-
+      According to Nidec's statement of 4 August 2026, the attack had no
+      material impact on production, shipping or other business activities of
+      the subsidiary; Nidec expects only a minute impact on its consolidated
+      performance. A data leak is neither proven nor ruled out; according to
+      Nidec, no files from the list had been published on the dark web as of 4
+      August 2026. Kaseya gives the demand of 2 million US dollars as the
+      attackers' claim; Nidec names neither the group nor a demand or a
+      payment.
+actor:
+  name: Blackfield
+  attributedBy: Blackfield (own claim), as reported by Kaseya
+sources:
+  - title: "Initial Report on Ransomware-caused Damage to an Overseas Subsidiary of Nidec Corporation"
+    publisher: Nidec Corporation
+    url: https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0624-01/260624-01en.pdf
+    kind: organization
+    publishedOn: "2026-06-24"
+    accessedOn: "2026-12-13"
+  - title: "Second Report on Ransomware-caused Damage to and Possibility of Information Leak at an Overseas Subsidiary of Nidec Corporation"
+    publisher: Nidec Corporation
+    url: https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0804-01/260804-01en.pdf
+    kind: organization
+    publishedOn: "2026-08-04"
+    accessedOn: "2026-12-13"
+  - title: "The Week in Breach News: July 1, 2026"
+    publisher: Kaseya
+    url: https://www.kaseya.com/blog/the-week-in-breach-news-07-01-26/
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

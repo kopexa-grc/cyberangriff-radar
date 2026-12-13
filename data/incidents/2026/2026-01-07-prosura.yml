@@ -1,0 +1,69 @@
+id: 2026-01-07-prosura
+organization: prosura
+title:
+  de: Unbefugter Zugriff auf Systeme und Kundendaten des Mietwagen-Versicherers Prosura
+  en: Unauthorized access to systems and customer data of the rental car insurer Prosura
+summary:
+  de: >-
+    Der australische Anbieter von Selbstbehalt-Versicherungen für Mietwagen
+    Prosura, der auch unter der Marke Hiccup auftritt, stellte nach eigenen
+    Angaben am Samstag, 3. Januar 2026, einen unbefugten Zugriff auf Teile
+    seiner Systeme fest; ABC News berichtete darüber am 7. Januar 2026. Laut
+    der von ABC News zitierten Mitteilung auf der Website des Unternehmens
+    können Namen, E-Mail-Adressen, Telefonnummern, Wohnsitzland, Reiseziele,
+    Rechnungs- und Preisdaten sowie Laufzeiten der Policen betroffen sein,
+    außerdem Schadendaten einschließlich Führerscheinen und zugehöriger Bilder.
+    Kunden erhielten laut ABC News E-Mails eines selbst ernannten
+    „Threat Actor“, der mit der Veröffentlichung der Daten drohte, falls es
+    keine Einigung mit dem Unternehmen gebe. Prosura stellte den Verkauf neuer
+    Policen und sein Online-Kundenportal vorübergehend ein und erklärte, die
+    Behörden zu informieren. Nach Angaben des Unternehmens gibt es keine
+    Hinweise auf einen Zugriff auf Kreditkartendaten, die es nicht speichert.
+  en: >-
+    The Australian provider of rental car excess insurance Prosura, which also
+    trades as Hiccup, identified unauthorized access to parts of its systems on
+    Saturday, 3 January 2026, according to the company; ABC News reported on it
+    on 7 January 2026. According to the statement on the company's website
+    quoted by ABC News, names, email addresses, phone numbers, country of
+    residency, travel destinations, invoicing and pricing data and policy start
+    and end dates may be affected, as well as claim data including driver's
+    licences and related images. According to ABC News, customers received
+    emails from a self-described "threat actor" who threatened to leak the data
+    unless a deal was reached with the company. Prosura temporarily shut down
+    sales of new policies and its online self-service portal and said it was
+    notifying authorities. According to the company, there is no indication
+    that credit card details were accessed, and it does not store them.
+disclosedOn: "2026-01-07"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden hat Prosura laut ABC News nicht genannt.
+      Der Absender der E-Mails an Kunden gab an, am Neujahrstag in die Systeme
+      eingedrungen zu sein; das ist eine Angabe des Angreifers. Einige Kunden
+      erhielten laut ABC News außerdem betrügerische E-Mails zu einer
+      angeblichen Verlängerung älterer Policen. Wie lange Verkauf und
+      Kundenportal ausgesetzt waren, nennen die Quellen nicht.
+    en: >-
+      According to ABC News, Prosura has not disclosed how many customers are
+      affected. The sender of the emails to customers claimed to have breached
+      the systems on New Year's Day; this is the attacker's claim. According to
+      ABC News, some customers also received fraudulent emails about a supposed
+      extension of older policies. The sources do not state how long sales and
+      the self-service portal were suspended.
+sources:
+  - title: "Insurer Prosura hit by cyber data breach, customers contacted by 'threat actor'"
+    publisher: ABC News
+    url: https://www.abc.net.au/news/2026-01-07/car-excess-insurer-prosura-hit-by-cyber-breach-customer-data/106204198
+    kind: media
+    publishedOn: "2026-01-07"
+    accessedOn: "2026-12-13"
+  - title: "12th January – Threat Intelligence Report"
+    publisher: Check Point Research
+    url: https://research.checkpoint.com/2026/12th-january-threat-intelligence-report/
+    kind: researcher
+    publishedOn: "2026-01-12"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

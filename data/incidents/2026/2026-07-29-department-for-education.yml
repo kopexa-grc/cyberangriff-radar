@@ -1,0 +1,63 @@
+id: 2026-07-29-department-for-education
+organization: department-for-education
+title:
+  de: Unbefugter Zugriff auf Kontaktdaten in zwei Portalen des britischen Bildungsministeriums
+  en: Unauthorized access to contact details in two portals of the UK Department for Education
+summary:
+  de: >-
+    Das britische Bildungsministerium (Department for Education) meldete nach
+    Angaben von CERT-EU am 29. Juli 2026, dass ein Angreifer über sein Help
+    Desk Self-Service Portal und das Turing Scheme Portal auf mehr als 600.000
+    Datensätze zugegriffen hat. Laut ITPro, das sich auf die Times beruft,
+    handelt es sich um Namen, Berufsbezeichnungen und Telefonnummern von
+    Schulleitungen, Hochschulbeschäftigten und Regierungsbeamten. Nach Angaben
+    des Ministeriums sind ausschließlich Kontaktdaten aus dem Kundenservice
+    betroffen; das Risiko für Einzelne sei gering. Die Gruppe ExfilSquad
+    reklamierte den Angriff für sich. Das Ministerium arbeitet laut ITPro mit
+    dem National Cyber Security Centre und der National Crime Agency zusammen
+    und meldete den Vorfall dem Information Commissioner's Office.
+  en: >-
+    According to CERT-EU, the UK Department for Education reported on 29 July
+    2026 that an attacker had accessed more than 600,000 records via its Help
+    Desk Self-Service Portal and the Turing Scheme Portal. According to ITPro,
+    citing The Times, the data comprises names, job titles and phone numbers of
+    head teachers, university staff and government officials. According to the
+    department, only customer service contact details are affected and the
+    risk to individuals is low. The group ExfilSquad claimed the attack.
+    According to ITPro, the department is working with the National Cyber
+    Security Centre and the National Crime Agency and reported the incident to
+    the Information Commissioner's Office.
+disclosedOn: "2026-07-29"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Das Ministerium erklärte laut ITPro, die Zahl von 607.000 beziehe sich
+      auf Datensätze, nicht auf betroffene Personen; CERT-EU nennt mehr als
+      600.000 Datensätze. Laut ITPro, das sich auf die Times beruft, wurden
+      die Daten im Darknet veröffentlicht; CERT-EU bezeichnet dies als
+      mutmaßlich. Zeitpunkt und Weg des Angriffs nennen die Quellen nicht.
+    en: >-
+      According to ITPro, the department said the figure of 607,000 relates to
+      records, not to individuals affected; CERT-EU states more than 600,000
+      records. According to ITPro, citing The Times, the data was released on
+      the dark web; CERT-EU describes this as alleged. The sources do not
+      state the time or the route of the attack.
+actor:
+  name: ExfilSquad
+  attributedBy: ExfilSquad (own claim), as reported by CERT-EU and ITPro
+sources:
+  - title: "Cyber Brief 26-08 - July 2026"
+    publisher: CERT-EU
+    url: https://cert.europa.eu/publications/threat-intelligence/cb26-08/
+    kind: authority
+    publishedOn: "2026-08-03"
+    accessedOn: "2026-12-13"
+  - title: "Head teacher data accessed in Department for Education cyber attack"
+    publisher: ITPro
+    url: https://www.itpro.com/security/data-breaches/head-teacher-data-accessed-in-department-for-education-cyber-attack
+    kind: media
+    publishedOn: "2026-07-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

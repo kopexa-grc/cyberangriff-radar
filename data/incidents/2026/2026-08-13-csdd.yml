@@ -1,0 +1,58 @@
+id: 2026-08-13-csdd
+organization: csdd
+title:
+  de: Abgriff historischer Zahlungsdaten bei der lettischen Straßenverkehrsbehörde CSDD
+  en: Theft of historical payment data at Latvia's road traffic authority CSDD
+summary:
+  de: >-
+    Die lettische Stelle für IT-Sicherheitsvorfälle CERT.LV veröffentlichte am
+    13. August 2026 eine Mitteilung der Straßenverkehrssicherheitsdirektion
+    CSDD über einen Cyberangriff. Demnach konnten Angreifer im Zeitraum vom 8.
+    bis 10. August 2026 teilweise auf das IT-System der CSDD zugreifen und
+    historische Daten aus Zahlungsbelegen seit 2008 abziehen. Betroffen sind
+    laut Mitteilung Daten von 1,2 Millionen natürlichen und 200.000
+    juristischen Personen, darunter Personenkennzahl oder Registernummer,
+    Name, Zahlungsbetrag, Zahlungsdatum, Fahrzeugkennzeichen und Anschrift;
+    Telefonnummern und E-Mail-Adressen sind nicht betroffen. Die CSDD stoppte
+    den Angriff nach eigenen Angaben gemeinsam mit CERT.LV und informierte die
+    Datenschutzaufsicht.
+  en: >-
+    Latvia's incident response institution CERT.LV published a notice by the
+    Road Traffic Safety Directorate CSDD about a cyberattack on 13 August
+    2026. According to the notice, attackers were able to partially access the
+    CSDD IT system in the period from 8 to 10 August 2026 and extract
+    historical data from payment receipts dating back to 2008. According to
+    the notice, data of 1.2 million natural persons and 200,000 legal entities
+    is affected, including personal identity number or registration number,
+    name, payment amount, payment date, vehicle registration number and
+    address; phone numbers and email addresses are not affected. According to
+    CSDD, it stopped the attack together with CERT.LV and informed the data
+    protection authority.
+disclosedOn: "2026-08-13"
+occurred:
+  from: "2026-08-08"
+  to: "2026-08-10"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung nennt Daten von 1,2 Millionen natürlichen und 200.000
+      juristischen Personen; die Zahlen sind gerundet. Die Mitteilung
+      bezeichnet den Angriff als gezielt und vorbereitet, nennt aber weder den
+      Angriffsweg noch die Täter. Die Seite von CERT.LV wurde am 18. August
+      2026 aktualisiert.
+    en: >-
+      The notice states data of 1.2 million natural persons and 200,000 legal
+      entities; the figures are rounded. The notice describes the attack as
+      targeted and prepared but names neither the attack path nor the
+      perpetrators. The CERT.LV page was updated on 18 August 2026.
+sources:
+  - title: "CSDD saskāries ar kiberdrošības incidentu"
+    publisher: CERT.LV
+    url: https://cert.gov.lv/lv/2026/08/csdd-saskaries-ar-kiberdrosibas-incidentu
+    kind: authority
+    publishedOn: "2026-08-13"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

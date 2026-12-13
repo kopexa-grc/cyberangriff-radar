@@ -1,0 +1,75 @@
+id: 2026-07-17-stiftung-wagerenhof
+organization: stiftung-wagerenhof
+title:
+  de: Ransomware-Angriff auf die Stiftung Wagerenhof
+  en: Ransomware attack on the Wagerenhof foundation
+summary:
+  de: >-
+    Die Stiftung Wagerenhof in Uster teilte am 17. Juli 2026 mit, dass sie am
+    Abend des 9. Juli Opfer eines Ransomware-Angriffs wurde, bei dem Daten
+    verschlüsselt und der Zugang zu mehreren Systemen blockiert wurden. Server
+    und Anwendungen, Dokumentationen sowie Festnetztelefonie und E-Mail waren
+    nicht nutzbar; Grundversorgung, medizinische Versorgung und Sicherheit der
+    Bewohnenden waren nach Angaben der Stiftung nicht gefährdet. Es liegt ein
+    Bekennerschreiben mit Lösegeldforderung vor, auf die die Stiftung nicht
+    eingeht. Die Stiftung meldete den Vorfall dem Bundesamt für
+    Cybersicherheit, zog die Kantonspolizei bei und erstattete Strafanzeige.
+    Sie geht von einem Datenleck aus; laut ihrer Mitteilung vom 22. Oktober
+    2026 waren bis dahin keine Daten im Darknet auffindbar.
+  en: >-
+    The Wagerenhof foundation in Uster announced on 17 July 2026 that it had
+    been the victim of a ransomware attack on the evening of 9 July in which
+    data was encrypted and access to several systems was blocked. Servers and
+    applications, documentation as well as landline telephony and email could
+    not be used; according to the foundation, basic care, medical care and the
+    safety of residents were not at risk. A letter claiming responsibility
+    with a ransom demand was received, which the foundation is not responding
+    to. The foundation reported the incident to the Federal Office for Cyber
+    Security, involved the cantonal police and filed a criminal complaint. It
+    assumes that a data leak occurred; according to its notice of 22 October
+    2026, no data had been found on the darknet by then.
+disclosedOn: "2026-07-17"
+occurred:
+  from: "2026-07-09"
+attackTypes: [ransomware]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  ransomPaid: false
+  note:
+    de: >-
+      Einen Datenabfluss nimmt die Stiftung an, bestätigt ihn aber nicht; Art
+      und Umfang der Daten nennt sie nicht. Laut der Mitteilung vom 22. Oktober
+      2026 erfolgte der Angriff über die Firewall und richtete sich primär
+      gegen File- und Mailserver. Das Telefonnetz funktionierte seit dem 14.
+      August 2026 wieder; den Normalbetrieb erwartete die Stiftung zu diesem
+      Zeitpunkt ab Ende November 2026. Die Höhe der Forderung und die Täter
+      nennen die Quellen nicht.
+    en: >-
+      The foundation assumes an outflow of data but does not confirm it; it
+      does not state the type and volume of the data. According to the notice
+      of 22 October 2026, the attack came through the firewall and was
+      primarily directed at file and mail servers. The telephone network was
+      working again from 14 August 2026; at that time the foundation expected
+      normal operations from the end of November 2026. The sources do not state
+      the amount demanded or the perpetrators.
+sources:
+  - title: "Medienmitteilung: Hackerangriff"
+    publisher: Stiftung Wagerenhof
+    url: https://www.wagerenhof.ch/fileadmin/user_upload/Dokumente-Allgemein/Medien/Medienmitteilungen/Wagerenhof_Medienmitteilung-Hackerangriff_260717.pdf
+    kind: organization
+    publishedOn: "2026-07-17"
+    accessedOn: "2026-12-13"
+  - title: "Aktuelle Informationen zum Hackerangriff"
+    publisher: Stiftung Wagerenhof
+    url: https://www.wagerenhof.ch/wagerenhof/aktuell/wagerenhof-blog/aktuelle-informationen-hackerangriff
+    kind: organization
+    publishedOn: "2026-10-22"
+    accessedOn: "2026-12-13"
+  - title: "Cyberangriff auf Stiftung Wagerenhof"
+    publisher: inside-it.ch
+    url: https://www.inside-it.ch/cyberangriff-auf-stiftung-wagerenhof-20260720
+    kind: media
+    publishedOn: "2026-07-20"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

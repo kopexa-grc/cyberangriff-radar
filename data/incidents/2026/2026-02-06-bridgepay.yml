@@ -1,0 +1,56 @@
+id: 2026-02-06-bridgepay
+organization: bridgepay
+title:
+  de: Ransomware-Angriff auf den Zahlungsdienstleister BridgePay
+  en: Ransomware attack on the payment provider BridgePay
+summary:
+  de: >-
+    Der US-amerikanische Anbieter von Zahlungs-Gateways BridgePay Network
+    Solutions informierte laut Kaseya am 6. Februar 2026 die Öffentlichkeit
+    über eine systemweite Betriebsstörung. Nach Berichten von LeMagIT und
+    Kaseya setzte ein Ransomware-Angriff zentrale Systeme außer Betrieb und
+    störte Kartenzahlungen bei zahlreichen öffentlichen und privaten
+    Organisationen in den USA. Das Unternehmen arbeitet laut Kaseya mit
+    Sicherheitsexperten sowie mit dem FBI und dem Secret Service zusammen. Nach
+    ersten Ergebnissen der Untersuchung wurden den Berichten zufolge keine
+    Zahlungskartendaten kompromittiert.
+  en: >-
+    According to Kaseya, the US payment gateway provider BridgePay Network
+    Solutions informed the public on 6 February 2026 about a system-wide
+    outage. According to reports by LeMagIT and Kaseya, a ransomware attack
+    took key systems offline and disrupted card payments at numerous public
+    and private organizations in the United States. According to Kaseya, the
+    company is working with security experts and with the FBI and the Secret
+    Service. According to the reports, initial findings of the investigation
+    indicate that no payment card data was compromised.
+disclosedOn: "2026-02-06"
+occurred:
+  from: "2026-02-06"
+attackTypes: [ransomware]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Dauer des Ausfalls und die Zahl der betroffenen Kunden nennen die
+      Quellen nicht. Laut Kaseya waren Daten, auf die die Angreifer
+      möglicherweise zugegriffen haben, verschlüsselt. Eine eigene Mitteilung
+      des Unternehmens konnte nicht eingesehen werden.
+    en: >-
+      The sources do not state the duration of the outage or the number of
+      affected customers. According to Kaseya, any data the attackers may have
+      accessed was encrypted. A statement by the company itself could not be
+      opened.
+sources:
+  - title: "Cyberhebdo du 13 février 2026 : une solution de traitement des paiements paralysée"
+    publisher: LeMagIT
+    url: https://www.lemagit.fr/actualites/366639031/Cyberhebdo-du-13-fevrier-2026
+    kind: media
+    publishedOn: "2026-02-13"
+    accessedOn: "2026-12-13"
+  - title: "Die Woche in den Nachrichten zu Datenschutzverletzungen: 18. Februar 2026"
+    publisher: Kaseya
+    url: https://www.kaseya.com/de/blog/the-week-in-breach-news-02-18-26/
+    kind: media
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

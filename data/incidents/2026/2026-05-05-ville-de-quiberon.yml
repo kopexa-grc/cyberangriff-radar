@@ -1,0 +1,65 @@
+id: 2026-05-05-ville-de-quiberon
+organization: ville-de-quiberon
+title:
+  de: Ransomware-Angriff auf die Stadt Quiberon
+  en: Ransomware attack on the town of Quiberon
+summary:
+  de: >-
+    Die bretonische Stadt Quiberon machte am 5. Mai 2026 einen Cyberangriff
+    vom 3. Mai 2026 öffentlich. Nach Angaben der Stadt handelt es sich um
+    einen Ransomware-Angriff, zu dem sich die Gruppe Qilin bekannt hat: Die
+    Angreifer übernahmen die Kontrolle über das IT-System, entwendeten Daten
+    und verschlüsselten sie. Die Stadt lehnte die Zahlung eines Lösegelds ab,
+    erstattete Anzeige bei der Gendarmerie und schaltete die
+    Datenschutzbehörde CNIL ein. Personenbezogene Daten wurden nach Angaben
+    der Stadt möglicherweise eingesehen und abgezogen.
+  en: >-
+    The Breton town of Quiberon made public on 5 May 2026 a cyberattack of
+    3 May 2026. According to the town, it was a ransomware attack claimed by
+    the group Qilin: the attackers took control of the IT system, stole data
+    and encrypted it. The town refused to pay a ransom, filed a complaint with
+    the gendarmerie and referred the matter to the data protection authority
+    CNIL. According to the town, personal data may have been viewed and
+    exfiltrated.
+disclosedOn: "2026-05-05"
+occurred:
+  from: "2026-05-03"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  ransomPaid: false
+  note:
+    de: >-
+      Zu personenbezogenen Daten formuliert die Stadt, bestimmte Daten hätten
+      eingesehen und exfiltriert werden können; Art und Umfang nennt sie
+      nicht. Laut IT-Connect arbeiteten die städtischen Dienste eingeschränkt
+      ohne ihre üblichen IT-Werkzeuge. Nach dem Lagebericht der Stadt vom
+      11. Mai 2026 wird die IT-Infrastruktur schrittweise neu aufgebaut, die
+      meisten Dienste haben den Betrieb wieder aufgenommen. Die Höhe der
+      Forderung nennen die Quellen nicht.
+    en: >-
+      Regarding personal data, the town states that certain data may have been
+      viewed and exfiltrated; it does not give the type or volume. According
+      to IT-Connect, municipal services operated in a degraded mode without
+      their usual IT tools. According to the town's status update of 11 May
+      2026, the IT infrastructure is being rebuilt step by step and most
+      services have resumed operation. The sources do not state the amount
+      demanded.
+actor:
+  name: Qilin
+  attributedBy: "Ville de Quiberon (Bekenntnis der Gruppe)"
+sources:
+  - title: "Cyberattaque : point de situation"
+    publisher: Ville de Quiberon
+    url: https://www.ville-quiberon.fr/actualites/cyberattaque-point-de-situation/
+    kind: organization
+    publishedOn: "2026-05-05"
+    accessedOn: "2026-12-13"
+  - title: "La Ville de Quiberon nouvelle victime du ransomware Qilin"
+    publisher: IT-Connect
+    url: https://www.it-connect.fr/la-ville-de-quiberon-nouvelle-victime-du-ransomware-qilin/
+    kind: media
+    publishedOn: "2026-05-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

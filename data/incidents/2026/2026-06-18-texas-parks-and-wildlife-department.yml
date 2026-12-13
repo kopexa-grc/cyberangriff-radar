@@ -1,0 +1,66 @@
+id: 2026-06-18-texas-parks-and-wildlife-department
+organization: texas-parks-and-wildlife-department
+title:
+  de: Sicherheitsvorfall beim Lizenzsystem-Dienstleister des Texas Parks and Wildlife Department
+  en: Security incident at the license system vendor of the Texas Parks and Wildlife Department
+summary:
+  de: >-
+    Das Texas Parks and Wildlife Department (TPWD) machte einen
+    Datensicherheitsvorfall bei dem Dienstleister öffentlich, der den Verkauf
+    von Jagd- und Angellizenzen abwickelt; TechCrunch berichtete darüber am
+    18. Juni 2026. Nach Angaben der Behörde stellte das Texas Cyber Command
+    den Vorfall am 13. Mai 2026 fest. Möglicherweise wurden
+    Führerscheininformationen, Passnummern, E-Mail-Adressen, Telefonnummern
+    und Wohnanschriften von mehr als 3 Millionen Lizenzkunden erlangt.
+    Sozialversicherungsnummern, Geburtsdaten und Finanzinformationen wurden
+    nach Angaben der Behörde nicht erlangt. Den Dienstleister nennt die
+    Behörde nicht.
+  en: >-
+    The Texas Parks and Wildlife Department (TPWD) made public a data security
+    incident at the vendor that handles the sale of hunting and fishing
+    licenses; TechCrunch reported on it on 18 June 2026. According to the
+    department, Texas Cyber Command detected the incident on 13 May 2026.
+    Driver license information, passport numbers, email addresses, phone
+    numbers and residential addresses of more than 3 million license customers
+    may have been obtained. According to the department, Social Security
+    numbers, dates of birth and financial information were not obtained. The
+    department does not name the vendor.
+disclosedOn: "2026-06-18"
+attackTypes: [data-breach]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Behörde nennt mehr als 3 Millionen Kunden von Jagd- und
+      Angellizenzen; eine genaue Zahl nennt sie nicht. Art und Zeitpunkt des
+      Angriffs sowie den Namen des Dienstleisters nennen die Quellen nicht.
+      Die Mitteilung der Behörde trägt kein Datum; als Tag der Offenlegung
+      gilt der früheste geöffnete Bericht. Der Lizenzverkauf lief nach Angaben
+      der Behörde planmäßig weiter.
+    en: >-
+      The department states more than 3 million hunting and fishing license
+      customers; it gives no exact figure. The sources do not state the nature
+      or time of the attack or the name of the vendor. The department's notice
+      is undated; the earliest report opened is taken as the day of
+      disclosure. According to the department, license sales continued on
+      schedule.
+sources:
+  - title: "Notification of Data Security Incident"
+    publisher: Texas Parks and Wildlife Department
+    url: https://tpwd.texas.gov/about/notification-of-data-security-incident
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Texas government data breach allowed hackers to steal 3 million driver's licenses and passports"
+    publisher: TechCrunch
+    url: https://techcrunch.com/2026/06/18/texas-government-data-breach-allowed-hackers-to-steal-3-million-drivers-licenses-and-passports/
+    kind: media
+    publishedOn: "2026-06-18"
+    accessedOn: "2026-12-13"
+  - title: "Texas Parks & Wildlife Data Breach Affects 3 Million Individuals"
+    publisher: SecurityWeek
+    url: https://www.securityweek.com/texas-parks-wildlife-data-breach-affects-3-million-individuals/
+    kind: media
+    publishedOn: "2026-06-22"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

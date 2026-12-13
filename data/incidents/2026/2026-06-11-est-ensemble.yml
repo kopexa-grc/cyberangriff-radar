@@ -1,0 +1,50 @@
+id: 2026-06-11-est-ensemble
+organization: est-ensemble
+title:
+  de: Abfluss einer Datenbank mit Daten von Schülern und Eltern des Konservatoriums Bobigny
+  en: Exfiltration of a database with data of pupils and parents of the Bobigny conservatoire
+summary:
+  de: >-
+    Der französische Gemeindeverband Est Ensemble teilte am 11. Juni 2026 mit,
+    dass das von ihm betriebene Konservatorium Jean Wiéner in Bobigny Opfer
+    eines Cyberangriffs wurde; festgestellt wurde dies am 10. Juni 2026. Nach
+    Angaben von Est Ensemble wurde eine Datenbank mit Informationen über
+    Schüler und Eltern von der Domain bobigny.rdl.fr abgezogen, die vom
+    Dienstleister RDL abgesichert wird, und im Darknet veröffentlicht. Est
+    Ensemble erstattete Anzeige und schaltete die Cybersicherheitsbehörde
+    ANSSI sowie die Datenschutzbehörde CNIL ein. Ein Missbrauch der Daten lässt
+    sich nach Angaben von Est Ensemble nicht ausschließen.
+  en: >-
+    The French intermunicipal body Est Ensemble announced on 11 June 2026 that
+    the Jean Wiéner conservatoire in Bobigny, which it operates, had been the
+    victim of a cyberattack; this was identified on 10 June 2026. According to
+    Est Ensemble, a database with information on pupils and parents was
+    extracted from the domain bobigny.rdl.fr, which is secured by the service
+    provider RDL, and was published on the dark web. Est Ensemble filed a
+    complaint and referred the matter to the cybersecurity agency ANSSI and
+    the data protection authority CNIL. According to Est Ensemble, misuse of
+    the data cannot be ruled out.
+disclosedOn: "2026-06-11"
+attackTypes: [data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Nach Angaben von Est Ensemble soll das Datenleck mehr als 1.650 Personen
+      betreffen; die Mitteilung formuliert die Zahl als vorläufig. Welche
+      Datenfelder die Datenbank enthält, wie der Zugriff erfolgte und wann der
+      Angriff stattfand, nennt die Mitteilung nicht.
+    en: >-
+      According to Est Ensemble, the leak is said to affect more than 1,650
+      people; the notice words the figure as provisional. The notice does not
+      state which data fields the database contains, how access was gained or
+      when the attack took place.
+sources:
+  - title: "Cyberattaque - conservatoire de Bobigny"
+    publisher: Est Ensemble
+    url: https://www.est-ensemble.fr/cyberattaque-conservatoire-de-bobigny
+    kind: organization
+    publishedOn: "2026-06-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

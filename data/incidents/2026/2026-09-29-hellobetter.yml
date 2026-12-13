@@ -1,0 +1,68 @@
+id: 2026-09-29-hellobetter
+organization: hellobetter
+title:
+  de: Unbefugter Zugriff auf Business-Intelligence-System und Diebstahl von Nutzerdaten
+  en: Unauthorized access to business intelligence system and theft of user data
+summary:
+  de: >-
+    Der Hamburger Anbieter digitaler Gesundheitsanwendungen HelloBetter
+    informierte seine Nutzerinnen und Nutzer nach Art. 34 DSGVO über einen
+    Sicherheitsvorfall, wie heise online am 29. September 2026 berichtete.
+    Laut dem Schreiben, das heise online vorliegt, verschafften sich Angreifer
+    am Abend des 6. September 2026 Zugriff auf das Business-Intelligence-System
+    des Unternehmens und die damit verbundene Datenbank; das Unternehmen
+    bemerkte und beendete den Zugriff nach eigenen Angaben am Morgen des 7.
+    September. Bis dahin seien Daten in bedeutsamem Umfang entwendet worden.
+    Betroffen sein könnten E-Mail-Adresse, Name, Geburtsdatum und
+    Versichertennummer sowie Antworten aus Fragebögen und Angaben zum
+    Programmverlauf. HelloBetter meldete den Vorfall laut heise online dem BSI
+    und dem Hamburgischen Beauftragten für Datenschutz und
+    Informationsfreiheit.
+  en: >-
+    The Hamburg-based provider of digital health applications HelloBetter
+    notified its users of a security incident under Art. 34 GDPR, as heise
+    online reported on 29 September 2026. According to the letter, which heise
+    online has seen, attackers gained access to the company's business
+    intelligence system and the database connected to it on the evening of 6
+    September 2026; the company says it noticed and ended the access on the
+    morning of 7 September. Until then, data was stolen to a significant
+    extent. Email address, name, date of birth and insurance number as well as
+    questionnaire answers and information on programme progress may be
+    affected. According to heise online, HelloBetter reported the incident to
+    the BSI and the Hamburg Commissioner for Data Protection and Freedom of
+    Information.
+disclosedOn: "2026-09-29"
+occurred:
+  from: "2026-09-06"
+  to: "2026-09-07"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen nennt die Quelle nicht. Laut heise online
+      können auch Freitexte aus Tagebuchfunktionen und Anfragen an den Support
+      betroffen sein; Zahlungsdaten sind laut HelloBetter nicht betroffen. Ein
+      erheblicher Teil der Daten liege pseudonymisiert und verschlüsselt vor.
+      heise online nennt eine Schwachstelle als Ursache; welche, sagt das
+      Unternehmen nicht. Der Tag, an dem das Unternehmen selbst informierte,
+      ist nicht belegt; angegeben ist der Tag des Berichts von heise online.
+    en: >-
+      The source does not state the number of people affected. According to
+      heise online, free-text entries from diary functions and support
+      requests may also be affected; according to HelloBetter, payment data is
+      not affected. A considerable part of the data is said to be
+      pseudonymized and encrypted. heise online names a vulnerability as the
+      cause; the company does not say which one. The day on which the company
+      itself gave notice is not documented; the date given is that of the
+      heise online report.
+sources:
+  - title: "Digitale Gesundheitsanwendungen: HelloBetter meldet Datenpanne nach Cyberangriff"
+    publisher: heise online
+    url: https://www.heise.de/news/Digitale-Gesundheitsanwendungen-HelloBetter-meldet-Datenpanne-nach-Cyberangriff-11469296.html
+    kind: media
+    publishedOn: "2026-09-29"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

@@ -1,0 +1,78 @@
+id: 2026-07-06-ville-de-joinville-le-pont
+organization: ville-de-joinville-le-pont
+title:
+  de: Unbefugter Zugriff auf eine Software der Stadtpolizei von Joinville-le-Pont
+  en: Unauthorized access to a municipal police software application in Joinville-le-Pont
+summary:
+  de: >-
+    Die Stadt Joinville-le-Pont teilte am 6. Juli 2026 mit, dass sie ein
+    Eindringen in eine Fachsoftware ihrer Stadtpolizei festgestellt hat, das
+    zu einem unbefugten Zugriff und zum Abfluss von Daten führte. Nach Angaben
+    der Stadt dient die Software unter anderem der Verwaltung von
+    Empfangsregistern, Ereignisprotokollen (mains courantes), Protokollen zu
+    Verstößen und Abschleppvorgängen. Abgeflossen sind laut der Stadt nur
+    Daten, die ab dem 19. März 2024 erfasst wurden; die Daten wurden in einem
+    Forum für Cyberkriminelle veröffentlicht. Cyberattaque.org hatte bereits
+    am 29. Juni 2026 über die Behauptung berichtet, rund 4.900
+    Ereignisprotokolle der Stadtpolizei seien erbeutet worden.
+  en: >-
+    The city of Joinville-le-Pont announced on 6 July 2026 that it had
+    identified an intrusion into a specialist software application of its
+    municipal police, which led to unauthorized access and the exfiltration of
+    data. According to the city, the software is used, among other things, to
+    manage reception registers, incident logs (mains courantes), reports on
+    offences and vehicle impoundments. According to the city, only data
+    entered from 19 March 2024 onwards was exfiltrated; the data was published
+    on a cybercriminal forum. Cyberattaque.org had already reported on 29 June
+    2026 on the claim that about 4,900 incident logs of the municipal police
+    had been obtained.
+disclosedOn: "2026-07-06"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Stadt nennt personenbezogene Daten von rund 10.000 Personen
+      (Antragsteller, Beschuldigte, Zeugen, Opfer, Eigentümer); die Zahl ist
+      gerundet. Je nach Vorgang sind Identitätsdaten, Kontaktdaten, Rolle,
+      Datum und Beschreibung des Sachverhalts, Angaben zu Verstößen,
+      Abwesenheitszeiten vom Wohnort oder Fahrzeugdaten betroffen. Die Zahl von
+      rund 4.900 Ereignisprotokollen stammt aus der von Medien wiedergegebenen
+      Behauptung und ist von der Stadt nicht bestätigt. Den Zeitpunkt des
+      Eindringens, den Namen der Software und den Angriffsweg nennt die Stadt
+      nicht.
+    en: >-
+      The city states personal data of about 10,000 people (applicants,
+      accused persons, witnesses, victims, owners); the figure is rounded.
+      Depending on the type of file, identity data, contact details, role,
+      date and description of the facts, details of offences, periods of
+      absence from home or vehicle data are affected. The figure of about
+      4,900 incident logs comes from the claim reproduced by media and has not
+      been confirmed by the city. The city does not state the time of the
+      intrusion, the name of the software or the attack path.
+sources:
+  - title: "Information importante – Sécurité informatique"
+    publisher: Ville de Joinville-le-Pont
+    url: https://www.joinville-le-pont.fr/actualite/information-importante-securite-informatique/
+    kind: organization
+    publishedOn: "2026-07-06"
+    accessedOn: "2026-12-13"
+  - title: "Note d'information relative à un incident de sécurité informatique"
+    publisher: Ville de Joinville-le-Pont
+    url: https://www.joinville-le-pont.fr/wp-content/uploads/2026/07/Communication-Violation-des-donnees-Notice-dinformation-generale.pdf
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Joinville-le-Pont : piratage des données de la police municipale confirmé"
+    publisher: info.fr
+    url: https://info.fr/joinville-le-pont-piratage-donnees-police-municipale/
+    kind: media
+    publishedOn: "2026-07-08"
+    accessedOn: "2026-12-13"
+  - title: "Polices municipales : Joinville-le-Pont, La Tremblade et Saint-Médard-en-Jalles visées par des fuites de données"
+    publisher: Cyberattaque.org
+    url: https://www.cyberattaque.org/polices-municipales-joinville-le-pont-la-tremblade-et-saint-medard-en-jalles-visees-par-des-fuites-de-donnees/
+    kind: media
+    publishedOn: "2026-06-29"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

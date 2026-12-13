@@ -1,0 +1,52 @@
+id: 2026-04-14-straumann
+organization: straumann
+title:
+  de: Unbefugter Zugriff auf ein Altsystem und Abfluss interner Dokumente
+  en: Unauthorized access to a legacy system and outflow of internal documents
+summary:
+  de: >-
+    Angreifer verschafften sich am 13. April 2026 Zugang zu einem Altsystem
+    des Basler Unternehmens Straumann, wie Netzwoche am 14. April 2026 unter
+    Berufung auf eine Mitteilung des Unternehmens berichtete. Dabei griffen
+    sie interne Dokumente ab, die sich auf Informationen aus der Zeit vor 2024
+    beziehen. Nach Angaben des Unternehmens waren weder kundenbezogene noch
+    andere interne Systeme betroffen, und der Geschäftsbetrieb lief wie
+    gewohnt weiter. Straumann erklärte, den Angriff mit externen
+    Cybersecurity- und Forensik-Spezialisten eingedämmt zu haben und die
+    zuständigen Behörden zu informieren.
+  en: >-
+    Attackers gained access to a legacy system of the Basel-based company
+    Straumann on 13 April 2026, as Netzwoche reported on 14 April 2026, citing
+    a statement by the company. They obtained internal documents relating to
+    information from before 2024. According to the company, neither
+    customer-related nor other internal systems were affected, and business
+    operations continued as usual. Straumann said it had contained the attack
+    with external cybersecurity and forensics specialists and was informing
+    the competent authorities.
+disclosedOn: "2026-04-14"
+occurred:
+  from: "2026-04-13"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Umfang und Art der abgegriffenen Dokumente nennt die Quelle nicht. Das
+      Altsystem wurde laut Netzwoche zwischen 2021 und 2024 im Zusammenhang
+      mit bestimmten internen Kontrollprozessen genutzt. Straumann will
+      betroffene Parteien bei Bedarf benachrichtigen.
+    en: >-
+      The source does not state the volume and type of the documents obtained.
+      According to Netzwoche, the legacy system was used between 2021 and 2024
+      in connection with certain internal control processes. Straumann intends
+      to notify affected parties where necessary.
+sources:
+  - title: "Straumann meldet Datenabfluss"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-04-14/straumann-meldet-datenabfluss
+    kind: media
+    publishedOn: "2026-04-14"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"
