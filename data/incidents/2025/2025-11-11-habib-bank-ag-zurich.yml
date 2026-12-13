@@ -1,0 +1,53 @@
+id: 2025-11-11-habib-bank-ag-zurich
+organization: habib-bank-ag-zurich
+title:
+  de: Unbefugter externer Zugriff auf das Unternehmensnetzwerk der Habib Bank AG Zurich
+  en: Unauthorized external access to the corporate network of Habib Bank AG Zurich
+summary:
+  de: >-
+    Die Habib Bank AG Zurich teilte auf ihrer Website mit, dass es einen
+    unbefugten externen Zugriff auf ihr Unternehmensnetzwerk gegeben habe;
+    bislang sei kein dauerhafter Zugriff festgestellt worden. Laut Comparitech
+    (Stand 11. November 2025) nahm die Ransomware-Gruppe Qilin die Bank am 5.
+    November 2025 auf ihre Leak-Seite auf und gab an, 2,56 TB Daten gestohlen zu
+    haben. Die Bank hat diese Angabe laut Comparitech nicht bestätigt.
+  en: >-
+    Habib Bank AG Zurich stated on its website that there had been unauthorized
+    external access to its corporate network; to date, no persistent access has
+    been identified. According to Comparitech (as of 11 November 2025), the
+    ransomware group Qilin listed the bank on its leak site on 5 November 2025
+    and said it had stolen 2.56 TB of data. According to Comparitech, the bank
+    has not verified this claim.
+disclosedOn: "2025-11-11"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die 2,56 TB sind eine Angabe der Angreifer und nicht bestätigt. Die
+      Mitteilung der Bank trägt kein Datum und nennt weder Datenabfluss noch
+      Angriffsweg. Der 11. November 2025 ist der Stand des Comparitech-Artikels,
+      der früheste datierte Bericht, den wir geöffnet haben; die Leak-Seiten-
+      Eintragung von Qilin datiert laut Comparitech auf den 5. November 2025.
+    en: >-
+      The 2.56 TB figure is the attackers' claim and is unverified. The bank's
+      notice carries no date and does not mention data exfiltration or the
+      entry point. 11 November 2025 is the date of the Comparitech article, the
+      earliest dated report we opened; according to Comparitech, Qilin's leak
+      site listing dates from 5 November 2025.
+actor:
+  name: Qilin
+  attributedBy: Qilin (own claim on its leak site, as reported by Comparitech)
+sources:
+  - title: "Important Notice"
+    publisher: Habib Bank AG Zurich
+    url: https://habibbank.com/ch/announcements/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Swiss bank confirms data breach claimed by ransomware gang"
+    publisher: Comparitech
+    url: https://www.comparitech.com/news/habib-bank-ag-zurich-confirms-data-breach-claimed-by-ransomware-gang/
+    kind: media
+    publishedOn: "2025-11-11"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

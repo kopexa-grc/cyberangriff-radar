@@ -1,0 +1,49 @@
+id: 2025-07-30-brain-scc
+organization: brain-scc
+title:
+  de: DDoS-Angriff auf die Infrastruktur von brain-SCC und kommunale Websites
+  en: DDoS attack on the infrastructure of brain-SCC and municipal websites
+summary:
+  de: >-
+    brain-SCC teilte am 30. Juli 2025 mit, dass seine Infrastruktur am 29. Juli
+    2025 Ziel eines groß angelegten DDoS-Angriffs auf kommunale Websites war.
+    Über zentrale Proxyserver kam es nach Angaben des Unternehmens zu massiven
+    Zugriffsspitzen, wodurch auch nicht direkt angegriffene Dienste zeitweise
+    gestört waren. Die Störung dauerte den ganzen Tag, einzelne kommunale
+    Webportale waren zeitweise nur eingeschränkt erreichbar. Nach Angaben des
+    Unternehmens kam es zu keinem Zeitpunkt zu einem Abfluss von Daten.
+  en: >-
+    brain-SCC announced on 30 July 2025 that its infrastructure had been the
+    target of a large-scale DDoS attack on municipal websites on 29 July 2025.
+    According to the company, central proxy servers received massive traffic
+    peaks, which temporarily also disrupted services that were not directly
+    attacked. The disruption lasted the whole day, and some municipal web
+    portals were at times only partly reachable. According to the company,
+    there was no data leak at any time.
+disclosedOn: "2025-07-30"
+occurred:
+  from: "2025-07-29"
+attackTypes: [ddos]
+status: confirmed
+impact:
+  dataExfiltrated: false
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Mitteilung nennt keine betroffenen Kommunen; sie nennt Störungen
+      "zeitweise" und für den ganzen Tag, aber keine Zahl. Die Angaben zu den
+      Kunden stammen aus nicht geöffneten Quellen und sind daher nicht
+      aufgeführt.
+    en: >-
+      The notice names no affected municipalities; it describes disruptions as
+      temporary and lasting the whole day but gives no figure. Information on
+      customers comes from sources that could not be opened and is therefore not
+      listed.
+sources:
+  - title: "DDoS-Angriff auf kommunale Websites"
+    publisher: brain-SCC
+    url: https://www.brain-scc.de/de/meldung/ddos-angriff-auf-kommunale-websites.html
+    kind: organization
+    publishedOn: "2025-07-30"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

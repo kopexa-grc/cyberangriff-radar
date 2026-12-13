@@ -1,0 +1,45 @@
+id: 2025-11-28-err-ag
+organization: err-ag
+title:
+  de: Ransomware-Angriff auf das St. Galler Ingenieurbüro ERR AG
+  en: Ransomware attack on the St. Gallen engineering firm ERR AG
+summary:
+  de: >-
+    Laut inside-it.ch vom 28. November 2025 wurde das St. Galler Ingenieurbüro
+    ERR, spezialisiert auf Raumplanung, nach eigenen Angaben in der Nacht auf
+    den 13. November 2025 angegriffen. Das Unternehmen habe den Angriff auf
+    seiner Website bekannt gemacht. Die Ransomware-Gruppe Qilin bekannte sich zu
+    dem Angriff. Der Artikel berichtet einen Datenabfluss.
+  en: >-
+    According to inside-it.ch of 28 November 2025, the St. Gallen engineering
+    firm ERR, which specializes in spatial planning, was attacked during the
+    night of 13 November 2025, according to its own statement. The company
+    disclosed the attack on its website. The ransomware group Qilin claimed
+    responsibility. The article reports a data outflow.
+disclosedOn: "2025-11-28"
+occurred:
+  from: "2025-11-13"
+attackTypes: [ransomware]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung des Unternehmens auf seiner Website konnte nicht geöffnet
+      werden; die Angaben stammen aus dem inside-it.ch-Artikel, dessen
+      Bezahlinhalt Umfang und Art der Daten nicht erkennen ließ.
+    en: >-
+      The company's statement on its website could not be opened; the facts
+      come from the inside-it.ch article, whose paywalled text did not show the
+      volume or type of the data.
+actor:
+  name: Qilin
+  attributedBy: Qilin (own claim, as reported by inside-it.ch)
+sources:
+  - title: "Ransomware-Angriff auf St. Galler Ingenieurbüro"
+    publisher: inside-it.ch
+    url: https://www.inside-it.ch/ransomware-angriff-auf-st-galler-ingenieurbuero-20251128
+    kind: media
+    publishedOn: "2025-11-28"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

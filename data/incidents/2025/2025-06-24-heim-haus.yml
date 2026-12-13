@@ -1,0 +1,69 @@
+id: 2025-06-24-heim-haus
+organization: heim-haus
+title:
+  de: Verschlüsselung von IT-Systemen und Abfluss personenbezogener Daten
+  en: Encryption of IT systems and outflow of personal data
+summary:
+  de: >-
+    HEIM & HAUS veröffentlichte am 24. Juni 2025 eine Mitteilung zu einem
+    IT-Sicherheitsvorfall, bei dem durch einen kriminellen Angriff auf die
+    IT-Systeme Daten verschlüsselt wurden. Das Unternehmen arbeitete nach den
+    Vorgaben des BSI mit externen Dienstleistern für IT-Forensik an der
+    Wiederherstellung. Zunächst lagen nach Angaben des Unternehmens keine
+    bestätigten Hinweise auf einen unbefugten Abfluss personenbezogener Daten
+    vor. Nach der späteren Untersuchung sind neben der Verschlüsselung der
+    Systeme auch personenbezogene Daten abgeflossen. Produktion,
+    Direktvertrieb, Montage und Kundenservice laufen laut Unternehmen wieder
+    vollständig.
+  en: >-
+    HEIM & HAUS published a notice on 24 June 2025 about an IT security
+    incident in which data was encrypted in a criminal attack on its IT
+    systems. In line with BSI guidance, the company worked with external IT
+    forensics providers on recovery. According to the company, there was
+    initially no confirmed evidence that personal data had been exfiltrated
+    without authorization. According to the later investigation, personal data
+    was exfiltrated in addition to the encryption of the systems. According to
+    the company, production, direct sales, assembly and customer service are
+    fully operating again.
+disclosedOn: "2025-06-24"
+occurred:
+  from: "2025-06"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Welche Datenkategorien und wie viele Personen betroffen sind, nennt die
+      Mitteilungsseite nicht. Die Seite führt weitere Mitteilungen vom 4. Juli,
+      10. Juli und 2. August 2025 auf; der Abfluss personenbezogener Daten
+      wird dort nicht mit einem Datum versehen. Die Täter werden als kriminell
+      bezeichnet und nicht benannt. Der Abschlussbericht nach DSGVO wurde nach
+      Angaben des Unternehmens an die Aufsichtsbehörden übermittelt.
+    en: >-
+      The notice page does not state which categories of data or how many
+      people are affected. It lists further notices of 4 July, 10 July and 2
+      August 2025; the outflow of personal data is not dated there. The
+      perpetrators are described as criminal and are not named. According to
+      the company, the final GDPR report was sent to the supervisory
+      authorities.
+sources:
+  - title: "Aktuelle Information zum IT-Sicherheitsvorfall bei HEIM & HAUS"
+    publisher: HEIM & HAUS
+    url: https://www.heimhaus.de/info-it-sicherheitsvorfall/
+    kind: organization
+    accessedOn: "2026-12-13"
+  - title: "Mitteilung zu IT-Sicherheitsvorfall (24.06.2025)"
+    publisher: HEIM & HAUS
+    url: https://www.heimhaus.de/fileadmin/Mitteilung_IT_Sicherheitsvorfall_20250624.pdf
+    kind: organization
+    publishedOn: "2025-06-24"
+    accessedOn: "2026-12-13"
+  - title: "Sicherheitsvorfall bei HEIM & HAUS (Juni 2025)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2025/07/07/sicherheitsvorfall-bei-heim-haus/
+    kind: media
+    publishedOn: "2025-07-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"

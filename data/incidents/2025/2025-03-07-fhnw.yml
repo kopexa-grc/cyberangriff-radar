@@ -1,0 +1,63 @@
+id: 2025-03-07-fhnw
+organization: fhnw
+title:
+  de: Datendiebstahl auf der GitLab-Plattform der FHNW
+  en: Data theft from the FHNW GitLab platform
+summary:
+  de: >-
+    Die Fachhochschule Nordwestschweiz (FHNW) teilte mit, dass ihre
+    GitLab-Plattform angegriffen wurde. Nach Angaben der FHNW kopierte die
+    Ransomware-Gruppe FOG einen Teil der Daten, bei denen es sich um
+    Software-Code handelt, und veröffentlichte sie am 5. März 2025 im Darknet.
+    Die Angreifer kompromittierten laut FHNW mehrere Konten per Brute-Force-Angriff.
+    Die FHNW sperrte alle GitLab-Zugangsschlüssel und setzte die Passwörter der
+    Nutzenden zurück. Weitere betroffene Systeme sind nach ihren Angaben nicht
+    bekannt, der Lehrbetrieb war nicht direkt betroffen.
+  en: >-
+    The University of Applied Sciences Northwestern Switzerland (FHNW) stated
+    that its GitLab platform was attacked. According to the FHNW, the
+    ransomware group FOG copied part of the data, which is software code, and
+    published it on the darknet on 5 March 2025. According to the FHNW, the
+    attackers compromised several accounts by a brute-force attack. The FHNW
+    blocked all GitLab access keys and reset user passwords. According to the
+    FHNW, no other affected systems are known, and teaching was not directly
+    affected.
+disclosedOn: "2025-03-07"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die FHNW nennt keine Zahl der Betroffenen und kein Datenvolumen; die
+      Analyse lief zum Zeitpunkt der Mitteilung noch. Laut FHNW wurden keine
+      Daten verschlüsselt (Angabe in der Medienberichterstattung vom 7. März
+      2025).
+    en: >-
+      The FHNW gives no number of people affected and no data volume; the
+      analysis was still under way when it published its notice. According to
+      the FHNW, no data was encrypted (as stated in media coverage of 7 March
+      2025).
+actor:
+  name: FOG
+  attributedBy: FHNW
+sources:
+  - title: "Hacker-Angriff auf die FHNW"
+    publisher: FHNW
+    url: https://www.fhnw.ch/de/aktuelles/news-storys/alle/hacker-angriff-auf-die-fhnw
+    kind: organization
+    publishedOn: "2025-03-09"
+    accessedOn: "2026-12-13"
+  - title: "Hacker-Angriff auf die FHNW: Situation ist unter Kontrolle"
+    publisher: FHNW
+    url: https://www.fhnw.ch/de/aktuelles/news-storys/alle/hacker-angriff-auf-die-fhnw-situation-ist-unter-kontrolle
+    kind: organization
+    publishedOn: "2025-03-19"
+    accessedOn: "2026-12-13"
+  - title: "FHNW ist Opfer eines Hackerangriffs"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2025-03-07/fhnw-ist-opfer-eines-hackerangriffs
+    kind: media
+    publishedOn: "2025-03-07"
+    accessedOn: "2026-12-13"
+reviewedAt: "2026-12-13"
