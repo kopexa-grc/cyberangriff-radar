@@ -1,0 +1,66 @@
+id: 2026-12-14-feratel
+organization: feratel
+title:
+  de: Unbefugter Zugriff auf Systeme über eine Sicherheitslücke in Serversoftware
+  en: Unauthorized access to systems through a vulnerability in server software
+summary:
+  de: >-
+    Feratel, Innsbrucker Anbieter von Tourismussoftware, meldete am 14.
+    Dezember 2026 einen Sicherheitsvorfall in der eigenen Systemumgebung.
+    Gäste erhielten nach Angaben des Unternehmens seit dem 13. Dezember
+    betrügerische WhatsApp-Nachrichten zu ihren Buchungen; einzelne Dienste
+    wurden am Abend des 13. Dezember vom Netz genommen. Nach aktuellem
+    Ermittlungsstand nutzten Kriminelle eine kürzlich bekannt gewordene
+    Sicherheitslücke in einer Standard-Serversoftware. Feratel erklärte, die
+    Lücke geschlossen zu haben, alle Kunden informiert und den Vorfall der
+    zuständigen Behörde gemeldet zu haben. Es ist der zweite Vorfall bei
+    Feratel nach dem Datenabgriff von Ende Oktober 2026.
+  en: >-
+    Feratel, an Innsbruck-based provider of tourism software, reported a
+    security incident in its own system environment on 14 December 2026.
+    According to the company, guests have received fraudulent WhatsApp
+    messages about their bookings since 13 December; some services were taken
+    offline on the evening of 13 December. According to the current state of
+    the investigation, criminals exploited a recently disclosed vulnerability
+    in standard server software. Feratel stated that it had closed the
+    vulnerability, informed all customers and reported the incident to the
+    competent authority. It is the second incident at Feratel after the data
+    retrieval of late October 2026.
+disclosedOn: "2026-12-14"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Nach Angaben von Feratel sind nach derzeitigem Kenntnisstand
+      Buchungsdaten betroffen; welche Daten und welche Kunden, stand am 14.
+      Dezember noch nicht fest. Ein Abfluss von Daten bestätigt die Mitteilung
+      nicht. Feratel weist darauf hin, dass betrügerische Nachrichten nicht
+      automatisch auf den eigenen Vorfall zurückzuführen sind, da auch andere
+      Anbieter von Tourismussoftware ähnliche Vorfälle meldeten. Laut Tiroler
+      Tageszeitung wurde kein Lösegeld gefordert und die Urheber sind nicht
+      bekannt.
+    en: >-
+      According to Feratel, booking data is affected as far as currently
+      known; which data and which customers was not yet determined on 14
+      December. The notice does not confirm an outflow of data. Feratel points
+      out that fraudulent messages cannot automatically be traced to its own
+      incident, as other providers of tourism software also reported similar
+      incidents. According to Tiroler Tageszeitung, no ransom was demanded and
+      the perpetrators are not known.
+sources:
+  - title: "Sicherheitsvorfall"
+    publisher: Feratel
+    url: https://www.feratel.at/sicherheitsvorfall/
+    kind: organization
+    publishedOn: "2026-12-14"
+    accessedOn: "2026-12-16"
+  - title: "Keine Forderung nach Lösegeld: Was über die Hackerattacken um Feratel bekannt ist"
+    publisher: Tiroler Tageszeitung
+    url: https://www.tt.com/artikel/30949264/keine-forderung-nach-loesegeld-was-ueber-die-hackerattacken-um-feratel-bekannt-ist
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-16"
+reviewedAt: "2026-12-16"
