@@ -1,0 +1,60 @@
+id: 2026-12-14-feldschloesschen
+organization: feldschloesschen
+title:
+  de: Unbefugter Zugriff auf eine Datenbank des Bestellportals für Geschäftskunden
+  en: Unauthorized access to a database of the ordering portal for business customers
+summary:
+  de: >-
+    Nach Berichten von Blick vom 14. Dezember 2026 verschafften sich Unbefugte
+    am Montag der Vorwoche Zugang zu einer Datenbank des Bestellportals
+    FS.Cockpit, über das Gastronomie- und Handelskunden Getränke bei
+    Feldschlösschen bestellen. Betroffen sind laut dem Bericht 4.850
+    Geschäftskunden, die per E-Mail gewarnt wurden. Nach Angaben einer
+    Sprecherin gegenüber Blick schlossen IT-Fachleute die Sicherheitslücke am
+    selben Tag und nahmen die Plattform am folgenden Tag wieder in Betrieb;
+    Hinweise auf einen Missbrauch der Daten gibt es bislang nicht.
+  en: >-
+    According to Blick on 14 December 2026, unauthorized parties gained access
+    on the Monday of the previous week to a database of the ordering portal
+    FS.Cockpit, through which restaurant and retail customers order drinks
+    from Feldschlösschen. According to the report, 4,850 business customers
+    are affected and were warned by email. According to a spokeswoman quoted
+    by Blick, IT specialists closed the security gap the same day and put the
+    platform back into operation the following day; there is no evidence so
+    far that the data has been misused.
+disclosedOn: "2026-12-14"
+occurred:
+  from: "2026-12"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 4850
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl bezeichnet laut Blick betroffene Geschäftskunden, nicht
+      Personen. Bei rund 50 Kunden enthielten die Reklamationstexte
+      persönliche Angaben; sie wurden telefonisch informiert. Genannt werden
+      E-Mail-Adressen, Reklamationstexte sowie Rechnungs- und Kundennummern;
+      Namen, Wohnadressen, Zahlungsdaten und Passwörter waren laut dem Bericht
+      geschützt, sofern Kunden sie nicht in das Textfeld eingetragen hatten.
+      Eine eigene Mitteilung von Feldschlösschen konnte nicht geöffnet
+      werden; die Angaben stützen sich auf die Bestätigung einer Sprecherin
+      gegenüber Blick.
+    en: >-
+      According to Blick, the figure refers to affected business customers,
+      not persons. For about 50 customers, the complaint texts contained
+      personal details; they were informed by phone. Email addresses,
+      complaint texts and invoice and customer numbers are named; names, home
+      addresses, payment data and passwords were protected according to the
+      report unless customers had entered them in the text field. No notice by
+      Feldschlösschen itself could be opened; the details rely on a
+      spokeswoman's confirmation to Blick.
+sources:
+  - title: "Cyberangriff auf Feldschlösschen: 4850 Kunden betroffen"
+    publisher: Blick
+    url: https://www.blick.ch/wirtschaft/cyberangriff-auf-feldschloesschen-4850-kunden-betroffen/42rhxnw
+    kind: media
+    publishedOn: "2026-12-14"
+    accessedOn: "2026-12-16"
+reviewedAt: "2026-12-16"

@@ -1,0 +1,63 @@
+id: 2026-12-15-peakwork
+organization: peakwork
+title:
+  de: Unbefugter Zugriff auf Daten einer von Peakwork betriebenen Plattform
+  en: Unauthorized access to data on a platform operated by Peakwork
+summary:
+  de: >-
+    Nach Angaben von Reisevor9 vom 15. Dezember 2026 steht der Totalausfall des
+    Buchungs- und Preisvergleichssystems von Sabre Vacations seit dem 11.
+    Dezember im Zusammenhang mit einem IT-Sicherheitsvorfall beim technischen
+    Dienstleister Peakwork. Unbefugte erhielten demnach Zugriff auf Daten auf
+    einer von Peakwork betriebenen Plattform; betroffen sind Daten eines
+    begrenzten Kreises von B2B-Partnern und teils deren Kunden- und
+    Buchungsdaten. Nach Angaben von Peakwork wurden die betroffenen Systeme
+    sofort gesperrt, der unbefugte Zugriff gestoppt und Strafanzeige erstattet.
+    Hinweise auf einen Zugriff auf Zahlungs- oder Passdaten gibt es laut dem
+    Bericht nicht.
+  en: >-
+    According to Reisevor9 on 15 December 2026, the total outage of the Sabre
+    Vacations booking and price comparison system since 11 December is
+    connected to an IT security incident at the technical service provider
+    Peakwork. Unauthorized parties reportedly gained access to data on a
+    platform operated by Peakwork; the data of a limited group of B2B partners
+    and, in some cases, their customer and booking data is affected. According
+    to Peakwork, the affected systems were blocked immediately, the
+    unauthorized access was stopped and a criminal complaint was filed. The
+    report says there are no indications that payment or passport data was
+    accessed.
+disclosedOn: "2026-12-15"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Zahl der betroffenen Partner und Personen sowie Zeitpunkt und Art des
+      Angriffs nennt der Bericht nicht; Peakwork prüft die Reichweite nach
+      eigenen Angaben weiter mit Partnern und Dienstleistern. Der Bericht gibt
+      eine Stellungnahme von Peakwork wieder; eine eigene Mitteilung von
+      Peakwork konnte nicht geöffnet werden. Am 14. Dezember 2026 nannte
+      Touristik Aktuell als Ursache des Ausfalls laut Sabre noch eine
+      technische Störung.
+    en: >-
+      The report does not state the number of affected partners and persons or
+      the time and type of the attack; according to Peakwork, it is still
+      examining the scope together with partners and service providers. The
+      report relays a statement by Peakwork; no notice by Peakwork itself
+      could be opened. On 14 December 2026, Touristik Aktuell still named a
+      technical fault as the cause of the outage, according to Sabre.
+sources:
+  - title: "Cyberangriff bei Peakwork legt Sabre Vacations lahm"
+    publisher: Reisevor9
+    url: https://www.reisevor9.de/marketing-digitales/cyberangriff-bei-peakwork-legt-sabre-vacations-lahm
+    kind: media
+    publishedOn: "2026-12-15"
+    accessedOn: "2026-12-16"
+  - title: "Sabre Vacations: Totalausfall zieht sich hin"
+    publisher: Touristik Aktuell
+    url: https://www.touristik-aktuell.de/reisevertrieb/sabre-vacations-ausfall-reisebueros/
+    kind: media
+    publishedOn: "2026-12-14"
+    accessedOn: "2026-12-16"
+reviewedAt: "2026-12-16"

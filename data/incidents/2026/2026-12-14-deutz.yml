@@ -1,0 +1,69 @@
+id: 2026-12-14-deutz
+organization: deutz
+title:
+  de: Supply-Chain-Angriff über den Update-Kanal der DEUTZ-Diagnosesoftware SerDia
+  en: Supply chain attack via the update channel of DEUTZ's diagnostic software SerDia
+summary:
+  de: >-
+    Microsoft Threat Intelligence veröffentlichte am 14. Dezember 2026 eine
+    Analyse eines Supply-Chain-Angriffs über den Updater von SerDia, der
+    Diagnosesoftware des Motorenherstellers DEUTZ AG. Nach Angaben von Microsoft
+    verschafften sich die Angreifer Zugriff auf den Hosting-Dienst des
+    Update-Kanals und verteilten über ihn schädliche Updates mit einem
+    Skript zum Diebstahl von Zugangsdaten. Die Verteilung begann laut Microsoft
+    am 2. Dezember 2026 und betraf über tausend Geräte in Hunderten
+    Unternehmen. Die Domain deutz.com zeigte nach Angaben von Microsoft keine
+    Hinweise auf eine Beeinträchtigung. Eine Stellungnahme von DEUTZ nennen die
+    geöffneten Quellen nicht.
+  en: >-
+    On 14 December 2026, Microsoft Threat Intelligence published an analysis of
+    a supply chain attack via the updater of SerDia, the diagnostic software of
+    the engine manufacturer DEUTZ AG. According to Microsoft, the attackers
+    breached the hosting service of the update channel and used it to distribute
+    malicious updates containing a script that steals credentials. According
+    to Microsoft, distribution began on 2 December 2026 and affected more than
+    a thousand devices across hundreds of enterprises. According to Microsoft,
+    the deutz.com domain showed no indication of being impacted. The sources
+    opened do not contain a statement by DEUTZ.
+disclosedOn: "2026-12-14"
+occurred:
+  from: "2026-12-02"
+attackTypes: [supply-chain, malware]
+status: reported
+impact:
+  note:
+    de: >-
+      Microsoft nennt über tausend betroffene Geräte in Hunderten Unternehmen
+      (Angaben gerundet, daher keine Zahlenfelder). Die gestohlenen
+      Zugangsdaten stammen von den Endgeräten der Kunden. Microsoft konnte nach
+      eigener Angabe nicht bestätigen, ob das konkrete Update-Skript selbst
+      kompromittiert war. Einen Akteur nennt Microsoft nicht; es verweist auf
+      ein agentisches Angriffs-Framework, möglicherweise von ARTEX abgeleitet.
+      Kunden, die über das Update betroffen wurden, sind nicht einzeln
+      erfasst. Das Datum der ersten öffentlichen Meldung ist nicht gesichert;
+      Borns IT- und Windows-Blog nennt einen früheren Bericht von Field Effect
+      vom 3. Dezember 2026, den dieser Datensatz nicht geprüft hat.
+    en: >-
+      Microsoft states more than a thousand affected devices across hundreds of
+      enterprises (rounded figures, so no number fields). The stolen
+      credentials come from customers' endpoints. According to Microsoft, it
+      could not confirm whether the specific update script itself was
+      compromised. Microsoft names no actor; it refers to an agentic offensive
+      framework, potentially derived from ARTEX. Customers affected through the
+      update are not recorded individually. The date of the first public report
+      is not certain; Borns IT- und Windows-Blog mentions an earlier report by
+      Field Effect from 3 December 2026, which this record has not checked.
+sources:
+  - title: "Agentic offensive framework used in software supply chain attack affecting hundreds"
+    publisher: Microsoft Security Blog
+    url: https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/
+    kind: researcher
+    publishedOn: "2026-12-14"
+    accessedOn: "2026-12-16"
+  - title: "KI-gestützter Supply-Chain-Angriff über DEUTZ AG Software"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/15/ki-gestuetzter-supply-chain-angriff-ueber-deutz-ag-software/
+    kind: media
+    publishedOn: "2026-12-15"
+    accessedOn: "2026-12-16"
+reviewedAt: "2026-12-16"
