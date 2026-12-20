@@ -1,0 +1,57 @@
+id: 2026-12-18-transa
+organization: transa
+title:
+  de: Unbefugter Zugriff auf Kundendaten und Geschenkkarten-Codes bei Transa
+  en: Unauthorized access to customer data and gift card codes at Transa
+summary:
+  de: >-
+    Transa teilte am 18. Dezember 2026 mit, einen mutmasslich KI-gestützten
+    Angriff auf das eigene System festgestellt zu haben. Nach Angaben des
+    Unternehmens könnten Codes bestimmter Geschenkkarten sowie Kundendaten wie
+    Namen, Adressen, Kontaktdaten, Geburtsdaten, Kundennummern und
+    Bestellhistorie betroffen sein; Passwörter und Zahlungsdaten seien nach
+    bisherigen Erkenntnissen nicht betroffen. Der unbefugte Zugriff wurde
+    unterbunden und die Sicherheitslücke geschlossen. Die Online-Einlösung von
+    Geschenkkarten ist vorübergehend deaktiviert. Transa meldete den Vorfall dem
+    Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten.
+  en: >-
+    Transa announced on 18 December 2026 that it had found a suspected
+    AI-supported attack on its system. According to the company, codes of
+    specific gift cards and customer data such as names, addresses, contact
+    details, dates of birth, customer numbers and order history may be
+    affected; according to current findings, passwords and payment data are not
+    affected. The unauthorized access was stopped and the security gap closed.
+    Online redemption of gift cards is temporarily disabled. Transa reported
+    the incident to the Federal Data Protection and Information Commissioner.
+disclosedOn: "2026-12-18"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Transa sagt, die Daten und Codes könnten betroffen sein; ein Abfluss ist
+      nicht bestätigt. Zeitpunkt des Angriffs und Zahl der Betroffenen nennt
+      Transa nicht (laut watson.ch). Beeinträchtigt ist nach Angaben des
+      Unternehmens die Online-Einlösung von Geschenkkarten, die nur in den
+      Filialen möglich ist.
+    en: >-
+      Transa says the data and codes may be affected; an outflow is not
+      confirmed. Transa does not state when the attack took place or how many
+      people are affected (according to watson.ch). According to the company,
+      the online redemption of gift cards is affected and is only possible in
+      stores.
+sources:
+  - title: "Wichtige Kundeninformation zum Datenschutz"
+    publisher: Transa
+    url: https://www.transa.ch/de/lp/information-sicherheit-kundendaten/
+    kind: organization
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-20"
+  - title: "Auch Transa gehackt: Möglicherweise sind Kundendaten abgeflossen"
+    publisher: watson.ch
+    url: https://www.watson.ch/schweiz/digital/357588854-auch-transa-gehackt-moeglicherweise-sind-kundendaten-abgeflossen
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-20"
+reviewedAt: "2026-12-20"

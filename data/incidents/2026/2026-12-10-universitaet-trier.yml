@@ -1,0 +1,65 @@
+id: 2026-12-10-universitaet-trier
+organization: universitaet-trier
+title:
+  de: Unbefugter Zugriff auf das Campus-Management-System PORTA
+  en: Unauthorized access to the campus management system PORTA
+summary:
+  de: >-
+    Die Universität Trier teilte am 10. Dezember 2026 mit, dass ihr IT-Team
+    einen unbefugten Zugriff auf das Campus-Management-System PORTA
+    festgestellt und das System abgeschaltet hat. Nach Angaben der Universität
+    lag die Ursache in einer Sicherheitslücke beim Hersteller HIS eG.
+    Betroffen sind Studierende, Beschäftigte, Bewerbende, Gasthörende und
+    Weiterbildungsteilnehmende; ein Datenabfluss lässt sich laut Universität
+    nicht ausschließen. Am 18. Dezember 2026 erklärte die Universität, weder
+    ihr noch dem Kommissariat Cybercrime des Polizeipräsidiums Trier lägen
+    Hinweise auf abgeflossene Daten vor. PORTA soll voraussichtlich am 5.
+    Januar 2027 wieder zur Verfügung stehen.
+  en: >-
+    The University of Trier announced on 10 December 2026 that its IT team had
+    detected unauthorized access to the campus management system PORTA and had
+    shut the system down. According to the university, the cause was a
+    security vulnerability at the vendor HIS eG. Students, employees,
+    applicants, guest students and continuing education participants are
+    affected; according to the university, a data leak cannot be ruled out. On
+    18 December 2026 the university stated that neither it nor the cybercrime
+    unit of the Trier police had evidence of data having left the system. PORTA
+    is expected to be available again on 5 January 2027.
+disclosedOn: "2026-12-10"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Nach Angaben der Universität sind Namen, Geburtsdaten, Kontaktdaten,
+      Angaben zu früheren Abschlüssen und zur Krankenversicherung, Daten zum
+      Studienverlauf und Prüfungsergebnisse betroffen, im Einzelfall auch
+      Daten nach Art. 9 DSGVO. Eine Zahl Betroffener nennt die Universität
+      nicht. Einige Studierendenkennungen wurden vorsorglich gesperrt. Wegen
+      der Wiederherstellung eines nicht kompromittierten Datenstands sind
+      Arbeiten in PORTA zwischen dem 7. Dezember 2026, 4 Uhr, und dem 10.
+      Dezember 2026 nachzuholen.
+    en: >-
+      According to the university, names, dates of birth, contact data,
+      information on previous qualifications and health insurance, study
+      progress data and exam results are affected, in individual cases also
+      data under Art. 9 GDPR. The university gives no number of people
+      affected. Some student accounts were blocked as a precaution. Because an
+      uncompromised data state is being restored, work done in PORTA between 7
+      December 2026, 4 a.m., and 10 December 2026 has to be repeated.
+sources:
+  - title: "Update zum PORTA-Sicherheitsvorfall"
+    publisher: Universität Trier
+    url: https://www.uni-trier.de/universitaet/news/beitrag?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=30756&cHash=0b016440239a0a615eb838c0431e5463
+    kind: organization
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-20"
+  - title: "Uni Trier: Campussystem PORTA nach Hackerangriff abgeschaltet"
+    publisher: Lokalo
+    url: https://lokalo.de/artikel/441453/uni-trier-campussystem-porta-nach-hackerangriff-abgeschaltet-sorge-um-daten-und-pruefungen/
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-20"
+reviewedAt: "2026-12-20"

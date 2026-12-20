@@ -1,0 +1,50 @@
+id: 2026-12-17-afterbuy
+organization: afterbuy
+title:
+  de: Abschaltung der Plattform nach Hinweisen auf einen Angriff
+  en: Platform shut down after indications of an attack
+summary:
+  de: >-
+    Der Software-Anbieter Afterbuy aus Krefeld schaltete am 17. Dezember 2026
+    gegen 9:30 Uhr seine Systeme nach Hinweisen auf einen Angriff vorsorglich
+    ab. Nach Berichten von onlinemarktplatz.de war dadurch der automatische
+    Import von Marktplatzbestellungen und der Bestandsabgleich unterbrochen;
+    auch Forum und Ticketsystem fielen aus. Afterbuy erklärte auf seiner
+    Statusseite, die Systeme schrittweise wiederherzustellen und vor der
+    Freigabe zu prüfen. Ob Kundendaten betroffen sind, war laut Bericht noch
+    offen.
+  en: >-
+    The software provider Afterbuy from Krefeld shut down its systems as a
+    precaution at about 9:30 on 17 December 2026 after indications of an
+    attack. According to onlinemarktplatz.de, this interrupted the automatic
+    import of marketplace orders and the stock synchronization; the forum and
+    the ticket system also failed. Afterbuy stated on its status page that it
+    was restoring the systems step by step and checking them before release.
+    According to the report, it was still open whether customer data is
+    affected.
+disclosedOn: "2026-12-17"
+attackTypes: [other]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Quelle spricht von Hinweisen auf einen Angriff, nicht von einem
+      bestätigten Angriff. Art des Angriffs, Zeitpunkt und Datenabfluss nennt
+      sie nicht; einen Termin für die volle Verfügbarkeit gab es zum Stand
+      vom 18. Dezember 2026 nicht. Die Angaben zur Statusseite stammen aus dem
+      Medienbericht, die Statusseite selbst war nicht abrufbar.
+    en: >-
+      The source speaks of indications of an attack, not of a confirmed
+      attack. It does not state the type of attack, the time or any data
+      exfiltration; as of 18 December 2026 there was no date for full
+      availability. The information on the status page comes from the media
+      report; the status page itself could not be accessed.
+sources:
+  - title: "Afterbuy-Ausfall unterbricht Bestellimport und Bestandsabgleich"
+    publisher: onlinemarktplatz.de
+    url: https://onlinemarktplatz.de/298040/afterbuy-ausfall-2026/
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-20"
+reviewedAt: "2026-12-20"

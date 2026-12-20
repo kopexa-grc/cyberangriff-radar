@@ -1,0 +1,60 @@
+id: 2026-12-17-fotocommunity
+organization: fotocommunity
+title:
+  de: Unbefugter Zugriff auf Mitglieder- und Kundendaten
+  en: Unauthorized access to member and customer data
+summary:
+  de: >-
+    Die fotocommunity teilte am 17. Dezember 2026 mit, dass Angreifer in der
+    Nacht vom 15. auf den 16. Dezember unbefugt auf das System zugegriffen
+    haben, in dem Kundendaten und Mitgliedschaften verwaltet werden. Nach
+    Angaben des Unternehmens können Name, Benutzername, E-Mail- und
+    Postadresse, Mitgliedschaftsdaten sowie als Hashwerte gespeicherte
+    Passwörter betroffen sein; bei wenigen per Lastschrift zahlenden
+    Mitgliedern auch die IBAN. Das Unternehmen schaltete die Plattform ab,
+    setzte die Passwörter aller Mitglieder zurück, meldete den Vorfall der
+    Datenschutzaufsicht und erstattete Anzeige beim LKA Nordrhein-Westfalen.
+  en: >-
+    On 17 December 2026, fotocommunity announced that attackers had gained
+    unauthorized access in the night from 15 to 16 December to the system in
+    which customer data and memberships are managed. According to the company,
+    name, username, email and postal address, membership data and passwords
+    stored as hash values may be affected; for a few members paying by direct
+    debit, also the IBAN. The company took the platform offline, reset the
+    passwords of all members, reported the incident to the data protection
+    authority and filed a complaint with the LKA North Rhine-Westphalia.
+disclosedOn: "2026-12-17"
+occurred:
+  from: "2026-12-15"
+  to: "2026-12-16"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen kann nicht feststellen, ob Daten tatsächlich abgerufen
+      wurden; der Umfang des Zugriffs wird forensisch untersucht. Die Zahl
+      der betroffenen Konten und Mitglieder nennt die Mitteilung nicht.
+      Kreditkarten- und PayPal-Daten, Fotos und Nachrichten sind nach
+      Angaben des Unternehmens nicht betroffen.
+    en: >-
+      The company cannot determine whether data was actually retrieved; the
+      extent of the access is being investigated forensically. The notice
+      does not state the number of affected accounts or members. According to
+      the company, credit card and PayPal data, photos and messages are not
+      affected.
+sources:
+  - title: "Informationen zum Sicherheitsvorfall"
+    publisher: fotocommunity
+    url: https://news.fotocommunity.de/informationen-zum-sicherheitsvorfall/
+    kind: organization
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-20"
+  - title: "fotocommunity: Cyberangriff auf Kundendaten und Bankdaten"
+    publisher: Retail-News.de
+    url: https://retail-news.de/fotocommunity-cyberangriff-kundendaten-bankdaten/
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-20"
+reviewedAt: "2026-12-20"

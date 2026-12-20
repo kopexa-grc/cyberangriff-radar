@@ -1,0 +1,54 @@
+id: 2026-12-17-sig
+organization: sig
+title:
+  de: Diebstahl von Kundendaten über einen Online-Service
+  en: Theft of customer data via an online service
+summary:
+  de: >-
+    Die Services industriels de Genève (SIG) wurden nach Angaben der
+    Nachrichtenagentur Keystone-ATS vom 17. Dezember 2026 Opfer eines
+    Diebstahls von Kundendaten über einen Online-Service. Nach Angaben des
+    Unternehmens wurden Kunden- und Vertragsnummern, Post- und
+    E-Mail-Adressen, Namen und Telefonnummern entwendet, Bankdaten und
+    Passwörter nicht. Das Unternehmen sperrte den Zugang, schaltete das
+    Formular vorübergehend ab und informierte die betroffenen Kunden per
+    E-Mail. Ein betrügerischer Gebrauch der Daten wurde bislang nicht
+    festgestellt.
+  en: >-
+    According to a Keystone-ATS report of 17 December 2026, Services
+    industriels de Genève (SIG) fell victim to the theft of customer data via
+    an online service. According to the company, customer and contract
+    numbers, postal and email addresses, names and phone numbers were stolen,
+    but no bank details or passwords. The company blocked access, temporarily
+    disabled the form and informed the affected customers by email. No
+    fraudulent use of the data has been detected so far.
+disclosedOn: "2026-12-17"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden nennen die Quellen nicht. Die Angaben
+      des Unternehmens stammen aus Berichten von Keystone-ATS bzw.
+      Keystone-SDA; eine Mitteilung des Unternehmens selbst war nicht
+      abrufbar. Der genaue Tag des Vorfalls ist nicht belegt.
+    en: >-
+      The sources do not state the number of affected customers. The
+      company's statements come from Keystone-ATS and Keystone-SDA reports; a
+      statement by the company itself could not be accessed. The exact day of
+      the incident is not documented.
+sources:
+  - title: "Genève: les SIG victimes d'un vol de données de clients"
+    publisher: La Télé (Keystone-ATS)
+    url: https://latele.ch/articles/geneve-les-sig-victimes-d-un-vol-de-donnees-de-clients
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-20"
+  - title: "Geneva SIG falls victim to a customer data breach"
+    publisher: Swissinfo (Keystone-SDA)
+    url: https://www.swissinfo.ch/eng/various/geneva-sig-falls-victim-to-a-customer-data-breach/92562402
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-20"
+reviewedAt: "2026-12-20"

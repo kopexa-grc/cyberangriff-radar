@@ -1,0 +1,99 @@
+id: 2026-12-17-aleno
+organization: aleno
+title:
+  de: Datenabfluss beim Reservationssystem aleno und Phishing im Namen von Restaurants
+  en: Data leak at the reservation system aleno and phishing in the name of restaurants
+summary:
+  de: >-
+    Am 17. Dezember 2026 wurde bekannt, dass Unbekannte beim Schweizer
+    Reservationsanbieter aleno auf Reservationsinformationen und Kontaktdaten
+    von Gästen zugegriffen haben. Mit den E-Mail-Adressen verschickten sie
+    Phishing-Nachrichten im Namen von Partnerrestaurants, die Gäste zur
+    erneuten Bestätigung einer Reservation per Link und zur Eingabe von
+    Kreditkartendaten aufforderten. Nach Angaben von aleno war der Angriff
+    KI-basiert, die Sicherheitslücke ist geschlossen, und nach derzeitigem
+    Erkenntnisstand wurden keine Kreditkartendaten aus dem System entwendet.
+    aleno informierte Datenschutzbehörden und das Bundesamt für Cybersicherheit
+    und zog externe Forensik-Spezialisten bei. Mehrere Restaurants und
+    Betriebe warnten ihre Gäste.
+  en: >-
+    On 17 December 2026 it became known that unknown parties had accessed
+    reservation information and contact data of guests at the Swiss
+    reservation provider aleno. Using the email addresses, they sent phishing
+    messages in the name of partner restaurants asking guests to re-confirm a
+    reservation via a link and to enter credit card details. According to
+    aleno, the attack was AI-based, the security gap has been closed, and as
+    far as currently known no credit card data was taken from the system.
+    aleno informed data protection authorities and the Federal Office for
+    Cybersecurity and brought in external forensic specialists. Several
+    restaurants and businesses warned their guests.
+disclosedOn: "2026-12-17"
+occurred:
+  from: "2026-12-11"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Restaurants und Gäste nennen die Quellen nicht;
+      die rund 2.300 Betriebe sind die Kundenzahl von aleno, keine Angabe zur
+      Betroffenheit. Den 11. Dezember 2026 als Tag des unbefugten Zugriffs
+      nennt Grill Royal laut tageskarte.io; aleno selbst nennt keinen
+      Zeitpunkt. Die Aussagen von aleno stammen aus Medienberichten; eine
+      eigene Mitteilung von aleno war nicht abrufbar. Genannte Kunden sind
+      Betriebe, die ihre Gäste nach Berichten gewarnt haben (Grill Royal in
+      Berlin, Kronenhalle in Zürich, Betriebe des KKL Luzern und des EV Zug);
+      weitere in den Berichten genannte Betriebe sind hier nicht einzeln
+      aufgeführt.
+    en: >-
+      The sources do not state the number of affected restaurants and guests;
+      the roughly 2,300 businesses are aleno's customer count, not a figure on
+      those affected. According to tageskarte.io, Grill Royal gives 11
+      December 2026 as the day of the unauthorized access; aleno itself gives
+      no time. aleno's statements come from media reports; a statement
+      published by aleno itself could not be accessed. The customers listed are
+      businesses that, according to reports, warned their guests (Grill Royal
+      in Berlin, Kronenhalle in Zurich, businesses of KKL Luzern and EV Zug);
+      further businesses named in the reports are not listed individually here.
+related:
+  - organization: grill-royal
+    role: customer
+  - organization: kronenhalle
+    role: customer
+  - organization: kkl-luzern
+    role: customer
+  - organization: ev-zug
+    role: customer
+sources:
+  - title: "Aleno gehackt: Reservationssystem von Restaurants Opfer eines Cyberangriffs"
+    publisher: 20 Minuten
+    url: https://www.20min.ch/story/cyberangriff-achtung-betrugsfalle-gastro-reservationssystem-gehackt-103686923
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-20"
+  - title: "Mega-Cyberangriff auf Restaurants in der ganzen Schweiz"
+    publisher: Blick
+    url: https://www.blick.ch/wirtschaft/mega-cyberangriff-auf-restaurants-in-der-ganzen-schweiz/z7hx4rp
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-20"
+  - title: "Hackerangriff auf Aleno: KKL, EVZ und viele Restaurants betroffen"
+    publisher: Luzerner Zeitung
+    url: https://www.luzernerzeitung.ch/zentralschweiz/kanton-luzern/hackerangriff-auf-aleno-trifft-kkl-evz-und-viele-restaurants-ld.4286600
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-20"
+  - title: "Cyberangriff auf Gastro-Reservationssystem Aleno"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/cyberangriff-auf-gastro-reservationssystem-aleno-20261218
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-20"
+  - title: "Cyber-Angriff auf aleno – Grill Royal und Tantris warnen ihre Gäste"
+    publisher: tageskarte.io
+    url: https://www.tageskarte.io/gastronomie/detail/cyber-angriff-auf-aleno-grill-royal-und-tantris-warnen-ihre-gaeste.html
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-20"
+reviewedAt: "2026-12-20"

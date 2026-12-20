@@ -1,0 +1,72 @@
+id: 2026-12-16-aea-dr-gueldener
+organization: aea-dr-gueldener
+title:
+  de: Unbefugter Zugriff auf das Praxisportal der Abrechnungszentren der Dr.-Güldener-Gruppe
+  en: Unauthorized access to the practice portal of the billing centers of the Dr. Güldener group
+summary:
+  de: >-
+    Das Apotheken- und Ärzte-Abrechnungszentrum Dr. Güldener (AÄA) teilte mit,
+    dass es am Morgen des 10. Dezember einen Cybersicherheitsvorfall
+    festgestellt hat. Nach Angaben der Unternehmen verschafften sich Unbefugte
+    Zugang zum gemeinsam genutzten Praxisportal und riefen Patienten- und
+    Abrechnungsdaten ab. Neben dem AÄA sind die Abrechnungszentren DZR und ABZ
+    betroffen. Möglich sind Name, Anschrift, Geburtsdatum und Angaben zu
+    abgerechneten Leistungen; Bankdaten sind nach bisherigem Stand nicht
+    betroffen. Die Unternehmen informierten die Behörden und zogen externe
+    Fachleute hinzu.
+  en: >-
+    The Apotheken- und Ärzte-Abrechnungszentrum Dr. Güldener (AÄA) stated that
+    it detected a cybersecurity incident on the morning of 10 December.
+    According to the companies, unauthorized persons gained access to the
+    jointly used practice portal and retrieved patient and billing data. Besides
+    AÄA, the billing centers DZR and ABZ are affected. Name, address, date of
+    birth and details of billed services may be involved; according to current
+    knowledge, bank data is not affected. The companies informed the
+    authorities and brought in external experts.
+disclosedOn: "2026-12-16"
+occurred:
+  from: "2026-12-10"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Unternehmen nennen Daten von rund 730.000 Rechnungen und rund 6.600
+      Kunden; die Zahlen sind gerundet, und eine Zahl betroffener Patienten
+      nennen sie nicht. Der 10. Dezember ist der Tag der Feststellung. Nach
+      Angaben der Unternehmen gibt es bisher keine Hinweise auf eine
+      Veröffentlichung oder einen Missbrauch der Daten. Das Datum der eigenen
+      Mitteilung ist auf der Seite nicht angegeben; der 16. Dezember 2026 ist
+      der Tag des frühesten gefundenen Medienberichts.
+    en: >-
+      The companies state data from about 730,000 invoices and about 6,600
+      customers; the figures are rounded, and they give no number of affected
+      patients. 10 December is the day of detection. According to the
+      companies, there is so far no evidence that the data was published or
+      misused. The page with the company's own notice does not show its date;
+      16 December 2026 is the day of the earliest media report found.
+related:
+  - organization: dzr
+    role: partner
+  - organization: abz-zahnaerztliches-rechenzentrum-bayern
+    role: partner
+sources:
+  - title: "Wichtige Information"
+    publisher: Apotheken- und Ärzte-Abrechnungszentrum Dr. Güldener
+    url: https://www.apotheken-aerzte.de/wichtige-information
+    kind: organization
+    accessedOn: "2026-12-20"
+  - title: "Cyberangriff auf Dr. Güldener"
+    publisher: APOTHEKE ADHOC
+    url: https://www.apotheke-adhoc.de/nachrichten/detail/markt/cyberangriff-auf-dr-gueldener/
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-20"
+  - title: "Datenabfluss bei DZR und ABZ: Infos für Zahnarztpraxen"
+    publisher: dental-wirtschaft.de
+    url: https://www.dental-wirtschaft.de/news/cyberangriff-auf-dr-gueldener-gruppe
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-20"
+reviewedAt: "2026-12-20"
