@@ -1,0 +1,60 @@
+id: 2026-12-22-dallmayr
+organization: dallmayr
+title:
+  de: Zugriff auf Daten des Dallmayr Vorteilsprogramms bei einem Dienstleister
+  en: Access to Dallmayr loyalty programme data at a service provider
+summary:
+  de: >-
+    Das Münchner Delikatessenhaus Dallmayr informierte Teilnehmer seines
+    Vorteilsprogramms am 22. Dezember 2026 per E-Mail über einen
+    Sicherheitsvorfall bei dem externen Dienstleister, der die technische
+    Plattform des Programms betreibt. Nach dem Schreiben, das ein Leser von
+    Borns IT- und Windows-Blog im Wortlaut wiedergab, stellte der
+    Dienstleister am 19. Dezember 2026 einen unbefugten Zugriff fest, bei dem
+    Daten kopiert wurden, und sperrte die Plattform noch am selben Tag.
+    Betroffen sein können Kundenkartennummer, Name, E-Mail-Adresse,
+    Postanschrift, Geburtsdatum, Telefonnummer und Geschlecht sowie Angaben
+    zu Programmstatus, Coupons und Einkäufen. Bank- und Kreditkartendaten
+    sowie die Passwörter für Online-Shop und App sind nach dem Schreiben nicht
+    betroffen.
+  en: >-
+    The Munich delicatessen house Dallmayr informed members of its loyalty
+    programme by email on 22 December 2026 about a security incident at the
+    external service provider that operates the programme's technical
+    platform. According to the letter, which a reader of Borns IT- und
+    Windows-Blog reproduced verbatim, the provider detected unauthorized
+    access on 19 December 2026 in which data was copied, and blocked the
+    platform the same day. Loyalty card number, name, email address, postal
+    address, date of birth, phone number and gender as well as details on
+    programme status, coupons and purchases may be affected. Bank and credit
+    card data and the passwords for the online shop and the app are not
+    affected, the letter says.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-12-19"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Das Schreiben nennt den Dienstleister nicht, und eine öffentliche
+      Mitteilung von Dallmayr liegt nicht vor. Datum und Ablauf decken sich
+      mit dem Vorfall bei Convercus, der am 19. Dezember 2026 einen
+      unbefugten Zugriff auf seine Loyalty-Plattform feststellte; bestätigt
+      ist der Zusammenhang nicht.
+    en: >-
+      The letter does not name the service provider, and there is no public
+      statement from Dallmayr. Date and sequence match the incident at
+      Convercus, which detected unauthorized access to its loyalty platform
+      on 19 December 2026; the connection is not confirmed.
+sources:
+  - title: "Sicherheits-News - Sammelbeitrag zum 22.12.2026"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/22/sicherheits-news-sammelbeitrag-zum-22-12-2026/
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

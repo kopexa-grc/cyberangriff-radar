@@ -1,0 +1,76 @@
+id: 2026-12-23-cleverreach
+organization: cleverreach
+title:
+  de: Unbefugter Zugriff auf Systeme des Newsletter-Dienstes CleverReach
+  en: Unauthorized access to systems of the newsletter service CleverReach
+summary:
+  de: >-
+    Der Newsletter-Dienst CleverReach aus Rastede informierte seine Kunden am
+    23. Dezember 2026 über einen Sicherheitsvorfall. Nach Angaben des
+    Unternehmens nutzten unbefugte Dritte in der Nacht zum 22. Dezember 2026
+    eine bis dahin unbekannte Sicherheitslücke aus und verschafften sich
+    kurzfristig Zugriff auf einen Teil der Systeme. Betroffen sind laut
+    Hilfeseite Benutzernamen, E-Mail-Adressen der Benutzer, postalische
+    Adresse, Telefonnummer und das verschlüsselte Passwort sowie
+    DKIM-Schlüssel und OAuth-Tokens der REST-API. Kreditkartendaten,
+    PayPal-Daten, SEPA-Mandate und Trackingdaten sind nach Unternehmensangaben
+    nicht betroffen. CleverReach löschte alle OAuth-Tokens, setzte den Versand
+    für einige Accounts vorübergehend aus, meldete den Vorfall der
+    Datenschutzaufsicht und erstattete Anzeige beim Landeskriminalamt
+    Niedersachsen.
+  en: >-
+    The newsletter service CleverReach, based in Rastede, informed its
+    customers on 23 December 2026 about a security incident. According to the
+    company, unauthorized third parties exploited a previously unknown
+    vulnerability in the night leading to 22 December 2026 and briefly gained
+    access to part of its systems. According to the help page, user names,
+    user email addresses, postal address, phone number and the encrypted
+    password are affected, as are DKIM keys and OAuth tokens of the REST API.
+    Credit card data, PayPal data, SEPA mandates and tracking data are not
+    affected, the company says. CleverReach deleted all OAuth tokens,
+    temporarily suspended sending for some accounts, reported the incident to
+    the data protection authority and filed a complaint with the State
+    Criminal Police Office of Lower Saxony.
+disclosedOn: "2026-12-23"
+occurred:
+  from: "2026-12-21"
+  to: "2026-12-22"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Accounts nennt CleverReach nicht. Nach einem
+      Bericht von wortfilter.de heißt es in der Kundenmail zusätzlich, die
+      E-Mail-Adressen aller Empfänger im Account seien betroffen; die
+      öffentliche Hilfeseite führt die Empfängeradressen mit Stand 23.
+      Dezember 2026 nicht auf. Über den CleverReach-Account des GOP
+      Varieté-Theaters Münster wurden in derselben Nacht gefälschte
+      Netflix-Mails verschickt.
+    en: >-
+      CleverReach does not state the number of affected accounts. According
+      to a report by wortfilter.de, the customer email additionally says that
+      the email addresses of all recipients in the account are affected; as
+      of 23 December 2026 the public help page does not list recipient
+      addresses. Fake Netflix emails were sent through the CleverReach
+      account of GOP Varieté-Theater Münster in the same night.
+related:
+  - organization: gop-variete-muenster
+    role: customer
+sources:
+  - title: "Wichtige Informationen zu einem Sicherheitsvorfall"
+    publisher: CleverReach GmbH & Co. KG
+    url: https://support.cleverreach.com/hc/de/articles/42002378710930
+    kind: organization
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-23"
+  - title: "CleverReach Datenleck: Angriff trifft Newsletter-Adressen"
+    publisher: wortfilter.de
+    url: https://wortfilter.de/cleverreach-datenleck/
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

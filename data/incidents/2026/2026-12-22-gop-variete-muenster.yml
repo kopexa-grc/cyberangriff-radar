@@ -1,0 +1,66 @@
+id: 2026-12-22-gop-variete-muenster
+organization: gop-variete-muenster
+title:
+  de: Gefälschte Netflix-Mails über den Newsletter-Account des GOP Varieté Münster
+  en: Fake Netflix emails sent through the newsletter account of GOP Varieté Münster
+summary:
+  de: >-
+    Über den Newsletter-Account des GOP Varieté-Theaters Münster beim
+    Dienstleister CleverReach wurden in der Nacht zum 22. Dezember 2026
+    gefälschte E-Mails zu einer angeblichen Netflix-Verlängerung an Gäste des
+    Theaters verschickt. Das Theater bestätigte auf seiner Website, dass der
+    Newsletter-Account bei CleverReach gehackt wurde und gefälschte E-Mails
+    unter der Absenderadresse des Hauses im Umlauf sind. Die eigenen Systeme
+    sind nach Angaben des Theaters nicht betroffen. CleverReach meldete für
+    dieselbe Nacht einen unbefugten Zugriff auf einen Teil seiner Systeme.
+  en: >-
+    In the night leading to 22 December 2026, fake emails about an alleged
+    Netflix renewal were sent to guests of GOP Varieté-Theater Münster
+    through the theatre's newsletter account at the service provider
+    CleverReach. The theatre confirmed on its website that the newsletter
+    account at CleverReach was hacked and that fake emails are circulating
+    under the house's sender address. According to the theatre, its own
+    systems are not affected. CleverReach reported unauthorized access to
+    part of its systems for the same night.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-12-21"
+  to: "2026-12-22"
+attackTypes: [account-takeover, fraud]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: false
+  operationsDisrupted: false
+  note:
+    de: >-
+      Nach einem Bericht von wortfilter.de ging die gefälschte E-Mail am 21.
+      Dezember 2026 gegen 23:41 Uhr raus. Ob die Empfängeradressen des
+      Theaters kopiert wurden, sagt das Haus nicht.
+    en: >-
+      According to a report by wortfilter.de, the fake email went out on 21
+      December 2026 at around 23:41. The theatre does not say whether its
+      recipient addresses were copied.
+related:
+  - organization: cleverreach
+    role: supplier
+sources:
+  - title: "Wichtiger Hinweis zu unserem Newsletter"
+    publisher: GOP Varieté-Theater Münster
+    url: https://www.variete.de/muenster
+    kind: organization
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-23"
+  - title: "CleverReach Datenleck: Angriff trifft Newsletter-Adressen"
+    publisher: wortfilter.de
+    url: https://wortfilter.de/cleverreach-datenleck/
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-23"
+  - title: "Sicherheits-News - Sammelbeitrag zum 22.12.2026"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/22/sicherheits-news-sammelbeitrag-zum-22-12-2026/
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"
