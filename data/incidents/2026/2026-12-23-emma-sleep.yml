@@ -1,0 +1,52 @@
+id: 2026-12-23-emma-sleep
+organization: emma-sleep
+title:
+  de: Abfluss von Kundendaten beim Bewertungsdienstleister Yotpo
+  en: Customer data taken at review service provider Yotpo
+summary:
+  de: >-
+    Der Frankfurter Matratzenhersteller Emma informierte Kunden per E-Mail
+    über den Sicherheitsvorfall beim Dienstleister Yotpo, den er für
+    Produktbewertungen einsetzt; ein Leser gab das Schreiben am 23. Dezember
+    2026 in Borns IT- und Windows-Blog wieder. Demnach hat sich ein
+    unbefugter Dritter Zugang zu internen Systemen von Yotpo verschafft und
+    dort gespeicherte Daten heruntergeladen, darunter Daten zu Bestellungen
+    bei Emma. Passwörter, Kreditkarten- und Bankdaten gibt Emma nach eigenen
+    Angaben nicht an Yotpo weiter. Das Unternehmen hat die
+    Datenschutzaufsicht informiert.
+  en: >-
+    The Frankfurt-based mattress maker Emma informed customers by email
+    about the security incident at Yotpo, a service provider it uses for
+    product reviews; a reader reproduced the letter in Borns IT- und
+    Windows-Blog on 23 December 2026. According to it, an unauthorized third
+    party gained access to Yotpo's internal systems and downloaded data
+    stored there, including data on orders placed with Emma. Emma says it
+    does not pass passwords, credit card or bank data to Yotpo. The company
+    has informed the data protection authority.
+disclosedOn: "2026-12-23"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Das Schreiben liegt nur als Wiedergabe in einem Leserkommentar vor;
+      eine öffentliche Mitteilung von Emma gibt es nicht. Die Zahl der
+      betroffenen Kunden ist nicht genannt.
+    en: >-
+      The letter is only available as reproduced in a reader comment; there
+      is no public statement from Emma. The number of affected customers is
+      not stated.
+related:
+  - organization: yotpo
+    role: supplier
+sources:
+  - title: "Sicherheits-News - Sammelbeitrag zum 23.12.2026 (Toom, Digicert, M365 etc.)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/23/sicherheits-news-sammelbeitrag-zum-23-12-2026-toom-digicert-m365-etc/#comment-275327
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

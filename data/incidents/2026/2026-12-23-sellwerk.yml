@@ -1,0 +1,50 @@
+id: 2026-12-23-sellwerk
+organization: sellwerk
+title:
+  de: Abfluss von Auftrags- und Rechnungsdaten bei einem Dienstleister von Sellwerk
+  en: Order and invoice data taken at a service provider of Sellwerk
+summary:
+  de: >-
+    Der Nürnberger Marketingdienstleister Sellwerk informierte Kunden per
+    E-Mail über einen gezielten Angriff auf einen seiner Dienstleister; ein
+    Leser gab das Schreiben am 23. Dezember 2026 in Borns IT- und
+    Windows-Blog wieder. Demnach sind Daten aus Auftrags- und Bestelldateien
+    einschließlich Rechnungen abgeflossen, darunter Ansprechpartner,
+    Firmenanschrift, E-Mail-Adressen, Telefonnummern, gebuchte Leistungen,
+    Vertragsvolumen und Vertragsstatus. Bankverbindungen, Steuernummern und
+    Zugangsdaten sind laut Schreiben nicht betroffen. Sellwerk hat externe
+    Fachleute hinzugezogen und die Aufsichtsbehörde informiert.
+  en: >-
+    The Nuremberg-based marketing service provider Sellwerk informed
+    customers by email about a targeted attack on one of its service
+    providers; a reader reproduced the letter in Borns IT- und Windows-Blog
+    on 23 December 2026. According to it, data from order files including
+    invoices was taken, among it contact persons, company addresses, email
+    addresses, telephone numbers, booked services, contract volume and
+    contract status. Bank details, tax numbers and login credentials are not
+    affected, the letter says. Sellwerk has brought in external experts and
+    informed the supervisory authority.
+disclosedOn: "2026-12-23"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Das Schreiben nennt den Dienstleister und den Zeitpunkt des Angriffs
+      nicht. Es liegt nur als Wiedergabe in einem Leserkommentar vor; eine
+      öffentliche Mitteilung von Sellwerk gibt es nicht.
+    en: >-
+      The letter names neither the service provider nor the time of the
+      attack. It is only available as reproduced in a reader comment; there
+      is no public statement from Sellwerk.
+sources:
+  - title: "Sicherheits-News - Sammelbeitrag zum 23.12.2026 (Toom, Digicert, M365 etc.)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/23/sicherheits-news-sammelbeitrag-zum-23-12-2026-toom-digicert-m365-etc/#comment-275334
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"
