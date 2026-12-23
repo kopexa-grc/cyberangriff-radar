@@ -1,0 +1,69 @@
+id: 2026-12-22-adler-modemaerkte
+organization: adler-modemaerkte
+title:
+  de: Zugriff auf Kundenkartendaten beim Dienstleister Convercus
+  en: Access to loyalty card data at service provider Convercus
+summary:
+  de: >-
+    Der Modehändler Adler Modemärkte informierte seine Kunden nach Art. 34
+    DSGVO über einen
+    Sicherheitsvorfall beim Dienstleister Convercus, der die Systeme für den
+    Betrieb der ADLER App bereitstellt. Nach der Mitteilung hatte ein
+    unbefugter Dritter vom 18. bis 19. Dezember 2026 Zugriff auf die
+    Plattform und konnte Daten von Kundenkartennutzern einsehen oder abrufen.
+    Betroffen sind insbesondere Name, Anschrift, E-Mail-Adresse,
+    Geburtsdatum, Geschlecht, zugewiesene und eingelöste Coupons sowie
+    Benutzerpasswörter, die in gehashter Form gespeichert waren. Der Zugriff
+    auf die Plattform aus dem Internet ist gesperrt, sämtliche
+    Benutzerpasswörter wurden zurückgesetzt, und der Vorfall wurde der
+    Datenschutzaufsicht gemeldet.
+  en: >-
+    The fashion retailer Adler Modemärkte informed its customers under Art. 34
+    GDPR about a
+    security incident at its service provider Convercus, which provides the
+    systems for operating the ADLER app. According to the notice, an
+    unauthorized third party had access to the platform from 18 to 19
+    December 2026 and was able to view or retrieve data of loyalty card
+    users. Affected are in particular name, address, email address, date of
+    birth, gender, assigned and redeemed coupons and user passwords, which
+    were stored in hashed form. Access to the platform from the internet is
+    blocked, all user passwords have been reset, and the incident has been
+    reported to the data protection authority.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-12-18"
+  to: "2026-12-19"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Kunden nennt das Unternehmen nicht. Die
+      Mitteilung auf der Website wurde am 23. Dezember 2026 veröffentlicht;
+      ein Leser von Borns IT- und Windows-Blog berichtete bereits am 22.
+      Dezember 2026 von einer entsprechenden Kunden-E-Mail.
+    en: >-
+      The company does not state the number of affected customers. The
+      notice on the website was published on 23 December 2026; a reader of
+      Borns IT- und Windows-Blog reported a corresponding customer email as
+      early as 22 December 2026.
+related:
+  - organization: convercus
+    role: supplier
+sources:
+  - title: "ADLER App Sicherheitsvorfall"
+    publisher: Adler Modemärkte GmbH
+    url: https://adler.de/adler-app-sicherheitsvorfall/
+    kind: organization
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-23"
+  - title: "Sicherheits-News - Sammelbeitrag zum 22.12.2026"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/22/sicherheits-news-sammelbeitrag-zum-22-12-2026/
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

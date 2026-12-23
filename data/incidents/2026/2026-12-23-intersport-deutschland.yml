@@ -1,0 +1,69 @@
+id: 2026-12-23-intersport-deutschland
+organization: intersport-deutschland
+title:
+  de: Daten von INTERSPORT CLUB-Mitgliedern bei einem Dienstleister kopiert
+  en: Data of INTERSPORT CLUB members copied at a service provider
+summary:
+  de: >-
+    Der Sporthändler Intersport informierte Mitglieder seines Kundenprogramms
+    INTERSPORT CLUB per E-Mail über einen Cyberangriff auf einen technischen
+    Dienstleister; it-daily.net, dem die E-Mail vorliegt, berichtete am 23.
+    Dezember 2026. Nach aktuellem Kenntnisstand kopierten Unbefugte Name,
+    Anschrift, E-Mail-Adresse, Geburtsdatum, Telefonnummer und Geschlecht,
+    soweit Mitglieder sie hinterlegt hatten. Vorsorglich geht das Unternehmen
+    davon aus, dass auch Kundennummer, Punktestand sowie Angaben zu
+    Transaktionen und zur Mitgliedschaft betroffen sein können. Die Konten
+    im Onlineshop sind nach Angaben von Intersport getrennt und nicht
+    betroffen. Die CLUB-Plattform ist vorsorglich gesperrt; Punkte lassen
+    sich derzeit weder sammeln noch einlösen.
+  en: >-
+    The sports retailer Intersport informed members of its customer
+    programme INTERSPORT CLUB by email about a cyberattack on a technical
+    service provider; it-daily.net, which has the email, reported on 23
+    December 2026. According to current knowledge, unauthorized persons
+    copied name, address, email address, date of birth, telephone number and
+    gender, where members had provided them. As a precaution, the company
+    assumes that customer number, points balance and details of transactions
+    and membership may also be affected. According to Intersport, the
+    accounts in the online shop are separate and not affected. The CLUB
+    platform has been locked as a precaution; points can currently neither
+    be collected nor redeemed.
+disclosedOn: "2026-12-23"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Intersport nennt weder den Dienstleister noch den Zeitpunkt des
+      Angriffs oder die Zahl der betroffenen Mitglieder. Laut t-online, das
+      sich auf die Lebensmittel Zeitung und einen Eintrag bei
+      security-incidents.de beruft, handelt es sich um den Münchner Anbieter
+      Convercus, der am 19. Dezember 2026 einen unbefugten Zugriff auf seine
+      Loyalty-Plattform feststellte; weder Intersport noch Convercus haben
+      das bestätigt. Passwörter sind nach Auskunft des Dienstleisters nicht
+      betroffen.
+    en: >-
+      Intersport names neither the service provider nor the time of the
+      attack nor the number of members affected. According to t-online, which
+      cites Lebensmittel Zeitung and an entry on security-incidents.de, the
+      provider is the Munich-based company Convercus, which detected
+      unauthorized access to its loyalty platform on 19 December 2026;
+      neither Intersport nor Convercus has confirmed this. According to the
+      service provider, passwords are not affected.
+sources:
+  - title: "Intersport: Kundendaten bei Hackerangriff kopiert"
+    publisher: it-daily.net
+    url: https://www.it-daily.net/shortnews/intersport-hackerangriff-kopiert
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-23"
+  - title: "Datenleck trifft Toom, Obi, Euronics und Intersport"
+    publisher: t-online
+    url: https://www.t-online.de/digital/aktuelles/id_101590788/cyber-angriff-datenleck-trifft-toom-obi-euronics-und-intersport.html
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

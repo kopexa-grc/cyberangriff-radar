@@ -1,0 +1,103 @@
+id: 2026-12-19-convercus
+organization: convercus
+title:
+  de: Unbefugter Zugriff auf die Loyalty-Plattform von Convercus
+  en: Unauthorized access to the Convercus loyalty platform
+summary:
+  de: >-
+    Die Münchner Convercus GmbH, die als Auftragsverarbeiter eine Plattform
+    für Kundenprogramme von Handelsunternehmen betreibt, stellte nach eigenen
+    Angaben am 19. Dezember 2026 einen unbefugten Zugriff auf Systeme ihrer
+    Loyalty-Plattform fest. Nach derzeitigem Stand der Untersuchungen wurden
+    dabei Daten kopiert. Das Unternehmen sperrte die Plattform am selben Tag
+    und meldete den Sicherheitsvorfall auf seiner Statusseite; am 23. Dezember
+    2026 war die Produktionsumgebung dort weiterhin als nicht verfügbar
+    ausgewiesen. Convercus informierte nach eigenen Angaben die betroffenen
+    Auftraggeber ab dem 19. Dezember und äußert sich nicht zu einzelnen
+    Kunden. Adler Modemärkte und Modepark Röther nennen Convercus in ihren
+    Kundeninformationen als Dienstleister; danach hatte ein unbefugter
+    Dritter vom 18. bis 19. Dezember 2026 Zugriff auf die Plattform.
+  en: >-
+    Munich-based Convercus GmbH, which operates a platform for the customer
+    programmes of retail companies as a data processor, says it detected
+    unauthorized access to systems of its loyalty platform on 19 December
+    2026. According to the current state of the investigation, data was
+    copied. The company locked the platform on the same day and reported the
+    security incident on its status page; on 23 December 2026 the production
+    environment was still shown there as unavailable. Convercus says it
+    informed the affected clients from 19 December onwards and does not
+    comment on individual clients. Adler Modemärkte and Modepark Röther name
+    Convercus as their service provider in their customer notices; according
+    to these, an unauthorized third party had access to the platform from 18
+    to 19 December 2026.
+disclosedOn: "2026-12-19"
+occurred:
+  from: "2026-12-18"
+  to: "2026-12-19"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Convercus nennt weder die betroffenen Auftraggeber noch die Art der
+      kopierten Daten oder die Zahl der Betroffenen; die technische Bewertung
+      durch externe Sicherheitsexperten dauert an. Den Zeitraum des Zugriffs
+      nennen die Kundeninformationen von Adler Modemärkte und Modepark Röther,
+      nicht Convercus selbst. t-online berichtete am 23. Dezember 2026 unter
+      Berufung auf die Lebensmittel Zeitung und einen Eintrag bei
+      security-incidents.de, dass auch toom, OBI, Euronics und Intersport
+      betroffen seien; diese Unternehmen nennen ihren Dienstleister nicht
+      öffentlich.
+    en: >-
+      Convercus names neither the affected clients nor the kind of data
+      copied nor the number of people affected; the technical assessment by
+      external security experts is ongoing. The period of access is stated in
+      the customer notices of Adler Modemärkte and Modepark Röther, not by
+      Convercus itself. t-online reported on 23 December 2026, citing
+      Lebensmittel Zeitung and an entry on security-incidents.de, that toom,
+      OBI, Euronics and Intersport are affected as well; these companies do
+      not name their service provider publicly.
+related:
+  - organization: adler-modemaerkte
+    role: customer
+  - organization: modepark-roether
+    role: customer
+sources:
+  - title: "Aktuelle Information zu einem Sicherheitsvorfall"
+    publisher: Convercus GmbH
+    url: https://www.convercus.com/news/aktuelle-sicherheitsinformation
+    kind: organization
+    accessedOn: "2026-12-23"
+  - title: "Platform Access Temporarily Suspended"
+    publisher: Convercus GmbH
+    url: https://status.convercus.io/
+    kind: organization
+    publishedOn: "2026-12-19"
+    accessedOn: "2026-12-23"
+  - title: "ADLER App Sicherheitsvorfall"
+    publisher: Adler Modemärkte GmbH
+    url: https://adler.de/adler-app-sicherheitsvorfall/
+    kind: related-party
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-23"
+  - title: "MODEPARK RÖTHER App: Sicherheitsvorfall & Datenschutz"
+    publisher: Modepark Röther
+    url: https://modepark.de/modepark-roether-app-sicherheitsvorfall/
+    kind: related-party
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-23"
+  - title: "Datenleck trifft Toom, Obi, Euronics und Intersport"
+    publisher: t-online
+    url: https://www.t-online.de/digital/aktuelles/id_101590788/cyber-angriff-datenleck-trifft-toom-obi-euronics-und-intersport.html
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-23"
+  - title: "Convercus Sicherheitsvorfall: Kundenbindungsplattform seit Tagen außer Betrieb"
+    publisher: Rohtext
+    url: https://rohtext.de/news/convercus-sicherheitsvorfall
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

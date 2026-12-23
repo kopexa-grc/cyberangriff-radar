@@ -1,0 +1,79 @@
+id: 2026-12-08-euserv
+organization: euserv
+title:
+  de: Unbefugter Zugriff auf die Webserver-Infrastruktur von EUserv
+  en: Unauthorized access to EUserv's web server infrastructure
+summary:
+  de: >-
+    Der Hosting-Anbieter EUserv aus Jena meldete am 8. Dezember 2026 auf
+    seiner Statusseite ein Sicherheitsproblem, das zu einem größeren Vorfall
+    mit Teilausfall seiner Dienste geführt habe; als Beginn nennt er den
+    25. November und den 3. Dezember 2026. Nach einer Meldung des Anbieters
+    an einen betroffenen Kunden, die Borns IT- und Windows-Blog am
+    23. Dezember 2026 wiedergab, verschafften sich Unbefugte im Zeitraum um
+    den 25. November bis 3. Dezember Zugang zu Servern der
+    Webserver-Infrastruktur. Webserver und Kundenwebseiten,
+    Domain-Weiterleitungen, Datenbanken, das Kundencenter und die eigenen
+    Webseiten wurden offline genommen. Als Ursache nennt der Anbieter nach
+    aktuellem Stand die im Oktober 2026 bekannt gewordene Sicherheitslücke
+    PHP2shell; zu einem Datenverlust kam es nach seinen Angaben zu keiner
+    Zeit.
+  en: >-
+    The hosting provider EUserv from Jena reported a security issue on its
+    status page on 8 December 2026 that it says led to a major incident with
+    a partial outage of its services; it gives 25 November and 3 December
+    2026 as the start. According to a notice from the provider to an affected
+    customer, which Born's IT and Windows blog reproduced on 23 December
+    2026, unauthorized persons gained access to servers of the web server
+    infrastructure in the period around 25 November to 3 December. Web
+    servers and customer websites, domain forwardings, databases, the
+    customer centre and the provider's own websites were taken offline. As
+    the cause the provider names, as things stand, the PHP2shell
+    vulnerability that became known in October 2026; according to the
+    provider, there was no data loss at any time.
+disclosedOn: "2026-12-08"
+occurred:
+  from: "2026-11-25"
+  to: "2026-12-03"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut Statusseite waren alle Webspace-Angebote außer PHP 8.5,
+      Domain-Weiterleitungen, Control Panels, Webmail, weitere Dienste wie
+      CIFS/WebDAV und die eigenen Websites betroffen; die Control Panels
+      liefen am 13. Dezember 2026 mit Einschränkungen wieder,
+      Domain-Weiterleitungen blieben aus Sicherheitsgründen inaktiv.
+      Dedizierte und virtuelle Server sowie der DNS-Dienst waren laut der von
+      Born wiedergegebenen Meldung nicht betroffen. EUserv bietet demnach
+      keine PHP-Versionen unter 8.5 mehr an und stellte bestehende
+      Webspace-Accounts auf PHP 8.5 um. Die Statusseite selbst spricht von
+      einem Sicherheitsproblem und beschreibt den unbefugten Zugriff nicht.
+    en: >-
+      According to the status page, all webspace offers except PHP 8.5,
+      domain forwardings, control panels, webmail, further services such as
+      CIFS/WebDAV and the provider's own websites were affected; the control
+      panels were running again with restrictions on 13 December 2026, while
+      domain forwardings remained inactive for security reasons. According to
+      the notice reproduced by Born, dedicated and virtual servers and the
+      DNS service were not affected. According to that notice, EUserv no
+      longer offers PHP versions below 8.5 and moved existing webspace
+      accounts to PHP 8.5. The status page itself speaks of a security issue
+      and does not describe the unauthorized access.
+sources:
+  - title: "Database and PHP Security issue"
+    publisher: EUserv
+    url: https://status.euserv.com/index.php?do=details&task_id=3020
+    kind: organization
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-23"
+  - title: "Sicherheits-News - Sammelbeitrag zum 23.12.2026"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/23/sicherheits-news-sammelbeitrag-zum-23-12-2026-toom-digicert-m365-etc/
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

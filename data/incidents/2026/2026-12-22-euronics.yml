@@ -1,0 +1,63 @@
+id: 2026-12-22-euronics
+organization: euronics
+title:
+  de: Sicherheitsvorfall bei einem IT-Dienstleister der MEINE EURONICS-App
+  en: Security incident at an IT service provider of the MEINE EURONICS app
+summary:
+  de: >-
+    Die EURONICS Deutschland eG informierte Nutzer ihrer MEINE EURONICS-App
+    per E-Mail über einen Sicherheitsvorfall bei einem ihrer IT-Dienstleister
+    am vorangegangenen Wochenende; ein Leser von Borns IT- und Windows-Blog
+    gab das Schreiben am 22. Dezember 2026 wieder. Danach sind möglicherweise
+    auch personenbezogene Daten der Nutzer betroffen. Das Unternehmen
+    empfiehlt, das App-Passwort bei anderen Diensten zu ändern, falls es dort
+    ebenfalls verwendet wird; sobald die App wieder aktiv ist, sollen die
+    Nutzer ein neues Passwort vergeben. Nach einem Bericht von t-online vom
+    23. Dezember 2026 lässt sich die App derzeit nur eingeschränkt nutzen.
+  en: >-
+    EURONICS Deutschland eG informed users of its MEINE EURONICS app by email
+    about a security incident at one of its IT service providers on the
+    preceding weekend; a reader of Borns IT- und Windows-Blog reproduced the
+    letter on 22 December 2026. According to it, personal data of the users
+    may also be affected. The company recommends changing the app password
+    at other services if it is used there as well; as soon as the app is
+    active again, users are to set a new password. According to a report by
+    t-online of 23 December 2026, the app can currently be used only to a
+    limited extent.
+disclosedOn: "2026-12-22"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Euronics nennt weder den Dienstleister noch die betroffenen Datenarten
+      oder die Zahl der Betroffenen. Laut t-online, das sich auf die
+      Lebensmittel Zeitung und einen Eintrag bei security-incidents.de
+      beruft, handelt es sich um den Münchner Anbieter Convercus, der am 19.
+      Dezember 2026 einen unbefugten Zugriff auf seine Loyalty-Plattform
+      feststellte; weder Euronics noch Convercus haben das bestätigt. Eine
+      Mitteilung auf der Website des Unternehmens wurde nicht gefunden.
+    en: >-
+      Euronics names neither the service provider nor the kinds of data
+      affected nor the number of people affected. According to t-online,
+      which cites Lebensmittel Zeitung and an entry on security-incidents.de,
+      the provider is the Munich-based company Convercus, which detected
+      unauthorized access to its loyalty platform on 19 December 2026;
+      neither Euronics nor Convercus has confirmed this. No statement on the
+      company's website was found.
+sources:
+  - title: "Sicherheits-News - Sammelbeitrag zum 22.12.2026"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/22/sicherheits-news-sammelbeitrag-zum-22-12-2026/
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-23"
+  - title: "Datenleck trifft Toom, Obi, Euronics und Intersport"
+    publisher: t-online
+    url: https://www.t-online.de/digital/aktuelles/id_101590788/cyber-angriff-datenleck-trifft-toom-obi-euronics-und-intersport.html
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

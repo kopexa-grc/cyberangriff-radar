@@ -1,0 +1,63 @@
+id: 2026-12-23-obi
+organization: obi
+title:
+  de: Coupon-Funktion von OBI nach Vorfall bei einem Dienstleister eingeschränkt
+  en: OBI coupon function restricted after incident at a service provider
+summary:
+  de: >-
+    Nach einem unbefugten Zugriff auf die Systeme eines Dienstleisters für
+    Kundenbindungsprogramme ist die Coupon-Funktion von OBI vorübergehend
+    eingeschränkt; t-online und CHIP berichteten am 23. Dezember 2026 unter
+    Berufung auf die Lebensmittel Zeitung. Nach Angaben von OBI speichert der
+    Dienstleister nur Daten, mit denen Dritte keine einzelnen Kunden erkennen
+    können. Den Berichten zufolge handelt es sich um den Münchner Anbieter
+    Convercus, der am 19. Dezember 2026 einen unbefugten Zugriff auf seine
+    Loyalty-Plattform feststellte und die Plattform sperrte.
+  en: >-
+    After unauthorized access to the systems of a service provider for
+    customer loyalty programmes, OBI's coupon function is temporarily
+    restricted; t-online and CHIP reported on 23 December 2026, citing
+    Lebensmittel Zeitung. According to OBI, the service provider stores only
+    data that does not allow third parties to identify individual customers.
+    According to the reports, the provider is the Munich-based company
+    Convercus, which detected unauthorized access to its loyalty platform on
+    19 December 2026 and locked the platform.
+disclosedOn: "2026-12-23"
+attackTypes: [unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Angaben von OBI liegen nur über Medienberichte vor, die die
+      Lebensmittel Zeitung wiedergeben; eine eigene Mitteilung des
+      Unternehmens wurde nicht gefunden. Convercus äußert sich nicht zu
+      einzelnen Auftraggebern. Der Zugriff auf Bestelldaten des
+      OBI-Onlineshops ist ein anderer Vorfall und im Register unter
+      2026-12-11-obi erfasst.
+    en: >-
+      OBI's statements are available only through media reports that relay
+      Lebensmittel Zeitung; no statement by the company itself was found.
+      Convercus does not comment on individual clients. The access to order
+      data of the OBI online shop is a different incident and is recorded in
+      the register under 2026-12-11-obi.
+sources:
+  - title: "Datenleck trifft Toom, Obi, Euronics und Intersport"
+    publisher: t-online
+    url: https://www.t-online.de/digital/aktuelles/id_101590788/cyber-angriff-datenleck-trifft-toom-obi-euronics-und-intersport.html
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-23"
+  - title: "Datenleck bei IT-Dienstleister: Hacker greifen Kundendaten von Toom, Obi und Co. ab"
+    publisher: CHIP
+    url: https://www.chip.de/news/cyber-security/datenleck-bei-it-dienstleister-hacker-greifen-kundendaten-von-toom-obi-und-co-ab_6ad373ac-ee5c-4912-a98d-b3aee5657a17.html
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-23"
+  - title: "Aktuelle Information zu einem Sicherheitsvorfall"
+    publisher: Convercus GmbH
+    url: https://www.convercus.com/news/aktuelle-sicherheitsinformation
+    kind: related-party
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

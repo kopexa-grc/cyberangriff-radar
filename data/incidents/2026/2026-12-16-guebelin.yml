@@ -1,0 +1,52 @@
+id: 2026-12-16-guebelin
+organization: guebelin
+title:
+  de: Angriff auf die IT-Infrastruktur des Luzerner Juweliers Gübelin
+  en: Attack on the IT infrastructure of Lucerne jeweller Gübelin
+summary:
+  de: >-
+    Der Luzerner Uhren- und Schmuckhändler Gübelin informierte seine Kunden
+    am 16. Dezember 2026 über einen Angriff auf seine IT-Infrastruktur, wie
+    20 Minuten berichtete. Danach nutzten die Angreifer am 9. Dezember 2026
+    eine Schwachstelle in einer Datenschnittstelle aus. Betroffen sind nach
+    aktuellem Kenntnisstand Namen, Postadressen, Telefonnummern,
+    E-Mail-Adressen und Kaufhistorien; Zahlungs- und Kreditkartendaten sind
+    nicht betroffen, und das Kundenverwaltungssystem wurde nach ersten
+    Erkenntnissen nicht kompromittiert. Gübelin fuhr die betroffenen Server
+    herunter, deaktivierte die Schnittstelle und schloss die festgestellten
+    Lücken. Der Vorfall wurde dem EDÖB und der Polizei gemeldet.
+  en: >-
+    The Lucerne watch and jewellery retailer Gübelin informed its customers
+    on 16 December 2026 about an attack on its IT infrastructure, as 20
+    Minuten reported. According to this, the attackers exploited a weakness
+    in a data interface on 9 December 2026. According to current knowledge,
+    names, postal addresses, phone numbers, email addresses and purchase
+    histories are affected; payment and credit card data is not affected, and
+    according to initial findings the customer management system was not
+    compromised. Gübelin shut down the affected servers, disabled the
+    interface and closed the gaps identified. The incident was reported to
+    the Swiss data protection commissioner (FDPIC) and the police.
+disclosedOn: "2026-12-16"
+occurred:
+  from: "2026-12-09"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Die Angaben stützen sich auf eine Meldung im Liveticker von 20 Minuten,
+      die die Kundeninformation des Unternehmens wiedergibt. Eine Zahl der
+      Betroffenen nennt die Quelle nicht.
+    en: >-
+      The information relies on an entry in the 20 Minuten live ticker that
+      reproduces the company's customer notice. The source gives no number of
+      people affected.
+sources:
+  - title: "Cyberangriffe: Angriff auf Zermatt Bergbahnen: Kundendaten-Diebstahl befürchtet"
+    publisher: 20 Minuten
+    url: https://www.20min.ch/story/cyberangriffe-weltweit-schweiz-unternehmen-datenklau-liveticker-103663215
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

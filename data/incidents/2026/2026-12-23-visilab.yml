@@ -1,0 +1,65 @@
+id: 2026-12-23-visilab
+organization: visilab
+title:
+  de: Unbefugter Zugriff auf Kundendaten des Optikers Visilab
+  en: Unauthorized access to customer data of optician Visilab
+summary:
+  de: >-
+    Visilab stellte nach eigenen Angaben am 16. Dezember 2026 einen unbefugten
+    Zugriff auf die Systeme seiner Website fest. Die Untersuchung ergab, dass
+    ein Dritter seit dem 14. Dezember 2026 auf bestimmte Kundendaten zugriff.
+    Betroffen sein können Kunden des Onlineshops und der Filialen; Keystone-ATS berichtete am 23. Dezember 2026. Betroffen sein können je nach Kunde Name, Adresse, E-Mail-Adresse,
+    Mobilnummer, Geburtsdatum sowie Konto- und Bestellangaben und
+    Korrekturwerte für Abonnements, außerdem Angaben zu Buchungen und Terminen, die teils Gesundheitsdaten enthalten. Vollständige Kartennummern,
+    Sicherheitscodes und Bankdaten wurden laut Unternehmen nicht offengelegt;
+    Hinweise auf offengelegte Passwörter hat es nicht. Visilab unterband den
+    Zugriff, setzte die Passwörter der Onlinekonten zurück und informierte
+    den EDÖB. Die Untersuchung läuft.
+  en: >-
+    According to its own statement, Visilab detected unauthorized access to the
+    systems of its website on 16 December 2026. The investigation found that
+    a third party had accessed certain customer data since 14 December 2026.
+    Customers of the online shop and of the stores may be affected; the news agency Keystone-ATS reported on 23 December 2026. Depending on the customer, name, address, email address, mobile
+    number, date of birth, account and order information and vision
+    correction data for subscriptions may be affected, as well as booking and appointment information, some of which contains health data. According to the
+    company, full card numbers, security codes and bank details were not
+    exposed; it has no indication that passwords were exposed. Visilab stopped the
+    access, reset the passwords of online accounts and informed the Swiss
+    data protection commissioner (FDPIC). The investigation is ongoing.
+disclosedOn: "2026-12-23"
+occurred:
+  from: "2026-12-14"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennt das Unternehmen nicht. Gleichlautende
+      Hinweise mit denselben Daten veröffentlichten Visilab, McOptic und
+      Linsenmax; FrenchBreaches ordnet die drei Marken der Visilab-Gruppe zu.
+      Ob Daten kopiert wurden, sagen die Quellen nicht.
+    en: >-
+      The company gives no number of people affected. Visilab, McOptic and
+      Linsenmax published identically worded notices with the same dates;
+      FrenchBreaches assigns the three brands to the Visilab group. The
+      sources do not say whether data was copied.
+sources:
+  - title: "Incident de sécurité"
+    publisher: Visilab
+    url: https://www.visilab.ch/fr/legal/incident-de-securite
+    kind: organization
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-23"
+  - title: "Cyberattaque chez Visilab"
+    publisher: blue News (Keystone-ATS)
+    url: https://www.bluewin.ch/fr/infos/economie/visilab-victime-d-une-cyberattaque-li.3726604
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-23"
+  - title: "Cyberattaque chez Visilab : des données de santé exposées"
+    publisher: FrenchBreaches
+    url: https://frenchbreaches.com/alertes/visilab-mcoptic-linsenmax-cyberattaque-fuite-donnees-sante-suisse-my04w5thecnrh81wotq
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"
