@@ -1,0 +1,57 @@
+id: 2026-12-15-omega
+organization: omega
+title:
+  de: Unbefugter Zugriff auf Kundendaten des Onlineshops
+  en: Unauthorized access to customer data of the online store
+summary:
+  de: >-
+    Die Swatch Group (U.S.) informierte mit einem auf den 14. Dezember 2026
+    datierten Schreiben, das die kalifornische Generalstaatsanwaltschaft am 15.
+    Dezember 2026 veröffentlichte, über einen Vorfall im Onlineshop von OMEGA.
+    Nach Angaben des Unternehmens nutzten Unbefugte zwischen dem 27. und 29.
+    November 2026 eine Schwachstelle in einem Modul zur Anbindung von
+    Zahlungsdienstleistern und erhielten Zugriff auf Kundendaten. Betroffen sein
+    können Namen, E-Mail-Adressen, Telefonnummern und Kaufbeträge zu
+    Bestellungen von 2017 bis 2021. Zahlungskartendaten, Bankdaten und
+    Passwörter wurden laut Schreiben nicht kompromittiert.
+  en: >-
+    In a letter dated 14 December 2026, published by the California Attorney
+    General on 15 December 2026, The Swatch Group (U.S.) reported an incident
+    affecting the OMEGA online store. According to the company, unauthorized
+    parties exploited a vulnerability in a module connecting the store to
+    payment providers between 27 and 29 November 2026 and gained access to
+    customer data. Names, email addresses, telephone numbers and purchase
+    amounts for orders placed from 2017 to 2021 may be affected. According to
+    the letter, payment card details, bank account information and passwords
+    were not compromised.
+disclosedOn: "2026-12-15"
+occurred:
+  from: "2026-11-27"
+  to: "2026-11-29"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Eine Zahl der betroffenen Personen nennt das Schreiben nicht. Die
+      Schwachstelle stammte nach Angaben des Unternehmens aus einer
+      Softwarekomponente eines Drittanbieters; der Onlineshop wurde nach der
+      Entdeckung sofort abgeschaltet.
+    en: >-
+      The letter does not state the number of people affected. According to the
+      company, the vulnerability originated from a third-party software
+      component; the online store was shut down immediately upon discovery.
+sources:
+  - title: "Notice of Data Breach"
+    publisher: The Swatch Group (U.S.) Inc.
+    url: https://oag.ca.gov/system/files/2026.12.14%20SGUS%20OMEGA%20Customer%20Notice%20Letter%20Data%20Breach.pdf
+    kind: organization
+    publishedOn: "2026-12-15"
+    accessedOn: "2026-12-23"
+  - title: "Search Data Security Breaches"
+    publisher: California Attorney General
+    url: https://oag.ca.gov/privacy/databreach/list
+    kind: authority
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

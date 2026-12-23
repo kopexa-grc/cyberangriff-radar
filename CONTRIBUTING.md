@@ -19,10 +19,14 @@ in `src/schema.mjs` and `src/taxonomy.mjs`.
 
 ## One attack, one record
 
-- An attack is counted once. If it runs through a supplier, the supplier is the
-  affected organization and the customers are listed under `related` with
-  `role: customer`. A customer's own, separately confirmed follow-up incident
-  is a record of its own.
+- An attack on one organization is counted once. If it runs through a
+  supplier, the supplier is the affected organization and the customers are
+  listed under `related` with `role: customer`.
+- An organization based in Germany, Austria, Switzerland or Liechtenstein
+  that has itself confirmed a security incident, for example by notifying its
+  customers, gets a record of its own, also when the data was taken at a
+  supplier. The record names the supplier and uses `supply-chain` and
+  `vector: third-party`.
 - Further reports about the same attack extend the existing record.
 - Subsidiaries are organizations of their own with `parent`.
 

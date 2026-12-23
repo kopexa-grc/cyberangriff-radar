@@ -1,0 +1,60 @@
+id: 2026-12-21-voffice
+organization: voffice
+title:
+  de: Unbefugter Zugriff auf Buchungs- und Gästedaten der Ferienhaus-Software vOffice
+  en: Unauthorized access to booking and guest data of the holiday rental software vOffice
+summary:
+  de: >-
+    Am 21. Dezember 2026 wurde ein Angriff auf vOffice bekannt, eine Software
+    für Ferienagenturen aus Neustadt in Holstein. Nach der in Borns IT- und
+    Windows-Blog wiedergegebenen Mitteilung des Anbieters an seine Kunden
+    nutzte ein Unbekannter zwischen dem 16. und 17. Dezember 2026 eine
+    Schwachstelle und las Daten aus der Datenbank aus, darunter Namen,
+    E-Mail-Adressen und Telefonnummern von Gästen. Seit dem 18. Dezember
+    erhalten Gäste laut der Mitteilung betrügerische WhatsApp-Nachrichten mit
+    Buchungsdaten und einer Zahlungsaufforderung. Der Angriffsweg ist nach
+    Angaben des Anbieters seit dem 18. Dezember geschlossen.
+  en: >-
+    On 21 December 2026 it became known that vOffice, a software for holiday
+    rental agencies based in Neustadt in Holstein, had been attacked. According
+    to the vendor's notice to its customers, as reproduced by Borns IT- und
+    Windows-Blog, an unknown party exploited a vulnerability between 16 and 17
+    December 2026 and read data from the database, including names, email
+    addresses and telephone numbers of guests. According to the notice, guests
+    have been receiving fraudulent WhatsApp messages with booking details and a
+    payment request since 18 December. According to the vendor, the attack path
+    has been closed since 18 December.
+disclosedOn: "2026-12-21"
+occurred:
+  from: "2026-12-16"
+  to: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind laut der Mitteilung Belegungen mit Anreise ab dem 17.
+      Dezember 2026 bis Ende 2030. Wohnanschriften, Bank- und Zahlungsdaten
+      sowie Ausweisdaten sind demnach nicht betroffen. Eine Zahl der
+      Betroffenen nennt die Mitteilung nicht.
+    en: >-
+      According to the notice, bookings with arrival dates from 17 December 2026
+      to the end of 2030 are affected. Home addresses, bank and payment data
+      and ID data are not affected. The notice does not give the number of
+      people affected.
+sources:
+  - title: "Reisebuchungen: Sicherheitsvorfälle bei Amadeus, Eurostar, vOffice, Trivago Deals"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/21/reisebuchungen-sicherheitsvorfaelle-bei-amadeus-euro-star-voffice-trivago/
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-23"
+  - title: "Fake-Zahlungsaufforderungen: BDFFA meldet Cyber-Angriff auf Fewo-Software vOffice"
+    publisher: fvw|TravelTalk
+    url: https://www.fvw.de/traveltech/sicherheit/fake-zahlungsaufforderungen-bdffa-meldet-cyberangriff-auf-fewo-software-voffice-267044
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

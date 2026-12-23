@@ -1,0 +1,55 @@
+id: 2026-12-17-flaconi
+organization: flaconi
+title:
+  de: Abfluss von Kundendaten beim Bewertungsdienstleister Yotpo
+  en: Customer data taken at review service provider Yotpo
+summary:
+  de: >-
+    Der Berliner Onlineparfümeriehändler Flaconi informierte seine Kunden
+    per E-Mail über einen Sicherheitsvorfall beim Dienstleister Yotpo, den
+    er für Bewertungen und Kundenbindung einsetzt; heise online berichtete
+    am 17. Dezember 2026. Nach dem Schreiben griff ein unbefugter Dritter
+    auf ein internes Datensystem von Yotpo zu und lud Daten herunter.
+    Betroffen sein können E-Mail-Adresse, Name, Land des Shops sowie
+    Bestell- und Produktdetails, nicht aber Zahlungsdaten und Passwörter.
+    Die eigenen Shop-Systeme waren nach Angaben des Unternehmens nicht
+    betroffen, die Datenschutzaufsicht ist informiert.
+  en: >-
+    The Berlin online perfume retailer Flaconi informed its customers by
+    email about a security incident at Yotpo, a service provider it uses
+    for reviews and customer loyalty; heise online reported on 17 December
+    2026. According to the letter, an unauthorized third party accessed an
+    internal data system of Yotpo and downloaded data. Email address, name,
+    shop country and order and product details may be affected, but not
+    payment data or passwords. According to the company, its own shop
+    systems were not affected, and the data protection authority has been
+    informed.
+disclosedOn: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Angaben des Unternehmens liegen über Medienberichte vor, die
+      die Kunden-E-Mail wiedergeben. Eine Zahl der betroffenen Kunden
+      nennen die Quellen nicht.
+    en: >-
+      The company's statements are available through media reports that
+      reproduce the customer email. The sources give no number of
+      affected customers.
+sources:
+  - title: "Datenlecks bei Flaconi, Douglas, Hostelworld und weiteren"
+    publisher: heise online
+    url: https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-23"
+  - title: "Yotpo-Datenleck trifft Flaconi- und Lampenwelt-Kunden"
+    publisher: Blogspan.net
+    url: https://www.blogspan.net/yotpo-datenleck-flaconi-lampenwelt/
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

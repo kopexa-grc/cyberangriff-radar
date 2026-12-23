@@ -1,0 +1,60 @@
+id: 2026-12-18-native-instruments
+organization: native-instruments
+title:
+  de: Unbefugtes Kopieren von Kundendaten über einen nicht gesperrten Zugang
+  en: Unauthorized copying of customer data through access that had not been revoked
+summary:
+  de: >-
+    Native Instruments teilte am 18. Dezember 2026 mit, dass das Unternehmen am
+    1. Dezember 2026 festgestellt hatte, dass mit technischen Zugangsdaten einer
+    nahestehenden Partei unbefugt ein begrenzter Teil der Kundenkontodaten
+    kopiert worden war. Die Zugangsdaten waren nach Angaben des Unternehmens
+    nicht deaktiviert worden, als der persönliche Zugriff entzogen wurde.
+    Passwörter, Anmeldedaten und detaillierte Zahlungs- oder Bankdaten sind
+    demnach nicht betroffen. Laut ComputerBase wurden die Daten im November
+    kopiert; betroffen sind Namen, Post- und E-Mail-Adressen, möglicherweise
+    auch Lizenz-Seriennummern. Das Unternehmen informierte am 3. Dezember die
+    zuständige Datenschutzbehörde.
+  en: >-
+    Native Instruments announced on 18 December 2026 that it had identified on
+    1 December 2026 that technical access credentials of a related party had
+    been used to copy a limited set of customer account data without authority.
+    According to the company, the credentials had not been deactivated when the
+    personal access was withdrawn. Passwords, login credentials and detailed
+    payment or banking data are not affected according to the company.
+    According to ComputerBase, the data was copied in November; names, postal
+    and email addresses are affected, possibly also licence serial numbers. The
+    company informed the competent data protection authority on 3 December.
+disclosedOn: "2026-12-18"
+occurred:
+  from: "2026-11"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen nennen die Quellen nicht. Welche Daten betroffen
+      sind, hängt laut Unternehmen von der Art des Kontos ab. Nach eigenen
+      Angaben hat Native Instruments die Löschung der kopierten Daten verlangt
+      und prüft, ob sie erfolgt ist.
+    en: >-
+      The sources do not state the number of people affected. According to the
+      company, the data affected depends on the type of account. Native
+      Instruments says it has demanded deletion of the copied data and is
+      verifying whether this has been done.
+sources:
+  - title: "Information regarding a recent data incident"
+    publisher: Native Instruments
+    url: https://www.native-instruments.com/blogs/blog/information-regarding-a-recent-data-incident
+    kind: organization
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-23"
+  - title: "Native Instruments: Alter Zugang ermöglichte Diebstahl von Kundendaten"
+    publisher: ComputerBase
+    url: https://www.computerbase.de/news/wirtschaft/native-instruments-alter-zugang-ermoeglichte-diebstahl-von-kundendaten.100926/
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

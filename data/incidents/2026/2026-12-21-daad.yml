@@ -1,0 +1,59 @@
+id: 2026-12-21-daad
+organization: daad
+title:
+  de: Cyberangriff auf IT-Systeme des DAAD mit Abfluss von Nutzerdaten
+  en: Cyberattack on DAAD IT systems with outflow of user data
+summary:
+  de: >-
+    Der Deutsche Akademische Austauschdienst (DAAD) teilte am 21. Dezember 2026
+    mit, dass Unbekannte am 17. Dezember seine IT-Systeme angegriffen haben.
+    Nach Angaben des DAAD drangen sie in extern gehostete Dienste ein, und im
+    Monitoring-Tool, auf der Lehr-Lern-Plattform und im
+    Identitätsmanagementsystem flossen Nutzerdaten ab, darunter
+    E-Mail-Adressen. Der DAAD nahm die gefährdeten Systeme sowie vorsorglich
+    auch seine zentrale Website vom Netz; Bewerbungen konnten deshalb nicht
+    eingereicht werden. Er informierte die Behörden und arbeitet mit den
+    Strafverfolgungsbehörden zusammen.
+  en: >-
+    The German Academic Exchange Service (DAAD) announced on 21 December 2026
+    that unknown attackers had attacked its IT systems on 17 December.
+    According to the DAAD, they penetrated externally hosted services, and user
+    data, including email addresses, flowed out of the monitoring tool, the
+    teaching and learning platform and the identity management system. The
+    DAAD took the systems at risk and, as a precaution, its central website
+    offline, so applications could not be submitted. It informed the
+    authorities and is working with law enforcement.
+disclosedOn: "2026-12-21"
+occurred:
+  from: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Nach bisherigem Kenntnisstand sind E-Mail-Adressen, Inhalte der
+      Lehr-Lern-Plattform und übergreifende Daten des Monitoring-Tools
+      abgeflossen, aber keine Daten aus dem Fördermanagement. Ob Passwörter
+      betroffen sind, stand noch nicht fest. Eine Zahl der Betroffenen nennt
+      der DAAD nicht.
+    en: >-
+      Based on current knowledge, email addresses, content of the teaching and
+      learning platform and general data of the monitoring tool flowed out, but
+      no data from funding management. Whether passwords are affected had not
+      yet been determined. The DAAD does not give the number of people
+      affected.
+sources:
+  - title: "IT-Sicherheitsvorfall beim DAAD"
+    publisher: DAAD (via Presseportal)
+    url: https://www.presseportal.de/pm/59097/6414769
+    kind: organization
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-23"
+  - title: "Ausweichseite des DAAD zum Cyberangriff"
+    publisher: DAAD
+    url: https://www.daad-interim.de/de/
+    kind: organization
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

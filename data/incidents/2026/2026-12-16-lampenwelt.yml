@@ -1,0 +1,60 @@
+id: 2026-12-16-lampenwelt
+organization: lampenwelt
+title:
+  de: Abfluss von Kundendaten beim Bewertungsdienstleister Yotpo
+  en: Customer data taken at review service provider Yotpo
+summary:
+  de: >-
+    Der hessische Leuchtenhändler Lampenwelt, der zur Luqom-Gruppe gehört,
+    informierte seine Kunden über einen Sicherheitsvorfall beim
+    Dienstleister Yotpo, den er für Produktbewertungen einsetzt; Borns IT-
+    und Windows-Blog berichtete am 16. Dezember 2026. Nach dem Schreiben
+    haben Unbefugte auf Kundendaten in den Systemen von Yotpo zugegriffen
+    und sie entwendet. Betroffen sind demnach Namen, E-Mail-Adressen,
+    Telefonnummern, Rechnungs- und Lieferadressen sowie Bestell- und
+    Produktinformationen, nicht aber Zahlungsdaten und Passwörter der
+    Kundenkonten.
+  en: >-
+    The Hesse-based lighting retailer Lampenwelt, part of the Luqom group,
+    informed its customers about a security incident at Yotpo, a service
+    provider it uses for product reviews; Borns IT- und Windows-Blog
+    reported on 16 December 2026. According to the letter, unauthorized
+    parties accessed customer data in Yotpo's systems and took it. Names,
+    email addresses, telephone numbers, billing and delivery addresses and
+    order and product information are affected, but not payment data or
+    customer account passwords.
+disclosedOn: "2026-12-16"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Angaben des Unternehmens liegen über Medienberichte vor, die
+      die Kunden-E-Mail wiedergeben. Eine Zahl der betroffenen Kunden
+      nennen die Quellen nicht.
+    en: >-
+      The company's statements are available through media reports that
+      reproduce the customer email. The sources give no number of
+      affected customers.
+sources:
+  - title: "Sicherheits-News zum 16.12.2026 (Roller, Amex, etc.)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/16/sicherheits-news-zum-16-12-2026-roller-amex-etc/
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-23"
+  - title: "Datenlecks bei Flaconi, Douglas, Hostelworld und weiteren"
+    publisher: heise online
+    url: https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-23"
+  - title: "Yotpo-Datenleck trifft Flaconi- und Lampenwelt-Kunden"
+    publisher: Blogspan.net
+    url: https://www.blogspan.net/yotpo-datenleck-flaconi-lampenwelt/
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

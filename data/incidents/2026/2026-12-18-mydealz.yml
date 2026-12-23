@@ -1,0 +1,63 @@
+id: 2026-12-18-mydealz
+organization: mydealz
+title:
+  de: Unbefugter Zugriff auf Systeme und Kopie von Nutzerdaten
+  en: Unauthorized access to systems and copying of user data
+summary:
+  de: >-
+    Das Schnäppchenportal mydealz teilte am 18. Dezember 2026 mit, dass es am
+    16. Dezember bei einer routinemäßigen Sicherheitsprüfung einen unbefugten
+    Zugriff auf einige seiner Systeme festgestellt hat, der in der Nacht vom 3.
+    auf den 4. Dezember begonnen hatte. Der Angreifer gelangte nach Angaben des
+    Portals über ein intern genutztes Software-Tool eines Drittanbieters in die
+    Systeme und konnte Daten aus der Nutzerdatenbank kopieren. Betroffen sind
+    Benutzernamen, E-Mail-Adressen, User-IDs und Passwort-Hashes, in einigen
+    Fällen auch Registrierungsdatum und Account-Status. Das Tool wurde
+    abgeschaltet und die zuständige Datenschutzbehörde informiert.
+  en: >-
+    The deals portal mydealz announced on 18 December 2026 that on 16 December,
+    during a routine security check, it had found unauthorized access to some
+    of its systems that had begun in the night of 3 to 4 December. According to
+    the portal, the attacker got into the systems through an internally used
+    software tool of a third-party provider and was able to copy data from the
+    user database. Usernames, email addresses, user IDs and password hashes are
+    affected, in some cases also the registration date and account status. The
+    tool was switched off and the competent data protection authority was
+    informed.
+disclosedOn: "2026-12-18"
+occurred:
+  from: "2026-12-03"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Konten nennen die Quellen nicht. Laut Caschys
+      Blog war nach Angaben des Betreibers Pepper auch die archivierte
+      Nutzerdatenbank des eingestellten Dienstes Pepper Bonus betroffen.
+    en: >-
+      The sources do not state the number of accounts affected. According to
+      Caschys Blog, the operator Pepper said that the archived user database of
+      the discontinued service Pepper Bonus was also affected.
+sources:
+  - title: "Wichtiger Sicherheitshinweis: Unbefugter Zugriff auf mydealz-Nutzerdaten"
+    publisher: mydealz
+    url: https://www.mydealz.de/diskussion/wichtiger-sicherheitshinweis-unbefugter-zugriff-auf-mydealz-nutzerdaten-2897843
+    kind: organization
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-23"
+  - title: "Datenleck bei mydealz und dem eingestellten Pepper Bonus"
+    publisher: Caschys Blog
+    url: https://stadt-bremerhaven.de/datenleck-bei-mydealz-und-dem-eingestellten-pepper-bonus/
+    kind: media
+    publishedOn: "2026-12-19"
+    accessedOn: "2026-12-23"
+  - title: "Datenlecks bei IKEA, mydealz, Yodeck, Eurostar und Native Instruments"
+    publisher: heise online
+    url: https://www.heise.de/news/Datenlecks-bei-IKEA-mydealz-Yodeck-Eurostar-und-Native-Instruments-11567912.html
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

@@ -1,0 +1,60 @@
+id: 2026-12-22-zwilling
+organization: zwilling
+title:
+  de: Datenabfluss bei einem Dienstleister des Onlineshops von ZWILLING
+  en: Data leak at a service provider of the ZWILLING online shop
+summary:
+  de: >-
+    Die ZWILLING J.A. Henckels Europa GmbH informierte Kunden ihres Onlineshops
+    per E-Mail über eine Verletzung des Schutzes personenbezogener Daten bei
+    einem externen Dienstleister, der bestimmte Funktionen des Onlineshops
+    unterstützt; ein Leser von Borns IT- und Windows-Blog wies am 22. Dezember
+    2026 darauf hin. Nach Angaben des Unternehmens verschaffte sich ein
+    unbekannter Dritter unbefugt Zugriff auf interne Systeme des Dienstleisters
+    und lud Daten herunter; der Zugriff wurde am 14. Dezember 2026 eingedämmt.
+    Betroffen sind Name, E-Mail-Adresse, Bestellnummern, Bestelldatum und
+    Angaben zu den gekauften Produkten; Zahlungs- und Bankdaten sowie
+    Passwörter sind demnach nicht betroffen, die eigenen Systeme von ZWILLING
+    ebenfalls nicht. ZWILLING erneuerte die Zugangsschlüssel und Zugangsdaten
+    für die Anbindung an den Dienstleister und meldete den Vorfall der
+    Datenschutzaufsichtsbehörde LDI NRW.
+  en: >-
+    ZWILLING J.A. Henckels Europa GmbH informed customers of its online shop by
+    email about a personal data breach at an external service provider that
+    supports certain functions of the online shop; a reader of Borns IT- und
+    Windows-Blog pointed this out on 22 December 2026. According to the
+    company, an unknown third party gained unauthorized access to internal
+    systems of the service provider and downloaded data; the access was
+    contained on 14 December 2026. Name, email address, order numbers, order
+    date and details of the products purchased are affected; payment and bank
+    data and passwords are not affected according to the email, nor are
+    ZWILLING's own systems. ZWILLING renewed the access keys and credentials
+    for the connection to the service provider and reported the incident to
+    the data protection authority LDI NRW.
+disclosedOn: "2026-12-22"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Kundenschreiben nennt weder den Dienstleister noch die Zahl der
+      Betroffenen oder den Beginn des Zugriffs; der 14. Dezember 2026 ist der
+      Tag der Eindämmung. Ein Kundenschreiben vom 23. Dezember 2026 liegt
+      Kopexa vor; öffentlich ist der Vorfall bisher nur über den
+      Leserkommentar belegt, eine Mitteilung auf der Website des Unternehmens
+      wurde nicht gefunden.
+    en: >-
+      The customer email names neither the service provider nor the number of
+      people affected nor the start of the access; 14 December 2026 is the day
+      of containment. Kopexa has a customer email dated 23 December 2026;
+      publicly the incident is so far documented only through the reader
+      comment, and no statement on the company's website was found.
+sources:
+  - title: "Sicherheits-News – Sammelbeitrag zum 22.12.2026"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/22/sicherheits-news-sammelbeitrag-zum-22-12-2026/
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

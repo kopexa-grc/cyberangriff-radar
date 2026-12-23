@@ -1,0 +1,61 @@
+id: 2026-12-22-vaudoise
+organization: vaudoise
+title:
+  de: Diebstahl von Personendaten über eine angebundene Anwendung
+  en: Theft of personal data through a connected application
+summary:
+  de: >-
+    Die Vaudoise teilte am 22. Dezember 2026 mit, dass Cyberkriminelle mithilfe
+    von KI-Agenten über eine mit ihren Systemen verbundene Anwendung
+    Personendaten gestohlen haben. Festgestellt wurde der Diebstahl nach Angaben
+    des Unternehmens am 10. Dezember 2026; es sicherte die betroffenen Zugänge
+    und informierte die Behörden. Laut der in Medien wiedergegebenen Mitteilung
+    handelt es sich mehrheitlich um Kontaktdaten von Kunden und Geschädigten, in
+    begrenztem Umfang auch um Daten aus Schadenmeldungen; Passwörter aus dem
+    Kundenbereich wurden nicht entwendet.
+  en: >-
+    Vaudoise announced on 22 December 2026 that cybercriminals had used AI
+    agents to steal personal data through an application connected to its
+    systems. According to the company, the theft was detected on 10 December
+    2026; it secured the affected access points and informed the authorities.
+    According to the company statement as reported by the media, the data is
+    mostly contact details of customers and claimants and, to a limited extent,
+    data from claim reports; passwords for the customer area were not taken.
+disclosedOn: "2026-12-22"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der betroffenen Personen nennen die Quellen nicht. Die
+      Informationsseite der Vaudoise führt unter den Datenkategorien auch IBAN,
+      Bankkontonummern und Postkontonummern auf; nicht bei allen Betroffenen
+      sind alle Kategorien betroffen. Die Untersuchungen zum Ausmaß dauerten am
+      22. Dezember 2026 an.
+    en: >-
+      The sources do not state the number of people affected. Vaudoise's
+      information page also lists IBANs, bank account numbers and postal account
+      numbers among the data categories; not all categories apply to everyone
+      affected. The investigation into the extent was still ongoing on 22
+      December 2026.
+sources:
+  - title: "Informationen zum Datendiebstahl"
+    publisher: Vaudoise Versicherungen
+    url: https://www.vaudoise.ch/de/info-data
+    kind: organization
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-23"
+  - title: "Vaudoise Versicherungen von Datendiebstahl betroffen"
+    publisher: onvista
+    url: https://www.onvista.de/news/2026/12-22-vaudoise-versicherungen-von-datendiebstahl-betroffen-0-37-26596027
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-23"
+  - title: "Cyberangriffe auf die Schweiz: Datenleck betrifft 723'000 Ikea-Kunden"
+    publisher: watson
+    url: https://www.watson.ch/wirtschaft/schweiz/984206371-cyberangriffe-auf-die-schweiz-datenleck-betrifft-723-000-ikea-kunden
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

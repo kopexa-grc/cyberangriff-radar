@@ -1,0 +1,65 @@
+id: 2026-12-16-terre-des-hommes
+organization: terre-des-hommes
+title:
+  de: Abfluss von Spenderdaten nach Cyberangriff bei einem Unterauftragnehmer
+  en: Theft of donor data after a cyberattack on a subcontractor
+summary:
+  de: >-
+    Die Stiftung Terre des hommes aus Lausanne informierte im Dezember 2026
+    darüber, dass der Unterauftragnehmer eines ihrer Dienstleister Opfer eines
+    Cyberangriffs wurde, bei dem unbefugt auf personenbezogene Daten
+    zugegriffen und diese heruntergeladen wurden. Bei allen betroffenen
+    Personen sind nach Angaben der Stiftung die interne Kennnummer, Name und
+    Postadresse betroffen, bei einem Teil auch Geburtsdatum, Telefonnummern und
+    E-Mail-Adresse. Bankdaten, Kreditkartendaten und Passwörter sind nicht
+    betroffen. Die internen IT-Systeme der Stiftung wurden demnach nicht direkt
+    kompromittiert.
+  en: >-
+    In December 2026 the Lausanne-based foundation Terre des hommes reported
+    that the subcontractor of one of its service providers had been the victim
+    of a cyberattack in which personal data was accessed without authority and
+    downloaded. According to the foundation, the internal ID number, name and
+    postal address are affected for all persons concerned, and for some of them
+    also date of birth, phone numbers and email address. Bank details, credit
+    card data and passwords are not affected. According to the foundation, its
+    internal IT systems were not directly compromised.
+disclosedOn: "2026-12-16"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen und die Namen der Dienstleister nennen die
+      Quellen nicht. Die Seite der Stiftung ist undatiert; als Tag der
+      Veröffentlichung gelten die Berichte vom 16. Dezember 2026. Laut Inside IT
+      wurde die Stiftung Anfang Dezember von ihrem Dienstleister informiert;
+      blue News datiert den Datendiebstahl selbst auf Anfang Dezember. Der
+      Zeitpunkt des Angriffs bleibt deshalb offen.
+    en: >-
+      The sources do not state the number of people affected or name the service
+      providers. The foundation's page is undated; the day of publication is
+      taken from the reports of 16 December 2026. According to Inside IT, the
+      foundation was informed by its service provider in early December; blue
+      News dates the data theft itself to early December. The time of the
+      attack therefore remains open.
+sources:
+  - title: "Incident de sécurité de données personnelles"
+    publisher: Terre des hommes
+    url: https://www.tdh.org/fr/cyber
+    kind: organization
+    accessedOn: "2026-12-23"
+  - title: "Hilfswerk Terre des hommes erleidet Datenabfluss"
+    publisher: Inside IT
+    url: https://www.inside-it.ch/hilfswerk-terre-des-hommes-erleidet-datenabfluss-20261216
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-23"
+  - title: "Hacker machen selbst vor Spenderdaten nicht Halt"
+    publisher: blue News
+    url: https://www.bluewin.ch/de/digital/hacker-machen-selbst-vor-spenderdaten-nicht-halt-li.3713389
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

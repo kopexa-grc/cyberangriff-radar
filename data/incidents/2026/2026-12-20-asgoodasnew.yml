@@ -1,0 +1,59 @@
+id: 2026-12-20-asgoodasnew
+organization: asgoodasnew
+title:
+  de: Abfluss von Bestelldaten beim Bewertungsdienstleister Yotpo
+  en: Order data taken at review service provider Yotpo
+summary:
+  de: >-
+    Der Onlinehändler asgoodasnew informierte seine Kunden per E-Mail über
+    einen Sicherheitsvorfall beim Dienstleister Yotpo, den er für
+    Einladungen zu Produktbewertungen nutzt; Borns IT- und Windows-Blog
+    berichtete am 20. Dezember 2026. Nach dem Schreiben verschaffte sich
+    ein Unbefugter Zugang zu einem internen System von Yotpo und lud Daten
+    herunter. Betroffen sind Vor- und Nachname, E-Mail-Adresse,
+    Bestellnummer, Bestelldatum und gekaufte Produkte, nicht aber
+    Zahlungsdaten, Passwörter, Anschriften und Telefonnummern. Nach Angaben
+    des Unternehmens waren seine eigenen Systeme nicht betroffen; es
+    informierte die Datenschutzaufsicht des Landes Brandenburg.
+  en: >-
+    The online retailer asgoodasnew informed its customers by email about a
+    security incident at Yotpo, a service provider it uses for invitations
+    to review products; Borns IT- und Windows-Blog reported on 20 December
+    2026. According to the letter, an unauthorized party gained access to
+    an internal Yotpo system and downloaded data. First and last name,
+    email address, order number, order date and purchased products are
+    affected, but not payment data, passwords, postal addresses or
+    telephone numbers. According to the company, its own systems were not
+    affected; it informed the data protection authority of the state of
+    Brandenburg.
+disclosedOn: "2026-12-20"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Angaben des Unternehmens liegen über Medienberichte vor, die
+      die Kunden-E-Mail wiedergeben. Eine Zahl der betroffenen Kunden
+      nennen die Quellen nicht. Der Vorfall ist vom Angriff auf den
+      Onlineshop im März 2026 zu unterscheiden.
+    en: >-
+      The company's statements are available through media reports that
+      reproduce the customer email. The sources give no number of
+      affected customers. This incident is separate from the attack on
+      the online shop in March 2026.
+sources:
+  - title: "Sicherheits-News - Sammelbeitrag zum 20.12.2026 (Hugendubel, asgoodasnew, etc.)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/20/sicherheits-news-sammelbeitrag-zum-20-12-2026/
+    kind: media
+    publishedOn: "2026-12-20"
+    accessedOn: "2026-12-23"
+  - title: "Cyberangriffe: Caseking, Ikea und eBook.de (erneut) Opfer von Hacks"
+    publisher: ComputerBase
+    url: https://www.computerbase.de/news/wirtschaft/cyberangriffe-asgoodasnew-ikea-und-ebook-de-erneut-opfer-von-hacks.100928/
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

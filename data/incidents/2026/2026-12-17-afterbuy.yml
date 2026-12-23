@@ -1,0 +1,50 @@
+id: 2026-12-17-afterbuy
+organization: afterbuy
+title:
+  de: Angriff mit Datenabfluss und Abschaltung der Plattform
+  en: Attack with data exfiltration and shutdown of the platform
+summary:
+  de: >-
+    Afterbuy nahm seine Plattform am 17. Dezember 2026 nach Hinweisen auf einen
+    Angriff vorsorglich offline. Am 18. Dezember 2026 erklärte das Unternehmen,
+    von einem Datenabfluss auszugehen. Am 19. Dezember 2026 teilte es mit, nach
+    Einschätzung der Forensiker seien bei dem Angriff wahrscheinlich auch
+    personenbezogene Daten abgeflossen, und empfahl Kunden eine vorsorgliche
+    Meldung an die Datenschutzaufsicht. Nach Angaben vom 22. Dezember 2026 lief
+    die Plattform wieder weitgehend stabil.
+  en: >-
+    On 17 December 2026, Afterbuy took its platform offline as a precaution
+    after indications of an attack. On 18 December 2026, the company stated that
+    it assumed data had been exfiltrated. On 19 December 2026, it said that,
+    according to the forensic experts, personal data had probably also been
+    exfiltrated in the attack, and recommended that customers report the
+    incident to their data protection authority as a precaution. According to a
+    statement of 22 December 2026, the platform was largely running stably
+    again.
+disclosedOn: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Welche Daten und wie viele Personen betroffen sind, stand laut Unternehmen
+      noch nicht fest. Die Art des Angriffs nennen die Quellen nicht. Betreiberin
+      der Plattform ist die ViA-Online GmbH in Krefeld.
+    en: >-
+      According to the company, it was not yet known which data and how many
+      people are affected. The sources do not state the type of attack. The
+      platform is operated by ViA-Online GmbH in Krefeld.
+sources:
+  - title: "Afterbuy Status"
+    publisher: Afterbuy
+    url: https://afterbuy.de/status
+    kind: organization
+    accessedOn: "2026-12-23"
+  - title: "Afterbuy nach Cyberangriff: Neustart im Weihnachtsgeschäft"
+    publisher: heise online
+    url: https://www.heise.de/news/Afterbuy-nach-Cyberangriff-Neustart-im-Weihnachtsgeschaeft-11569823.html
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

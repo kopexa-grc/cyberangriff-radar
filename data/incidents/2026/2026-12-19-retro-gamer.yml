@@ -1,0 +1,51 @@
+id: 2026-12-19-retro-gamer
+organization: retro-gamer
+title:
+  de: Unbefugter Zugriff auf die Website retro-gamer.de
+  en: Unauthorized access to the website retro-gamer.de
+summary:
+  de: >-
+    Am 19. Dezember 2026 wurde bekannt, dass die Website retro-gamer.de am 18.
+    Dezember gehackt wurde. Nach Angaben des Betreibers schleuste der Angreifer
+    über das Support-Ticketsystem Schadcode ein, übernahm ein Administratorkonto
+    und richtete eine Hintertür ein. Welche Daten abgeflossen sind, war unklar;
+    der Betreiber schloss nicht aus, dass Kundendaten und Passwort-Hashes
+    betroffen sind. Er deaktivierte das Ticketsystem, erneuerte Zugänge und
+    Schlüssel und informierte das Bayerische Landesamt für Datenschutzaufsicht.
+  en: >-
+    On 19 December 2026, it became known that the website retro-gamer.de had
+    been hacked on 18 December. According to the operator, the attacker
+    injected malicious code through the support ticket system, took over an
+    administrator account and installed a backdoor. It was unclear which data
+    had been extracted; the operator did not rule out that customer data and
+    password hashes were affected. It disabled the ticket system, renewed
+    logins and keys and informed the Bavarian data protection authority.
+disclosedOn: "2026-12-19"
+occurred:
+  from: "2026-12-18"
+attackTypes: [unauthorized-access, account-takeover, malware]
+status: reported
+impact:
+  note:
+    de: >-
+      Ein Datenabfluss ist nicht festgestellt. Zahlungsmittel wurden nach
+      ersten Erkenntnissen nicht gestohlen. Die Zahl der Betroffenen nennen die
+      Quellen nicht.
+    en: >-
+      A data outflow has not been established. According to initial findings,
+      no payment means were stolen. The sources do not state the number of
+      people affected.
+sources:
+  - title: "Website von Retro Gamer gehackt: Angreifer erbeutet Adressen, aber keine Zahlungsmittel"
+    publisher: ComputerBase
+    url: https://www.computerbase.de/news/wirtschaft/website-von-retro-gamer-gehackt-angreifer-erbeutet-adressen-aber-keine-zahlungsmittel.100919/
+    kind: media
+    publishedOn: "2026-12-19"
+    accessedOn: "2026-12-23"
+  - title: "Sicherheits-News zum 19.12.2026 (KRITIS in Polen, Shelly Cloud, IKEA , myDeals etc.)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/19/sicherheits-news-zum-19-12-2026/
+    kind: media
+    publishedOn: "2026-12-19"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

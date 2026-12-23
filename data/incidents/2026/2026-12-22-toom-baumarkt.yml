@@ -1,0 +1,51 @@
+id: 2026-12-22-toom-baumarkt
+organization: toom-baumarkt
+title:
+  de: Datenabfluss bei einem Dienstleister von toom Baumarkt
+  en: Data leak at a service provider of toom Baumarkt
+summary:
+  de: >-
+    toom Baumarkt informierte Nutzer seiner Vorteilskarte per E-Mail über einen
+    Sicherheitsvorfall bei einem externen Dienstleister; wortfilter.de, dem der
+    Wortlaut vorliegt, berichtete darüber am 22. Dezember 2026. Nach Angaben
+    des Unternehmens gelangten Namen und Vorteilskartennummern in die Hände
+    Unbefugter. E-Mail-Adressen, Passwörter und Zahlungsdaten sind nach
+    aktuellem Kenntnisstand nicht betroffen. Die Vorteilskarte lässt sich
+    vorübergehend nicht über das Wallet nutzen, und im Kundenkonto hinterlegte
+    Coupons können derzeit nicht eingelöst werden. toom informierte die
+    zuständigen Behörden; die forensischen Ermittlungen laufen, Hinweise auf
+    einen Missbrauch der Daten liegen dem Unternehmen bislang nicht vor.
+  en: >-
+    toom Baumarkt informed users of its loyalty card by email about a security
+    incident at an external service provider; wortfilter.de, which has the
+    wording, reported on it on 22 December 2026. According to the company,
+    names and loyalty card numbers fell into the hands of unauthorized
+    persons. Email addresses, passwords and payment data are not affected
+    according to current knowledge. The loyalty card can temporarily not be
+    used via the wallet, and coupons stored in the customer account cannot be
+    redeemed at present. toom informed the competent authorities; the forensic
+    investigation is ongoing, and the company has no indications so far that
+    the data has been misused.
+disclosedOn: "2026-12-22"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      toom nennt weder den Dienstleister noch den Zeitpunkt des Vorfalls oder
+      die Zahl der Betroffenen. Ein Kundenschreiben vom 23. Dezember 2026
+      liegt Kopexa vor; eine Mitteilung auf der Website des Unternehmens wurde
+      nicht gefunden.
+    en: >-
+      toom names neither the service provider nor the time of the incident nor
+      the number of people affected. Kopexa has a customer email dated 23
+      December 2026; no statement on the company's website was found.
+sources:
+  - title: "toom Datenleck: Namen und Vorteilskartennummern abgeflossen"
+    publisher: wortfilter.de
+    url: https://wortfilter.de/toom-datenleck/
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

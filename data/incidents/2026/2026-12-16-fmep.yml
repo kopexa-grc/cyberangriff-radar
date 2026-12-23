@@ -1,0 +1,77 @@
+id: 2026-12-16-fmep
+organization: fmep
+title:
+  de: Abfluss von Mitgliederdaten nach Cyberangriff auf IT-Dienstleister
+  en: Member data taken after cyberattack on IT service provider
+summary:
+  de: >-
+    Der Walliser Personalverband FMEP (deutsch ZMLP) informierte am 16. Dezember
+    2026 über einen Cyberangriff vom 9. Dezember auf den IT-Dienstleister, der
+    seine Mitgliederdatenbank verwaltet. Nach Angaben des Verbands wurden
+    Datensätze mit Namen, Geburtsdaten, Privat- und E-Mail-Adressen und teils
+    Angaben zur beruflichen Funktion von Unbefugten entnommen; Bankdaten und
+    Passwörter sind nach bisherigem Stand nicht betroffen. Laut
+    Medienberichten vom 20. Dezember 2026 waren beim selben Dienstleister auch
+    die Gemeinde Liddes und die Betreiber des Tunnels am Grossen St. Bernhard
+    betroffen. Der Verband erstattete Anzeige und informierte den kantonalen
+    Datenschutzbeauftragten; die Polizei eröffnete Vorermittlungen.
+  en: >-
+    On 16 December 2026, the Valais staff federation FMEP (German ZMLP) reported
+    a cyberattack of 9 December on the IT service provider that manages its
+    member database. According to the federation, unauthorized persons
+    extracted records containing names, dates of birth, private and email
+    addresses and in some cases information on professional function; based on
+    current information, bank details and passwords are not affected.
+    According to media reports of 20 December 2026, the municipality of Liddes
+    and the operators of the Great St Bernard Tunnel were also affected through
+    the same provider. The federation filed a complaint and informed the
+    cantonal data protection officer; the police opened preliminary
+    investigations.
+disclosedOn: "2026-12-16"
+occurred:
+  from: "2026-12-09"
+attackTypes: [data-breach]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die FMEP nennt keine Zahl und keinen Namen des Dienstleisters. Laut
+      Medienberichten behauptet der Angreifer, fast 20.000 E-Mail-Adressen
+      erbeutet zu haben. Für die Gemeinde Liddes nennen die Berichte Daten von
+      mehreren hundert Personen. Beim Tunnelbetreiber wurde laut dessen
+      Direktor die E-Mail-Adresse der Leitstelle erlangt, ohne Folgen für den
+      Betrieb des Tunnels.
+    en: >-
+      The FMEP gives no figure and does not name the service provider.
+      According to media reports, the attacker claims to have taken almost
+      20,000 email addresses. For the municipality of Liddes, the reports state
+      data of several hundred people. At the tunnel operator, according to its
+      director, the email address of the control room was obtained, with no
+      consequences for the operation of the tunnel.
+related:
+  - organization: gemeinde-liddes
+    role: partner
+  - organization: tunnel-grand-saint-bernard
+    role: partner
+sources:
+  - title: "Information concernant un incident de cybersécurité"
+    publisher: FMEP
+    url: https://www.fmep.ch/information-concernant-un-incident-de-cybersecurite/
+    kind: organization
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-23"
+  - title: "Les données de fonctionnaires valaisans dérobées dans une cyberattaque"
+    publisher: Blick
+    url: https://www.blick.ch/fr/suisse/romande/valais-les-donnees-de-fonctionnaires-derobees-dans-une-cyberattaque/he87kx6
+    kind: media
+    publishedOn: "2026-12-20"
+    accessedOn: "2026-12-23"
+  - title: "Hackers Steal Data from Police Officers, Teachers, and Tunnel Operators"
+    publisher: blue News
+    url: https://www.bluewin.ch/en/news/switzerland/hackers-steal-data-from-police-officers-teachers-and-tunnel-operators-li.3721420
+    kind: media
+    publishedOn: "2026-12-20"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

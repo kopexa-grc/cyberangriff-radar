@@ -1,0 +1,63 @@
+id: 2026-12-21-caseking
+organization: caseking
+title:
+  de: Abfluss von Kundendaten beim Bewertungsdienstleister Yotpo
+  en: Customer data taken at review service provider Yotpo
+summary:
+  de: >-
+    Der Berliner Onlinehändler Caseking informierte seine Kunden am 21. und
+    22. Dezember 2026 per E-Mail über einen Sicherheitsvorfall beim
+    ehemaligen Dienstleister Yotpo, der für den Shop Produktbewertungen
+    einholte. Nach dem Schreiben verschafften sich Unbefugte Zugang zu
+    einem internen System von Yotpo und luden gespeicherte Daten herunter,
+    darunter Namen und E-Mail-Adressen von Caseking-Kunden. Laut PC Games
+    Hardware hat Caseking die zuständige Datenschutzaufsicht eingeschaltet,
+    die Zusammenarbeit mit Yotpo beendet und die Löschung der dort
+    verbliebenen Kundendaten veranlasst.
+  en: >-
+    The Berlin online retailer Caseking informed its customers by email on
+    21 and 22 December 2026 about a security incident at its former service
+    provider Yotpo, which collected product reviews for the shop. According
+    to the letter, unauthorized parties gained access to an internal Yotpo
+    system and downloaded stored data, including names and email addresses
+    of Caseking customers. According to PC Games Hardware, Caseking has
+    involved the competent data protection authority, ended its cooperation
+    with Yotpo and arranged for the customer data remaining there to be
+    deleted.
+disclosedOn: "2026-12-21"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Angaben des Unternehmens liegen über Medienberichte vor, die
+      die Kunden-E-Mail wiedergeben. Eine Zahl der betroffenen Kunden
+      nennen die Quellen nicht. Betroffen sein können laut PC Games
+      Hardware auch Käufer, die keine Bewertung abgegeben haben.
+    en: >-
+      The company's statements are available through media reports that
+      reproduce the customer email. The sources give no number of
+      affected customers. According to PC Games Hardware, buyers who
+      never submitted a review may also be affected.
+sources:
+  - title: "Cyberangriffe: Caseking, Ikea und eBook.de (erneut) Opfer von Hacks"
+    publisher: ComputerBase
+    url: https://www.computerbase.de/news/wirtschaft/cyberangriffe-asgoodasnew-ikea-und-ebook-de-erneut-opfer-von-hacks.100928/
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-23"
+  - title: "Caseking: Datenleck kann auch Käufer ohne Bewertung treffen"
+    publisher: PC Games Hardware
+    url: https://pcgameshardware.de/Sicherheit-Thema-229955/News/Caseking-Datenleck-Yotpo-Kundendaten-1563077
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-23"
+  - title: "Sicherheits-News - Sammelbeitrag zum 22.12.2026"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/12/22/sicherheits-news-sammelbeitrag-zum-22-12-2026/
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

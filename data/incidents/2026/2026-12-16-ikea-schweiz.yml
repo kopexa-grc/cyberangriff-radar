@@ -1,0 +1,56 @@
+id: 2026-12-16-ikea-schweiz
+organization: ikea-schweiz
+title:
+  de: Abfluss von Kundendaten beim Bewertungsdienstleister Yotpo
+  en: Customer data taken at review service provider Yotpo
+summary:
+  de: >-
+    Die Ingka Group, Betreiberin von IKEA-Häusern, teilte am 16. Dezember
+    2026 einen Datensicherheitsvorfall bei einem Dienstleister für
+    Produktbewertungen auf IKEA.com mit und bestätigte am 17. Dezember
+    einen Datenabfluss in dessen Systemen; der Dienstleister ist Yotpo.
+    Nach Angaben von IKEA Schweiz gegenüber der Nachrichtenagentur AWP sind
+    in der Schweiz rund 723'000 Kunden betroffen, die bis Ende August 2024
+    Produktrezensionen abgegeben hatten. Abgeflossen sind demnach Vornamen
+    oder Spitznamen, E-Mail-Adressen und Angaben zu den Bestellungen, nicht
+    aber Nachnamen, Wohnadressen oder Zahlungsinformationen. IKEA Schweiz
+    informierte die zuständigen Behörden.
+  en: >-
+    Ingka Group, an operator of IKEA stores, announced on 16 December 2026
+    a data security incident at a service provider for product reviews on
+    IKEA.com and on 17 December confirmed a data breach in that provider's
+    systems; the provider is Yotpo. According to IKEA Switzerland, speaking
+    to the news agency AWP, about 723,000 customers in Switzerland who had
+    submitted product reviews up to the end of August 2024 are affected.
+    First names or nicknames, email addresses and order details were taken,
+    but not last names, home addresses or payment information. IKEA
+    Switzerland informed the competent authorities.
+disclosedOn: "2026-12-16"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von rund 723'000 betroffenen Kunden in der Schweiz ist
+      gerundet. Die Mitteilung der Ingka Group nennt keine Länder und
+      keine Zahlen.
+    en: >-
+      The figure of about 723,000 affected customers in Switzerland is
+      rounded. The Ingka Group statement names no countries and gives no
+      figures.
+sources:
+  - title: "Third-Party Data Security Incident- Yotpo"
+    publisher: Ingka Group
+    url: https://www.ingka.com/newsroom/corporate-statements/third-party-data-security-incident-yotpo/
+    kind: organization
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-23"
+  - title: "Datenleck bei Ikea betrifft 723'000 Kunden in der Schweiz"
+    publisher: blue News
+    url: https://www.bluewin.ch/de/news/wirtschaft/datenleck-bei-ikea-betrifft-723-000-kunden-in-der-schweiz-li.3725528
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

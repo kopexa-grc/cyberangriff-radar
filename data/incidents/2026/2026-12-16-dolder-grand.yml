@@ -1,0 +1,45 @@
+id: 2026-12-16-dolder-grand
+organization: dolder-grand
+title:
+  de: Abfluss von Gästedaten über einen externen Softwareanbieter
+  en: Outflow of guest data via an external software provider
+summary:
+  de: >-
+    Am 16. Dezember 2026 berichtete Blick, dass das Zürcher Hotel The Dolder
+    Grand Opfer eines Hackerangriffs wurde, was das Hotel der Zeitung
+    bestätigte. Die Angreifer gelangten demnach auf eine Plattform eines
+    externen Softwareanbieters. Laut Blick wurden Vor- und Nachnamen,
+    E-Mail-Adressen, Telefonnummern und Buchungsdaten von Gästen entwendet;
+    Kreditkartendaten sind nach Angaben des Hotels nicht betroffen. Der
+    Anbieter hat die Sicherheitslücke inzwischen geschlossen.
+  en: >-
+    On 16 December 2026, Blick reported that the Zurich hotel The Dolder Grand
+    had been the victim of a hacker attack, which the hotel confirmed to the
+    newspaper. According to the report, the attackers reached a platform of an
+    external software provider. According to Blick, first and last names, email
+    addresses, telephone numbers and booking data of guests were taken; the
+    hotel says credit card data is not affected. The provider has since closed
+    the security gap.
+disclosedOn: "2026-12-16"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Wie viele Gäste betroffen sind, wollte das Hotel laut Blick nicht sagen.
+      Den Namen des Softwareanbieters und den Zeitpunkt des Angriffs nennt die
+      Quelle nicht.
+    en: >-
+      According to Blick, the hotel declined to say how many guests are
+      affected. The source does not name the software provider or the time of
+      the attack.
+sources:
+  - title: "Hackerangriff auf Dolder Grand: Gästedaten gestohlen"
+    publisher: Blick
+    url: https://www.blick.ch/wirtschaft/hackerangriff-auf-dolder-grand-gaestedaten-gestohlen/bej191g
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

@@ -1,0 +1,63 @@
+id: 2026-12-17-digitec-galaxus
+organization: digitec-galaxus
+title:
+  de: Diebstahl von Kundendaten bei einem ehemaligen Versicherungspartner
+  en: Theft of customer data at a former insurance partner
+summary:
+  de: >-
+    Am 17. Dezember 2026 wurde bekannt, dass die Hackergruppe Syntax behauptet,
+    Kundendaten von Digitec Galaxus zu besitzen, und mit deren
+    Veröffentlichung droht. Nach Angaben des Unternehmens vom 18. und 21.
+    Dezember wurden nach aktuellem Wissensstand Daten beim Versicherungsanbieter
+    Bolttech (ehemals I-Surance) entwendet, über den Kundinnen und Kunden bis
+    2024 Geräteversicherungen abschliessen konnten; Onlineshop und ERP-System
+    von Digitec Galaxus wurden demnach nicht gehackt. Die dem Unternehmen
+    vorliegenden Auszüge enthalten Namen, Adressen, E-Mail-Adressen,
+    Geburtstage, Telefonnummern, IBAN und Beschreibungen von Schadenfällen.
+    Digitec Galaxus informierte die Versicherungskunden und den
+    Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten.
+  en: >-
+    On 17 December 2026 it became known that the hacker group Syntax claims to
+    hold customer data of Digitec Galaxus and threatens to publish it.
+    According to the company on 18 and 21 December, current knowledge indicates
+    that the data was taken at the insurance provider Bolttech (formerly
+    I-Surance), through which customers could buy device insurance until 2024;
+    Digitec Galaxus's online shop and ERP system were not hacked. The extracts
+    available to the company contain names, addresses, email addresses, dates
+    of birth, telephone numbers, IBANs and descriptions of insurance claims.
+    Digitec Galaxus informed the insurance customers and the Federal Data
+    Protection and Information Commissioner.
+disclosedOn: "2026-12-17"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine gesicherte Zahl der Betroffenen gibt es nicht. Syntax sprach zunächst
+      von 450.000 und später von rund 36.000 Datensätzen zu Kundinnen und Kunden
+      von Galaxus und Digitec; das sind Angaben der Angreifer. Den Zeitpunkt des
+      Datenabflusses nennt das Unternehmen nicht.
+    en: >-
+      There is no verified number of people affected. Syntax first claimed
+      450,000 and later about 36,000 records on Galaxus and Digitec customers;
+      these are the attackers' figures. The company does not state when the data
+      was taken.
+actor:
+  name: Syntax
+  attributedBy: Syntax (own claim), as reported by Digitec Galaxus
+sources:
+  - title: "Hacker-Drohung gegen Galaxus? Das musst du wissen"
+    publisher: Digitec Galaxus
+    url: https://www.galaxus.ch/de/page/hacker-drohung-gegen-galaxus-das-musst-du-wissen-44777
+    kind: organization
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-23"
+  - title: "Now it's Digitec Galaxus's turn—ransomware group reportedly steals 450,000 records"
+    publisher: blue News
+    url: https://www.bluewin.ch/en/news/switzerland/now-it-s-galaxus-s-turn-ransomware-group-reportedly-steals-450-000-records-li.3718313
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"
