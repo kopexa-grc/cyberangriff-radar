@@ -1,0 +1,65 @@
+id: 2026-12-01-messe-friedrichshafen
+organization: messe-friedrichshafen
+title:
+  de: Diebstahl von Zugangsdaten aus dem Ticketshop über einen Dienstleister
+  en: Theft of login credentials from the ticket shop via a service provider
+summary:
+  de: >-
+    Die Messe Friedrichshafen teilte laut dpa am 1. Dezember 2026 auf Nachfrage
+    mit, dass es am 23. November bei dem externen Dienstleister, der ihren
+    Online-Ticketshop betreibt, zu einem Sicherheitsvorfall gekommen ist. Dabei
+    wurden nach Angaben der Messe Benutzernamen und Passwörter von
+    Kundenkonten unbefugt kopiert, Zahlungsdaten waren nicht betroffen. Laut
+    AllgäuHIT handelt es sich bei dem Dienstleister um Axess, und auch Namen,
+    E-Mail-Adressen und bei einem Teil der Konten Anschriften wurden kopiert.
+    Die Messe informierte die Betroffenen und die Datenschutzaufsichtsbehörde.
+  en: >-
+    According to dpa, Messe Friedrichshafen said on 1 December 2026, when
+    asked, that a security incident had occurred on 23 November at the external
+    service provider that operates its online ticket shop. According to Messe
+    Friedrichshafen, usernames and passwords of customer accounts were copied
+    without authorization, and payment data was not affected. According to
+    AllgäuHIT, the service provider is Axess, and names, email addresses and,
+    for some accounts, postal addresses were also copied. Messe Friedrichshafen
+    informed those affected and the data protection supervisory authority.
+disclosedOn: "2026-12-01"
+occurred:
+  from: "2026-11-23"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine Zahl betroffener Konten wurde nicht bekannt gegeben. Der
+      Online-Ticketkauf war zeitweise nicht erreichbar. Laut AllgäuHIT wurde
+      Strafanzeige erstattet und wurden vereinzelt auch Telefonnummern kopiert.
+    en: >-
+      The number of affected accounts has not been disclosed. Online ticket
+      sales were temporarily unavailable. According to AllgäuHIT, a criminal
+      complaint was filed and in isolated cases phone numbers were also copied.
+related:
+  - organization: axess
+    role: supplier
+sources:
+  - title: "Hacker stehlen Passwörter von Kunden – auch Messe Friedrichshafen betroffen"
+    publisher: Schwäbische Zeitung
+    url: https://www.schwaebische.de/regional/baden-wuerttemberg/messe-friedrichshafen-von-cyber-angriff-betroffen-5050738
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-23"
+  - title: "Messe Friedrichshafen Ziel eines Cyberangriffs"
+    publisher: it-daily
+    url: https://www.it-daily.net/shortnews/messe-friedrichshafen-cyberangriff
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-23"
+  - title: "Hackerangriffe am Bodensee: Kundendaten bei Bodo und Friedrichshafen messe betroffen"
+    publisher: AllgäuHIT
+    url: https://allgaeuhit.de/hackerangriffe-am-bodensee-kundendaten-bei-bodo-und-friedrichshafen-messe-betroffen/
+    kind: media
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

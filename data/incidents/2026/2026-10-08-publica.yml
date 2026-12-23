@@ -1,0 +1,73 @@
+id: 2026-10-08-publica
+organization: publica
+title:
+  de: Abfluss von Versichertendaten beim Softwarelieferanten PK Softech
+  en: Exfiltration of insured persons' data at the software supplier PK Softech
+summary:
+  de: >-
+    Die Pensionskasse des Bundes Publica informierte ihre Versicherten am
+    8. Oktober 2026, dass ihr Softwarelieferant PK Softech AG Opfer eines
+    Cyberangriffs geworden ist und dabei vermutlich Personendaten von
+    Versicherten abgeflossen sind. Die produktiven Systeme von Publica sind
+    nach eigenen Angaben nicht betroffen. Publica erstattete am 15. Oktober
+    2026 Strafanzeige bei der Bundesanwaltschaft. Am 7. Dezember 2026 teilte
+    die Pensionskasse mit, der mutmasslich betroffene Datenbestand habe
+    Testdaten aller aktuell Versicherten, ehemals Versicherten und
+    Rentenbeziehenden enthalten; die Daten seien pseudonymisiert und nicht
+    anonymisiert gewesen.
+  en: >-
+    The federal pension fund Publica informed its insured persons on 8 October
+    2026 that its software supplier PK Softech AG had been the victim of a
+    cyberattack in which personal data of insured persons had probably been
+    exfiltrated. According to Publica, its production systems are not
+    affected. Publica filed a criminal complaint with the Office of the
+    Attorney General on 15 October 2026. On 7 December 2026, the fund said the
+    presumably affected data set had contained test data of all currently
+    insured persons, formerly insured persons and pension recipients; the data
+    had been pseudonymised, not anonymised.
+disclosedOn: "2026-10-08"
+occurred:
+  from: "2026-09"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl betroffener Personen nennt Publica nicht; laut Publica lässt
+      sich nicht abschliessend feststellen, welche Personen und Daten vom
+      Abfluss betroffen sind. Bis zum Stand vom 22. Dezember 2026 lagen
+      Publica keine Hinweise auf eine Veröffentlichung der Daten im Darkweb
+      vor. Der EDÖB eröffnete am 14. Oktober 2026 eine informelle
+      Vorabklärung zu Publica und am 22. Oktober 2026 eine formelle
+      Untersuchung gegen den Lieferanten.
+    en: >-
+      Publica gives no number of affected people; according to Publica, it
+      cannot be determined conclusively which persons and data are affected.
+      As of 22 December 2026, Publica had no indication that the data had been
+      published on the dark web. The FDPIC opened an informal preliminary
+      inquiry concerning Publica on 14 October 2026 and a formal investigation
+      into the supplier on 22 October 2026.
+related:
+  - organization: pk-softech
+    role: supplier
+sources:
+  - title: "Cyberangriff auf Softwarelieferanten"
+    publisher: Publica
+    url: https://www.publica.ch/de/cyberangriff-auf-softwarelieferanten
+    kind: organization
+    accessedOn: "2026-12-23"
+  - title: "Cyberangriff auf Softwarelieferanten: Publica lässt Umgang mit Personendaten und Sicherheitskontrollen extern untersuchen"
+    publisher: Publica
+    url: https://www.admin.ch/de/newnsb/A40p0VPerHSv
+    kind: organization
+    publishedOn: "2026-11-19"
+    accessedOn: "2026-12-23"
+  - title: "EDÖB leitete nach Cyberangriff auf Softwarelieferant Abklärungen ein"
+    publisher: Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter (EDÖB)
+    url: https://www.edoeb.admin.ch/de/edoeb-leitete-nach-cyberangriff-auf-softwarelieferant-abklaerungen-ein
+    kind: authority
+    publishedOn: "2026-10-23"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

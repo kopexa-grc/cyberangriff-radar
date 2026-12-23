@@ -1,0 +1,54 @@
+id: 2026-11-25-wemag
+organization: wemag
+title:
+  de: Möglicher Zugriff auf Kundendaten nach Cyberangriff auf Hosting-Dienstleister
+  en: Possible access to customer data after a cyberattack on a hosting provider
+summary:
+  de: >-
+    Die WEMAG teilte am 25. November 2026 mit, dass ein externer
+    Hosting-Dienstleister der Unternehmensgruppe von einem
+    Cybersicherheitsvorfall betroffen ist. Nach Angaben des Unternehmens
+    hatten Angreifer potenziell Zugriff auf Kundendaten in den Kundenportalen;
+    mehrere Websites und Portale waren nicht erreichbar. Die Strom- und
+    Netzversorgung sowie die Internet- und Telefondienste waren nicht
+    betroffen. Laut Security-Insider handelt es sich bei dem Dienstleister um
+    Planet IC.
+  en: >-
+    WEMAG announced on 25 November 2026 that an external hosting provider of
+    the group had been hit by a cybersecurity incident. According to the
+    company, attackers potentially had access to customer data in the customer
+    portals; several websites and portals were unavailable. Electricity and
+    grid supply as well as internet and telephone services were not affected.
+    According to Security-Insider, the provider is Planet IC.
+disclosedOn: "2026-11-25"
+attackTypes: [unauthorized-access, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Mitteilung der WEMAG nennt den Dienstleister nicht namentlich und
+      bestätigt keinen Datenabfluss. Security-Insider schreibt unter Berufung
+      auf den NDR, Kundendaten der WEMAG seien nach außen gelangt.
+    en: >-
+      WEMAG's release does not name the provider and does not confirm any
+      exfiltration of data. Citing NDR, Security-Insider writes that WEMAG
+      customer data had got out.
+related:
+  - organization: planet-ic
+    role: supplier
+sources:
+  - title: "WEMAG-Unternehmensgruppe informiert über Cyberangriff auf Hosting-Dienstleister"
+    publisher: WEMAG
+    url: https://www.wemag.com/aktuelles-presse/wemag-unternehmensgruppe-informiert-ueber-cyberangriff-auf-hosting-dienstleister
+    kind: organization
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-23"
+  - title: "Cyberangriff auf Planet IC: Viele Kunden-Websites offline"
+    publisher: Security-Insider
+    url: https://www.security-insider.de/cyberangriff-planet-ic-kunden-websites-offline-wemag-datenabfluss-a-a12ee7057dc60704e62f5d5203418ffd/
+    kind: media
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

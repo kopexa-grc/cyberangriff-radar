@@ -1,0 +1,31 @@
+id: 2026-09-01-landkreis-wolfenbuettel
+organization: landkreis-wolfenbuettel
+title:
+  de: "Ausfall der Online-Terminvergabe nach Sicherheitsvorfall beim Dienstleister Kommunix"
+  en: "Outage of online appointment booking after security incident at service provider Kommunix"
+summary:
+  de: "Der Landkreis Wolfenbüttel meldete am 1. September 2026 den Ausfall seiner Online-Terminvergabe wegen eines Informationssicherheitsvorfalls auf der Hosting-Infrastruktur von TEVIS-Online, die die Kommunix GmbH betreibt. Nach Angaben des Landkreises gab es zu diesem Zeitpunkt keine Hinweise darauf, dass Daten eingesehen oder missbraucht wurden; für einige Reservierungen ließ sich ein Zugriff auf personenbezogene Daten jedoch nicht vollständig ausschließen. Seit dem 4. September 2026 steht die Terminvergabe wieder zur Verfügung."
+  en: "On 1 September 2026, the district of Wolfenbüttel reported the outage of its online appointment booking because of an information security incident on the hosting infrastructure of TEVIS-Online, which Kommunix GmbH operates. According to the district, there was no evidence at that time that data had been viewed or misused; for some reservations, however, access to personal data could not be completely ruled out. The appointment booking has been available again since 4 September 2026."
+disclosedOn: "2026-09-01"
+occurred:
+  from: "2026-08-26"
+  to: "2026-08-31"
+attackTypes: [unauthorized-access, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: "Betroffen sein könnten laut Landkreis insbesondere die bei der Terminreservierung angegebenen Kontaktdaten. Kommunix erklärte am 2. September 2026, für die näher angegriffene Kundeninstanz habe ein Abfluss personenbezogener Daten ausgeschlossen werden können; ob dies die Instanz des Landkreises ist, sagt die Quelle nicht."
+    en: "According to the district, the contact data entered when booking could in particular be affected. Kommunix stated on 2 September 2026 that for the customer instance attacked more closely, an outflow of personal data could be ruled out; the source does not say whether this is the district's instance."
+related:
+  - organization: kommunix
+    role: supplier
+sources:
+  - title: "Aktualisierung: Online-Terminvergabe wieder möglich"
+    publisher: "Landkreis Wolfenbüttel"
+    url: https://www.lkwf.de/index.php?object=tx,3282.5&ModID=7&FID=3282.47413.1
+    kind: organization
+    publishedOn: "2026-09-04"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

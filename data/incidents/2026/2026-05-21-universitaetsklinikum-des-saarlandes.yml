@@ -1,0 +1,58 @@
+id: 2026-05-21-universitaetsklinikum-des-saarlandes
+organization: universitaetsklinikum-des-saarlandes
+title:
+  de: Diebstahl von Patientendaten beim Abrechnungsdienstleister unimed
+  en: Theft of patient data at the billing service provider unimed
+summary:
+  de: >-
+    Das Universitätsklinikum des Saarlandes teilte am 21. Mai 2026 mit, dass
+    bei einem Cyberangriff auf einen externen Abrechnungsdienstleister Mitte
+    April auch Daten von 1.266 seiner Patienten gestohlen wurden; laut heise
+    online handelt es sich um das Unternehmen unimed. Nach Angaben des
+    Klinikums wurden überwiegend Stammdaten entwendet, in 400 Fällen auch
+    Daten, aus denen Informationen zu Diagnose und Behandlungsart
+    hervorgehen können. Das Klinikum erfuhr am 18. Mai 2026 von der
+    Betroffenheit seiner Patienten.
+  en: >-
+    On 21 May 2026, Saarland University Medical Center announced that data
+    of 1,266 of its patients had also been stolen in a cyberattack on an
+    external billing service provider in mid-April; according to heise
+    online, the provider is the company unimed. According to the medical
+    center, mainly master data was taken, and in 400 cases also data that
+    may reveal diagnosis and type of treatment. The medical center learned
+    on 18 May 2026 that its patients were affected.
+disclosedOn: "2026-05-21"
+occurred:
+  from: "2026-04"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  peopleAffected: 1266
+  dataExfiltrated: true
+  note:
+    de: >-
+      Stammdaten sind Angaben wie Name, Geburtsdatum und Adresse. Den Namen
+      des Dienstleisters, unimed, nennt die Mitteilung nicht; er geht aus
+      dem Bericht von heise online hervor.
+    en: >-
+      Master data means information such as name, date of birth and address.
+      The press release does not name the provider, unimed; the name comes
+      from the heise online report.
+related:
+  - organization: unimed
+    role: supplier
+sources:
+  - title: "UKS informiert über Cyberangriff auf externen Abrechnungsservice"
+    publisher: Universitätsklinikum des Saarlandes
+    url: https://www.uks.eu/ueber-das-uks/newsroom/medienmitteilungen/pm-detail/uks-informiert-ueber-cyberangriff-auf-externen-abrechnungsservice
+    kind: organization
+    publishedOn: "2026-05-21"
+    accessedOn: "2026-12-23"
+  - title: "Patient data affected: Cyberattack on billing service provider for clinics"
+    publisher: heise online
+    url: https://www.heise.de/en/news/Patient-data-affected-Cyberattack-on-billing-service-provider-for-clinics-11305015.html
+    kind: media
+    publishedOn: "2026-05-22"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

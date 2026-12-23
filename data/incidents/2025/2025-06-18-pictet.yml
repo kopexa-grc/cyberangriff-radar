@@ -1,0 +1,66 @@
+id: 2025-06-18-pictet
+organization: pictet
+title:
+  de: Diebstahl von Rechnungsdaten von Pictet beim Dienstleister Chain IQ
+  en: Theft of Pictet invoice data at service provider Chain IQ
+summary:
+  de: >-
+    Am 18. Juni 2025 wurde bekannt, dass bei dem Cyberangriff auf den
+    Beschaffungsdienstleister Chain IQ auch Daten der Privatbank Pictet
+    gestohlen wurden. Nach Angaben von Pictet beschränken sich die Daten auf
+    Rechnungsinformationen zu einigen Lieferanten und enthalten keine
+    Kundendaten. Chain IQ wurde nach eigenen Angaben am 12. Juni 2025
+    angegriffen.
+  en: >-
+    On 18 June 2025, it became known that data of the private bank Pictet had
+    also been stolen in the cyberattack on the procurement service provider
+    Chain IQ. According to Pictet, the data is limited to invoice information on
+    some suppliers and contains no client data. Chain IQ says it was attacked on
+    12 June 2025.
+disclosedOn: "2025-06-18"
+occurred:
+  from: "2025-06-12"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut Keystone-SDA berichtet Pictet von Zehntausenden gestohlenen
+      Rechnungen verschiedener Lieferanten aus den vergangenen Jahren; eine
+      genaue Zahl nennt keine Quelle. Eine eigene Mitteilung von Pictet konnte
+      nicht geöffnet werden.
+    en: >-
+      According to Keystone-SDA, Pictet reports tens of thousands of stolen
+      invoices from various suppliers from recent years; no source gives an
+      exact figure. No statement published by Pictet itself could be opened.
+related:
+  - organization: chain-iq
+    role: supplier
+sources:
+  - title: "UBS and Pictet report data leak after cyber attack on provider Chain IQ"
+    publisher: SWI swissinfo.ch
+    url: https://www.swissinfo.ch/eng/workplace/ubs-and-pictet-report-data-leak-after-cyber-attack-on-provider-chain-iq/89538517
+    kind: media
+    publishedOn: "2025-06-18"
+    accessedOn: "2026-12-23"
+  - title: "UBS Confirms Data Stolen After Hack at External Supplier"
+    publisher: SWI swissinfo.ch
+    url: https://www.swissinfo.ch/eng/ubs-confirms-data-stolen-after-hack-at-external-supplier/89539663
+    kind: media
+    publishedOn: "2025-06-18"
+    accessedOn: "2026-12-23"
+  - title: "Swiss banks UBS and Pictet impacted by third-party data breach"
+    publisher: Tech Monitor
+    url: https://www.techmonitor.ai/technology/cybersecurity/swiss-banks-ubs-and-pictet-impacted-by-third-party-data-breach
+    kind: media
+    publishedOn: "2025-06-19"
+    accessedOn: "2026-12-23"
+  - title: "Cyber-Attack Chain IQ Group AG"
+    publisher: Chain IQ
+    url: https://chainiq.com/news/cyber-attack-chain-iq-group-ag/
+    kind: related-party
+    publishedOn: "2025-06-19"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

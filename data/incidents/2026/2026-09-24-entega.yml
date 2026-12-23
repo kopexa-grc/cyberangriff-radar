@@ -1,0 +1,53 @@
+id: 2026-09-24-entega
+organization: entega
+title:
+  de: Abfluss von Unterlagen beim Zertifizierungsdienstleister GUTcert
+  en: Exfiltration of documents at the certification service provider GUTcert
+summary:
+  de: >-
+    Die ENTEGA teilte am 24. September 2026 mit, als Kundin über einen
+    Cyberangriff beim Zertifizierungsdienstleister GUTcert informiert worden
+    zu sein, der Anfang September stattfand und bei dem Daten abgeflossen
+    sind. Betroffen sind nach den bis dahin von GUTcert übermittelten
+    Informationen von der ENTEGA eingereichte Unterlagen, Dokumentationen des
+    Dienstleisters sowie Namen und Kontaktdaten von Mitarbeitenden. Nach
+    Angaben des Unternehmens sind die IT-Systeme des Konzerns und Kundendaten
+    nicht betroffen.
+  en: >-
+    ENTEGA announced on 24 September 2026 that it had been informed as a
+    customer about a cyberattack on the certification service provider
+    GUTcert, which took place in early September and in which data was
+    exfiltrated. According to the information GUTcert had provided by then,
+    documents submitted by ENTEGA, the provider's documentation and names and
+    contact details of employees are affected. According to the company, the
+    group's IT systems and customer data are not affected.
+disclosedOn: "2026-09-24"
+occurred:
+  from: "2026-09"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung betrifft Unterlagen aus Zertifizierungen der e-netz
+      Südhessen AG und der ENTEGA AG für das Müllheizkraftwerk Darmstadt. Die
+      Versorgungssicherheit war laut ENTEGA nicht beeinträchtigt. Das
+      Unternehmen meldete den Sachverhalt nach eigenen Angaben an das BSI.
+    en: >-
+      The statement concerns documents from certifications of e-netz
+      Südhessen AG and of ENTEGA AG for the Darmstadt waste-to-energy plant.
+      According to ENTEGA, security of supply was not affected. The company
+      says it reported the matter to the BSI.
+related:
+  - organization: gutcert
+    role: supplier
+sources:
+  - title: "Pressemitteilung zum Cyberangriff auf die GUTcert GmbH"
+    publisher: ENTEGA
+    url: https://www.entega.ag/aktuelles-presse/pressemeldungen/pressemeldung/pressemitteilung-zum-cyberangriff-auf-die-gutcert-gmbh-1/
+    kind: organization
+    publishedOn: "2026-09-24"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

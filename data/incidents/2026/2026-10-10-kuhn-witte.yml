@@ -1,0 +1,62 @@
+id: 2026-10-10-kuhn-witte
+organization: kuhn-witte
+title:
+  de: Unbefugter Abruf von Kundendaten über die Software des Dienstleisters Achter
+  en: Unauthorized retrieval of customer data via the software of the provider Achter
+summary:
+  de: >-
+    Das Autohaus Kuhn & Witte informierte Kunden über einen Sicherheitsvorfall
+    beim Software-Dienstleister Achter Autohaus Software GmbH, dessen Software
+    GeNesys es nutzt; Borns IT- und Windows-Blog berichtete darüber am
+    10. Oktober 2026. Nach Angaben des Autohauses verschafften sich Unbekannte
+    im September 2026 unbefugt Zugang zur IT-Infrastruktur des Dienstleisters
+    und riefen zwischen dem 8. und 29. September Daten ab. Für den Mandanten
+    des Autohauses wurden bislang mindestens 3.374 Datensätze festgestellt.
+    Das Autohaus meldete den Vorfall der zuständigen
+    Datenschutzaufsichtsbehörde.
+  en: >-
+    The car dealership Kuhn & Witte informed customers about a security
+    incident at the software provider Achter Autohaus Software GmbH, whose
+    GeNesys software it uses; Borns IT- und Windows-Blog reported on it on
+    10 October 2026. According to the dealership, unknown parties gained
+    unauthorized access to the provider's IT infrastructure in September 2026
+    and retrieved data between 8 and 29 September. At least 3,374 records have
+    been identified so far for the dealership's tenant. The dealership
+    reported the incident to the competent data protection authority.
+disclosedOn: "2026-10-10"
+occurred:
+  from: "2026-09-08"
+  to: "2026-09-29"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von mindestens 3.374 Datensätzen ist eine Untergrenze; das
+      Autohaus behandelt seinen gesamten in GeNesys gespeicherten Bestand
+      vorsorglich als potenziell betroffen. Betroffen sein können unter
+      anderem Kontaktdaten, Vertrags- und Rechnungsdaten, Angaben zu
+      Fahrzeugvorgängen und Bankverbindungen.
+    en: >-
+      The figure of at least 3,374 records is a lower bound; the dealership is
+      treating its entire data stored in GeNesys as potentially affected as a
+      precaution. Contact details, contract and invoice data, details of
+      vehicle transactions and bank details may be affected, among others.
+related:
+  - organization: achter-autohaus-software
+    role: supplier
+sources:
+  - title: "Wichtig: Sicherheitsvorfall bei unserem Software-Dienstleister GeNesys"
+    publisher: Autohaus Kuhn & Witte
+    url: https://9u1t7.r.a.d.sendibm1.com/mk/mr/sh/1t6AVsd2XFnIGLnGL9is6vQH4Sx85t/HQERX6-37y6p
+    kind: organization
+    accessedOn: "2026-12-23"
+  - title: "Sicherheitsvorfall bei Achter Autohaus Software GmbH (im Sept. 2026) auf GeNesys-Plattform – hunderte Autohändler betroffen?"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/10/10/sicherheitsvorfall-bei-genesys-im-sept-2026/
+    kind: media
+    publishedOn: "2026-10-10"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

@@ -1,0 +1,58 @@
+id: 2026-12-20-gemeinde-liddes
+organization: gemeinde-liddes
+title:
+  de: Diebstahl von Personendaten beim Cyberangriff auf einen IT-Dienstleister
+  en: Theft of personal data in a cyberattack on an IT service provider
+summary:
+  de: >-
+    Am 20. Dezember 2026 wurde bekannt, dass die Walliser Gemeinde Liddes von
+    einem Cyberangriff auf einen IT-Dienstleister betroffen ist. Nach Angaben
+    der Gemeindepräsidentin gegenüber Keystone-ATS wurden persönliche, aber
+    nicht sensible Daten von mehreren hundert Personen gestohlen, und die
+    Gemeinde erstattete Anzeige. Die eigenen Systeme der Gemeinde sind nach
+    ihren Angaben nicht betroffen. Laut Medienberichten erfolgte der Angriff
+    auf den Dienstleister am 9. Dezember; dessen Namen nennen die Quellen
+    nicht.
+  en: >-
+    On 20 December 2026 it became known that the Valais municipality of Liddes
+    was affected by a cyberattack on an IT service provider. According to the
+    municipal president, speaking to Keystone-ATS, personal but non-sensitive
+    data of several hundred people was stolen, and the municipality filed a
+    complaint. According to her, the municipality's own systems are not
+    affected. According to media reports, the attack on the provider took place
+    on 9 December; the sources do not name the provider.
+disclosedOn: "2026-12-20"
+occurred:
+  from: "2026-12-09"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      "Mehrere hundert Personen" ist keine genaue Zahl. Betroffen sind laut
+      Medienberichten unter anderem Gemeindeangestellte, Liegenschaftsbesitzer
+      und Abonnenten eines SMS-Informationsdienstes. Die Gemeinde hat die
+      betroffenen Personen informiert. Eine eigene Mitteilung der Gemeinde
+      wurde nicht gefunden.
+    en: >-
+      "Several hundred people" is not an exact figure. According to media
+      reports, those affected include municipal employees, property owners and
+      subscribers to an SMS information service. The municipality has informed
+      the people affected. No notice published by the municipality itself was
+      found.
+sources:
+  - title: "Les données de fonctionnaires valaisans dérobées dans une cyberattaque"
+    publisher: Blick
+    url: https://www.blick.ch/fr/suisse/romande/valais-les-donnees-de-fonctionnaires-derobees-dans-une-cyberattaque/he87kx6
+    kind: media
+    publishedOn: "2026-12-20"
+    accessedOn: "2026-12-23"
+  - title: "Cyberattaque en Valais : les données de fonctionnaires dérobées"
+    publisher: RTS
+    url: https://www.rts.ch/info/regions/valais/2026/article/cyberattaque-en-valais-les-donnees-de-fonctionnaires-derobees-29453884.html
+    kind: media
+    publishedOn: "2026-12-20"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

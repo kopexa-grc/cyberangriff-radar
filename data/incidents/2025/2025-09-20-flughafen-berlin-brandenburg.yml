@@ -1,0 +1,73 @@
+id: 2025-09-20-flughafen-berlin-brandenburg
+organization: flughafen-berlin-brandenburg
+title:
+  de: Störung der Abfertigung am BER nach Ransomware-Angriff auf einen Dienstleister
+  en: Disruption of passenger handling at BER after a ransomware attack on a service provider
+summary:
+  de: >-
+    Ein Cyberangriff auf den Dienstleister Collins Aerospace störte ab dem 19.
+    September 2025 die Abfertigung am Flughafen Berlin Brandenburg; die
+    Flughafengesellschaft trennte nach eigenen Angaben, wie Medien am 20.
+    September berichteten, die Verbindungen zu den betroffenen Systemen. Check-in
+    und Boarding liefen teils manuell. Am 22. September 2025 erklärte die
+    Flughafengesellschaft, dass es deshalb zu längeren Prozesszeiten,
+    Verspätungen und Stornierungen durch die Fluggesellschaften kommen könne. In einer Mitteilung vom 2. Oktober 2025
+    sprach die Flughafengesellschaft von einem Cyberangriff auf den
+    Systempartner Collins Aerospace. Die EU-Cybersicherheitsbehörde ENISA
+    bestätigte laut heise online einen Ransomware-Angriff.
+  en: >-
+    A cyberattack on the service provider Collins Aerospace disrupted passenger
+    handling at Berlin Brandenburg Airport from 19 September 2025; as media
+    reported on 20 September, the airport company said it had cut the
+    connections to the affected systems. Check-in and boarding were partly
+    manual. On 22 September 2025, the airport company said that this could lead
+    to longer processing times, delays and cancellations by airlines. In a release
+    of 2 October 2025, the airport company referred to a cyberattack on its
+    system partner Collins Aerospace. According to heise online, the EU
+    cybersecurity agency ENISA confirmed a ransomware attack.
+disclosedOn: "2025-09-20"
+occurred:
+  from: "2025-09-19"
+attackTypes: [ransomware, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der Flughafen war nach eigenen Angaben laut ZDFheute nicht Ziel des
+      Angriffs. Die Zahl betroffener Flüge oder Passagiere nennen die Quellen
+      nicht; von einem Datenabfluss berichten sie nicht.
+    en: >-
+      According to ZDFheute, the airport said it was not the target of the
+      attack. The sources do not state the number of affected flights or
+      passengers, and they do not report any data outflow.
+related:
+  - organization: collins-aerospace
+    role: supplier
+sources:
+  - title: "Update zum Cyberangriff auf BER-Dienstleister"
+    publisher: Flughafen Berlin Brandenburg
+    url: https://corporate.berlin-airport.de/de/unternehmen-presse/presseportal/pressemitteilungen/2025-10-02-update-zum-cyberangriff-auf-ber-dienstleister.html
+    kind: organization
+    publishedOn: "2025-10-02"
+    accessedOn: "2026-12-23"
+  - title: "Update"
+    publisher: Flughafen Berlin Brandenburg
+    url: https://corporate.berlin-airport.de/de/unternehmen-presse/presseportal/pressemitteilungen/2025-09-22-update-weitere-beeintraechtigungen.html
+    kind: organization
+    publishedOn: "2025-09-22"
+    accessedOn: "2026-12-23"
+  - title: "Cyberangriff stört Flughäfen in Europa"
+    publisher: ZDFheute
+    url: https://www.zdfheute.de/panorama/flughafen-berlin-bruessel-heathrow-ausfaelle-check-in-100.html
+    kind: media
+    publishedOn: "2025-09-20"
+    accessedOn: "2026-12-23"
+  - title: "EU-Cyberbehörde bestätigt Ransomware-Attacke auf Flughafen-Software"
+    publisher: heise online
+    url: https://www.heise.de/news/EU-Cyberbehoerde-bestaetigt-Ransomware-Attacke-auf-Flughafen-Software-10666160.html
+    kind: media
+    publishedOn: "2025-09-22"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

@@ -1,0 +1,66 @@
+id: 2026-05-21-universitaetsklinikum-tuebingen
+organization: universitaetsklinikum-tuebingen
+title:
+  de: Diebstahl von Patientendaten beim Abrechnungsdienstleister unimed
+  en: Theft of patient data at the billing service provider unimed
+summary:
+  de: >-
+    Das Universitätsklinikum Tübingen teilte am 21. Mai 2026 mit, dass bei
+    einem Cyberangriff auf einen externen Abrechnungsdienstleister Mitte
+    April Patientendaten gestohlen wurden; laut heise online handelt es sich
+    um das Unternehmen unimed. Nach Angaben des Klinikums sind rund 5.000
+    Datensätze von Patienten betroffen, darunter Gesundheitsdaten und
+    Finanzdaten. Die Patientenversorgung und die klinischen Systeme waren
+    nicht beeinträchtigt. Das Klinikum stoppte die Datenübertragung an den
+    Dienstleister; die zuständige Datenschutzbehörde wurde am 16. April 2026
+    informiert.
+  en: >-
+    On 21 May 2026, University Hospital Tübingen announced that patient data
+    had been stolen in a cyberattack on an external billing service provider
+    in mid-April; according to heise online, the provider is the company
+    unimed. According to the hospital, about 5,000 patient records are
+    affected, including health data and financial data. Patient care and
+    clinical systems were not affected. The hospital stopped the data
+    transfer to the provider; the competent data protection authority was
+    informed on 16 April 2026.
+disclosedOn: "2026-05-21"
+occurred:
+  from: "2026-04"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Zahlen sind gerundet. Die Mitteilung nennt in der abgerufenen,
+      nach unten korrigierten Fassung Gesundheitsdaten von etwa 900
+      Personen, allgemeine Finanzdaten von etwa 3.800 Personen und sensible
+      Finanzdaten von zwei Personen; ursprünglich waren höhere Zahlen
+      genannt. Den Namen des Dienstleisters, unimed, nennt die Mitteilung
+      nicht; er geht aus dem Bericht von heise online hervor.
+    en: >-
+      The figures are rounded. The version of the press release accessed,
+      which was corrected downwards, states health data of about 900 people,
+      general financial data of about 3,800 people and sensitive financial
+      data of two people; higher figures had originally been given. The
+      press release does not name the provider, unimed; the name comes from
+      the heise online report.
+related:
+  - organization: unimed
+    role: supplier
+sources:
+  - title: "Cyberkriminelle entwenden Patientendaten bei externem Abrechnungs-Dienstleister"
+    publisher: Universitätsklinikum Tübingen
+    url: https://www.medizin.uni-tuebingen.de/de/das-klinikum/pressemeldungen/meldung/783
+    kind: organization
+    publishedOn: "2026-05-21"
+    accessedOn: "2026-12-23"
+  - title: "Patient data affected: Cyberattack on billing service provider for clinics"
+    publisher: heise online
+    url: https://www.heise.de/en/news/Patient-data-affected-Cyberattack-on-billing-service-provider-for-clinics-11305015.html
+    kind: media
+    publishedOn: "2026-05-22"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

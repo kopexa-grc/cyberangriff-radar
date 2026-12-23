@@ -1,0 +1,60 @@
+id: 2026-01-27-stadt-schorndorf
+organization: stadt-schorndorf
+title:
+  de: Cyberangriff auf das Online-Ticketsystem der Forscherfabrik
+  en: Cyberattack on the online ticketing system of the Forscherfabrik
+summary:
+  de: >-
+    Die Stadt Schorndorf teilte am 27. Januar 2026 einen
+    IT-Sicherheitsvorfall beim Online-Ticketverkauf ihrer Forscherfabrik
+    mit. Am 9. Januar 2026 wurde festgestellt, dass Käufer beim Ticketkauf
+    auf eine externe Telegram-Gruppe umgeleitet wurden. Nach Angaben der
+    Stadt handelt es sich um einen gezielten Cyberangriff, bei dem eine
+    technische Schwachstelle im extern betriebenen Buchungssystem der
+    Gantner Electronic GmbH Deutschland ausgenutzt wurde. Ein Abfluss
+    personenbezogener Daten konnte nach Angaben der Stadt weder bestätigt
+    noch ausgeschlossen werden. Die Stadt meldete den Vorfall vorsorglich
+    der Datenschutzaufsichtsbehörde.
+  en: >-
+    On 27 January 2026, the City of Schorndorf announced an IT security
+    incident in the online ticket sales of its Forscherfabrik. On 9 January
+    2026 it was found that buyers were redirected to an external Telegram
+    group when purchasing tickets. According to the city, this was a
+    targeted cyberattack in which a technical vulnerability in the
+    externally operated booking system of Gantner Electronic GmbH
+    Deutschland was exploited. According to the city, an outflow of personal
+    data could neither be confirmed nor ruled out. As a precaution, the city
+    reported the incident to the data protection supervisory authority.
+disclosedOn: "2026-01-27"
+attackTypes: [supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Möglicherweise betroffen sind nach Angaben der Stadt E-Mail-Adressen,
+      Passwörter sowie Kontakt- und Adressdaten von bis zu 19.238 Personen.
+      Den Beginn des Angriffs und die Art der Schwachstelle nennen die
+      Quellen nicht. Der Betreiber sperrte das System und setzte es neu auf.
+    en: >-
+      According to the city, email addresses, passwords and contact and
+      address data of up to 19,238 people may be affected. The sources state
+      neither the start of the attack nor the nature of the vulnerability.
+      The operator blocked the system and rebuilt it.
+related:
+  - organization: gantner-electronic
+    role: supplier
+sources:
+  - title: "IT-Sicherheitsvorfall"
+    publisher: Stadt Schorndorf
+    url: https://www.schorndorf.de/de/stadt-buerger/aktuelles/stadtnachrichten/stadtnachricht?view=publish&item=article&id=11618
+    kind: organization
+    publishedOn: "2026-01-27"
+    accessedOn: "2026-12-23"
+  - title: "IT-Vorfall in Forscherfabrik Schorndorf: Käufer wurden zu Telegram umgeleitet"
+    publisher: heise online
+    url: https://www.heise.de/news/IT-Vorfall-in-Forscherfabrik-Schorndorf-Kaeufer-wurden-zu-Telegram-umgeleitet-11156345.html
+    kind: media
+    publishedOn: "2026-01-28"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

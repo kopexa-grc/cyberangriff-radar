@@ -1,0 +1,65 @@
+id: 2026-05-21-universitaetsklinikum-ulm
+organization: universitaetsklinikum-ulm
+title:
+  de: Diebstahl von Patientendaten beim Abrechnungsdienstleister unimed
+  en: Theft of patient data at the billing service provider unimed
+summary:
+  de: >-
+    Das Universitätsklinikum Ulm teilte am 21. Mai 2026 mit, dass bei einem
+    Cyberangriff auf einen externen Abrechnungsdienstleister Mitte April
+    Daten seiner Patienten gestohlen wurden; laut heise online handelt es
+    sich um das Unternehmen unimed. Nach Angaben des Klinikums wurden
+    Stammdaten von rund 1.600 Personen mit Wahlleistungen entwendet, in etwa
+    300 Fällen zudem rechnungsrelevante Daten. Die klinischen Systeme waren
+    nicht beeinträchtigt. Das Klinikum setzte die Datenübermittlung an den
+    Dienstleister aus und informierte die Datenschutzaufsicht und das BSI.
+  en: >-
+    On 21 May 2026, Ulm University Medical Center announced that data of its
+    patients had been stolen in a cyberattack on an external billing service
+    provider in mid-April; according to heise online, the provider is the
+    company unimed. According to the medical center, master data of about
+    1,600 people who had received optional services was taken, and
+    billing-related data as well in about 300 cases. Clinical systems were
+    not affected. The medical center suspended the data transfer to the
+    provider and informed the data protection supervisory authority and the
+    German Federal Office for Information Security (BSI).
+disclosedOn: "2026-05-21"
+occurred:
+  from: "2026-04"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Zahlen sind gerundet: rund 1.600 Personen, die in den vergangenen
+      zehn Jahren behandelt wurden, mit Stammdaten wie Name, Geburtsdatum
+      und Adresse, in etwa 300 Fällen rechnungsrelevante Daten mit möglichem
+      Rückschluss auf Diagnose und Behandlungsart. Den Namen des
+      Dienstleisters, unimed, nennt die Mitteilung nicht; er geht aus dem
+      Bericht von heise online hervor.
+    en: >-
+      The figures are rounded: about 1,600 people treated in the past ten
+      years, with master data such as name, date of birth and address, and
+      billing-related data that may reveal diagnosis and type of treatment
+      in about 300 cases. The press release does not name the provider,
+      unimed; the name comes from the heise online report.
+related:
+  - organization: unimed
+    role: supplier
+sources:
+  - title: "Cyberangriff auf externen Dienstleister betrifft auch Abrechnung von Wahlleistung des UKU"
+    publisher: Universitätsklinikum Ulm
+    url: https://www.uniklinik-ulm.de/aktuelles/detailansicht/cyberangriff-auf-externen-dienstleister-betrifft-auch-abrechnung-von-wahlleistung-des-uku.html
+    kind: organization
+    publishedOn: "2026-05-21"
+    accessedOn: "2026-12-23"
+  - title: "Patient data affected: Cyberattack on billing service provider for clinics"
+    publisher: heise online
+    url: https://www.heise.de/en/news/Patient-data-affected-Cyberattack-on-billing-service-provider-for-clinics-11305015.html
+    kind: media
+    publishedOn: "2026-05-22"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

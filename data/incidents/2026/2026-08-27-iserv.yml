@@ -1,0 +1,36 @@
+id: 2026-08-27-iserv
+organization: iserv
+title:
+  de: "Unbefugter Zugriff auf Cloud-Infrastruktur für Module der IServ-Schulplattform bei VIRALITY"
+  en: "Unauthorized access at VIRALITY to cloud infrastructure for modules of the IServ school platform"
+summary:
+  de: "Am 3. August 2026 verschafften sich Unbefugte automatisiert Zugriff auf ein System der Schwestergesellschaft VIRALITY, die sieben Module der IServ-Schulplattform betreibt. Die IServ GmbH erklärte, am 10. August 2026 darauf aufmerksam gemacht worden zu sein und ihre Kunden am 11. August 2026 informiert zu haben. Nach Angaben von IServ waren weder die eigenen Systeme noch die Server der Schulen betroffen, und es gibt keine Hinweise auf einen Zugriff auf Nutzerdaten oder deren Abfluss. Heise online berichtete am 27. August 2026 über den Vorfall."
+  en: "On 3 August 2026, unauthorized parties gained automated access to a system of the sister company VIRALITY, which operates seven modules of the IServ school platform. IServ GmbH said it was made aware of this on 10 August 2026 and informed its customers on 11 August 2026. According to IServ, neither its own systems nor the schools' servers were affected, and there is no evidence that user data was accessed or exfiltrated. Heise online reported on the incident on 27 August 2026."
+disclosedOn: "2026-08-27"
+occurred:
+  from: "2026-08-03"
+attackTypes: [unauthorized-access, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: "Laut Heise online standen mehrere Module der Plattform, darunter Klassenbuch und Stunden- und Vertretungsplanung, von der Abschaltung am 10. August 2026 bis in die Nacht zum 11. August 2026 nicht zur Verfügung. Die Zahl der betroffenen Schulen nennen die Quellen nicht."
+    en: "According to Heise online, several modules of the platform, including the class register and timetable and substitution planning, were unavailable from the shutdown on 10 August 2026 until the night of 11 August 2026. The sources do not state the number of schools affected."
+related:
+  - organization: virality
+    role: supplier
+sources:
+  - title: "Sicherheitsvorfall bei VIRALITY: Untersuchung ist abgeschlossen"
+    publisher: "IServ"
+    url: https://iserv.de/news-und-presse/sicherheitsvorfall-bei-virality-untersuchung-ist-abgeschlossen
+    kind: organization
+    publishedOn: "2026-09-02"
+    accessedOn: "2026-12-23"
+  - title: "Fehlkonfiguration bei IServ-Schwester ermöglichte Zugriff auf Cloud-Dienste"
+    publisher: "Heise online"
+    url: https://www.heise.de/news/Fehlkonfiguration-bei-IServ-Schwester-ermoeglichte-Zugriff-auf-Cloud-Dienste-11417204.html
+    kind: media
+    publishedOn: "2026-08-27"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

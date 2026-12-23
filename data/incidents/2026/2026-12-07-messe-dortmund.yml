@@ -1,0 +1,63 @@
+id: 2026-12-07-messe-dortmund
+organization: messe-dortmund
+title:
+  de: Diebstahl von Kundendaten aus den Ticketshops über einen Dienstleister
+  en: Theft of customer data from the ticket shops via a service provider
+summary:
+  de: >-
+    Die Messe Dortmund informierte laut Medienberichten am 7. Dezember 2026
+    betroffene Kunden darüber, dass ihr Ticketshop-Dienstleister Axess AG Ende
+    November Opfer eines Hackerangriffs wurde. Nach Angaben der Messe wurden
+    dabei Daten aus ihrem Kundenbestand kopiert. Je nach Konto sind
+    E-Mail-Adresse, Anrede, Name, Postanschrift, Benutzername und Passwort
+    betroffen, in Einzelfällen auch das Geburtsdatum; Zahlungsdaten sind nach
+    Stand der Mitteilung nicht betroffen. Die zuständige
+    Datenschutzaufsichtsbehörde ist informiert.
+  en: >-
+    According to media reports, Messe Dortmund informed affected customers on 7
+    December 2026 that its ticket shop service provider Axess AG had been the
+    victim of a hacker attack at the end of November. According to Messe
+    Dortmund, data from its customer base was copied. Depending on the account,
+    email address, form of address, name, postal address, username and password
+    are affected, in individual cases also the date of birth; according to the
+    notice, payment data is not affected. The competent data protection
+    supervisory authority has been informed.
+disclosedOn: "2026-12-07"
+occurred:
+  from: "2026-11"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung der Messe nennt keine Zahl betroffener Konten und trägt
+      kein Datum. Der Dienstleister hat die betroffenen Systeme laut der Messe
+      isoliert, neu aufgebaut und zusätzlich abgesichert.
+    en: >-
+      The notice of Messe Dortmund gives no number of affected accounts and is
+      undated. According to Messe Dortmund, the service provider isolated,
+      rebuilt and additionally secured the affected systems.
+related:
+  - organization: axess
+    role: supplier
+sources:
+  - title: "Sicherheitsvorfall Messe-Ticketing"
+    publisher: Messe Dortmund
+    url: https://www.messe-dortmund.de/sicherheitsvorfall-messe-ticketing/
+    kind: organization
+    accessedOn: "2026-12-23"
+  - title: "Messe Dortmund Ticketshop: Hacker kopieren Kundendaten"
+    publisher: wortfilter.de
+    url: https://wortfilter.de/messe-dortmund-ticketshop-hackerangriff/
+    kind: media
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-23"
+  - title: "Dortmund: Hackerangriff auf Ticketdienstleister der Messe Dortmund – Kundendaten betroffen"
+    publisher: RheinRuhrAktuell
+    url: https://rheinruhraktuell.de/dortmund-hackerangriff-auf-ticketdienstleister-der-messe-dortmund-kundendaten-betroffen/
+    kind: media
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

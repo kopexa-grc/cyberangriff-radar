@@ -1,0 +1,36 @@
+id: 2026-08-28-kanton-aargau
+organization: kanton-aargau
+title:
+  de: "Automatisierter Massenabruf von Fahrzeughalterdaten des Kantons Aargau über den eAutoIndex"
+  en: "Automated mass retrieval of vehicle holder data of the canton of Aargau via eAutoIndex"
+summary:
+  de: "Der Kanton Aargau teilte am 28. August 2026 gemeinsam mit vier weiteren Kantonen mit, dass Mitte August öffentlich zugängliche Daten von Fahrzeughalterinnen und Fahrzeughaltern automatisiert über den eAutoIndex abgerufen wurden. Betroffen sind Kontrollschild, Name und Adresse; gesperrte Daten sind nicht betroffen. Nach Angaben der Kantone wurden dabei Schutzmechanismen umgangen, die die Zahl der Abfragen beschränken. Betreiberin des eAutoIndex ist nach Angaben des Kantons Aargau die Viacar AG in Aarau. Die fünf Kantone haben Anzeige erstattet oder angekündigt."
+  en: "On 28 August 2026, the canton of Aargau announced jointly with four other cantons that publicly accessible data of vehicle holders had been retrieved automatically via eAutoIndex in mid-August. Licence plate number, name and address are affected; blocked data is not affected. According to the cantons, protection mechanisms that limit the number of queries were bypassed. According to the canton of Aargau, the operator of eAutoIndex is Viacar AG in Aarau. The five cantons have filed or announced criminal complaints."
+disclosedOn: "2026-08-28"
+occurred:
+  from: "2026-08"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: "Die Zahl der abgerufenen Datensätze nennt keine Quelle; der Kanton Aargau spricht in seinen Fragen und Antworten von einer grossen Anzahl. Laut diesen lässt sich nicht mit Bestimmtheit sagen, ob alle Halterdaten aller fünf Kantone abgeflossen sind; wegen der identischen Abfrage ist davon auszugehen. Es handelt sich um öffentlich zugängliche Daten; einen Zugriff auf interne Systeme belegt keine Quelle."
+    en: "No source states the number of records retrieved; the canton of Aargau speaks of a large number in its questions and answers. According to these, it cannot be said with certainty whether all holder data of all five cantons was taken; because the query is identical, this has to be assumed. The data is publicly accessible; no source indicates access to internal systems."
+related:
+  - organization: viacar
+    role: supplier
+sources:
+  - title: "Q&A zum Datenabfluss eAutoIndex August 2026"
+    publisher: "Kanton Aargau"
+    url: https://www.ag.ch/media/kanton-aargau/portal/aktuell/medien/aktuelle-medienmitteilungen/2026/dokumente/260828-qa-datenabfluss.pdf
+    kind: organization
+    publishedOn: "2026-08-28"
+    accessedOn: "2026-12-23"
+  - title: "Abfluss von Fahrzeughalterdaten: Kantone warnen vor möglichen Betrugsversuchen"
+    publisher: "Kanton Zug"
+    url: https://zg.ch/de/news/2026/August/Datenabfluss-Autoindex
+    kind: related-party
+    publishedOn: "2026-08-28"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

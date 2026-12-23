@@ -1,0 +1,64 @@
+id: 2026-12-17-grill-royal
+organization: grill-royal
+title:
+  de: Abruf von Reservierungsdaten beim Dienstleister aleno
+  en: Retrieval of reservation data at the service provider aleno
+summary:
+  de: >-
+    Das Restaurant Grill Royal in Berlin informierte am 17. Dezember 2026 über
+    einen Cyberangriff auf seinen Reservierungsdienstleister aleno. Nach
+    Angaben des Unternehmens verschafften sich Unbefugte am 11. Dezember 2026
+    Zugang zum Reservierungssystem und riefen dabei auch Reservierungsdaten der
+    Restaurants Grill Royal und Le Petit Royal ab. Betroffen sind Vor- und
+    Nachnamen, E-Mail-Adressen, Telefonnummern und Angaben zu
+    Tischreservierungen; gefälschte E-Mails mit echten Reservierungsangaben
+    sind im Umlauf. Der Vorfall wurde der Berliner Datenschutzaufsicht
+    gemeldet.
+  en: >-
+    On 17 December 2026, the Grill Royal restaurant in Berlin reported a
+    cyberattack on its reservation service provider aleno. According to the
+    company, unauthorized persons gained access to the reservation system on 11
+    December 2026 and also retrieved reservation data of the restaurants Grill
+    Royal and Le Petit Royal. First and last names, email addresses, phone
+    numbers and details of table reservations are affected; fake emails
+    containing real reservation details are circulating. The incident was
+    reported to the Berlin data protection authority.
+disclosedOn: "2026-12-17"
+occurred:
+  from: "2026-12-11"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl betroffener Gäste nennen die Quellen nicht. Weitere Angaben,
+      etwa aus Reservierungskommentaren, können nach Angaben des Unternehmens
+      ebenfalls betroffen sein. Für bei aleno gespeicherte Kreditkartendaten
+      gibt es nach bisherigen Erkenntnissen keine Hinweise auf einen Abfluss.
+      Die FAQ des Unternehmens trägt den Stand 19. Dezember 2026; den 17.
+      Dezember als Tag des Sicherheitshinweises nennt tageskarte.io.
+    en: >-
+      The sources do not state the number of affected guests. According to the
+      company, further information, for example from reservation comments, may
+      also be affected. Based on current findings, there is no evidence that
+      credit card data stored at aleno was taken. The company's FAQ is dated as
+      of 19 December 2026; tageskarte.io gives 17 December as the date of the
+      security notice.
+related:
+  - organization: aleno
+    role: supplier
+sources:
+  - title: "Informationen zum Datenschutzvorfall bei aleno"
+    publisher: Grill Royal und Le Petit Royal
+    url: https://www.lepetitroyal.de/faq
+    kind: organization
+    accessedOn: "2026-12-23"
+  - title: "Cyber-Angriff auf aleno – Grill Royal und Tantris warnen ihre Gäste"
+    publisher: tageskarte.io
+    url: https://www.tageskarte.io/gastronomie/detail/cyber-angriff-auf-aleno-grill-royal-und-tantris-warnen-ihre-gaeste.html
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

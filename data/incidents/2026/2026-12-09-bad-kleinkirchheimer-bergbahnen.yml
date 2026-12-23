@@ -1,0 +1,56 @@
+id: 2026-12-09-bad-kleinkirchheimer-bergbahnen
+organization: bad-kleinkirchheimer-bergbahnen
+title:
+  de: Möglicher Abfluss von Bestelldaten aus dem Onlineshop über einen Dienstleister
+  en: Possible leak of order data from the online shop via a service provider
+summary:
+  de: >-
+    Die Bad Kleinkirchheimer Bergbahnen informierten ihre Kunden laut Berichten
+    vom 9. Dezember 2026 per E-Mail über einen Sicherheitsvorfall in ihrem
+    Onlineshop. Ziel des Angriffs in der Nacht auf den 2. Dezember war demnach
+    der IT-Dienstleister e-Liberty. Es könne derzeit nicht ausgeschlossen
+    werden, dass personenbezogene Daten zu Bestellungen und Ticketkäufen
+    kopiert wurden, etwa Namen, Kontaktdaten oder Bestellinformationen. Einen
+    Passwortwechsel halten die Bergbahnen nicht für nötig.
+  en: >-
+    According to reports of 9 December 2026, Bad Kleinkirchheimer Bergbahnen
+    informed their customers by email of a security incident in their online
+    shop. According to the reports, the target of the attack in the night
+    leading to 2 December was the IT service provider e-Liberty. It could
+    currently not be ruled out that personal data on orders and ticket
+    purchases had been copied, such as names, contact details or order
+    information. The company does not consider a password change necessary.
+disclosedOn: "2026-12-09"
+occurred:
+  from: "2026-12-01"
+  to: "2026-12-02"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Eine Zahl betroffener Personen nennt keine Quelle. Nach bisherigem Stand
+      gibt es keine Hinweise auf einen Diebstahl von Zahlungsdaten oder
+      Passwörtern.
+    en: >-
+      No source gives a number of affected people. According to current
+      knowledge, there is no evidence that payment data or passwords were
+      stolen.
+related:
+  - organization: e-liberty
+    role: supplier
+sources:
+  - title: "Hackerangriff auf IT-Dienstleister betrifft Kärntner Skigebiete"
+    publisher: Kleine Zeitung (via HeadTopics)
+    url: https://at.headtopics.com/news/hackerangriff-auf-it-dienstleister-betrifft-karntner-90599531
+    kind: media
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-23"
+  - title: "Skipass online gekauft? Skifahrer in Kärnten sollten jetzt aufpassen"
+    publisher: 5 Minuten
+    url: https://www.5min.at/kaernten/5202612092027/skipass-online-gekauft-skifahrer-in-kaernten-sollten-jetzt-aufpassen/
+    kind: media
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

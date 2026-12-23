@@ -1,0 +1,54 @@
+id: 2026-10-26-tcs-camping
+organization: tcs-camping
+title:
+  de: Diebstahl von Kunden- und Buchungsdaten beim Buchungsanbieter Camping.care
+  en: Theft of customer and booking data at the booking provider Camping.care
+summary:
+  de: >-
+    TCS Camping bestätigte am 26. Oktober 2026 gegenüber SRF, dass beim
+    Anbieter des genutzten Buchungssystems, Camping.care, Kunden- und
+    Buchungsdaten entwendet wurden, und warnte vorsorglich rund 15.000
+    Kundinnen und Kunden. Betrügerische WhatsApp-Nachrichten bezogen sich
+    demnach auf bestehende Reservationen. Kontoangaben und IBAN waren nach
+    Angaben des TCS nicht betroffen, und die Sicherheitslücke ist geschlossen.
+  en: >-
+    On 26 October 2026, TCS Camping confirmed to SRF that customer and booking
+    data had been stolen at Camping.care, the provider of the booking system
+    it uses, and warned about 15,000 customers as a precaution. According to
+    the report, fraudulent WhatsApp messages referred to existing
+    reservations. According to TCS, account details and IBANs were not
+    affected and the security flaw has been closed.
+disclosedOn: "2026-10-26"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von rund 15.000 nennt die gewarnten Kundinnen und Kunden und
+      ist gerundet. Laut SRF steht der Vorfall im Zusammenhang mit einer
+      Sicherheitslücke in der Programmiersprache PHP. Den Zeitpunkt des
+      Angriffs nennen die Quellen nicht.
+    en: >-
+      The figure of about 15,000 refers to the customers warned and is
+      rounded. According to SRF, the incident is connected to a security flaw
+      in the programming language PHP. The sources do not state when the
+      attack took place.
+related:
+  - organization: camping-care
+    role: supplier
+sources:
+  - title: "PHP-Sicherheitslücke - Betrugsversuche nach Datenleck im Buchungssystem für TCS-Camping"
+    publisher: SRF
+    url: https://www.srf.ch/sendungen/kassensturz-espresso/espresso/php-sicherheitsluecke-betrugsversuche-nach-datenleck-im-buchungssystem-fuer-tcs-camping
+    kind: media
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-23"
+  - title: "TCS Camping meldet Datenleck nach PHP-Sicherheitslücke"
+    publisher: Watson
+    url: https://www.watson.ch/schweiz/digital/154077128-tcs-camping-meldet-datenleck-nach-php-sicherheitsluecke
+    kind: media
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

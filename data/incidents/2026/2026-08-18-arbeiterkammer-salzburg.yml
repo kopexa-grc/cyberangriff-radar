@@ -1,0 +1,35 @@
+id: 2026-08-18-arbeiterkammer-salzburg
+organization: arbeiterkammer-salzburg
+title:
+  de: "Möglicher Zugriff auf Mitgliederdaten der Arbeiterkammer Salzburg bei der Arbeiterkammer Oberösterreich"
+  en: "Possible access to member data of the Salzburg Chamber of Labour at the Upper Austrian Chamber of Labour"
+summary:
+  de: "Die Arbeiterkammer Salzburg teilte am 18. August 2026 mit, dass bei dem Cyberangriff auf die Arbeiterkammer Oberösterreich vom 10. August 2026 möglicherweise auch Daten von rund 270.000 Salzburger Mitgliedern abgefragt wurden. Die Arbeiterkammer Oberösterreich verarbeitet diese Daten für ein gemeinsames System zur Mitgliederverwaltung. Nach Angaben der Arbeiterkammer Salzburg lässt sich derzeit nicht feststellen, ob die Datensätze tatsächlich betroffen sind; ihre eigenen Systeme waren nicht Ziel des Angriffs. Sie meldete die mögliche Datenschutzverletzung der Datenschutzbehörde und kündigte an, die betroffenen Mitglieder zu informieren."
+  en: "The Salzburg Chamber of Labour (Arbeiterkammer Salzburg) stated on 18 August 2026 that data of about 270,000 Salzburg members may also have been queried in the cyberattack of 10 August 2026 on the Upper Austrian Chamber of Labour. The Upper Austrian chamber processes this data for a shared membership management system. According to the Salzburg chamber, it cannot currently be determined whether the records were actually affected; its own systems were not targeted. It reported the possible data breach to the data protection authority and announced that it would inform the members concerned."
+disclosedOn: "2026-08-18"
+occurred:
+  from: "2026-08-10"
+attackTypes: [unauthorized-access, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: "Die Zahl von rund 270.000 Mitgliedern ist gerundet und bezeichnet möglicherweise Betroffene. Die Datensätze enthalten laut Arbeiterkammer Salzburg Namen, Adressen, Betrieb und Sozialversicherungsnummer; Gehaltskonto, E-Mail-Adressen und Telefonnummern sind nicht enthalten oder der Kammer nicht bekannt."
+    en: "The figure of about 270,000 members is rounded and refers to possibly affected people. According to the Salzburg chamber, the records contain names, addresses, employer and social security number; salary account, email addresses and phone numbers are not included or not known to the chamber."
+related:
+  - organization: arbeiterkammer-oberoesterreich
+    role: supplier
+sources:
+  - title: "Cyberangriff auf AK OÖ: Möglicherweise auch Salzburger Mitgliederdaten betroffen"
+    publisher: "Arbeiterkammer Salzburg"
+    url: https://sbg.arbeiterkammer.at/service/presse/Moegliche-Datenschutzverletzung.html
+    kind: organization
+    publishedOn: "2026-08-18"
+    accessedOn: "2026-12-23"
+  - title: "Name, Adresse, SV-Nummer und Co"
+    publisher: "SALZBURG24"
+    url: https://www.salzburg24.at/news/salzburg/cyberangriff-auf-ak-sensible-daten-von-270000-salzburgern-gefaehrdet-art-335293
+    kind: media
+    publishedOn: "2026-08-18"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

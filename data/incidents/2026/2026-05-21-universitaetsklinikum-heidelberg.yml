@@ -1,0 +1,68 @@
+id: 2026-05-21-universitaetsklinikum-heidelberg
+organization: universitaetsklinikum-heidelberg
+title:
+  de: Diebstahl von Patientendaten beim Abrechnungsdienstleister unimed
+  en: Theft of patient data at the billing service provider unimed
+summary:
+  de: >-
+    Das Universitätsklinikum Heidelberg teilte am 21. Mai 2026 mit, dass bei
+    einem Cyberangriff auf einen externen Abrechnungsdienstleister Mitte
+    April Daten seiner Patienten entwendet wurden; laut heise online handelt
+    es sich um das Unternehmen unimed. Nach Angaben des Klinikums sind
+    Stammdaten von rund 11.000 Personen betroffen, in rund 2.700 Fällen
+    aller Wahrscheinlichkeit nach auch Rechnungsdaten. Die
+    Patientenversorgung und die klinischen Systeme waren nicht
+    beeinträchtigt. Das Klinikum stoppte die Datenübertragung, informierte
+    den Landesdatenschutzbeauftragten und erstattete Strafanzeige gegen
+    Unbekannt.
+  en: >-
+    On 21 May 2026, Heidelberg University Hospital announced that data of
+    its patients had been taken in a cyberattack on an external billing
+    service provider in mid-April; according to heise online, the provider
+    is the company unimed. According to the hospital, master data of about
+    11,000 people is affected, and in all likelihood billing data as well in
+    about 2,700 cases. Patient care and clinical systems were not affected.
+    The hospital stopped the data transfer, informed the state data
+    protection commissioner and filed a criminal complaint against persons
+    unknown.
+disclosedOn: "2026-05-21"
+occurred:
+  from: "2026-04"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Zahlen sind gerundet: rund 11.000 Personen mit Stammdaten wie
+      Name, Geburtsdatum und Adresse, in rund 2.700 Fällen wahrscheinlich
+      Rechnungsdaten mit möglichem Rückschluss auf Diagnose und
+      Behandlungsart. In 34 Fällen waren auch Kontodaten betroffen. Den
+      Namen des Dienstleisters, unimed, nennt die Mitteilung nicht; er geht
+      aus dem Bericht von heise online hervor.
+    en: >-
+      The figures are rounded: about 11,000 people with master data such as
+      name, date of birth and address, and probably billing data that may
+      reveal diagnosis and type of treatment in about 2,700 cases. Bank
+      account data was also affected in 34 cases. The press release does not
+      name the provider, unimed; the name comes from the heise online
+      report.
+related:
+  - organization: unimed
+    role: supplier
+sources:
+  - title: "Cyberangriff auf externen Dienstleister betrifft auch Daten von Patienten des Universitätsklinikums Heidelberg"
+    publisher: Universitätsklinikum Heidelberg
+    url: https://www.klinikum.uni-heidelberg.de/newsroom/cyberangriff-auf-externen-dienstleister-betrifft-auch-daten-von-patienten-des-universitaetsklinikums-heidelberg/
+    kind: organization
+    publishedOn: "2026-05-21"
+    accessedOn: "2026-12-23"
+  - title: "Patient data affected: Cyberattack on billing service provider for clinics"
+    publisher: heise online
+    url: https://www.heise.de/en/news/Patient-data-affected-Cyberattack-on-billing-service-provider-for-clinics-11305015.html
+    kind: media
+    publishedOn: "2026-05-22"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

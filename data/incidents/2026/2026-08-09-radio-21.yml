@@ -1,0 +1,57 @@
+id: 2026-08-09-radio-21
+organization: radio-21
+title:
+  de: Diebstahl von Daten von App-Nutzern beim Dienstleister Brands Are Live
+  en: Theft of app user data at the service provider Brands Are Live
+summary:
+  de: >-
+    Borns IT- und Windows-Blog berichtete am 9. August 2026, dass der
+    Hörfunksender RADIO 21 seine Nutzer über einen Datenschutzvorfall bei
+    seinem Dienstleister Brands Are Live informiert hat. Nach der dort
+    wiedergegebenen Benachrichtigung verschafften sich Unbefugte zwischen
+    dem 25. und dem 27. Juli 2026 Zugriff auf Datenbestände des
+    Dienstleisters und entwendeten Nutzerdaten, darunter Name,
+    E-Mail-Adresse, Telefonnummer, Geburtsdatum und Postanschrift.
+    Zahlungsdaten und Passwörter sind danach nicht betroffen. Die zuständige
+    Datenschutzaufsichtsbehörde wurde laut Bericht informiert.
+  en: >-
+    Borns IT- und Windows-Blog reported on 9 August 2026 that the radio
+    broadcaster RADIO 21 had informed its users of a data protection
+    incident at its service provider Brands Are Live. According to the
+    notification reproduced there, unauthorized parties gained access to the
+    provider's data between 25 and 27 July 2026 and took user data,
+    including name, email address, phone number, date of birth and postal
+    address. Payment data and passwords are not affected according to it.
+    According to the report, the competent data protection supervisory
+    authority was informed.
+disclosedOn: "2026-08-09"
+occurred:
+  from: "2026-07-25"
+  to: "2026-07-27"
+attackTypes: [data-breach, supply-chain, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Der Bericht nennt weder das Datum der Benachrichtigung noch die Zahl
+      der betroffenen Nutzer. Außerdem betroffen sind laut Bericht
+      Geschlecht und Benutzername. Eine öffentliche Mitteilung von RADIO 21
+      selbst lag bei der Prüfung nicht vor.
+    en: >-
+      The report states neither the date of the notification nor the number
+      of affected users. According to the report, gender and username are
+      also affected. A public statement by RADIO 21 itself was not available
+      at the time of review.
+related:
+  - organization: brands-are-live
+    role: supplier
+sources:
+  - title: "RADIO 21: Datenschutzvorfall über Brands Are Live-Hack (Juli 2026)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/08/09/radio-21-datenschutzvorfall-ueber-brands-are-live-hack-juli-2026/
+    kind: media
+    publishedOn: "2026-08-09"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

@@ -1,0 +1,67 @@
+id: 2026-11-27-messezentrum-salzburg
+organization: messezentrum-salzburg
+title:
+  de: Diebstahl von Kundendaten aus dem Ticketshop über einen Dienstleister
+  en: Theft of customer data from the ticket shop via a service provider
+summary:
+  de: >-
+    Das Messezentrum Salzburg informierte am 27. November 2026 die Betroffenen
+    darüber, dass am 23. November beim externen Dienstleister, der seinen
+    Online-Ticketshop betreibt, Daten von Kundenkonten unbefugt kopiert wurden.
+    Laut Salzburg24 handelt es sich um die Axess AG mit Sitz in Anif; der
+    Datenschutzbeauftragte des Messezentrums bestätigte dem Portal den
+    Vorfall. Betroffen sind nach Angaben des Messezentrums Namen, Anschriften,
+    E-Mail-Adressen, Telefonnummern, Benutzernamen und Passwörter,
+    Zahlungsinformationen nicht. Die IT des Messezentrums selbst wurde laut den
+    Berichten nicht angegriffen.
+  en: >-
+    On 27 November 2026, Messezentrum Salzburg informed those affected that
+    data of customer accounts had been copied without authorization on 23
+    November at the external service provider that operates its online ticket
+    shop. According to Salzburg24, the provider is Axess AG, based in Anif; the
+    data protection officer of Messezentrum Salzburg confirmed the incident to
+    the portal. According to Messezentrum Salzburg, names, postal addresses,
+    email addresses, phone numbers, usernames and passwords are affected,
+    payment information is not. According to the reports, the IT of
+    Messezentrum Salzburg itself was not attacked.
+disclosedOn: "2026-11-27"
+occurred:
+  from: "2026-11-23"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Berichte nennen rund 18.000 Betroffene; die Zahl ist gerundet. Der
+      Ticketshop war nach dem Vorfall nicht nutzbar und sollte laut ORF Anfang
+      der folgenden Woche wieder funktionieren.
+    en: >-
+      The reports state about 18,000 affected people; the figure is rounded.
+      The ticket shop could not be used after the incident and, according to
+      ORF, was expected to work again early the following week.
+related:
+  - organization: axess
+    role: supplier
+sources:
+  - title: "Hacker-Angriff auf Messezentrum-Ticketshop: Daten von 18.000 Kunden gestohlen – Was Betroffene tun müssen"
+    publisher: Salzburg24
+    url: https://www.salzburg24.at/news/salzburg/stadt/hacker-angriff-auf-messezentrum-ticketshop-daten-von-18000-kunden-gestohlen-was-betroffene-tun-muessen-art-346040
+    kind: media
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-23"
+  - title: "Cyberangriff auf Axess: 18.000 Messekunden betroffen"
+    publisher: salzburg.ORF.at
+    url: https://salzburg.orf.at/stories/3381380/
+    kind: media
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-23"
+  - title: "IT-Sicherheitsvorfall beim Ticketshop des Messezentrums Salzburg"
+    publisher: ELEKTRO|branche.at
+    url: https://elektrobranche.at/artikel/messezentrum-meldet-sicherheitsvorfall/
+    kind: media
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

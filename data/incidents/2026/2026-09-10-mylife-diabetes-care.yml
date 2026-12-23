@@ -1,0 +1,30 @@
+id: 2026-09-10-mylife-diabetes-care
+organization: mylife-diabetes-care
+title:
+  de: "Zugriff auf Kontodaten der mylife App und mylife Cloud beim Dienstleister SINOVO"
+  en: "Access to account data of the mylife App and mylife Cloud at service provider SINOVO"
+summary:
+  de: "mylife Diabetes Care informierte Nutzer laut Borns IT- und Windows-Blog am 10. September 2026 darüber, dass der IT-Dienstleister SINOVO health solutions, der den Server mit den Benutzerkonten der mylife App und der mylife Cloud verwaltet, am 3. September 2026 Ziel eines Cyberangriffs war. Möglicherweise betroffen sind dem Bericht zufolge Vor- und Nachnamen, Geburtsdaten und E-Mail-Adressen sowie gegebenenfalls pseudonymisierte technische Protokolle der App. Der Angreifer drohte laut dem Bericht mit der Veröffentlichung der Daten. Der Vorfall wurde den zuständigen Datenschutzbehörden gemeldet."
+  en: "According to Borns IT- und Windows-Blog, mylife Diabetes Care informed users on 10 September 2026 that the IT service provider SINOVO health solutions, which manages the server with the user accounts of the mylife App and the mylife Cloud, was the target of a cyberattack on 3 September 2026. According to the report, first and last names, dates of birth and email addresses may be affected, and possibly pseudonymized technical logs of the app. According to the report, the attacker threatened to publish the data. The incident was reported to the competent data protection authorities."
+disclosedOn: "2026-09-10"
+occurred:
+  from: "2026-09-03"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: "Eine Zahl der Betroffenen nennt die Quelle nicht. Passwörter waren laut Bericht nur verschlüsselt gespeichert und wurden nach damaligem Kenntnisstand nicht abgerufen; vollständige Therapietagebücher, Postanschriften und Zahlungsdaten lagen nicht auf dem Server. Die Mitteilung selbst liegt nur als Bildschirmfoto im Blogbeitrag vor."
+    en: "The source gives no number of affected people. According to the report, passwords were stored only in encrypted form and, as far as was known at the time, were not retrieved; complete therapy diaries, postal addresses and payment data were not stored on the server. The notice itself is available only as a screenshot in the blog post."
+related:
+  - organization: sinovo
+    role: supplier
+sources:
+  - title: "Cyberangriff auf mylife App und mylife Cloud (Diabetes-Care)"
+    publisher: "Borns IT- und Windows-Blog"
+    url: https://borncity.com/blog/2026/09/25/cyberangriff-auf-mylife-app-und-mylife-cloud-diabetes-care/
+    kind: media
+    publishedOn: "2026-09-25"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

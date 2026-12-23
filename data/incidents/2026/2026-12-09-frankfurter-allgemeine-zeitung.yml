@@ -1,0 +1,60 @@
+id: 2026-12-09-frankfurter-allgemeine-zeitung
+organization: frankfurter-allgemeine-zeitung
+title:
+  de: Abfluss von Daten des F.A.Z.-Archivs über einen Dienstleister
+  en: Extraction of F.A.Z. archive data via a service provider
+summary:
+  de: >-
+    Die Frankfurter Allgemeine Zeitung GmbH teilte Kunden des F.A.Z.-Archivs
+    mit, dass es bei ihrem Dienstleister GBI-Genios zu einem Cyberangriff
+    gekommen ist. Anfang Dezember 2026 hätten Unbefugte Zugriff auf dessen
+    Systeme erlangt und offenbar auch Daten des F.A.Z.-Archivs extrahiert.
+    Möglicherweise betroffen sind nach Angaben der F.A.Z. Kontaktdaten, Bank-
+    und Zahlungsdaten sowie Zugangsdaten; der Datenbestand war verschlüsselt,
+    die Zugangsdaten wurden zurückgesetzt. Die Universitäts- und
+    Landesbibliothek Bonn wies am 9. Dezember 2026 auf den Vorfall hin.
+  en: >-
+    Frankfurter Allgemeine Zeitung GmbH told customers of the F.A.Z. archive
+    that a cyberattack had occurred at its service provider GBI-Genios. At the
+    beginning of December 2026, unauthorized parties had gained access to the
+    provider's systems and apparently also extracted data of the F.A.Z.
+    archive. According to F.A.Z., contact details, bank and payment data and
+    login credentials may be affected; the data set was encrypted, and the
+    login credentials were reset. The University and State Library Bonn drew
+    attention to the incident on 9 December 2026.
+disclosedOn: "2026-12-09"
+occurred:
+  from: "2026-12"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl betroffener Personen oder Datensätze nennt keine Quelle. Die
+      F.A.Z. schließt nicht aus, dass die Angreifer die Verschlüsselung knacken
+      könnten. Die Mitteilung der F.A.Z. ist auf der Website der TU Ilmenau
+      ohne Datum wiedergegeben; als Tag der Bekanntgabe gilt der datierte
+      Hinweis der Bibliothek.
+    en: >-
+      No source gives a number of affected persons or records. F.A.Z. does not
+      rule out that the attackers could break the encryption. The F.A.Z. notice
+      is reproduced on the website of TU Ilmenau without a date; the dated
+      notice of the library is used as the day of disclosure.
+related:
+  - organization: genios
+    role: supplier
+sources:
+  - title: "Cyber-Angriff auf das F.A.Z. Archiv"
+    publisher: Technische Universität Ilmenau
+    url: https://www.tu-ilmenau.de/aktuelles/cyber-angriff-auf-das-faz-archiv
+    kind: related-party
+    accessedOn: "2026-12-23"
+  - title: "Security incident affecting the F.A.Z. Library Portal"
+    publisher: Universitäts- und Landesbibliothek Bonn
+    url: https://www.ulb.uni-bonn.de/en/news/security-incident-affecting-the-f-a-z-library-portal
+    kind: related-party
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

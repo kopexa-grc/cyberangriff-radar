@@ -1,0 +1,48 @@
+id: 2026-10-23-camping-huettenberg
+organization: camping-huettenberg
+title:
+  de: Missbrauch von Buchungsdaten aus dem Buchungssystem Camping.care
+  en: Misuse of booking data from the Camping.care booking system
+summary:
+  de: >-
+    Der Campingplatz Hüttenberg im Thurgau informierte im Oktober 2026 über
+    einen Sicherheitsvorfall bei seinem Buchungssystem Camping.care. Nach
+    Angaben des Campingplatzes erhielten Gäste verschiedener Campingplätze
+    WhatsApp-Phishing-Nachrichten, die teilweise echte Buchungsinformationen
+    enthielten, und es ist davon auszugehen, dass Buchungsdaten unbefugt
+    verwendet wurden. Netzwoche berichtete am 27. Oktober 2026 darüber.
+  en: >-
+    The Hüttenberg campsite in Thurgau informed in October 2026 about a
+    security incident at its booking system Camping.care. According to the
+    campsite, guests of several campsites received WhatsApp phishing messages
+    that partly contained real booking information, and it has to be assumed
+    that booking data was used without authorization. Netzwoche reported on it
+    on 27 October 2026.
+disclosedOn: "2026-10-23"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen Gäste des Campingplatzes nennt keine Quelle.
+      Camping.care untersuchte laut dem Hinweis die Ursache.
+    en: >-
+      No source states the number of affected guests of the campsite.
+      According to the notice, Camping.care was investigating the cause.
+related:
+  - organization: camping-care
+    role: supplier
+sources:
+  - title: "Sicherheitsvorfall bei unserem Buchungssystem"
+    publisher: Camping Hüttenberg
+    url: https://www.camping-huettenberg.ch/erreichbarkeit-ueber-die-herbst-und-winterzeit-2/
+    kind: organization
+    accessedOn: "2026-12-23"
+  - title: "Nach Angriff über PHP-Sicherheitslücke nehmen Betrüger Camper ins Visier"
+    publisher: Netzwoche
+    url: https://www.netzwoche.ch/news/2026-10-27/nach-angriff-ueber-php-sicherheitsluecke-nehmen-betrueger-camper-ins-visier
+    kind: media
+    publishedOn: "2026-10-27"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

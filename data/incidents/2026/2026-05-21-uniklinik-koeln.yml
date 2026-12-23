@@ -1,0 +1,53 @@
+id: 2026-05-21-uniklinik-koeln
+organization: uniklinik-koeln
+title:
+  de: Diebstahl von Patientendaten beim Abrechnungsdienstleister unimed
+  en: Theft of patient data at the billing service provider unimed
+summary:
+  de: >-
+    Die Uniklinik Köln teilte am 21. Mai 2026 mit, dass bei einem
+    Cyberangriff auf den externen Abrechnungsdienstleister unimed Daten
+    ihrer Patienten entwendet wurden. Nach Angaben der Uniklinik fand der
+    Angriff am 14. April 2026 statt und betrifft rund 30.000 Patientendaten.
+    Die klinischen Systeme und die Patientenversorgung waren nicht
+    betroffen. Die Uniklinik stoppte die Datenübertragung an den
+    Dienstleister, informierte die Datenschutzbehörde und das BSI und
+    stellte Strafanzeige.
+  en: >-
+    On 21 May 2026, University Hospital Cologne announced that data of its
+    patients had been taken in a cyberattack on the external billing service
+    provider unimed. According to the hospital, the attack took place on 14
+    April 2026 and about 30,000 patient records are affected. Clinical
+    systems and patient care were not affected. The hospital stopped the
+    data transfer to the provider, informed the data protection authority
+    and the German Federal Office for Information Security (BSI) and filed a
+    criminal complaint.
+disclosedOn: "2026-05-21"
+occurred:
+  from: "2026-04-14"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Gesamtzahl von rund 30.000 ist gerundet. Nach Datenarten nennt die
+      Uniklinik allgemeine Daten von 27.298 Betroffenen, Gesundheitsdaten
+      von 843 Betroffenen und Finanzdaten von 5 Betroffenen.
+    en: >-
+      The total of about 30,000 is rounded. By type of data, the hospital
+      states general data of 27,298 people, health data of 843 people and
+      financial data of 5 people.
+related:
+  - organization: unimed
+    role: supplier
+sources:
+  - title: "Cyberkriminelle entwenden Patientendaten bei externem Abrechnungs-Dienstleister"
+    publisher: Uniklinik Köln
+    url: https://www.uk-koeln.de/uniklinik-koeln/aktuelles/detailansicht/cyberkriminelle-entwenden-patientendaten-bei-externem-abrechnungs-dienstleister/
+    kind: organization
+    publishedOn: "2026-05-21"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

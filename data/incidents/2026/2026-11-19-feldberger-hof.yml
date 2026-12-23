@@ -1,0 +1,58 @@
+id: 2026-11-19-feldberger-hof
+organization: feldberger-hof
+title:
+  de: Abgriff von Reservierungsdaten beim Softwaredienstleister orderando
+  en: Retrieval of reservation data at the software service provider orderando
+summary:
+  de: >-
+    Das Hotel Feldberger Hof informierte Gäste, dass Unbekannte am 9. November
+    2026 die Server seines Softwaredienstleisters orderando angegriffen haben,
+    wie Borns IT- und Windows-Blog am 19. November 2026 berichtete. Demnach
+    nutzten die Angreifer eine Sicherheitslücke, lasen Zugangsdaten zur
+    Schnittstelle der Hotelsoftware aus und konnten so Reservierungsdaten
+    künftiger Aufenthalte abrufen. Gäste erhielten seit dem 16. November 2026
+    gefälschte WhatsApp-Nachrichten im Namen des Hotels. Nach Angaben des
+    Hotels wurden nicht seine eigenen Systeme angegriffen.
+  en: >-
+    The hotel Feldberger Hof informed guests that unknown attackers had
+    attacked the servers of its software service provider orderando on
+    9 November 2026, as Borns IT- und Windows-Blog reported on 19 November
+    2026. According to it, the attackers exploited a vulnerability, read out
+    credentials for the interface to the hotel software and were thus able to
+    retrieve reservation data for future stays. Guests have received fake
+    WhatsApp messages in the hotel's name since 16 November 2026. According to
+    the hotel, its own systems were not attacked.
+disclosedOn: "2026-11-19"
+occurred:
+  from: "2026-11-09"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen waren demnach Reservierungsnummer, Vor- und Nachname,
+      Telefonnummer, E-Mail-Adresse und Aufenthaltsdaten; Zahlungsdaten nach
+      damaligem Stand nicht. Das Hotel meldete den Vorfall dem
+      Landesbeauftragten für den Datenschutz Baden-Württemberg und erstattete
+      Strafanzeige gegen Unbekannt. Die Zahl der betroffenen Gäste nennt die
+      Quelle nicht.
+    en: >-
+      According to it, reservation number, first and last name, phone number,
+      email address and stay data were affected; payment data was not, as of
+      then. The hotel reported the incident to the State Commissioner for Data
+      Protection of Baden-Württemberg and filed a criminal complaint against
+      persons unknown. The source does not state the number of affected
+      guests.
+related:
+  - organization: orderando
+    role: supplier
+sources:
+  - title: "Cybervorfälle bei orderando GmbH (Tourismus), EU-Kommission, Chargemap (Mobilität) und italienische Spedition (Alpiworld) – Teil 2"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/11/19/cybervorfaelle-bei-orderando-gmbh-tourismus-und-moeglicherweise-slack/
+    kind: media
+    publishedOn: "2026-11-19"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

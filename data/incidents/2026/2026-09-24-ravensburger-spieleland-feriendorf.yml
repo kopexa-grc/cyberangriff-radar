@@ -1,0 +1,53 @@
+id: 2026-09-24-ravensburger-spieleland-feriendorf
+organization: ravensburger-spieleland-feriendorf
+title:
+  de: Unbefugter Zugriff auf Buchungsdaten beim Buchungsdienstleister HotelNetSolutions
+  en: Unauthorized access to booking data at the booking service provider HotelNetSolutions
+summary:
+  de: >-
+    Das Ravensburger Spieleland Feriendorf informierte Gäste über eine
+    Sicherheitslücke bei seinem Buchungsdienstleister HotelNetSolutions, wie
+    Borns IT- und Windows-Blog am 24. September 2026 berichtete. Nach der dort
+    wiedergegebenen Information konnten Unbefugte mindestens seit August 2026,
+    möglicherweise länger, Buchungsdaten abrufen, darunter Name,
+    E-Mail-Adresse, Telefonnummer, Buchungsnummer, Reisedaten und
+    Gesamtbetrag. Kreditkarten- und Zahlungsdaten waren demnach nicht
+    betroffen. Die Lücke wurde laut dieser Information am 19. September 2026
+    festgestellt und geschlossen.
+  en: >-
+    Ravensburger Spieleland Feriendorf informed guests about a security
+    vulnerability at its booking service provider HotelNetSolutions, as Borns
+    IT- und Windows-Blog reported on 24 September 2026. According to the
+    notice reproduced there, unauthorized parties were able to retrieve
+    booking data since at least August 2026, possibly longer, including name,
+    email address, phone number, booking number, travel dates and total
+    amount. According to the notice, credit card and payment data were not
+    affected. The vulnerability was identified and closed on 19 September
+    2026.
+disclosedOn: "2026-09-24"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Die Angaben stammen aus der von Borns IT- und Windows-Blog
+      wiedergegebenen Information des Feriendorfs an einen Gast. Der Vorfall
+      wurde demnach der zuständigen Datenschutzaufsichtsbehörde gemeldet. Die
+      Zahl der betroffenen Gäste nennt die Quelle nicht.
+    en: >-
+      The information comes from the notice of the holiday village to a guest
+      as reproduced by Borns IT- und Windows-Blog. According to it, the
+      incident was reported to the competent data protection authority. The
+      source does not state the number of affected guests.
+related:
+  - organization: hotelnetsolutions
+    role: supplier
+sources:
+  - title: "Cybervorfall bei Ravensburger Spieleland Feriendorf (Hotel)"
+    publisher: Borns IT- und Windows-Blog
+    url: https://borncity.com/blog/2026/09/24/cybervorfall-bei-ravensburger-spieleland-feriendorf-hotel/
+    kind: media
+    publishedOn: "2026-09-24"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

@@ -1,0 +1,63 @@
+id: 2025-06-18-ubs
+organization: ubs
+title:
+  de: Diebstahl von UBS-Informationen beim Dienstleister Chain IQ
+  en: Theft of UBS information at service provider Chain IQ
+summary:
+  de: >-
+    Am 18. Juni 2025 erklärte die UBS laut Medienberichten, dass bei einem
+    Cyberangriff auf einen externen Lieferanten Informationen über die Bank und
+    mehrere andere Unternehmen gestohlen wurden; Kundendaten seien nicht
+    betroffen. Der Lieferant ist der Beschaffungsdienstleister Chain IQ, der
+    nach eigenen Angaben am 12. Juni 2025 angegriffen wurde. Laut Le Temps, auf
+    die sich die Berichte stützen, wurden Daten von Beschäftigten der UBS im
+    Darknet veröffentlicht.
+  en: >-
+    On 18 June 2025, UBS stated, according to media reports, that information
+    about the bank and several other companies had been stolen in a cyberattack
+    on an external supplier, and that no client data was affected. The supplier
+    is the procurement service provider Chain IQ, which says it was attacked on
+    12 June 2025. According to Le Temps, on which the reports rely, data of UBS
+    employees was published on the darknet.
+disclosedOn: "2025-06-18"
+occurred:
+  from: "2025-06-12"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die UBS bestätigte laut swissinfo.ch die Art der gestohlenen Informationen
+      nicht. Keystone-SDA nennt, gestützt auf Berichte, rund 130.000
+      Beschäftigte; die Zahl ist gerundet und von der Bank nicht bestätigt. Eine
+      eigene Mitteilung der UBS konnte nicht geöffnet werden.
+    en: >-
+      According to swissinfo.ch, UBS did not confirm the nature of the stolen
+      information. Keystone-SDA cites reports of about 130,000 employees; the
+      figure is rounded and not confirmed by the bank. No statement published by
+      UBS itself could be opened.
+related:
+  - organization: chain-iq
+    role: supplier
+sources:
+  - title: "UBS Confirms Data Stolen After Hack at External Supplier"
+    publisher: SWI swissinfo.ch
+    url: https://www.swissinfo.ch/eng/ubs-confirms-data-stolen-after-hack-at-external-supplier/89539663
+    kind: media
+    publishedOn: "2025-06-18"
+    accessedOn: "2026-12-23"
+  - title: "UBS and Pictet report data leak after cyber attack on provider Chain IQ"
+    publisher: SWI swissinfo.ch
+    url: https://www.swissinfo.ch/eng/workplace/ubs-and-pictet-report-data-leak-after-cyber-attack-on-provider-chain-iq/89538517
+    kind: media
+    publishedOn: "2025-06-18"
+    accessedOn: "2026-12-23"
+  - title: "Cyber-Attack Chain IQ Group AG"
+    publisher: Chain IQ
+    url: https://chainiq.com/news/cyber-attack-chain-iq-group-ag/
+    kind: related-party
+    publishedOn: "2025-06-19"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

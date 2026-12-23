@@ -1,0 +1,67 @@
+id: 2026-12-16-abz-zahnaerztliches-rechenzentrum-bayern
+organization: abz-zahnaerztliches-rechenzentrum-bayern
+title:
+  de: Unbefugter Zugriff auf Patienten- und Abrechnungsdaten über das Praxisportal
+  en: Unauthorized access to patient and billing data through the practice portal
+summary:
+  de: >-
+    Das ABZ Zahnärztliche Rechenzentrum für Bayern teilte mit, Opfer eines Cybersicherheitsvorfalls geworden zu
+    sein, der am Morgen des 10. Dezember entdeckt wurde; öffentlich wurde der
+    Vorfall am 16. Dezember 2026. Nach Angaben des Unternehmens verschafften
+    sich Unbefugte Zugang zu dem Praxisportal, das DZR, ABZ und das
+    Apotheken- und Ärzte-Abrechnungszentrum Dr. Güldener (AÄA) gemeinsam
+    nutzen, und riefen darüber Patienten- und Abrechnungsdaten ab. Möglich sind
+    Name, Anschrift, Geburtsdatum und Angaben zu abgerechneten Leistungen;
+    Bankdaten sind nach bisherigem Stand nicht betroffen. Betroffen ist nach Angaben des ABZ ausschließlich der zahnärztliche Bereich.
+  en: >-
+    ABZ Zahnärztliches Rechenzentrum für Bayern stated that it had been the victim of a cybersecurity incident
+    detected on the morning of 10 December; the incident became public on 16
+    December 2026. According to the company, unauthorized persons gained access
+    to the practice portal used jointly by DZR, ABZ and the Apotheken- und
+    Ärzte-Abrechnungszentrum Dr. Güldener (AÄA) and retrieved patient and
+    billing data through it. Name, address, date of birth and details of billed
+    services may be involved; according to current knowledge, bank data is not
+    affected. According to ABZ, only the dental division is affected.
+disclosedOn: "2026-12-16"
+occurred:
+  from: "2026-12-10"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen nennt Daten aus rund 730.000 Rechnungen und von rund
+      6.600 Kundinnen und Kunden aus Praxen; die gerundeten Zahlen gelten für
+      DZR, ABZ und AÄA zusammen. Eine Zahl für das Unternehmen allein nennt es
+      nicht. Der 10. Dezember ist der Tag der Entdeckung. Die eigene Seite ist
+      nicht datiert; der 16. Dezember 2026 ist das Datum der Berichterstattung
+      von heise online.
+    en: >-
+      The company states data from about 730,000 invoices and about 6,600
+      customers from practices; the rounded figures apply to DZR, ABZ and AÄA
+      together. It gives no figure for the company alone. 10 December is the day
+      of detection. The company's own page is undated; 16 December 2026 is the
+      date of the report by heise online.
+related:
+  - organization: aea-dr-gueldener
+    role: partner
+sources:
+  - title: "FAQ zum Cybersicherheitsvorfall"
+    publisher: ABZ Zahnärztliches Rechenzentrum für Bayern
+    url: https://www.abz-zr.de/faq26/
+    kind: organization
+    accessedOn: "2026-12-23"
+  - title: "Patient data stolen from health care billing provider"
+    publisher: heise online
+    url: https://www.heise.de/en/news/Patient-data-stolen-from-health-care-billing-provider-11563598.html
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-23"
+  - title: "Datenabfluss bei DZR und ABZ: Infos für Zahnarztpraxen"
+    publisher: dental-wirtschaft.de
+    url: https://www.dental-wirtschaft.de/news/cyberangriff-auf-dr-gueldener-gruppe
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

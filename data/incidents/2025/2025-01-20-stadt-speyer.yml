@@ -1,0 +1,82 @@
+id: 2025-01-20-stadt-speyer
+organization: stadt-speyer
+title:
+  de: Ransomware-Angriff auf Schulserver in Speyer über einen IT-Dienstleister
+  en: Ransomware attack on school servers in Speyer via an IT service provider
+summary:
+  de: >-
+    Die Stadt Speyer teilte am 20. Januar 2025 mit, dass in der Nacht zum 15.
+    Januar 2025 die schulinternen Server der allgemeinbildenden Schulen und der
+    Berufsbildenden Schule angegriffen wurden. Verschlüsselungstrojaner
+    gelangten auf die lokalen Schulserver, die Stadt kappte die Verbindungen zu
+    den Schulen in städtischer Trägerschaft. Am 18. März 2026 erklärte die
+    Stadt, dass die Gruppe Lockbit Daten aus dem Angriff im Darknet
+    veröffentlicht hat, darunter Namen, Adressen und Geburtsdaten von
+    Schülerinnen und Schülern sowie Schulunterlagen. Der IT-Dienstleister
+    Topackt IT Solutions nennt den 15. Januar 2025 als Tag des Angriffs auf sein
+    DNSX-Netzwerk und bestätigte die Veröffentlichung abgeflossener Daten.
+  en: >-
+    The City of Speyer announced on 20 January 2025 that the internal school
+    servers of the general schools and the vocational school had been attacked
+    in the night to 15 January 2025. Encryption trojans reached the local school
+    servers, and the city cut the connections to the schools it runs. On 18
+    March 2026, the city stated that the group Lockbit had published data from
+    the attack on the darknet, including names, addresses and dates of birth of
+    pupils as well as school records. The IT service provider Topackt IT
+    Solutions gives 15 January 2025 as the day of the attack on its DNSX network
+    and confirmed that exfiltrated data had been published.
+disclosedOn: "2025-01-20"
+occurred:
+  from: "2025-01-15"
+attackTypes: [ransomware, data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Personen nennen die Quellen nicht. Die erste
+      Mitteilung der Stadt sah noch keine Hinweise auf einen Datenabfluss und
+      nennt den Dienstleister nicht namentlich. Laut Mitteilung vom 18. März
+      2026 können in Einzelfällen auch besonders sensible Angaben wie
+      Gesundheitsdaten betroffen sein. Die schriftlichen Abiturprüfungen waren
+      nach Angaben der Stadt nicht betroffen.
+    en: >-
+      The sources do not state the number of people affected. The city's first
+      notice saw no evidence of a data outflow and does not name the service
+      provider. According to the notice of 18 March 2026, especially sensitive
+      information such as health data may also be affected in individual cases.
+      According to the city, the written Abitur examinations were not affected.
+actor:
+  name: LockBit
+  attributedBy: Stadt Speyer
+related:
+  - organization: topackt
+    role: supplier
+sources:
+  - title: "Hackerangriff auf Schul-IT in Speyer"
+    publisher: Stadt Speyer
+    url: https://www.speyer.de/de/rathaus/medieninformationen/aktuelle-informationen/januar-2025/hackerangriff-auf-schul-it-in-speyer/
+    kind: organization
+    publishedOn: "2025-01-20"
+    accessedOn: "2026-12-23"
+  - title: "Aktueller Sachstand zu Datenveröffentlichung aus Hackerangriff"
+    publisher: Stadt Speyer
+    url: https://www.speyer.de/de/rathaus/medieninformationen/aktuelle-informationen/aktueller-sachstand-zu-datenveroeffentlichung-aus-hackerangriff/
+    kind: organization
+    publishedOn: "2026-03-18"
+    accessedOn: "2026-12-23"
+  - title: "Schuldaten aus dem Hackerangriff vom Januar 25 abgeflossen"
+    publisher: Topackt IT Solutions
+    url: https://topackt.com/blog/schuldaten-aus-dem-hackerangriff-vom-januar-25-abgeflossen/
+    kind: related-party
+    publishedOn: "2026-03-05"
+    accessedOn: "2026-12-23"
+  - title: "School data published on the darknet: Affected party files complaint"
+    publisher: heise online
+    url: https://heise.de/-11212918
+    kind: media
+    publishedOn: "2026-03-17"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

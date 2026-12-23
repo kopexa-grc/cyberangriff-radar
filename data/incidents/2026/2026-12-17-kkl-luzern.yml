@@ -1,0 +1,56 @@
+id: 2026-12-17-kkl-luzern
+organization: kkl-luzern
+title:
+  de: Gastronomiebetriebe vom Hackerangriff auf das Reservationssystem aleno betroffen
+  en: Catering outlets affected by the hacker attack on the reservation system aleno
+summary:
+  de: >-
+    Am 17. Dezember 2026 wurde bekannt, dass die Gastronomiebetriebe des KKL
+    Luzern vom Hackerangriff auf den Reservationsanbieter aleno betroffen sind.
+    Das KKL informierte seine Gäste laut Medienberichten in einem Schreiben und
+    warnte vor gefälschten Reservationsbestätigungen. Weil diese teils echte
+    Reservationsangaben enthalten, müsse nach Angaben des KKL davon ausgegangen
+    werden, dass auch Namen und Kontaktdaten von Gästen betroffen sein könnten.
+    Die eigenen Systeme und der Ticketverkauf sind demnach nicht betroffen.
+  en: >-
+    On 17 December 2026 it became known that the catering outlets of KKL Luzern
+    are affected by the hacker attack on the reservation provider aleno.
+    According to media reports, KKL informed its guests in a letter and warned
+    of fake reservation confirmations. Because some of these contain real
+    reservation details, KKL said it must be assumed that guests' names and
+    contact details could also be affected. According to KKL, its own systems
+    and ticket sales are not affected.
+disclosedOn: "2026-12-17"
+attackTypes: [supply-chain]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Genannt werden das Restaurant Lucide, das Le Piaf, die Seebar, das Café im
+      Kunstmuseum Luzern und der Winterzauber. Einen Abfluss von Gästedaten
+      stellen die Quellen für das KKL nicht als gesichert dar. Eine Zahl
+      Betroffener nennen sie nicht. Eine eigene Mitteilung des KKL wurde nicht
+      gefunden.
+    en: >-
+      The outlets named are Restaurant Lucide, Le Piaf, Seebar, the café at
+      Kunstmuseum Luzern and Winterzauber. The sources do not present a leak of
+      guest data as established for KKL. They give no number of people affected.
+      No notice published by KKL itself was found.
+related:
+  - organization: aleno
+    role: supplier
+sources:
+  - title: "Grosser Hackerangriff: KKL, EVZ und viele Restaurants betroffen"
+    publisher: Bote der Urschweiz
+    url: https://www.bote.ch/nachrichten/zentralschweiz/hackerangriff-auf-aleno-trifft-kkl-evz-und-viele-restaurants-art-1737724
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-23"
+  - title: "Hackerangriff auf Aleno: KKL, EVZ und viele Restaurants betroffen"
+    publisher: Luzerner Zeitung
+    url: https://www.luzernerzeitung.ch/zentralschweiz/kanton-luzern/hackerangriff-auf-aleno-trifft-kkl-evz-und-viele-restaurants-ld.4286600
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

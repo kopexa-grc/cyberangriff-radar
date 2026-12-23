@@ -1,0 +1,61 @@
+id: 2026-08-12-threema
+organization: threema
+title:
+  de: DDoS-Angriffe auf den Messenger Threema
+  en: DDoS attacks on the Threema messenger
+summary:
+  de: >-
+    Threema erklärte am 12. August 2026, dass der Ausfall seines Messengers
+    vom Vorabend auf einen DDoS-Angriff zurückging. In einem Beitrag vom 14.
+    August sprach das Unternehmen von einer Serie von DDoS-Angriffen auf
+    Threema und auf seinen Colocation-Partner Nine; ob Threema im Fokus
+    stand oder mehrere Ziele angegriffen wurden, sei nicht ganz klar. Der
+    Dienst war am Abend des 11. August und am Vormittag des 12. August
+    zeitweise nicht oder nur eingeschränkt verfügbar. Nach Angaben von
+    Threema erlangen Angreifer bei solchen Angriffen keinen Zugriff auf
+    Systeme oder Daten.
+  en: >-
+    Threema stated on 12 August 2026 that the outage of its messenger on the
+    previous evening was caused by a DDoS attack. In a post of 14 August,
+    the company described a series of DDoS attacks on Threema and on its
+    colocation partner Nine; it said it was not entirely clear whether
+    Threema was the focus or whether several targets were attacked. The
+    service was at times unavailable or only partly available on the evening
+    of 11 August and on the morning of 12 August. According to Threema,
+    attackers gain no access to systems or data in such attacks.
+disclosedOn: "2026-08-12"
+occurred:
+  from: "2026-08-11"
+  to: "2026-08-12"
+attackTypes: [ddos]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut heise online hatte Threema den Ausfall am 11. August zunächst auf
+      ein Problem eines Partners zurückgeführt, bei dem Serverkapazität
+      gemietet wurde. Threema OnPrem war nicht betroffen. Wer hinter den
+      Angriffen steht, nennen die Quellen nicht.
+    en: >-
+      According to heise online, Threema had initially attributed the outage
+      on 11 August to a problem at a partner from which it rented server
+      capacity. Threema OnPrem was not affected. The sources do not say who
+      is behind the attacks.
+related:
+  - organization: nine
+    role: supplier
+sources:
+  - title: "DDoS-Angriffe auf Threema"
+    publisher: Threema
+    url: https://threema.com/de/blog/ausfall-august-2026
+    kind: organization
+    publishedOn: "2026-08-14"
+    accessedOn: "2026-12-23"
+  - title: "Threema: DDoS-Angriffe sorgen für Ausfälle bei Messenger"
+    publisher: heise online
+    url: https://www.heise.de/news/Stoerungen-bei-Threema-DDoS-Angriffe-sorgen-fuer-Ausfaelle-bei-Messenger-11411479.html
+    kind: media
+    publishedOn: "2026-08-12"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

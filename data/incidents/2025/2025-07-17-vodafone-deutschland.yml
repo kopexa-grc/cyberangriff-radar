@@ -1,0 +1,56 @@
+id: 2025-07-17-vodafone-deutschland
+organization: vodafone-deutschland
+title:
+  de: Abschaltung einer Vertriebsplattform nach Cyberangriff auf einen Dienstleister
+  en: Sales platform taken offline after a cyberattack on a service provider
+summary:
+  de: >-
+    Am 17. Juli 2025 wurde bekannt, dass Vodafone von einem Cyberangriff auf
+    einen IT-Dienstleister betroffen ist. Nach Angaben von Vodafone kam es beim
+    Authentifizierungsdienst eines Drittanbieters zu einem
+    sicherheitsrelevanten Vorfall, worauf das Unternehmen den Zugriff auf die
+    Plattform Vodafone Sales World vorsorglich trennte. Hinweise auf einen
+    Abfluss von Kundendaten gibt es nach Angaben des Unternehmens nicht. Als
+    Dienstleister nennt die WirtschaftsWoche laut Telecom Handel das Frankfurter
+    Unternehmen M&L.
+  en: >-
+    On 17 July 2025, it became known that Vodafone was affected by a cyberattack
+    on an IT service provider. According to Vodafone, there was a
+    security-related incident at a third-party authentication service, after
+    which the company cut access to the platform Vodafone Sales World as a
+    precaution. According to the company, there is no indication that customer
+    data was taken. According to Telecom Handel, WirtschaftsWoche names the
+    Frankfurt-based company M&L as the service provider.
+disclosedOn: "2025-07-17"
+attackTypes: [other, supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Den Zeitpunkt und die Art des Angriffs nennen die Quellen nicht. Nach
+      Angaben von Vodafone funktionieren die zentralen Vertriebs- und
+      Kundensysteme normal. Eine eigene Mitteilung von Vodafone konnte nicht
+      geöffnet werden.
+    en: >-
+      The sources do not state the time or the type of the attack. According to
+      Vodafone, core sales and customer systems work normally. No statement
+      published by Vodafone itself could be opened.
+related:
+  - organization: m-l
+    role: supplier
+sources:
+  - title: "Vodafone suffers fresh hacking attack"
+    publisher: teltarif.de
+    url: https://www.teltarif.de/en/vodafone-datensicherheit-hacker-blockade/news/99104.html
+    kind: media
+    publishedOn: "2025-07-17"
+    accessedOn: "2026-12-23"
+  - title: "Vodafone kappt Zugang zur Sales World"
+    publisher: Telecom Handel
+    url: https://www.telecom-handel.de/consumer-communications/vodafone/vodafone-kappt-zugang-sales-world-2967553.html
+    kind: media
+    publishedOn: "2025-07-18"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"

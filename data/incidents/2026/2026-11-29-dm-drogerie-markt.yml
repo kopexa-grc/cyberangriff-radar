@@ -1,0 +1,51 @@
+id: 2026-11-29-dm-drogerie-markt
+organization: dm-drogerie-markt
+title:
+  de: Unbefugter Zugriff auf Kundendaten beim Bewertungsdienstleister
+  en: Unauthorized access to customer data at the review service provider
+summary:
+  de: >-
+    Die Drogeriemarktkette dm teilte am 29. November 2026 mit, dass ihr
+    Dienstleister für Produktbewertungen, Bazaarvoice, Ziel eines
+    Cyberangriffs geworden ist. Unbefugte verschafften sich nach Angaben von dm
+    vom 15. bis 22. Oktober 2026 Zugriff auf dort gespeicherte Daten. Bei
+    Kunden, die in Deutschland online bestellt haben, sind Vornamen,
+    E-Mail-Adressen, Bestellnummern und Bestellwerte betroffen, Passwörter und
+    Zahlungsdaten nicht. Die eigenen Systeme wurden laut dm nicht angegriffen.
+    dm informierte die zuständige Datenschutzaufsichtsbehörde und
+    benachrichtigt die Betroffenen per E-Mail.
+  en: >-
+    The drugstore chain dm announced on 29 November 2026 that its service
+    provider for product reviews, Bazaarvoice, had been the target of a
+    cyberattack. According to dm, unauthorized parties gained access to data
+    stored there from 15 to 22 October 2026. For customers who ordered online
+    in Germany, first names, email addresses, order numbers and order values
+    are affected; passwords and payment data are not. According to dm, its own
+    systems were not attacked. dm informed the competent data protection
+    authority and is notifying those affected by email.
+disclosedOn: "2026-11-29"
+occurred:
+  from: "2026-10-15"
+  to: "2026-10-22"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      dm nennt keine Zahl betroffener Personen. Konkrete Hinweise auf einen
+      Missbrauch der Daten lagen dm bei der Mitteilung nicht vor.
+    en: >-
+      dm gives no number of affected people. At the time of the announcement,
+      dm had no concrete evidence that the data had been misused.
+related:
+  - organization: bazaarvoice
+    role: supplier
+sources:
+  - title: "Cyberangriff auf großen internationalen Dienstleister: dm informiert Kundinnen und Kunden"
+    publisher: dm-drogerie markt
+    url: https://newsroom.dm.de/pressreleases/cyberangriff-auf-grossen-internationalen-dienstleister-dm-informiert-kundinnen-und-kunden-3484428
+    kind: organization
+    publishedOn: "2026-11-29"
+    accessedOn: "2026-12-23"
+reviewedAt: "2026-12-23"
