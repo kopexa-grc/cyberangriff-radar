@@ -1,0 +1,52 @@
+id: 2026-12-16-tantum
+organization: tantum
+title:
+  de: "Kopierte Nutzerdaten bei TantumPay und TantumIdent"
+  en: "User data copied at TantumPay and TantumIdent"
+summary:
+  de: >-
+    Ein Unbefugter drang laut wortfilter.de am 12. Dezember 2026 in
+    Systeme der Tantum AG aus Triesen ein und kopierte Daten von Nutzern
+    der Bezahl-App TantumPay und der Altersprüfung TantumIdent.
+    Betroffen sind je nach Konto Name, Geburtsdatum, Kontaktdaten sowie
+    Typ, Nummer und Ablaufdatum des Ausweises, bei einer kleineren
+    Gruppe auch IBAN und Zahlungsstatus. Passwörter, PINs, Ausweiskopien
+    und Selfies waren laut Tantum nicht betroffen. Das Unternehmen
+    meldete den Vorfall am 14. Dezember der Datenschutzstelle
+    Liechtenstein.
+  en: >-
+    According to wortfilter.de, an unauthorized party broke into systems
+    of Tantum AG of Triesen on 12 December 2026 and copied data of users
+    of the payment app TantumPay and the age verification service
+    TantumIdent. Depending on the account, names, dates of birth,
+    contact details and the type, number and expiry date of identity
+    documents are affected, and for a smaller group also IBAN and
+    payment status. According to Tantum, passwords, PINs, copies of
+    identity documents and selfies were not affected. The company
+    reported the incident to the Liechtenstein data protection authority
+    on 14 December.
+disclosedOn: "2026-12-16"
+occurred:
+  from: "2026-12-12"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Tantum nahm die Dienste für rund 29 Stunden vom Netz. Die Zahl
+      der betroffenen Konten nennt das Unternehmen laut wortfilter.de
+      nicht.
+    en: >-
+      Tantum took its services offline for about 29 hours. According
+      to wortfilter.de, the company does not state the number of
+      affected accounts.
+sources:
+  - title: "TantumPay Datenleck: Unbekannte kopieren Ausweisdaten"
+    publisher: wortfilter.de
+    url: https://wortfilter.de/tantumpay-datenleck/
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"
