@@ -1,0 +1,41 @@
+id: 2026-12-17-fairmed
+organization: fairmed
+title:
+  de: "Spenderdaten von FAIRMED beim IT-Dienstleister heruntergeladen"
+  en: "FAIRMED donor data downloaded at IT service provider"
+summary:
+  de: >-
+    Das Schweizer Hilfswerk FAIRMED informiert über einen
+    Sicherheitsvorfall bei einem externen IT-Dienstleister, der
+    Postadressen abgleicht. Unbefugte luden dort Dateien herunter, die
+    Kontaktdaten von Spendenden enthielten, darunter Namen und
+    Postadressen sowie teils Geburtsdatum, Telefonnummer und
+    E-Mail-Adresse. Bankverbindungen und Spendenhistorie sind nicht
+    betroffen.
+  en: >-
+    The Swiss aid organisation FAIRMED reports a security incident at an
+    external IT service provider that checks postal addresses.
+    Unauthorized parties downloaded files containing contact details of
+    donors, including names and postal addresses and in some cases date
+    of birth, phone number and email address. Bank details and donation
+    history are not affected.
+disclosedOn: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung von FAIRMED ist undatiert; das Datum folgt der
+      Chronik von FM Cybersecurity.
+    en: >-
+      FAIRMED's notice is undated; the date follows the chronicle of
+      FM Cybersecurity.
+sources:
+  - title: "Sicherheitsvorfall bei unserem IT-Dienstleister"
+    publisher: "FAIRMED"
+    url: https://www.fairmed.ch/sicherheitsvorfall-bei-unserem-it-dienstleister
+    kind: organization
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

@@ -1,0 +1,35 @@
+id: 2026-12-20-trivago
+organization: trivago
+title:
+  de: "Buchungsdaten bei Trivago Deals abgeflossen"
+  en: "Booking data taken at Trivago Deals"
+summary:
+  de: >-
+    Unbefugte haben auf ein System der Buchungsplattform Trivago Deals
+    zugegriffen und Buchungsinformationen erlangt. Trivago bestätigte
+    den Vorfall gegenüber heise online. Betroffen sind Name,
+    Telefonnummer, E-Mail-Adresse, gebuchtes Hotel und Aufenthaltsdaten.
+    Zahlungsinformationen und Passwörter sind nach Ermittlungen des
+    Unternehmens nicht darunter. Betroffene erhielten
+    Phishing-Nachrichten mit echten Buchungsdaten.
+  en: >-
+    Unauthorized parties accessed a system of the booking platform
+    Trivago Deals and obtained booking information. Trivago confirmed
+    the incident to heise online. Names, phone numbers, email addresses,
+    the booked hotel and stay dates are affected. According to the
+    company's investigation, payment information and passwords are not
+    included. Those affected received phishing messages containing
+    genuine booking data.
+disclosedOn: "2026-12-20"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "Buchungsplattform Trivago Deals: Offenbar Datenleck"
+    publisher: "heise online"
+    url: https://www.heise.de/news/Buchungsplattform-Trivago-Deals-Offenbar-Datenleck-11567124.html
+    kind: media
+    publishedOn: "2026-12-20"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

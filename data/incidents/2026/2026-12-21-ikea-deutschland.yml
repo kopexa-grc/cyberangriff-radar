@@ -1,0 +1,37 @@
+id: 2026-12-21-ikea-deutschland
+organization: ikea-deutschland
+title:
+  de: "IKEA-Kundendaten in Deutschland vom Yotpo-Vorfall betroffen"
+  en: "IKEA customer data in Germany affected by the Yotpo incident"
+summary:
+  de: >-
+    IKEA hat Mitglieder des Family-Programms in Deutschland per E-Mail
+    über einen Sicherheitsvorfall beim Bewertungsdienstleister Yotpo
+    informiert. Betroffen sein können Personen, die bis zum 31. August
+    2024 ein Produkt bewertet haben. Abgegriffen wurden Vorname oder
+    Spitzname, E-Mail-Adresse und Einkaufsdaten zum bewerteten Produkt.
+    IKEA erfuhr nach eigenen Angaben am 17. Dezember 2026 davon.
+  en: >-
+    IKEA informed members of its Family programme in Germany by email
+    about a security incident at the review service provider Yotpo.
+    People who reviewed a product up to 31 August 2024 may be affected.
+    First name or nickname, email address and purchase data for the
+    reviewed product were taken. IKEA says it learned of this on 17
+    December 2026.
+disclosedOn: "2026-12-21"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+related:
+  - organization: yotpo
+    role: supplier
+sources:
+  - title: "IKEA: Datenleck bei Dienstleister Yotpo betrifft auch IKEA-Mitglieder in Deutschland"
+    publisher: "Caschys Blog"
+    url: https://stadt-bremerhaven.de/ikea-datenleck-bei-dienstleister-yotpo-betrifft-auch-ikea-mitglieder-in-deutschland/
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

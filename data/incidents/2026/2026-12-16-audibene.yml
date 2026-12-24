@@ -1,0 +1,40 @@
+id: 2026-12-16-audibene
+organization: audibene
+title:
+  de: "Kundendaten von audibene über Dienstleister kopiert"
+  en: "audibene customer data copied via service provider"
+summary:
+  de: >-
+    Der Hörgeräteanbieter audibene informiert über einen Vorfall bei
+    einem externen Dienstleister. Über eine Sicherheitslücke erhielten
+    Unbefugte Zugang zu Daten, kopierten sie und machten sie zumindest
+    teilweise Dritten zugänglich. Betroffen sind Namen und Kontaktdaten
+    sowie möglicherweise Angaben zur Hörgesundheit. audibene meldete den
+    Vorfall der Berliner Datenschutzbeauftragten.
+  en: >-
+    The hearing aid provider audibene is informing people about an
+    incident at an external service provider. Through a security gap,
+    unauthorized parties obtained data, copied it and made at least part
+    of it accessible to third parties. Names and contact details are
+    affected, and possibly information on hearing health. audibene
+    reported the incident to the Berlin data protection commissioner.
+disclosedOn: "2026-12-16"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung von audibene ist undatiert; das Datum folgt der
+      Chronik von FM Cybersecurity.
+    en: >-
+      audibene's notice is undated; the date follows the chronicle of
+      FM Cybersecurity.
+sources:
+  - title: "Informationen zu einem Vorfall mit personenbezogenen Daten"
+    publisher: "audibene"
+    url: https://www.audibene.de/informationen/
+    kind: organization
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

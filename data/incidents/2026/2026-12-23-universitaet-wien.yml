@@ -1,0 +1,44 @@
+id: 2026-12-23-universitaet-wien
+organization: universitaet-wien
+title:
+  de: "Daten der Universität Wien beim Dienstleister Matrix42 ausgelesen"
+  en: "University of Vienna data read out at service provider Matrix42"
+summary:
+  de: >-
+    Die Universität Wien hat über einen Sicherheitsvorfall bei ihrem
+    IT-Dienstleister Matrix42 informiert, über den sie
+    Softwarebestellung und Softwarebereitstellung abwickelt. Bei einem
+    Cyberangriff wurden dort auch personenbezogene Daten von Nutzerinnen
+    und Nutzern der Universität ausgelesen, vor allem E-Mail-Adressen
+    und technische Kennungen der Benutzerkonten. Passwörter und die
+    eigene IT-Infrastruktur sind nach Angaben der Universität nicht
+    betroffen.
+  en: >-
+    The University of Vienna has reported a security incident at its IT
+    service provider Matrix42, through which it handles software
+    ordering and deployment. In a cyberattack there, personal data of
+    the university's users was also read out, mainly email addresses and
+    technical account identifiers. According to the university,
+    passwords and its own IT infrastructure are not affected.
+disclosedOn: "2026-12-23"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+related:
+  - organization: matrix42
+    role: supplier
+sources:
+  - title: "Sicherheitsvorfall beim externen IT-Dienstleister Matrix42"
+    publisher: "Universität Wien"
+    url: https://zid.univie.ac.at/artikel/sicherheitsvorfall-beim-externen-it-dienstleister-matrix42
+    kind: organization
+    accessedOn: "2026-12-24"
+  - title: "Cyberangriff auf IT-Dienstleister der Uni Wien"
+    publisher: "Der Standard"
+    url: https://www.derstandard.at/story/3000000355836/cyberangriff-auf-it-dienstleister-der-uni-wien
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

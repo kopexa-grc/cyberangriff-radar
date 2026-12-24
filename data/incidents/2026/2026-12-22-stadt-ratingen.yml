@@ -1,0 +1,37 @@
+id: 2026-12-22-stadt-ratingen
+organization: stadt-ratingen
+title:
+  de: "Angriffe auf Schulserver der Stadt Ratingen"
+  en: "Attacks on school servers of the city of Ratingen"
+summary:
+  de: >-
+    Die Stadt Ratingen hat mehrere Cyberangriffe auf die Server ihrer
+    städtischen Schulen gemeldet. Angreifer nutzten eine kritische Lücke
+    in Microsoft Internet Information Services, legten Zugänge an und
+    installierten auf einzelnen Systemen einen Kryptominer. Die Stadt
+    schließt nicht aus, dass Namen, Klassen und schulische
+    E-Mail-Adressen zeitweise einsehbar waren. Die Server wurden
+    abgeschaltet und werden neu installiert, die Microsoft-365-Konten
+    vorsorglich gesperrt.
+  en: >-
+    The city of Ratingen has reported several cyberattacks on the
+    servers of its municipal schools. Attackers used a critical flaw in
+    Microsoft Internet Information Services, created accounts and
+    installed a cryptominer on individual systems. The city does not
+    rule out that names, classes and school email addresses were visible
+    for a time. The servers were shut down and are being reinstalled,
+    and the Microsoft 365 accounts were blocked as a precaution.
+disclosedOn: "2026-12-22"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  operationsDisrupted: true
+sources:
+  - title: "Stadt Ratingen meldet Cyberangriffe auf Schulserver"
+    publisher: "RP Online"
+    url: https://rp-online.de/nrw/staedte/ratingen/stadt-ratingen-meldet-cyberangriffe-auf-schulserver_aid-160480223
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

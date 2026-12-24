@@ -1,0 +1,45 @@
+id: 2026-12-16-waldhart-software
+organization: waldhart-software
+title:
+  de: "Angriff auf den Skischul-Softwareanbieter Waldhart"
+  en: "Attack on the ski school software provider Waldhart"
+summary:
+  de: >-
+    Bei Waldhart Software hat sich ein Angreifer zwischen dem 13. und
+    14. Dezember 2026 Zugriff auf Daten einzelner Skischulen verschafft.
+    Er probierte automatisiert Zugangsdaten von Skilehrkräften durch und
+    gelangte über Konten mit schwachen Passwörtern hinein. Betroffen
+    sein können Namen, Telefonnummern, E-Mail-Adressen und Buchungsdaten
+    von Gästen sowie Kontaktdaten von Mitarbeitenden. Gäste erhielten
+    danach gefälschte WhatsApp-Nachrichten. Seit dem 16. Dezember sind
+    die Systeme wieder online.
+  en: >-
+    At Waldhart Software an attacker gained access to data of individual
+    ski schools between 13 and 14 December 2026. The attacker
+    automatically tried out login data of ski instructors and got in
+    through accounts with weak passwords. Names, phone numbers, email
+    addresses and booking data of guests as well as contact details of
+    staff may be affected. Guests subsequently received fake WhatsApp
+    messages. The systems have been back online since 16 December.
+disclosedOn: "2026-12-16"
+occurred:
+  from: "2026-12-13"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Mitteilung ist undatiert; erfasst ist der 16. Dezember 2026,
+      das jüngste darin genannte Datum.
+    en: >-
+      The notice is undated; the date recorded is 16 December 2026,
+      the latest date it mentions.
+sources:
+  - title: "Sicherheitsvorfall"
+    publisher: "Waldhart Software"
+    url: https://www.waldhart.at/sicherheitsvorfall/
+    kind: organization
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"
