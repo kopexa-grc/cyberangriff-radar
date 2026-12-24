@@ -1,0 +1,49 @@
+id: 2025-04-01-spectos
+organization: spectos
+title:
+  de: "Unbefugter Zugriff auf Samsung-Kundentickets bei Spectos"
+  en: "Unauthorized access to Samsung customer tickets at Spectos"
+summary:
+  de: >-
+    Beim Dienstleister Spectos kam es zu einem unerlaubten Zugriff auf
+    Daten aus dem Ticketsystem, das er für Samsung Deutschland betreibt.
+    Samsung bestätigte den Vorfall gegenüber netzwelt. Spectos schaltete
+    die betroffene Anwendung nach der Entdeckung ab. Etwa 270.000
+    Datensätze wurden in einem Untergrundforum angeboten.
+  en: >-
+    The service provider Spectos suffered unauthorized access to data
+    from the ticket system it runs for Samsung Germany. Samsung
+    confirmed the incident to netzwelt. Spectos deactivated the affected
+    application after discovering it. Around 270,000 records were
+    offered in an underground forum.
+disclosedOn: "2025-04-01"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Hudson Rock führt den Zugriff auf 2021 gestohlene Zugangsdaten
+      eines Spectos-Mitarbeiters zurück. Samsung widerspricht und
+      nennt eine Sicherheitslücke auf einem Server von Spectos.
+    en: >-
+      Hudson Rock attributes the access to credentials of a Spectos
+      employee stolen in 2021. Samsung disputes this and names a
+      security vulnerability on a Spectos server.
+related:
+  - organization: samsung-deutschland
+    role: customer
+sources:
+  - title: "Datenklau: 270.000 Datensätze von Samsung Deutschland im Darknet"
+    publisher: "heise online"
+    url: https://www.heise.de/news/Datenleck-270-000-Kundentickets-von-Samsung-im-Darknet-10335172.html
+    kind: media
+    publishedOn: "2025-04-01"
+    accessedOn: "2026-12-24"
+  - title: "Über 270.000 deutsche Kundendaten gestohlen: Das sagt Samsung zum Hackerangriff"
+    publisher: "netzwelt"
+    url: https://www.netzwelt.de/news/240836-datenleck-samsung-ueber-270000-deutsche-kunden-betroffen1504.html
+    kind: media
+    publishedOn: "2025-04-15"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

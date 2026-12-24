@@ -1,0 +1,45 @@
+id: 2025-03-24-vadian-net
+organization: vadian-net
+title:
+  de: "Angriff auf den SMS-Dienst für die Zwei-Faktor-Anmeldung von Swiss Life"
+  en: "Attack on the SMS service used for Swiss Life two-factor login"
+summary:
+  de: >-
+    Unbekannte griffen zwischen dem 15. und 21. Februar 2025 den
+    SMS-Dienst Vadian.net an, über den Swiss Life Codes für die
+    Zwei-Faktor-Anmeldung im Kundenportal der beruflichen Vorsorge
+    verschickt. Swiss Life bestätigte den Anbieter auf Anfrage von
+    Netzwoche. Abgegriffen wurden Telefonnummern und Nachnamen
+    registrierter Nutzer. Vadian.net meldete den Vorfall laut Swiss Life
+    dem Bundesamt für Cybersicherheit.
+  en: >-
+    Between 15 and 21 February 2025, unknown attackers targeted the SMS
+    service Vadian.net, which Swiss Life uses to send two-factor login
+    codes for its occupational pensions portal. Swiss Life confirmed the
+    provider when asked by Netzwoche. Phone numbers and surnames of
+    registered users were taken. According to Swiss Life, Vadian.net
+    reported the incident to the Swiss Federal Office for Cybersecurity.
+disclosedOn: "2025-03-24"
+occurred:
+  from: "2025-02-15"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+related:
+  - organization: swiss-life
+    role: customer
+sources:
+  - title: "Cyberangriff trifft Swiss Life und Pensionskassen"
+    publisher: "Inside IT"
+    url: https://www.inside-it.ch/cyberangriff-trifft-swiss-life-und-pensionskassen-20250324
+    kind: media
+    publishedOn: "2025-03-24"
+    accessedOn: "2026-12-24"
+  - title: "Cyberkriminelle stehlen Swiss-Life-Kundendaten"
+    publisher: "Netzwoche"
+    url: https://www.netzwoche.ch/news/2025-03-25/cyberkriminelle-stehlen-swiss-life-kundendaten
+    kind: media
+    publishedOn: "2025-03-25"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

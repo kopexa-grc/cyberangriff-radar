@@ -30,15 +30,22 @@ impact:
   operationsDisrupted: true
   note:
     de: >-
-      Die Mitteilung nennt keine betroffenen Kommunen; sie nennt Störungen
-      "zeitweise" und für den ganzen Tag, aber keine Zahl. Die Angaben zu den
-      Kunden stammen aus nicht geöffneten Quellen und sind daher nicht
-      aufgeführt.
+      Laut Mitteldeutscher Zeitung waren die Websites des Burgenlandkreises, der
+      Stadt Lützen und des Landkreises Anhalt-Bitterfeld nicht erreichbar. Im
+      Landkreis Wittenberg waren die digitalen Antragsdienste eingeschränkt.
     en: >-
-      The notice names no affected municipalities; it describes disruptions as
-      temporary and lasting the whole day but gives no figure. Information on
-      customers comes from sources that could not be opened and is therefore not
-      listed.
+      According to Mitteldeutsche Zeitung, the websites of Burgenlandkreis, the
+      town of Lützen and the district of Anhalt-Bitterfeld were unreachable. In
+      the district of Wittenberg, digital application services were restricted.
+related:
+  - organization: burgenlandkreis
+    role: customer
+  - organization: stadt-luetzen
+    role: customer
+  - organization: landkreis-anhalt-bitterfeld
+    role: customer
+  - organization: landkreis-wittenberg
+    role: customer
 sources:
   - title: "DDoS-Angriff auf kommunale Websites"
     publisher: brain-SCC
@@ -46,4 +53,16 @@ sources:
     kind: organization
     publishedOn: "2025-07-30"
     accessedOn: "2026-12-13"
-reviewedAt: "2026-12-13"
+  - title: "Internetseiten des Burgenlandkreises und der Stadt Lützen nicht erreichbar"
+    publisher: "Mitteldeutsche Zeitung"
+    url: https://www.mz.de/lokal/weissenfels/internetseiten-des-burgenlandkreises-und-der-stadt-lutzen-nicht-erreichbar-4090022
+    kind: media
+    publishedOn: "2025-07-29"
+    accessedOn: "2026-12-24"
+  - title: "Cyber-Attacke auf Portale vieler Kommunen"
+    publisher: "Mitteldeutsche Zeitung"
+    url: https://www.mz.de/lokal/dessau-rosslau/cyber-attacke-auf-portale-vieler-kommunen-auch-dessau-rosslau-meldet-storversuche-4091139
+    kind: media
+    publishedOn: "2025-07-31"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

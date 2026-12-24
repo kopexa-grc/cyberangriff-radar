@@ -1,0 +1,45 @@
+id: 2025-03-24-swiss-life
+organization: swiss-life
+title:
+  de: "Kundendaten über den SMS-Dienstleister abgeflossen"
+  en: "Customer data taken through the SMS provider"
+summary:
+  de: >-
+    Swiss Life informierte Kunden über einen Angriff auf ihren externen
+    SMS-Dienst Vadian.net. Betroffen sind rund 60 Pensionskassen und
+    13.000 Versicherte, die im Kundenportal für die berufliche Vorsorge
+    die Zwei-Faktor-Anmeldung nutzen. Die Angreifer erhielten
+    Telefonnummern und Nachnamen, nach Angaben von Swiss Life aber keine
+    Adressen, Lohnangaben oder Vorsorgedaten.
+  en: >-
+    Swiss Life informed customers about an attack on its external SMS
+    service Vadian.net. Around 60 pension funds and 13,000 insured
+    people who use two-factor login in the occupational pensions portal
+    are affected. The attackers obtained phone numbers and surnames but,
+    according to Swiss Life, no addresses, salary details or pension
+    data.
+disclosedOn: "2025-03-24"
+occurred:
+  from: "2025-02-15"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+related:
+  - organization: vadian-net
+    role: supplier
+sources:
+  - title: "Cyberangriff trifft Swiss Life und Pensionskassen"
+    publisher: "Inside IT"
+    url: https://www.inside-it.ch/cyberangriff-trifft-swiss-life-und-pensionskassen-20250324
+    kind: media
+    publishedOn: "2025-03-24"
+    accessedOn: "2026-12-24"
+  - title: "Cyberkriminelle stehlen Swiss-Life-Kundendaten"
+    publisher: "Netzwoche"
+    url: https://www.netzwoche.ch/news/2025-03-25/cyberkriminelle-stehlen-swiss-life-kundendaten
+    kind: media
+    publishedOn: "2025-03-25"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

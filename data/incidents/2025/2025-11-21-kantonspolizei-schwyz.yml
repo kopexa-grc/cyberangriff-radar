@@ -1,0 +1,39 @@
+id: 2025-11-21-kantonspolizei-schwyz
+organization: kantonspolizei-schwyz
+title:
+  de: "Mitarbeiterdaten über ein System der Luzerner Polizei abgeflossen"
+  en: "Employee data taken through a Lucerne police system"
+summary:
+  de: >-
+    Über eine Sicherheitslücke in einem System der Luzerner Polizei
+    flossen auch Daten von Beschäftigten der Kantonspolizei Schwyz ab.
+    Das System verwaltet den mobilen Zugang der Geschäftstelefone beider
+    Korps. Betroffen sind Namen, E-Mail-Adressen und geschäftliche
+    Festnetznummern. Die Lücke wurde am 31. Oktober 2025 entdeckt und
+    geschlossen.
+  en: >-
+    Data of Kantonspolizei Schwyz employees was also taken through a
+    security vulnerability in a Luzerner Polizei system. The system
+    manages mobile access for the business phones of both forces. Names,
+    email addresses and business landline numbers are affected. The
+    vulnerability was discovered and closed on 31 October 2025.
+disclosedOn: "2025-11-21"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "Luzern und Schwyz: Sicherheitslücke führt zu Datenabfluss"
+    publisher: "Inside IT"
+    url: https://www.inside-it.ch/luzern-und-schwyz-sicherheitsluecke-fuehrt-zu-datenabfluss-20251121
+    kind: media
+    publishedOn: "2025-11-21"
+    accessedOn: "2026-12-24"
+  - title: "Cyberkriminelle stehlen Daten von Polizeiangestellten"
+    publisher: "Netzwoche"
+    url: https://www.netzwoche.ch/news/2025-11-21/cyberkriminelle-stehlen-daten-von-polizeiangestellten
+    kind: media
+    publishedOn: "2025-11-21"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"
