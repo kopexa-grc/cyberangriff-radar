@@ -1,0 +1,49 @@
+id: 2023-07-10-majorel-deutschland
+organization: majorel-deutschland
+title:
+  de: "Bankkundendaten beim Kontowechseldienst von Majorel gestohlen"
+  en: "Bank customer data stolen from Majorel account switching service"
+summary:
+  de: >-
+    Die Gruppe Clop erbeutete über die MOVEit-Lücke bei Majorel mehr als
+    144.000 Datensätze aus dem Kontowechseldienst Kontowechsel24.de.
+    Betroffen waren Kunden mehrerer großer Banken.
+  en: >-
+    Through the MOVEit vulnerability, the Clop group took more than
+    144,000 records from Majorel's account switching service
+    Kontowechsel24.de. Customers of several major banks were affected.
+disclosedOn: "2023-07-10"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+related:
+  - organization: deutsche-bank
+    role: customer
+  - organization: postbank
+    role: customer
+  - organization: ing-deutschland
+    role: customer
+  - organization: comdirect
+    role: customer
+  - organization: sparda-banken
+    role: customer
+  - organization: norisbank
+    role: customer
+  - organization: bank99
+    role: customer
+sources:
+  - title: "Kontowechsel-Datenleck: Mehr als 144.000 Datensätze gestohlen – diese Banken sind am stärksten betroffen"
+    publisher: "Handelsblatt"
+    url: https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/hackerangriff-kontowechsel-datenleck-mehr-als-144-000-datensaetze-gestohlen-diese-banken-sind-am-staerksten-betroffen/29501770.html
+    kind: media
+    publishedOn: "2023-11-16"
+    accessedOn: "2026-12-24"
+  - title: "Bafin warnt nach Cyberangriff vor Risiko durch externe Dienstleister"
+    publisher: "Handelsblatt"
+    url: https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/it-sicherheit-bafin-warnt-nach-cyberangriff-vor-risiko-durch-externe-dienstleister/29254252.html
+    kind: media
+    publishedOn: "2023-07-13"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

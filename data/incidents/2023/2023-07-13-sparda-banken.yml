@@ -1,0 +1,29 @@
+id: 2023-07-13-sparda-banken
+organization: sparda-banken
+title:
+  de: "Kundendaten der Sparda-Banken beim Dienstleister Majorel gestohlen"
+  en: "Sparda-Banken customer data stolen from service provider Majorel"
+summary:
+  de: >-
+    Der Verband der Sparda-Banken bestätigte rund 900 Fälle, in denen
+    Kundendaten beim Kontowechsel-Dienstleister abgegriffen wurden.
+  en: >-
+    The association of Sparda-Banken confirmed around 900 cases in which
+    customer data was taken from the account switching provider.
+disclosedOn: "2023-07-13"
+attackTypes: [data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+related:
+  - organization: majorel-deutschland
+    role: supplier
+sources:
+  - title: "Bafin warnt nach Cyberangriff vor Risiko durch externe Dienstleister"
+    publisher: "Handelsblatt"
+    url: https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/it-sicherheit-bafin-warnt-nach-cyberangriff-vor-risiko-durch-externe-dienstleister/29254252.html
+    kind: media
+    publishedOn: "2023-07-13"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

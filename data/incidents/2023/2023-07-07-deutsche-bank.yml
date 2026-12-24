@@ -1,0 +1,35 @@
+id: 2023-07-07-deutsche-bank
+organization: deutsche-bank
+title:
+  de: "Kundendaten der Deutsche Bank beim Dienstleister Majorel gestohlen"
+  en: "Deutsche Bank customer data stolen from service provider Majorel"
+summary:
+  de: >-
+    Beim Kontowechsel-Dienstleister Majorel wurden Daten von Kunden der
+    Deutschen Bank gestohlen. Im Darknet fanden sich 13.179 Vorgänge.
+  en: >-
+    Data of Deutsche Bank customers was stolen from account switching
+    provider Majorel. 13,179 cases appeared on the dark web.
+disclosedOn: "2023-07-07"
+attackTypes: [data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+related:
+  - organization: majorel-deutschland
+    role: supplier
+sources:
+  - title: "Deutsche Bank meldet Datenleck"
+    publisher: "Handelsblatt"
+    url: https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/sicherheitsvorfall-deutsche-bank-meldet-datenleck/29246894.html
+    kind: media
+    publishedOn: "2023-07-07"
+    accessedOn: "2026-12-24"
+  - title: "Kontowechsel-Datenleck: Mehr als 144.000 Datensätze gestohlen – diese Banken sind am stärksten betroffen"
+    publisher: "Handelsblatt"
+    url: https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/hackerangriff-kontowechsel-datenleck-mehr-als-144-000-datensaetze-gestohlen-diese-banken-sind-am-staerksten-betroffen/29501770.html
+    kind: media
+    publishedOn: "2023-11-16"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

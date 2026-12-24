@@ -1,0 +1,30 @@
+id: 2023-07-14-brand-on-fire
+organization: brand-on-fire
+title:
+  de: "Teilnehmerdaten von Gewinnspielen offen auf Backup-Server"
+  en: "Prize draw participants' data exposed on backup server"
+summary:
+  de: >-
+    Die Hamburger Agentur brand on fire ließ einen Backup-Server offen
+    im Netz stehen. Dritte fanden dort Excel-Dateien mit Daten von
+    Teilnehmern an Gewinnspielen und Geld-zurück-Aktionen, etwa von
+    Tulip.
+  en: >-
+    Hamburg agency brand on fire left a backup server open on the
+    internet. Third parties found Excel files there with data of
+    participants in prize draws and cashback campaigns, for brands such
+    as Tulip.
+disclosedOn: "2023-07-14"
+attackTypes: [data-breach]
+vector: misconfiguration
+status: reported
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "Tulip, Gustavo Gusto & Co.: Datenleck bei brand on fire (betrifft Gewinnspiele und GZG)"
+    publisher: "Borns IT- und Windows-Blog"
+    url: https://borncity.com/blog/2023/07/14/tulip-gustavo-gusto-co-datenleck-bei-brand-on-fire-betrifft-gewinnspiele-und-gzg/
+    kind: media
+    publishedOn: "2023-07-14"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

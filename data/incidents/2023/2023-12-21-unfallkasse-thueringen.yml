@@ -1,0 +1,29 @@
+id: 2023-12-21-unfallkasse-thueringen
+organization: unfallkasse-thueringen
+title:
+  de: "Erneuter IT-Vorfall bei der Unfallkasse Thüringen"
+  en: "Another IT incident at Unfallkasse Thüringen"
+summary:
+  de: >-
+    Die Unfallkasse Thüringen wurde am 18. Dezember 2023 zum
+    wiederholten Mal angegriffen. Daten wurden verschlüsselt und flossen
+    ab.
+  en: >-
+    Public accident insurer Unfallkasse Thüringen was attacked again on
+    18 December 2023. Data was encrypted and taken.
+disclosedOn: "2023-12-21"
+occurred:
+  from: "2023-12-18"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+sources:
+  - title: "IT-Sicherheitsvorfall"
+    publisher: "Unfallkasse Thüringen"
+    url: https://www.ukt.de/unser-service/aktuelles/news/news-detail?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=576&cHash=011935fa943480db0650dc99b3952f7c
+    kind: organization
+    publishedOn: "2023-12-21"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

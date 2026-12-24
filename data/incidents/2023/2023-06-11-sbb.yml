@@ -1,0 +1,33 @@
+id: 2023-06-11-sbb
+organization: sbb
+title:
+  de: "Xplain-Datenleck betrifft auch die SBB"
+  en: "Xplain data leak also affects SBB"
+summary:
+  de: >-
+    Beim Angriff auf den Softwareanbieter Xplain wurden auch Daten der
+    SBB gestohlen.
+  en: >-
+    Data of Swiss Federal Railways was also stolen in the attack on
+    software provider Xplain.
+disclosedOn: "2023-06-11"
+attackTypes: [data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Datum ist angenähert.
+    en: >-
+      The date is approximate.
+related:
+  - organization: xplain
+    role: supplier
+sources:
+  - title: "Hackerangriff weitet sich aus"
+    publisher: "NZZ am Sonntag"
+    url: https://magazin.nzz.ch/nzz-am-sonntag/wirtschaft/hackerangriff-auf-den-bund-weitet-sich-aus-ld.1741904?reduced=true
+    kind: media
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"
