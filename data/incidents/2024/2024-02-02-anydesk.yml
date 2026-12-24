@@ -1,0 +1,43 @@
+id: 2024-02-02-anydesk
+organization: anydesk
+title:
+  de: "Angreifer dringen in Produktionssysteme von AnyDesk ein"
+  en: "Attackers break into AnyDesk's production systems"
+summary:
+  de: >-
+    Der Stuttgarter Anbieter von Fernwartungssoftware AnyDesk bestätigte
+    am späten Abend des 2. Februar 2024, dass Produktionssysteme
+    kompromittiert wurden. Um Ransomware handelte es sich laut
+    Unternehmen nicht. CrowdStrike half bei der Untersuchung, das alte
+    Zertifikat zum Signieren der Software wurde später zurückgerufen.
+  en: >-
+    AnyDesk, the Stuttgart-based provider of remote access software,
+    confirmed late on 2 February 2024 that production systems had been
+    compromised. According to the company it was not a ransomware
+    attack. CrowdStrike supported the investigation, and the old code
+    signing certificate was later revoked.
+disclosedOn: "2024-02-02"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      AnyDesk bestätigte im Februar 2024, dass der Vorfall bereits
+      Ende Dezember 2023 stattfand.
+    en: >-
+      AnyDesk confirmed in February 2024 that the incident had already
+      taken place in late December 2023.
+sources:
+  - title: "IT-Sicherheitsvorfall: Anydesk bestätigt Einbruch in Produktionssysteme"
+    publisher: "heise online"
+    url: https://www.heise.de/news/IT-Sicherheitsvorfall-Anydesk-bestaetigt-Einbruch-in-Produktionssysteme-9617356.html
+    kind: media
+    publishedOn: "2024-02-03"
+    accessedOn: "2026-12-24"
+  - title: "AnyDesk-Hack zum Dezember 2023 bestätigt; Altes Zertifikat zurückgerufen – Teil 10"
+    publisher: "Borns IT- und Windows-Blog"
+    url: https://borncity.com/blog/2024/02/08/anydesk-hack-zum-dezember-2023-besttigt-altes-zertifikat-zurckgerufen-teil-10/
+    kind: media
+    publishedOn: "2024-02-08"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"
