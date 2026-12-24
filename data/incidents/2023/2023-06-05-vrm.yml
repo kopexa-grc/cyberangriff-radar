@@ -1,0 +1,26 @@
+id: 2023-06-05-vrm
+organization: vrm
+title:
+  de: "Kundendaten der VRM über MOVEit abgegriffen"
+  en: "VRM customer data taken via MOVEit"
+summary:
+  de: >-
+    Angreifer nutzten die Sicherheitslücke in MOVEit Transfer und
+    griffen Kundendaten des Mainzer Medienhauses VRM ab.
+  en: >-
+    Attackers exploited the MOVEit Transfer vulnerability and took
+    customer data of Mainz media group VRM.
+disclosedOn: "2023-06-05"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "Cyberangriff: Kundendaten betroffen"
+    publisher: "VRM"
+    url: https://vrm.de/cyberangriff-kundendaten-betroffen/
+    kind: organization
+    publishedOn: "2023-06-05"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

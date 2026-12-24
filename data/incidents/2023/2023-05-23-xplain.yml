@@ -1,0 +1,36 @@
+id: 2023-05-23-xplain
+organization: xplain
+title:
+  de: "Play stiehlt Behördendaten beim Softwarehaus Xplain"
+  en: "Play steals government data from software firm Xplain"
+summary:
+  de: >-
+    Die Gruppe Play griff die Interlakner Firma Xplain an, die Software
+    für Schweizer Sicherheitsbehörden entwickelt, und veröffentlichte
+    gestohlene Daten. Betroffen waren unter anderem Fedpol, Zoll und
+    Kantonspolizeien.
+  en: >-
+    The Play group attacked Xplain of Interlaken, which develops
+    software for Swiss security authorities, and published stolen data.
+    Fedpol, customs and cantonal police forces were among those
+    affected.
+disclosedOn: "2023-05-23"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+related:
+  - organization: fedpol
+    role: customer
+  - organization: bazg
+    role: customer
+  - organization: landespolizei-liechtenstein
+    role: customer
+sources:
+  - title: "Ransomware-Bande Play hackt Schweizer Anbieterin von Polizei-Software"
+    publisher: "watson"
+    url: https://www.watson.ch/digital/ransomware/671465872-ransomware-bande-play-hackt-schweizer-anbieterin-von-polizei-software
+    kind: media
+    publishedOn: "2023-05-23"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

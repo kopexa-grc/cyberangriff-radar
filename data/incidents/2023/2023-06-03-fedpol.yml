@@ -1,0 +1,33 @@
+id: 2023-06-03-fedpol
+organization: fedpol
+title:
+  de: "Daten von Polizei fedpol über Xplain gestohlen"
+  en: "Data of the Federal Office of Police stolen via Xplain"
+summary:
+  de: >-
+    Über den Angriff auf den Softwareanbieter Xplain gelangten Angreifer
+    auch an Daten, die das Bundesamt für Polizei betreffen.
+  en: >-
+    Through the attack on software provider Xplain, attackers also
+    obtained data concerning the Federal Office of Police.
+disclosedOn: "2023-06-03"
+attackTypes: [data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+related:
+  - organization: xplain
+    role: supplier
+sources:
+  - title: "Hackerangriff auf Fedpol, Zoll und Schweizer Armee"
+    publisher: "SRF"
+    url: https://www.srf.ch/news/schweiz/attacke-auf-bundesstellen-hackerangriff-auf-fedpol-zoll-und-schweizer-armee
+    kind: media
+    accessedOn: "2026-12-24"
+  - title: "Hackerangriff weitet sich aus"
+    publisher: "NZZ am Sonntag"
+    url: https://magazin.nzz.ch/nzz-am-sonntag/wirtschaft/hackerangriff-auf-den-bund-weitet-sich-aus-ld.1741904?reduced=true
+    kind: media
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

@@ -1,0 +1,26 @@
+id: 2023-06-15-heidelberger-druckmaschinen
+organization: heidelberger-druckmaschinen
+title:
+  de: "Dateien bei Heidelberger Druck über MOVEit entwendet"
+  en: "Files stolen from Heidelberger Druck via MOVEit"
+summary:
+  de: >-
+    Heidelberger Druckmaschinen stellte am 15. Juni 2023 fest, dass über
+    die Sicherheitslücke in MOVEit Dateien entwendet worden waren.
+  en: >-
+    Printing press manufacturer Heidelberger Druckmaschinen established
+    on 15 June 2023 that files had been stolen through the MOVEit
+    vulnerability.
+disclosedOn: "2023-06-15"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "HEIDELBERG Statement zur Sicherheitslücke der Software MOVEit"
+    publisher: "Heidelberger Druckmaschinen"
+    url: https://www.heidelberg.com/global/de/about_heidelberg/press_relations/press_release/press_release_details/press_release_203906.jsp
+    kind: organization
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

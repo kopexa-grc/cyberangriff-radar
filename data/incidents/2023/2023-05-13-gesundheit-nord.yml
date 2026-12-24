@@ -1,0 +1,36 @@
+id: 2023-05-13-gesundheit-nord
+organization: gesundheit-nord
+title:
+  de: "Patientendaten der Bremer Kliniken kopiert"
+  en: "Patient data copied from Bremen hospitals"
+summary:
+  de: >-
+    Angreifer gelangten über das Gerät eines externen IT-Dienstleisters
+    in die Systeme des Bremer Klinikverbunds Gesundheit Nord und
+    kopierten Daten von Patienten und Beschäftigten, vor allem aus dem
+    Klinikum Bremen-Ost.
+  en: >-
+    Attackers entered the systems of Bremen hospital group Gesundheit
+    Nord through an external IT provider's device and copied patient and
+    staff data, mainly from Klinikum Bremen-Ost.
+disclosedOn: "2023-05-13"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+sources:
+  - title: "Gesundheit Nord bestätigt Cyber-Angriff und Datenabfluss"
+    publisher: "heise online"
+    url: https://www.heise.de/news/Gesundheit-Nord-bestaetigt-Cyber-Angriff-und-Datenabfluss-9076718.html
+    kind: media
+    publishedOn: "2023-05-31"
+    accessedOn: "2026-12-24"
+  - title: "Vermuteter Cyber-Angriff: Bremer Kliniken seit Mittwoch ohne Internet"
+    publisher: "heise online"
+    url: https://www.heise.de/news/Vermuteter-Cyber-Angriff-Bremer-Kliniken-seit-Mittwoch-ohne-Internet-9032346.html
+    kind: media
+    publishedOn: "2023-05-13"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

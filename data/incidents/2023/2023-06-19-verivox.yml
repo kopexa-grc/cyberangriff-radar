@@ -1,0 +1,31 @@
+id: 2023-06-19-verivox
+organization: verivox
+title:
+  de: "Kundendaten von Verivox über MOVEit abgegriffen"
+  en: "Verivox customer data taken via MOVEit"
+summary:
+  de: >-
+    Das Vergleichsportal Verivox meldete, dass über die Lücke in MOVEit
+    auch von ihm verarbeitete Kundendaten abgegriffen wurden.
+  en: >-
+    Comparison portal Verivox announced that customer data it processed
+    had been taken through the MOVEit vulnerability.
+disclosedOn: "2023-06-19"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "Ausführliche Kundeninformation: Datenschutzinformation gemäß Art. 34 DSGVO (Stand 16.06.2023)"
+    publisher: "Verivox"
+    url: https://www.verivox.de/company/datenschutz/kundeninformation-moveit/
+    kind: organization
+    accessedOn: "2026-12-24"
+  - title: "Datenleck: Verivox von MOVEit-Lücke betroffen"
+    publisher: "heise online"
+    url: https://www.heise.de/news/Datenklau-MOVEit-Luecke-bei-Verivox-missbraucht-9191555.html
+    kind: media
+    publishedOn: "2023-06-19"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"
