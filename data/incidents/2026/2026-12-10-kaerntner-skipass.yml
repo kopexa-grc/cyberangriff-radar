@@ -1,0 +1,35 @@
+id: 2026-12-10-kaerntner-skipass
+organization: kaerntner-skipass
+title:
+  de: "Kundendaten vom Angriff auf den Ticketshop-Dienstleister e-liberty betroffen"
+  en: "Customer data affected by the attack on ticket shop provider e-liberty"
+summary:
+  de: >-
+    Die Kärntner Skipass Vertriebs & Marketing GmbH ist laut Kronen
+    Zeitung vom Angriff auf den IT-Dienstleister e-liberty betroffen,
+    über den Skigebiete Tickets verkaufen. Dort kopierten Angreifer
+    einen Teil eines Backups mit personenbezogenen Daten von Kunden von
+    rund 200 Unternehmen.
+  en: >-
+    Kärntner Skipass Vertriebs & Marketing GmbH is affected by the
+    attack on the IT service provider e-liberty, through which ski
+    resorts sell tickets, according to Kronen Zeitung. Attackers copied
+    part of a backup there containing personal data of customers of
+    around 200 companies.
+disclosedOn: "2026-12-10"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+related:
+  - organization: e-liberty
+    role: supplier
+sources:
+  - title: "Kärntner Skigebiete unter Opfer von Hacker-Angriff"
+    publisher: Kronen Zeitung
+    url: https://www.krone.at/4408528
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

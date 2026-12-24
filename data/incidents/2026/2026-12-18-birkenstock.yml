@@ -1,0 +1,47 @@
+id: 2026-12-18-birkenstock
+organization: birkenstock
+title:
+  de: "Abfluss von Bestelldaten bei einem externen Dienstleister"
+  en: "Order data taken at an external service provider"
+summary:
+  de: >-
+    Birkenstock warnte Kunden seines Onlineshops am 18. Dezember 2026
+    per E-Mail. Unbekannte hatten bei einem externen Dienstleister Daten
+    kopiert, darunter Namen, E-Mail-Adressen sowie Datum, Nummer und
+    Produkt von Bestellungen, bei einigen Kunden möglicherweise auch die
+    Adresse. Passwörter, Zahlungsdaten und die eigenen IT-Systeme sind
+    laut Birkenstock nicht betroffen.
+  en: >-
+    Birkenstock warned customers of its online shop by email on 18
+    December 2026. Unknown parties had copied data at an external
+    service provider, including names, email addresses and the date,
+    number and product of orders, and for some customers possibly the
+    address. According to Birkenstock, passwords, payment data and its
+    own IT systems are not affected.
+disclosedOn: "2026-12-18"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Birkenstock nennt weder den Dienstleister noch die Zahl der
+      betroffenen Kunden.
+    en: >-
+      Birkenstock names neither the service provider nor the number of
+      affected customers.
+sources:
+  - title: "Birkenstock Datenleck: Hacker laden Bestelldaten herunter"
+    publisher: wortfilter.de
+    url: https://wortfilter.de/birkenstock-datenleck/
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-24"
+  - title: "Birkenstock warnt Onlinekunden nach Cyberangriff auf Dienstleister"
+    publisher: retail-news.de
+    url: https://retail-news.de/birkenstock-cyberangriff-datenleck-kundendaten/
+    kind: media
+    publishedOn: "2026-12-19"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

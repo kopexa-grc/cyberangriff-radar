@@ -1,0 +1,49 @@
+id: 2026-11-24-solebox
+organization: solebox
+title:
+  de: "Unbefugter Zugriff auf Kundendaten aus dem Onlineshop"
+  en: "Unauthorized access to customer data from the online shop"
+summary:
+  de: >-
+    Der Sneakerhändler solebox, der zum Deichmann-Konzern gehört,
+    bestätigte in einer Kundeninformation mit Stand 24. November 2026
+    einen unbefugten Zugriff auf Kundendaten zu Einkäufen im Onlineshop.
+    Betroffen sind laut retail-news.de Namen, Adressen, E-Mail-Adressen,
+    Telefonnummern, Rechnungen und die gewählte Zahlungsart, nicht aber
+    Passwörter und Zahlungsdaten. Die ausgenutzte Schwachstelle ist nach
+    Angaben des Händlers geschlossen.
+  en: >-
+    The sneaker retailer solebox, part of the Deichmann group, confirmed
+    unauthorized access to customer data on purchases in its online shop
+    in a customer notice dated 24 November 2026. According to
+    retail-news.de, names, addresses, email addresses, telephone
+    numbers, invoices and the chosen payment method are affected, but
+    not passwords or payment data. The retailer says the exploited
+    vulnerability has been closed.
+disclosedOn: "2026-11-24"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Betroffene Kunden erhielten am 4. Dezember 2026 eine E-Mail. Ob
+      die Ursache dieselbe ist wie bei Deichmann, geht aus den
+      Mitteilungen nicht hervor.
+    en: >-
+      Affected customers received an email on 4 December 2026. The
+      notices do not say whether the cause is the same as at
+      Deichmann.
+sources:
+  - title: "Kundeninformation zum IT-Sicherheitsvorfall"
+    publisher: solebox
+    url: https://www.solebox.com/customer-info
+    kind: organization
+    accessedOn: "2026-12-24"
+  - title: "Solebox meldet Cyberangriff und Zugriff auf Onlineshop-Kundendaten"
+    publisher: retail-news.de
+    url: https://retail-news.de/solebox-cyberangriff-kundendaten-onlineshop/
+    kind: media
+    publishedOn: "2026-12-06"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

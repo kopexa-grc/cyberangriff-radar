@@ -1,0 +1,45 @@
+id: 2026-12-10-bundesaerztekammer
+organization: bundesaerztekammer
+title:
+  de: "Mögliche Zugriffe auf eLogbuch-Daten nach Angriff auf IONOS"
+  en: "Possible access to eLogbuch data after attack on IONOS"
+summary:
+  de: >-
+    Die Bundesärztekammer meldete am 10. Dezember 2026, dass durch den
+    Angriff auf ihren Dienstleister IONOS administrative Zugangsdaten in
+    fremde Hände gelangt sind. Damit bestanden potenziell
+    Zugriffsmöglichkeiten auf das eLogbuch der Ärztekammern mit Namen,
+    E-Mail-Adressen, Mitgliedsnummern und Weiterbildungsinhalten. Die
+    Zugangsdaten wurden ausgetauscht. Patientendaten enthält das
+    eLogbuch nicht.
+  en: >-
+    The German Medical Association reported on 10 December 2026 that
+    administrative credentials had been obtained by unauthorized parties
+    through the attack on its service provider IONOS. This created
+    potential access to the medical chambers' eLogbuch with names, email
+    addresses, membership numbers and training content. The credentials
+    were replaced. The eLogbuch contains no patient data.
+disclosedOn: "2026-12-10"
+attackTypes: [unauthorized-access, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Hinweise auf eine tatsächliche Nutzung der Zugangsdaten oder
+      einen Abruf personenbezogener Daten liegen der Bundesärztekammer
+      nicht vor.
+    en: >-
+      The association has no indication that the credentials were
+      actually used or that personal data was retrieved.
+related:
+  - organization: ionos
+    role: supplier
+sources:
+  - title: "Meldung eines Sicherheitsvorfalls"
+    publisher: Bundesärztekammer
+    url: https://www.bundesaerztekammer.de/presse/aktuelles/detail/meldung-eines-sicherheitsvorfalls
+    kind: organization
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

@@ -1,0 +1,35 @@
+id: 2026-11-12-union-brauerei-bremen
+organization: union-brauerei-bremen
+title:
+  de: "Reservierungsdaten beim Dienstleister Reservision abgerufen"
+  en: "Reservation data retrieved at service provider Reservision"
+summary:
+  de: >-
+    Angreifer riefen beim Dienstleister Reservision Kundendaten der
+    Bremer Union Brauerei ab, wie diese mitteilte. Betroffen sein können
+    Namen, E-Mail-Adressen, Telefonnummern, Reservierungsdaten und
+    Angaben zu Allergien. Echte Reservierungsdaten wurden bereits für
+    Betrugsversuche genutzt.
+  en: >-
+    Attackers retrieved customer data of Bremen's Union Brauerei at the
+    service provider Reservision, the brewery said. Names, email
+    addresses, telephone numbers, reservation details and information on
+    allergies may be affected. Genuine reservation data has already been
+    used for fraud attempts.
+disclosedOn: "2026-11-12"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+related:
+  - organization: reservision
+    role: supplier
+sources:
+  - title: "Kunden der Bremer Union Brauerei von Cyberangriff betroffen"
+    publisher: buten un binnen
+    url: https://www.butenunbinnen.de/nachrichten/cyberangriff-union-brauerei-bremen-100.html
+    kind: media
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

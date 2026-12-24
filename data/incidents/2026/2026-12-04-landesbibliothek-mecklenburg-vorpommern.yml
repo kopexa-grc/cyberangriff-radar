@@ -1,0 +1,39 @@
+id: 2026-12-04-landesbibliothek-mecklenburg-vorpommern
+organization: landesbibliothek-mecklenburg-vorpommern
+title:
+  de: "Bibliothekskonten vom Angriff auf Planet IC betroffen"
+  en: "Library accounts affected by the attack on Planet IC"
+summary:
+  de: >-
+    Die Landesbibliothek in Schwerin teilte mit, vom Cyberangriff auf
+    den IT-Dienstleister Planet IC betroffen zu sein. Angreifer könnten
+    an Namen, Kontaktdaten und Passwörter der Bibliothekskonten gelangt
+    sein. Die Bibliothek setzte alle Kundenpasswörter zurück und trennte
+    die Verbindung zum Dienstleister; WLAN, Kundencomputer und Kopierer
+    fielen aus.
+  en: >-
+    The state library in Schwerin said it was affected by the
+    cyberattack on the IT service provider Planet IC. Attackers may have
+    obtained names, contact details and passwords of library accounts.
+    The library reset all customer passwords and cut the connection to
+    the provider; Wi-Fi, public computers and copiers were out of
+    service.
+disclosedOn: "2026-12-04"
+occurred:
+  from: "2026-11-21"
+attackTypes: [unauthorized-access, supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+related:
+  - organization: planet-ic
+    role: supplier
+sources:
+  - title: "Kontrolle bei Planet IC nach Cyberangriff"
+    publisher: tagesschau.de
+    url: https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/kontrolle-bei-planet-ic-nach-cyberangriff%2Cmvregioschwerin-6804.html
+    kind: media
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"

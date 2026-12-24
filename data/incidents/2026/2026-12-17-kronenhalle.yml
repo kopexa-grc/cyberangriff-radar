@@ -1,0 +1,35 @@
+id: 2026-12-17-kronenhalle
+organization: kronenhalle
+title:
+  de: "Betrugsnachrichten an Gäste nach Angriff auf Reservierungsdienst aleno"
+  en: "Fraudulent messages to guests after attack on reservation service aleno"
+summary:
+  de: >-
+    Das Zürcher Restaurant Kronenhalle warnte seine Gäste nach dem
+    Cyberangriff auf den Reservierungsdienst aleno. Betrüger
+    verschickten im Namen des Hauses E-Mails, in denen Gäste ihre
+    Reservation über einen Link bestätigen sollten. Die gefälschten
+    Nachrichten an Gäste von aleno-Kunden enthielten laut Blick korrekte
+    Reservationsdaten.
+  en: >-
+    The Zurich restaurant Kronenhalle warned its guests after the
+    cyberattack on the reservation service aleno. Fraudsters sent emails
+    in the restaurant's name asking guests to confirm their reservation
+    via a link. According to Blick, the fake messages to guests of aleno
+    customers contained correct reservation data.
+disclosedOn: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+related:
+  - organization: aleno
+    role: supplier
+sources:
+  - title: "Mega-Cyberangriff auf Restaurants in der ganzen Schweiz"
+    publisher: Blick
+    url: https://www.blick.ch/wirtschaft/mega-cyberangriff-auf-restaurants-in-der-ganzen-schweiz/z7hx4rp
+    kind: media
+    accessedOn: "2026-12-24"
+reviewedAt: "2026-12-24"
