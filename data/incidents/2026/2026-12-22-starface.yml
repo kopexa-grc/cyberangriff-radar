@@ -14,7 +14,8 @@ summary:
     einer von Born wiedergegebenen E-Mail des Herstellers an Partner und
     Kunden überwiegend On-Premises- und VM-Anlagen, vereinzelt auch
     Cloud-Anlagen. Starface meldete den Vorfall nach eigenen Angaben den
-    zuständigen Stellen und arbeitet an einem Sicherheitsupdate.
+    zuständigen Stellen und hat ein Sicherheitsupdate veröffentlicht, das die
+    ausgenutzte Lücke schließt.
   en: >-
     Starface announced on 23 December 2026 that Starface phone systems have
     been affected by a cyberattack since 20 December 2026; the attacks became
@@ -24,8 +25,8 @@ summary:
     data in the process. According to an email from the vendor to partners
     and customers reproduced by Born, mostly on-premises and VM systems are
     affected, and in isolated cases cloud systems as well. Starface states
-    that it reported the incident to the competent bodies and is working on a
-    security update.
+    that it reported the incident to the competent bodies and has released a
+    security update that closes the exploited vulnerability.
 disclosedOn: "2026-12-22"
 occurred:
   from: "2026-12-20"
@@ -43,8 +44,7 @@ impact:
       Anruferlisten, und nennt vereinzelte Anrufe an 0800-Nummern, finanzielle
       Schäden waren bis dahin nicht gemeldet. Laut heise online lässt sich
       nicht ausschließen, dass weitere Zugangsdaten und Daten offengelegt
-      wurden. Eine CVE-Nummer nennen die Quellen nicht, ein Sicherheitsupdate
-      lag am 23. Dezember 2026 noch nicht vor.
+      wurden. Eine CVE-Nummer nennen die Quellen nicht.
     en: >-
       The statement on Starface's website names neither the number of
       affected systems nor affected data. According to Born, the vendor says
@@ -52,15 +52,14 @@ impact:
       to possible data outflows, including caller lists, and mentions
       isolated calls to 0800 numbers, with no financial damage reported up to
       then. According to heise online, it cannot be ruled out that further
-      credentials and data were exposed. The sources name no CVE number, and
-      a security update was not yet available on 23 December 2026.
+      credentials and data were exposed. The sources name no CVE number.
 sources:
   - title: "Sicherheitsvorfall bei STARFACE Telefonanlagen"
     publisher: Starface
     url: https://starface.com/sicherheitsvorfall-bei-starface-telefonanlagen/
     kind: organization
     publishedOn: "2026-12-23"
-    accessedOn: "2026-12-23"
+    accessedOn: "2026-12-25"
   - title: "Jetzt handeln! Angriffe auf Starface-Telefonanlagen"
     publisher: heise online
     url: https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html
@@ -72,4 +71,4 @@ sources:
     kind: media
     publishedOn: "2026-12-23"
     accessedOn: "2026-12-23"
-reviewedAt: "2026-12-23"
+reviewedAt: "2026-12-25"

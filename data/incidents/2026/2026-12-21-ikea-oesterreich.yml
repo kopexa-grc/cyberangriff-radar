@@ -1,0 +1,38 @@
+id: 2026-12-21-ikea-oesterreich
+organization: ikea-oesterreich
+title:
+  de: "IKEA-Kundendaten in Österreich vom Yotpo-Vorfall betroffen"
+  en: "IKEA customer data in Austria affected by the Yotpo incident"
+summary:
+  de: >-
+    IKEA Österreich hat gegenüber der APA bestätigt, dass Unbefugte beim
+    Bewertungsdienstleister Yotpo auch Daten österreichischer Kunden
+    heruntergeladen haben. Betroffen sind Personen, die im August 2024
+    oder früher ein Produkt bewertet haben. Es geht um Namen,
+    E-Mail-Adressen, Auftragsnummern und Angaben zu gekauften Produkten,
+    nicht um Zahlungsdaten oder Passwörter. Die Datenschutzbehörde ist
+    eingeschaltet.
+  en: >-
+    IKEA Austria confirmed to the news agency APA that unauthorized
+    parties also downloaded data of Austrian customers at the review
+    service provider Yotpo. People who reviewed a product in August 2024
+    or earlier are affected. The data includes names, email addresses,
+    order numbers and details of purchased products, but not payment
+    data or passwords. The data protection authority has been informed.
+disclosedOn: "2026-12-21"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+related:
+  - organization: yotpo
+    role: supplier
+sources:
+  - title: "Datenleck bei IKEA: Diese Kunden in Österreich sind betroffen"
+    publisher: "exxpress"
+    url: https://exxpress.at/economy/datenleck-bei-ikea-diese-kunden-in-oesterreich-sind-betroffen/
+    kind: media
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-25"
+reviewedAt: "2026-12-25"
