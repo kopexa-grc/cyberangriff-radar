@@ -196,3 +196,24 @@ test("context events need a day, a known kind and a source; they are published o
   );
   assert.equal(index.events.length, events.length);
 });
+
+test("a former id must not collide with a current or another former id", () => {
+  const second = {
+    ...incident,
+    id: "2026-11-17-acme-second",
+    formerIds: ["2026-11-16-acme"],
+  };
+  assert.equal(incidentSchema.safeParse(second).success, true);
+  assert.deepEqual(
+    crossCheck([org("acme")], [entry(incident), entry(second)]),
+    [],
+  );
+  const problems = crossCheck(
+    [org("acme")],
+    [
+      entry({ ...incident, formerIds: ["2026-11-16-acme"] }),
+      entry({ ...second, formerIds: ["2026-11-16-acme", incident.id] }),
+    ],
+  );
+  assert.equal(problems.length, 2);
+});

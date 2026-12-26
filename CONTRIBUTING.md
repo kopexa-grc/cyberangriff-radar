@@ -57,6 +57,9 @@ in `src/schema.mjs` and `src/taxonomy.mjs`.
 - Incident: `data/incidents/{year}/{id}.yml` with `id` =
   `{disclosedOn}-{organization-slug}`. For two incidents on the same day append
   a short keyword.
+- The id is also the public address of the incident. If it has to change, for
+  example because `disclosedOn` was wrong, add the old id to `formerIds` so
+  existing links keep working.
 - `blog` is the slug of the Kopexa article about the incident, if there is one.
 - Update `reviewedAt` whenever the record is checked against its sources.
 

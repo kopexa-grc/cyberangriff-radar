@@ -63,6 +63,8 @@ export const organizationSchema = z.strictObject({
 export const incidentSchema = z
   .strictObject({
     id: slug,
+    /** Earlier ids of this record; their public addresses redirect here. */
+    formerIds: z.array(slug).optional(),
     /** The organization whose systems were attacked. */
     organization: slug,
     title: localized,

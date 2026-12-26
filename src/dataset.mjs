@@ -131,6 +131,13 @@ export function crossCheck(organizations, incidents) {
       urls.add(url);
     }
   }
+  const former = new Set();
+  for (const { file, record } of incidents)
+    for (const id of record.formerIds ?? []) {
+      if (ids.has(id) || former.has(id))
+        problems.push(`${file}: former id is already in use: ${id}`);
+      former.add(id);
+    }
   return problems;
 }
 
