@@ -1,0 +1,44 @@
+id: 2026-09-25-qbusoft
+organization: qbusoft
+title:
+  de: "Diebstahl von Patientendaten beim Softwareanbieter Qbusoft"
+  en: "Theft of patient data at software vendor Qbusoft"
+summary:
+  de: >-
+    Beim polnischen Anbieter medizinischer Software Qbusoft entwendeten
+    Angreifer Patientendaten aus der Plattform Medyc. Das Unternehmen
+    bestätigte am 25. September 2026 den Diebstahl von Namen, PESEL-Nummern,
+    Anschriften, Telefonnummern und E-Mail-Adressen. Nach Angaben einer
+    betroffenen Klinik wurde am 22. und 23. August eine SQL-Injection-Lücke
+    ausgenutzt.
+  en: >-
+    At the Polish medical software vendor Qbusoft, attackers stole patient
+    data from the Medyc platform. On 25 September 2026 the company confirmed
+    the theft of names, PESEL numbers, addresses, phone numbers and email
+    addresses. According to an affected clinic, an SQL injection flaw was
+    exploited on 22 and 23 August.
+disclosedOn: "2026-09-25"
+occurred:
+  from: "2026-08-22"
+  to: "2026-08-23"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen hat Qbusoft nicht genannt. Laut
+      Medienberichten, die die Datenschutzbehörde zitiert, könnten es bis zu
+      fünf Millionen sein.
+    en: >-
+      Qbusoft has not disclosed the number of affected people. Media reports
+      cited by the data protection authority suggest up to five million.
+sources:
+  - title: "Hackers exploit SQL injection flaw to steal patient data from Polish medical software provider"
+    publisher: "Help Net Security"
+    url: https://www.helpnetsecurity.com/2026/09/29/qbusoft-medyc-data-breach-poland/
+    kind: media
+    publishedOn: "2026-09-29"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

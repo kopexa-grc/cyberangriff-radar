@@ -1,0 +1,37 @@
+id: 2026-12-22-w3c
+organization: w3c
+title:
+  de: "Einbruch beim W3C über Schwachstelle im HTML-Prüfdienst"
+  en: "Intrusion at W3C through a flaw in its HTML validator"
+summary:
+  de: >-
+    Beim World Wide Web Consortium, der US-Organisation für Webstandards,
+    drang ein Angreifer im Dezember 2026 über eine Schwachstelle im Nu HTML
+    Checker in interne Systeme ein. Er kopierte Zugangsdaten mit
+    Passwort-Hashes und las oder kopierte mehrere Postfächer von
+    Beschäftigten und Vorstandsmitgliedern. Das W3C setzte alle Passwörter
+    zurück.
+  en: >-
+    An attacker broke into internal systems of the World Wide Web
+    Consortium, the US web standards organisation, in December 2026 through
+    a flaw in the Nu HTML Checker. The attacker copied account credentials
+    including password hashes and read or copied several staff and board
+    mailboxes. W3C reset all passwords.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-12-19"
+  to: "2026-12-20"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+sources:
+  - title: "Hacker Breaches W3C via Critical HTML Checker Flaw"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

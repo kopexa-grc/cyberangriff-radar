@@ -1,0 +1,38 @@
+id: 2026-12-16-jinjer
+organization: jinjer
+title:
+  de: "Unbefugter Zugriff auf den E-Signatur-Dienst von jinjer"
+  en: "Unauthorized access to jinjer's e-signature service"
+summary:
+  de: >-
+    Auf den E-Signatur-Dienst des japanischen Softwareanbieters jinjer griff
+    am 13. Dezember 2026 ein Unbefugter zu. Nach Angaben des Unternehmens
+    wurden Informationen zu 81 Verträgen von 41 Firmen eingesehen oder
+    möglicherweise eingesehen. Bei sechs Verträgen wurden auch die
+    PDF-Inhalte angezeigt.
+  en: >-
+    An unauthorized party accessed the e-signature service of Japanese
+    software provider jinjer on December 13, 2026. According to the company,
+    information on 81 contracts from 41 companies was viewed or may have
+    been viewed. For six contracts the PDF contents were also displayed.
+disclosedOn: "2026-12-16"
+occurred:
+  from: "2026-12-13"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen oder möglicherweise betroffen sind 159 Personen, davon 31
+      laut Protokollen bestätigt.
+    en: >-
+      159 people are or may be affected, 31 of them confirmed by logs.
+sources:
+  - title: "ジンジャーサインに不正アクセス、41社81件・159人"
+    publisher: "SmartScope"
+    url: https://smartscope.blog/blog/jinjer-sign-unauthorized-access-41-companies-81-contracts-2026/
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

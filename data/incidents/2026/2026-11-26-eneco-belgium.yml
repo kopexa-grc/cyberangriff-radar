@@ -1,0 +1,43 @@
+id: 2026-11-26-eneco-belgium
+organization: eneco-belgium
+title:
+  de: "Unbefugter Zugriff auf Kundendaten von Eneco Belgium"
+  en: "Unauthorized access to Eneco Belgium customer data"
+summary:
+  de: >-
+    Beim belgischen Energieversorger Eneco Belgium verschafften sich
+    Angreifer am 25. November 2026 Zugriff auf Systeme und Kundendaten. Nach
+    Angaben des Unternehmens wurden bei betroffenen Kunden Kundennummer,
+    Adresse, IBAN, BIC und die EAN-Nummer des Anschlusses entwendet. Die
+    Angreifer nutzten dafür die Funktion zum Zurücksetzen der Zugangsdaten
+    auf der Website mit zufälligen Kundennummern.
+  en: >-
+    At the Belgian energy supplier Eneco Belgium, attackers gained access to
+    systems and customer data on 25 November 2026. According to the company,
+    the customer number, address, IBAN, BIC and the EAN code of the energy
+    connection of affected customers were taken. The attackers used the
+    credential reset function on the website with random customer numbers.
+disclosedOn: "2026-11-26"
+occurred:
+  from: "2026-11-25"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Nach Angaben des Unternehmens wurden Namen, E-Mail-Adressen und
+      Passwörter nicht entwendet. Die Zahl der betroffenen Kunden wurde
+      nicht genannt.
+    en: >-
+      According to the company, names, email addresses and passwords were
+      not taken. The number of affected customers was not disclosed.
+sources:
+  - title: "Hackers obtain bank details and addresses of Eneco customers"
+    publisher: "ITdaily"
+    url: https://itdaily.com/news/security/eneco-data-breach-bank-details-addresses-customers/
+    kind: media
+    publishedOn: "2026-11-26"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

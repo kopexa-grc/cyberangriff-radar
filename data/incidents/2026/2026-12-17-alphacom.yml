@@ -1,0 +1,40 @@
+id: 2026-12-17-alphacom
+organization: alphacom
+title:
+  de: "Unbefugter Zugriff auf den Chatdienst M-Talk von Alphacom"
+  en: "Unauthorized access to Alphacom's M-Talk chat service"
+summary:
+  de: >-
+    Auf den Chatdienst M-Talk des japanischen Anbieters Alphacom, den der
+    Netzbetreiber TEPCO Power Grid für Anfragen nutzt, gab es einen
+    unbefugten Zugriff, den Alphacom am 2. Dezember 2026 meldete. Nach
+    Angaben von TEPCO Power Grid sind möglicherweise rund 240 Datensätze mit
+    Namen, E-Mail-Adressen, Telefon- und Faxnummern abgeflossen.
+  en: >-
+    The M-Talk chat service of Japanese provider Alphacom, used by grid
+    operator TEPCO Power Grid for enquiries, was accessed without
+    authorization, which Alphacom reported on December 2, 2026. According to
+    TEPCO Power Grid, about 240 records with names, email addresses, phone
+    and fax numbers may have leaked.
+disclosedOn: "2026-12-17"
+attackTypes: [supply-chain, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Rund 240 Datensätze aus dem Zeitraum vom 2. Juni bis 2. Dezember 2026;
+      ein Abfluss ist möglich, aber nicht bestätigt.
+    en: >-
+      About 240 records registered between June 2 and December 2, 2026; a
+      leak is possible but not confirmed.
+related:
+  - organization: tepco-power-grid
+    role: customer
+sources:
+  - title: "東京電力パワーグリッドのチャットに不正アクセス、約240件"
+    publisher: "SmartScope"
+    url: https://smartscope.blog/blog/tepco-power-grid-m-talk-chat-breach-about-2026/
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

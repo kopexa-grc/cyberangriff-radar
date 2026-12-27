@@ -1,0 +1,39 @@
+id: 2026-12-15-floa
+organization: floa
+title:
+  de: "Unbefugter Abzug von Kundendaten bei der FLOA"
+  en: "Unauthorized extraction of customer data at FLOA"
+summary:
+  de: >-
+    Die französische BNP-Paribas-Tochter FLOA, ein Anbieter für
+    Konsumkredite und Ratenzahlung, hat am 15. Dezember 2026 einen
+    unbefugten Abzug von Kundendaten bestätigt. Betroffen sind Namen und
+    E-Mail-Adressen, bei einem Teil auch IBAN. Nach ersten Erkenntnissen
+    handelte eine identifizierte Person aus dem Unternehmen.
+  en: >-
+    FLOA, a French BNP Paribas subsidiary offering consumer credit and split
+    payments, confirmed an unauthorized extraction of customer data on
+    December 15, 2026. Names and email addresses are affected, and for some
+    customers IBANs. Early findings indicate an identified person inside the
+    company was responsible.
+disclosedOn: "2026-12-15"
+attackTypes: [data-breach, unauthorized-access]
+vector: insider
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut Le Parisien sind weniger als 80.000 Konten betroffen; FLOA hat
+      die Zahl nicht bestätigt.
+    en: >-
+      According to Le Parisien, fewer than 80,000 accounts are affected;
+      FLOA has not confirmed the figure.
+sources:
+  - title: "Floa : une fuite de données interne expose les IBAN de milliers de clients"
+    publisher: "Le Monde Informatique"
+    url: https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

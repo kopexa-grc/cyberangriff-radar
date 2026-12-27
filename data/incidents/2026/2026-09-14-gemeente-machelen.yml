@@ -1,0 +1,35 @@
+id: 2026-09-14-gemeente-machelen
+organization: gemeente-machelen
+title:
+  de: "Cyberangriff auf die belgische Gemeinde Machelen"
+  en: "Cyberattack on the Belgian municipality of Machelen"
+summary:
+  de: >-
+    Ein Cyberangriff traf am 11. September 2026 die digitalen Systeme der
+    flämischen Gemeinde Machelen in Belgien. Die Angreifer gelangten über
+    Phishing in die Systeme, mehrere Dienste fielen für einige Tage aus.
+    Nachdem zunächst kein Datenabfluss erkennbar war, bestätigte die
+    Gemeinde später, dass personenbezogene Daten abgeflossen sind.
+  en: >-
+    A cyberattack hit the digital systems of the Flemish municipality of
+    Machelen in Belgium on 11 September 2026. The attackers got into the
+    systems through phishing, and several services were down for some days.
+    Although no data leak was apparent at first, the municipality later
+    confirmed that personal data had leaked.
+disclosedOn: "2026-09-14"
+occurred:
+  from: "2026-09-11"
+attackTypes: [data-breach, unauthorized-access]
+vector: phishing
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+sources:
+  - title: "Municipality of Machelen hit by cyberattack: personal data stolen after all"
+    publisher: "ITdaily"
+    url: https://itdaily.com/news/security/machelen-municipality-hit-by-cyberattack-via-phishing/
+    kind: media
+    publishedOn: "2026-09-14"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

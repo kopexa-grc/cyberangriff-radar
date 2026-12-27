@@ -1,0 +1,41 @@
+id: 2026-09-25-times-mobility
+organization: times-mobility
+title:
+  de: "Unbefugter Zugriff auf Kontodaten beim Carsharing Times Car"
+  en: "Unauthorized access to Times Car carsharing account data"
+summary:
+  de: >-
+    Der japanische Carsharing-Anbieter Times Mobility entdeckte am 25.
+    September 2026 einen unbefugten externen Zugriff auf das Websystem von
+    Times Car. Nach der Untersuchung des Unternehmens wurden Daten aktueller
+    und früherer Nutzer abgerufen, darunter Namen, Anschriften,
+    Geburtsdaten, Kontaktdaten, Führerscheindaten, Bilder von
+    Ausweisdokumenten und gehashte Passwörter. Kreditkartendaten sind nach
+    seinen Angaben nicht betroffen.
+  en: >-
+    The Japanese carsharing provider Times Mobility detected unauthorized
+    external access to the Times Car web system on 25 September 2026.
+    According to the company's investigation, data of current and former
+    users were obtained, including names, addresses, dates of birth, contact
+    details, driver's license data, images of identity documents and hashed
+    passwords. It says credit card data are not affected.
+disclosedOn: "2026-09-25"
+occurred:
+  from: "2026-09-25"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind rund 6,6 Millionen Konten.
+    en: >-
+      About 6.6 million accounts are affected.
+sources:
+  - title: "タイムズカーで不正アクセス 「退会済み」含む約660万件の情報が流出"
+    publisher: "@IT"
+    url: https://atmarkit.itmedia.co.jp/ait/articles/2609/30/news038.html
+    kind: media
+    publishedOn: "2026-09-30"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,34 @@
+id: 2026-12-21-milbon
+organization: milbon
+title:
+  de: "Unbefugte Zugriffe beim Haarpflegehersteller Milbon und Dienstleistern"
+  en: "Unauthorized access at hair care maker Milbon and contractors"
+summary:
+  de: >-
+    Der japanische Haarpflegehersteller Milbon hat am 21. Dezember 2026 drei
+    unbefugte Zugriffe auf eigene Systeme und auf Systeme von Auftragnehmern
+    gemeldet. Bestätigt ist ein Abfluss von 47.245 Datensätzen mit Namen,
+    Anschriften und Telefonnummern von Salons, Händlern und Kosmetikschulen.
+    In zwei weiteren Fällen, darunter ein System für interne Genehmigungen,
+    wurde ein Abfluss noch geprüft.
+  en: >-
+    Japanese hair care maker Milbon reported three incidents of unauthorized
+    access to its own and contractors' systems on December 21, 2026. A leak
+    of 47,245 records with names, addresses and phone numbers of salons,
+    distributors and beauty schools is confirmed. In two further cases,
+    including an internal approval system, a possible leak was still being
+    examined.
+disclosedOn: "2026-12-21"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  recordsAffected: 47245
+  dataExfiltrated: true
+sources:
+  - title: "Milbon unauthorized access announcement"
+    publisher: "WWD Japan"
+    url: https://www.wwdjapan.com/articles/2581327
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

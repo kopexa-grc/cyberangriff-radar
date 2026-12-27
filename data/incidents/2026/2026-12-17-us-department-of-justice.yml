@@ -1,0 +1,43 @@
+id: 2026-12-17-us-department-of-justice
+organization: us-department-of-justice
+title:
+  de: "Angriff auf ein Notfallkommunikationssystem des US-Justizministeriums"
+  en: "Attack on a US Justice Department emergency alert system"
+summary:
+  de: >-
+    Das US-Justizministerium hat im Dezember 2026 einen Vorfall an einem
+    älteren System bestätigt, das zur Notfallbenachrichtigung von
+    Bundesbediensteten diente und außer Betrieb genommen werden sollte. Laut
+    The Hacker News kopierten Angreifer am 10. Dezember Dateien, auch aus
+    Datenbanken. Das System wurde abgeschaltet.
+  en: >-
+    In December 2026 the US Justice Department confirmed an incident
+    affecting a legacy system that sent emergency alerts to federal
+    personnel and was being decommissioned. According to The Hacker News,
+    attackers copied files, including from databases, on December 10. The
+    system was taken offline.
+disclosedOn: "2026-12-17"
+occurred:
+  from: "2026-12-10"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Angaben zum Datenabfluss und zur ausgenutzten Schwachstelle
+      stammen von der Sicherheitsfirma Gambit; das Ministerium hat einen
+      Abfluss nicht bestätigt.
+    en: >-
+      The information on copied data and the exploited flaw comes from
+      security firm Gambit; the department has not confirmed that files were
+      taken.
+sources:
+  - title: "Hackers Breach U.S. Justice Department"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

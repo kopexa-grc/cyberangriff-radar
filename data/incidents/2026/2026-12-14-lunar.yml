@@ -1,0 +1,46 @@
+id: 2026-12-14-lunar
+organization: lunar
+title:
+  de: "Unbefugter Zugriff auf Ausweisbilder und Kontaktdaten bei Lunar"
+  en: "Unauthorized access to ID images and contact data at Lunar"
+summary:
+  de: >-
+    Bei der dänischen Digitalbank Lunar verschafften sich Unbefugte im
+    Dezember 2026 Zugang zu einem internen System und riefen Kundendaten ab.
+    Nach Angaben der Bank waren darunter Fotos von Führerscheinen und
+    Gesundheitskarten sowie Kontaktdaten von Kunden in Dänemark, Norwegen
+    und Schweden. Auf Bankkonten wurde nicht zugegriffen.
+  en: >-
+    Unauthorized persons accessed an internal system of Danish digital bank
+    Lunar in December 2026 and retrieved customer data. According to the
+    bank, this included photos of driving licences and health insurance
+    cards as well as contact data of customers in Denmark, Norway and
+    Sweden. Bank accounts were not accessed.
+disclosedOn: "2026-12-14"
+occurred:
+  from: "2026-12-11"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Ausweisbilder von über 1.126 dänischen Kunden und Kontaktdaten von
+      1.341 Kunden.
+    en: >-
+      ID images of over 1,126 Danish customers and contact data of 1,341
+      customers.
+sources:
+  - title: "Cyber attack on Lunar Bank exposed data of over 1,000 Danish customers"
+    publisher: "Crimesite"
+    url: https://crimesite.com/en/dk/cyberangreb-mod-lunar-bank-eksponerede-data-pa-over-1-000-danske-kunder-61507602
+    kind: media
+    publishedOn: "2026-12-14"
+    accessedOn: "2026-12-27"
+  - title: "Kunder hos onlinebank har fået lækket personfølsomme oplysninger"
+    publisher: "Nordjyske"
+    url: https://nordjyske.dk/nyheder/erhverv/kunder-hos-onlinebank-har-faaet-laekket-personfoelsomme-oplysninger/6285035
+    kind: media
+    publishedOn: "2026-12-14"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

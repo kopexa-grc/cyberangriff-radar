@@ -1,0 +1,43 @@
+id: 2026-11-06-edion
+organization: edion
+title:
+  de: "Unbefugter Zugriff auf den Onlineshop von Edion"
+  en: "Unauthorized access to Edion's online shop"
+summary:
+  de: >-
+    Der japanische Elektronikhändler Edion stellte am 5. November 2026 einen
+    unbefugten Zugriff auf den Server seines Onlineshops über eine
+    Schwachstelle fest und machte ihn am 6. November bekannt. Am 9. November
+    teilte das Unternehmen mit, dass ein fremdes Programm in der
+    Zahlungsabwicklung möglicherweise auf PCs eingegebene Kartendaten nach
+    außen gesendet hat. Der Onlineshop wurde vorübergehend abgeschaltet.
+  en: >-
+    The Japanese electronics retailer Edion detected on 5 November 2026
+    unauthorized access to its online shop server through a vulnerability
+    and disclosed it on 6 November. On 9 November the company said that a
+    third-party program in payment processing may have sent card data
+    entered on PCs to outside parties. The online shop was taken offline.
+disclosedOn: "2026-11-06"
+occurred:
+  from: "2026-11-04"
+  to: "2026-11-05"
+attackTypes: [data-breach, unauthorized-access, malware]
+vector: vulnerability
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Bis zu 556 Zahlungsvorgänge sowie bei bis zu 1.141 Personen Daten zu
+      Guthabenkarten und Zugangsdaten könnten betroffen sein.
+    en: >-
+      Up to 556 transactions, and gift card data and login credentials of up
+      to 1,141 people, may be affected.
+sources:
+  - title: "エディオンのECサイトに不正アクセス、クレカ番号とセキュリティコードが漏えいした可能性"
+    publisher: "ネットショップ担当者フォーラム"
+    url: https://netshop.impress.co.jp/n/2026/11/12/17024
+    kind: media
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"
