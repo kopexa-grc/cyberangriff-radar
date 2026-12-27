@@ -1,0 +1,39 @@
+id: 2026-06-28-sysco
+organization: sysco
+title:
+  de: "Daten des US-Lebensmittelgroßhändlers Sysco veröffentlicht"
+  en: "Data of US food distributor Sysco published"
+summary:
+  de: >-
+    Der US-Lebensmittelgroßhändler Sysco war im Juni 2026 Ziel einer
+    Erpressungskampagne der Gruppe ShinyHunters. Laut Have I Been Pwned
+    wurden anschließend Daten von Beschäftigten und Kunden veröffentlicht,
+    vor allem geschäftliche Kontaktdaten sowie Kundenfeedback.
+  en: >-
+    US food distribution company Sysco was targeted in a ShinyHunters
+    extortion campaign in June 2026. According to Have I Been Pwned, data
+    belonging to staff and customers was subsequently published, largely
+    business contact information as well as customer feedback.
+disclosedOn: "2026-06-28"
+occurred:
+  from: "2026-06-15"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 2,7 Millionen E-Mail-Adressen.
+    en: >-
+      Have I Been Pwned lists about 2.7 million email addresses.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "Sysco Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Sysco
+    kind: researcher
+    publishedOn: "2026-06-28"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,47 @@
+id: 2026-05-26-ameriprise
+organization: ameriprise
+title:
+  de: "Datendiebstahl beim US-Finanzdienstleister Ameriprise"
+  en: "Data theft at US financial services firm Ameriprise"
+summary:
+  de: >-
+    Die Gruppe ShinyHunters nannte den US-Finanzdienstleister Ameriprise
+    Financial im März 2026 in einer Erpressungskampagne und veröffentlichte
+    später Daten. Laut Have I Been Pwned meldete Ameriprise den
+    Generalstaatsanwaltschaften von US-Bundesstaaten 47.876 betroffene
+    Personen. Die veröffentlichten Daten enthalten unter anderem Namen,
+    Telefonnummern und Anschriften.
+  en: >-
+    In March 2026 the group ShinyHunters named US financial services firm
+    Ameriprise Financial in an extortion campaign and later published data.
+    According to Have I Been Pwned, Ameriprise reported 47,876 affected
+    people to US state attorneys general. The published data includes names,
+    phone numbers and addresses.
+disclosedOn: "2026-05-26"
+occurred:
+  from: "2026-03-02"
+attackTypes: [data-breach]
+status: reported
+impact:
+  peopleAffected: 47876
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 500.000 E-Mail-Adressen. Die Gruppe
+      gab an, die Daten stammten aus Salesforce und einer internen
+      SharePoint-Umgebung.
+    en: >-
+      Have I Been Pwned lists about 500,000 email addresses. The group
+      claimed the data came from Salesforce and internal SharePoint
+      infrastructure.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "Ameriprise Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Ameriprise
+    kind: researcher
+    publishedOn: "2026-05-26"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

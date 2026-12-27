@@ -1,0 +1,33 @@
+id: 2026-05-11-checkmarx
+organization: checkmarx
+title:
+  de: "Manipuliertes Jenkins-Plugin von Checkmarx veröffentlicht"
+  en: "Modified Checkmarx Jenkins plugin published"
+summary:
+  de: >-
+    Checkmarx warnte im Mai 2026, dass eine veränderte Version seines
+    Jenkins-AST-Plugins im Jenkins Marketplace veröffentlicht worden war.
+    Die Gruppe TeamPCP, deren Angriffe zur Verbreitung von Schadsoftware zum
+    Diebstahl von Zugangsdaten geführt haben, bekannte sich dazu. Es ist
+    laut BleepingComputer der dritte Vorfall in einer Serie von
+    Lieferkettenangriffen auf das Unternehmen seit Ende März.
+  en: >-
+    Checkmarx warned in May 2026 that a modified version of its Jenkins AST
+    plugin had been published on the Jenkins Marketplace. The TeamPCP group,
+    whose attacks have delivered credential-stealing malware, claimed
+    responsibility. According to BleepingComputer, it is the third incident
+    in a series of supply chain attacks on the company since late March.
+disclosedOn: "2026-05-11"
+attackTypes: [supply-chain, malware]
+status: reported
+actor:
+  name: "TeamPCP"
+  attributedBy: "TeamPCP"
+sources:
+  - title: "Official CheckMarx Jenkins package compromised with infostealer"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/official-checkmarx-jenkins-package-compromised-with-infostealer/
+    kind: media
+    publishedOn: "2026-05-11"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,57 @@
+id: 2026-06-15-jcpenney
+organization: jcpenney
+title:
+  de: "Personaldaten beim US-Händler JCPenney abgegriffen"
+  en: "Employee data taken from US retailer JCPenney"
+summary:
+  de: >-
+    Die Gruppe ShinyHunters drohte im Juni 2026 mit der Veröffentlichung von
+    Daten des US-Händlers JCPenney und stellte später Daten online. Laut
+    BreachNews bestätigte die Muttergesellschaft Catalyst Brands einen
+    unbefugten Zugriff auf Server, die ein Dienstleister für Personal- und
+    Gehaltsabrechnung verwaltet. Abgegriffen wurden demnach unter anderem
+    Namen, Sozialversicherungsnummern, Ausweisdaten und Angaben zu
+    Finanzkonten; eine Meldung in Oregon nennt 187.341 Betroffene.
+  en: >-
+    In June 2026 the group ShinyHunters threatened to publish data of US
+    retailer JCPenney and later put data online. According to BreachNews,
+    parent company Catalyst Brands confirmed unauthorised access to servers
+    managed by a third party supporting HR and payroll services. The
+    information obtained includes names, Social Security numbers, government
+    ID data and financial account numbers; a filing in Oregon puts the total
+    at 187,341 people.
+disclosedOn: "2026-06-15"
+attackTypes: [data-breach, supply-chain, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  peopleAffected: 187341
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 368.000 E-Mail-Adressen. Laut Have
+      I Been Pwned wurden die Daten mutmaßlich über eine
+      Zero-Day-Schwachstelle in Oracle PeopleSoft erlangt. Catalyst Brands
+      bemerkte den Vorfall nach eigenen Angaben um den 26. Mai 2026.
+    en: >-
+      Have I Been Pwned lists about 368,000 email addresses. According to
+      Have I Been Pwned, the data was allegedly obtained by exploiting a
+      zero-day vulnerability in Oracle PeopleSoft. Catalyst Brands says it
+      became aware of the incident on or around 26 May 2026.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "ShinyHunters Targets Council of Europe, JCPenney and Others"
+    publisher: "BreachNews"
+    url: https://breachnews.com/breaches/shinyhunters-threatens-council-of-europe-american-tower-jcpenney-and-others-with-imminent-data-leaks/
+    kind: media
+    publishedOn: "2026-06-15"
+    accessedOn: "2026-12-27"
+  - title: "JCPenney Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/JCPenney
+    kind: researcher
+    publishedOn: "2026-06-20"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

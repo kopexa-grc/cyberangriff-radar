@@ -1,0 +1,41 @@
+id: 2026-05-07-woflow
+organization: woflow
+title:
+  de: "Mutmaßliche Daten der Händlerdatenplattform Woflow veröffentlicht"
+  en: "Alleged data of merchant data platform Woflow published"
+summary:
+  de: >-
+    Die Gruppe ShinyHunters nannte die US-Plattform für Händlerdaten Woflow
+    im März 2026 als Opfer. Laut Have I Been Pwned veröffentlichte sie
+    anschließend mehr als 2 TB an Dateien, die von dem Unternehmen stammen
+    sollen. Sie enthalten Kontaktdaten von Woflow-Kunden und von Kunden der
+    Händler, die die Plattform nutzen.
+  en: >-
+    In March 2026 the group ShinyHunters named US merchant data platform
+    Woflow as a victim. According to Have I Been Pwned, it subsequently
+    published more than 2 TB of files allegedly obtained from the company.
+    They contain contact data of Woflow customers and of customers of
+    merchants using the platform.
+disclosedOn: "2026-05-07"
+occurred:
+  from: "2026-03-04"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 448.000 E-Mail-Adressen.
+    en: >-
+      Have I Been Pwned lists about 448,000 email addresses.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "Woflow Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Woflow
+    kind: researcher
+    publishedOn: "2026-05-07"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

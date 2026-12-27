@@ -1,0 +1,42 @@
+id: 2026-01-09-gulshan-management-services
+organization: gulshan-management-services
+title:
+  de: "Ransomware-Angriff auf Gulshan Management Services"
+  en: "Ransomware attack on Gulshan Management Services"
+summary:
+  de: >-
+    Gulshan Management Services, ein Unternehmen, das in Texas Tankstellen
+    betreibt, meldete den Behörden laut SecurityWeek einen
+    Ransomware-Angriff, der Ende September 2025 entdeckt wurde. Die
+    Angreifer kamen über Phishing ins Netz, entwendeten personenbezogene
+    Daten und verschlüsselten Dateien. Betroffen sind unter anderem Namen,
+    Kontaktdaten, Sozialversicherungs- und Führerscheinnummern.
+  en: >-
+    Gulshan Management Services, a company operating gas stations in Texas,
+    reported to authorities a ransomware attack detected in late September
+    2025, according to SecurityWeek. The attackers gained entry through
+    phishing, stole personal data and encrypted files. The data includes
+    names, contact details, Social Security and driver's licence numbers.
+disclosedOn: "2026-01-09"
+occurred:
+  from: "2025-09"
+attackTypes: [ransomware, data-breach]
+vector: phishing
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut Meldung an den Generalstaatsanwalt von Maine sind mehr als
+      377.000 Personen betroffen.
+    en: >-
+      According to the filing with the Maine Attorney General, more than
+      377,000 people are affected.
+sources:
+  - title: "377,000 Impacted by Data Breach at Texas Gas Station Firm"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/377000-impacted-by-data-breach-at-texas-gas-station-firm/
+    kind: media
+    publishedOn: "2026-01-09"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

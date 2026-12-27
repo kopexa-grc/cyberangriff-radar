@@ -1,0 +1,53 @@
+id: 2026-04-20-pitney-bowes
+organization: pitney-bowes
+title:
+  de: "Daten von Pitney Bowes nach Erpressungsversuch veröffentlicht"
+  en: "Pitney Bowes data published after extortion attempt"
+summary:
+  de: >-
+    Die Gruppe ShinyHunters behauptete im April 2026, Daten des
+    US-Versandtechnikanbieters Pitney Bowes erlangt zu haben. Laut Have I
+    Been Pwned veröffentlichte sie die Daten, nachdem Verhandlungen
+    mutmaßlich gescheitert waren. Sie umfassen Namen, Telefonnummern und
+    Anschriften sowie teils Berufsbezeichnungen von Beschäftigten.
+  en: >-
+    In April 2026 the group ShinyHunters claimed to have obtained data from
+    US shipping and mailing technology company Pitney Bowes. According to
+    Have I Been Pwned, it published the data after negotiations allegedly
+    failed. It includes names, phone numbers and addresses, as well as job
+    titles for some employee records.
+disclosedOn: "2026-04-20"
+occurred:
+  from: "2026-04-20"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 8,2 Millionen E-Mail-Adressen.
+    en: >-
+      Have I Been Pwned lists about 8.2 million email addresses.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "Multiple other companies purportedly breached by ShinyHunters, over 9M record leak warned | SC Media"
+    publisher: "SC Media"
+    url: https://www.scworld.com/brief/multiple-other-companies-purportedly-breached-by-shinyhunters-over-9m-record-leak-warned
+    kind: media
+    publishedOn: "2026-04-20"
+    accessedOn: "2026-12-27"
+  - title: "ShinyHunters Names New Victims in Alleged Data Release"
+    publisher: "BreachNews"
+    url: https://breachnews.com/breaches/shinyhunters-lists-new-victims-including-zara-7-eleven-and-pitney-bowes-in-alleged-data-release/
+    kind: media
+    publishedOn: "2026-04-23"
+    accessedOn: "2026-12-27"
+  - title: "Pitney Bowes Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/PitneyBowes
+    kind: researcher
+    publishedOn: "2026-04-27"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

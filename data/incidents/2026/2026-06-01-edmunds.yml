@@ -1,0 +1,41 @@
+id: 2026-06-01-edmunds
+organization: edmunds
+title:
+  de: "Nutzerdaten der US-Autoplattform Edmunds veröffentlicht"
+  en: "User data of US car shopping platform Edmunds published"
+summary:
+  de: >-
+    Die Gruppe ShinyHunters führte die US-Plattform für Fahrzeugrecherche
+    und Autokauf Edmunds im Januar 2026 als gehackt. Laut Have I Been Pwned
+    wurden später Daten veröffentlicht, die aus dem Vorfall stammen sollen,
+    darunter E-Mail-Adressen, Benutzernamen, Passwörter, IP-Adressen und
+    Telefonnummern.
+  en: >-
+    In January 2026 the group ShinyHunters listed US automotive research and
+    car shopping platform Edmunds as breached. According to Have I Been
+    Pwned, data purportedly obtained in the incident was later published,
+    including email addresses, usernames, passwords, IP addresses and phone
+    numbers.
+disclosedOn: "2026-06-01"
+occurred:
+  from: "2026-01-24"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 178.000 E-Mail-Adressen.
+    en: >-
+      Have I Been Pwned lists about 178,000 email addresses.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "Edmunds Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Edmunds
+    kind: researcher
+    publishedOn: "2026-06-01"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

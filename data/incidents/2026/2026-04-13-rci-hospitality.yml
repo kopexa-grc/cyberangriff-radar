@@ -1,0 +1,48 @@
+id: 2026-04-13-rci-hospitality
+organization: rci-hospitality
+title:
+  de: "Unbefugter Zugriff auf Daten von Auftragnehmern bei RCI Hospitality"
+  en: "Unauthorised access to contractor data at RCI Hospitality"
+summary:
+  de: >-
+    Der US-Nachtclubbetreiber RCI Hospitality Holdings meldete am 13. April
+    2026 der Börsenaufsicht SEC einen Cybersicherheitsvorfall bei der
+    Tochter RCI Internet Services. Über eine IDOR-Schwachstelle in einem
+    IIS-Webserver waren persönliche Daten zahlreicher selbstständiger
+    Auftragnehmer zugänglich, darunter Sozialversicherungs- und
+    Führerscheinnummern. Entdeckt wurde dies am 23. März, der Vorfall begann
+    am 19. März.
+  en: >-
+    The US nightclub operator RCI Hospitality Holdings reported a
+    cybersecurity incident at its subsidiary RCI Internet Services to the
+    SEC on 13 April 2026. An IDOR vulnerability in an IIS web server allowed
+    access to personal data of numerous independent contractors, including
+    Social Security and driver's licence numbers. It was discovered on 23
+    March; the incident began on 19 March.
+disclosedOn: "2026-04-13"
+occurred:
+  from: "2026-03-19"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Betroffen sein können auch Namen, Geburtsdaten und Kontaktdaten. Nach
+      Angaben des Unternehmens wurden die Daten seines Wissens nicht
+      öffentlich verbreitet; Kundendaten und Finanzsysteme waren nicht
+      betroffen.
+    en: >-
+      Names, dates of birth and contact details may also be affected.
+      According to the company, to its knowledge the data has not been
+      publicly disseminated; customer data and financial systems were not
+      accessed.
+sources:
+  - title: "Nightclub Giant RCI Hospitality Reports Data Breach"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/nightclub-giant-rci-hospitality-reports-data-breach/
+    kind: media
+    publishedOn: "2026-04-14"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

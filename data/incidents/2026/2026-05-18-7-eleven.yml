@@ -1,0 +1,58 @@
+id: 2026-05-18-7-eleven
+organization: 7-eleven
+title:
+  de: "Unbefugter Zugriff auf Franchise-Unterlagen bei 7-Eleven"
+  en: "Unauthorised access to franchise documents at 7-Eleven"
+summary:
+  de: >-
+    Die US-Ladenkette 7-Eleven informiert seit Mai 2026 Betroffene darüber,
+    dass Unbefugte am 8. April 2026 auf Systeme mit Unterlagen von
+    Franchisenehmern zugegriffen haben. Die Dateien enthielten Angaben aus
+    Franchise-Bewerbungen, darunter Namen, Anschriften und
+    Sozialversicherungsnummern. Die Gruppe ShinyHunters beansprucht den
+    Angriff für sich.
+  en: >-
+    Since May 2026 the US convenience store chain 7-Eleven has been
+    notifying people that an unauthorised party accessed systems storing
+    franchisee documents on 8 April 2026. The files contained information
+    from franchise applications, including names, addresses and Social
+    Security numbers. The ShinyHunters group claims the attack.
+disclosedOn: "2026-05-18"
+occurred:
+  from: "2026-04-08"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet mehr als 185.000 Betroffene.
+      ShinyHunters behauptet, mehr als 600.000 Salesforce-Datensätze
+      erbeutet zu haben.
+    en: >-
+      Have I Been Pwned lists more than 185,000 affected people.
+      ShinyHunters claims to have taken more than 600,000 Salesforce
+      records.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "ShinyHunters"
+sources:
+  - title: "ShinyHunters hack 7-Eleven: franchisee data and Salesforce records exposed"
+    publisher: "Security Affairs"
+    url: https://securityaffairs.com/192336/data-breach/shinyhunters-hack-7-eleven-franchisee-data-and-salesforce-records-exposed.html
+    kind: media
+    publishedOn: "2026-05-18"
+    accessedOn: "2026-12-27"
+  - title: "7-Eleven confirms breach after ShinyHunters claims"
+    publisher: "The Record"
+    url: https://therecord.media/7-eleven-reports-data-breach-shinyhunters
+    kind: media
+    publishedOn: "2026-05-20"
+    accessedOn: "2026-12-27"
+  - title: "7-Eleven data breach affects over 185,000 people's personal data"
+    publisher: "TechCrunch"
+    url: https://techcrunch.com/2026/05/26/7-eleven-data-breach-affects-over-185000-peoples-personal-data/
+    kind: media
+    publishedOn: "2026-05-26"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

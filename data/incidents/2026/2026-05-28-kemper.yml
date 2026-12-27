@@ -1,0 +1,46 @@
+id: 2026-05-28-kemper
+organization: kemper
+title:
+  de: "Kundendaten des US-Versicherers Kemper veröffentlicht"
+  en: "Customer data of US insurer Kemper published"
+summary:
+  de: >-
+    Die Gruppe ShinyHunters nannte den US-Versicherungskonzern Kemper im
+    April 2026 in einer Erpressungskampagne und veröffentlichte später
+    Daten. Laut Have I Been Pwned bestätigte Kemper den Vorfall und
+    schaltete externe Fachleute und Strafverfolgungsbehörden ein. Die Daten
+    enthalten unter anderem Namen, Telefonnummern, Anschriften und Teile von
+    Zahlungskartendaten.
+  en: >-
+    In April 2026 the group ShinyHunters named US insurance holding company
+    Kemper in an extortion campaign and later published data. According to
+    Have I Been Pwned, Kemper confirmed the incident, engaged external
+    experts and notified law enforcement. The data includes names, phone
+    numbers, addresses and partial payment card data.
+disclosedOn: "2026-05-28"
+occurred:
+  from: "2026-04-15"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 269.000 E-Mail-Adressen. Die
+      Angreifer sollen per Social Engineering auf die Salesforce-Umgebung
+      von Kemper zugegriffen haben.
+    en: >-
+      Have I Been Pwned lists about 269,000 email addresses. The attackers
+      allegedly accessed Kemper's Salesforce environment via social
+      engineering.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "Kemper Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Kemper
+    kind: researcher
+    publishedOn: "2026-05-28"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

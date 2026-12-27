@@ -1,0 +1,41 @@
+id: 2026-05-02-zenbusiness
+organization: zenbusiness
+title:
+  de: "Daten von ZenBusiness nach Erpressungsversuch veröffentlicht"
+  en: "ZenBusiness data published after extortion attempt"
+summary:
+  de: >-
+    Die Gruppe ShinyHunters behauptete im März 2026, umfangreiche Daten der
+    US-Plattform für Unternehmensgründungen ZenBusiness erbeutet zu haben.
+    Laut Have I Been Pwned veröffentlichte die Gruppe die Daten im folgenden
+    Monat, nachdem nach ihren Angaben keine Zahlung erfolgt war. Darunter
+    sind E-Mail-Adressen, häufig mit Namen und Telefonnummern.
+  en: >-
+    In March 2026 the group ShinyHunters claimed to have obtained a large
+    body of data from US business formation platform ZenBusiness. According
+    to Have I Been Pwned, the group published the data the following month
+    after claiming no payment had been made. It includes email addresses,
+    often with names and phone numbers.
+disclosedOn: "2026-05-02"
+occurred:
+  from: "2026-03-27"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 5,1 Millionen E-Mail-Adressen.
+    en: >-
+      Have I Been Pwned lists about 5.1 million email addresses.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "ZenBusiness Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/ZenBusiness
+    kind: researcher
+    publishedOn: "2026-05-02"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

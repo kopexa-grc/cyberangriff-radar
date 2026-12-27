@@ -1,0 +1,41 @@
+id: 2026-04-06-jones-day
+organization: jones-day
+title:
+  de: "Phishing-Angriff auf die Kanzlei Jones Day"
+  en: "Phishing attack on law firm Jones Day"
+summary:
+  de: >-
+    Die US-amerikanische Großkanzlei Jones Day teilte am 6. April 2026 mit,
+    dass Unbefugte nach einem Phishing-Vorfall eine begrenzte Zahl älterer
+    Dateien von zehn Mandanten eingesehen haben. Die betroffenen Mandanten
+    seien informiert worden. Laut Medienberichten hatte die Gruppe Silent
+    Ransom Group am 30. März Daten der Kanzlei im Internet veröffentlicht.
+  en: >-
+    The US law firm Jones Day said on 6 April 2026 that an unauthorized
+    party had viewed a limited number of dated files for ten clients
+    following a phishing incident. The affected clients have been notified,
+    it said. According to media reports, the Silent Ransom Group had posted
+    the firm's data online on 30 March.
+disclosedOn: "2026-04-06"
+attackTypes: [data-breach, unauthorized-access]
+vector: phishing
+status: reported
+impact:
+  dataExfiltrated: true
+actor:
+  name: "Silent Ransom Group"
+  attributedBy: "Eigenangabe der Gruppe laut ABA Journal und Insurance Journal"
+sources:
+  - title: "Jones Day Law Firm Says Hackers Accessed Some Clients' Data"
+    publisher: "Insurance Journal (Bloomberg)"
+    url: https://www.insurancejournal.com/news/national/2026/04/07/864660.htm
+    kind: media
+    publishedOn: "2026-04-07"
+    accessedOn: "2026-12-27"
+  - title: "Jones Day is latest BigLaw firm to fall victim to cyber 'phishing' incident"
+    publisher: "ABA Journal"
+    url: https://www.abajournal.com/news/article/jones-day-latest-big-law-firm-to-fall-victim-to-cyber-phishing-incident
+    kind: media
+    publishedOn: "2026-04-08"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

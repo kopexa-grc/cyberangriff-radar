@@ -1,0 +1,38 @@
+id: 2026-06-05-belfor-asia
+organization: belfor-asia
+title:
+  de: "Datendiebstahl bei den asiatischen Gesellschaften von BELFOR"
+  en: "Data theft at BELFOR's Asian entities"
+summary:
+  de: >-
+    Beim Sanierungsdienstleister BELFOR wurde am 16. April 2026 ein
+    Sicherheitsvorfall in der IT-Infrastruktur der asiatischen
+    Gesellschaften festgestellt, zu denen BELFOR (Asia) in Singapur gehört.
+    Nach Angaben des Unternehmens umfasst der abgeflossene Datensatz
+    personenbezogene und geschäftliche Daten. BELFOR schaltete die
+    betroffenen Systeme dauerhaft ab und baute die IT-Umgebung neu auf.
+  en: >-
+    A security incident affecting the IT infrastructure of the Asian
+    entities of restoration company BELFOR, which include BELFOR (Asia) in
+    Singapore, was identified on 16 April 2026. According to the company,
+    the leaked dataset contains personally identifiable and business
+    information. BELFOR permanently shut down the affected systems and
+    rebuilt the IT environment.
+disclosedOn: "2026-06-05"
+occurred:
+  from: "2026-04"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+actor:
+  name: "INC Ransom"
+  attributedBy: "BELFOR"
+sources:
+  - title: "Final Report of Cyber Incident - BELFOR Singapore"
+    publisher: "BELFOR Singapore"
+    url: https://www.belfor.com/sg/en/resources/final-report-of-cyber-incident/
+    kind: organization
+    publishedOn: "2026-06-05"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

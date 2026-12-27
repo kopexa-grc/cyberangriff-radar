@@ -1,0 +1,41 @@
+id: 2026-08-05-inter-con-security
+organization: inter-con-security
+title:
+  de: "Kontaktdaten von Inter-Con Security nach Erpressung veröffentlicht"
+  en: "Inter-Con Security contact data published after extortion attempt"
+summary:
+  de: >-
+    Das US-Unternehmen Inter-Con Security war im Juni 2026 Ziel einer
+    Erpressungskampagne der Gruppe ShinyHunters. Laut Have I Been Pwned
+    veröffentlichte die Gruppe anschließend Daten, die von dem Unternehmen
+    stammen sollen, darunter Namen, Anschriften, Berufsbezeichnungen und
+    Telefonnummern von Kontakten, internen Nutzern und Interessenten.
+  en: >-
+    US company Inter-Con Security was targeted in a ShinyHunters extortion
+    campaign in June 2026. According to Have I Been Pwned, the group
+    subsequently published data allegedly taken from the company, including
+    names, addresses, job titles and phone numbers of contacts, internal
+    users and leads.
+disclosedOn: "2026-08-05"
+occurred:
+  from: "2026-06-18"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 276.000 E-Mail-Adressen.
+    en: >-
+      Have I Been Pwned lists about 276,000 email addresses.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "Inter-Con Security Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/InterConSecurity
+    kind: researcher
+    publishedOn: "2026-08-05"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,53 @@
+id: 2026-05-05-cushman-wakefield
+organization: cushman-wakefield
+title:
+  de: "Datensicherheitsvorfall durch Telefonbetrug bei Cushman & Wakefield"
+  en: "Vishing-related data security incident at Cushman & Wakefield"
+summary:
+  de: >-
+    Der US-Immobiliendienstleister Cushman & Wakefield bestätigte im Mai
+    2026 gegenüber The Register einen begrenzten Datensicherheitsvorfall
+    durch Voice-Phishing. Systeme und Betrieb liefen nach Angaben des
+    Unternehmens normal weiter. Laut Have I Been Pwned veröffentlichte die
+    Gruppe ShinyHunters anschließend Daten, die von dem Unternehmen stammen
+    sollen, vor allem geschäftliche Kontaktdaten.
+  en: >-
+    In May 2026 US real estate services firm Cushman & Wakefield confirmed
+    to The Register a limited data security incident due to vishing (voice
+    phishing). The company said its systems and operations continued to run
+    normally. According to Have I Been Pwned, the group ShinyHunters
+    subsequently published data allegedly obtained from the firm, mainly
+    business contact information.
+disclosedOn: "2026-05-05"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 310.000 E-Mail-Adressen. Neben
+      ShinyHunters beanspruchte laut The Register auch die Gruppe Qilin
+      einen Angriff auf das Unternehmen.
+    en: >-
+      Have I Been Pwned lists about 310,000 email addresses. According to
+      The Register, the group Qilin also separately claimed an attack on the
+      company.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "Cushman & Wakefield confirms vishing cyberattack"
+    publisher: "The Register"
+    url: https://www.theregister.com/security/2026/05/05/cushman-wakefield-confirms-vishing-cyberattack/5228718
+    kind: media
+    publishedOn: "2026-05-05"
+    accessedOn: "2026-12-27"
+  - title: "Cushman & Wakefield Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/CushmanWakefield
+    kind: researcher
+    publishedOn: "2026-05-12"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

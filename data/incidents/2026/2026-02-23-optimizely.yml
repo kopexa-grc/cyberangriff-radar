@@ -1,0 +1,34 @@
+id: 2026-02-23-optimizely
+organization: optimizely
+title:
+  de: "Datenabfluss bei Optimizely nach Telefonbetrug"
+  en: "Data theft at Optimizely after voice phishing"
+summary:
+  de: >-
+    Das in New York ansässige Unternehmen Optimizely informierte Kunden
+    darüber, dass Angreifer über Telefonbetrug (Voice Phishing) in einige
+    Systeme eingedrungen sind. Nach Angaben des Unternehmens wurden
+    grundlegende geschäftliche Kontaktdaten entwendet; betroffen waren
+    interne Systeme, CRM-Einträge und einige interne Dokumente. Der
+    Geschäftsbetrieb lief ohne Unterbrechung weiter.
+  en: >-
+    New York-based Optimizely informed customers that attackers had got into
+    some of its systems through voice phishing. According to the company,
+    basic business contact information was stolen; internal systems, CRM
+    records and some internal documents were involved. Business operations
+    continued without disruption.
+disclosedOn: "2026-02-23"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+sources:
+  - title: "Ad tech firm Optimizely confirms data breach after vishing attack"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/ad-tech-firm-optimizely-confirms-data-breach-after-vishing-attack/
+    kind: media
+    publishedOn: "2026-02-23"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

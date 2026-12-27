@@ -1,0 +1,48 @@
+id: 2026-06-15-american-tower
+organization: american-tower
+title:
+  de: "Daten von American Tower nach Erpressungsversuch veröffentlicht"
+  en: "American Tower data published after extortion attempt"
+summary:
+  de: >-
+    Die Gruppe ShinyHunters führte den US-Betreiber von
+    Funkmast-Infrastruktur American Tower im Juni 2026 als Opfer und drohte
+    mit der Veröffentlichung von Daten, wie BreachNews berichtete. Laut Have
+    I Been Pwned veröffentlichte die Gruppe anschließend Daten, die von dem
+    Unternehmen stammen sollen. Betroffen sind unter anderem Beschäftigte,
+    Auftragnehmer und Kunden.
+  en: >-
+    In June 2026 the group ShinyHunters listed American Tower, a US operator
+    of wireless tower infrastructure, as a victim and threatened to publish
+    data, BreachNews reported. According to Have I Been Pwned, the group
+    subsequently published data allegedly taken from the company. Those
+    concerned include employees, contractors and customers.
+disclosedOn: "2026-06-15"
+occurred:
+  from: "2026-06-12"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 217.000 E-Mail-Adressen.
+    en: >-
+      Have I Been Pwned lists about 217,000 email addresses.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "ShinyHunters Targets Council of Europe, JCPenney and Others"
+    publisher: "BreachNews"
+    url: https://breachnews.com/breaches/shinyhunters-threatens-council-of-europe-american-tower-jcpenney-and-others-with-imminent-data-leaks/
+    kind: media
+    publishedOn: "2026-06-15"
+    accessedOn: "2026-12-27"
+  - title: "American Tower Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/AmericanTower
+    kind: researcher
+    publishedOn: "2026-06-26"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

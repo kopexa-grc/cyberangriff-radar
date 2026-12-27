@@ -28,6 +28,7 @@ script, **browser** needs a browser.
 | [DataBreaches.net](https://databreaches.net/feed/) | Data breaches, healthcare, schools | feed |
 | [Cybersecurity Dive](https://www.cybersecuritydive.com/feeds/news/) | US companies, SEC filings | feed |
 | [Have I Been Pwned](https://haveibeenpwned.com/api/v3/breaches) | Verified data breaches with number of accounts | feed (JSON) |
+| [Hackmageddon](https://www.hackmageddon.com/) | Worldwide attack timelines, useful for past months | web page |
 | [ransomware.live](https://www.ransomware.live/) | Claims of ransomware groups; only a hint, never a source | page |
 
 Reuters, AP and the Financial Times often report first, but block scripts.

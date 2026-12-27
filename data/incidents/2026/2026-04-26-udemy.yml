@@ -1,0 +1,41 @@
+id: 2026-04-26-udemy
+organization: udemy
+title:
+  de: "Daten von Udemy-Nutzern nach Erpressungsversuch veröffentlicht"
+  en: "Udemy user data published after extortion attempt"
+summary:
+  de: >-
+    Die US-Onlinelernplattform Udemy war im April 2026 Ziel eines
+    Erpressungsversuchs der Gruppe ShinyHunters. Laut Have I Been Pwned
+    wurden die Daten anschließend veröffentlicht. Sie betreffen Kunden und
+    Lehrende und umfassen Namen, Anschriften, Telefonnummern,
+    Arbeitgeberangaben und Auszahlungsarten der Lehrenden.
+  en: >-
+    US online training company Udemy was the target of an extortion attempt
+    by the group ShinyHunters in April 2026. According to Have I Been Pwned,
+    the data was subsequently published. It relates to customers and
+    instructors and includes names, addresses, phone numbers, employer
+    information and instructor payout methods.
+disclosedOn: "2026-04-26"
+occurred:
+  from: "2026-04-24"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 1,4 Millionen E-Mail-Adressen.
+    en: >-
+      Have I Been Pwned lists about 1.4 million email addresses.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "Udemy Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Udemy
+    kind: researcher
+    publishedOn: "2026-04-26"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

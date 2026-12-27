@@ -1,0 +1,47 @@
+id: 2026-03-02-msg-entertainment
+organization: msg-entertainment
+title:
+  de: "Datenabfluss bei MSG Entertainment über Oracle E-Business Suite"
+  en: "Data theft at MSG Entertainment via Oracle E-Business Suite"
+summary:
+  de: >-
+    MSG Entertainment aus New York, zu dem der Madison Square Garden gehört,
+    hat laut SecurityWeek einen Datenabfluss bestätigt und informiert
+    Betroffene. Nach der Untersuchung eines Dienstleisters, der die
+    Oracle-E-Business-Suite-Instanz betreibt, wurden im August 2025 Daten
+    entwendet. Betroffen sind unter anderem Namen und
+    Sozialversicherungsnummern.
+  en: >-
+    MSG Entertainment of New York, associated with Madison Square Garden,
+    has confirmed a data breach and is notifying affected people, according
+    to SecurityWeek. An investigation by the vendor that hosts the Oracle
+    E-Business Suite instance found that data was stolen in August 2025. The
+    data includes names and Social Security numbers.
+disclosedOn: "2026-03-02"
+occurred:
+  from: "2025-08"
+attackTypes: [data-breach, supply-chain]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Der Vorfall gehört laut SecurityWeek zur Kampagne gegen Kunden der
+      Oracle E-Business Suite; die Gruppe Cl0p hatte MSG bereits im November
+      2025 genannt.
+    en: >-
+      According to SecurityWeek, the incident is part of the campaign
+      against Oracle E-Business Suite customers; the Cl0p group had already
+      named MSG in November 2025.
+actor:
+  name: "Cl0p"
+  attributedBy: "SecurityWeek"
+sources:
+  - title: "Madison Square Garden Data Breach Confirmed Months After Hacker Attack"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/madison-square-garden-data-breach-confirmed-months-after-hacker-attack/
+    kind: media
+    publishedOn: "2026-03-02"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

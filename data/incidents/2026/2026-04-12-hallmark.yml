@@ -1,0 +1,39 @@
+id: 2026-04-12-hallmark
+organization: hallmark
+title:
+  de: "Kundendaten von Hallmark nach Erpressungsversuch veröffentlicht"
+  en: "Hallmark customer data published after extortion attempt"
+summary:
+  de: >-
+    Angreifer verschafften sich im März 2026 mutmaßlich Zugriff auf in
+    Salesforce gespeicherte Daten des US-Unternehmens Hallmark und
+    versuchten eine Erpressung. Laut Have I Been Pwned wurden die Daten nach
+    Ablauf der Frist veröffentlicht. Sie betreffen Hallmark und den
+    Streamingdienst Hallmark+ und umfassen E-Mail-Adressen, Namen,
+    Telefonnummern, Anschriften und Kundendienstanfragen.
+  en: >-
+    In March 2026 attackers allegedly gained access to data of US company
+    Hallmark stored in Salesforce and attempted extortion. According to Have
+    I Been Pwned, the data was published after the deadline passed. It spans
+    Hallmark and the Hallmark+ streaming service and includes email
+    addresses, names, phone numbers, addresses and support tickets.
+disclosedOn: "2026-04-12"
+occurred:
+  from: "2026-03-31"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 1,7 Millionen E-Mail-Adressen.
+    en: >-
+      Have I Been Pwned lists about 1.7 million email addresses.
+sources:
+  - title: "Hallmark Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Hallmark
+    kind: researcher
+    publishedOn: "2026-04-12"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

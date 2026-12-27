@@ -1,0 +1,45 @@
+id: 2026-03-18-aura
+organization: aura
+title:
+  de: "Datenabfluss beim Identitätsschutzanbieter Aura"
+  en: "Data theft at identity protection company Aura"
+summary:
+  de: >-
+    Der Anbieter von Identitätsschutz Aura bestätigte im März 2026, dass
+    Unbefugte nach Telefonbetrug bei einem Mitarbeiter Zugriff auf
+    Datensätze mit Namen und E-Mail-Adressen erlangt haben. Die Daten
+    stammen aus einem Marketingwerkzeug eines 2021 übernommenen
+    Unternehmens. Nach Angaben von Aura wurden keine
+    Sozialversicherungsnummern, Passwörter oder Finanzdaten kompromittiert.
+  en: >-
+    The identity protection company Aura confirmed in March 2026 that an
+    unauthorised party gained access to records with names and email
+    addresses after voice phishing an employee. The data originated from a
+    marketing tool of a company acquired in 2021. According to Aura, no
+    Social Security numbers, account passwords or financial information were
+    compromised.
+disclosedOn: "2026-03-18"
+attackTypes: [data-breach]
+vector: social-engineering
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind knapp 900.000 Datensätze, darunter Daten von 20.000
+      aktuellen und 15.000 früheren Aura-Kunden. ShinyHunters hat die
+      Dateien veröffentlicht.
+    en: >-
+      Nearly 900,000 records are affected, including data of 20,000 current
+      and 15,000 former Aura customers. ShinyHunters has leaked the files.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "ShinyHunters (Selbstbezichtigung)"
+sources:
+  - title: "Aura confirms data breach exposing 900,000 marketing contacts"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/aura-confirms-data-breach-exposing-900-000-marketing-contacts/
+    kind: media
+    publishedOn: "2026-03-18"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

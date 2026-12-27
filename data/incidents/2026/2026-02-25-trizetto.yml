@@ -1,0 +1,58 @@
+id: 2026-02-25-trizetto
+organization: trizetto
+title:
+  de: "Unbefugter Zugriff auf Versicherungs- und Gesundheitsdaten bei TriZetto"
+  en: "Unauthorised access to insurance and health data at TriZetto"
+summary:
+  de: >-
+    Der US-Anbieter von Gesundheitssoftware TriZetto Provider Solutions,
+    eine Cognizant-Tochter, meldete US-Behörden laut Medienberichten, dass
+    3.433.965 Menschen von einem Datenabfluss betroffen sind. Unbefugte
+    hatten seit November 2024 über ein Webportal Zugriff auf Berichte zur
+    Prüfung des Versicherungsschutzes; entdeckt wurde dies am 2. Oktober
+    2025. Betroffen sind unter anderem Namen, Geburtsdaten, Adressen,
+    Sozialversicherungsnummern sowie Gesundheits- und Versicherungsdaten.
+  en: >-
+    The US healthcare software provider TriZetto Provider Solutions, a
+    Cognizant company, reported to US authorities that 3,433,965 people are
+    affected by a data theft, according to media reports. Unauthorised
+    parties had access to insurance eligibility reports through a web portal
+    from November 2024; this was detected on 2 October 2025. The data
+    includes names, dates of birth, addresses, Social Security numbers and
+    health and insurance information.
+disclosedOn: "2026-02-25"
+occurred:
+  from: "2024-11-19"
+  to: "2025-10-02"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 3433965
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut The Record hatten mehrere Bezirksverwaltungen in Oregon bereits
+      im Januar 2026 vor dem Vorfall gewarnt.
+    en: >-
+      According to The Record, several county governments in Oregon had
+      already warned about the incident in January 2026.
+sources:
+  - title: "Cognizant TriZetto breach exposes health data of 3.4 million patients"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/cognizant-trizetto-breach-exposes-health-data-of-34-million-patients/
+    kind: media
+    publishedOn: "2026-03-06"
+    accessedOn: "2026-12-27"
+  - title: "Health insurance tech provider TriZetto says more than 3 million impacted by 2024 breach"
+    publisher: "The Record"
+    url: https://therecord.media/trizetto-healthcare-tech-company-data-breach-update
+    kind: media
+    publishedOn: "2026-02-25"
+    accessedOn: "2026-12-27"
+  - title: "TriZetto confirms 3.4M people's health and personal data was stolen during breach"
+    publisher: "TechCrunch"
+    url: https://techcrunch.com/2026/03/06/trizetto-confirms-3-4m-peoples-health-and-personal-data-was-stolen-during-breach/
+    kind: media
+    publishedOn: "2026-03-06"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,51 @@
+id: 2026-03-24-nyc-health-hospitals
+organization: nyc-health-hospitals
+title:
+  de: "Datendiebstahl beim New Yorker Klinikverbund NYC Health + Hospitals"
+  en: "Data theft at New York health system NYC Health + Hospitals"
+summary:
+  de: >-
+    Beim öffentlichen New Yorker Gesundheitssystem NYC Health + Hospitals
+    hatten Angreifer von November 2025 bis Februar 2026 Zugriff auf das
+    Netzwerk und kopierten Dateien; der Angriff wurde am 2. Februar bemerkt.
+    Der Zugang erfolgte nach Angaben der Einrichtung über einen nicht
+    genannten Dienstleister. Betroffen sind unter anderem Versicherungs-,
+    Gesundheits- und Zahlungsdaten sowie biometrische Daten wie
+    Fingerabdrücke.
+  en: >-
+    At the New York public health system NYC Health + Hospitals, attackers
+    had access to the network from November 2025 until February 2026 and
+    copied files; the attack was detected on 2 February. According to the
+    organisation, they got in through a third-party vendor it did not name.
+    Affected data includes insurance, medical and payment information as
+    well as biometric data such as fingerprints.
+disclosedOn: "2026-03-24"
+occurred:
+  from: "2025-11"
+  to: "2026-02"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Dem US-Gesundheitsministerium wurden mindestens 1,8 Millionen
+      Betroffene gemeldet.
+    en: >-
+      At least 1.8 million affected people were reported to the US
+      Department of Health and Human Services.
+sources:
+  - title: "NYC Health + Hospitals says hackers stole medical data and fingerprints during breach affecting at least 1.8 million people"
+    publisher: "TechCrunch"
+    url: https://techcrunch.com/2026/05/18/nyc-health-and-hospitals-says-hackers-stole-medical-data-and-fingerprints-during-breach-affecting-at-least-1-8-million-people/
+    kind: media
+    publishedOn: "2026-05-18"
+    accessedOn: "2026-12-27"
+  - title: "Millions Impacted Across Several US Healthcare Data Breaches"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/millions-impacted-across-several-us-healthcare-data-breaches/
+    kind: media
+    publishedOn: "2026-05-18"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

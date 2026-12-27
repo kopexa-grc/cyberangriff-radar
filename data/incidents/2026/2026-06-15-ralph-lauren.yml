@@ -1,0 +1,47 @@
+id: 2026-06-15-ralph-lauren
+organization: ralph-lauren
+title:
+  de: "Daten von Ralph Lauren nach Erpressungsversuch veröffentlicht"
+  en: "Ralph Lauren data published after extortion attempt"
+summary:
+  de: >-
+    Die Gruppe ShinyHunters drohte im Juni 2026 mit der Veröffentlichung von
+    Daten des US-Modeunternehmens Ralph Lauren, wie BreachNews berichtete.
+    Laut Have I Been Pwned veröffentlichte sie anschließend Daten, die aus
+    der Salesforce-Instanz des Unternehmens stammen sollen, darunter Namen,
+    Telefonnummern, Geschlecht und Altersgruppen.
+  en: >-
+    In June 2026 the group ShinyHunters threatened to publish data of US
+    fashion company Ralph Lauren, BreachNews reported. According to Have I
+    Been Pwned, it subsequently published data allegedly obtained from the
+    company's Salesforce instance, including names, phone numbers, genders
+    and age groups.
+disclosedOn: "2026-06-15"
+occurred:
+  from: "2026-06-11"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 140.000 E-Mail-Adressen.
+    en: >-
+      Have I Been Pwned lists about 140,000 email addresses.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "ShinyHunters Targets Council of Europe, JCPenney and Others"
+    publisher: "BreachNews"
+    url: https://breachnews.com/breaches/shinyhunters-threatens-council-of-europe-american-tower-jcpenney-and-others-with-imminent-data-leaks/
+    kind: media
+    publishedOn: "2026-06-15"
+    accessedOn: "2026-12-27"
+  - title: "Ralph Lauren Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/RalphLauren
+    kind: researcher
+    publishedOn: "2026-06-18"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

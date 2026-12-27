@@ -1,0 +1,55 @@
+id: 2026-06-16-glendale-community-college
+organization: glendale-community-college
+title:
+  de: "Studierendendaten des Glendale Community College abgegriffen"
+  en: "Student data taken from Glendale Community College"
+summary:
+  de: >-
+    Das US-amerikanische Glendale Community College in Kalifornien wurde
+    nach eigenen Angaben am 16. Juni 2026 über einen möglichen
+    Cybersicherheitsvorfall informiert. Daten aus Studierendenakten wurden
+    demnach möglicherweise unbefugt kopiert, darunter je nach Person
+    Sozialversicherungs- und Führerscheinnummern sowie Angaben zu
+    Studienfinanzierung oder Gesundheit. Laut Have I Been Pwned
+    veröffentlichte die Gruppe ShinyHunters später Daten, die vom College
+    stammen sollen.
+  en: >-
+    Glendale Community College in California, USA, says it was notified of a
+    potential cyber security incident on 16 June 2026. Data from student
+    educational records was potentially copied without authorisation,
+    including, depending on the person, Social Security and driver's license
+    numbers and financial aid or health information. According to Have I
+    Been Pwned, the group ShinyHunters later published data allegedly
+    obtained from the college.
+disclosedOn: "2026-06-16"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 794.000 E-Mail-Adressen.
+    en: >-
+      Have I Been Pwned lists about 794,000 email addresses.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "Cyber Security Update"
+    publisher: "Glendale Community College"
+    url: https://glendale.edu/about-gcc/communications/update/
+    kind: organization
+    accessedOn: "2026-12-27"
+  - title: "EdTech Faces a Cybersecurity Crisis: Data Breaches Surge - Security Affairs"
+    publisher: "Security Affairs"
+    url: https://securityaffairs.com/193777/data-breach/edtech-faces-a-cybersecurity-crisis-data-breaches-surge.html
+    kind: media
+    publishedOn: "2026-06-17"
+    accessedOn: "2026-12-27"
+  - title: "Glendale Community College Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/GlendaleCommunityCollege
+    kind: researcher
+    publishedOn: "2026-07-11"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,51 @@
+id: 2026-03-19-navia-benefit-solutions
+organization: navia-benefit-solutions
+title:
+  de: "Datenabfluss beim US-Benefit-Verwalter Navia"
+  en: "Data theft at US benefits administrator Navia"
+summary:
+  de: >-
+    Navia Benefit Solutions, ein US-Verwalter von Zusatzleistungen für
+    Arbeitgeber, informiert 2.697.540 Menschen über einen Datenabfluss.
+    Unbefugte hatten zwischen dem 22. Dezember 2025 und dem 15. Januar 2026
+    Zugriff auf die Systeme; entdeckt wurde dies am 23. Januar. Betroffen
+    sind unter anderem Namen, Geburtsdaten, Sozialversicherungsnummern,
+    Kontaktdaten und Angaben zu Gesundheitsplänen.
+  en: >-
+    Navia Benefit Solutions, a US administrator of employee benefits, is
+    informing 2,697,540 people about a data theft. Unauthorised parties had
+    access to its systems between 22 December 2025 and 15 January 2026; this
+    was detected on 23 January. The data includes names, dates of birth,
+    Social Security numbers, contact details and health plan information.
+disclosedOn: "2026-03-19"
+occurred:
+  from: "2025-12-22"
+  to: "2026-01-15"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 2697540
+  dataExfiltrated: true
+related:
+  - organization: hackerone
+    role: customer
+sources:
+  - title: "Navia discloses data breach impacting 2.7 million people"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/navia-discloses-data-breach-impacting-27-million-people/
+    kind: media
+    publishedOn: "2026-03-19"
+    accessedOn: "2026-12-27"
+  - title: "Health plan information for over 2.6 million stolen from third-party admin Navia"
+    publisher: "The Record"
+    url: https://therecord.media/health-plan-info-stolen-navia-benefits
+    kind: media
+    publishedOn: "2026-03-19"
+    accessedOn: "2026-12-27"
+  - title: "HackerOne discloses employee data breach after Navia hack"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/hackerone-discloses-employee-data-breach-after-navia-hack/
+    kind: media
+    publishedOn: "2026-03-24"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

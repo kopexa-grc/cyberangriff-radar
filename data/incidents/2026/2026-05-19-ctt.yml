@@ -1,0 +1,37 @@
+id: 2026-05-19-ctt
+organization: ctt
+title:
+  de: "Mutmaßliche Kundendaten der portugiesischen Post CTT in Hackerforum"
+  en: "Alleged customer data of Portuguese postal service CTT on hacking forum"
+summary:
+  de: >-
+    Daten, die von der portugiesischen Post CTT stammen sollen, wurden im
+    April 2026 in einem öffentlichen Hackerforum eingestellt. Laut Have I
+    Been Pwned umfassen sie E-Mail-Adressen, Namen, Telefonnummern und
+    Sendungsnummern, mit denen sich der Verlauf der Paketverfolgung abrufen
+    lässt.
+  en: >-
+    Data allegedly obtained from CTT, Portugal's national postal service,
+    was posted to a public hacking forum in April 2026. According to Have I
+    Been Pwned, it includes email addresses, names, phone numbers and parcel
+    tracking numbers that can be used to retrieve tracking histories.
+disclosedOn: "2026-05-19"
+occurred:
+  from: "2026-04-26"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 468.000 E-Mail-Adressen.
+    en: >-
+      Have I Been Pwned lists about 468,000 email addresses.
+sources:
+  - title: "CTT Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/CTT
+    kind: researcher
+    publishedOn: "2026-05-19"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

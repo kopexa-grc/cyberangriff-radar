@@ -1,0 +1,38 @@
+id: 2026-02-09-smartertools
+organization: smartertools
+title:
+  de: "Ransomware-Gruppe dringt in das Netzwerk von SmarterTools ein"
+  en: "Ransomware gang breaches the SmarterTools network"
+summary:
+  de: >-
+    Der Softwarehersteller SmarterTools bestätigte, dass die
+    Ransomware-Gruppe Warlock am 29. Januar 2026 in sein Netzwerk
+    eingedrungen war, wie BleepingComputer am 9. Februar berichtete.
+    Einstiegspunkt war ein nicht aktualisierter SmarterMail-Server mit einer
+    Schwachstelle in der eigenen Software. Kompromittiert wurden zwölf
+    Windows-Server und ein Test-Rechenzentrum; die Verschlüsselung wurde
+    nach Unternehmensangaben gestoppt.
+  en: >-
+    Software maker SmarterTools confirmed that the Warlock ransomware gang
+    breached its network on 29 January 2026, BleepingComputer reported on 9
+    February. The entry point was an outdated SmarterMail server with a flaw
+    in the company's own software. Twelve Windows servers and a secondary
+    data center were compromised; according to the company, the encryption
+    was stopped.
+disclosedOn: "2026-02-09"
+occurred:
+  from: "2026-01-29"
+attackTypes: [ransomware, unauthorized-access]
+vector: vulnerability
+status: reported
+actor:
+  name: "Warlock"
+  attributedBy: "SmarterTools"
+sources:
+  - title: "Hackers breach SmarterTools network using flaw in its own software"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/hackers-breach-smartertools-network-using-flaw-in-its-own-software/
+    kind: media
+    publishedOn: "2026-02-09"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

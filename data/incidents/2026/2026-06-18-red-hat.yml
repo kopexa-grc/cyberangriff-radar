@@ -1,0 +1,36 @@
+id: 2026-06-18-red-hat
+organization: red-hat
+title:
+  de: "Schadsoftware über kompromittiertes GitHub-Konto in Red-Hat-Paketen verteilt"
+  en: "Malware distributed in Red Hat packages via compromised GitHub account"
+summary:
+  de: >-
+    Angreifer haben über ein kompromittiertes GitHub-Konto Schadsoftware zum
+    Diebstahl von Zugangsdaten in Softwarepakete von Red Hat eingeschleust.
+    Nach der vorläufigen Analyse des US-Unternehmens waren 32 Pakete
+    betroffen, die wöchentlich rund 117.000-mal heruntergeladen werden. Red
+    Hat hat die Pakete entfernt.
+  en: >-
+    Attackers used a compromised GitHub account to inject
+    credential-stealing malware into Red Hat software packages. According to
+    the US company's preliminary analysis, 32 packages downloaded roughly
+    117,000 times a week were affected. Red Hat has removed the packages.
+disclosedOn: "2026-06-18"
+attackTypes: [supply-chain, malware, account-takeover]
+status: reported
+impact:
+  note:
+    de: >-
+      Verwendet wurde eine Variante des sich selbst verbreitenden Wurms Mini
+      Shai-Hulud. Wer hinter dem Angriff steht, ist offen.
+    en: >-
+      A variant of the self-propagating Mini Shai-Hulud worm was used. It is
+      unclear who carried out the attack.
+sources:
+  - title: "Red Hat removes tainted packages after software pipeline compromise"
+    publisher: "The Record"
+    url: https://therecord.media/red-hat-removes-tainted-packages-after-software-pipeline-compromise
+    kind: media
+    publishedOn: "2026-06-18"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

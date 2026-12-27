@@ -1,0 +1,45 @@
+id: 2026-03-31-netalia
+organization: netalia
+title:
+  de: "Ransomware-Angriff auf den Cloud-Anbieter Netalia"
+  en: "Ransomware attack on cloud provider Netalia"
+summary:
+  de: >-
+    Der Cloud-Anbieter Netalia aus Genua wurde Ziel eines
+    Ransomware-Angriffs, den das Unternehmen am 23. März 2026 feststellte.
+    Laut Medienberichten wurden Daten verschlüsselt, und die Online-Zahlung
+    von Bußgeldern der Stadt Genua fiel aus. Netalia erstattete Anzeige und
+    informierte die nationale Cybersicherheitsstelle sowie die
+    Datenschutzaufsicht. Ein Datenabfluss war zum Zeitpunkt der Berichte
+    nicht bestätigt.
+  en: >-
+    The Genoa-based cloud provider Netalia was hit by a ransomware attack
+    that the company detected on 23 March 2026. According to media reports,
+    data was encrypted and online payment of the city of Genoa's police
+    fines stopped working. Netalia filed a complaint and notified the
+    national cybersecurity team and the data protection authority. No data
+    exfiltration had been confirmed at the time of the reports.
+disclosedOn: "2026-03-31"
+occurred:
+  from: "2026-03-23"
+attackTypes: [ransomware]
+status: reported
+impact:
+  operationsDisrupted: true
+actor:
+  name: "Qilin"
+  attributedBy: "Medienberichte (Primocanale, CyberSecurity Italia)"
+sources:
+  - title: "Attacco ransomware a Netalia, disagi per pagare le multe a Genova"
+    publisher: "CyberSecurity Italia"
+    url: https://www.cybersecitalia.it/attacco-ransomware-a-netalia-servizi-bloccati-e-disagi-per-le-multe-a-genova/61752/
+    kind: media
+    publishedOn: "2026-03-31"
+    accessedOn: "2026-12-27"
+  - title: "Attacco hacker a Netalia, servizi bloccati e disagi per le multe a Genova"
+    publisher: "Primocanale"
+    url: https://www.primocanale.it/attualit%C3%A0/65316-attacco-hacker-netalia-disagi-ritardi-multe-genova.html
+    kind: media
+    publishedOn: "2026-03-31"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

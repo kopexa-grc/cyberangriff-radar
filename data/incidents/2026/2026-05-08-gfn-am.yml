@@ -1,0 +1,48 @@
+id: 2026-05-08-gfn-am
+organization: gfn-am
+title:
+  de: "Datenleck beim armenischen GeForce-NOW-Partner GFN.am"
+  en: "Data breach at Armenian GeForce NOW partner GFN.am"
+summary:
+  de: >-
+    GFN.am, der armenische Betreiber des Cloud-Gaming-Dienstes GeForce NOW,
+    meldete einen Cybersicherheitsvorfall zwischen dem 20. und 26. März
+    2026, bei dem Nutzerdaten offengelegt wurden. NVIDIA bestätigte dies im
+    Mai und erklärte, eigene Dienste seien nicht betroffen. Passwörter
+    wurden nach Angaben von GFN.am nicht offengelegt.
+  en: >-
+    GFN.am, the Armenian operator of the GeForce NOW cloud gaming service,
+    reported a cybersecurity incident between 20 and 26 March 2026 in which
+    user data was exposed. NVIDIA confirmed this in May and said its own
+    services were not affected. According to GFN.am, no passwords were
+    exposed.
+disclosedOn: "2026-05-08"
+occurred:
+  from: "2026-03-20"
+  to: "2026-03-26"
+attackTypes: [data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Unter den offengelegten Daten sind Telefonnummern von Nutzern, die
+      sich über einen Mobilfunkanbieter registriert hatten. Jemand bot die
+      Datenbank in einem Forum unter dem Namen ShinyHunters zum Kauf an;
+      laut BleepingComputer handelt es sich vermutlich um einen
+      Trittbrettfahrer.
+    en: >-
+      The exposed data includes phone numbers of users who registered
+      through a mobile operator. Someone offered the database for sale on a
+      forum under the name ShinyHunters; according to BleepingComputer, this
+      is believed to be an imposter.
+related:
+  - organization: nvidia
+    role: partner
+sources:
+  - title: "NVIDIA confirms GeForce NOW data breach affecting Armenian users"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/nvidia-confirms-geforce-now-data-breach-affecting-armenian-users/
+    kind: media
+    publishedOn: "2026-05-08"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

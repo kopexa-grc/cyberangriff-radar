@@ -1,0 +1,47 @@
+id: 2026-04-20-aman
+organization: aman
+title:
+  de: "Kundendaten der Luxushotelmarke Aman nach Erpressung veröffentlicht"
+  en: "Customer data of luxury hotel brand Aman published after extortion attempt"
+summary:
+  de: >-
+    Die Gruppe ShinyHunters nannte im April 2026 die Luxushotelmarke Aman
+    als Ziel einer Erpressungskampagne, wie SC Media berichtet. Laut Have I
+    Been Pwned wurden die Daten, die aus dem Salesforce-System des
+    Unternehmens stammen sollen, anschließend veröffentlicht. Sie enthalten
+    unter anderem Namen, Telefonnummern, Anschriften und Geburtsdaten.
+  en: >-
+    In April 2026 the group ShinyHunters named luxury hotel brand Aman as a
+    target of an extortion campaign, SC Media reports. According to Have I
+    Been Pwned, the data, allegedly obtained from the company's Salesforce
+    system, was subsequently published. It includes names, phone numbers,
+    addresses and dates of birth.
+disclosedOn: "2026-04-20"
+occurred:
+  from: "2026-04-20"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 215.000 E-Mail-Adressen.
+    en: >-
+      Have I Been Pwned lists about 215,000 email addresses.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "Multiple other companies purportedly breached by ShinyHunters, over 9M record leak warned | SC Media"
+    publisher: "SC Media"
+    url: https://www.scworld.com/brief/multiple-other-companies-purportedly-breached-by-shinyhunters-over-9m-record-leak-warned
+    kind: media
+    publishedOn: "2026-04-20"
+    accessedOn: "2026-12-27"
+  - title: "Aman Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Aman
+    kind: researcher
+    publishedOn: "2026-05-01"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

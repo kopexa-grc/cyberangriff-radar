@@ -1,0 +1,52 @@
+id: 2026-01-29-match-group
+organization: match-group
+title:
+  de: "Diebstahl von Nutzerdaten beim Dating-Konzern Match Group"
+  en: "Theft of user data at dating company Match Group"
+summary:
+  de: >-
+    Match Group, Betreiber von Dating-Diensten wie Tinder, Hinge und
+    OkCupid, hat im Januar 2026 einen Sicherheitsvorfall bestätigt, bei dem
+    Angreifer in begrenztem Umfang Nutzerdaten entwendet haben. Hinweise auf
+    einen Zugriff auf Zugangsdaten, Finanzinformationen oder private
+    Nachrichten gibt es laut Unternehmen nicht.
+  en: >-
+    Match Group, operator of dating services such as Tinder, Hinge and
+    OkCupid, confirmed in January 2026 a security incident in which
+    attackers stole a limited amount of user data. According to the company,
+    there is no indication that login credentials, financial information or
+    private communications were accessed.
+disclosedOn: "2026-01-29"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Gruppe ShinyHunters gab an, rund 10 Millionen Datensätze erbeutet
+      zu haben. Laut BleepingComputer gelang der Zugriff über ein
+      kompromittiertes Okta-Konto. Match Group widerspricht der Darstellung,
+      es sei auf Dateien in Google Drive und Dropbox zugegriffen worden.
+    en: >-
+      The group ShinyHunters claimed to have obtained about 10 million
+      records. According to BleepingComputer, access was gained through a
+      compromised Okta account. Match Group disputes that files on Google
+      Drive and Dropbox were accessed.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "BleepingComputer"
+sources:
+  - title: "Match Group breach exposes data from Hinge, Tinder, OkCupid, and Match"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/match-group-breach-exposes-data-from-hinge-tinder-okcupid-and-match/
+    kind: media
+    publishedOn: "2026-01-29"
+    accessedOn: "2026-12-27"
+  - title: "Dating-app giants investigate incidents after cybercriminals claim to steal data"
+    publisher: "The Record"
+    url: https://therecord.media/bumble-match-dating-apps-data-breaches
+    kind: media
+    publishedOn: "2026-01-30"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

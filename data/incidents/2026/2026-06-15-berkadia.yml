@@ -1,0 +1,41 @@
+id: 2026-06-15-berkadia
+organization: berkadia
+title:
+  de: "Daten des US-Immobilienfinanzierers Berkadia veröffentlicht"
+  en: "Data of US commercial real estate lender Berkadia published"
+summary:
+  de: >-
+    Der US-Gewerbeimmobilienfinanzierer Berkadia war im März 2026 Ziel einer
+    Erpressungskampagne der Gruppe ShinyHunters. Laut Have I Been Pwned
+    veröffentlichte die Gruppe anschließend Daten, die aus der
+    Salesforce-Instanz des Unternehmens stammen sollen, darunter
+    E-Mail-Adressen, Namen, Anschriften und Telefonnummern.
+  en: >-
+    US commercial real estate finance company Berkadia was targeted in a
+    ShinyHunters extortion campaign in March 2026. According to Have I Been
+    Pwned, the group subsequently published data allegedly taken from the
+    company's Salesforce instance, including email addresses, names,
+    addresses and phone numbers.
+disclosedOn: "2026-06-15"
+occurred:
+  from: "2026-03-19"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 305.000 E-Mail-Adressen.
+    en: >-
+      Have I Been Pwned lists about 305,000 email addresses.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "Berkadia Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Berkadia
+    kind: researcher
+    publishedOn: "2026-06-15"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,53 @@
+id: 2026-06-30-aflac
+organization: aflac
+title:
+  de: "Datendiebstahl bei der japanischen Tochter des Versicherers Aflac"
+  en: "Data theft at insurer Aflac's Japanese subsidiary"
+summary:
+  de: >-
+    Der US-Versicherer Aflac teilte am 30. Juni 2026 mit, dass Unbefugte
+    zwischen dem 15. und 25. Juni auf Systeme der Tochter Aflac Life
+    Insurance Japan zugegriffen haben. Betroffene Dateien enthalten
+    Vertragsdetails, persönliche Angaben und Bankverbindungen. Einige
+    Systeme wurden vorübergehend abgeschaltet; die Systeme des US-Geschäfts
+    waren nach Angaben des Unternehmens nicht betroffen.
+  en: >-
+    The US insurer Aflac announced on 30 June 2026 that an unauthorised
+    third party accessed systems of its subsidiary Aflac Life Insurance
+    Japan between 15 and 25 June. Affected files contain policy details,
+    personal information and bank account information. Some systems were
+    suspended; according to the company, systems of its US business were not
+    accessed.
+disclosedOn: "2026-06-30"
+occurred:
+  from: "2026-06-15"
+  to: "2026-06-25"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen sind rund 4,38 Millionen Versicherte, bei etwa 230.000 auch
+      Kontodaten für die Beitragszahlung.
+    en: >-
+      About 4.38 million policyholders are affected; for around 230,000 also
+      the premium payment account information.
+related:
+  - organization: aflac-japan
+    role: subsidiary
+sources:
+  - title: "Insurance giant Aflac discloses data breach after subsidiary hack"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/insurance-giant-aflac-discloses-data-breach-after-subsidiary-hack/
+    kind: media
+    publishedOn: "2026-06-30"
+    accessedOn: "2026-12-27"
+  - title: "Japanese insurer, brewer, manufacturer and telecom disclose cyber breaches"
+    publisher: "The Record"
+    url: https://therecord.media/japan-cyber-breaches-aflac-sapporo-nidec-kddi
+    kind: media
+    publishedOn: "2026-07-01"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

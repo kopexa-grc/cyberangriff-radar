@@ -1,0 +1,75 @@
+id: 2026-04-13-anodot
+organization: anodot
+title:
+  de: "Angriff auf Anodot: Kundendaten aus Cloud-Speichern abgeflossen"
+  en: "Attack on Anodot: customer data taken from cloud storage"
+summary:
+  de: >-
+    Beim Anbieter von Geschäftsüberwachungssoftware Anodot sind Angreifer
+    laut Medienberichten eingedrungen und haben Zugriffstoken von Kunden
+    gestohlen. Damit entwendeten sie Daten aus den Cloud-Speichern von
+    mindestens einem Dutzend Unternehmen, wie TechCrunch am 13. April 2026
+    berichtete. Den Berichten zufolge drohte die Gruppe ShinyHunters mit der
+    Veröffentlichung, falls kein Lösegeld gezahlt wird.
+  en: >-
+    According to media reports, attackers broke into business monitoring
+    software maker Anodot and stole customers' authentication tokens. They
+    used them to take data from the cloud storage of at least a dozen
+    companies, TechCrunch reported on 13 April 2026. According to the
+    reports, the ShinyHunters group threatened to release the data unless a
+    ransom was paid.
+disclosedOn: "2026-04-13"
+occurred:
+  from: "2026-04-04"
+attackTypes: [supply-chain, data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut Statusseite von Anodot begann der Vorfall am 4. April mit dem
+      Ausfall der Datenkonnektoren. Rockstar Games bestätigte einen Zugriff
+      auf eine begrenzte Menge unwesentlicher Unternehmensdaten im
+      Zusammenhang mit einem Vorfall bei einem Dritten, ohne Anodot zu
+      nennen.
+    en: >-
+      According to Anodot's status page, the incident began on 4 April when
+      its data connectors stopped working. Rockstar Games confirmed that a
+      limited amount of non-material company information was accessed in
+      connection with a third-party data breach, without naming Anodot.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "BleepingComputer und BBC News"
+related:
+  - organization: rockstar-games
+    role: customer
+  - organization: vimeo
+    role: customer
+  - organization: zara
+    role: customer
+sources:
+  - title: "Hack at Anodot leaves over a dozen breached companies facing extortion"
+    publisher: "TechCrunch"
+    url: https://techcrunch.com/2026/04/13/hack-at-anodot-leaves-over-a-dozen-breached-companies-facing-extortion/
+    kind: media
+    publishedOn: "2026-04-13"
+    accessedOn: "2026-12-27"
+  - title: "Stolen Rockstar Games analytics data leaked by extortion gang"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/stolen-rockstar-games-analytics-data-leaked-by-extortion-gang/
+    kind: media
+    publishedOn: "2026-04-13"
+    accessedOn: "2026-12-27"
+  - title: "Video service Vimeo confirms Anodot breach exposed user data"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/video-service-vimeo-confirms-anodot-breach-exposed-user-data/
+    kind: media
+    publishedOn: "2026-04-28"
+    accessedOn: "2026-12-27"
+  - title: "Zara data breach exposed personal information of 197,000 people"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/zara-data-breach-exposed-personal-information-of-197-000-people/
+    kind: media
+    publishedOn: "2026-05-08"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

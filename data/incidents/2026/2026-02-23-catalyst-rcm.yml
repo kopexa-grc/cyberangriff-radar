@@ -1,0 +1,56 @@
+id: 2026-02-23-catalyst-rcm
+organization: catalyst-rcm
+title:
+  de: "Datenabfluss beim Abrechnungsdienstleister Catalyst RCM"
+  en: "Data theft at billing service provider Catalyst RCM"
+summary:
+  de: >-
+    Der US-Abrechnungsdienstleister Catalyst RCM meldete im Februar 2026,
+    Mitte November 2025 verdächtige Aktivitäten in seinem
+    Dateiverwaltungssystem entdeckt zu haben. Mit kompromittierten
+    Zugangsdaten wurden Dateien mit Namen, Geburtsdaten, Zahlungskartendaten
+    sowie medizinischen und Versicherungsdaten entwendet. Die Daten stammen
+    aus Abrechnungsleistungen für die Labordiagnostik-Unternehmen Vikor
+    Scientific, KorPath und Korgene.
+  en: >-
+    The US billing service provider Catalyst RCM reported in February 2026
+    that it had detected suspicious activity in its file management system
+    in mid-November 2025. Compromised credentials were used to take files
+    containing names, dates of birth, payment card details and medical and
+    health insurance information. The data stems from billing services for
+    the diagnostics companies Vikor Scientific, KorPath and Korgene.
+disclosedOn: "2026-02-23"
+attackTypes: [data-breach, supply-chain]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das US-Gesundheitsministerium führt für Vikor Scientific 139.964
+      Betroffene; ob dies die Gesamtzahl ist, ist unklar. Die Gruppe Everest
+      hatte Vikor Scientific bereits im November 2025 auf ihrer Leak-Seite
+      genannt.
+    en: >-
+      The US Department of Health and Human Services lists 139,964 affected
+      individuals for Vikor Scientific; it is unclear whether this is the
+      total. The Everest group had already listed Vikor Scientific on its
+      leak site in November 2025.
+actor:
+  name: "Everest"
+  attributedBy: "Everest (Selbstbezichtigung)"
+related:
+  - organization: vikor-scientific
+    role: customer
+  - organization: korpath
+    role: customer
+  - organization: korgene
+    role: customer
+sources:
+  - title: "US Healthcare Diagnostic Firm Says 140,000 Affected by Data Breach"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/us-healthcare-diagnostic-firm-says-140000-affected-by-data-breach/
+    kind: media
+    publishedOn: "2026-02-23"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,42 @@
+id: 2026-06-05-bcd-travel
+organization: bcd-travel
+title:
+  de: "Daten des Geschäftsreiseanbieters BCD Travel veröffentlicht"
+  en: "Data of corporate travel company BCD Travel published"
+summary:
+  de: >-
+    Die Gruppe ShinyHunters nannte den Geschäftsreiseanbieter BCD Travel mit
+    Sitz in den Niederlanden im Mai 2026 als Opfer einer
+    Erpressungskampagne. Laut Have I Been Pwned wurden Anfang Juni Daten
+    veröffentlicht, die von dem Unternehmen stammen sollen. Sie enthalten
+    unter anderem Namen, Anschriften, Telefonnummern, Berufsbezeichnungen
+    und Arbeitgeber.
+  en: >-
+    In May 2026 the group ShinyHunters claimed Netherlands-based corporate
+    travel management company BCD Travel as a victim of an extortion
+    campaign. According to Have I Been Pwned, data allegedly obtained from
+    the company was published in early June. It includes names, addresses,
+    phone numbers, job titles and employer names.
+disclosedOn: "2026-06-05"
+occurred:
+  from: "2026-05-29"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 396.000 E-Mail-Adressen.
+    en: >-
+      Have I Been Pwned lists about 396,000 email addresses.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "BCD Travel Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/BCDTravel
+    kind: researcher
+    publishedOn: "2026-06-05"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

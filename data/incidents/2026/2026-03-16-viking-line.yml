@@ -1,0 +1,43 @@
+id: 2026-03-16-viking-line
+organization: viking-line
+title:
+  de: "Datendiebstahl bei Viking Line über einen Systemlieferanten"
+  en: "Customer data breach at Viking Line via a system supplier"
+summary:
+  de: >-
+    Bei der Fährreederei Viking Line auf Åland gelangten Kundendaten in die
+    Hände von Hackern, wie Yle am 16. März 2026 berichtete. Der Einbruch
+    erfolgte über den Systemlieferanten Digitalist Experience, der Anzeige
+    erstattet hat; die Polizei in Helsinki ermittelt. Zahlungsdaten und
+    Personenkennzeichen waren nach Angaben der Reederei nicht betroffen.
+  en: >-
+    Customer data of Viking Line, a ferry operator based on Åland in
+    Finland, reached hackers, Yle reported on 16 March 2026. The breach
+    occurred through system supplier Digitalist Experience, which has filed
+    a criminal complaint; Helsinki police are investigating. According to
+    the ferry company, payment data and personal identity codes were not
+    affected.
+disclosedOn: "2026-03-16"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind laut Yle schätzungsweise 0,1 bis 0,2 Prozent der
+      Kundschaft; zuvor war von einigen Tausend die Rede.
+    en: >-
+      According to Yle, an estimated 0.1 to 0.2 percent of customers are
+      affected; the company had earlier spoken of a few thousand.
+related:
+  - organization: digitalist-experience
+    role: supplier
+sources:
+  - title: "Viking Linen tietomurron jäljet johtavat kansainväliseen hakkeriryhmään – poliisi aloittanut tutkinnan"
+    publisher: "Yle"
+    url: https://yle.fi/a/74-20215543
+    kind: media
+    publishedOn: "2026-03-16"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

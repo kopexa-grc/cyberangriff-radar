@@ -1,0 +1,44 @@
+id: 2026-03-23-checkmarx
+organization: checkmarx
+title:
+  de: "Lieferkettenangriff auf Checkmarx mit Schadcode und Datenabfluss"
+  en: "Supply chain attack on Checkmarx with malicious code and data theft"
+summary:
+  de: >-
+    Der Anbieter von Anwendungssicherheit Checkmarx stellte am 23. März 2026
+    unbefugten Zugriff auf seine GitHub-Repositories fest, der nach
+    Unternehmensangaben am 19. März über den Lieferkettenangriff auf Trivy
+    erfolgte. Der Zugriff ermöglichte die Veröffentlichung von Schadcode in
+    VS-Code-Erweiterungen, GitHub-Actions-Workflows und einem
+    Jenkins-Plugin. Zudem wurden Daten aus den Repositories abgezogen, die
+    eine cyberkriminelle Gruppe im Darknet veröffentlichte.
+  en: >-
+    Application security vendor Checkmarx identified on 23 March 2026
+    unauthorized access to its GitHub repositories which, according to the
+    company, occurred on 19 March due to the Trivy supply chain attack. The
+    access enabled the publication of malicious code in VS Code extensions,
+    GitHub Actions workflows and a Jenkins plugin. Data was also exfiltrated
+    from the repositories and published on the dark web by a cybercriminal
+    group.
+disclosedOn: "2026-03-23"
+occurred:
+  from: "2026-03-19"
+attackTypes: [supply-chain, data-breach, malware]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "Update: Ongoing Checkmarx Supply Chain Security Incident"
+    publisher: "Checkmarx"
+    url: https://checkmarx.com/blog/ongoing-security-updates/?p=108697
+    kind: organization
+    publishedOn: "2026-06-01"
+    accessedOn: "2026-12-27"
+  - title: "Checkmarx confirms LAPSUS$ hackers leaked its stolen GitHub data"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/checkmarx-confirms-lapsus-hackers-leaked-its-stolen-github-data/
+    kind: media
+    publishedOn: "2026-04-28"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

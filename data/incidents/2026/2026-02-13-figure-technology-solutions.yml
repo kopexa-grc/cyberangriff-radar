@@ -1,0 +1,51 @@
+id: 2026-02-13-figure-technology-solutions
+organization: figure-technology-solutions
+title:
+  de: "Datendiebstahl bei Figure nach Social Engineering"
+  en: "Data theft at Figure after social engineering"
+summary:
+  de: >-
+    Der US-Finanztechnologieanbieter Figure, der Kredite auf
+    Blockchain-Basis anbietet, bestätigte am 13. Februar 2026 einen
+    Datendiebstahl. Nach Angaben des Unternehmens wurde ein Beschäftigter
+    durch Social Engineering getäuscht, sodass Angreifer eine begrenzte Zahl
+    von Dateien stehlen konnten. Die Gruppe ShinyHunters bekannte sich und
+    veröffentlichte nach eigenen Angaben erbeutete Daten.
+  en: >-
+    US fintech company Figure, which offers blockchain-based lending,
+    confirmed a data theft on 13 February 2026. According to the company, an
+    employee was tricked by social engineering, allowing attackers to steal
+    a limited number of files. The ShinyHunters group claimed responsibility
+    and published data it says it stole.
+disclosedOn: "2026-02-13"
+attackTypes: [data-breach]
+vector: social-engineering
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Der Sicherheitsforscher Troy Hunt fand in den Daten rund 967.200
+      eindeutige E-Mail-Adressen, außerdem Namen, Geburtsdaten, Anschriften
+      und Telefonnummern.
+    en: >-
+      Security researcher Troy Hunt found about 967,200 unique email
+      addresses in the data, along with names, dates of birth, addresses and
+      phone numbers.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "ShinyHunters"
+sources:
+  - title: "Fintech firm Figure disclosed data breach after employee phishing attack"
+    publisher: "Security Affairs"
+    url: https://securityaffairs.com/187988/data-breach/fintech-firm-figure-disclosed-data-breach-after-employee-phishing-attack.html
+    kind: media
+    publishedOn: "2026-02-14"
+    accessedOn: "2026-12-27"
+  - title: "Data breach at fintech giant Figure affects close to a million customers"
+    publisher: "TechCrunch"
+    url: https://techcrunch.com/2026/02/18/data-breach-at-fintech-giant-figure-affects-close-to-a-million-customers/
+    kind: media
+    publishedOn: "2026-02-18"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

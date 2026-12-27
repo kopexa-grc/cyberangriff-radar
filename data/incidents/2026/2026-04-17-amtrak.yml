@@ -1,0 +1,39 @@
+id: 2026-04-17-amtrak
+organization: amtrak
+title:
+  de: "Mutmaßliche Kundendaten der US-Bahngesellschaft Amtrak veröffentlicht"
+  en: "Alleged customer data of US rail operator Amtrak published"
+summary:
+  de: >-
+    Die Gruppe ShinyHunters behauptete im April 2026, in Systeme der
+    US-Bahngesellschaft Amtrak eingedrungen zu sein. Laut Have I Been Pwned
+    veröffentlichte sie anschließend die mutmaßlich erbeuteten Daten mit
+    E-Mail-Adressen, Namen, Anschriften und Kundendienstanfragen.
+  en: >-
+    In April 2026 the group ShinyHunters claimed to have breached US rail
+    operator Amtrak. According to Have I Been Pwned, it subsequently
+    published the allegedly stolen data, including email addresses, names,
+    addresses and customer support records.
+disclosedOn: "2026-04-17"
+occurred:
+  from: "2026-04-03"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 2,1 Millionen E-Mail-Adressen.
+    en: >-
+      Have I Been Pwned lists about 2.1 million email addresses.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "Amtrak Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Amtrak
+    kind: researcher
+    publishedOn: "2026-04-17"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,33 @@
+id: 2026-02-03-iron-mountain
+organization: iron-mountain
+title:
+  de: "Unbefugter Zugriff auf einen Dateiordner von Iron Mountain"
+  en: "Unauthorized access to a file folder at Iron Mountain"
+summary:
+  de: >-
+    Beim US-Unternehmen Iron Mountain, das auf Datenspeicherung und
+    Aktenverwaltung spezialisiert ist, verschafften sich Angreifer mit
+    kompromittierten Zugangsdaten Zugriff auf einen Ordner eines
+    Dateiservers. Nach Angaben des Unternehmens enthielt er vor allem
+    Marketingmaterial; vertrauliche Kundendaten waren nicht betroffen. Die
+    Erpressergruppe Everest hatte zuvor behauptet, 1,4 Terabyte Daten
+    erbeutet zu haben.
+  en: >-
+    At US company Iron Mountain, which specializes in data storage and
+    records management, attackers used compromised credentials to access a
+    folder on a file-sharing server. According to the company, it held
+    mainly marketing materials and no confidential customer information was
+    involved. The Everest extortion group had previously claimed to have
+    stolen 1.4 terabytes of data.
+disclosedOn: "2026-02-03"
+attackTypes: [unauthorized-access]
+vector: stolen-credentials
+status: reported
+sources:
+  - title: "Iron Mountain: Data breach mostly limited to marketing materials"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/iron-mountain-data-breach-mostly-limited-to-marketing-materials/
+    kind: media
+    publishedOn: "2026-02-03"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

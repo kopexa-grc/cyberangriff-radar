@@ -1,0 +1,33 @@
+id: 2026-05-05-scope-systems
+organization: scope-systems
+title:
+  de: "Angriff auf IT-Dienstleister Scope Systems mit verschlüsselten Kundenservern"
+  en: "Attack on IT provider Scope Systems with encrypted client servers"
+summary:
+  de: >-
+    Beim australischen IT-Anbieter Scope Systems sind im Mai 2026
+    Kundenserver durch einen Angreifer verschlüsselt worden und mussten aus
+    Backups wiederhergestellt werden. Nach Angaben des Unternehmens griff
+    der Angreifer auf den internen Server zu und entwendete Daten; auf die
+    Kundenserver wurde nicht zugegriffen. Das Unternehmen meldete den
+    Vorfall den Behörden.
+  en: >-
+    At Australian IT provider Scope Systems, client servers were encrypted
+    by an attacker in May 2026 and had to be restored from backups.
+    According to the company, the threat actor accessed its internal server
+    and exfiltrated data; client servers were not accessed. The company
+    notified the authorities.
+disclosedOn: "2026-05-05"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+sources:
+  - title: "Cyberincident | Scope Systems Pty Ltd"
+    publisher: "Scope Systems"
+    url: https://scopesystems.com.au/cyberincident/
+    kind: organization
+    publishedOn: "2026-05-05"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

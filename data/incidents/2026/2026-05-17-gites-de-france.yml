@@ -1,0 +1,54 @@
+id: 2026-05-17-gites-de-france
+organization: gites-de-france
+title:
+  de: "Unbefugter Zugriff auf Buchungsdaten bei Gîtes de France"
+  en: "Unauthorised access to booking data at Gîtes de France"
+summary:
+  de: >-
+    Das französische Ferienunterkunftsnetzwerk Gîtes de France bestätigte am
+    17. Mai 2026 laut Cyberattaque.org einen betrügerischen Zugriff auf
+    Buchungsdaten vom Vortag. Nach Angaben des Netzwerks sind nur einige
+    Departement-Organisationen betroffen, Bankdaten seien nicht erfasst
+    worden. Zuvor war eine Datenbank in einem Cybercrime-Forum
+    veröffentlicht worden.
+  en: >-
+    French holiday rental network Gîtes de France confirmed on 17 May 2026,
+    according to Cyberattaque.org, fraudulent access to booking data the
+    previous day. The network said only some departmental organisations were
+    concerned and no banking data had been collected. A database had
+    previously been published on a cybercrime forum.
+disclosedOn: "2026-05-17"
+occurred:
+  from: "2026-05-16"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Der Angreifer gibt an, Daten von 389.129 Personen erlangt zu haben.
+      Have I Been Pwned verzeichnet rund 118.000 E-Mail-Adressen. Nach
+      ersten Untersuchungen stammen die Daten von Departement-Organisationen
+      mit demselben IT-Dienstleister.
+    en: >-
+      The attacker claims to have obtained data on 389,129 people. Have I
+      Been Pwned lists about 118,000 email addresses. According to initial
+      findings, the data comes from departmental organisations using the
+      same IT provider.
+actor:
+  name: "ChimeraZ"
+  attributedBy: "Cyberattaque.org"
+sources:
+  - title: "Gîtes de France : les réservations de 389 000 clients dans une fuite de données"
+    publisher: "Cyberattaque.org"
+    url: https://www.cyberattaque.org/gites-de-france-les-reservations-de-389-000-clients-dans-une-fuite-de-donnees/
+    kind: media
+    publishedOn: "2026-05-17"
+    accessedOn: "2026-12-27"
+  - title: "Gîtes de France Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/GitesDeFrance
+    kind: researcher
+    publishedOn: "2026-10-18"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

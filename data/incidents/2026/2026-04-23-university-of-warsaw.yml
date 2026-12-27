@@ -1,0 +1,41 @@
+id: 2026-04-23-university-of-warsaw
+organization: university-of-warsaw
+title:
+  de: "Daten der Universität Warschau im Darknet veröffentlicht"
+  en: "Data from the University of Warsaw published on the darknet"
+summary:
+  de: >-
+    Bei der Universität Warschau haben Angreifer mit gültigen Zugangsdaten
+    über Monate hinweg Daten kopiert. In der Nacht zum 15. April 2026
+    veröffentlichten sie mehr als 200.000 Dateien im Darknet, darunter
+    Ausweis- und PESEL-Nummern, Bankverbindungen, Arbeitsverträge und
+    Krankmeldungen. Nach Angaben der Universität stammten die Zugangsdaten
+    wahrscheinlich von einem mit Schadsoftware infizierten Gerät.
+  en: >-
+    At the University of Warsaw, attackers used valid credentials to copy
+    data over several months. On the night of 15 April 2026 they published
+    more than 200,000 files on the darknet, including identity document and
+    PESEL numbers, bank details, employment contracts and sick notes.
+    According to the university, the credentials probably came from a device
+    infected with malware.
+disclosedOn: "2026-04-23"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Entdeckt wurde der Zugriff am 9. Februar 2026. Welche Personen
+      betroffen sind, konnte die Universität noch nicht abschließend sagen.
+    en: >-
+      The access was detected on 9 February 2026. The university could not
+      yet say conclusively which individuals are affected.
+sources:
+  - title: "University of Warsaw Cyberattack"
+    publisher: "The Cyber Express"
+    url: https://thecyberexpress.com/university-of-warsaw-cyberattack/
+    kind: media
+    publishedOn: "2026-04-23"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

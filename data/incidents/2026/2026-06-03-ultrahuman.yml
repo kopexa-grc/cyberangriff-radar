@@ -1,0 +1,43 @@
+id: 2026-06-03-ultrahuman
+organization: ultrahuman
+title:
+  de: "Unbefugter Zugriff auf Gesundheitsdaten von Ultrahuman-Kunden"
+  en: "Unauthorized access to Ultrahuman customers' wellness data"
+summary:
+  de: >-
+    Beim indischen Anbieter von Gesundheits-Wearables Ultrahuman haben
+    Angreifer auf Wellness-Daten von Kunden zugegriffen, wie TechCrunch am
+    3. Juni 2026 berichtete. Nach Angaben des Unternehmens nutzten sie
+    Zugangsdaten, die von einem mit Schadsoftware infizierten Laptop eines
+    Beschäftigten stammten. Der Vorfall ereignete sich am 27. März und
+    betraf ein System für interne Analysen.
+  en: >-
+    Attackers accessed customers' wellness data at Ultrahuman, an Indian
+    maker of health wearables, TechCrunch reported on 3 June 2026. According
+    to the company, they used credentials stolen from an employee's
+    malware-infected laptop. The breach occurred on 27 March and involved a
+    system used for internal analytics.
+disclosedOn: "2026-06-03"
+occurred:
+  from: "2026-03-27"
+attackTypes: [data-breach, unauthorized-access, malware]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      Laut Unternehmen sind Daten von rund 0,1 Prozent der Nutzer betroffen.
+      Ob Daten abgeflossen sind, ließ Ultrahuman offen; Passwörter und
+      Zahlungsdaten waren nicht betroffen.
+    en: >-
+      According to the company, data of about 0.1% of users was accessed.
+      Ultrahuman did not say whether data was exfiltrated; passwords and
+      payment information were not compromised.
+sources:
+  - title: "Ultrahuman says hackers accessed customers' wellness data via internal tool"
+    publisher: "TechCrunch"
+    url: https://techcrunch.com/2026/06/03/ultrahuman-says-hackers-accessed-customers-wellness-data-via-internal-tool/
+    kind: media
+    publishedOn: "2026-06-03"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

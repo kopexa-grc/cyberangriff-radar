@@ -1,0 +1,50 @@
+id: 2026-02-22-cargurus
+organization: cargurus
+title:
+  de: "Kundendaten des Fahrzeugmarktplatzes CarGurus veröffentlicht"
+  en: "Customer data of vehicle marketplace CarGurus published"
+summary:
+  de: >-
+    Die Gruppe ShinyHunters veröffentlichte am 21. Februar 2026 Daten, die
+    vom US-Fahrzeugmarktplatz CarGurus stammen sollen; Have I Been Pwned
+    nahm sie einen Tag später auf. Laut TechCrunch wurden Namen,
+    E-Mail-Adressen, Telefonnummern und Anschriften von Kunden entwendet.
+    Ein Unternehmenssprecher bestätigte einen inzwischen eingedämmten
+    Cybersicherheitsvorfall.
+  en: >-
+    On 21 February 2026 the group ShinyHunters published data said to come
+    from the US vehicle marketplace CarGurus; Have I Been Pwned added it a
+    day later. According to TechCrunch, customers' names, email addresses,
+    phone numbers and physical addresses were stolen. A company spokesperson
+    confirmed a cybersecurity incident that has since been contained.
+disclosedOn: "2026-02-22"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 12,5 Millionen betroffene Konten;
+      etwa 70 Prozent der Daten waren dort bereits aus früheren Vorfällen
+      erfasst.
+    en: >-
+      Have I Been Pwned lists around 12.5 million affected accounts; about
+      70 per cent of the data was already known there from earlier
+      incidents.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "CarGurus data breach exposes information of 12.4 million accounts"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/cargurus-data-breach-exposes-information-of-124-million-accounts/
+    kind: media
+    publishedOn: "2026-02-24"
+    accessedOn: "2026-12-27"
+  - title: "CarGurus data breach affects 12.5 million accounts"
+    publisher: "TechCrunch"
+    url: https://techcrunch.com/2026/02/24/cargurus-data-breach-affects-12-5-million-accounts/
+    kind: media
+    publishedOn: "2026-02-24"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

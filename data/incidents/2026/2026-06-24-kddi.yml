@@ -1,0 +1,48 @@
+id: 2026-06-24-kddi
+organization: kddi
+title:
+  de: "Unbefugter Zugriff auf E-Mail-System von KDDI für fünf Internetanbieter"
+  en: "Unauthorised access to KDDI email system used by five ISPs"
+summary:
+  de: >-
+    Der japanische Telekommunikationskonzern KDDI legte im Juni 2026 offen,
+    dass Angreifer Zugriff auf eines seiner E-Mail-Systeme erlangt hatten,
+    das fünf weitere Internetanbieter nutzen. Entdeckt wurde dies am 17.
+    Juni. Nach den Untersuchungen nutzten die Täter eine Schwachstelle in
+    einer Software eines Drittanbieters aus. E-Mail-Adressen und Passwörter
+    von Kunden könnten abgegriffen worden sein.
+  en: >-
+    The Japanese telecommunications group KDDI disclosed in June 2026 that
+    attackers had gained access to one of its email systems, which five
+    other internet service providers use. This was discovered on 17 June.
+    According to the investigation, the attackers exploited a vulnerability
+    in third-party software. Customers' email addresses and passwords may
+    have been obtained.
+disclosedOn: "2026-06-24"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Offengelegt sein könnten Zugangsdaten von bis zu 14,22 Millionen
+      Kunden, darunter ehemalige Kunden und ungenutzte Konten. Ein Teil der
+      Passwörter war gehasht oder verschlüsselt.
+    en: >-
+      Credentials of up to 14.22 million customers may have been exposed,
+      including former customers and inactive accounts. Some passwords were
+      hashed or encrypted.
+sources:
+  - title: "Data breach exposes up to 14.2 million email logins at six ISPs"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/data-breach-exposes-up-to-142-million-email-logins-at-six-isps/
+    kind: media
+    publishedOn: "2026-06-28"
+    accessedOn: "2026-12-27"
+  - title: "KDDI Data Breach Exposes 14.22M Email Accounts"
+    publisher: "The Cyber Express"
+    url: https://thecyberexpress.com/kddi-data-breach-14-million-email-leak-2026/
+    kind: media
+    publishedOn: "2026-06-24"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

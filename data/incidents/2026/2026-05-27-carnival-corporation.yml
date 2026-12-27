@@ -1,0 +1,53 @@
+id: 2026-05-27-carnival-corporation
+organization: carnival-corporation
+title:
+  de: "Datendiebstahl beim Kreuzfahrtkonzern Carnival"
+  en: "Data theft at cruise operator Carnival"
+summary:
+  de: >-
+    Der Kreuzfahrtkonzern Carnival hat am 27. Mai 2026 bestätigt, dass bei
+    einem Angriff im April personenbezogene Daten kopiert wurden. Nach
+    Angaben des Unternehmens verschaffte sich ein Unbefugter durch Täuschung
+    eines Beschäftigten Zugang zu einem Teil der IT-Systeme. Carnival
+    benachrichtigt laut BleepingComputer 5.995.277 Kunden.
+  en: >-
+    Cruise operator Carnival confirmed on 27 May 2026 that personal
+    information was copied in an attack in April. According to the company,
+    an unauthorized actor deceived an employee to gain access to part of its
+    IT systems. Carnival is notifying 5,995,277 customers, according to
+    BleepingComputer.
+disclosedOn: "2026-05-27"
+occurred:
+  from: "2026-04-10"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: reported
+impact:
+  peopleAffected: 5995277
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut The Record gehören je nach Person Namen, Anschriften,
+      E-Mail-Adressen, Telefonnummern, Geburtsdaten sowie Führerschein- und
+      Passnummern zu den gestohlenen Daten.
+    en: >-
+      According to The Record, the stolen data varies by individual and
+      includes names, addresses, email addresses, phone numbers, dates of
+      birth, driver's license numbers and passport numbers.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "ShinyHunters (Selbstbezichtigung)"
+sources:
+  - title: "Carnival Cruise confirms data breach affecting nearly 6 million people"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/carnival-cruise-confirms-data-breach-affecting-nearly-6-million-people/
+    kind: media
+    publishedOn: "2026-05-28"
+    accessedOn: "2026-12-27"
+  - title: "Cruise giant Carnival confirms data breach affecting nearly 6 million people"
+    publisher: "The Record"
+    url: https://therecord.media/cruise-giant-carnival-confirms-data-breach-affecting-6-million
+    kind: media
+    publishedOn: "2026-05-28"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

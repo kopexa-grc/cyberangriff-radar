@@ -1,0 +1,41 @@
+id: 2026-03-24-infinite-campus
+organization: infinite-campus
+title:
+  de: "Unbefugter Zugriff auf Salesforce-Konto bei Infinite Campus"
+  en: "Unauthorized access to a Salesforce account at Infinite Campus"
+summary:
+  de: >-
+    Der US-Anbieter von Schulverwaltungssoftware Infinite Campus hat seine
+    Kunden im März 2026 darüber informiert, dass Angreifer auf das
+    Salesforce-Konto eines Beschäftigten zugegriffen haben. Offengelegt
+    wurden nach Unternehmensangaben Namen und Kontaktdaten von
+    Schulpersonal, größtenteils ohnehin öffentliche Angaben.
+    Kundendatenbanken seien nicht betroffen.
+  en: >-
+    Infinite Campus, a US provider of student information software, informed
+    customers in March 2026 that attackers had accessed an employee's
+    Salesforce account. According to the company, names and contact details
+    of school staff were exposed, mostly information that is publicly
+    available anyway. It said no customer databases were accessed.
+disclosedOn: "2026-03-24"
+attackTypes: [account-takeover, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Erpressergruppe ShinyHunters reklamierte den Angriff für sich und
+      drohte mit der Veröffentlichung der Daten.
+    en: >-
+      The extortion group ShinyHunters claimed the attack and threatened to
+      leak the data.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "ShinyHunters"
+sources:
+  - title: "Infinite Campus warns of breach after ShinyHunters claims data theft"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/infinite-campus-warns-of-breach-after-shinyhunters-claims-data-theft/
+    kind: media
+    publishedOn: "2026-03-24"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,59 @@
+id: 2026-05-15-ckc-network
+organization: ckc-network
+title:
+  de: "Ransomware-Angriff auf CKC Network und Gakusan"
+  en: "Ransomware attack on CKC Network and Gakusan"
+summary:
+  de: >-
+    Die japanischen Bildungsanbieter CKC Network aus Nagoya und Gakusan
+    gaben am 15. Mai 2026 bekannt, dass ihr gemeinsam betriebenes System für
+    neue Anfragen Ziel eines Ransomware-Angriffs wurde, der am 2. Mai
+    festgestellt wurde. Nach Angaben der Unternehmen ist ein Abfluss von
+    Anfragedaten nicht auszuschließen, darunter Namen von Kindern,
+    Klassenstufe, Beratungsinhalte und teils Telefonnummern oder
+    E-Mail-Adressen. Laut einem Bericht zum zweiten Untersuchungsstand wurde
+    eine Schwachstelle in einer Serververwaltungssoftware ausgenutzt.
+  en: >-
+    The Japanese education providers CKC Network of Nagoya and Gakusan
+    announced on 15 May 2026 that their jointly operated system for new
+    enquiries had been hit by a ransomware attack, detected on 2 May.
+    According to the companies, a leak of enquiry data cannot be ruled out,
+    including children's names, school year, consultation content and in
+    some cases phone numbers or email addresses. A report on the second
+    investigation update says a vulnerability in server management software
+    was exploited.
+disclosedOn: "2026-05-15"
+occurred:
+  from: "2026-05"
+attackTypes: [ransomware]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Bis zur ersten Mitteilung war kein Datenabfluss bestätigt.
+    en: >-
+      As of the first announcement, no data exfiltration had been confirmed.
+related:
+  - organization: gakusan
+    role: partner
+sources:
+  - title: "学習塾CKCネット・学参にランサムウェア攻撃 問い合わせ情報の漏えい可能性"
+    publisher: "CCSI"
+    url: https://ccsi.jp/10957/
+    kind: media
+    publishedOn: "2026-05-19"
+    accessedOn: "2026-12-27"
+  - title: "問い合わせ情報システムが不正アクセス受け情報漏えいの可能性│CKCネットワーク、学参"
+    publisher: "サイバーセキュリティ.com"
+    url: https://cybersecurity-jp.com/news/113617
+    kind: media
+    publishedOn: "2026-05-19"
+    accessedOn: "2026-12-27"
+  - title: "サーバ管理ソフトウェアの脆弱性を悪用 ～ CKCネットワークと学参が運用するシステムにランサムウェア攻撃"
+    publisher: "ScanNetSecurity"
+    url: https://scan.netsecurity.ne.jp/article/2026/06/22/55540.html
+    kind: media
+    publishedOn: "2026-06-22"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

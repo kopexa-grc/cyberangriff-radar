@@ -1,0 +1,38 @@
+id: 2026-03-20-heritage-bank
+organization: heritage-bank
+title:
+  de: "Unbefugter Zugriff auf Dateiserver der Heritage Bank"
+  en: "Unauthorized access to a Heritage Bank file server"
+summary:
+  de: >-
+    Die US-amerikanische Heritage Bank mit Postanschrift in Olympia
+    (Washington) stellte nach eigenen Angaben um den 2. März 2026 unbefugte
+    Aktivitäten in ihrem Netzwerk fest. Am 1. März wurden Dateien von einem
+    internen Dateiserver der Beschäftigten kopiert, die Daten von
+    Beschäftigten und Kunden enthalten können, darunter Namen, Kontonummern,
+    Sozialversicherungs- oder Steuernummern, Geburtsdaten und Anschriften.
+    Kundenkonten, Kundensysteme und der Betrieb waren laut der Bank nicht
+    betroffen.
+  en: >-
+    Heritage Bank, a US bank with a postal address in Olympia, Washington,
+    says it identified unauthorized activity within its network on or about
+    2 March 2026. On 1 March, files were copied from an internal file share
+    server used by employees, which may contain data on employees and
+    customers, including names, account numbers, Social Security or taxpayer
+    numbers, dates of birth and addresses. According to the bank, customer
+    accounts, customer systems and operations were not impacted.
+disclosedOn: "2026-03-20"
+occurred:
+  from: "2026-03-01"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "Notice of Security Incident"
+    publisher: "Heritage Bank (Kopie bei ClassAction.org)"
+    url: https://www.classaction.org/media/heritage-bank-data-breach-online-notice-2026.pdf
+    kind: organization
+    publishedOn: "2026-03-20"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

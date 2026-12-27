@@ -1,0 +1,53 @@
+id: 2026-05-18-addi
+organization: addi
+title:
+  de: "Unbefugter Zugriff auf Nutzerdaten beim Fintech Addi"
+  en: "Unauthorised access to user data at fintech Addi"
+summary:
+  de: >-
+    Das kolumbianische Fintech Addi stellte nach eigenen Angaben, über die
+    El Colombiano berichtet, am 25. März 2026 einen unbefugten Zugriff auf
+    einen Teil der Informationen seiner Plattform fest. Zugangsdaten seien
+    nicht betroffen, personenbezogene Daten könnten jedoch kompromittiert
+    worden sein. Laut Have I Been Pwned beanspruchte die Gruppe ShinyHunters
+    den Angriff später für sich und veröffentlichte Daten, die von Addi
+    stammen sollen.
+  en: >-
+    According to the company, as reported by El Colombiano, Colombian
+    fintech Addi identified unauthorised access to part of the information
+    on its platform on 25 March 2026. It said login credentials were not
+    affected, but personal data may have been compromised. According to Have
+    I Been Pwned, the group ShinyHunters later claimed responsibility and
+    published data allegedly obtained from Addi.
+disclosedOn: "2026-05-18"
+occurred:
+  from: "2026-03-25"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 34,5 Millionen E-Mail-Adressen. Zu
+      den veröffentlichten Daten zählen laut Have I Been Pwned auch amtliche
+      Ausweisnummern und Angaben zur Kreditwürdigkeit.
+    en: >-
+      Have I Been Pwned lists about 34.5 million email addresses. According
+      to Have I Been Pwned, the published data also includes government ID
+      numbers and credit information.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "Pilas: Addi también advierte sobre posible filtración de datos de sus usuarios tras ciberataque"
+    publisher: "El Colombiano"
+    url: https://www.elcolombiano.com/negocios/addi-ciberataque-hackeo-datos-filtracion-datos-usuarios-BB35164432
+    kind: media
+    accessedOn: "2026-12-27"
+  - title: "Addi Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/ADDI
+    kind: researcher
+    publishedOn: "2026-05-18"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

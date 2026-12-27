@@ -1,0 +1,57 @@
+id: 2026-04-12-marcus-millichap
+organization: marcus-millichap
+title:
+  de: "Phishing-Angriff auf den US-Immobilienmakler Marcus & Millichap"
+  en: "Phishing attack on US real estate brokerage Marcus & Millichap"
+summary:
+  de: >-
+    Der US-Gewerbeimmobilienmakler Marcus & Millichap meldete am 12. April
+    2026 einen unbefugten Zugriff auf eines seiner Systeme durch einen
+    Phishing-Angriff auf Zugangsdaten eines Mitarbeiters. Nach damaligem
+    Stand des Unternehmens beschränken sich die möglicherweise eingesehenen
+    Daten offenbar auf Formulare, Vorlagen, Marketingmaterial und allgemeine
+    Kontaktangaben. Laut Have I Been Pwned wurden später Daten
+    veröffentlicht, die von dem Unternehmen stammen sollen.
+  en: >-
+    On 12 April 2026 US commercial real estate brokerage Marcus & Millichap
+    reported unauthorised access to one of its systems through a phishing
+    attack targeting an employee's credentials. Based on the investigation
+    at the time, the company said the data possibly accessed appeared
+    limited to forms, templates, marketing materials and general contact
+    information. According to Have I Been Pwned, data allegedly obtained
+    from the company was later published.
+disclosedOn: "2026-04-12"
+attackTypes: [unauthorized-access, data-breach]
+vector: phishing
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 1,8 Millionen E-Mail-Adressen.
+    en: >-
+      Have I Been Pwned lists about 1.8 million email addresses.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "Marcus & Millichap Releases Information Regarding Cybersecurity Incident"
+    publisher: "Marcus & Millichap"
+    url: https://www.marcusmillichap.com/news-events/press/2026/04/marcus-millichap-releases-information-regarding-cybersecurity-incident
+    kind: organization
+    publishedOn: "2026-04-12"
+    accessedOn: "2026-12-27"
+  - title: "Multiple other companies purportedly breached by ShinyHunters, over 9M record leak warned | SC Media"
+    publisher: "SC Media"
+    url: https://www.scworld.com/brief/multiple-other-companies-purportedly-breached-by-shinyhunters-over-9m-record-leak-warned
+    kind: media
+    publishedOn: "2026-04-20"
+    accessedOn: "2026-12-27"
+  - title: "Marcus & Millichap Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/MarcusMillichap
+    kind: researcher
+    publishedOn: "2026-05-03"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,44 @@
+id: 2026-05-14-abrigo
+organization: abrigo
+title:
+  de: "Daten des Fintech-Softwareanbieters Abrigo veröffentlicht"
+  en: "Data of fintech software company Abrigo published"
+summary:
+  de: >-
+    Laut Have I Been Pwned wurde der Fintech-Softwareanbieter Abrigo im
+    April 2026 Ziel eines Erpressungsversuchs der Gruppe ShinyHunters. Kurz
+    darauf wurden Daten veröffentlicht, die aus der Salesforce-Instanz des
+    Unternehmens stammen sollen. Sie betreffen Beschäftigte von Abrigo und
+    externe Kontakte.
+  en: >-
+    According to Have I Been Pwned, the fintech software company Abrigo was
+    targeted in an extortion attempt by the ShinyHunters group in April
+    2026. Shortly afterwards, data allegedly taken from the company's
+    Salesforce instance was published. It concerns Abrigo staff and external
+    contacts.
+disclosedOn: "2026-05-14"
+occurred:
+  from: "2026-04-14"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 711.000 E-Mail-Adressen, dazu
+      Namen, Arbeitgeber, Berufsbezeichnungen, Telefonnummern und
+      Anschriften.
+    en: >-
+      Have I Been Pwned lists about 711,000 email addresses, along with
+      names, employers, job titles, phone numbers and physical addresses.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "Abrigo Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Abrigo
+    kind: researcher
+    publishedOn: "2026-05-14"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

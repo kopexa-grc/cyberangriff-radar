@@ -1,0 +1,48 @@
+id: 2026-06-18-tinypulse
+organization: tinypulse
+title:
+  de: "Datendiebstahl beim Umfragedienst TinyPulse trifft Nintendo of America"
+  en: "Data theft at survey service TinyPulse affects Nintendo of America"
+summary:
+  de: >-
+    Nintendo of America bestätigte am 18. Juni 2026, dass Angreifer
+    Umfragedaten aus dem extern betriebenen Dienst TinyPulse gestohlen
+    haben, den das Unternehmen für Mitarbeiterbefragungen nutzt. Nach
+    Angaben von Nintendo wurden die eigenen Systeme nicht kompromittiert und
+    keine Kunden- oder Finanzdaten abgerufen. Die Gruppe Shadowbyt3$
+    beansprucht den Angriff für sich.
+  en: >-
+    Nintendo of America confirmed on 18 June 2026 that attackers stole
+    survey data from the third-party service TinyPulse, which the company
+    uses for employee surveys. According to Nintendo, its own systems were
+    not compromised and no customer or financial data was accessed. The
+    Shadowbyt3$ group claims the attack.
+disclosedOn: "2026-06-18"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut Nintendo handelt es sich um interne Umfrageinhalte eines kleinen
+      Teils der Belegschaft, meist mehrere Jahre alt. Die Täter behaupten
+      weitergehende Datenarten.
+    en: >-
+      According to Nintendo, the data is internal survey content of a small
+      subset of employees, mostly several years old. The attackers claim
+      further types of data.
+actor:
+  name: "Shadowbyt3$"
+  attributedBy: "Shadowbyt3$"
+related:
+  - organization: nintendo-of-america
+    role: customer
+sources:
+  - title: "Nintendo confirms data stolen in WebMD subsidiary cyberattack"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/nintendo-confirms-data-stolen-in-webmd-subsidiary-cyberattack/
+    kind: media
+    publishedOn: "2026-06-18"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

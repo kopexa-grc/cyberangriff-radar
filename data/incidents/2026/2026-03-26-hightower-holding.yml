@@ -1,0 +1,37 @@
+id: 2026-03-26-hightower-holding
+organization: hightower-holding
+title:
+  de: "Datenabfluss beim Finanzdienstleister Hightower Holding"
+  en: "Data theft at financial services company Hightower Holding"
+summary:
+  de: >-
+    Hightower Holding, die Muttergesellschaft des Vermögensberaters
+    Hightower Advisors, informiert 131.483 Personen über einen Datenabfluss.
+    Nach Angaben des Unternehmens entwendeten Angreifer am 8. und 9. Januar
+    2026 Dateien, die Namen, Sozialversicherungsnummern und
+    Führerscheinnummern enthielten. Ursache waren kompromittierte
+    Zugangsdaten.
+  en: >-
+    Hightower Holding, the parent company of wealth adviser Hightower
+    Advisors, is notifying 131,483 people of a data breach. According to the
+    company, attackers exfiltrated files on 8 and 9 January 2026 that
+    contained names, Social Security numbers and driver's license numbers.
+    The cause was compromised user credentials.
+disclosedOn: "2026-03-26"
+occurred:
+  from: "2026-01-08"
+  to: "2026-01-09"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  peopleAffected: 131483
+  dataExfiltrated: true
+sources:
+  - title: "Hightower Holding Data Breach Impacts 130,000"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/hightower-holding-data-breach-impacts-130000/
+    kind: media
+    publishedOn: "2026-03-26"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

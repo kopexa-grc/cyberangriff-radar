@@ -1,0 +1,48 @@
+id: 2026-06-03-ima-diligence-services
+organization: ima-diligence-services
+title:
+  de: "Datendiebstahl bei IMA Diligence Services"
+  en: "Data theft at IMA Diligence Services"
+summary:
+  de: >-
+    Der US-Finanzberatungsdienstleister IMA Diligence Services
+    benachrichtigt nach einem Angriff auf einen von einem Dritten
+    verwalteten Altserver mehr als 525.000 Personen, wie SecurityWeek am 3.
+    Juni 2026 berichtete. Nach Angaben des Unternehmens griffen die
+    Angreifer zwischen dem 8. und 16. Dezember 2025 auf den Server zu und
+    entwendeten Dateien. Darin enthalten waren unter anderem
+    Sozialversicherungsnummern, Finanz- und Gesundheitsdaten.
+  en: >-
+    The US financial consulting firm IMA Diligence Services is notifying
+    more than 525,000 people after an attack on a legacy server managed by a
+    third party, SecurityWeek reported on 3 June 2026. According to the
+    company, the attackers accessed the server between 8 and 16 December
+    2025 and exfiltrated files. These included Social Security numbers,
+    financial and medical information.
+disclosedOn: "2026-06-03"
+occurred:
+  from: "2025-12-08"
+  to: "2025-12-16"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 525306
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Gruppe Genesis hatte das Unternehmen Ende Januar 2026 auf ihrer
+      Leak-Seite aufgeführt. Das Unternehmen selbst nennt keinen Angreifer.
+    en: >-
+      The Genesis group added the company to its leak site in late January
+      2026. The company itself does not name an attacker.
+actor:
+  name: "Genesis"
+  attributedBy: "Genesis (Selbstbezichtigung)"
+sources:
+  - title: "IMA Diligence Services Data Breach Impacts 525,000 People"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/ima-diligence-services-data-breach-impacts-525000-people/
+    kind: media
+    publishedOn: "2026-06-03"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

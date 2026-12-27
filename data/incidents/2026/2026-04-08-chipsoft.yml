@@ -1,0 +1,56 @@
+id: 2026-04-08-chipsoft
+organization: chipsoft
+title:
+  de: "Ransomware-Angriff auf den Kliniksoftware-Anbieter ChipSoft"
+  en: "Ransomware attack on hospital software vendor ChipSoft"
+summary:
+  de: >-
+    Der niederländische Anbieter von Software für das Gesundheitswesen
+    ChipSoft wurde nach Angaben des Branchen-CERT Z-CERT am 7. April 2026
+    von Ransomware getroffen. Das Unternehmen trennte vorsorglich die
+    Verbindungen zu Zorgportaal, HiX Mobile und Zorgplatform. ChipSoft
+    schloss nicht aus, dass auf Patientendaten zugegriffen oder diese
+    gestohlen wurden. Später im April bestätigte ein Sprecher, dass
+    Patientendaten entwendet wurden und mit den Tätern verhandelt wird.
+  en: >-
+    Dutch healthcare software vendor ChipSoft was hit by ransomware on 7
+    April 2026, according to Z-CERT, the computer emergency response team
+    for the healthcare sector. As a precaution, the company disabled
+    connections to Zorgportaal, HiX Mobile and Zorgplatform. ChipSoft said
+    it could not rule out that patient data had been accessed or stolen.
+    Later in April, a spokesperson confirmed that patient data had been
+    stolen and that negotiations with the attackers were under way.
+disclosedOn: "2026-04-08"
+occurred:
+  from: "2026-04-07"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  operationsDisrupted: true
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut BleepingComputer meldeten mehrere niederländische Krankenhäuser
+      Systemausfälle; auch belgische Kliniken sollen betroffen gewesen sein.
+    en: >-
+      According to BleepingComputer, several Dutch hospitals reported system
+      outages, and Belgian hospitals were reportedly affected as well.
+sources:
+  - title: "Healthcare IT solutions provider ChipSoft hit by ransomware attack"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/healthcare-it-solutions-provider-chipsoft-hit-by-ransomware-attack/
+    kind: media
+    publishedOn: "2026-04-09"
+    accessedOn: "2026-12-27"
+  - title: "Dutch hospitals face disruptions after ransomware attack on software provider ChipSoft"
+    publisher: "The Record"
+    url: https://therecord.media/chipsoft-ransomware-attack-disrupts-dutch-hospitals
+    kind: media
+    accessedOn: "2026-12-27"
+  - title: "Hacked healthcare software firm ChipSoft in negotiations with cybercriminals | NL Times"
+    publisher: "NL Times"
+    url: https://nltimes.nl/2026/04/23/hacked-healthcare-software-firm-chipsoft-negotiations-cybercriminals
+    kind: media
+    publishedOn: "2026-04-23"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

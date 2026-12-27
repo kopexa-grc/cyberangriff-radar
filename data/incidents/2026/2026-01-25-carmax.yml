@@ -1,0 +1,49 @@
+id: 2026-01-25-carmax
+organization: carmax
+title:
+  de: "Kundendaten des US-Autohändlers CarMax veröffentlicht"
+  en: "Customer data of US car retailer CarMax published"
+summary:
+  de: >-
+    Die Gruppe ShinyHunters behauptete im Januar 2026, Daten des
+    US-Autohändlers CarMax erbeutet zu haben; das Unternehmen hatte dies
+    laut Undercode News zunächst nicht bestätigt. Laut Have I Been Pwned
+    wurden nach einem gescheiterten Erpressungsversuch Daten veröffentlicht,
+    die von CarMax stammen sollen, darunter E-Mail-Adressen, Namen,
+    Telefonnummern und Anschriften.
+  en: >-
+    In January 2026 the group ShinyHunters claimed to have stolen data from
+    US automotive retailer CarMax; according to Undercode News, the company
+    had not confirmed this at the time. According to Have I Been Pwned, data
+    allegedly sourced from CarMax was published online after a failed
+    extortion attempt, including email addresses, names, phone numbers and
+    addresses.
+disclosedOn: "2026-01-25"
+occurred:
+  from: "2026-01-24"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 431.000 E-Mail-Adressen.
+    en: >-
+      Have I Been Pwned lists about 431,000 email addresses.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Undercode News"
+sources:
+  - title: "Massive CarMax Data Breach Sparks Alarm Across US: 500,000 Records Stolen by ShinyHunters - UNDERCODE NEWS"
+    publisher: "UNDERCODE NEWS"
+    url: https://undercodenews.com/massive-carmax-data-breach-sparks-alarm-across-us-500000-records-stolen-by-shinyhunters/
+    kind: media
+    publishedOn: "2026-01-25"
+    accessedOn: "2026-12-27"
+  - title: "CarMax Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/CarMax
+    kind: researcher
+    publishedOn: "2026-02-20"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

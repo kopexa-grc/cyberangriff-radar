@@ -1,0 +1,50 @@
+id: 2026-05-29-charter-communications
+organization: charter-communications
+title:
+  de: "Datendiebstahl bei Charter Communications"
+  en: "Data theft at Charter Communications"
+summary:
+  de: >-
+    Der US-Telekommunikationsanbieter Charter Communications hat laut
+    BleepingComputer Ende Mai 2026 einen Datenschutzvorfall bestätigt. Nach
+    Angaben von Have I Been Pwned erbeutete die Gruppe ShinyHunters Anfang
+    April Daten und veröffentlichte sie später. Das Unternehmen erklärt, es
+    seien nur Vertriebswerkzeuge für Geschäftskunden betroffen gewesen und
+    keine sensiblen personenbezogenen Daten abgeflossen.
+  en: >-
+    The US telecommunications provider Charter Communications confirmed a
+    data breach in late May 2026, according to BleepingComputer. According
+    to Have I Been Pwned, the ShinyHunters group took data in early April
+    and later published it. The company says only sales tools for business
+    customers were affected and no sensitive personal information was
+    exfiltrated.
+disclosedOn: "2026-05-29"
+occurred:
+  from: "2026-04"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 4,9 Millionen E-Mail-Adressen, dazu
+      Namen, Telefonnummern und Anschriften. Die Angreifer behaupten, 42
+      Millionen Datensätze erbeutet zu haben; Charter bestreitet den
+      behaupteten Diebstahl von CPNI-Daten (Kundendaten zur
+      Telekommunikationsnutzung).
+    en: >-
+      Have I Been Pwned lists about 4.9 million email addresses, along with
+      names, phone numbers and physical addresses. The attackers claim to
+      have taken 42 million records; Charter denies the claimed theft of
+      CPNI data (customer proprietary network information).
+actor:
+  name: "ShinyHunters"
+  attributedBy: "ShinyHunters (Selbstbezichtigung)"
+sources:
+  - title: "Charter Communications data breach affects 4.9 million accounts"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/charter-communications-data-breach-affects-49-million-accounts/
+    kind: media
+    publishedOn: "2026-05-29"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

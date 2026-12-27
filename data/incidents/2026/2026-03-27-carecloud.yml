@@ -1,0 +1,47 @@
+id: 2026-03-27-carecloud
+organization: carecloud
+title:
+  de: "Unbefugter Zugriff auf Patientenaktensystem von CareCloud"
+  en: "Unauthorized access to a CareCloud patient record environment"
+summary:
+  de: >-
+    Der US-Anbieter von Software für das Gesundheitswesen CareCloud hat der
+    Börsenaufsicht SEC gemeldet, dass Angreifer am 16. März 2026 Zugriff auf
+    eine von sechs Umgebungen für elektronische Patientenakten hatten. Die
+    Umgebung war etwa acht Stunden lang beeinträchtigt. Ob Daten abgeflossen
+    sind und wie viele Personen betroffen sind, war zum Zeitpunkt der
+    Meldung offen.
+  en: >-
+    CareCloud, a US healthcare software company, reported to the Securities
+    and Exchange Commission that attackers had access to one of its six
+    electronic health record environments on 16 March 2026. The environment
+    was disrupted for about eight hours. At the time of the filing it was
+    unclear whether data had been exfiltrated and how many people were
+    affected.
+disclosedOn: "2026-03-27"
+occurred:
+  from: "2026-03-16"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+sources:
+  - title: "Healthcare software firm CareCloud informs SEC of potential patient data leak"
+    publisher: "The Record"
+    url: https://therecord.media/carecloud-hack-data-breach-sec
+    kind: media
+    publishedOn: "2026-03-30"
+    accessedOn: "2026-12-27"
+  - title: "Healthcare tech firm CareCloud says hackers stole patient data"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/healthcare-tech-firm-carecloud-says-hackers-stole-patient-data/
+    kind: media
+    publishedOn: "2026-03-30"
+    accessedOn: "2026-12-27"
+  - title: "Health data giant CareCloud says hackers accessed patients' medical records"
+    publisher: "TechCrunch"
+    url: https://techcrunch.com/2026/03/31/carecloud-breach-hackers-accessed-patients-medical-records-ehr/
+    kind: media
+    publishedOn: "2026-03-31"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

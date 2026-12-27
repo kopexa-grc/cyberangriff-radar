@@ -1,0 +1,41 @@
+id: 2026-01-21-pccomponentes
+organization: pccomponentes
+title:
+  de: "Übernahme von Kundenkonten bei PcComponentes durch Credential Stuffing"
+  en: "Credential stuffing attack on customer accounts at PcComponentes"
+summary:
+  de: >-
+    Der spanische Technikhändler PcComponentes hat am 21. Januar 2026 einen
+    Credential-Stuffing-Angriff bestätigt, bei dem anderswo erbeutete
+    Zugangsdaten für die Anmeldung an Kundenkonten ausprobiert wurden. Bei
+    einer kleinen Zahl kompromittierter Konten wurden Daten offengelegt.
+    Einen Einbruch in seine Datenbanken oder internen Systeme bestreitet das
+    Unternehmen.
+  en: >-
+    Spanish technology retailer PcComponentes confirmed on 21 January 2026 a
+    credential stuffing attack in which login data stolen elsewhere was
+    tried against customer accounts. Data was exposed for a small number of
+    compromised accounts. The company denies any intrusion into its
+    databases or internal systems.
+disclosedOn: "2026-01-21"
+attackTypes: [account-takeover]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      Ein Unbekannter hatte eine angebliche Kundendatenbank mit 16,3
+      Millionen Datensätzen angeboten. PcComponentes bezeichnet die Zahl von
+      16 Millionen Betroffenen als falsch.
+    en: >-
+      A threat actor had offered an alleged customer database with 16.3
+      million records. PcComponentes calls the figure of 16 million affected
+      customers false.
+sources:
+  - title: "Online retailer PcComponentes says data breach claims are fake"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/online-retailer-pccomponentes-says-data-breach-claims-are-fake/
+    kind: media
+    publishedOn: "2026-01-21"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

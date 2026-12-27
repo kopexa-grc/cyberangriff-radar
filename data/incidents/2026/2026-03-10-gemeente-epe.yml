@@ -1,0 +1,44 @@
+id: 2026-03-10-gemeente-epe
+organization: gemeente-epe
+title:
+  de: "Datendiebstahl bei der niederländischen Gemeinde Epe"
+  en: "Data theft at the Dutch municipality of Epe"
+summary:
+  de: >-
+    Hacker verschafften sich am 10. März 2026 über einen sogenannten
+    ClickFix-Angriff Zugang zum Netzwerk der niederländischen Gemeinde Epe
+    und luden zwei Tage später Dateien von einem internen Dateiserver
+    herunter. Nach Angaben der Gemeinde wurden wahrscheinlich
+    personenbezogene Daten fast aller Einwohner gestohlen. Bei manchen
+    Einwohnern gehören dazu auch Kontaktdaten, Bankkontonummern oder
+    Ausweiskopien.
+  en: >-
+    Hackers gained access to the network of the Dutch municipality of Epe on
+    10 March 2026 through a so-called ClickFix attack and two days later
+    downloaded files from an internal file server. According to the
+    municipality, personal data of almost all residents was probably stolen.
+    For some residents this also includes contact details, bank account
+    numbers or copies of identity documents.
+disclosedOn: "2026-03-10"
+occurred:
+  from: "2026-03-10"
+  to: "2026-03-12"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Heruntergeladen wurden knapp 552.000 Dateien; darunter fanden sich 845
+      Kopien gültiger Ausweisdokumente.
+    en: >-
+      Almost 552,000 files were downloaded; they included 845 copies of
+      valid identity documents.
+sources:
+  - title: "Datalek gemeente Epe"
+    publisher: "Gemeente Epe"
+    url: https://www.epe.nl/datalek-gemeente-epe
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

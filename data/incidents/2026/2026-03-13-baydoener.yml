@@ -1,0 +1,53 @@
+id: 2026-03-13-baydoener
+organization: baydoener
+title:
+  de: "Kundendaten der türkischen Restaurantkette Baydöner abgegriffen"
+  en: "Customer data of Turkish restaurant chain Baydöner taken"
+summary:
+  de: >-
+    Die türkische Restaurantkette Baydöner meldete einen Sicherheitsvorfall
+    vom 8. März 2026, bei dem Unbefugte auf Systeme von Zulieferern
+    zugegriffen haben. Nach Angaben des Unternehmens können Namen,
+    Telefonnummern, E-Mail-Adressen, nationale Identitätsnummern,
+    App-Passwörter sowie Bestell- und Lieferdaten betroffen sein,
+    Zahlungsdaten dagegen nicht. Laut Have I Been Pwned wurden die Daten in
+    einem Hackerforum veröffentlicht.
+  en: >-
+    Turkish restaurant chain Baydöner reported a security incident of 8
+    March 2026 in which unauthorised persons accessed systems of its
+    suppliers. According to the company, names, phone numbers, email
+    addresses, national ID numbers, app passwords and order and delivery
+    details may be affected, but payment data is not. According to Have I
+    Been Pwned, the data was published on a hacking forum.
+disclosedOn: "2026-03-13"
+occurred:
+  from: "2026-03-08"
+attackTypes: [data-breach, supply-chain, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 1,27 Millionen E-Mail-Adressen.
+    en: >-
+      Have I Been Pwned lists about 1.27 million email addresses.
+sources:
+  - title: "Duyurular | Baydöner"
+    publisher: "Baydöner"
+    url: https://www.baydoner.com/duyurular
+    kind: organization
+    accessedOn: "2026-12-27"
+  - title: "Baydöner Data Breach Exposes 3.7 Million Customer Records  - Daily Dark Web"
+    publisher: "Daily Dark Web"
+    url: https://dailydarkweb.net/baydoner-data-breach-exposes-3-7-million-customer-records/
+    kind: media
+    publishedOn: "2026-03-13"
+    accessedOn: "2026-12-27"
+  - title: "Baydöner Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Baydoner
+    kind: researcher
+    publishedOn: "2026-03-15"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

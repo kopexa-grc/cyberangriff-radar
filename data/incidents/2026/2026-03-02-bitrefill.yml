@@ -1,0 +1,49 @@
+id: 2026-03-02-bitrefill
+organization: bitrefill
+title:
+  de: "Cyberangriff auf den Krypto-Gutscheinshop Bitrefill"
+  en: "Cyberattack on crypto gift card store Bitrefill"
+summary:
+  de: >-
+    Bitrefill, ein Onlineshop für mit Kryptowährungen bezahlte Gutscheine,
+    meldete am 2. März 2026 ein Sicherheitsproblem und nahm alle Dienste vom
+    Netz. Nach Angaben des Unternehmens gelangten Angreifer über den
+    kompromittierten Laptop eines Mitarbeiters an alte Zugangsdaten, griffen
+    auf Teile der Datenbank zu und leerten einige Krypto-Wallets.
+    Offengelegt wurden Kaufdatensätze mit E-Mail-Adressen, IP-Adressen und
+    Zahlungsadressen.
+  en: >-
+    Bitrefill, an online store selling gift cards for cryptocurrency,
+    reported a security issue on 2 March 2026 and took all services offline.
+    According to the company, attackers obtained legacy credentials from a
+    compromised employee laptop, accessed parts of the database and drained
+    some crypto wallets. Purchase records with email addresses, IP addresses
+    and payment addresses were exposed.
+disclosedOn: "2026-03-02"
+occurred:
+  from: "2026-03"
+attackTypes: [unauthorized-access, data-breach]
+vector: stolen-credentials
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Offengelegt wurden rund 18.500 Kaufdatensätze, bei etwa 1.000 Käufen
+      auch Kundennamen. Bitrefill sieht viele Ähnlichkeiten mit früheren
+      Angriffen der nordkoreanischen Gruppe.
+    en: >-
+      Around 18,500 purchase records were exposed, with customer names for
+      about 1,000 purchases. Bitrefill sees many similarities with earlier
+      attacks by the North Korean group.
+actor:
+  name: "Lazarus / BlueNoroff"
+  attributedBy: "Bitrefill"
+sources:
+  - title: "Bitrefill blames North Korean Lazarus group for cyberattack"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/bitrefill-blames-north-korean-lazarus-group-for-cyberattack/
+    kind: media
+    publishedOn: "2026-03-19"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

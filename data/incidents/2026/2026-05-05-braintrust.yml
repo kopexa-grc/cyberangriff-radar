@@ -1,0 +1,44 @@
+id: 2026-05-05-braintrust
+organization: braintrust
+title:
+  de: "Unbefugter Zugriff auf AWS-Konto von Braintrust"
+  en: "Unauthorised access to Braintrust AWS account"
+summary:
+  de: >-
+    Der KI-Evaluierungsanbieter Braintrust teilte am 5. Mai 2026 einen
+    Sicherheitsvorfall mit: Unbefugte hatten Zugriff auf eines seiner
+    AWS-Konten, in dem API-Schlüssel von Kunden für KI-Modelle gespeichert
+    waren. Das Unternehmen forderte alle Kunden auf, diese Schlüssel
+    auszutauschen. Entdeckt wurde der Vorfall am 4. Mai.
+  en: >-
+    The AI evaluation provider Braintrust disclosed a security incident on 5
+    May 2026: there had been unauthorised access to one of its AWS accounts,
+    which held customers' API keys for AI models. The company asked all
+    customers to rotate these keys. The incident was discovered on 4 May.
+disclosedOn: "2026-05-05"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Nach Angaben des Unternehmens ist mindestens ein Kunde betroffen, drei
+      weitere meldeten auffällige Nutzungsspitzen. Ein Sprecher erklärte, es
+      gebe derzeit keinen Beleg für ein Datenleck.
+    en: >-
+      According to the company, at least one customer is affected and three
+      others reported suspicious usage spikes. A spokesperson said there is
+      no evidence of a breach at this time.
+sources:
+  - title: "AI evaluation startup Braintrust confirms breach, tells every customer to rotate sensitive keys"
+    publisher: "TechCrunch"
+    url: https://techcrunch.com/2026/05/06/ai-evaluation-startup-braintrust-confirms-breach-tells-every-customer-to-rotate-sensitive-keys/
+    kind: media
+    publishedOn: "2026-05-06"
+    accessedOn: "2026-12-27"
+  - title: "AI Firm Braintrust Prompts API Key Rotation After Data Breach"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/ai-firm-braintrust-prompts-api-key-rotation-after-data-breach/
+    kind: media
+    publishedOn: "2026-05-08"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

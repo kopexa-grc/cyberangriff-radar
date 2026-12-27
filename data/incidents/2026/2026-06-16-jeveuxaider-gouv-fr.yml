@@ -1,0 +1,47 @@
+id: 2026-06-16-jeveuxaider-gouv-fr
+organization: jeveuxaider-gouv-fr
+title:
+  de: "Daten von rund 550.000 Konten der französischen Ehrenamtsplattform JeVeuxAider entwendet"
+  en: "Data from about 550,000 accounts taken from the French volunteering platform JeVeuxAider"
+summary:
+  de: >-
+    Bei der staatlichen französischen Ehrenamtsplattform JeVeuxAider.gouv.fr
+    hat ein Angreifer eine Sicherheitslücke ausgenutzt und Nutzerdaten
+    ausgelesen. Nach Angaben des zuständigen Ministeriums sind rund 550.000
+    Konten betroffen. Zu den Daten können Namen, E-Mail-Adressen,
+    Telefonnummern, Geburtsdaten und bisherige Einsätze gehören. Passwörter
+    wurden nicht kompromittiert.
+  en: >-
+    An attacker exploited a security vulnerability in the French government
+    volunteering platform JeVeuxAider.gouv.fr and extracted user data.
+    According to the responsible ministry, about 550,000 accounts are
+    affected. The data may include names, email addresses, phone numbers,
+    dates of birth and past volunteering activity. No passwords were
+    compromised.
+disclosedOn: "2026-06-16"
+occurred:
+  from: "2026-06-15"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "Incident de sécurité sur JeVeuxAider.gouv.fr"
+    publisher: "Ministère des Sports, de la Jeunesse et de la Vie associative"
+    url: https://www.sports.gouv.fr/incident-de-securite-sur-jeveuxaidergouvfr-10191
+    kind: authority
+    accessedOn: "2026-12-27"
+  - title: "Cyberattaque: fuite de données d'une plateforme gouvernementale dédiée au bénévolat"
+    publisher: "L'Info Durable"
+    url: https://www.linfodurable.fr/cyberattaque-fuite-de-donnees-dune-plateforme-gouvernementale-dediee-au-benevolat-56981
+    kind: media
+    publishedOn: "2026-06-16"
+    accessedOn: "2026-12-27"
+  - title: "JeVeuxAider.gouv.fr : 550 000 comptes exposés après l'exploitation d'une faille de sécurité"
+    publisher: "Solutions Numériques"
+    url: https://www.solutions-numeriques.com/jeveuxaider-gouv-fr-550-000-comptes-exposes-apres-lexploitation-dune-faille-de-securite/
+    kind: media
+    publishedOn: "2026-06-22"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

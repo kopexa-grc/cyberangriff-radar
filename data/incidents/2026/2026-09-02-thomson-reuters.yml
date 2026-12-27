@@ -1,0 +1,59 @@
+id: 2026-09-02-thomson-reuters
+organization: thomson-reuters
+title:
+  de: "Gerichtsakten aus der Software C-Track von Thomson Reuters entwendet"
+  en: "Court records taken from Thomson Reuters' C-Track software"
+summary:
+  de: >-
+    Thomson Reuters hat am 2. September 2026 einen Vorfall bei C-Track
+    bekannt gegeben, einer Software zur Verwaltung von Gerichtsakten. Nach
+    Angaben des Unternehmens erlangte ein Unbefugter im März 2026 Dateien;
+    entdeckt wurde dies am 30. Juni. Betroffen sind Gerichte in mehreren
+    US-Bundesstaaten, auf den Amerikanischen Jungferninseln und drei
+    Gerichte in Ontario. Die Akten enthalten Namen und personenbezogene
+    Daten.
+  en: >-
+    On 2 September 2026 Thomson Reuters disclosed an incident involving
+    C-Track, software for managing court records. According to the company,
+    an unauthorised party obtained files in March 2026; this was discovered
+    on 30 June. Courts in several US states, in the US Virgin Islands and
+    three courts in Ontario are affected. The records contain names and
+    personal information.
+disclosedOn: "2026-09-02"
+occurred:
+  from: "2026-03"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Der Betrieb von C-Track war nach Angaben des Unternehmens nicht
+      gestört.
+    en: >-
+      According to the company, C-Track operations were not disrupted.
+related:
+  - organization: court-of-appeal-for-ontario
+    role: customer
+  - organization: ontario-superior-court-of-justice
+    role: customer
+  - organization: ontario-court-of-justice
+    role: customer
+sources:
+  - title: "Website Notification"
+    publisher: "C-Track Canada"
+    url: https://www.ctracknotification.ca/en
+    kind: organization
+    accessedOn: "2026-12-27"
+  - title: "Thomson Reuters Detects Cyber Incident, Says Unauthorized Party Accessed Files"
+    publisher: "Insurance Journal"
+    url: https://www.insurancejournal.com/news/national/2026/09/03/883855.htm
+    kind: media
+    publishedOn: "2026-09-03"
+    accessedOn: "2026-12-27"
+  - title: "Public statement on cybersecurity incident"
+    publisher: "Ontario Courts"
+    url: https://www.ontariocourts.ca/en/public-statement-cybersecurity.htm
+    kind: related-party
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

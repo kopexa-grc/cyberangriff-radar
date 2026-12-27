@@ -1,0 +1,40 @@
+id: 2026-01-30-bumble
+organization: bumble
+title:
+  de: "Unbefugter Zugriff bei Bumble über das Konto eines Auftragnehmers"
+  en: "Unauthorized access at Bumble through a contractor account"
+summary:
+  de: >-
+    Beim Dating-App-Anbieter Bumble wurde nach Unternehmensangaben das Konto
+    eines Auftragnehmers durch Phishing kompromittiert. Dadurch kam es zu
+    einem kurzen unbefugten Zugriff auf einen kleinen Teil des Netzwerks.
+    Mitgliederdatenbank, Nutzerkonten, private Nachrichten und Profile waren
+    laut Bumble nicht betroffen.
+  en: >-
+    Dating app company Bumble said a contractor's account was compromised in
+    a phishing attack. This resulted in brief unauthorized access to a small
+    portion of its network. According to Bumble, the member database, user
+    accounts, private messages and profiles were not affected.
+disclosedOn: "2026-01-30"
+attackTypes: [account-takeover, unauthorized-access]
+vector: phishing
+status: reported
+impact:
+  note:
+    de: >-
+      Die Gruppe ShinyHunters soll laut The Record tausende interne
+      Dokumente von Bumble veröffentlicht haben.
+    en: >-
+      According to The Record, the group ShinyHunters reportedly leaked
+      thousands of internal Bumble documents.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "ShinyHunters"
+sources:
+  - title: "Dating-app giants investigate incidents after cybercriminals claim to steal data"
+    publisher: "The Record"
+    url: https://therecord.media/bumble-match-dating-apps-data-breaches
+    kind: media
+    publishedOn: "2026-01-30"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

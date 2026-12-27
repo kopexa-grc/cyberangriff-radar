@@ -1,0 +1,51 @@
+id: 2026-04-14-mcgraw-hill
+organization: mcgraw-hill
+title:
+  de: "Unbefugter Zugriff auf Daten von McGraw Hill über Salesforce-Webseite"
+  en: "Unauthorised access to McGraw Hill data via Salesforce-hosted page"
+summary:
+  de: >-
+    Der US-Bildungsverlag McGraw Hill bestätigte am 14. April 2026 einen
+    unbefugten Zugriff auf einen begrenzten Datenbestand einer bei
+    Salesforce gehosteten Webseite. Nach Angaben des Unternehmens wurde
+    dabei eine Fehlkonfiguration in der Salesforce-Umgebung ausgenutzt, die
+    mehrere Organisationen betrifft. Kundendatenbanken, Lernsoftware und
+    interne Systeme waren demnach nicht betroffen. Die Gruppe ShinyHunters
+    veröffentlichte Daten.
+  en: >-
+    The US educational publisher McGraw Hill confirmed on 14 April 2026
+    unauthorised access to a limited set of data from a webpage hosted by
+    Salesforce. According to the company, a misconfiguration in the
+    Salesforce environment affecting several organisations was exploited. It
+    said customer databases, courseware and internal systems were not
+    affected. The ShinyHunters group published data.
+disclosedOn: "2026-04-14"
+attackTypes: [data-breach, unauthorized-access]
+vector: misconfiguration
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 13,5 Millionen E-Mail-Adressen,
+      teils mit Namen, Anschriften und Telefonnummern.
+    en: >-
+      Have I Been Pwned lists around 13.5 million email addresses, some with
+      names, physical addresses and phone numbers.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "ShinyHunters"
+sources:
+  - title: "Data breach at edtech giant McGraw Hill affects 13.5 million accounts"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/data-breach-at-edtech-giant-mcgraw-hill-affects-135-million-accounts/
+    kind: media
+    publishedOn: "2026-04-16"
+    accessedOn: "2026-12-27"
+  - title: "Educational company McGraw Hill says Salesforce misconfiguration led to data leak"
+    publisher: "The Record"
+    url: https://therecord.media/mcgraw-hill-data-leak-tied-to-salesforce-misconfiguration
+    kind: media
+    publishedOn: "2026-04-15"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,41 @@
+id: 2026-06-17-kodak
+organization: kodak
+title:
+  de: "Unbefugter Zugriff auf Unternehmensdaten von Kodak"
+  en: "Unauthorised access to Kodak company data"
+summary:
+  de: >-
+    Der US-Konzern Kodak bestätigte im Juni 2026, dass Unbefugte
+    vorübergehend Zugriff auf eine begrenzte Menge von Unternehmensdaten
+    hatten. Das Unternehmen lässt nach eigenen Angaben mit externen
+    Fachleuten untersuchen, auf welche Daten zugegriffen und welche kopiert
+    wurden. Die Erpressergruppe ShinyHunters beansprucht den Angriff für
+    sich.
+  en: >-
+    The US company Kodak confirmed in June 2026 that an unauthorised party
+    had gained temporary access to a limited amount of company data. The
+    company says it is having external experts investigate what data was
+    accessed and copied. The extortion group ShinyHunters claims the attack.
+disclosedOn: "2026-06-17"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      ShinyHunters behauptet, mehr als 2,2 Millionen Datensätze erbeutet zu
+      haben. Das ist nicht bestätigt.
+    en: >-
+      ShinyHunters claims to have taken more than 2.2 million records. This
+      is not confirmed.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "ShinyHunters"
+sources:
+  - title: "Kodak confirms data breach claimed by ShinyHunters extortion gang"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/kodak-confirms-data-breach-claimed-by-shinyhunters-extortion-gang/
+    kind: media
+    publishedOn: "2026-06-17"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

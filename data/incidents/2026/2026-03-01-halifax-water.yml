@@ -1,0 +1,34 @@
+id: 2026-03-01-halifax-water
+organization: halifax-water
+title:
+  de: "Unbefugter Zugriff auf Kundendaten im Portal von Halifax Water"
+  en: "Unauthorized access to customer data in Halifax Water portal"
+summary:
+  de: >-
+    Beim kanadischen Wasserversorger Halifax Water griff im März 2026 ein
+    externer Akteur über eine Schwachstelle in der Drittanbieterplattform
+    des Kundenportals auf Daten zu. Laut der forensischen Untersuchung waren
+    Informationen zu 16 Kundenkonten betroffen, darunter Anschrift und
+    Kunden- sowie Konto-IDs. Finanzdaten und die Systeme zur Wasser- und
+    Abwassersteuerung waren nach Angaben des Versorgers nicht betroffen.
+  en: >-
+    At Canadian water utility Halifax Water, an external party accessed data
+    in March 2026 through a vulnerability in the third-party platform behind
+    the customer portal. A forensic investigation found that information
+    linked to 16 customer accounts was accessed, including address and
+    customer and account IDs. According to the utility, financial
+    information and the systems controlling water and wastewater services
+    were not affected.
+disclosedOn: "2026-03-01"
+occurred:
+  from: "2026-03"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+sources:
+  - title: "Halifax Water provides update on Customer Connect portal privacy incident"
+    publisher: "Halifax Water"
+    url: https://www.halifaxwater.ca/alert/halifax-water-provides-update-customer-connect-portal-privacy-incident
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

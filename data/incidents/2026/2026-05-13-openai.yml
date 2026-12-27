@@ -1,0 +1,44 @@
+id: 2026-05-13-openai
+organization: openai
+title:
+  de: "Zugangsdaten aus internen Code-Repositorys von OpenAI gestohlen"
+  en: "Credentials stolen from OpenAI internal code repositories"
+summary:
+  de: >-
+    OpenAI hat am 13. Mai 2026 bestätigt, dass die Geräte von zwei
+    Beschäftigten vom Angriff auf die Open-Source-Bibliothek TanStack
+    betroffen waren. Nach Angaben des Unternehmens wurde auf einen Teil der
+    internen Code-Repositorys unbefugt zugegriffen und dort in begrenztem
+    Umfang Zugangsdaten entwendet. Hinweise auf einen Zugriff auf
+    Nutzerdaten oder Produktivsysteme fand OpenAI nicht.
+  en: >-
+    OpenAI confirmed on 13 May 2026 that the devices of two employees were
+    impacted by the attack on the open source library TanStack. According to
+    the company, there was unauthorized access to a subset of internal
+    source code repositories and limited credential material was stolen from
+    them. OpenAI found no evidence that user data or production systems were
+    accessed.
+disclosedOn: "2026-05-13"
+attackTypes: [supply-chain, data-breach, malware]
+vector: malicious-package
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      OpenAI tauscht vorsorglich die Zertifikate zum Signieren seiner
+      Produkte aus.
+    en: >-
+      As a precaution, OpenAI is rotating the certificates used to sign its
+      products.
+related:
+  - organization: tanstack
+    role: supplier
+sources:
+  - title: "OpenAI says hackers stole some data after latest code security issue"
+    publisher: "TechCrunch"
+    url: https://techcrunch.com/2026/05/14/openai-says-hackers-stole-some-data-after-latest-code-security-issue/
+    kind: media
+    publishedOn: "2026-05-14"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,41 @@
+id: 2026-05-04-digicert
+organization: digicert
+title:
+  de: "Angreifer erschleichen über Support-Portal Zertifikate bei DigiCert"
+  en: "Attackers obtain certificates via DigiCert support portal"
+summary:
+  de: >-
+    Beim US-Zertifikatsanbieter DigiCert schleuste ein Angreifer am 2. April
+    2026 über einen Kundenchat Schadsoftware auf Rechner des Support-Teams
+    ein. Nach Angaben des Unternehmens gelangte er von dort in das interne
+    Support-Portal und erlangte EV-Code-Signing-Zertifikate. DigiCert
+    widerrief bis zum 17. April 60 Zertifikate im Zusammenhang mit dem
+    Vorfall.
+  en: >-
+    At the US certificate provider DigiCert, an attacker delivered malware
+    to support team computers through a customer chat channel on 2 April
+    2026. According to the company, the attacker moved from there into the
+    internal support portal and obtained EV code signing certificates. By 17
+    April DigiCert had revoked 60 certificates associated with the incident.
+disclosedOn: "2026-05-04"
+occurred:
+  from: "2026-04-02"
+attackTypes: [unauthorized-access, malware]
+status: reported
+impact:
+  note:
+    de: >-
+      27 der widerrufenen Zertifikate werden dem Angreifer ausdrücklich
+      zugeordnet; 11 davon wurden zum Signieren der Schadsoftware Zhong
+      Stealer verwendet.
+    en: >-
+      27 of the revoked certificates are explicitly linked to the attacker;
+      11 of them were used to sign the Zhong Stealer malware.
+sources:
+  - title: "DigiCert Revokes Certificates After Support Portal Hack"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/digicert-revokes-certificates-after-support-portal-hack/
+    kind: media
+    publishedOn: "2026-05-04"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

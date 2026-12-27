@@ -1,0 +1,40 @@
+id: 2026-02-10-anps
+organization: anps
+title:
+  de: "Datenleck beim französischen Erste-Hilfe-Verband ANPS"
+  en: "Data breach at French first aid association ANPS"
+summary:
+  de: >-
+    Daten der französischen gemeinnützigen Association Nationale des
+    Premiers Secours (ANPS) wurden im Januar 2026 in einem Hackerforum
+    angeboten, wie Have I Been Pwned berichtet. Sie umfassen
+    E-Mail-Adressen, Namen, Geburtsdaten und Geburtsorte. Nach Angaben des
+    Verbands stammen die Daten aus einem Altsystem; Gesundheitsdaten,
+    Finanzdaten und Passwörter seien nicht betroffen.
+  en: >-
+    Data of the French non-profit Association Nationale des Premiers Secours
+    (ANPS) was posted to a hacking forum in January 2026, Have I Been Pwned
+    reports. It includes email addresses, names, dates of birth and places
+    of birth. According to the association, the data was traced to a legacy
+    system and no health data, financial information or passwords were
+    affected.
+disclosedOn: "2026-02-10"
+occurred:
+  from: "2026-01-30"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned verzeichnet rund 5.600 E-Mail-Adressen.
+    en: >-
+      Have I Been Pwned lists about 5,600 email addresses.
+sources:
+  - title: "Association Nationale des Premiers Secours Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/ANPS
+    kind: researcher
+    publishedOn: "2026-02-10"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"
