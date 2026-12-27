@@ -1,0 +1,47 @@
+id: 2026-12-21-clientify
+organization: clientify
+title:
+  de: "Unbefugter Zugriff auf Systeme und Kundenkonten des CRM-Anbieters Clientify"
+  en: "Unauthorised access to systems and customer accounts at CRM provider Clientify"
+summary:
+  de: >-
+    Am 16. und 17. Dezember 2026 drangen Unbefugte laut brechas.es in die
+    Systeme des spanischen CRM-Anbieters Clientify und in Konten mehrerer
+    Kunden ein. Über das Konto des Kulturunternehmens La Fábrica wurden am
+    16. Dezember zwei betrügerische E-Mail-Kampagnen im Namen von Ledger und
+    Netflix verschickt. Laut Clientify lag der Fehler in den eigenen
+    Authentifizierungssystemen.
+  en: >-
+    According to brechas.es, unauthorised parties got into the systems of
+    Spanish CRM provider Clientify and the accounts of several customers on
+    16 and 17 December 2026. Two fraudulent email campaigns impersonating
+    Ledger and Netflix were sent from the account of cultural company La
+    Fábrica on 16 December. Clientify says the flaw was in its own
+    authentication systems.
+disclosedOn: "2026-12-21"
+occurred:
+  from: "2026-12-16"
+  to: "2026-12-17"
+attackTypes: [account-takeover, unauthorized-access, fraud, supply-chain]
+status: reported
+impact:
+  note:
+    de: >-
+      Ein Abzug der Datenbanken ist laut Bericht bisher nicht belegt.
+      Clientify sperrte die kompromittierten Schlüssel und beendete aktive
+      Sitzungen.
+    en: >-
+      According to the report, there is so far no indication that the
+      databases were extracted. Clientify disabled the compromised keys and
+      closed active sessions.
+related:
+  - organization: la-fabrica
+    role: customer
+sources:
+  - title: "La Fábrica: brecha de seguridad (dic. 2026) y qué hacer"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/lafabrica-2026-12-21/
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

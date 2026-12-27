@@ -1,0 +1,44 @@
+id: 2026-12-10-korea-development-bank
+organization: korea-development-bank
+title:
+  de: "Hackerangriff auf Korea Development Bank: Kundendaten abgeflossen"
+  en: "Hack of Korea Development Bank: customer data stolen"
+summary:
+  de: >-
+    Die staatliche südkoreanische Entwicklungsbank Korea Development Bank
+    wurde am 3. Dezember 2026 über ihre Seiten für Altersvorsorge und
+    Online-Banking gehackt. Wie Yonhap am 10. Dezember unter Berufung auf
+    Unterlagen der Bank berichtet, flossen sensible Daten von 216 Kunden ab,
+    darunter Registrierungs- und Kontonummern. Der Zugang erfolgte über eine
+    Schwachstelle, mit der sich die Anmeldeprüfung umgehen ließ.
+  en: >-
+    South Korea's state-run Korea Development Bank was hacked on 3 December
+    2026 through its pension and online banking sites. As Yonhap reported on
+    10 December, citing documents from the bank, sensitive data of 216
+    customers leaked, including resident registration and account numbers.
+    Access was gained through a vulnerability that allowed the login
+    authentication to be bypassed.
+disclosedOn: "2026-12-10"
+occurred:
+  from: "2026-12-03"
+  to: "2026-12-04"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  peopleAffected: 216
+  dataExfiltrated: true
+  note:
+    de: >-
+      Für den Angriff wurden IP-Adressen aus 17 Ländern und Regionen
+      genutzt.
+    en: >-
+      IP addresses from 17 countries and regions were used in the attack.
+sources:
+  - title: "산업은행 해킹에 17개국 IP 동원…고객 216명 정보 유출(종합) | 연합뉴스"
+    publisher: "Yonhap"
+    url: https://www.yna.co.kr/view/AKR20261210036851002
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

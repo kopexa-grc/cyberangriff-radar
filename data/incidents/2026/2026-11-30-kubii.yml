@@ -1,0 +1,39 @@
+id: 2026-11-30-kubii
+organization: kubii
+title:
+  de: "Unbefugter Zugriff auf Kundendaten des Onlinehändlers Kubii"
+  en: "Unauthorised access to customer data at online retailer Kubii"
+summary:
+  de: >-
+    Der französische Elektronikhändler Kubii aus Dardilly hat Kunden über
+    einen unbefugten Zugriff auf seine Systeme informiert. Betroffen sein
+    können unter anderem Namen, Adressen, Geburtsdaten, Bestellverläufe,
+    Rechnungen und verschlüsselte Passwörter. Nach Angaben des Unternehmens
+    wurde Schadcode entfernt und eine ausgenutzte Sicherheitslücke
+    geschlossen.
+  en: >-
+    French electronics retailer Kubii, based in Dardilly, informed customers
+    of unauthorised access to its systems. Data potentially affected include
+    names, addresses, dates of birth, order histories, invoices and
+    encrypted passwords. According to the company, malicious code was
+    removed and an exploited security flaw was fixed.
+disclosedOn: "2026-11-30"
+attackTypes: [unauthorized-access, malware]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Ob Daten eingesehen oder kopiert wurden, wird noch geprüft.
+      Vollständige Bankdaten sind laut Unternehmen nicht betroffen.
+    en: >-
+      Whether data were viewed or copied is still being investigated.
+      According to the company, no complete bank details are affected.
+sources:
+  - title: "Kubii : un pirate accède aux données clients du spécialiste français du Raspberry Pi"
+    publisher: "Cyberattaque.org"
+    url: https://www.cyberattaque.org/kubii-un-pirate-accede-aux-donnees-clients-du-specialiste-francais-du-raspberry-pi/
+    kind: media
+    publishedOn: "2026-11-30"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

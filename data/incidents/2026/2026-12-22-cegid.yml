@@ -1,0 +1,40 @@
+id: 2026-12-22-cegid
+organization: cegid
+title:
+  de: "Cyberangriff auf Bankdienst-Plattformen des Softwareanbieters Cegid"
+  en: "Cyberattack on banking service platforms of software vendor Cegid"
+summary:
+  de: >-
+    Der französische Softwareanbieter Cegid wurde am 20. Dezember 2026 Ziel
+    eines Cyberangriffs. Nach Angaben des Unternehmens untersucht es ein
+    Sicherheitsproblem bei den Plattformen CRB und CSB, die Bankdienste
+    seiner Kunden unterstützen, und nahm sie vorsorglich offline. Qonto und
+    Thémis Banque setzten daraufhin Onlinebankdienste aus und hatten
+    zunächst keinen Datenabfluss festgestellt.
+  en: >-
+    The French software vendor Cegid was hit by a cyberattack on 20 December
+    2026. According to the company, it is investigating a security problem
+    affecting its CRB and CSB platforms, which support its clients' banking
+    services, and took them offline as a precaution. Qonto and Thémis Banque
+    then suspended online banking services and had not found any data leak
+    so far.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-12-20"
+attackTypes: [unauthorized-access, supply-chain]
+status: reported
+impact:
+  operationsDisrupted: true
+related:
+  - organization: qonto
+    role: customer
+  - organization: themis-banque
+    role: customer
+sources:
+  - title: "Rhône. L’entreprise lyonnaise Cegid victime d’une cyberattaque, une enquête en cours"
+    publisher: "Le Progrès"
+    url: https://www.leprogres.fr/economie/2026/12/22/l-entreprise-lyonnaise-cegid-victime-d-une-cyberattaque-une-enquete-en-cours
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

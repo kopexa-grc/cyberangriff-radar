@@ -1,0 +1,42 @@
+id: 2026-12-20-scylladb
+organization: scylladb
+title:
+  de: "Angriff auf Scylla Cloud mit Zugriff auf Kundencluster"
+  en: "Attack on Scylla Cloud with access to customer clusters"
+summary:
+  de: >-
+    Zwischen dem 16. und 19. Dezember 2026 griff ein Angreifer nach Angaben
+    des US-Datenbankanbieters ScyllaDB mit gestohlenen Zugangsdaten des
+    Unternehmens auf Geheimnisse in dessen Cloud-Konten zu und öffnete
+    Netzwerkzugänge zu einzelnen Kundenclustern. Bei einigen davon las er
+    Daten. Als Einstieg nennt der Untersuchungsbericht eine
+    Zero-Day-Schwachstelle in einem internen Dienst zur Anzeige des
+    Build-Status.
+  en: >-
+    US database provider ScyllaDB says that between 16 and 19 December 2026
+    an attacker used stolen company credentials to read secrets in its cloud
+    accounts and open network access to a limited number of customer
+    clusters. On some of them, the attacker read data. The investigation
+    report identifies a zero-day vulnerability in an internal build status
+    service as the entry point.
+disclosedOn: "2026-12-20"
+occurred:
+  from: "2026-12-16"
+  to: "2026-12-19"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Laut ScyllaDB wurden 11 Kunden über den Datenschutzvorfall informiert.
+    en: >-
+      ScyllaDB says it notified 11 customers about the data breach.
+sources:
+  - title: "A Letter from Dor Laor on the Scylla Cloud Security Incident"
+    publisher: "ScyllaDB"
+    url: https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/
+    kind: organization
+    publishedOn: "2026-12-20"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

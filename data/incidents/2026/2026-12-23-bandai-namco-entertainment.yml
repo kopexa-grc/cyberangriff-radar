@@ -1,0 +1,41 @@
+id: 2026-12-23-bandai-namco-entertainment
+organization: bandai-namco-entertainment
+title:
+  de: "Datenabfluss aus Entwicklungsumgebung eines Spiels von Bandai Namco Entertainment"
+  en: "Data leaked from development environment of a Bandai Namco game"
+summary:
+  de: >-
+    Der japanische Spieleanbieter Bandai Namco Entertainment teilte am 23.
+    Dezember 2026 mit, dass auf die Entwicklungsumgebung des
+    Smartphone-Spiels „The Idolmaster Million Live! Theater Days“ unbefugt
+    zugegriffen wurde. Dabei flossen Kundendaten ab, darunter
+    Kontokennungen, Kaufhistorien, IP-Adressen und Geräteinformationen. Der
+    Zugriff wurde am 17. Dezember festgestellt und der genutzte Weg am 18.
+    Dezember gesperrt.
+  en: >-
+    Japanese game company Bandai Namco Entertainment announced on 23
+    December 2026 that the development environment of the smartphone game
+    'The Idolmaster Million Live! Theater Days' had been accessed without
+    authorisation. Customer data leaked, including account identifiers,
+    purchase history, IP addresses and device information. The access was
+    detected on 17 December and the route used was blocked on 18 December.
+disclosedOn: "2026-12-23"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind nach derzeitigem Stand bis zu rund 500.000 Konten.
+      Namen und Anschriften sind nicht enthalten.
+    en: >-
+      As things stand, up to around 500,000 accounts are affected. Names and
+      addresses are not included.
+sources:
+  - title: "「ミリシタ」開発環境に不正アクセス、最大約50万アカウントの情報漏えい　課金履歴など"
+    publisher: "ITmedia NEWS"
+    url: https://www.itmedia.co.jp/news/article/2612/24/2000004359/
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

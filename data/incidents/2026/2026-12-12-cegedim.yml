@@ -1,0 +1,44 @@
+id: 2026-12-12-cegedim
+organization: cegedim
+title:
+  de: "Datenabfluss bei Cegedim über eine Anwendung von Ivanti"
+  en: "Data exfiltration at Cegedim via an Ivanti application"
+summary:
+  de: >-
+    Der französische Anbieter von Gesundheits-IT Cegedim bestätigte am 12.
+    Dezember 2026 einen Datenabfluss über eine Anwendung seines
+    Dienstleisters Ivanti, die einige Kunden von Cegedim Outsourcing nutzen.
+    Nach Angaben des Unternehmens ist der Vorfall eingedämmt und die
+    Fachlösungen, darunter die Software für Arztpraxen, sind nicht
+    betroffen. Die Untersuchungen dauern an.
+  en: >-
+    On 12 December 2026, the French health technology company Cegedim
+    confirmed data exfiltration through an application of its provider
+    Ivanti used by some customers of Cegedim Outsourcing. According to the
+    company, the incident has been contained and its business solutions,
+    including medical software, are not affected. Investigations are
+    ongoing.
+disclosedOn: "2026-12-12"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Gruppe ScarlettGroup hat den Angriff für sich beansprucht. Die von
+      ihr genannten Datenmengen sind nicht bestätigt.
+    en: >-
+      The group ScarlettGroup claimed the attack. The data volumes it cites
+      have not been confirmed.
+related:
+  - organization: ivanti
+    role: supplier
+sources:
+  - title: "Cyberattaque chez Cegedim : des données liées aux pharmacies potentiellement dérobées"
+    publisher: "Le Moniteur des pharmacies"
+    url: https://www.lemoniteurdespharmacies.fr/business/numerique/digitalisation/nouvelle-cyberattaque-chez-cegedim-pres-de-25-000-donnees-liees-aux-pharmacies-potentiellement-derobees
+    kind: media
+    publishedOn: "2026-12-14"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

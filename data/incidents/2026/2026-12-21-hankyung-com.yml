@@ -1,0 +1,41 @@
+id: 2026-12-21-hankyung-com
+organization: hankyung-com
+title:
+  de: "Abfluss von Mitgliederdaten beim Nachrichtenportal Hankyung.com"
+  en: "Member data leaked from news portal Hankyung.com"
+summary:
+  de: >-
+    Beim südkoreanischen Nachrichtenportal Hankyung.com, dem Onlinemedium
+    der Korea Economic Daily, sind Mitgliederdaten abgeflossen. Nach Angaben
+    des Unternehmens wurde am 18. Dezember 2026 festgestellt, dass Daten
+    durch einen irregulären Zugriff auf das zentrale
+    Mitgliederverwaltungssystem abgeflossen waren; der Abfluss geschah am 7.
+    Dezember. Betroffen sind einige als Benutzerkennung verwendete
+    E-Mail-Adressen oder Mobiltelefonnummern.
+  en: >-
+    Member data has leaked from Hankyung.com, the South Korean online outlet
+    of the Korea Economic Daily. According to the company, it established on
+    18 December 2026 that data had leaked through irregular access to its
+    integrated member management system; the leak occurred on 7 December.
+    The data concerned are some email addresses or mobile phone numbers used
+    as user IDs.
+disclosedOn: "2026-12-21"
+occurred:
+  from: "2026-12-07"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Passwörter sind nach Angaben des Unternehmens nicht abgeflossen.
+    en: >-
+      According to the company, passwords were not leaked.
+sources:
+  - title: "한경닷컴, 회원 개인정보 유출"
+    publisher: "미디어스"
+    url: https://www.mediaus.co.kr/news/articleView.html?idxno=319708
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

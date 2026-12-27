@@ -1,0 +1,37 @@
+id: 2026-11-26-opinium
+organization: opinium
+title:
+  de: "Unbefugter Zugriff auf Daten des Opinium-Panels über einen Dienstleister"
+  en: "Unauthorized access to Opinium panel data via a technology provider"
+summary:
+  de: >-
+    Beim britischen Meinungsforschungsunternehmen Opinium verschaffte sich
+    am 21. November 2026 ein Unbefugter Zugang zu den Systemen eines
+    Technologiedienstleisters, der die Website des Befragungspanels
+    mitbetreibt. Nach Angaben des Unternehmens wurde dabei auf Namen,
+    E-Mail-Adressen, Benutzernamen und Passwörter in verschlüsselter Form
+    zugegriffen. Umfrageantworten und Finanzdaten wurden laut Opinium nicht
+    entwendet. Die Website wurde vom Netz genommen.
+  en: >-
+    At the British polling firm Opinium, someone gained unauthorized access
+    on 21 November 2026 to the systems of a technology provider that helps
+    operate the survey panel website. According to the company, names, email
+    addresses, usernames and passwords in encrypted form were accessed.
+    Opinium said survey answers and financial information were not taken.
+    The website was taken offline.
+disclosedOn: "2026-11-26"
+occurred:
+  from: "2026-11-21"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+sources:
+  - title: "Opinium data breach exposes names, emails, and passwords"
+    publisher: "Brit Brief"
+    url: https://britbrief.co.uk/crime/cybercrime/opinium-breach-exposes-names-emails-and-passwords.html
+    kind: media
+    publishedOn: "2026-11-26"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

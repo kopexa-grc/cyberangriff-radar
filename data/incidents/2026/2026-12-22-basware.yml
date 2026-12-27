@@ -1,0 +1,134 @@
+id: 2026-12-22-basware
+organization: basware
+title:
+  de: "Unbefugter Zugriff auf Kundendaten beim Rechnungssoftware-Anbieter Basware"
+  en: "Unauthorised access to customer data at invoicing software firm Basware"
+summary:
+  de: >-
+    Beim finnischen Anbieter von Rechnungssoftware Basware haben Unbefugte
+    auf Kundendaten zugegriffen, wie Kunden des Unternehmens seit dem 22.
+    Dezember 2026 mitteilen. Systeme und Dienste fielen aus, sodass sich bei
+    mehreren Kunden die Bearbeitung und Bezahlung von Rechnungen verzögert.
+    Nach Angaben von Islington Council bestätigte Basware, dass Lieferanten-
+    und Rechnungsdaten des Bezirks entwendet wurden.
+  en: >-
+    At Finnish invoicing software provider Basware, unauthorised parties
+    accessed customer data, as customers of the company have reported since
+    22 December 2026. Systems and services became unavailable, delaying
+    invoice processing and payment at several customers. According to
+    Islington Council, Basware confirmed that the borough's supplier and
+    invoice data was taken.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-12-18"
+attackTypes: [data-breach, supply-chain, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die belgische Europabank nennt laut RTBF rund 20.000 möglicherweise
+      betroffene Kunden. Varma erklärt nach Angaben von Basware, die eigenen
+      Daten seien nicht gefährdet. Die Untersuchung läuft.
+    en: >-
+      According to RTBF, Belgium's Europabank says around 20,000 customers
+      may be affected. Varma states, based on information from Basware, that
+      its data is not compromised. The investigation is ongoing.
+related:
+  - organization: europabank
+    role: customer
+  - organization: engie
+    role: customer
+  - organization: ramirent
+    role: customer
+  - organization: srv
+    role: customer
+  - organization: provincia
+    role: customer
+  - organization: lahden-kaupunki
+    role: customer
+  - organization: varma
+    role: customer
+  - organization: metsahallitus
+    role: customer
+  - organization: hsy
+    role: customer
+  - organization: tu-delft
+    role: customer
+  - organization: nammo
+    role: customer
+  - organization: islington-council
+    role: customer
+sources:
+  - title: "Security incident at our service provider Basware"
+    publisher: "Ramirent"
+    url: https://www.ramirent.com/stories/security-incident-at-our-service-provider-basware/
+    kind: related-party
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+  - title: "Information for suppliers on data security incident"
+    publisher: "Islington Council"
+    url: https://www.islington.gov.uk/about-the-council/cyber-security/information-for-suppliers-on-data-security-incident
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "Service clientèle pour les indépendants"
+    publisher: "ENGIE"
+    url: https://www.engie.be/fr/professionals/support/faq/facture/basware-securite/
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "Baswaren tietoturvapoikkeama ja sen mahdolliset vaikutukset yhteistyökumppaneillemme"
+    publisher: "SRV"
+    url: https://www.srv.fi/srv-yrityksena/ajankohtaista/uutiset/baswaren-tietoturvapoikkeama-ja-sen-mahdolliset-vaikutukset-yhteistyokumppaneillemme/
+    kind: related-party
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-27"
+  - title: "Lahden kaupungin ostolaskujen maksamisessa voi esiintyä viivettä"
+    publisher: "Lahden kaupunki"
+    url: https://www.lahti.fi/uutiset/lahden-kaupungin-ostolaskujen-maksamisessa-voi-esiintya-viivetta/
+    kind: related-party
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+  - title: "Varman ostolaskujen käsittelyssä viivettä Baswaren tietoturvapoikkeaman vuoksi"
+    publisher: "Varma"
+    url: https://www.toimitilat.varma.fi/tama-on-varma/ajankohtaista/uutiset-ja-artikkelit/uutiset/2026-q4/varman-ostolaskujen-kasittelyssa-viivetta-baswaren-tietoturvapoikkeaman-vuoksi/
+    kind: related-party
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-27"
+  - title: "Basware cyber incident: potential consequences for suppliers"
+    publisher: "TU Delft"
+    url: https://www.tudelft.nl/en/2026/tu-delft/basware-cyber-incident-potential-consequences-for-suppliers
+    kind: related-party
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-27"
+  - title: "Suomalainen ohjelmistoyritys Basware tietomurron kohteena"
+    publisher: "Yle Uutiset"
+    url: https://yle.fi/a/74-20263866
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-27"
+  - title: "Dataintrång hos bolag som hanterar räkningar åt tusentals företag"
+    publisher: "Svenska Yle"
+    url: https://yle.fi/a/7-10110991
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-27"
+  - title: "Metsähallitus tietomurto laskutusjärjestelmä"
+    publisher: "Kotimaan Sanomat"
+    url: https://kotimaansanomat.fi/uusimaa/general/metsahallituksen-laskutusjarjestelma-hairiossa-tietomurron-vuoksi
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-27"
+  - title: "Nammo er blant de berørte etter dataangrep mot Basware"
+    publisher: "VG"
+    url: https://www.vg.no/nyheter/i/z0r1Pr/nammo-er-blant-de-beroerte-etter-dataangrep-mot-basware
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-27"
+  - title: "Eurostar Passengers Targeted With Fake Cancellation Emails After Cyberattack"
+    publisher: "BERNAMA"
+    url: https://www.bernama.com/en/news.php?id=2651737
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

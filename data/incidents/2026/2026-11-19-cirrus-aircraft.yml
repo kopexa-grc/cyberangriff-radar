@@ -1,0 +1,36 @@
+id: 2026-11-19-cirrus-aircraft
+organization: cirrus-aircraft
+title:
+  de: "Datenabfluss bei Cirrus Aircraft nach Social-Engineering-Angriff"
+  en: "Data disclosure at Cirrus Aircraft after social engineering attack"
+summary:
+  de: >-
+    Beim US-Flugzeughersteller Cirrus Aircraft gelangten am 17. Juli 2026
+    durch einen Social-Engineering-Vorfall sensible Daten an Unbekannte.
+    Laut den Meldungen an US-Behörden gehören dazu Namen, Anschriften,
+    Zugangsdaten, Sozialversicherungsnummern, Ausweisnummern sowie
+    medizinische und finanzielle Angaben. Nach Angaben des Fliegerverbands
+    AOPA sind 3.903 Personen betroffen.
+  en: >-
+    At the US aircraft manufacturer Cirrus Aircraft, sensitive data was
+    disclosed to an unknown party on 17 July 2026 through a social
+    engineering incident. According to filings with US authorities, it
+    includes names, addresses, login credentials, Social Security numbers,
+    ID numbers and medical and financial information. According to the
+    pilots' association AOPA, 3,903 people are affected.
+disclosedOn: "2026-11-19"
+occurred:
+  from: "2026-07-17"
+attackTypes: [data-breach]
+vector: social-engineering
+status: reported
+impact:
+  peopleAffected: 3903
+sources:
+  - title: "Cirrus data breach exposed financial, medical, ID records"
+    publisher: "AOPA"
+    url: https://www.aopa.org/news-and-media/all-news/2026/november/19/cirrus-data-breach
+    kind: media
+    publishedOn: "2026-11-19"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

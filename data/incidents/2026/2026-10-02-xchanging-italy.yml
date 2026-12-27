@@ -1,0 +1,46 @@
+id: 2026-10-02-xchanging-italy
+organization: xchanging-italy
+title:
+  de: "Datendiebstahl beim IT-Dienstleister Xchanging Italy"
+  en: "Data theft at IT service provider Xchanging Italy"
+summary:
+  de: >-
+    Beim italienischen Dienstleister Xchanging Italy, der unter anderem den
+    Wertpapierhändler Saxo SIM bei aufsichtsrechtlichen Meldungen
+    unterstützt, gab es einen unbefugten Zugriff auf eine Umgebung zum
+    Dokumentenaustausch. Nach Angaben von Saxo SIM wurden zwischen dem 30.
+    September und dem 2. Oktober 2026 Dateien mit personenbezogenen Daten
+    kopiert. Betroffen sind einige aktuelle und ehemalige Kunden von Saxo
+    SIM.
+  en: >-
+    Xchanging Italy, an Italian service provider that supports the
+    investment firm Saxo SIM with regulatory reporting, suffered
+    unauthorised access to a document exchange environment. According to
+    Saxo SIM, files containing personal data were copied between 30
+    September and 2 October 2026. Some current and former Saxo SIM customers
+    are affected.
+disclosedOn: "2026-10-02"
+occurred:
+  from: "2026-09-30"
+  to: "2026-10-02"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Dateien können unter anderem Art und Nummer von Ausweisdokumenten
+      enthalten. Laut Xchanging wurde der Dienst nicht unterbrochen.
+    en: >-
+      The files may include, among other things, identity document types and
+      numbers. According to Xchanging, the service was not interrupted.
+related:
+  - organization: saxo-sim
+    role: customer
+sources:
+  - title: "Avvisi | Saxo Italia"
+    publisher: "Saxo SIM"
+    url: https://www.home.saxo/it-it/legal/privacy-policy/notices
+    kind: related-party
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

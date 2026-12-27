@@ -1,0 +1,39 @@
+id: 2026-12-16-jera
+organization: jera
+title:
+  de: "Unbefugter Zugriff auf Aufgaben-App für Kraftwerkspersonal von JERA"
+  en: "Unauthorised access to JERA task app for power plant staff"
+summary:
+  de: >-
+    Beim japanischen Stromerzeuger JERA kam es zu einem unbefugten Zugriff
+    auf eine App zur Aufgabenverwaltung für Kraftwerksbeschäftigte. Nach
+    Angaben des Unternehmens bestätigte es am 7. Dezember 2026, dass Namen
+    und E-Mail-Adressen von Beschäftigten und Geschäftspartnern abgeflossen
+    waren. Stromversorgung und Kraftwerksbetrieb waren nicht beeinträchtigt.
+  en: >-
+    The Japanese power generator JERA suffered unauthorised access to a task
+    management app for power plant staff. According to the company, it
+    confirmed on 7 December 2026 that names and email addresses of employees
+    and business partners had been leaked. Power supply and plant operations
+    were not affected.
+disclosedOn: "2026-12-16"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  recordsAffected: 395
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      381 Datensätze betreffen Beschäftigte von JERA, 14 Personen bei
+      Geschäftspartnern.
+    en: >-
+      381 records concern JERA employees, 14 concern people at business
+      partners.
+sources:
+  - title: "発電所員向けタスク管理アプリへの不正アクセスによる情報流出 | お知らせ（2026年） | JERA"
+    publisher: "JERA"
+    url: https://www.jera.co.jp/news/notice/20261216_2634
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

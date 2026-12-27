@@ -1,0 +1,42 @@
+id: 2026-12-25-coinbase
+organization: coinbase
+title:
+  de: "Angreifer nutzen Fehler bei Einzahlungen und stehlen Firmengelder von Coinbase"
+  en: "Attackers exploit deposit bug to steal Coinbase corporate funds"
+summary:
+  de: >-
+    Die US-Kryptobörse Coinbase bestätigte am 25. Dezember 2026, dass
+    Angreifer einen Fehler in der Verarbeitung von Einzahlungen ausgenutzt
+    und Firmengelder gestohlen haben, wie Cointelegraph berichtet. Nach
+    Angaben des Unternehmens sind Kundenguthaben und Börsenbetrieb nicht
+    betroffen, Zugriff auf Systeme oder Konten habe es nicht gegeben. Der
+    Fehler wurde behoben.
+  en: >-
+    US crypto exchange Coinbase confirmed on 25 December 2026 that attackers
+    exploited a deposit processing bug to steal corporate funds,
+    Cointelegraph reports. According to the company, customer assets and
+    exchange operations are unaffected and there was no access to its
+    systems or accounts. The bug has been fixed.
+disclosedOn: "2026-12-25"
+attackTypes: [fraud]
+vector: vulnerability
+status: reported
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Coinbase sprach von einem kleinen Betrag. Ein Analyst hatte Abhebungen
+      von rund 80 Millionen US-Dollar gemeldet; ob sie mit dem Vorfall
+      zusammenhängen, bestätigte das Unternehmen nicht.
+    en: >-
+      Coinbase described the loss as a small amount. An analyst had flagged
+      about 80 million US dollars in withdrawals; the company did not
+      confirm whether they are linked.
+sources:
+  - title: "Coinbase Confirms Exploit Amid $80M Withdrawal Reports"
+    publisher: "Cointelegraph"
+    url: https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe
+    kind: media
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

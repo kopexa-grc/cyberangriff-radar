@@ -1,0 +1,45 @@
+id: 2026-12-23-kfc-japan
+organization: kfc-japan
+title:
+  de: "Unbefugter Zugriff auf Kundendaten von KFC Japan bei Dienstleister"
+  en: "Unauthorised access to KFC Japan customer data at a vendor"
+summary:
+  de: >-
+    Kentucky Fried Chicken Japan teilte am 23. Dezember 2026 mit, dass es am
+    18. Dezember einen unbefugten Zugriff auf einen Cloud-Analysedienst
+    eines externen Anbieters gab. Nach Angaben des Unternehmens erfolgten
+    dabei Aktionen zum Auslesen von Kundendaten. Geprüft werden unter
+    anderem Mitgliedsnummern, Namen, Telefonnummern, Geburtsdaten,
+    E-Mail-Adressen sowie Nummern und PINs von Guthabenkarten.
+  en: >-
+    On 23 December 2026, Kentucky Fried Chicken Japan said unauthorised
+    access to a cloud analytics service run by an outside vendor had
+    occurred on 18 December. According to the company, data extraction
+    operations targeting customer information were carried out. The records
+    under review include membership numbers, names, phone numbers, dates of
+    birth, email addresses and prepaid card numbers and PINs.
+disclosedOn: "2026-12-23"
+occurred:
+  from: "2026-12-18"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Die Untersuchung umfasst Daten von bis zu 17,45 Millionen
+      App-Mitgliedern. Welche Datensätze tatsächlich kopiert wurden, ist
+      nicht mitgeteilt; eine mögliche Betroffenheit von Beschäftigtendaten
+      wird gesondert geprüft.
+    en: >-
+      The investigation covers data of up to 17.45 million app members. It
+      has not been disclosed which records were actually copied; possible
+      exposure of employee data is being investigated separately.
+sources:
+  - title: "KFC Japan Data Breach Exposes Potentially Stolen Customer Details and Prepaid Card PINs - Cyber Security News"
+    publisher: "Cyber Security News"
+    url: https://cybersecuritynews.com/kfc-japan-data-breach/
+    kind: media
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

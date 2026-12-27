@@ -1,0 +1,37 @@
+id: 2026-12-17-vevor
+organization: vevor
+title:
+  de: "Schadcode zum Abgreifen von Kreditkartendaten auf der Website von VEVOR"
+  en: "Card-skimming code on the VEVOR website"
+summary:
+  de: >-
+    Auf der Website der Marke VEVOR für Heimwerkerbedarf und Geräte hatten
+    Angreifer laut dem Sicherheitsunternehmen InfoHawk Schadcode in eine
+    Marketingdatei eingefügt. Der Code sollte beim Bezahlen Kartennummern,
+    Ablaufdaten und Prüfziffern abgreifen. VEVOR hat die Datei nach Angaben
+    von InfoHawk durch eine saubere Version ersetzt.
+  en: >-
+    According to security firm InfoHawk, attackers added malicious code to a
+    marketing file on the website of home improvement and equipment brand
+    VEVOR. The code was designed to collect card numbers, expiry dates and
+    security codes during checkout. InfoHawk says VEVOR has replaced the
+    file with a clean version.
+disclosedOn: "2026-12-17"
+attackTypes: [malware, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Laut InfoHawk ist nicht bekannt, ob tatsächlich Zahlungsdaten von
+      Kunden abgegriffen wurden.
+    en: >-
+      According to InfoHawk, it is not known whether any customers' payment
+      information was actually stolen.
+sources:
+  - title: "Hackers are adding codes to websites so they can steal your credit card - with Lowe's and Spectrum just hit"
+    publisher: "The Independent"
+    url: https://www.the-independent.com/us/money/hackers-credit-card-info-lowes-spectrum-b3107844.html
+    kind: media
+    publishedOn: "2026-12-26"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

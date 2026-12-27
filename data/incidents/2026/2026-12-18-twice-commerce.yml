@@ -1,0 +1,49 @@
+id: 2026-12-18-twice-commerce
+organization: twice-commerce
+title:
+  de: "Unbefugter Zugriff auf Bestelldaten beim Vermietungssoftware-Anbieter Twice Commerce"
+  en: "Unauthorised access to order data at rental software provider Twice Commerce"
+summary:
+  de: >-
+    Beim finnischen Anbieter von Vermietungssystemen Twice Commerce
+    verschaffte sich nach Angaben der Skigebiete Ruka und Pyhä am 18.
+    Dezember 2026 ein externer Angreifer über ein internes Supportkonto
+    Zugriff auf Bestelldaten von Webshops. Möglicherweise betroffen sind
+    Namen, Kontaktdaten, Mietbestellungen und Angaben zu früheren
+    Skipasskäufen. Der Anbieter sperrte den Zugang noch am selben Abend.
+  en: >-
+    According to the ski resorts Ruka and Pyhä, on 18 December 2026 an
+    external attacker gained access to webshop order data at Finnish rental
+    system provider Twice Commerce through an internal support account.
+    Names, contact details, rental order information and details of previous
+    lift ticket purchases are potentially affected. The provider blocked the
+    access later that evening.
+disclosedOn: "2026-12-18"
+occurred:
+  from: "2026-12-18"
+attackTypes: [supply-chain, data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Zahlungskartendaten, Passwörter und Anschriften waren nicht betroffen.
+    en: >-
+      No payment card details, passwords or address information were
+      involved.
+related:
+  - organization: rukakeskus
+    role: customer
+  - organization: pyhatunturi
+    role: customer
+sources:
+  - title: "Information regarding a data security incident concerning our rental webshop system supplier"
+    publisher: "Ruka"
+    url: https://www.ruka.fi/en/page/information-regarding-data-security-incident-concerning-our-rental-webshop-system-supplier
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "Information regarding a data security incident concerning our rental webshop system supplier"
+    publisher: "Pyhä"
+    url: https://www.pyha.fi/en/page/information-regarding-data-security-incident-concerning-our-rental-webshop-system-supplier
+    kind: related-party
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

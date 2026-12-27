@@ -1,0 +1,39 @@
+id: 2026-12-23-icecure-medical
+organization: icecure-medical
+title:
+  de: "Unbefugter Zugriff und Kopieren von Dateien bei IceCure Medical"
+  en: "Unauthorised access and copying of files at IceCure Medical"
+summary:
+  de: >-
+    Der israelische Medizintechnikhersteller IceCure Medical hat nach
+    eigenen Angaben am 20. Dezember 2026 einen unbefugten Zugriff auf seine
+    IT-Systeme festgestellt, bei dem Dateien kopiert wurden. Es handelt sich
+    vor allem um interne Unterlagen zu Zulassung, Forschung und Entwicklung,
+    Fertigung und Technik. Der Geschäftsbetrieb wurde nach Angaben des
+    Unternehmens nicht gestört.
+  en: >-
+    The Israeli medical device maker IceCure Medical says it became aware on
+    20 December 2026 of unauthorised access to its IT systems in which files
+    were copied. They are mainly internal regulatory, research and
+    development, manufacturing and engineering documents. According to the
+    company, business operations were not disrupted.
+disclosedOn: "2026-12-23"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Eine Datei enthält Angaben zu klinischen Eingriffen, jedoch keine
+      Patientennamen oder anderen direkten Identifikatoren.
+    en: >-
+      One file contains clinical procedure information, but no patient names
+      or other direct identifiers.
+sources:
+  - title: "Form 6-K, IceCure Medical Ltd."
+    publisher: "U.S. Securities and Exchange Commission"
+    url: https://www.sec.gov/Archives/edgar/data/1584371/000121390026132448/ea0316527-6k_icecure.htm
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

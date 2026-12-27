@@ -1,0 +1,38 @@
+id: 2026-12-17-booking-com
+organization: booking-com
+title:
+  de: "Unbefugter Zugriff auf Identitätsprüfdaten von Booking.com bei einem Dienstleister"
+  en: "Unauthorised access to Booking.com identity verification data at a provider"
+summary:
+  de: >-
+    Booking.com warnt laut BleepingComputer vor einem Datenschutzvorfall bei
+    einem externen Anbieter für Identitätsprüfungen. Unbefugte haben demnach
+    möglicherweise auf Angaben aus Ausweisdokumenten, bei der Prüfung
+    eingereichte Bilder und die Prüfergebnisse zugegriffen. Die eigenen
+    Systeme waren nach Angaben des Unternehmens nicht betroffen.
+  en: >-
+    According to BleepingComputer, Booking.com is warning of a data breach
+    at a third-party identity verification provider. Unauthorised parties
+    may have accessed information from identification documents, images
+    submitted during verification and the verification results. The company
+    says its own systems were not affected.
+disclosedOn: "2026-12-17"
+attackTypes: [supply-chain, data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Der Dienstleister, der Zeitpunkt und die Zahl der Betroffenen wurden
+      nicht genannt.
+    en: >-
+      The provider, the time of the breach and the number of people affected
+      were not disclosed.
+sources:
+  - title: "Booking.com warns of third-party breach exposing ID verification data"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,61 @@
+id: 2026-12-16-gesbac
+organization: gesbac
+title:
+  de: "Unbefugter Zugriff auf Server des Abfallsoftware-Anbieters GESBAC"
+  en: "Unauthorized access to servers of waste software provider GESBAC"
+summary:
+  de: >-
+    Auf Server des französischen Anbieters GESBAC, der Software für die
+    Abfallwirtschaft von Kommunen betreibt, wurde am 10. und 11. Dezember
+    2026 unbefugt zugegriffen. Mehrere Gemeindeverbände teilten mit, dass
+    Kontaktdaten von Nutzern möglicherweise eingesehen wurden. Nach Angaben
+    der Interco Normandie Sud Eure wurde eine Anfang Dezember bekannt
+    gewordene Schwachstelle in Microsoft-Software ausgenutzt, und unter den
+    Betroffenen sind 49 französische Kommunalverwaltungen.
+  en: >-
+    Servers of French provider GESBAC, which runs waste management software
+    for local authorities, were accessed without authorization on 10 and 11
+    December 2026. Several intercommunal bodies said users' contact details
+    may have been viewed. According to Interco Normandie Sud Eure, a
+    Microsoft software vulnerability disclosed in early December was
+    exploited, and 49 French local authorities are among those affected.
+disclosedOn: "2026-12-16"
+occurred:
+  from: "2026-12-10"
+  to: "2026-12-11"
+attackTypes: [supply-chain, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Ein Datenabfluss wurde nach Angaben der Verbände bislang nicht
+      festgestellt.
+    en: >-
+      According to the authorities, no data exfiltration had been found.
+related:
+  - organization: grand-albigeois
+    role: customer
+  - organization: interco-normandie-sud-eure
+    role: customer
+  - organization: les-sables-d-olonne-agglomeration
+    role: customer
+sources:
+  - title: "Communiqué : cyberattaque"
+    publisher: "Interco Normandie Sud Eure"
+    url: https://www.normandiesudeure.fr/actualites/communique/
+    kind: related-party
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-27"
+  - title: "Information concernant la sécurité de vos données personnelles"
+    publisher: "Grand Albigeois"
+    url: https://www.grand-albigeois.fr/actualite/information-concernant-la-securite-de-vos-donnees-personnelles/
+    kind: related-party
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-27"
+  - title: "Incident de sécurité"
+    publisher: "Les Sables d’Olonne Agglomération"
+    url: https://www.lsoagglo.fr/vivreauxolonnes/les-sables-d-olonne-agglomeration/actualites/3474-incident-de-securite.html
+    kind: related-party
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

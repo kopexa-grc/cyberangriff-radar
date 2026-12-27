@@ -1,0 +1,32 @@
+id: 2026-09-29-seicomart
+organization: seicomart
+title:
+  de: "Unbefugter Zugriff auf Mitgliederdaten der Seicomart-App"
+  en: "Unauthorised access to Seicomart app member data"
+summary:
+  de: >-
+    Bei der japanischen Convenience-Kette Seicomart gab es einen unbefugten
+    Zugriff auf den Server der Kunden-App. Nach Angaben des Unternehmens in
+    seiner vierten Mitteilung sind 574.647 Konten von Clubmitgliedern
+    betroffen, die sich jemals in der App registriert hatten; ihre Daten
+    wurden unbefugt eingesehen. Das Unternehmen stellte Funktionen zur
+    Anmeldung und Datenpflege in App und Web ein.
+  en: >-
+    Japanese convenience store chain Seicomart suffered unauthorised access
+    to the server of its customer app. According to the company's fourth
+    notice, 574,647 accounts of club members who had ever registered in the
+    app are affected; their data was viewed without authorisation. The
+    company discontinued sign-up and data maintenance functions in the app
+    and on the web.
+disclosedOn: "2026-09-29"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  peopleAffected: 574647
+sources:
+  - title: "「セイコーマートアプリ」への不正アクセスによる個人情報の閲覧に関するお詫びとお知らせ（第四報）"
+    publisher: "セイコーマート"
+    url: https://online.seicomart.co.jp/delivery/cms/preview.php?pre_no=122
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

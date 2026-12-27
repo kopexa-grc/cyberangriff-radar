@@ -1,0 +1,40 @@
+id: 2026-12-17-tauron-sprzedaz
+organization: tauron-sprzedaz
+title:
+  de: "Möglicher unbefugter Zugriff auf Kundendaten bei TAURON Sprzedaż"
+  en: "Possible unauthorised access to customer data at TAURON Sprzedaż"
+summary:
+  de: >-
+    Die polnischen Stromvertriebsgesellschaften TAURON Sprzedaż und TAURON
+    Sprzedaż GZE haben nach eigenen Angaben Hinweise auf einen möglichen
+    unbefugten Zugriff auf Daten in ihren IT-Systemen erhalten. Nach
+    bisherigen Erkenntnissen könnten Daten einer großen Zahl von Kunden
+    abgegriffen worden sein. Der Vorfall wurde dem nationalen CSIRT und der
+    Datenschutzbehörde gemeldet.
+  en: >-
+    Polish electricity suppliers TAURON Sprzedaż and TAURON Sprzedaż GZE say
+    they received information indicating possible unauthorised access to
+    data in their IT systems. Findings so far suggest that data of a large
+    customer base may have been obtained. The incident was reported to the
+    national CSIRT and the data protection authority.
+disclosedOn: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Ein Abfluss der Daten ist nicht bestätigt. Einzelne
+      Kundenservice-Angebote können zeitweise ausfallen.
+    en: >-
+      A data leak is not confirmed. Some customer service offerings may be
+      temporarily unavailable.
+related:
+  - organization: tauron-sprzedaz-gze
+    role: partner
+sources:
+  - title: "Informacja dotycząca incydentu bezpieczeństwa danych w TAURON Sprzedaż i TAURON Sprzedaż GZE"
+    publisher: "TAURON Polska Energia"
+    url: https://media.tauron.pl/pr/881766/informacja-dotyczaca-incydentu-bezpieczenstwa-danych-w-tauron-sprzedaz-i-tauron-sprzedaz-gze
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

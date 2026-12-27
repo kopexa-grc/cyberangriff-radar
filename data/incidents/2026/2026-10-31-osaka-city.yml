@@ -1,0 +1,38 @@
+id: 2026-10-31-osaka-city
+organization: osaka-city
+title:
+  de: "E-Mail-Adressen von Nutzern des Online-Verwaltungsportals von Osaka abgeflossen"
+  en: "Email addresses of Osaka online administration users leaked"
+summary:
+  de: >-
+    Die japanische Stadt Osaka meldete einen Datenabfluss bei einem externen
+    E-Mail-Versanddienst, den ihr Online-Verwaltungssystem nutzt; Anbieter
+    des Systems ist das Unternehmen TKC. Betroffen sind nach Angaben der
+    Stadt E-Mail-Adressen von Empfängern, die zwischen dem 1. Juli und dem
+    31. Oktober 2026 Nachrichten aus dem System erhalten haben. Die Stadt
+    hatte am 4. November 2026 eine zweite Meldung zu dem Vorfall
+    veröffentlicht und später einen Abschlussbericht vorgelegt.
+  en: >-
+    The Japanese city of Osaka reported a data leak at an external email
+    delivery service used by its online administration system, which is
+    provided by the company TKC. According to the city, the affected data
+    are email addresses of recipients who received messages from the system
+    between 1 July and 31 October 2026. The city had published a second
+    notice on the incident on 4 November 2026 and later issued a final
+    report.
+disclosedOn: "2026-10-31"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+related:
+  - organization: tkc
+    role: supplier
+sources:
+  - title: "大阪市行政オンラインシステムにおいて利用するメール配信サービスでの情報漏えいについて（終報）"
+    publisher: "大阪市"
+    url: https://www.city.osaka.lg.jp/hodoshiryo/ictsenryakushitsu/0000691472.html
+    kind: authority
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

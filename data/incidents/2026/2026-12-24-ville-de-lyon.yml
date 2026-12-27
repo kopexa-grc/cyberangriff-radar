@@ -1,0 +1,41 @@
+id: 2026-12-24-ville-de-lyon
+organization: ville-de-lyon
+title:
+  de: "Cyberangriff auf den Parkdienstleister der Stadt Lyon legt Nutzerdaten offen"
+  en: "Cyberattack on Lyon's parking provider exposes user data"
+summary:
+  de: >-
+    Der Dienstleister, der für die französische Stadt Lyon das
+    Anwohnerparken verwaltet, wurde Ziel eines Cyberangriffs, wie die Stadt
+    laut Le Figaro am 24. Dezember 2026 mitteilte. Unbefugte griffen auf
+    persönliche Daten wie Identität, Kontaktdaten, Standortangaben und
+    einige sozioökonomische Angaben zu. Bankdaten sind nach Angaben der
+    Stadt nicht betroffen.
+  en: >-
+    The provider that manages residential parking for the French city of
+    Lyon was hit by a cyberattack, the city said on 24 December 2026
+    according to Le Figaro. The attackers accessed personal data such as
+    identity, contact details, location information and some socio-economic
+    fields. According to the city, no banking data is affected.
+disclosedOn: "2026-12-24"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der Zahlungsdienst für das Parken war vorübergehend nicht verfügbar
+      und wurde wiederhergestellt. Hinweise auf eine Verbreitung der Daten
+      lagen der Stadt nicht vor.
+    en: >-
+      The parking payment service was temporarily unavailable and has been
+      restored. The city had no indication that the data had been spread.
+sources:
+  - title: "Lyon : le service de stationnement de la Ville visé par une cyberattaque, des données de clients exposées"
+    publisher: "Le Figaro"
+    url: https://www.lefigaro.fr/lyon/lyon-le-service-de-stationnement-de-la-ville-vise-par-une-cyberattaque-des-donnees-clients-exposees-20261224
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

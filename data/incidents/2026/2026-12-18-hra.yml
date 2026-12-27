@@ -1,0 +1,44 @@
+id: 2026-12-18-hra
+organization: hra
+title:
+  de: "Schadsoftware-Angriff auf Videoüberwachungsserver des Entsorgers HRA"
+  en: "Malware attack on video surveillance server of waste company HRA"
+summary:
+  de: >-
+    Der norwegische Entsorgungsbetrieb HRA wurde nach eigenen Angaben am 18.
+    Dezember 2026 Ziel eines Virenangriffs auf den Server, der die
+    Videoaufzeichnungen vom Standort Trollmyra und der Biogasanlage
+    speichert. Der Betrieb geht davon aus, dass die dort gespeicherten
+    Aufnahmen in fremde Hände gelangt sind. Die Kameraüberwachung war laut
+    Update vom 21. Dezember wieder in Betrieb.
+  en: >-
+    Norwegian waste company HRA said that on 18 December 2026 it was hit by
+    a virus attack on the server storing video recordings from its Trollmyra
+    site and the biogas plant. The company assumes that the recordings
+    stored there have got into the wrong hands. According to an update of 21
+    December, camera surveillance was running again.
+disclosedOn: "2026-12-18"
+occurred:
+  from: "2026-12-18"
+attackTypes: [malware, unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der Server speicherte Aufnahmen von 14 Tagen, auf denen Personen und
+      Kennzeichen erkennbar sein können. Ob jemand die Aufnahmen gesehen
+      oder geteilt hat, ist laut HRA unbekannt. Der Vorfall wurde der
+      Datenschutzaufsicht gemeldet.
+    en: >-
+      The server held 14 days of recordings, which may show people and
+      number plates. HRA says it does not know whether anyone has viewed or
+      shared them. The incident was reported to the data protection
+      authority.
+sources:
+  - title: "Datainnbrudd i kameraovervåkingen på Trollmyra"
+    publisher: "HRA"
+    url: https://hra.no/forsidesaker/nyhetsarkiv/2026-nyhetsarkiv/datainnbrudd-i-kameraovervakingen-pa-trollmyra/
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

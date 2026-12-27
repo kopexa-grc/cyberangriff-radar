@@ -1,0 +1,30 @@
+id: 2026-12-11-seur
+organization: seur
+title:
+  de: "Unbefugter Zugriff auf Kundendaten beim Paketdienst SEUR"
+  en: "Unauthorized access to customer data at parcel carrier SEUR"
+summary:
+  de: >-
+    Beim spanischen Paketdienst SEUR (Geopost España) hat sich ein Dritter
+    unbefugt Zugang zu einzelnen Systemen und öffentlichen Abfragediensten
+    verschafft und dabei eine Schwachstelle eines externen Dritten
+    ausgenutzt. Das Unternehmen bestätigte am 11. Dezember, dass
+    personenbezogene Daten abgerufen wurden, darunter Namen, Liefer- oder
+    Abholadressen, Telefonnummern und E-Mail-Adressen.
+  en: >-
+    At Spanish parcel carrier SEUR (Geopost España), a third party gained
+    unauthorized access to certain systems and public query services by
+    exploiting a vulnerability of an external third party. The company
+    confirmed on 11 December that personal data had been accessed, including
+    names, delivery or pickup addresses, phone numbers and email addresses.
+disclosedOn: "2026-12-11"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+sources:
+  - title: "Información de servicios: Comunicado sobre incidente de seguridad de la información"
+    publisher: "SEUR"
+    url: https://www.seur.com/es/informacion-servicios/
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

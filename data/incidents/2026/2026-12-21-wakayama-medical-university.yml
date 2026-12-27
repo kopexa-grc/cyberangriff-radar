@@ -1,0 +1,38 @@
+id: 2026-12-21-wakayama-medical-university
+organization: wakayama-medical-university
+title:
+  de: "Unbefugter Zugriff auf Spesensystem eines Dienstleisters der Medizinuniversität Wakayama"
+  en: "Unauthorized access to expense system used by Wakayama Medical University"
+summary:
+  de: >-
+    Auf ein von einem Auftragnehmer betriebenes System zur Spesenabrechnung
+    der japanischen Medizinuniversität Wakayama haben Dritte vom 11. bis 13.
+    Dezember unbefugt zugegriffen. Nach Angaben der Universität könnten
+    Daten von Beschäftigten, Studierenden und Geschäftspartnern abgeflossen
+    sein, darunter Namen, Anschriften und E-Mail-Adressen.
+  en: >-
+    Third parties gained unauthorized access from 11 to 13 December to an
+    expense settlement system run by a contractor of Japan's Wakayama
+    Medical University. According to the university, data of staff, students
+    and business partners may have leaked, including names, addresses and
+    email addresses.
+disclosedOn: "2026-12-21"
+attackTypes: [supply-chain, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Möglicherweise betroffen sind 9.308 Einträge zu Beschäftigten und
+      Studierenden sowie 2.886 Einträge zu Personen und Firmen, die mit der
+      Universität in Geschäftsbeziehung stehen.
+    en: >-
+      Potentially affected are 9,308 entries on staff and students and 2,886
+      entries on people and companies doing business with the university.
+sources:
+  - title: "経費精算システムへの不正アクセスに伴う個人情報等の漏えいの可能性について"
+    publisher: "和歌山県立医科大学"
+    url: https://www.wakayama-med.ac.jp/info/osirase.html
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

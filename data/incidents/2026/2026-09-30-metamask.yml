@@ -1,0 +1,34 @@
+id: 2026-09-30-metamask
+organization: metamask
+title:
+  de: "Unbefugter Zugriff auf Teile der Infrastruktur von MetaMask"
+  en: "Unauthorised access to part of MetaMask's infrastructure"
+summary:
+  de: >-
+    Der US-Anbieter der Krypto-Wallet MetaMask hat am 28. September 2026
+    einen unbefugten Zugriff auf Teile seiner Infrastruktur festgestellt.
+    Ein Angreifer änderte bei einigen Ethereum-Validatoren kurzzeitig die
+    Empfängeradressen und leitete so in begrenztem Umfang Staking-Erträge
+    um. MetaMask nahm die betroffenen Validatoren vorsorglich aus dem
+    Betrieb und sieht keine Anzeichen dafür, dass Wallets kompromittiert
+    wurden.
+  en: >-
+    MetaMask, the US provider of a crypto wallet, identified unauthorised
+    access to part of its infrastructure on 28 September 2026. An attacker
+    briefly altered the recipient addresses of some Ethereum validators and
+    thereby diverted a limited amount of staking rewards. MetaMask exited
+    the affected validators as a precaution and sees no indication that
+    wallets were compromised.
+disclosedOn: "2026-09-30"
+occurred:
+  from: "2026-09-28"
+attackTypes: [unauthorized-access]
+status: confirmed
+sources:
+  - title: "MetaMask user update on recent security incident"
+    publisher: "MetaMask"
+    url: https://metamask.io/news/user-update
+    kind: organization
+    publishedOn: "2026-11-05"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

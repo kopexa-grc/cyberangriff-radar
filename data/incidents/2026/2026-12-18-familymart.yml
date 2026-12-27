@@ -1,0 +1,41 @@
+id: 2026-12-18-familymart
+organization: familymart
+title:
+  de: "Unbefugter Zugriff auf Druckdaten in der Netzwerkdruck-App von FamilyMart"
+  en: "Unauthorised access to print data in FamilyMart's network print app"
+summary:
+  de: >-
+    Bei der Smartphone-App für den Netzwerkdruck der japanischen
+    Handelskette FamilyMart, die auf einer Plattform von Sharp Marketing
+    Japan läuft, kam es nach Angaben des Unternehmens zu einem unbefugten
+    Zugriff. Möglicherweise sind Druckinformationen nach außen gelangt, und
+    zwar Drucknummern und Vorschaubilder aus Uploads vom 30. November bis
+    16. Dezember 2026. Die App wurde am 17. Dezember abgeschaltet.
+  en: >-
+    Japanese retail chain FamilyMart said there had been unauthorised access
+    to its smartphone app for network printing, which runs on a Sharp
+    Marketing Japan platform. Print information may have leaked, namely
+    print numbers and preview thumbnails from uploads between 30 November
+    and 16 December 2026. The app was shut down on 17 December.
+disclosedOn: "2026-12-18"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die App erhebt laut Unternehmen keine Namen, Anschriften, Kontaktdaten
+      oder Zahlungsdaten.
+    en: >-
+      According to the company, the app collects no names, addresses,
+      contact or payment data.
+related:
+  - organization: sharp-marketing-japan
+    role: supplier
+sources:
+  - title: "「ファミマネットワークプリント」スマートフォンアプリにおける不正アクセスおよび印刷情報の一部漏洩のおそれに関するお知らせ"
+    publisher: "ファミリーマート"
+    url: https://www.family.co.jp/info/info_20261218.html
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

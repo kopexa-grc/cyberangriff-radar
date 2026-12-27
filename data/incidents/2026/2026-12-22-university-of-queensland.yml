@@ -1,0 +1,38 @@
+id: 2026-12-22-university-of-queensland
+organization: university-of-queensland
+title:
+  de: "Angreifer entwenden Datensätze der University of Queensland über ein Mitarbeiterkonto"
+  en: "Attackers extract University of Queensland records via a staff account"
+summary:
+  de: >-
+    Die australische University of Queensland teilt mit, dass sich Angreifer
+    in einem Microsoft-Teams-Anruf als IT-Personal der Universität
+    ausgegeben und so Zugriff auf ein Mitarbeiterkonto erlangt haben. Dabei
+    entnahmen sie 14.861 Datensätze. Nach Angaben der Universität blieb der
+    Vorfall auf dieses eine Konto beschränkt.
+  en: >-
+    Australia's University of Queensland says attackers impersonated
+    university IT staff in a Microsoft Teams call and gained access to a
+    staff account. They extracted 14,861 records. According to the
+    university, the incident was limited to that single account.
+disclosedOn: "2026-12-22"
+attackTypes: [data-breach, account-takeover]
+vector: social-engineering
+status: confirmed
+impact:
+  recordsAffected: 14861
+  dataExfiltrated: true
+  note:
+    de: >-
+      Welche Informationen die Datensätze enthalten und wer betroffen ist,
+      wird noch untersucht.
+    en: >-
+      The university is still analysing what the records contain and who is
+      affected.
+sources:
+  - title: "Cyber security incident response"
+    publisher: "The University of Queensland"
+    url: https://about.uq.edu.au/safety-and-security/incident-response
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

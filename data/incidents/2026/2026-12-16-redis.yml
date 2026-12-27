@@ -1,0 +1,32 @@
+id: 2026-12-16-redis
+organization: redis
+title:
+  de: "Angriff auf Entwicklungssysteme von Redis"
+  en: "Attack on Redis development systems"
+summary:
+  de: >-
+    Der Datenbankanbieter Redis informierte ab dem 16. Dezember 2026 über
+    einen Sicherheitsvorfall in seinen Entwicklungssystemen, bei dem
+    Zugangsdaten und Sicherungen von Kundendatenbanken offengelegt wurden.
+    Nach Angaben des Unternehmens vom 17. Dezember hat der Angreifer keine
+    Redis-Software verändert, ersetzt oder veröffentlicht. Am 22. Dezember
+    meldete Redis weitere Versuche, die offengelegten Zugangsdaten zu
+    nutzen.
+  en: >-
+    Database vendor Redis began reporting on 16 December 2026 on a security
+    incident in its development systems in which credentials and backups of
+    customer databases were exposed. The company said on 17 December that
+    the attacker did not modify, replace or publish any Redis software. On
+    22 December Redis reported continued attempts to use the exposed
+    credentials.
+disclosedOn: "2026-12-16"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+sources:
+  - title: "Security Incident: Redis development systems"
+    publisher: "Redis"
+    url: https://redis.io/blog/security-incident-redis-development-systems-122026/
+    kind: organization
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

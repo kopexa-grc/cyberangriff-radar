@@ -1,0 +1,39 @@
+id: 2026-12-24-korea-federation-of-banks
+organization: korea-federation-of-banks
+title:
+  de: "Datenabfluss beim südkoreanischen Bankenverband"
+  en: "Data leak at the Korea Federation of Banks"
+summary:
+  de: >-
+    Der südkoreanische Bankenverband teilte am 24. Dezember 2026 mit, dass
+    durch ein Eindringen von außen in sein Abfragesystem für
+    Kreditvermittler personenbezogene Daten abgeflossen sind, wie Yonhap
+    berichtet. Dazu gehören Namen, Einwohnerregistrierungsnummern,
+    Mobilnummern, Registrierungsnummern und Vertragsinstitute. Der Verband
+    hatte die Auffälligkeit am 22. Dezember bemerkt und den Zugriff der
+    Angreifer-IP gesperrt.
+  en: >-
+    The Korea Federation of Banks said on 24 December 2026 that personal
+    data leaked through an external breach of its loan broker lookup system,
+    Yonhap reports. The data includes names, resident registration numbers,
+    mobile numbers, registration numbers and contracted financial firms. The
+    federation noticed the anomaly on 22 December and blocked the attacking
+    IP.
+disclosedOn: "2026-12-24"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind mehr als 59.000 Kreditvermittler.
+    en: >-
+      More than 59,000 loan brokers are affected.
+sources:
+  - title: "은행연합회 해킹사고…대출모집인 5만9천명 정보 유출"
+    publisher: "Yonhap"
+    url: https://www.yna.co.kr/view/AKR20261224070500002
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

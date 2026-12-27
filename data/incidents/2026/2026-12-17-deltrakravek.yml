@@ -1,0 +1,70 @@
+id: 2026-12-17-deltrakravek
+organization: deltrakravek
+title:
+  de: "Unbefugter Zugriff auf Systeme des Zustelldienstes DeltraKravek"
+  en: "Unauthorised access to systems of process server DeltraKravek"
+summary:
+  de: >-
+    Der schwedische Zustelldienst DeltraKravek, der unter anderem für
+    Gerichte Schriftstücke zustellt, ist über einen IT-Dienstleister von
+    einem Datenangriff betroffen. Davon erfuhr das Unternehmen am 10.
+    Dezember 2026; es geht davon aus, dass Daten und Dokumente für Unbefugte
+    zugänglich gewesen sein können. Betroffene Auftraggeber wie mehrere
+    Amtsgerichte und der Versorger Skövde Energi informierten darüber ab dem
+    17. Dezember.
+  en: >-
+    Swedish process server DeltraKravek, which serves documents on behalf of
+    courts among others, is affected by a data intrusion via an IT supplier.
+    The company learned of it on 10 December 2026 and assumes that data and
+    documents may have been accessible to unauthorised parties. Affected
+    clients, including several district courts and utility Skövde Energi,
+    reported it from 17 December.
+disclosedOn: "2026-12-17"
+attackTypes: [supply-chain, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Ob Daten abgerufen oder verbreitet wurden, ist nicht bekannt. Beim
+      Amtsgericht Blekinge sind 249 Zustellvorgänge erfasst, beim
+      Amtsgericht Skaraborg 392.
+    en: >-
+      It is not known whether data was retrieved or spread. The incident
+      covers 249 service cases at Blekinge District Court and 392 at
+      Skaraborg District Court.
+related:
+  - organization: vaxjo-tingsratt
+    role: customer
+  - organization: blekinge-tingsratt
+    role: customer
+  - organization: skaraborgs-tingsratt
+    role: customer
+  - organization: skovde-energi
+    role: customer
+sources:
+  - title: "Information om personuppgiftsincident hos extern leverantör"
+    publisher: "Skövde Energi"
+    url: https://skovdeenergi.se/nyheter/personuppgiftsincident/
+    kind: related-party
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-27"
+  - title: "Personuppgiftsincident hos DeltraKravek"
+    publisher: "Växjö tingsrätt"
+    url: https://www.domstol.se/vaxjo-tingsratt/om-tingsratten/aktuellt/personuppgiftsincident-hos-deltrakravek/
+    kind: related-party
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-27"
+  - title: "Information om personuppgiftsincident hos DeltraKravek"
+    publisher: "Blekinge tingsrätt"
+    url: https://www.domstol.se/blekinge-tingsratt/om-tingsratten/aktuellt/information-om-personuppgiftsincident-hos-deltrakravek/
+    kind: related-party
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-27"
+  - title: "Information om personuppgiftsincident hos DeltraKravek"
+    publisher: "Skaraborgs tingsrätt"
+    url: https://www.domstol.se/skaraborgs-tingsratt/om-tingsratten/aktuellt/information-om-personuppgiftsincident-hos-deltrakravek/
+    kind: related-party
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

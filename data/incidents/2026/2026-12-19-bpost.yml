@@ -1,0 +1,49 @@
+id: 2026-12-19-bpost
+organization: bpost
+title:
+  de: "Ausweisdaten von 292.000 Personen bei bpost entwendet"
+  en: "Identity card data of 292,000 people stolen from bpost"
+summary:
+  de: >-
+    Beim belgischen Postunternehmen bpost wurden bei einem am 18. Dezember
+    2026 entdeckten Cyberangriff Daten entwendet; Onlinedienste waren
+    gestört. Nach Angaben des Unternehmens betrifft dies
+    Personalausweisdaten von 292.000 Personen, die den Dienst Sign4Me für
+    Einschreiben genutzt haben. Außerdem wurde eine separate Datenbank mit
+    beruflichen Kontaktdaten kopiert.
+  en: >-
+    Data was stolen from the Belgian postal company bpost in a cyberattack
+    discovered on 18 December 2026, and online services were disrupted.
+    According to the company, this includes identity card data of 292,000
+    people who used its Sign4Me service for registered mail. A separate
+    database of business contact details was also taken.
+disclosedOn: "2026-12-19"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 292000
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die berufliche Datenbank enthält rund 100.000 Kontakte. Personen, die
+      sich bei Sign4Me über itsme authentifiziert haben, sind laut bpost
+      nicht betroffen.
+    en: >-
+      The business database contains around 100,000 contacts. According to
+      bpost, people who authenticated with Sign4Me via itsme are not
+      affected.
+sources:
+  - title: "Cyberattaque chez Bpost : les données de carte d'identité de 292.000 citoyens piratées - RTBF Actus"
+    publisher: "RTBF"
+    url: https://www.rtbf.be/article/cyberattaques-bpost-confirme-que-les-donnees-de-carte-d-identite-de-292-000-citoyens-ont-ete-illegalement-exfiltrees-pendant-le-week-end-11833998
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+  - title: "Bpost: data van 292.000 klanten gestolen bij cyberaanval"
+    publisher: "Dutch IT Channel"
+    url: https://www.dutchitchannel.nl/news/768230/bpost-data-van-292-000-klanten-gestolen-bij-cyberaanval
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

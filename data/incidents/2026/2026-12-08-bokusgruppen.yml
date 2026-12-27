@@ -1,0 +1,56 @@
+id: 2026-12-08-bokusgruppen
+organization: bokusgruppen
+title:
+  de: "Dateneinbruch bei Bokusgruppen trifft Bokus und Akademibokhandeln"
+  en: "Data breach at Bokusgruppen affects Bokus and Akademibokhandeln"
+summary:
+  de: >-
+    Beim schwedischen Buchhandelskonzern Bokusgruppen verschaffte sich am 8.
+    Dezember 2026 ein Unbefugter Zugriff auf Teile der IT und auf Daten von
+    Kunden, Beschäftigten und Lieferanten der Töchter Bokus und
+    Akademibokhandeln. Das Eindringen wurde nach Unternehmensangaben am 9.
+    Dezember gestoppt, der Onlinehandel war einige Stunden gestört.
+    Betroffen sind unter anderem E-Mail-Adressen und in einigen Fällen
+    Personennummern, aber keine Zahlungskartendaten.
+  en: >-
+    At the Swedish bookselling group Bokusgruppen, an unauthorised party
+    gained access on 8 December 2026 to parts of the IT environment and to
+    data on customers, employees and suppliers of its subsidiaries Bokus and
+    Akademibokhandeln. According to the company, the intrusion was stopped
+    on 9 December and online sales were disrupted for a few hours. The
+    affected data includes email addresses and in some cases personal
+    identity numbers, but no payment card data.
+disclosedOn: "2026-12-08"
+occurred:
+  from: "2026-12-08"
+  to: "2026-12-09"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Bei Bokus sind 2,1 Millionen E-Mail-Adressen betroffen, für rund
+      470.000 davon auch Angaben zu gekauften E-Books, und bei 48 Kunden die
+      Personennummer. Bei Akademibokhandeln sind es rund 960.000 nicht
+      zuordenbare Mitgliedsnummern, gut 5.000 Gewinnspielformulare und in
+      rund 340 Fällen Personennummern.
+    en: >-
+      At Bokus, 2.1 million email addresses are affected, for around 470,000
+      of them also data on purchased e-books, and the personal identity
+      number of 48 customers. At Akademibokhandeln it is around 960,000
+      membership numbers that cannot be linked to individuals, just over
+      5,000 competition forms and personal identity numbers in around 340
+      cases.
+related:
+  - organization: bokus
+    role: subsidiary
+  - organization: akademibokhandeln
+    role: subsidiary
+sources:
+  - title: "Två av Bokusgruppens dotterbolag utsatta för dataintrång | Bokusgruppen"
+    publisher: "Bokusgruppen"
+    url: https://www.bokusgruppen.com/media/pressmeddelanden/2026/tva-av-bokusgruppens-dotterbolag-utsatta-for-dataintrang/
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

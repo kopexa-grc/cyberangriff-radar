@@ -1,0 +1,35 @@
+id: 2026-12-17-standard-chartered-bank-korea
+organization: standard-chartered-bank-korea
+title:
+  de: "Datenabfluss bei der SC First Bank über einen Onlinebanking-Zusatzdienst"
+  en: "Data leak at SC First Bank via an internet banking add-on service"
+summary:
+  de: >-
+    Bei der südkoreanischen SC First Bank (SC제일은행) sind nach Angaben der
+    Bank vom 17. Dezember 2026 Daten von 236 Kunden abgeflossen.
+    Ausgangspunkt waren auffällige Abfrageversuche am 13. Dezember in einem
+    Zusatzdienst des Onlinebankings. Betroffen sind Nutzernummern des
+    Onlinebankings und Kontonummern; einen Missbrauch hat die Bank bislang
+    nicht festgestellt.
+  en: >-
+    Data of 236 customers leaked from South Korea's SC First Bank (SC제일은행),
+    the bank said on 17 December 2026. The leak followed abnormal query
+    attempts on 13 December in an add-on service of its internet banking.
+    Internet banking user numbers and account numbers are affected; the bank
+    has found no sign of misuse so far.
+disclosedOn: "2026-12-17"
+occurred:
+  from: "2026-12-13"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 236
+  dataExfiltrated: true
+sources:
+  - title: "SC제일은행도 해킹…인터넷뱅킹 서비스에서 고객 236명 정보유출(종합)"
+    publisher: "연합뉴스"
+    url: https://www.yna.co.kr/view/AKR20261217103251002
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

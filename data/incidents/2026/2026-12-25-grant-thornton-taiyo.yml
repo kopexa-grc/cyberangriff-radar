@@ -1,0 +1,47 @@
+id: 2026-12-25-grant-thornton-taiyo
+organization: grant-thornton-taiyo
+title:
+  de: "Datenabfluss bei der japanischen Prüfungsgesellschaft Grant Thornton Taiyo"
+  en: "Data taken from Japanese audit firm Grant Thornton Taiyo"
+summary:
+  de: >-
+    Die japanische Prüfungsgesellschaft Grant Thornton Taiyo teilte am 25.
+    Dezember 2026 mit, dass Unbefugte am 12. und 13. Dezember auf einen
+    externen Cloud-Dienst zugegriffen und Dateien heruntergeladen haben. Die
+    dafür genutzten Zugangsdaten stammten nach Angaben des Unternehmens aus
+    einem unbefugten Zugriff auf die ID-Föderation einer externen
+    Organisation. Betroffen sind Informationen zu sechs geprüften
+    Unternehmen, darunter Namen, Anschriften und Gehaltsdaten.
+  en: >-
+    Japanese audit firm Grant Thornton Taiyo said on 25 December 2026 that
+    an unauthorised party accessed an external cloud service on 12 and 13
+    December and downloaded files. According to the firm, the credentials
+    used had been obtained through unauthorised access to an external
+    organisation's identity federation platform. Information relating to six
+    audited companies is affected, including names, addresses and salary
+    data.
+disclosedOn: "2026-12-25"
+occurred:
+  from: "2026-12-12"
+  to: "2026-12-13"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Möglicherweise sind auch Finanz- und Buchhaltungsdaten der geprüften
+      Unternehmen enthalten. Eine Veröffentlichung der Daten wurde bisher
+      nicht festgestellt.
+    en: >-
+      Financial and accounting information of the audited companies may also
+      be included. No publication of the data has been found so far.
+sources:
+  - title: "不正アクセスによる情報漏えいに関するお詫びとお知らせ"
+    publisher: "Grant Thornton Taiyo"
+    url: https://www.grantthornton.jp/news-topics/assurance/20261225/
+    kind: organization
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,32 @@
+id: 2026-11-21-corvuspay
+organization: corvuspay
+title:
+  de: "Daten aus Systemen des Zahlungsdienstleisters CorvusPay entwendet"
+  en: "Data taken from payment service provider CorvusPay"
+summary:
+  de: >-
+    Der kroatische Zahlungsdienstleister CorvusPay stellte am 17. November
+    2026 unbefugten Zugriff auf einen begrenzten Teil seines Systems fest.
+    Nach Angaben des Unternehmens wurden E-Mail-Adressen, IBANs und
+    Transaktionsdaten abgegriffen, jedoch keine Kartennummern oder Daten zur
+    Zahlungsautorisierung. Die Datenschutzbehörde AZOP und das
+    Innenministerium wurden informiert.
+  en: >-
+    On 17 November 2026 the Croatian payment service provider CorvusPay
+    detected unauthorized access to a limited part of its system. According
+    to the company, email addresses, IBANs and transaction data were taken,
+    but no card numbers or payment authorization data. The data protection
+    agency AZOP and the Interior Ministry were informed.
+disclosedOn: "2026-11-21"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "CorvusPay potvrdio neovlašten pristup podacima korisnika, o incidentu obaviješteni AZOP i MUP"
+    publisher: "ICT Business"
+    url: https://www.ictbusiness.info/poslovanje/corvuspay-potvrdio-neovlasten-pristup-podacima-korisnika-o-incidentu-obavijesteni-azop-i-mup
+    kind: media
+    publishedOn: "2026-11-21"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

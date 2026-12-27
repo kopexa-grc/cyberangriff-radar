@@ -1,0 +1,52 @@
+id: 2026-09-30-applynow
+organization: applynow
+title:
+  de: "Unbefugter Zugriff auf die Bewerbungsplattform von ApplyNow"
+  en: "Unauthorised access to ApplyNow's recruitment platform"
+summary:
+  de: >-
+    Unbekannte haben die Bewerbermanagement-Plattform des Tokioter Anbieters
+    ApplyNow angegriffen und eine Schwachstelle in einem
+    Datenanalysewerkzeug ausgenutzt. Yoshinoya Holdings gab am 30. September
+    2026 bekannt, dass dabei Daten von Bewerbern auf Teilzeitstellen bei
+    Yoshinoya und Hanamaru sowie von Recruiting-Konten abgeflossen sind. Die
+    Verträge mit ApplyNow waren bereits beendet, die Daten aber noch
+    gespeichert.
+  en: >-
+    Unknown attackers targeted the recruitment management platform of
+    Tokyo-based provider ApplyNow, exploiting a vulnerability in a data
+    analysis tool. Yoshinoya Holdings announced on 30 September 2026 that
+    data of applicants for part-time jobs at Yoshinoya and Hanamaru and of
+    recruiting accounts had leaked. The contracts with ApplyNow had already
+    ended, but the data was still stored.
+disclosedOn: "2026-09-30"
+occurred:
+  from: "2026-08-09"
+  to: "2026-09-07"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Bei Yoshinoya und Hanamaru sind 5.366 Bewerberdatensätze und 418
+      Konten von Beschäftigten betroffen. Angaben zu weiteren Kunden von
+      ApplyNow enthält die Quelle nicht.
+    en: >-
+      At Yoshinoya and Hanamaru, 5,366 applicant records and 418 employee
+      accounts are affected. The source gives no information on other
+      ApplyNow customers.
+related:
+  - organization: yoshinoya-holdings
+    role: customer
+  - organization: hanamaru
+    role: customer
+sources:
+  - title: "吉野家HD、バイト応募者の個人情報5366件漏えい　元委託先に不正アクセス　契約終了もデータ残存"
+    publisher: "ITmedia NEWS"
+    url: https://www.itmedia.co.jp/news/article/2610/01/2000001928/
+    kind: media
+    publishedOn: "2026-10-01"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,66 @@
+id: 2026-12-17-paloma
+organization: paloma
+title:
+  de: "Angriff auf Webserver des Softwareanbieters Paloma"
+  en: "Attack on web servers of software provider Paloma"
+summary:
+  de: >-
+    Beim schwedischen Anbieter Paloma, dessen Plattform für Newsletter und
+    Veranstaltungsanmeldungen genutzt wird, wurde am 10. und 11. Dezember
+    2026 Schadcode auf Webservern ausgeführt. Nach Angaben der Schwedischen
+    Ärztegesellschaft wurde dabei eine Lücke in der Serversoftware
+    ausgenutzt, bevor diese aktualisiert war. Kunden wie die Hochschule
+    Dalarna und die Sporthochschule GIH informierten über einen möglichen
+    Zugriff auf Namen und E-Mail-Adressen.
+  en: >-
+    At Swedish provider Paloma, whose platform is used for newsletters and
+    event registrations, malicious code was run on web servers on 10 and 11
+    December 2026. According to the Swedish Medical Society, a flaw in the
+    server software was exploited before it had been updated. Customers
+    including Dalarna University and the sports university GIH reported
+    possible access to names and email addresses.
+disclosedOn: "2026-12-17"
+occurred:
+  from: "2026-12-10"
+  to: "2026-12-11"
+attackTypes: [supply-chain, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Paloma sieht bislang keine Anzeichen dafür, dass Daten gelesen oder
+      kopiert wurden, kann dies aber nicht ausschließen. Auf den Servern
+      lagen auch unverschlüsselte Protokolldateien zu Swish-Zahlungen mit
+      Daten von Teilnehmenden der Ärztegesellschaft.
+    en: >-
+      Paloma has so far seen no signs that data was read or copied but
+      cannot rule it out. The servers also held unencrypted log files of
+      Swish payments containing data of participants in the Medical
+      Society's events.
+related:
+  - organization: svenska-lakaresallskapet
+    role: customer
+  - organization: hogskolan-dalarna
+    role: customer
+  - organization: gih
+    role: customer
+sources:
+  - title: "Information om dataintrång hos Svenska Läkaresällskapets systemleverantör"
+    publisher: "Svenska Läkaresällskapet"
+    url: https://www.sls.se/sls/aktuellt/nyheter/information-om-dataintrang-hos-svenska-lakaresallskapets-systemleverantor
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "Säkerhetsincident hos GIH:s leverantör av nyhetsbrevsverktyg"
+    publisher: "Gymnastik- och idrottshögskolan"
+    url: https://www.gih.se/om-gih/aktuellt/nyheter/nyheter/2026-12-17-sakerhetsincident-hos-gihs-leverantor-av-nyhetsbrevsverktyg
+    kind: related-party
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-27"
+  - title: "Säkerhetsincident hos högskolans leverantör av verktyg för nyhetsbrev"
+    publisher: "Högskolan Dalarna"
+    url: https://www.du.se/sv/om-oss/nytt-och-aktuellt/nyheter/sakerhetsincident-hos-hogskolans-leverantor-av-verktyg-for-nyhetsbrev/
+    kind: related-party
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

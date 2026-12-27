@@ -1,0 +1,43 @@
+id: 2026-12-03-uob-kay-hian
+organization: uob-kay-hian
+title:
+  de: "Datenabfluss nach unbefugtem Zugriff auf Systeme von UOB Kay Hian"
+  en: "Data stolen after unauthorised access to UOB Kay Hian systems"
+summary:
+  de: >-
+    Das Wertpapierhaus UOB Kay Hian aus Singapur hat am 30. November 2026
+    festgestellt, dass Unbefugte auf Systeme zugegriffen hatten, und darüber
+    am 3. Dezember informiert. Nach Angaben des Unternehmens wurden
+    personenbezogene Daten aus Systemen für Kontoeröffnung und elektronische
+    Kontoauszüge entwendet, darunter Ausweis- oder Passnummern, Kontaktdaten
+    sowie Angaben zu Beständen und Transaktionen. Hinweise auf unbefugten
+    Handel oder Bewegungen von Kundenvermögen gibt es laut Unternehmen
+    nicht.
+  en: >-
+    Singapore securities firm UOB Kay Hian identified on 30 November 2026
+    that an unauthorised party had accessed its systems and announced this
+    on 3 December. According to the company, personal data were exfiltrated
+    from systems supporting account opening and e-statements, including ID
+    or passport numbers, contact details and holdings and transaction
+    information. The company says there is no evidence of unauthorised
+    trading or movement of client assets.
+disclosedOn: "2026-12-03"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der möglicherweise Betroffenen wurde nach Abschluss erster
+      Untersuchungen von rund 85.000 auf rund 95.000 angehoben.
+    en: >-
+      After the preliminary investigation, the number of potentially
+      affected individuals was raised from approximately 85,000 to
+      approximately 95,000.
+sources:
+  - title: "Notice Regarding Cybersecurity Incident"
+    publisher: "UOB Kay Hian"
+    url: https://uobkh.com.sg/en/3dec-cybersecurity
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,47 @@
+id: 2026-12-24-antai
+organization: antai
+title:
+  de: "Datenabfluss rund um die Online-Zahlung französischer Bußgelder"
+  en: "Data leak linked to online payment of French traffic fines"
+summary:
+  de: >-
+    Am 24. Dezember 2026 wurde ein Angriff auf die französische
+    Online-Zahlung von Bußgeldern amendes.gouv.fr bekannt, die zum Bereich
+    der in Rennes ansässigen Behörde ANTAI gehört. Der Zahlungsdienst wurde
+    vorübergehend ausgesetzt. Die Pariser Staatsanwaltschaft ermittelt seit
+    dem 24. Dezember, nachdem Daten in einem Cybercrime-Forum verbreitet
+    worden waren; die Daten lagen laut Le Monde Informatique bei einem
+    Unterauftragnehmer des Staates.
+  en: >-
+    An attack on the French online fine payment service amendes.gouv.fr,
+    which falls under the Rennes-based agency ANTAI, became known on 24
+    December 2026. The payment service was temporarily suspended. The Paris
+    prosecutor's office opened an investigation on 24 December after data
+    was spread on a cybercrime forum; according to Le Monde Informatique,
+    the data was hosted by a state subcontractor.
+disclosedOn: "2026-12-24"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die verbreiteten Daten sollen 2,7 Millionen Bußgeldvorgänge betreffen.
+    en: >-
+      The data spread is said to relate to 2.7 million fines.
+sources:
+  - title: "Des millions de contraventions exposées : l’agence nationale qui gère les amendes, basée à Rennes, victime d’une cyberattaque"
+    publisher: "Ouest-France"
+    url: https://www.ouest-france.fr/societe/cyberattaque/des-millions-de-contraventions-exposees-basee-a-rennes-lagence-nationale-qui-gere-les-amendes-victime-dune-cyberattaque-ecba1f9e-ffcf-11f1-83ca-55352d6cd7ec
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-27"
+  - title: "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies"
+    publisher: "Le Monde Informatique"
+    url: https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies
+    kind: media
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,43 @@
+id: 2026-12-02-okumura
+organization: okumura
+title:
+  de: "Unbefugter Zugriff auf Website des Baukonzerns Okumura"
+  en: "Unauthorised access to website of construction firm Okumura"
+summary:
+  de: >-
+    Beim japanischen Bauunternehmen Okumura wurde am 8. Dezember 2026 ein
+    unbefugter Zugriff von außen auf die Website festgestellt, die daraufhin
+    bis zum 14. Dezember abgeschaltet blieb. Nach Unternehmensangaben sind
+    Eingaben aus dem Kontaktformular ganz oder teilweise abgeflossen oder
+    könnten abgeflossen sein. Dazu gehören Namen, E-Mail-Adressen,
+    Telefonnummern, Anschriften und Anfrageinhalte.
+  en: >-
+    On 8 December 2026 the Japanese construction company Okumura detected
+    unauthorised external access to its website, which was then taken
+    offline until 14 December. According to the company, entries from the
+    contact form have leaked, in whole or in part, or may have leaked. They
+    include names, email addresses, phone numbers, postal addresses and
+    enquiry texts.
+disclosedOn: "2026-12-02"
+occurred:
+  from: "2026-12-02"
+  to: "2026-12-08"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Rund 3.800 Einträge sind betroffen. Die Ausnutzung einer Schwachstelle
+      der Website gilt als vermutete Ursache.
+    en: >-
+      Around 3,800 entries are affected. Exploitation of a website
+      vulnerability is the presumed cause.
+sources:
+  - title: "当社ホームページへの不正アクセスに関するお詫びとお知らせ | 2026年 | ニュースリリース | 奥村組"
+    publisher: "Okumura Corporation"
+    url: https://www.okumuragumi.co.jp/newsrelease/2026/post-81.html
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

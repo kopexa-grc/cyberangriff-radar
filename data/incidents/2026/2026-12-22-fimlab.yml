@@ -1,0 +1,62 @@
+id: 2026-12-22-fimlab
+organization: fimlab
+title:
+  de: "Datendiebstahl beim finnischen Labordienstleister Fimlab"
+  en: "Data theft at Finnish laboratory company Fimlab"
+summary:
+  de: >-
+    Der finnische Labordienstleister Fimlab teilte am 22. Dezember 2026 mit,
+    dass Unbefugte in ein System hinter seinem Online-Formulardienst
+    eingedrungen sind und Daten aus Bestellungen von Probenentnahmematerial
+    heruntergeladen haben. Dazu gehören Namen, Personenkennzahlen,
+    Kontaktdaten und Bestellangaben, aber keine Laborergebnisse. Fimlab hat
+    den Dienst geschlossen und Anzeige erstattet.
+  en: >-
+    Finnish laboratory company Fimlab said on 22 December 2026 that an
+    outside party broke into a system supporting its online form service and
+    downloaded data from orders for home sampling supplies. The data
+    includes names, personal identity codes, contact details and order
+    information, but no laboratory results. Fimlab closed the service and
+    filed a police report.
+disclosedOn: "2026-12-22"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen sind rund 500 seit dem 1. Oktober 2025 ausgefüllte
+      Formulare. Fimlab stuft die Angriffsmethode als KI-gestützt ein. Die
+      Region Österbotten nennt rund 100 betroffene Kunden, die Region
+      Nordösterbotten höchstens etwa 20.
+    en: >-
+      About 500 forms filled in since 1 October 2025 are affected. Fimlab
+      describes the intrusion method as AI-assisted. The Ostrobothnia
+      wellbeing services county reports about 100 affected customers, North
+      Ostrobothnia at most around 20.
+related:
+  - organization: pohjanmaan-hyvinvointialue
+    role: customer
+  - organization: pohde
+    role: customer
+sources:
+  - title: "Fimlabin lomakepalveluun on kohdistunut tietomurto – ei koske tutkimustuloksia"
+    publisher: "Fimlab"
+    url: https://fimlab.fi/ajankohtaista/fimlabin-lomakepalveluun-on-kohdistunut-tietomurto-ei-koske-tutkimustuloksia/
+    kind: organization
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+  - title: "Fimlabin lomakepalveluun on kohdistunut tietomurto – ei koske tutkimustuloksia"
+    publisher: "Pohjanmaan hyvinvointialue"
+    url: https://pohjanmaanhyvinvointi.fi/fimlabin-lomakepalveluun-on-kohdistunut-tietomurto-ei-koske-tutkimustuloksia/
+    kind: related-party
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+  - title: "Fimlabin lomakepalvelun tietomurto koskee myös joitakin Pohteen asiakkaita"
+    publisher: "Pohde"
+    url: https://pohde.fi/ajankohtaista/uutiset/fimlabin-lomakepalvelun-tietomurto-koskee-myos-joitakin-pohteen-asiakkaita/
+    kind: related-party
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

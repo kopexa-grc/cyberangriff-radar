@@ -1,0 +1,53 @@
+id: 2026-12-23-isoskele
+organization: isoskele
+title:
+  de: "Cyberangriff auf den französischen Datendienstleister Isoskèle"
+  en: "Cyberattack on French data services provider Isoskèle"
+summary:
+  de: >-
+    Der französische Dienstleister Isoskèle, eine Tochter der
+    La-Poste-Gruppe, ist Opfer eines Cyberangriffs geworden. Nach Angaben
+    von Aéroports de la Côte d'Azur gab es unbefugten Zugriff auf
+    personenbezogene Daten einiger Kunden des Flughafenbetreibers. Das
+    Département Seine-Saint-Denis teilte laut French Breaches in einem
+    Schreiben vom Diebstahl von Daten von Beziehern von Sozialleistungen
+    mit.
+  en: >-
+    French service provider Isoskèle, a subsidiary of the La Poste group,
+    has been the victim of a cyberattack. According to Aéroports de la Côte
+    d'Azur, there was unauthorised access to personal data of some of the
+    airport operator's customers. According to French Breaches, the
+    Seine-Saint-Denis department said in a letter that data of social
+    benefit recipients had been stolen.
+disclosedOn: "2026-12-23"
+attackTypes: [data-breach, supply-chain, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut Aéroports de la Côte d'Azur sind keine Bankdaten betroffen. Die
+      Zahl der Betroffenen wurde nicht genannt. Angaben von Cyberkriminellen
+      zum Umfang des Datendiebstahls sind nicht bestätigt.
+    en: >-
+      According to Aéroports de la Côte d'Azur, no banking data is affected.
+      The number of people affected has not been disclosed. Claims by
+      cybercriminals about the scale of the data theft are not confirmed.
+related:
+  - organization: aeroports-de-la-cote-d-azur
+    role: customer
+  - organization: departement-seine-saint-denis
+    role: customer
+sources:
+  - title: "Information relative à une violation de données personnelles chez un prestataire externe"
+    publisher: "Aéroports de la Côte d'Azur"
+    url: https://www.nice.aeroport.fr/actualites/information-relative-a-une-violation-de-donnees-personnelles-chez-un-prestataire-externe
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "Seine-Saint-Denis : vol de données sociales chez Isoskèle"
+    publisher: "French Breaches"
+    url: https://frenchbreaches.com/alertes/seine-saint-denis-piratage-vol-donnees-aides-sociales-isoskele-la-poste-my0c40klgaetolz7nk
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

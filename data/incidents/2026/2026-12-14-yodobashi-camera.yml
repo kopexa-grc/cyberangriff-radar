@@ -1,0 +1,37 @@
+id: 2026-12-14-yodobashi-camera
+organization: yodobashi-camera
+title:
+  de: "Über 10 Millionen E-Mail-Adressen bei Yodobashi Camera abgeflossen"
+  en: "More than 10 million email addresses leaked from Yodobashi Camera"
+summary:
+  de: >-
+    Der japanische Elektronikhändler Yodobashi Camera stellte am 10.
+    Dezember 2026 unbefugten Zugriff auf ein System zur Anbindung externer
+    Dienste fest. Nach Angaben des Unternehmens griffen Dritte zwischen dem
+    18. November und dem 6. Dezember darauf zu, wobei 10.432.119
+    E-Mail-Adressen von Kunden abflossen. Namen, Anschriften, Passwörter und
+    Kreditkartendaten waren laut Unternehmen nicht betroffen.
+  en: >-
+    On 10 December 2026 the Japanese electronics retailer Yodobashi Camera
+    detected unauthorized access to a system it used to connect with
+    external services. According to the company, third parties accessed it
+    between 18 November and 6 December, and 10,432,119 customer email
+    addresses were leaked. Names, addresses, passwords and credit card data
+    were not affected, the company said.
+disclosedOn: "2026-12-14"
+occurred:
+  from: "2026-11-18"
+  to: "2026-12-06"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  recordsAffected: 10432119
+  dataExfiltrated: true
+sources:
+  - title: "【重要】当社システムへの不正アクセスによるメールアドレス流出のお詫びとお知らせ（12月24日更新）"
+    publisher: "Yodobashi Camera"
+    url: https://global.yodobashi/announcement/2382/
+    kind: organization
+    publishedOn: "2026-12-14"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,42 @@
+id: 2026-12-11-preferred-networks
+organization: preferred-networks
+title:
+  de: "Unbefugter Zugriff auf Systeme von Preferred Networks"
+  en: "Unauthorised access to Preferred Networks systems"
+summary:
+  de: >-
+    Beim japanischen KI-Entwickler Preferred Networks haben Dritte unbefugt
+    auf Systeme zugegriffen; das Unternehmen informierte darüber erstmals am
+    11. Dezember 2026. Nach seinen Angaben sind Teile von Quellcode und
+    Dateien mit Kundeninformationen abgeflossen oder möglicherweise
+    abgeflossen. Eingestiegen wurde über ein am 8. Dezember unrechtmäßig
+    erlangtes Konto eines Entwicklersystems.
+  en: >-
+    Third parties gained unauthorised access to systems of Japanese AI
+    developer Preferred Networks; the company first reported this on 11
+    December 2026. According to the company, parts of source code and files
+    containing customer information were leaked or may have been leaked. The
+    intruder entered through a developer system account illicitly obtained
+    on 8 December.
+disclosedOn: "2026-12-11"
+occurred:
+  from: "2026-12-08"
+attackTypes: [unauthorized-access, data-breach]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Unternehmensdienste PFCP und プリロカ waren vorübergehend ausgesetzt.
+    en: >-
+      The business services PFCP and プリロカ were temporarily suspended.
+sources:
+  - title: "当社システムへの不正アクセスに関するお知らせ（第２報）"
+    publisher: "Preferred Networks"
+    url: https://www.preferred.jp/ja/news/pr20261214
+    kind: organization
+    publishedOn: "2026-12-14"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

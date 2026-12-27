@@ -1,0 +1,34 @@
+id: 2026-12-15-igss
+organization: igss
+title:
+  de: "Angreifer dringen über Server der IGSS in Luxemburgs Verwaltungsnetz ein"
+  en: "Intruder reaches Luxembourg government network via IGSS server"
+summary:
+  de: >-
+    In Luxemburg hat ein Angreifer am Abend des 9. Dezember 2026 eine
+    kritische Schwachstelle ausgenutzt und einen aus dem Internet
+    erreichbaren Server der Generalinspektion der sozialen Sicherheit (IGSS)
+    kompromittiert. Von dort gelangte er laut der Mitteilung zum Krisenstab
+    auf weitere Server der Verwaltung und auf einen technischen Server im
+    Regierungsnetz. Die betroffenen Systeme wurden isoliert.
+  en: >-
+    In Luxembourg, an attacker exploited a critical vulnerability on the
+    evening of 9 December 2026 and compromised an internet-facing server of
+    the General Inspectorate of Social Security (IGSS). According to the
+    Cyber Risk Evaluation Cell's release, the attacker then reached other
+    administration servers and a technical server on the government network.
+    The affected systems were isolated.
+disclosedOn: "2026-12-15"
+occurred:
+  from: "2026-12-09"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: confirmed
+sources:
+  - title: "Meeting of the Cyber Risk Evaluation Cell (CERC) (15 December 2026)"
+    publisher: "Infocrise Luxembourg"
+    url: https://infocrise.public.lu/en/actualites/2026/la-cerc-salue-la-reactivite-face-aux-vulnerabilites-php1.html
+    kind: authority
+    publishedOn: "2026-12-15"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

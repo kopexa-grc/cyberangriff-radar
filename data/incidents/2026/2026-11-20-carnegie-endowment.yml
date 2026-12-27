@@ -1,0 +1,42 @@
+id: 2026-11-20-carnegie-endowment
+organization: carnegie-endowment
+title:
+  de: "Kontaktdaten der Carnegie Endowment über Spendendienstleister offengelegt"
+  en: "Carnegie Endowment contact data exposed via donation vendor"
+summary:
+  de: >-
+    Die US-Denkfabrik Carnegie Endowment for International Peace teilte mit,
+    dass Unbefugte beim Spendendienstleister Soapbox Engage eingedrungen
+    sind und über die Anbindung an ihre Datenbank vorübergehend auf
+    Kontaktdaten zugreifen konnten. Laut Nextgov/FCW dauerte der Zugriff vom
+    28. bis 30. Oktober 2026 und betraf Namen, E-Mail-Adressen,
+    Telefonnummern und bei Spendern die Spendenhistorie. Nach Angaben der
+    Organisation war ein kleiner Teil der Datenbank betroffen, vollständige
+    Kreditkartennummern wurden nicht offengelegt.
+  en: >-
+    US think tank Carnegie Endowment for International Peace said
+    unauthorised users breached its donation vendor Soapbox Engage and,
+    through an integration with its database, temporarily gained access to
+    contact information. According to Nextgov/FCW, the access lasted from 28
+    to 30 October 2026 and covered names, email addresses, phone numbers
+    and, for donors, giving histories. The organisation says a small
+    percentage of its database was affected and no full credit card numbers
+    were exposed.
+disclosedOn: "2026-11-20"
+occurred:
+  from: "2026-10-28"
+  to: "2026-10-30"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+related:
+  - organization: soapbox-engage
+    role: supplier
+sources:
+  - title: "Carnegie Endowment discloses breach exposing contact and donor information"
+    publisher: "Nextgov/FCW"
+    url: https://www.nextgov.com/cybersecurity/2026/11/carnegie-endowment-discloses-breach-exposing-contact-and-donor-information/417378/
+    kind: media
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

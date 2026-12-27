@@ -1,0 +1,46 @@
+id: 2026-10-06-trump-mobile
+organization: trump-mobile
+title:
+  de: "Datenleck beim Mobilfunkanbieter Trump Mobile"
+  en: "Data breach at mobile provider Trump Mobile"
+summary:
+  de: >-
+    Beim US-Mobilfunkanbieter Trump Mobile sind nach Medienberichten vom 6.
+    Oktober 2026 offenbar Kundendaten abgeflossen, darunter Namen,
+    Anschriften, E-Mail-Adressen, Telefonnummern und Bestelldaten. Von
+    Journalisten kontaktierte Personen aus dem Datensatz bestätigten die
+    Richtigkeit der Angaben. Eine Hackergruppe namens BYOD beansprucht den
+    Angriff für sich; das Unternehmen hat sich zunächst nicht geäußert.
+  en: >-
+    According to media reports of 6 October 2026, customer data appears to
+    have leaked from the US mobile provider Trump Mobile, including names,
+    addresses, email addresses, phone numbers and order information. People
+    in the dataset contacted by journalists confirmed that the information
+    was accurate. A hacking group called BYOD claims responsibility; the
+    company did not initially comment.
+disclosedOn: "2026-10-06"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut Berichten könnten Daten von 3.615 Personen offengelegt worden
+      sein. Die Gruppe gibt an, über eine Schadsoftware auf dem Rechner
+      eines Beschäftigten des Netzbetreibers Liberty Mobile eingedrungen zu
+      sein; das ist nicht bestätigt.
+    en: >-
+      According to reports, data of 3,615 people may have been exposed. The
+      group says it got in through malware on the device of an employee of
+      the carrier Liberty Mobile; this is not confirmed.
+actor:
+  name: "BYOD"
+  attributedBy: "BYOD (Selbstbezichtigung gegenüber PCMag)"
+sources:
+  - title: "A Trump Mobile breach may have exposed data of more than 3,600 people"
+    publisher: "The Verge"
+    url: https://www.theverge.com/tech/1005546/trump-mobile-data-breach-leak
+    kind: media
+    publishedOn: "2026-10-06"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

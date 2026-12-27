@@ -1,0 +1,47 @@
+id: 2026-12-11-nishimatsuya
+organization: nishimatsuya
+title:
+  de: "Unbefugter Zugriff auf Mitgliederdaten der App von Nishimatsuya"
+  en: "Unauthorised access to member data of the Nishimatsuya app"
+summary:
+  de: >-
+    Beim japanischen Händler für Kinderbedarf Nishimatsuya griffen Dritte am
+    7. und 8. Dezember 2026 unbefugt auf das System der Unternehmens-App zu.
+    Nach Unternehmensangaben flossen Mitgliederdaten der App und des
+    Onlineshops ab, darunter E-Mail-Adressen, Postleitzahlen sowie
+    Geschlecht und Geburtsmonat von Kindern. App und Onlineshop wurden
+    vorübergehend abgeschaltet.
+  en: >-
+    Third parties gained unauthorised access to the app system of
+    Nishimatsuya, a Japanese retailer of children's goods, on 7 and 8
+    December 2026. According to the company, member data of the app and the
+    online store was leaked, including email addresses, postcodes and the
+    sex and birth month of children. The app and online store were
+    temporarily shut down.
+disclosedOn: "2026-12-11"
+occurred:
+  from: "2026-12-07"
+  to: "2026-12-08"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen sind bis zu rund 2,14 Millionen Datensätze. Namen,
+      Anschriften, Telefonnummern und Kreditkartendaten sind in dem System
+      nicht gespeichert, Passwörter flossen nach Angaben des Unternehmens
+      nicht ab.
+    en: >-
+      Up to around 2.14 million records are affected. Names, addresses,
+      phone numbers and credit card data are not stored in the system, and
+      according to the company no passwords were leaked.
+sources:
+  - title: "「西松屋アプリ」システムへの不正アクセスによる会員情報流出に関するお詫びとお知らせ"
+    publisher: "西松屋公式オンラインストア"
+    url: https://service-api-n24028.ebisumart.com/topics_detail.html?info_id=5830
+    kind: organization
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

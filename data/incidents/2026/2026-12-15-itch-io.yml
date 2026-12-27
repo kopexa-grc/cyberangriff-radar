@@ -1,0 +1,46 @@
+id: 2026-12-15-itch-io
+organization: itch-io
+title:
+  de: "Diebstahl einer alten Nutzerdatenbank und von Quellcode bei itch.io"
+  en: "Old user database and source code stolen from itch.io"
+summary:
+  de: >-
+    Bei der US-amerikanischen Spieleplattform itch.io brach ein Angreifer am
+    15. Dezember 2026 in einen älteren Server ein und stahl eine Kopie der
+    Datenbank von April 2015 sowie eine Quellcode-Kopie von 2013. Nach
+    Angaben des Betreibers enthält die Datenbank unter anderem
+    Benutzernamen, E-Mail-Adressen und Passwort-Hashes. Mit darin
+    enthaltenen, noch gültigen Schlüsseln und Links griff der Angreifer auf
+    einige aktuelle Konten zu.
+  en: >-
+    At US game platform itch.io, an attacker broke into an older server on
+    15 December 2026 and stole a copy of the database from April 2015 and a
+    2013 copy of the source code. According to the operator, the database
+    contains, among other things, user names, email addresses and password
+    hashes. Using keys and links in it that still worked, the attacker
+    accessed some current accounts.
+disclosedOn: "2026-12-15"
+occurred:
+  from: "2026-12-15"
+attackTypes: [data-breach, unauthorized-access, account-takeover]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Je nach Nutzung können auch Namen, Adressen, IP-Adressen, teilweise
+      Kartennummern und Verkäuferdaten enthalten sein. Über
+      E-Mail-Bestätigungslinks wurden 10 Konten angemeldet. Laut Betreiber
+      gibt es keine Hinweise auf Zugriff auf die aktuelle Infrastruktur.
+    en: >-
+      Depending on usage, names, addresses, IP addresses, partial card
+      numbers and seller data may also be included. 10 accounts were logged
+      into via email verification links. The operator says there is no
+      evidence of access to its current infrastructure.
+sources:
+  - title: "Notice of Security Incident"
+    publisher: "itch.io"
+    url: https://itch.io/docs/general/security-incident-2026
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

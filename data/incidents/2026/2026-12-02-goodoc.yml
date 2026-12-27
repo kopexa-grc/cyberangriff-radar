@@ -1,0 +1,38 @@
+id: 2026-12-02-goodoc
+organization: goodoc
+title:
+  de: "Hackerangriff auf Gesundheitsplattform Goodoc: Nutzerdaten abgeflossen"
+  en: "Hack of health platform Goodoc: user data stolen"
+summary:
+  de: >-
+    Bei der südkoreanischen Gesundheitsplattform Goodoc flossen nach einem
+    Hackerangriff am 27. November 2026 personenbezogene Daten von Nutzern
+    ab, wie Dailysecu am 2. Dezember berichtete. Demnach nutzte der
+    Angreifer eine Schwachstelle in der Authentifizierung einer
+    Schnittstelle des Buchungssystems für Krankenhäuser. Betroffen sind
+    unter anderem Namen, Kontaktdaten, Geburtsdaten, Angaben zu
+    Krankenhausanmeldungen und Daten gesetzlicher Vertreter.
+  en: >-
+    Personal data of users of the South Korean health platform Goodoc leaked
+    after a hacking attack on 27 November 2026, Dailysecu reported on 2
+    December. According to the report, the attacker exploited an
+    authentication flaw in an API of the hospital booking management system.
+    Affected data includes names, contact details, dates of birth, hospital
+    registration records and details of legal guardians.
+disclosedOn: "2026-12-02"
+occurred:
+  from: "2026-11-27"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  peopleAffected: 53552
+  dataExfiltrated: true
+sources:
+  - title: "굿닥 해킹…5만3,552명 개인정보 유출, 병원 접수 내역까지 < 긴급속보 < 이슈 < 기사본문 - 데일리시큐"
+    publisher: "Dailysecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=209886
+    kind: media
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

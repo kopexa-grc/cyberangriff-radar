@@ -1,0 +1,37 @@
+id: 2026-11-13-ghd-digital
+organization: ghd-digital
+title:
+  de: "Unbefugter Zugriff auf die Kalenderplattform i:Create von GHD Digital"
+  en: "Unauthorised access to GHD Digital's i:Create calendar platform"
+summary:
+  de: >-
+    Der kanadische Dienstleister GHD Digital stellte am 3. November 2026
+    unbefugte Aktivitäten in seiner früheren Kalenderplattform i:Create
+    fest. Nach Angaben der Region Durham in Ontario, die das System früher
+    nutzte, nutzte ein Dritter eine Schwachstelle der Anwendung und griff
+    auf Server und Kalenderdatenbanken zu. Betroffen sein können unter
+    anderem gehashte Passwörter und Angaben zu Zahlungsvorgängen,
+    vollständige Kartennummern jedoch nicht.
+  en: >-
+    Canadian service provider GHD Digital identified unauthorised activity
+    in its legacy i:Create calendar platform on 3 November 2026. According
+    to the Region of Durham in Ontario, a former user of the system, a third
+    party exploited an application vulnerability and accessed servers and
+    calendar databases. Affected data may include hashed passwords and
+    payment transaction details, but not full card numbers.
+disclosedOn: "2026-11-13"
+occurred:
+  from: "2026-11-03"
+attackTypes: [unauthorized-access, supply-chain]
+vector: vulnerability
+status: confirmed
+related:
+  - organization: region-of-durham
+    role: customer
+sources:
+  - title: "iCreate"
+    publisher: "Region of Durham"
+    url: https://www.durham.ca/regional-government/departments/corporate-services/icreate/
+    kind: authority
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

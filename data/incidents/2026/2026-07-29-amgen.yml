@@ -1,0 +1,35 @@
+id: 2026-07-29-amgen
+organization: amgen
+title:
+  de: "Datendiebstahl aus Cloud-Umgebungen von Amgen"
+  en: "Data exfiltrated from Amgen cloud environments"
+summary:
+  de: >-
+    Das US-Biotechnologieunternehmen Amgen stellte im Juli 2026 unbefugte
+    Aktivitäten bei Daten fest, die in Cloud-Umgebungen externer Anbieter
+    gespeichert sind. Nach Angaben in einer Börsenmitteilung vom 29. Juli
+    wurden dabei unternehmenseigene Daten, geschützte Gesundheitsdaten von
+    Patienten und weitere Informationen abgezogen. Auswirkungen auf
+    Produkte, Produktion oder Finanzsysteme hatte das Unternehmen bis dahin
+    nicht festgestellt.
+  en: >-
+    The US biotechnology company Amgen identified unauthorised activity in
+    July 2026 involving data stored in cloud environments of third-party
+    providers. According to a securities filing dated 29 July, proprietary
+    data, patient protected health information and other information were
+    exfiltrated. The company had not identified any impact on products,
+    manufacturing or financial systems at that point.
+disclosedOn: "2026-07-29"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+sources:
+  - title: "Amgen Inc. Form 8-K"
+    publisher: "U.S. Securities and Exchange Commission"
+    url: https://www.sec.gov/Archives/edgar/data/318154/000031815426000119/amgn-20260729.htm
+    kind: organization
+    publishedOn: "2026-07-29"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

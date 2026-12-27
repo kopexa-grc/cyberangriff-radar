@@ -1,0 +1,40 @@
+id: 2026-11-25-lcsd-hong-kong
+organization: lcsd-hong-kong
+title:
+  de: "Unbefugter Zugriff auf das Ticketsystem URBTIX in Hongkong"
+  en: "Unauthorised access to Hong Kong's URBTIX ticketing system"
+summary:
+  de: >-
+    Die Hongkonger Kultur- und Freizeitbehörde LCSD hat am 25. November 2026
+    mitgeteilt, dass es laut ihrem Auftragnehmer einen Hackerzugriff auf das
+    Ticketsystem URBTIX gab. Nach ersten Erkenntnissen sind Nutzernamen
+    beziehungsweise Namen, Telefonnummern und E-Mail-Adressen betroffen.
+    Ausweisdokumente erfasst das System nicht, Kreditkartendaten sind
+    maskiert.
+  en: >-
+    Hong Kong's Leisure and Cultural Services Department (LCSD) announced on
+    25 November 2026 that, as reported by its contractor, the URBTIX
+    ticketing system had been illegally accessed through hacking.
+    Preliminary findings show that usernames or names, phone numbers and
+    email addresses are involved. The system does not collect identity
+    documents and masks credit card information.
+disclosedOn: "2026-11-25"
+attackTypes: [supply-chain, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Nach vorläufigen Erkenntnissen geht es um Daten von rund 1,3 Millionen
+      Nutzern.
+    en: >-
+      According to preliminary findings, data of around 1.3 million users
+      are involved.
+sources:
+  - title: "LCSD reports information security incident"
+    publisher: "The Government of the Hong Kong SAR"
+    url: https://www.info.gov.hk/gia/general/202611/25/P2026112500565.htm
+    kind: authority
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

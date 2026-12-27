@@ -1,0 +1,102 @@
+id: 2026-12-20-opper
+organization: opper
+title:
+  de: "Cyberangriff auf den Abonnement-Dienstleister OPPER mit Datenabfluss bei Medien"
+  en: "Cyberattack on subscription provider OPPER with data theft from media titles"
+summary:
+  de: >-
+    Beim französischen Anbieter OPPER, dessen Software Verlage zur
+    Abonnementverwaltung nutzen, kam es um den 18. Dezember 2026 zu einem
+    Cyberangriff. Laut Benachrichtigungen mehrerer Medien nutzte eine
+    unbefugte Person Sicherheitslücken aus und kopierte Abonnentendaten.
+    Nach Angaben des OPPER-Präsidenten gegenüber Le Monde sind rund 40
+    Kunden in Frankreich betroffen, nicht alle davon durch Datendiebstahl.
+  en: >-
+    French provider OPPER, whose software publishers use to manage
+    subscriptions, was hit by a cyberattack around 18 December 2026.
+    According to notifications from several media titles, an unauthorised
+    person exploited security flaws and copied subscriber data. OPPER's
+    president told Le Monde that around 40 clients in France are affected,
+    not all of them by data theft.
+disclosedOn: "2026-12-20"
+occurred:
+  from: "2026-12-18"
+  to: "2026-12-19"
+attackTypes: [supply-chain, data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Gesamtzahl der betroffenen Abonnenten ist unbekannt. Laut Charlie
+      Hebdo können bei Abonnenten mit zurückgewiesener SEPA-Lastschrift auch
+      IBAN und BIC betroffen sein. OPPER hat die Datenschutzbehörde CNIL
+      informiert und Anzeige erstattet. Nicht alle Medien haben OPPER selbst
+      als Dienstleister genannt.
+    en: >-
+      The total number of affected subscribers is unknown. According to
+      Charlie Hebdo, IBAN and BIC may also be affected for subscribers with
+      a rejected SEPA direct debit. OPPER informed the data protection
+      authority CNIL and filed a complaint. Not all titles named OPPER as
+      their provider.
+related:
+  - organization: charlie-hebdo
+    role: customer
+  - organization: l-humanite
+    role: customer
+  - organization: le-point
+    role: customer
+  - organization: l-express
+    role: customer
+  - organization: 60-millions-de-consommateurs
+    role: customer
+  - organization: alternatives-economiques
+    role: customer
+  - organization: pour-la-science
+    role: customer
+sources:
+  - title: "OPPER piraté : environ 40 clients français touchés"
+    publisher: "French Breaches"
+    url: https://frenchbreaches.com/alertes/opper-piratage-cyberattaque-fuite-donnees-100-journaux-mxxk8ue6favc7v3sw0w
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-27"
+  - title: "Le Point piraté via OPPER : fuite de données des abonnés"
+    publisher: "French Breaches"
+    url: https://frenchbreaches.com/alertes/le-point-cyberattaque-fuite-donnees-abonnes-opper-mxxu30if9ypvyn6co49
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-27"
+  - title: "L'Humanité piraté via OPPER : les données des abonnés volées"
+    publisher: "French Breaches"
+    url: https://frenchbreaches.com/alertes/humanite-cyberattaque-fuite-donnees-abonnes-opper-mxxju2fy4on2kchvw2l
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-27"
+  - title: "L'Express piraté : fuite de données des abonnés liée à OPPER"
+    publisher: "French Breaches"
+    url: https://frenchbreaches.com/alertes/lexpress-cyberattaque-fuite-donnees-abonnes-opper-mxxs87wwg2llu1hgog
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-27"
+  - title: "Charlie Hebdo piraté : les données de ses abonnés compromises"
+    publisher: "French Breaches"
+    url: https://frenchbreaches.com/alertes/charlie-hebdo-cyberattaque-piratage-fuite-donnees-abonnes-mxxfsok3rjfy0op5dp
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-27"
+  - title: "60 Millions de consommateurs : fuite de données des abonnés"
+    publisher: "French Breaches"
+    url: https://frenchbreaches.com/alertes/60-millions-consommateurs-cyberattaque-fuite-donnees-abonnes-opper-mxykr4glim6l1tc074c
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+  - title: "Alternatives Économiques : fuite de données liée à OPPER"
+    publisher: "French Breaches"
+    url: https://frenchbreaches.com/alertes/alternatives-economiques-cyberattaque-fuite-donnees-abonnes-opper-mxxlzm5gi81nz1m92f
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

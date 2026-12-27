@@ -1,0 +1,39 @@
+id: 2026-12-15-trend-micro
+organization: trend-micro
+title:
+  de: "Datenabfluss aus dem Partnerportal von Trend Micro"
+  en: "Data leak from Trend Micro's partner portal"
+summary:
+  de: >-
+    Beim japanischen Sicherheitsanbieter Trend Micro sind Daten von Nutzern
+    des Partnerportals für Geschäftskunden abgeflossen. Nach Angaben des
+    Unternehmens nutzten Angreifer die Schwachstelle NemesIIS in Microsoft
+    IIS auf einem Server aus. Betroffen sind Namen, Firmennamen,
+    E-Mail-Adressen, Benutzernamen und Passwörter für das Portal.
+  en: >-
+    Data of users of the business partner portal of Japanese security vendor
+    Trend Micro was leaked. According to the company, attackers exploited
+    the NemesIIS vulnerability in Microsoft IIS on one server. Names,
+    company names, email addresses, user names and portal passwords are
+    affected.
+disclosedOn: "2026-12-15"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Trend Micro hat die betroffenen Passwörter zurückgesetzt und nach
+      eigenen Angaben keine missbräuchlichen Anmeldungen festgestellt.
+      Produkte und Dienste sind nicht betroffen.
+    en: >-
+      Trend Micro has reset the affected passwords and says it has found no
+      fraudulent logins. Its products and services are not affected.
+sources:
+  - title: "【重要】法人向けパートナーポータル登録者情報の漏洩に関するお知らせ"
+    publisher: "Trend Micro"
+    url: https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

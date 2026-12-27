@@ -1,0 +1,48 @@
+id: 2026-12-23-koces
+organization: koces
+title:
+  de: "Datenabfluss beim südkoreanischen Zahlungsdienstleister KOCES"
+  en: "Data leak at South Korean payment provider KOCES"
+summary:
+  de: >-
+    Beim südkoreanischen Zahlungsdienstleister KOCES wurde am 12. Dezember
+    2026 das Administratorkonto eines Abrechnungssystems übernommen, wodurch
+    personenbezogene Daten und Kreditinformationen abflossen. Nach
+    Unternehmensangaben, über die Yonhap berichtet, gehören dazu
+    Kundennummern, Namen, verschlüsselte Kreditkartennummern und
+    Telefonnummern. Auch bei mehreren Krankenhäusern, die KOCES mit der
+    Zahlungsabwicklung beauftragt hatten, waren Patientendaten betroffen.
+  en: >-
+    At South Korean payment provider KOCES, the administrator account of a
+    settlement system was taken over on 12 December 2026, leading to a leak
+    of personal and credit information. According to the company, as
+    reported by Yonhap, this includes customer numbers, names, encrypted
+    credit card numbers and phone numbers. Patient data of several hospitals
+    that had outsourced payment processing to KOCES was also affected.
+disclosedOn: "2026-12-23"
+occurred:
+  from: "2026-12-12"
+attackTypes: [data-breach, account-takeover]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Im System wurden Entschlüsselungsfunktionen ausgeführt; ob
+      Kartennummern im Klartext abflossen, wird geprüft. Der Umfang ist noch
+      offen. Kartenablaufdaten und Prüfziffern gehören nach bisherigem Stand
+      nicht dazu.
+    en: >-
+      Decryption functions were executed in the system; whether card numbers
+      leaked in plain text is being examined. The scale is still open. Card
+      expiry dates and security codes are not among the data identified so
+      far.
+sources:
+  - title: "한국신용카드결제 해킹으로 고객 카드번호 유출…병원도 피해"
+    publisher: "연합뉴스"
+    url: https://www.yna.co.kr/view/AKR20261223165100017
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

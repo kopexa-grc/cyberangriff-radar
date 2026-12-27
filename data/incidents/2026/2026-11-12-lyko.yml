@@ -1,0 +1,38 @@
+id: 2026-11-12-lyko
+organization: lyko
+title:
+  de: "Unbefugter Zugriff auf Kundendaten von Lyko"
+  en: "Unauthorised access to Lyko customer data"
+summary:
+  de: >-
+    Der schwedische Kosmetikhändler Lyko hat nach eigenen Angaben am 12.
+    November einen Zugriff auf einen kleinen, abgetrennten Teil seiner
+    Systeme entdeckt und innerhalb einer Stunde gestoppt. Unbefugte griffen
+    auf Namen, Adressen und Telefonnummern von 60.000 Kunden zu, davon
+    36.000 in Schweden; bei 95 Kunden waren auch Bestellinformationen
+    betroffen. Passwörter, Zahlungsdaten und Personennummern sind laut Lyko
+    nicht abgeflossen.
+  en: >-
+    Swedish beauty retailer Lyko said it detected a breach in a small,
+    isolated part of its systems on 12 November and stopped it within an
+    hour. Unauthorised parties accessed the names, addresses and phone
+    numbers of 60,000 customers, 36,000 of them in Sweden; for 95 customers,
+    order information was also affected. According to Lyko, no passwords,
+    payment details or personal identity numbers were leaked.
+disclosedOn: "2026-11-12"
+occurred:
+  from: "2026-11-12"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  peopleAffected: 60000
+  dataExfiltrated: true
+  operationsDisrupted: false
+sources:
+  - title: "Lyko has addressed a data breach in a limited part of its system"
+    publisher: "Lyko"
+    url: https://lyko.com/en/about-lyko/media/press-releases/lyko-has-addressed-a-data-breach-in-a-limited-part-of-its-system
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

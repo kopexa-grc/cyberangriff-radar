@@ -1,0 +1,45 @@
+id: 2026-12-23-unieuro
+organization: unieuro
+title:
+  de: "Daten aus dem Kundenprogramm von Unieuro entwendet"
+  en: "Data stolen from Unieuro's loyalty programme"
+summary:
+  de: >-
+    Der italienische Elektronikhändler Unieuro informierte Kunden laut
+    Bericht vom 23. Dezember 2026 über einen Angriff zwischen dem 15. und
+    17. Dezember auf das Treueprogramm Unieuro Club. Mit automatisierten
+    Anfragen wurden Vor- und Nachname, Geburtsdatum, Nummer und Status der
+    Kundenkarte sowie der Punktestand abgegriffen. Passwörter sind nach
+    Angaben des Unternehmens nicht betroffen.
+  en: >-
+    According to a report of 23 December 2026, the Italian electronics
+    retailer Unieuro informed customers of an attack on its Unieuro Club
+    loyalty programme between 15 and 17 December. Automated requests were
+    used to obtain first and last names, dates of birth, loyalty card
+    numbers and status, and points balances. According to the company,
+    passwords were not compromised.
+disclosedOn: "2026-12-23"
+occurred:
+  from: "2026-12-15"
+  to: "2026-12-17"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen ist nicht bekannt. Unieuro setzt die
+      Passwörter der betroffenen Konten zurück und hat die italienische
+      Datenschutzbehörde informiert.
+    en: >-
+      The number of people affected is not known. Unieuro is resetting the
+      passwords of affected accounts and has notified the Italian data
+      protection authority.
+sources:
+  - title: "Unieuro, attacco hacker al programma fedeltà: cosa è stato rubato - TecnoAndroid"
+    publisher: "TecnoAndroid"
+    url: https://www.tecnoandroid.it/news/unieuro-attacco-hacker-al-programma-fedelta-cosa-e-stato-rubato-2038946/
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

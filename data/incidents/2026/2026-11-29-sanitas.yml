@@ -1,0 +1,32 @@
+id: 2026-11-29-sanitas
+organization: sanitas
+title:
+  de: "Unbefugter Zugriff auf Nutzerprofile der Sanitas-App"
+  en: "Unauthorised access to user profiles in the Sanitas app"
+summary:
+  de: >-
+    Der spanische Gesundheits- und Versicherungsanbieter Sanitas hat Kunden
+    über massenhafte Zugriffsversuche auf Nutzerprofile der App MiSanitas
+    informiert, die am 24. November 2026 entdeckt wurden und teilweise
+    erfolgreich waren. Nach Angaben des Unternehmens wurden Namen,
+    Ausweisnummern (DNI) und die Liste medizinischer Berichte abgezogen,
+    nicht aber Diagnosen oder Befunde.
+  en: >-
+    Spanish healthcare and insurance provider Sanitas informed customers of
+    mass attempts to access user profiles in its MiSanitas app, detected on
+    24 November 2026, some of which succeeded. According to the company,
+    names, national ID numbers (DNI) and the list of medical reports were
+    exfiltrated, but not diagnoses or results.
+disclosedOn: "2026-11-29"
+attackTypes: [account-takeover, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "Sanitas confirma un ciberataque y advierte de un \"riesgo alto\" de fraude: el DNI y datos médicos, al descubierto"
+    publisher: "Xataka"
+    url: https://www.xataka.com/seguridad/sanitas-confirma-ciberataque-a-su-app-advierte-riesgo-alto-fraude-estafas
+    kind: media
+    publishedOn: "2026-11-29"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

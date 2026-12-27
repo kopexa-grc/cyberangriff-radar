@@ -1,0 +1,65 @@
+id: 2026-12-25-sveve
+organization: sveve
+title:
+  de: "Angriff auf den SMS-Dienstleister Sveve mit Patientennachrichten"
+  en: "Attack on SMS provider Sveve affecting patient messages"
+summary:
+  de: >-
+    Der norwegische SMS-Dienstleister Sveve, der Nachrichten für die
+    Behandlungsplattform Youwell versendet, wurde Ziel eines Datenangriffs.
+    Alle vier regionalen Gesundheitsverbünde Norwegens meldeten am 25.
+    Dezember 2026, dass Telefonnummern und SMS-Inhalte von Patienten in
+    falsche Hände geraten sein können. Als Angriffszeitraum wurden nach
+    einer Korrektur der 19. und 20. Dezember genannt.
+  en: >-
+    The Norwegian SMS provider Sveve, which sends messages for the treatment
+    platform Youwell, was hit by a data attack. All four of Norway's
+    regional health authorities reported on 25 December 2026 that patients'
+    phone numbers and message contents may have fallen into the wrong hands.
+    After a correction, the attack period was given as 19 and 20 December.
+disclosedOn: "2026-12-25"
+occurred:
+  from: "2026-12-19"
+  to: "2026-12-20"
+attackTypes: [supply-chain, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Laut Helse Sør-Øst erhielten knapp 1.500 Patienten SMS; ein Abruf
+      ihrer Daten ist nicht bestätigt. In Helse Vest sind 550 Patienten
+      betroffen, bei Helse Bergen ein paar Hundert. Einsehbar waren
+      möglicherweise Nachrichten vom 12. bis 20. Dezember.
+    en: >-
+      According to Helse Sør-Øst, just under 1,500 patients received texts;
+      it is not confirmed that their data was retrieved. In Helse Vest 550
+      patients are affected, at Helse Bergen a couple of hundred. Messages
+      from 12 to 20 December may have been visible.
+related:
+  - organization: youwell
+    role: customer
+  - organization: helse-sor-ost
+    role: customer
+  - organization: helse-vest
+    role: customer
+  - organization: helse-nord
+    role: customer
+  - organization: helse-midt-norge
+    role: customer
+  - organization: helse-bergen
+    role: customer
+sources:
+  - title: "Dataangrep hos helseleverandør – pasientinfo kan være på avveie"
+    publisher: "Aftenposten"
+    url: https://www.aftenposten.no/norge/i/EbwA6l/dataangrep-hos-helseleverandoer-pasientinfo-kan-vaere-paa-avveie
+    kind: media
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-27"
+  - title: "Dataangrep mot Helse Bergen"
+    publisher: "Bergens Tidende"
+    url: https://www.bt.no/hendelser/i/mM1jA0/dataangrep-hos-helsenorge-leverandoer-pasientinfo-kan-vaere-paa-avveie
+    kind: media
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

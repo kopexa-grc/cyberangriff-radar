@@ -1,0 +1,39 @@
+id: 2026-12-15-artbox
+organization: artbox
+title:
+  de: "Mitgliederdaten aus dem Onlineshop von ARTBOX abgeflossen"
+  en: "Member data leaked from ARTBOX online shop"
+summary:
+  de: >-
+    Beim südkoreanischen Einzelhändler ARTBOX sind durch einen Hackerangriff
+    Mitgliederdaten aus dem Onlineshop POOM abgeflossen. Laut der Mitteilung
+    des Unternehmens umging ein externer Angreifer am 9. Dezember 2026 den
+    Filter der Web Application Firewall. Abgeflossen sind Namen,
+    Login-Kennungen, Mobilnummern, E-Mail-Adressen und verschlüsselte
+    Passwörter.
+  en: >-
+    Member data from the POOM online shop of South Korean retailer ARTBOX
+    was leaked in a hacker attack. According to the company's notice, an
+    external attacker bypassed the web application firewall filter on 9
+    December 2026. Names, login IDs, mobile numbers, email addresses and
+    encrypted passwords were leaked.
+disclosedOn: "2026-12-15"
+occurred:
+  from: "2026-12-09"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind rund 46.000 Mitglieder.
+    en: >-
+      About 46,000 members are affected.
+sources:
+  - title: "아트박스 온라인몰 해킹…회원 4만6000명 개인정보 유출"
+    publisher: "전자신문"
+    url: https://www.etnews.com/20261215000191
+    kind: media
+    publishedOn: "2026-12-15"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

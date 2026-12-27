@@ -1,0 +1,37 @@
+id: 2026-12-24-homeplus
+organization: homeplus
+title:
+  de: "Abfluss von Beschäftigtendaten beim Einzelhändler Homeplus"
+  en: "Employee data leak at retailer Homeplus"
+summary:
+  de: >-
+    Beim südkoreanischen Einzelhändler Homeplus hat nach Unternehmensangaben
+    am 20. Dezember 2026 ein externer Angreifer unbefugt auf ein internes
+    Informationssystem zugegriffen. Dabei flossen Daten von Beschäftigten
+    ab: Name, Geburtsdatum, Mobilfunknummer, gehashte Nutzerkennung und
+    verschlüsseltes Passwort.
+  en: >-
+    According to the South Korean retailer Homeplus, an external attacker
+    illegally accessed an internal information system on 20 December 2026.
+    Employee data leaked: name, date of birth, mobile number, hashed user ID
+    and encrypted password.
+disclosedOn: "2026-12-24"
+occurred:
+  from: "2026-12-20"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Überschrift von Yonhap nennt 8.800 betroffene Beschäftigte.
+    en: >-
+      The Yonhap headline cites 8,800 affected employees.
+sources:
+  - title: "홈플러스, 사내 시스템 뚫려…임직원 8천800명 정보 유출"
+    publisher: "연합뉴스"
+    url: https://www.yna.co.kr/view/AKR20261224079100030
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

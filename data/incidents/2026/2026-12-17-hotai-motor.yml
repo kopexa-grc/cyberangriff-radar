@@ -1,0 +1,40 @@
+id: 2026-12-17-hotai-motor
+organization: hotai-motor
+title:
+  de: "Möglicher Zugriff auf Fahrzeughalterdaten von Hotai Motor bei einem Dienstleister"
+  en: "Possible access to Hotai Motor vehicle owner data at a service provider"
+summary:
+  de: >-
+    Der taiwanische Fahrzeugimporteur Hotai Motor meldete am 17. Dezember
+    2026 an der Börse einen Sicherheitsvorfall beim Dienstleister seiner
+    Aktionsplattform für Nutzfahrzeuge. Ein Dritter verschaffte sich über
+    eine Systemschwachstelle vorübergehenden Zugriff auf den
+    Zwischenspeicher für Berichte, sodass ein Teilnehmerbericht einer
+    Marketingaktion gelesen worden sein könnte. Die eigenen Systeme waren
+    laut Hotai nicht betroffen.
+  en: >-
+    Taiwanese vehicle importer Hotai Motor filed a notice on 17 December
+    2026 about a security incident at the service provider of its commercial
+    vehicle campaign platform. A third party used a system vulnerability to
+    obtain temporary access to report storage, so a participant report from
+    a marketing campaign may have been read. Hotai says its own systems were
+    not affected.
+disclosedOn: "2026-12-17"
+attackTypes: [supply-chain, data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Es geht um rund 3.117 Datensätze mit Namen, Mobilnummern und
+      Kennzeichen; Anschriften und Zahlungsdaten sind nicht enthalten.
+    en: >-
+      Around 3,117 entries with names, mobile numbers and number plates are
+      concerned; addresses and payment data are not included.
+sources:
+  - title: "大同、和泰、寬宏藝術、台智雲揭露資安事故"
+    publisher: "iThome"
+    url: https://www.ithome.com.tw/news/181460
+    kind: media
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

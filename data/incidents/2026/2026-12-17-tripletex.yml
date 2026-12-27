@@ -1,0 +1,41 @@
+id: 2026-12-17-tripletex
+organization: tripletex
+title:
+  de: "Angriff auf den Softwareanbieter Tripletex mit Abfluss von Kundendaten"
+  en: "Attack on software provider Tripletex with customer data leaked"
+summary:
+  de: >-
+    Beim norwegischen Anbieter von Buchhaltungs-, Rechnungs- und
+    Lohnsoftware Tripletex sind durch einen Sicherheitsvorfall Kundendaten
+    abgeflossen. Der Vorfall wurde nach Angaben des Unternehmens am 16.
+    Dezember 2026 entdeckt; es spricht von einem offenbar umfangreichen,
+    koordinierten Angriff. Tripletex sperrte den Datenzugriff und ist nach
+    eigenen Angaben wieder im Normalbetrieb.
+  en: >-
+    Customer data got out following a security incident at Norwegian
+    accounting, invoicing and payroll software provider Tripletex. The
+    company says the incident was discovered on 16 December 2026 and that it
+    appears to be an extensive, coordinated attack. Tripletex blocked the
+    data access and says it is back in normal operation.
+disclosedOn: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Zahl der betroffenen Kunden und Art der Daten wurden nicht genannt.
+      Das Unternehmen will die Datenschutzaufsicht informieren und Anzeige
+      erstatten.
+    en: >-
+      The number of affected customers and the type of data were not
+      disclosed. The company said it would notify the data protection
+      authority and report the matter to the police.
+sources:
+  - title: "Kundedata på avveie etter angrep mot Tripletex"
+    publisher: "VG"
+    url: https://www.vg.no/nyheter/i/53nLdE/kundedata-paa-avveie-etter-angrep-mot-tripletex
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

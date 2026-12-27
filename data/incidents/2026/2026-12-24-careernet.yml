@@ -1,0 +1,39 @@
+id: 2026-12-24-careernet
+organization: careernet
+title:
+  de: "Datenabfluss beim südkoreanischen Jobportalbetreiber CareerNet"
+  en: "Data leak at South Korean job portal operator CareerNet"
+summary:
+  de: >-
+    Der südkoreanische Personaldienstleister CareerNet teilte am 24.
+    Dezember 2026 mit, dass er am Morgen desselben Tages einen Abfluss
+    personenbezogener Daten festgestellt hat. Nach Recherchen von DailySecu
+    sind beim Jobportal Career Mitgliederdaten, Lebensläufe und gehashte
+    Passwörter betroffen, beim Eignungstestdienst C16 Mitgliederdaten,
+    Testergebnisse und gehashte Passwörter.
+  en: >-
+    South Korean recruitment company CareerNet said on 24 December 2026 that
+    it had detected a leak of personal data that morning. According to
+    DailySecu, the job portal Career lost member data, résumés and hashed
+    passwords, and the aptitude testing service C16 lost member data, test
+    results and hashed passwords.
+disclosedOn: "2026-12-24"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Ransomware-Gruppe Gunra hatte behauptet, 50 GB Daten erbeutet zu
+      haben. Ein Zusammenhang mit diesem Vorfall ist nicht bestätigt.
+    en: >-
+      The ransomware group Gunra had claimed to have taken 50 GB of data. A
+      link to this incident has not been confirmed.
+sources:
+  - title: "랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공식 확인"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210494
+    kind: media
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

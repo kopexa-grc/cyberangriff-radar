@@ -1,0 +1,40 @@
+id: 2026-12-21-fulli
+organization: fulli
+title:
+  de: "Angriff auf eine Kundendatenbank des Mautanbieters Fulli"
+  en: "Attack on a customer database of toll provider Fulli"
+summary:
+  de: >-
+    Der französische Mautanbieter Fulli hat seine Abonnenten am 21. Dezember
+    2026 über einen Angriff auf eine Datenbank informiert, die Mobilis als
+    Verwalter der Fulli-Dienste führt. Die Datenbank enthält
+    personenbezogene Daten und Bankverbindungen. Nach Angaben des
+    Unternehmens wurde der Angreifer gestoppt, bevor er die Daten nutzen
+    konnte.
+  en: >-
+    The French toll provider Fulli informed its subscribers on 21 December
+    2026 of an attack on a database held by Mobilis, which manages Fulli
+    services. The database contains personal data and bank details.
+    According to the company, the attacker was stopped before the data could
+    be exploited.
+disclosedOn: "2026-12-21"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Ob Daten kopiert wurden, geht aus der Quelle nicht hervor; die Kunden
+      wurden laut Unternehmen vorsorglich informiert. Genannt werden Name,
+      E-Mail-Adresse, Postanschrift und IBAN.
+    en: >-
+      The source does not say whether data was copied; the company says it
+      informed customers as a precaution. The data named are name, email
+      address, postal address and IBAN.
+sources:
+  - title: "A69 : pourquoi les abonnés au télépéage Fulli sont appelés à la vigilance"
+    publisher: "Le Journal Toulousain"
+    url: https://www.lejournaltoulousain.fr/occitanie/tarn/actualites-tarn/a69-pourquoi-abonnes-telepeage-fulli-appeles-vigilance-407931/
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

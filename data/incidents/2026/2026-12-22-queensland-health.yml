@@ -1,0 +1,46 @@
+id: 2026-12-22-queensland-health
+organization: queensland-health
+title:
+  de: "Unbefugter Zugriff auf Genehmigungsplattform von Queensland Health"
+  en: "Unauthorised access to Queensland Health licensing platform"
+summary:
+  de: >-
+    Bei Queensland Health, der Gesundheitsbehörde des australischen
+    Bundesstaats Queensland, griff ein Unbefugter zwischen dem 7. und 10.
+    Dezember 2026 auf ein System eines externen Anbieters zu, über das
+    Genehmigungen und Aufsicht im öffentlichen Gesundheitswesen abgewickelt
+    werden. Nach Angaben der Behörde waren Namen, Geburtsdaten, Adressen,
+    Telefonnummern, E-Mail-Adressen und Lizenzangaben betroffen.
+    Patientenakten wurden demnach nicht abgerufen.
+  en: >-
+    At Queensland Health, the health department of the Australian state of
+    Queensland, an unauthorised user accessed a third-party provider's
+    system used for public health licensing and regulatory compliance
+    between 7 and 10 December 2026. According to the department, names,
+    dates of birth, addresses, phone numbers, email addresses and licence
+    details were affected. It said no patient records were accessed.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-12-07"
+  to: "2026-12-10"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  peopleAffected: 28965
+  note:
+    de: >-
+      Nach ersten Erkenntnissen sind außerdem 6.841 Unternehmen betroffen.
+      Der externe Anbieter wurde nicht namentlich genannt; die Plattform
+      heißt Maple.
+    en: >-
+      According to early information, 6,841 businesses are also affected.
+      The third-party provider was not named; the platform is called Maple.
+sources:
+  - title: "Cyberattack crisis: Queensland Health hit by hack as government reveals who’s behind barrage of attacks | Nine.com.au"
+    publisher: "Nine.com.au"
+    url: https://www.nine.com.au/australia-news/qld/queensland-health-data-breach-20261222-p61oc2.html
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

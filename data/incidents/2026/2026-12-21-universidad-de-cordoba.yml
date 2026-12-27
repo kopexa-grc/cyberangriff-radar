@@ -1,0 +1,40 @@
+id: 2026-12-21-universidad-de-cordoba
+organization: universidad-de-cordoba
+title:
+  de: "Abgriff von Moodle-Profildaten der Universidad de Córdoba"
+  en: "Moodle profile data scraped at the University of Córdoba"
+summary:
+  de: >-
+    An der spanischen Universidad de Córdoba hat eine externe Person nach
+    Angaben der Hochschule mit dem durch Schadsoftware erbeuteten Passwort
+    eines Studierenden automatisiert Profildaten aus der Lernplattform
+    Moodle heruntergeladen. Am 27. November 2026 erfuhr die Universität,
+    dass eine Liste mit Daten in einem Forum veröffentlicht worden war.
+    Betroffen sind Namen und Profilbilder, nicht aber Passwörter oder Noten.
+  en: >-
+    At Spain's University of Córdoba, an outsider used a student password
+    stolen by malware to automatically download profile data from the Moodle
+    learning platform, according to the university. On 27 November 2026, the
+    university learned that a list of data had been published on a forum.
+    Names and profile pictures are affected, but not passwords or grades.
+disclosedOn: "2026-12-21"
+attackTypes: [data-breach, account-takeover, malware]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind rund 2.000 Studierende und Lehrkräfte der
+      Moodle-Plattform des Studienjahres 2024/2025.
+    en: >-
+      Around 2,000 students and teaching staff on the 2024/2025 Moodle
+      platform are affected.
+sources:
+  - title: "Un fallo de seguridad en el sistema informático de la Universidad de Córdoba afecta a 2.000 personas"
+    publisher: "El Día de Córdoba"
+    url: https://www.eldiadecordoba.es/cordoba/fallo-seguridad-sistema-informatico-universidad-cordoba_0_2008793012.html
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,146 @@
+id: 2026-12-11-yotpo
+organization: yotpo
+title:
+  de: "Bestelldaten zahlreicher Onlinehändler beim Bewertungsdienst Yotpo abgegriffen"
+  en: "Order data of numerous online retailers taken from review provider Yotpo"
+summary:
+  de: >-
+    Unbefugte haben sich Zugriff auf Daten des israelischen Dienstleisters
+    Yotpo verschafft, der für Onlinehändler Produktbewertungen und
+    Treueprogramme betreibt. Betroffen sind nach Angaben des Unternehmens
+    Bestelldaten eines Teils seiner Kunden, je nach Händler Namen,
+    E-Mail-Adressen, Telefonnummern sowie Angaben zu Bestellungen und
+    Produkten. Yotpo informierte seine Kunden am 10. Dezember 2026 und
+    meldete am 14. Dezember, der Zugriff sei eingedämmt.
+  en: >-
+    Unauthorized parties gained access to data held by the Israeli provider
+    Yotpo, which runs product reviews and loyalty programs for online
+    retailers. According to the company, order data of some of its customers
+    is affected, depending on the retailer names, email addresses, telephone
+    numbers, and order and product details. Yotpo informed its customers on
+    10 December 2026 and stated on 14 December that the access had been
+    contained.
+disclosedOn: "2026-12-11"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Kreditkarten- und Bankdaten sowie Passwörter wurden laut Yotpo nicht
+      gestohlen. Wie viele Händler und Personen betroffen sind, nennt das
+      Unternehmen nicht. Aufgeführt ist eine Auswahl der betroffenen
+      Händler.
+    en: >-
+      According to Yotpo, no credit card details, bank details or passwords
+      were stolen. The company does not state how many retailers and people
+      are affected. The retailers listed are a selection of those affected.
+related:
+  - organization: ikea-schweiz
+    role: customer
+  - organization: ikea-deutschland
+    role: customer
+  - organization: ikea-oesterreich
+    role: customer
+  - organization: lampenwelt
+    role: customer
+  - organization: flaconi
+    role: customer
+  - organization: asgoodasnew
+    role: customer
+  - organization: caseking
+    role: customer
+  - organization: yepoda
+    role: customer
+  - organization: emma-sleep
+    role: customer
+  - organization: indigo-books-music
+    role: customer
+  - organization: bauhaus-schweden
+    role: customer
+  - organization: reima
+    role: customer
+  - organization: ledger
+    role: customer
+  - organization: casio
+    role: customer
+  - organization: barnes-noble
+    role: customer
+  - organization: kathmandu
+    role: customer
+  - organization: rip-curl
+    role: customer
+  - organization: lskd
+    role: customer
+  - organization: super-pharm
+    role: customer
+  - organization: alpinestars
+    role: customer
+  - organization: all-england-lawn-tennis-club
+    role: customer
+sources:
+  - title: "Notice of Security Incident"
+    publisher: "Yotpo"
+    url: https://www.yotpo.com/blog/notice-of-security-incident/
+    kind: organization
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-27"
+  - title: "Yotpo data breach hits Australian major retailers. Here's what you should know"
+    publisher: "ABC News"
+    url: https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-27"
+  - title: "Yotpo breach exposes customer data at Barnes & Noble and retailers across Europe"
+    publisher: "Calcalist"
+    url: https://www.calcalistech.com/ctechnews/article/esivr5cyu
+    kind: media
+    publishedOn: "2026-12-15"
+    accessedOn: "2026-12-27"
+  - title: "Yotpo breach reaches Israel as Super-Pharm warns customers of phishing attempts"
+    publisher: "Calcalist"
+    url: https://www.calcalistech.com/ctechnews/article/hyu30t1bxg
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-27"
+  - title: "Indigo says some personal information accessed in recent vendor cyberattack"
+    publisher: "Global News"
+    url: https://globalnews.ca/news/12194112/indigo-cyberattack/
+    kind: media
+    publishedOn: "2026-12-15"
+    accessedOn: "2026-12-27"
+  - title: "Yotpo"
+    publisher: "BAUHAUS"
+    url: https://www.bauhaus.se/yotpo
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "Tietovuoto yhteistyökumppanin järjestelmässä"
+    publisher: "Reima"
+    url: https://company.reima.com/fi/tiedotteet/Yotpo-tietovuoto
+    kind: related-party
+    publishedOn: "2026-12-15"
+    accessedOn: "2026-12-27"
+  - title: "Ledger Says Yotpo Breach Reached Some Customer Order Records"
+    publisher: "Unchained"
+    url: https://unchainedcrypto.com/ledger-says-yotpo-breach-reached-some-customer-order-records/
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-27"
+  - title: "Important Information Regarding a Data Security Incident Involving Yotpo"
+    publisher: "Casio"
+    url: https://world.casio.com/news/2026/1222-yotpo/
+    kind: related-party
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+  - title: "Alpinestars: brecha de seguridad (dic. 2026) y qué hacer"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/alpinestars-2026-12-22/
+    kind: media
+    accessedOn: "2026-12-27"
+  - title: "All England Club, The Range, Wilko and Homebase all hit with cyber attack as wave of hacking grows"
+    publisher: "LBC"
+    url: https://www.lbc.co.uk/article/wimbledon-shop-homebase-wilko-range-cyber-attack-5HjdpXN_2/
+    kind: media
+    publishedOn: "2026-12-15"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

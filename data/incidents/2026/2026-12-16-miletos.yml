@@ -1,0 +1,63 @@
+id: 2026-12-16-miletos
+organization: miletos
+title:
+  de: "Unbefugter Zugriff auf Dienste von Miletos, Kundendaten von Tokyo Gas und Sawai betroffen"
+  en: "Unauthorized access to Miletos services hits Tokyo Gas and Sawai data"
+summary:
+  de: >-
+    Beim japanischen Dienstleister Miletos haben sich Dritte unbefugt Zugang
+    zu Systemen verschafft; im Dienst SAPPHIRE wurde dies nach Angaben der
+    Sawai Group Holdings am 13. Dezember 2026 entdeckt. Laut Sawai wurde ein
+    Teil der Daten erlangt, die drei Konzerngesellschaften dort hinterlegt
+    hatten. Tokyo Gas teilte mit, dass über den Zahlungsabgleichdienst
+    Stream Kundendaten von Tokyo Gas und Tokyo Gas Network abgeflossen sind,
+    darunter Namen, Anschriften, Telefonnummern und Transaktionsdaten.
+  en: >-
+    Third parties gained unauthorized access to systems of the Japanese
+    service provider Miletos; according to Sawai Group Holdings this was
+    detected in the SAPPHIRE service on 13 December 2026. Sawai said some of
+    the data that three group companies had stored there was obtained. Tokyo
+    Gas said customer data of Tokyo Gas and Tokyo Gas Network leaked via the
+    payment reconciliation service Stream, including names, addresses, phone
+    numbers and transaction details.
+disclosedOn: "2026-12-16"
+attackTypes: [supply-chain, data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Bei den Sawai-Gesellschaften können Namen von Geschäftspartnern,
+      Kontaktdaten, Zahlungsinformationen und Bankverbindungen betroffen
+      sein. Bei Tokyo Gas sind nach Unternehmensangaben keine Bankdaten von
+      Kunden enthalten.
+    en: >-
+      For the Sawai companies, business partner names, contact details,
+      payment information and bank account details may be affected. Tokyo
+      Gas says no customer bank account information is included.
+related:
+  - organization: tokyo-gas
+    role: customer
+  - organization: tokyo-gas-network
+    role: customer
+  - organization: sawai-pharmaceutical
+    role: customer
+  - organization: medisa-shinyaku
+    role: customer
+  - organization: kaken-shoyaku
+    role: customer
+sources:
+  - title: "当社グループが利用するサービス「SAPPHIRE」への不正アクセスによる情報漏洩に関するお知らせ"
+    publisher: "サワイグループホールディングス"
+    url: https://www.sawaigroup.holdings/release/detail/pr_151120
+    kind: related-party
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-27"
+  - title: "外部サービスへの不正アクセスによるお客さま情報の流出について"
+    publisher: "東京ガス"
+    url: https://www.tokyo-gas.co.jp/news/press/20261223-01.html
+    kind: related-party
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

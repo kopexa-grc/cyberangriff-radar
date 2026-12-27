@@ -1,0 +1,44 @@
+id: 2026-12-11-hatena
+organization: hatena
+title:
+  de: "Angriff auf Hatena: Schwachstelle im Blogdienst für Kontenmissbrauch genutzt"
+  en: "Attack on Hatena: blog service flaw exploited to take over accounts"
+summary:
+  de: >-
+    Beim japanischen Internetunternehmen Hatena nutzten Unbekannte ab dem 6.
+    Dezember 2026 eine Schwachstelle im Dienst Hatena Blog, um auf interne
+    Server zuzugreifen und Sitzungsdaten von Nutzern auszulesen. Nach
+    Angaben des Unternehmens wurden damit die Konten von 128 Nutzern
+    missbraucht, darunter das eines Beschäftigten. Passwörter und
+    Kreditkartennummern waren nicht unter den ausgelesenen Daten.
+  en: >-
+    Starting on 6 December 2026, unknown attackers exploited a flaw in the
+    Hatena Blog service of the Japanese internet company Hatena to access
+    internal servers and read users' session data. According to the company,
+    the accounts of 128 users were misused with it, including one belonging
+    to an employee. Passwords and credit card numbers were not among the
+    data read.
+disclosedOn: "2026-12-11"
+occurred:
+  from: "2026-12-06"
+  to: "2026-12-08"
+attackTypes: [unauthorized-access, data-breach, account-takeover]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Je nach Datenart sind nach Unternehmensangaben bis zu 697 Nutzer
+      betroffen. Vorsorglich wurden 79.574 Nutzer abgemeldet.
+    en: >-
+      Depending on the type of data, up to 697 users are affected according
+      to the company. As a precaution, 79,574 users were logged out.
+sources:
+  - title: "「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知"
+    publisher: "Hatena"
+    url: https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000
+    kind: organization
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

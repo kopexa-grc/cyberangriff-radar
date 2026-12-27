@@ -1,0 +1,43 @@
+id: 2026-12-15-norges-forskningsrad
+organization: norges-forskningsrad
+title:
+  de: "Antragsdaten des norwegischen Forschungsrats bei Dienstleister gestohlen"
+  en: "Research Council of Norway application data stolen from supplier"
+summary:
+  de: >-
+    Der norwegische Forschungsrat (Norges forskningsråd) teilte am 15.
+    Dezember 2026 mit, dass bei einem Einbruch beim Anbieter OutSystems
+    große Mengen an Daten aus Förderanträgen gestohlen wurden. Die Daten
+    lagen in Sicherungsdateien, die der Anbieter nach Angaben des
+    Forschungsrats im September hätte löschen sollen. Betroffen sind
+    Projektinformationen und personenbezogene Daten; in die eigenen Systeme
+    des Forschungsrats wurde nicht eingedrungen.
+  en: >-
+    The Research Council of Norway (Norges forskningsråd) said on 15
+    December 2026 that large amounts of grant application data were stolen
+    in a breach at its supplier OutSystems. The data was held in backup
+    files that, according to the council, the supplier should have deleted
+    in September. Project information and personal data are affected; the
+    council's own systems were not breached.
+disclosedOn: "2026-12-15"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind Daten von rund 28.000 Personen.
+    en: >-
+      Data of around 28,000 people is affected.
+related:
+  - organization: outsystems
+    role: supplier
+sources:
+  - title: "Datainnbrudd hos leverandør"
+    publisher: "Norges forskningsråd"
+    url: https://www.forskningsradet.no/nyheter/2026/datainnbrudd-hos-leverandor/
+    kind: organization
+    publishedOn: "2026-12-15"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

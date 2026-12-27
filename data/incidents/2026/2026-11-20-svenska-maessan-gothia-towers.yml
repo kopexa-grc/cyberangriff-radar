@@ -1,0 +1,41 @@
+id: 2026-11-20-svenska-maessan-gothia-towers
+organization: svenska-maessan-gothia-towers
+title:
+  de: "Datenabfluss bei Svenska Mässan Gothia Towers"
+  en: "Data leak at Svenska Mässan Gothia Towers"
+summary:
+  de: >-
+    Der Göteborger Messe- und Hotelbetreiber Svenska Mässan Gothia Towers
+    entdeckte am 18. November 2026 einen Datenangriff auf einen Teil seiner
+    externen Webumgebung. Betroffen sein können Angaben aus Webformularen
+    wie Name und E-Mail-Adresse, bei einem Teil der Kunden sind zudem
+    Bestell- und Nutzerdaten aus dem Ticketkauf abgeflossen. Zahlungsdaten
+    und Personennummern wurden nach Angaben des Unternehmens nicht
+    entwendet.
+  en: >-
+    Svenska Mässan Gothia Towers, an exhibition and hotel operator in
+    Gothenburg, Sweden, discovered a data intrusion into part of its
+    external web environment on 18 November 2026. Data entered in web forms
+    such as name and email address may be affected, and for some customers
+    order and user data from ticket purchases were also leaked. According to
+    the company, no payment data or personal identity numbers were leaked.
+disclosedOn: "2026-11-20"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen schätzt, dass bis zu 14.000 Kunden betroffen sein
+      können, rund 500 davon auch mit Bestell- und Nutzerdaten.
+    en: >-
+      The company estimates that around 14,000 customers may be affected,
+      about 500 of them also with order and user data.
+sources:
+  - title: "Information om dataintrång hos Svenska Mässan Gothia Towers"
+    publisher: "Svenska Mässan Gothia Towers"
+    url: https://svenskamassan.se/2026/11/information-om-dataintrang-hos-svenska-massan-gothia-towers/
+    kind: organization
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

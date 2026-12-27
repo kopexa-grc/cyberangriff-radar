@@ -1,0 +1,43 @@
+id: 2026-12-10-coway
+organization: coway
+title:
+  de: "Kundendaten beim Haushaltsgeräteanbieter Coway entwendet"
+  en: "Customer data stolen from appliance firm Coway"
+summary:
+  de: >-
+    Beim südkoreanischen Haushaltsgeräteanbieter Coway hat ein externer
+    Angreifer eine Schwachstelle bei der Authentifizierung im mobilen
+    Bestellsystem des Vertriebs ausgenutzt und Kundendaten abgezogen. Nach
+    Unternehmensangaben vom 10. Dezember 2026 geschah dies am 8. und 9.
+    Dezember. Betroffen sind unter anderem Namen, Mobilnummern, Teile der
+    Anschrift und Bestelldaten.
+  en: >-
+    At South Korean appliance firm Coway, an external attacker exploited an
+    authentication vulnerability in the mobile ordering system used by sales
+    staff and extracted customer data. According to the company on 10
+    December 2026, this happened on 8 and 9 December. Data affected includes
+    names, mobile numbers, parts of addresses and order information.
+disclosedOn: "2026-12-10"
+occurred:
+  from: "2026-12-08"
+  to: "2026-12-09"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind rund 78.000 Kunden; bei etwa 900 davon auch
+      Geburtsdatum, Bank- und Kartennamen sowie Ablaufdaten.
+    en: >-
+      About 78,000 customers are affected; for around 900 of them also date
+      of birth, bank and card company names and card expiry dates.
+sources:
+  - title: "코웨이 고객 7만8천명 정보 유출…\"경로 즉각 차단·피해 예방\""
+    publisher: "연합뉴스"
+    url: https://www.yna.co.kr/view/AKR20261210140400030
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

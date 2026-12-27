@@ -1,0 +1,64 @@
+id: 2026-12-17-csg-systems
+organization: csg-systems
+title:
+  de: "Cyberangriff auf CSG legt Abrechnungs- und Zahlungsdienste lahm"
+  en: "Cyberattack on CSG takes billing and payment services offline"
+summary:
+  de: >-
+    Der US-Abrechnungs- und Zahlungsdienstleister CSG nahm nach einem
+    Cyberangriff seine Systeme offline; erste Störungen begannen am 16.
+    Dezember 2026. Betroffen waren unter anderem Kunden wie Comcast,
+    Spectrum, DISH und der Wasserversorger DC Water. Nach Angaben von CSG
+    wurde bei dem Angriff vermutlich künstliche Intelligenz eingesetzt; seit
+    dem 20. Dezember stellt das Unternehmen die Dienste schrittweise wieder
+    her.
+  en: >-
+    US billing and payment provider CSG took its systems offline after a
+    cyberattack; the first disruption began on 16 December 2026. Customers
+    affected include Comcast, Spectrum, DISH and water utility DC Water. CSG
+    says it believes artificial intelligence was used in the attack; it has
+    been restoring services in stages since 20 December.
+disclosedOn: "2026-12-17"
+occurred:
+  from: "2026-12-16"
+attackTypes: [other, supply-chain]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Ob Kundendaten abgeflossen sind, hatte CSG laut KRCU am 21. Dezember
+      noch nicht geklärt. DC Water sieht bisher keine Hinweise darauf, dass
+      eigene Kunden- oder Zahlungsdaten kompromittiert wurden.
+    en: >-
+      According to KRCU, CSG had not yet determined on 21 December whether
+      customer data was compromised. DC Water says there is no indication so
+      far that its customer or payment data was compromised.
+related:
+  - organization: comcast
+    role: customer
+  - organization: charter-communications
+    role: customer
+  - organization: dish-network
+    role: customer
+  - organization: dc-water
+    role: customer
+sources:
+  - title: "Massive Cyberattack That Impacted Comcast, DISH, & Spectrum Systems After a 3rd Party Vendor is Targeted Is Still Causing Issues Even As Systems Come Back Online"
+    publisher: "Cord Cutters News"
+    url: https://cordcuttersnews.com/massive-cyberattack-that-hit-comcast-dish-spectrum-is-still-causing-issues-even-as-systems-come-back-online/
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-27"
+  - title: "Nationwide Cyberattack Impacts Missouri Taxpayers"
+    publisher: "KRCU Public Radio"
+    url: https://www.krcu.org/news/2026-12-21/nationwide-cyberattack-impacts-missouri-taxpayers
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-27"
+  - title: "DC Water Update on Nationwide Billing Services Disruption"
+    publisher: "DC Water"
+    url: https://www.dcwater.com/about-dc-water/media/news/dc-water-update-nationwide-billing-services-disruption
+    kind: related-party
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

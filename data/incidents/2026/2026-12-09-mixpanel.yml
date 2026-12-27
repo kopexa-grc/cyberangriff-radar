@@ -1,0 +1,38 @@
+id: 2026-12-09-mixpanel
+organization: mixpanel
+title:
+  de: "Unbefugter Zugriff bei Mixpanel betrifft Nutzerdaten von Air Premia"
+  en: "Unauthorised access at Mixpanel affects Air Premia user data"
+summary:
+  de: >-
+    Beim US-Analysedienstleister Mixpanel kam es laut der südkoreanischen
+    Fluggesellschaft Air Premia ab dem 26. November 2026 zu unbefugten
+    Zugriffen von außen. Mixpanel teilte der Airline am 9. Dezember mit,
+    dass Daten zu Air Premia abgezogen wurden. Möglicherweise enthalten sind
+    Angaben zu Mitgliedern wie Namen, Geburtsdaten, E-Mail-Adressen und
+    Telefonnummern sowie Nutzungsdaten.
+  en: >-
+    According to South Korean airline Air Premia, unauthorised external
+    access occurred at US analytics provider Mixpanel from 26 November 2026.
+    Mixpanel notified the airline on 9 December that data relating to Air
+    Premia had been extracted. The data may include member details such as
+    names, dates of birth, email addresses and phone numbers, as well as
+    usage data.
+disclosedOn: "2026-12-09"
+occurred:
+  from: "2026-11-26"
+attackTypes: [supply-chain, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+related:
+  - organization: air-premia
+    role: customer
+sources:
+  - title: "Notice of a Personal Data Breach and Potential Exposure of Personal Information (Security Incident at Mixpanel)"
+    publisher: "Air Premia"
+    url: https://www.airpremia.com/a/ko/customer/notice/829
+    kind: related-party
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

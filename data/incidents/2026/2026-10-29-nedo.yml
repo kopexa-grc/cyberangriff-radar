@@ -1,0 +1,35 @@
+id: 2026-10-29-nedo
+organization: nedo
+title:
+  de: "Unbefugter Zugriff auf Informationssystem der japanischen NEDO"
+  en: "Unauthorised access to an information system at Japan's NEDO"
+summary:
+  de: >-
+    Die japanische Forschungsförderorganisation NEDO meldete einen
+    unbefugten Zugriff auf ihr Informationssystem am 29. und 30. Oktober
+    2026. Sie stellte den Zugriff am 30. Oktober fest und schaltete das
+    System am selben Tag ab. Personenbezogene Daten von 1.819 Personen wie
+    Namen, Zugehörigkeit, Position, Telefonnummern und E-Mail-Adressen sind
+    nach außen gelangt.
+  en: >-
+    Japan's research funding agency NEDO reported unauthorised access to its
+    information system on 29 and 30 October 2026. It detected the access on
+    30 October and shut the system down the same day. Personal data of 1,819
+    people, such as names, affiliations, positions, phone numbers and email
+    addresses, was leaked.
+disclosedOn: "2026-10-29"
+occurred:
+  from: "2026-10-29"
+  to: "2026-10-30"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  peopleAffected: 1819
+  dataExfiltrated: true
+sources:
+  - title: "不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ"
+    publisher: "NEDO"
+    url: https://www.nedo.go.jp/news/other/ZZAN_100078.html
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

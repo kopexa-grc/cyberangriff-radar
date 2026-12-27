@@ -1,0 +1,51 @@
+id: 2026-10-15-bristol-city-council
+organization: bristol-city-council
+title:
+  de: "Cyberangriff auf das Schulnetz der Stadt Bristol mit Datendiebstahl"
+  en: "Cyberattack with data theft on Bristol's school network"
+summary:
+  de: >-
+    Ein Cyberangriff traf am 21. September 2026 die vom Bristol City Council
+    in England betriebene IT-Plattform Trading with Schools, auf einigen
+    Geräten wurde Schadsoftware installiert. Betroffene Schulen wurden vom
+    gemeinsamen Netz getrennt. Nach Angaben der Stadtverwaltung wurden
+    entwendete Dateien im Darknet veröffentlicht.
+  en: >-
+    A cyberattack on 21 September 2026 hit the Trading with Schools IT
+    platform run by Bristol City Council in England, and malicious software
+    was installed on some devices. Affected schools were disconnected from
+    the shared network. According to the council, files taken in the attack
+    were published on the dark web.
+disclosedOn: "2026-10-15"
+occurred:
+  from: "2026-09-21"
+attackTypes: [malware, data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Nach Angaben der Stadt wurden vermutlich rund 320.000 Dateien
+      entwendet, der Datendiebstahl betrifft vermutlich 39 Schulen. Ein
+      früherer Bericht nennt 88 vom Angriff betroffene Schulen und erwähnt
+      einen zweiten Angriff auf eine Grundschule.
+    en: >-
+      According to the council, around 320,000 files are believed to have
+      been taken, and the data theft is thought to have affected 39 schools.
+      An earlier report says the attack affected 88 schools and mentions a
+      second attack on a primary school.
+sources:
+  - title: "Thousands of Bristol school files published on dark web by hackers after cyber-attack"
+    publisher: "Bristol Live"
+    url: https://www.bristolpost.co.uk/news/bristol-news/thousands-bristol-school-files-published-11226874?int_source=nba
+    kind: media
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-27"
+  - title: "Bristol primary school hit by second cyber attack as records exported in data breach"
+    publisher: "Yahoo News UK"
+    url: https://uk.news.yahoo.com/bristol-primary-school-hit-second-203255038.html
+    kind: media
+    publishedOn: "2026-10-15"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

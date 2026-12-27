@@ -1,0 +1,47 @@
+id: 2026-11-22-samsung-electronics
+organization: samsung-electronics
+title:
+  de: "Datenleck bei Werbedaten-Dienstleister von Samsung Ads"
+  en: "Data leak at a Samsung Ads advertising data vendor"
+summary:
+  de: >-
+    Der südkoreanische Elektronikkonzern Samsung bestätigte im November 2026
+    einen Datenabfluss, nachdem die Gruppe n0n rund 220 MB gestohlener
+    Dateien veröffentlicht hatte. Nach Angaben von Samsung betraf der
+    Vorfall einen externen Dienstleister, der Werbedaten für Samsung Ads in
+    Nordamerika verarbeitete. Laut VARINDIA enthalten die Dateien unter
+    anderem Nutzungsereignisse von Smart-TVs und Datensätze zu politischer
+    Werbung.
+  en: >-
+    South Korean electronics group Samsung confirmed a data breach in
+    November 2026 after the group n0n published about 220 MB of stolen
+    files. According to Samsung, the incident involved a third-party vendor
+    that processed advertising data for Samsung Ads in North America.
+    According to VARINDIA, the files include smart TV viewing events and
+    political advertising records.
+disclosedOn: "2026-11-22"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut VARINDIA umfasst der größte Datensatz rund 150.000
+      Smart-TV-Ereignisse aus dem Jahr 2024. Zwei interne Dokumente legen
+      Name und E-Mail-Adresse eines Beschäftigten offen.
+    en: >-
+      According to VARINDIA, the largest dataset contains about 150,000
+      smart TV events from 2024. Two internal documents expose an employee's
+      name and email address.
+actor:
+  name: "n0n"
+  attributedBy: "VARINDIA"
+sources:
+  - title: "Samsung Confirms Dark Web Data Leak"
+    publisher: "VARINDIA"
+    url: https://www.varindia.com/news/samsung-confirms-dark-web-data-leak
+    kind: media
+    publishedOn: "2026-11-22"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

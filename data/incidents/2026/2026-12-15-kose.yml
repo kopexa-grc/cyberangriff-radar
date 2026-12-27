@@ -1,0 +1,44 @@
+id: 2026-12-15-kose
+organization: kose
+title:
+  de: "Datenabfluss beim Online-Beratungsdienst von KOSÉ"
+  en: "Data leak at KOSÉ online consultation service"
+summary:
+  de: >-
+    Beim japanischen Kosmetikhersteller KOSÉ sind durch unbefugten Zugriff
+    auf den Online-Beratungsdienst DECORTÉ Personal Beauty Concierge
+    Kundendaten abgeflossen. Der Zugriff erfolgte nach Angaben des
+    Unternehmens am 8. Dezember 2026; betroffen sind Registrierungsdaten,
+    Hautanalysebilder und Analyseergebnisse. Der Dienst wurde am 9. Dezember
+    abgeschaltet.
+  en: >-
+    Customer data was leaked at Japanese cosmetics maker KOSÉ through
+    unauthorised access to its online consultation service DECORTÉ Personal
+    Beauty Concierge. According to the company, the access took place on 8
+    December 2026; registration data, skin analysis images and analysis
+    results are affected. The service was shut down on 9 December.
+disclosedOn: "2026-12-15"
+occurred:
+  from: "2026-12-08"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Bestätigt sind 5.752 E-Mail-Adressen, 5.727 Registrierungsdatensätze
+      und Hautbilder von 2.958 Personen. Passwörter und Kreditkartendaten
+      sind nicht abgeflossen.
+    en: >-
+      Confirmed are 5,752 email addresses, 5,727 registration records and
+      skin images of 2,958 people. Passwords and credit card data were not
+      leaked.
+sources:
+  - title: "オンラインカウンセリングサービス「DECORTÉ Personal Beauty Concierge」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ"
+    publisher: "コーセー"
+    url: https://koseholdings.co.jp/ja/kose/news/10379/
+    kind: organization
+    publishedOn: "2026-12-15"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

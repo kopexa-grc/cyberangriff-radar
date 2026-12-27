@@ -1,0 +1,41 @@
+id: 2026-09-24-bitget
+organization: bitget
+title:
+  de: "Unbefugte Transfers aus Wallets der Kryptobörse Bitget"
+  en: "Unauthorised transfers from wallets of crypto exchange Bitget"
+summary:
+  de: >-
+    Bei der Kryptobörse Bitget hat ein Angreifer am 24. September 2026
+    unbefugte Transfers aus Hot- und Warm-Wallets ausgelöst. Nach Angaben
+    des Unternehmens nutzte er eine Schwachstelle in einem
+    Sicherheitsprodukt eines Drittanbieters, stahl interne Zugangsdaten und
+    fälschte Auszahlungsanweisungen. Bitget sperrte die Auszahlungen und
+    stellte sie bis zum 2. Oktober vollständig wieder her.
+  en: >-
+    At crypto exchange Bitget, an attacker initiated unauthorised transfers
+    from hot and warm wallets on 24 September 2026. According to the
+    company, the attacker exploited a vulnerability in a third-party
+    security product, stole internal credentials and forged withdrawal
+    instructions. Bitget blocked withdrawals and had fully restored them by
+    2 October.
+disclosedOn: "2026-09-24"
+occurred:
+  from: "2026-09-24"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Private Schlüssel und Cold Wallets waren laut Bitget nicht betroffen.
+    en: >-
+      According to Bitget, private keys were not compromised and cold
+      wallets were unaffected.
+sources:
+  - title: "Bitget Security Incident (September 2026): Hack Timeline, Impact, and Latest Official Updates"
+    publisher: "Bitget"
+    url: https://www.bitget.com/campaigns/bitget-security-incident-2026
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,42 @@
+id: 2026-12-17-milestone-internet
+organization: milestone-internet
+title:
+  de: "Manipuliertes Skript von Milestone Internet liefert Schadcode auf Spectrum-Seite"
+  en: "Compromised Milestone Internet script delivers skimmer to Spectrum site"
+summary:
+  de: >-
+    Ein kompromittiertes Skript des Website-Dienstleisters Milestone
+    Internet brachte laut dem Sicherheitsunternehmen InfoHawk Schadcode zum
+    Abgreifen von Zahlungsdaten auf die Website von Spectrum. Der Schadcode
+    war demnach vom 14. bis 15. Dezember 2026 aktiv.
+  en: >-
+    According to security firm InfoHawk, a compromised script supplied by
+    website services provider Milestone Internet brought card-stealing code
+    onto the Spectrum website. The malicious code was active from 14 to 15
+    December 2026.
+disclosedOn: "2026-12-17"
+occurred:
+  from: "2026-12-14"
+  to: "2026-12-15"
+attackTypes: [supply-chain, malware]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Laut InfoHawk ist nicht bekannt, ob tatsächlich Zahlungsdaten von
+      Kunden abgegriffen wurden.
+    en: >-
+      According to InfoHawk, it is not known whether any customers' payment
+      information was actually stolen.
+related:
+  - organization: charter-communications
+    role: customer
+sources:
+  - title: "Hackers are adding codes to websites so they can steal your credit card - with Lowe's and Spectrum just hit"
+    publisher: "The Independent"
+    url: https://www.the-independent.com/us/money/hackers-credit-card-info-lowes-spectrum-b3107844.html
+    kind: media
+    publishedOn: "2026-12-26"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,52 @@
+id: 2026-12-21-ivanti
+organization: ivanti
+title:
+  de: "Angriff auf die ITSM-Cloud von Ivanti"
+  en: "Attack on Ivanti's ITSM cloud"
+summary:
+  de: >-
+    Der Softwareanbieter Ivanti hat seine Cloud-Umgebung für
+    IT-Service-Management abgeschaltet, nachdem er ab dem 17. Dezember 2026
+    ungewöhnliche Aktivitäten beobachtet hatte. Laut Berichten griffen die
+    Angreifer auf eine Datenbank mit Zugangsdaten zu, die Kunden in Ivanti
+    ITSM hinterlegt hatten, und nutzten diese für Zugriffe auf
+    Kundenumgebungen. Nach Angaben von Ivanti war der Angriff automatisiert
+    und setzte vermutlich ARTEX und weitere KI-Werkzeuge ein.
+  en: >-
+    The software vendor Ivanti shut down its IT service management cloud
+    environment after observing unusual activity from 17 December 2026.
+    According to reports, the attackers accessed a database containing
+    credentials that customers had shared with Ivanti ITSM and used them to
+    access customer environments. Ivanti says the attack was automated,
+    likely using ARTEX and other AI tools.
+disclosedOn: "2026-12-21"
+occurred:
+  from: "2026-12-17"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Ivanti sind nach eigenen Angaben nur eine Handvoll Kunden bekannt,
+      deren Daten betroffen sein könnten. Mindestens eine Kundenumgebung
+      wurde laut SecurityWeek kompromittiert.
+    en: >-
+      Ivanti says it is aware of only a handful of customers whose data may
+      have been affected. According to SecurityWeek, at least one customer
+      environment was compromised.
+sources:
+  - title: "Ivanti stoppt IT-Service-Management-Cloud nach Cybervorfall | heise online"
+    publisher: "heise online"
+    url: https://www.heise.de/news/Ivanti-stoppt-IT-Service-Management-Cloud-nach-Cybervorfall-11568976.html
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+  - title: "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack - SecurityWeek"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

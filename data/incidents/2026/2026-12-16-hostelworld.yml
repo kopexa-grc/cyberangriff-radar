@@ -1,0 +1,42 @@
+id: 2026-12-16-hostelworld
+organization: hostelworld
+title:
+  de: "Unbefugter Zugriff auf Buchungsdaten bei Hostelworld"
+  en: "Unauthorised access to booking data at Hostelworld"
+summary:
+  de: >-
+    Angreifer haben eine Schwachstelle in den IT-Systemen der
+    Buchungsplattform Hostelworld ausgenutzt und auf Buchungsinformationen
+    von Gästen zugegriffen. Nach dem Bericht vom 16. Dezember 2026 geschah
+    dies am 10. Dezember. Nutzer berichteten seit dem 12. Dezember von
+    betrügerischen WhatsApp-Nachrichten mit Angaben zu ihren Reisen.
+  en: >-
+    Attackers exploited a vulnerability in the IT systems of booking
+    platform Hostelworld and accessed guest booking information. According
+    to the report of 16 December 2026, this happened on 10 December. Users
+    had reported fraudulent WhatsApp messages containing details of their
+    trips since 12 December.
+disclosedOn: "2026-12-16"
+occurred:
+  from: "2026-12-10"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Nach Angaben des Unternehmens waren Passwörter, Profilfotos,
+      Aktivitätsdaten sowie Zahlungs- und Bankdaten nicht betroffen. Die
+      Zahl der betroffenen Gäste wurde nicht genannt.
+    en: >-
+      According to the company, passwords, profile photos, activity data,
+      payment details and banking information were not exposed. The number
+      of affected guests was not disclosed.
+sources:
+  - title: "Hostelworld data breach exposes guest bookings, contact details"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

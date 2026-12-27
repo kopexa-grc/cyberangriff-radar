@@ -1,0 +1,44 @@
+id: 2026-12-10-kakaku-com
+organization: kakaku-com
+title:
+  de: "Unbefugter Zugriff auf Entwicklungsumgebung von Tabelog"
+  en: "Unauthorised access to Tabelog development environment"
+summary:
+  de: >-
+    Das japanische Unternehmen Kakaku.com, Betreiber des Restaurantportals
+    Tabelog, gab am 10. Dezember 2026 bekannt, dass Angreifer in die
+    Entwicklungs- und Testumgebung des Portals eingedrungen sind. Über ein
+    Gateway für externe Entwicklungspartner umgingen sie eine
+    IP-Zugriffsbeschränkung, installierten ein Schadprogramm und griffen
+    Daten aus der Entwicklungsdatenbank ab. Die mögliche Eindringung hatte
+    das Unternehmen am 15. Oktober bemerkt.
+  en: >-
+    Japanese company Kakaku.com, operator of the restaurant portal Tabelog,
+    announced on 10 December 2026 that attackers had broken into the
+    portal's development and test environments. Through a gateway for
+    external development partners they bypassed an IP access restriction,
+    installed a malicious program and took data from the development
+    database. The company had become aware of the possible intrusion on 15
+    October.
+disclosedOn: "2026-12-10"
+attackTypes: [data-breach, unauthorized-access, malware]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Rund 85.000 Datensätze enthalten Namen, E-Mail-Adresse oder
+      Telefonnummer mit interner Kennung; darunter sind auch fiktive
+      Testdaten und Mehrfacheinträge.
+    en: >-
+      Around 85,000 records contain a name, email address or phone number
+      with an internal ID; these include fictitious test data and
+      duplicates.
+sources:
+  - title: "「食べログ」開発環境に不正アクセス　氏名など8.5万件流出の恐れ　開発パートナー向けゲートウェイから侵入"
+    publisher: "ITmedia NEWS"
+    url: https://www.itmedia.co.jp/news/article/2612/11/2000003942/
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

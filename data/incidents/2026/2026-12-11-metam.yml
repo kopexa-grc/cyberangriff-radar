@@ -1,0 +1,46 @@
+id: 2026-12-11-metam
+organization: metam
+title:
+  de: "Hackerangriff auf den Telefondienstleister MetaM legt Spenderdaten offen"
+  en: "Hack of telemarketing contractor MetaM exposes donor data"
+summary:
+  de: >-
+    Beim südkoreanischen Dienstleister MetaM, der früher im Auftrag von
+    Greenpeace Korea Unterstützer angerufen hatte, wurde das Beratungssystem
+    von außen gehackt. Nach Angaben von Greenpeace Korea bemerkte MetaM den
+    Angriff am 12. November 2026 und bestätigte am 8. Dezember, dass
+    Gesprächsdaten zu Unterstützern nach außen gelangt waren. Greenpeace
+    Korea veröffentlichte die Mitteilung am 11. Dezember.
+  en: >-
+    The consultation system of MetaM, a South Korean contractor that had
+    previously called supporters on behalf of Greenpeace Korea, was hacked
+    from outside. According to Greenpeace Korea, MetaM noticed the attack on
+    12 November 2026 and confirmed on 8 December that call records on
+    supporters had been exposed. Greenpeace Korea published its notice on 11
+    December.
+disclosedOn: "2026-12-11"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Bei Greenpeace Korea sind 15 Unterstützer betroffen; offengelegt
+      wurden nach bisherigem Stand Mobiltelefonnummern. MetaM meldete den
+      Vorfall am 13. November an die Internetsicherheitsbehörde KISA.
+    en: >-
+      At Greenpeace Korea, 15 supporters are affected; as far as known,
+      mobile phone numbers were exposed. MetaM reported the incident to the
+      Korea Internet & Security Agency (KISA) on 13 November.
+related:
+  - organization: greenpeace-korea
+    role: customer
+sources:
+  - title: "[공지] 2024년 후원 안내 전화 이전 수탁업체의 개인정보 유출 안내 - Greenpeace Korea | 그린피스"
+    publisher: "Greenpeace Korea"
+    url: https://www.greenpeace.org/korea/update/38945/notice-20261211/
+    kind: related-party
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

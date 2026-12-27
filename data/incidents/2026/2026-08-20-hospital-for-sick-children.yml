@@ -1,0 +1,37 @@
+id: 2026-08-20-hospital-for-sick-children
+organization: hospital-for-sick-children
+title:
+  de: "Unbefugter Zugriff auf Beschäftigtendaten bei SickKids"
+  en: "Unauthorised access to employee data at SickKids"
+summary:
+  de: >-
+    Beim Kinderkrankenhaus SickKids in Toronto kam es zu unbefugtem Zugriff
+    auf personenbezogene Daten einiger aktueller und früherer Beschäftigter.
+    Der Vorfall hängt nach Angaben des Krankenhauses mit einer Schwachstelle
+    in der Anwendung eines Drittanbieters zusammen. Klinische Systeme und
+    Patientendaten waren nicht betroffen.
+  en: >-
+    Toronto children's hospital SickKids suffered unauthorised access to
+    personal information of some current and former employees. According to
+    the hospital, the incident is linked to a vulnerability in a third-party
+    software application. Clinical systems and patient information were not
+    affected.
+disclosedOn: "2026-08-20"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Auch Daten von Bewerbern sowie von Beschäftigten von Boomerang und der
+      SickKids Foundation können betroffen sein.
+    en: >-
+      Data of job applicants and of Boomerang and SickKids Foundation
+      employees may also be affected.
+sources:
+  - title: "SickKids employee information impacted by cybersecurity incident"
+    publisher: "SickKids"
+    url: https://www.sickkids.ca/en/news/archive/2026/SickKids-employee-information-impacted-by-cybersecurity-incident/
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,43 @@
+id: 2026-11-02-suntory
+organization: suntory
+title:
+  de: "Unbefugter Zugriff auf Cloud-Dienst der Suntory-Gruppe"
+  en: "Unauthorised access to a cloud service used by the Suntory group"
+summary:
+  de: >-
+    Der japanische Getränkekonzern Suntory meldete am 2. November 2026 einen
+    unbefugten Zugriff auf einen externen Cloud-Dienst, den die Gruppe
+    nutzt. Dritte luden dabei Dateien herunter, die personenbezogene Daten
+    von Beschäftigten, Partnerfirmen, Kunden und Bewerbern enthielten. Eine
+    Auffälligkeit wurde am 28. Oktober bemerkt; Zahlungsdaten waren nach
+    Unternehmensangaben nicht enthalten.
+  en: >-
+    Japanese beverage group Suntory reported on 2 November 2026 unauthorised
+    access to an external cloud service used by the group. A third party
+    downloaded files containing personal data of employees, partner
+    companies, customers and job applicants. An anomaly was detected on 28
+    October; according to the company, no payment data was included.
+disclosedOn: "2026-11-02"
+occurred:
+  from: "2026-10-28"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die größte Gruppe sind nach Unternehmensangaben rund 90.000
+      Beschäftigte der Suntory-Gruppe und von Partnerfirmen (Namen und
+      E-Mail-Adressen); hinzu kommen weitere, kleinere Gruppen.
+    en: >-
+      According to the company, the largest group is around 90,000 employees
+      of the Suntory group and partner companies (names and email
+      addresses), plus further smaller groups.
+sources:
+  - title: "外部クラウドサービスへの不正アクセスによる個人情報漏えいに関するお詫び（2026/11/2）"
+    publisher: "サントリー"
+    url: https://www.suntory.co.jp/note/detail/261102_008203.html
+    kind: organization
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

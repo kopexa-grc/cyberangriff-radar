@@ -1,0 +1,34 @@
+id: 2026-12-22-mitsubishi-fuso
+organization: mitsubishi-fuso
+title:
+  de: "SQL-Injection auf Website von Mitsubishi Fuso: Daten aus Katalogformular abgeflossen"
+  en: "SQL injection on Mitsubishi Fuso website exposes catalogue request data"
+summary:
+  de: >-
+    Beim japanischen Nutzfahrzeughersteller Mitsubishi Fuso drangen
+    Unbekannte per SQL-Injection in die Unternehmenswebsite ein. Nach
+    Unternehmensangaben vom 22. Dezember 2026 flossen Daten aus dem
+    Katalogbestellformular ab, darunter Namen, Anschriften, Telefonnummern
+    und E-Mail-Adressen. Betroffen sind Anfragen aus Japan vom 14. Januar
+    2022 bis 9. April 2026; der Zugriff wurde am 4. Dezember unterbunden.
+  en: >-
+    Unknown parties broke into the website of the Japanese commercial
+    vehicle maker Mitsubishi Fuso through SQL injection. According to the
+    company on 22 December 2026, data from the catalogue request form was
+    leaked, including names, addresses, phone numbers and email addresses.
+    Requests made in Japan between 14 January 2022 and 9 April 2026 are
+    affected; the access was blocked on 4 December.
+disclosedOn: "2026-12-22"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "カタログ請求フォームでお預かりした個人情報の漏えいについて | 三菱ふそうトラック・バス株式会社"
+    publisher: "Mitsubishi Fuso"
+    url: https://www.mitsubishi-fuso.com/ja/news-main/corporate-notices/2026/12/22/personal-data-notice/
+    kind: organization
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

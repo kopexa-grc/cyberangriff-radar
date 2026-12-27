@@ -1,0 +1,49 @@
+id: 2026-11-25-essilorluxottica
+organization: essilorluxottica
+title:
+  de: "Abfluss von Brillenglasbestellungen über die Plattform Opsysweb"
+  en: "Spectacle lens order data leaked via the Opsysweb platform"
+summary:
+  de: >-
+    Der französisch-italienische Optikkonzern EssilorLuxottica bestätigte im
+    November 2026, dass über die Plattform Opsysweb verarbeitete
+    Bestelldaten im Netz veröffentlicht wurden. Nach seinen Angaben
+    gelangten die Angreifer mit einem kompromittierten Kundenkonto hinein
+    und nutzten eine Schwachstelle in der Zugriffskontrolle. Die Daten
+    umfassen Namen von Kunden, Angaben zum Geschäft, Bestellnummern und
+    Details zu den Gläsern, aber keine Kontakt-, Bank- oder
+    Sozialversicherungsdaten.
+  en: >-
+    French-Italian eyewear group EssilorLuxottica confirmed in November 2026
+    that order data processed via the Opsysweb platform had been published
+    online. According to the group, the attackers got in with a compromised
+    customer account and exploited an access control flaw. The data include
+    consumer names, store details, order numbers and lens details, but no
+    contact, banking or social security data.
+disclosedOn: "2026-11-25"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Der Angreifer behauptet, mehr als 4,3 Millionen Bestellungen erbeutet
+      zu haben. Nach Analysen von Fuites Infos und ZATAZ sind rund 1,9
+      Millionen Brillenträger betroffen, davon etwa 1,4 Millionen in
+      Frankreich.
+    en: >-
+      The attacker claims to have taken more than 4.3 million orders.
+      Analyses by Fuites Infos and ZATAZ put the number of affected wearers
+      at around 1.9 million, about 1.4 million of them in France.
+actor:
+  name: "ChimeraZ"
+  attributedBy: "EssilorLuxottica"
+sources:
+  - title: "Cyberattaque Opsysweb : EssilorLuxottica confirme la fuite de données, détaille la faille technique"
+    publisher: "Acuité"
+    url: https://www.acuite.fr/actualites/profession/cyberattaque-opsysweb-essilorluxottica-confirme-a338279
+    kind: media
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

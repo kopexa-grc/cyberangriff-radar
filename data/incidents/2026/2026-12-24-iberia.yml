@@ -1,0 +1,42 @@
+id: 2026-12-24-iberia
+organization: iberia
+title:
+  de: "Datenabfluss aus dem Gepäckermittlungssystem von Iberia"
+  en: "Data extracted from Iberia's lost baggage system"
+summary:
+  de: >-
+    Bei der spanischen Fluggesellschaft Iberia kam es am 19. Dezember 2026
+    zu einem unbefugten Zugriff auf das System für vermisstes Gepäck. Nach
+    Angaben von brechas.es hat Iberia Belege dafür, dass Daten eines Teils
+    der Kunden abgezogen wurden, und informierte diese am 24. Dezember.
+    Passwörter, Kontozugänge und Karten sind laut Unternehmen nicht
+    betroffen.
+  en: >-
+    The Spanish airline Iberia suffered unauthorised access to its lost
+    baggage system on 19 December 2026. According to brechas.es, Iberia has
+    evidence that data of some customers was extracted and informed them on
+    24 December. The company says passwords, account access and cards are
+    not affected.
+disclosedOn: "2026-12-24"
+occurred:
+  from: "2026-12-19"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sein können unter anderem Name, Kontaktdaten, Buchungscode,
+      Ticketnummer, Flugstrecke und Lieferadresse des Gepäcks. Laut
+      Unternehmenskreisen ist die Zahl der Betroffenen sehr begrenzt.
+    en: >-
+      Data possibly affected include name, contact details, booking code,
+      ticket number, route and baggage delivery address. Company sources say
+      the number of people affected is very limited.
+sources:
+  - title: "Iberia: brecha de seguridad (24/12/2026)"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/iberia-2026-12-24/
+    kind: media
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

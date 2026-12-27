@@ -1,0 +1,38 @@
+id: 2026-12-23-druni
+organization: druni
+title:
+  de: "Kundenliste aus dem Onlineshop von Druni heruntergeladen"
+  en: "Customer list downloaded from Druni online shop"
+summary:
+  de: >-
+    Bei der spanischen Parfümeriekette Druni hat sich ein Unbefugter Zugang
+    zum Verwaltungsbereich des Onlineshops verschafft und eine Liste von
+    Kundenkonten heruntergeladen. Laut brechas.es entdeckte das Unternehmen
+    dies am 8. Dezember 2026 und benachrichtigte die Betroffenen per E-Mail.
+  en: >-
+    At Spanish perfumery chain Druni, an unauthorised party gained access to
+    the online shop's administration panel and downloaded a list of customer
+    accounts. According to brechas.es, the company detected this on 8
+    December 2026 and notified those affected by email.
+disclosedOn: "2026-12-23"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind Name, E-Mail-Adresse, Geschlecht und Geburtsdatum,
+      gegebenenfalls auch Telefonnummer, Anschriften, Steuernummer und
+      Firmendaten; Passwörter, Bankdaten und Bestellungen laut Druni nicht.
+    en: >-
+      Affected are name, email address, gender and date of birth, and where
+      provided phone number, addresses, tax ID and company data; according
+      to Druni not passwords, bank details or orders.
+sources:
+  - title: "Druni: brecha de seguridad (dic. 2026) y qué hacer"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/druni-2026-12-23/
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

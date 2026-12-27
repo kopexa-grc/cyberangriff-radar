@@ -1,0 +1,40 @@
+id: 2026-12-07-fc-lorient
+organization: fc-lorient
+title:
+  de: "Möglicher Abfluss von Fandaten über die App des FC Lorient"
+  en: "Possible leak of supporter data via FC Lorient app"
+summary:
+  de: >-
+    Der französische Fußballverein FC Lorient hat am 7. Dezember 2026
+    Anhänger über einen Sicherheitsvorfall vom 25. November im System eines
+    technischen Dienstleisters seiner App informiert. Laut Verein besteht
+    der Verdacht eines Abflusses personenbezogener Daten. Die
+    Sicherheitslücke wurde demnach noch am selben Tag entdeckt und
+    geschlossen.
+  en: >-
+    On 7 December 2026, French football club FC Lorient informed supporters
+    of a security incident on 25 November in the system of a technical
+    provider for its app. The club says there is a suspected leak of
+    personal data. The flaw was reportedly detected and fixed the same day.
+disclosedOn: "2026-12-07"
+occurred:
+  from: "2026-11-25"
+attackTypes: [supply-chain, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Eine Entwendung von Daten ist laut Benachrichtigung nicht bestätigt.
+      Die Zahl der möglicherweise Betroffenen wurde nicht genannt.
+    en: >-
+      According to the notification, no exfiltration is confirmed. The
+      number of potentially affected supporters was not disclosed.
+sources:
+  - title: "FC Lorient : une fuite de données de supporters suspectée"
+    publisher: "French Breaches"
+    url: https://frenchbreaches.com/alertes/fc-lorient-cyberattaque-fuite-donnees-supporters-bfan-sports-mxdkolbaq97bpns8cr
+    kind: media
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

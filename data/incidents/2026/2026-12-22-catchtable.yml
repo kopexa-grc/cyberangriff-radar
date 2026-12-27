@@ -1,0 +1,34 @@
+id: 2026-12-22-catchtable
+organization: catchtable
+title:
+  de: "Abfluss von Kundendaten bei der Reservierungsplattform CatchTable"
+  en: "Customer data leak at reservation platform CatchTable"
+summary:
+  de: >-
+    Bei der südkoreanischen Restaurantreservierungsplattform CatchTable
+    meldete sich am Abend des 19. Dezember 2026 ein externer Angreifer durch
+    Durchprobieren von Passwörtern in einem Verwaltungskonto eines Lokals
+    an. Er lud eine Kundenliste mit Namen, Telefonnummern, Besuchszahl und
+    Kundenstufe herunter. Ein Abfluss von Passwörtern oder Zahlungsdaten
+    wurde bisher nicht festgestellt.
+  en: >-
+    On the evening of 19 December 2026, an external attacker logged into a
+    restaurant manager account on the South Korean reservation platform
+    CatchTable by trying passwords. The attacker downloaded a customer list
+    with names, phone numbers, visit counts and customer tiers. No leak of
+    passwords or payment data has been found so far.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-12-19"
+attackTypes: [account-takeover, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "캐치테이블도 당했다…'고객 개인정보' 유출"
+    publisher: "전자신문"
+    url: https://m.etnews.com/20261222000434
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

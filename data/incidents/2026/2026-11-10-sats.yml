@@ -1,0 +1,36 @@
+id: 2026-11-10-sats
+organization: sats
+title:
+  de: "Unbefugter Zugriff auf die Schulessen-App Tappee von SATS"
+  en: "Unauthorised access to SATS school meal app Tappee"
+summary:
+  de: >-
+    Der Verpflegungsanbieter SATS aus Singapur meldete am 10. November 2026
+    einen böswilligen Zugriff auf die Schulessen-App Tappee, die an vier
+    Schulen genutzt wird. Nach seinen Angaben erfolgte er über eine
+    Schwachstelle in der vom Dienstleister Serial Multivision entwickelten
+    Plattform. Betroffen sind unter anderem Namen und E-Mail-Adressen von
+    Schülern, Angaben zur finanziellen Förderung und in wenigen Fällen
+    Allergieprofile.
+  en: >-
+    Singapore food solutions provider SATS reported on 10 November 2026
+    malicious access to the school meal app Tappee, used at four schools.
+    According to SATS, it occurred through a vulnerability in the platform
+    developed by vendor Serial Multivision. Affected data include student
+    names and email addresses, financial assistance statuses and, in a few
+    cases, allergy profiles.
+disclosedOn: "2026-11-10"
+attackTypes: [data-breach, supply-chain, unauthorized-access]
+vector: vulnerability
+status: reported
+related:
+  - organization: serial-multivision
+    role: supplier
+sources:
+  - title: "School meal ordering app Tappee hit by cybersecurity incident, says SATS; four schools affected"
+    publisher: "CNA"
+    url: https://www.channelnewsasia.com/singapore/school-meal-ordering-app-tappee-sats-data-breach-cybersecurity-6539236
+    kind: media
+    publishedOn: "2026-11-10"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

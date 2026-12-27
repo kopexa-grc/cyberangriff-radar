@@ -16,6 +16,7 @@ Read completely:
 
 - `CONTRIBUTING.md` (inclusion and editorial rules; binding)
 - `src/schema.mjs` and `src/taxonomy.mjs` (fields and allowed values)
+- `SOURCES.md` (where to look, by country, and what can be read by a script)
 - as models for wording, tone, length and field order, and match them closely:
   `data/incidents/2026/2026-10-23-amadeus.yml`,
   `data/incidents/2026/2026-11-10-universitaet-tuebingen.yml`,

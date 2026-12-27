@@ -1,0 +1,34 @@
+id: 2026-12-21-exalate
+organization: exalate
+title:
+  de: "Unbefugter Zugriff auf die Cloud-Umgebung von Exalate"
+  en: "Unauthorised access to Exalate's cloud environment"
+summary:
+  de: >-
+    Beim Integrationssoftware-Anbieter Exalate erlangte ein Unbefugter am
+    16. Dezember 2026 Zugriff auf einen Teil der Hosting-Umgebung, wie der
+    Kunde LS Retail mitteilt. Darin lagen Daten zum Konto von LS Retail. Der
+    isländische Softwareanbieter hat nach eigenen Angaben bisher nicht
+    festgestellt, dass sensible Daten kompromittiert wurden.
+  en: >-
+    According to its customer LS Retail, an unauthorised party gained access
+    to part of the hosting environment of integration software provider
+    Exalate on 16 December 2026. It included data connected to LS Retail's
+    account. The Icelandic software company says it has not found that any
+    sensitive data was compromised.
+disclosedOn: "2026-12-21"
+occurred:
+  from: "2026-12-16"
+attackTypes: [supply-chain, unauthorized-access]
+status: reported
+related:
+  - organization: ls-retail
+    role: customer
+sources:
+  - title: "Security incident at our supplier Exalate"
+    publisher: "LS Retail"
+    url: https://www.lsretail.com/resources/security-incident-at-our-supplier-exalate
+    kind: related-party
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

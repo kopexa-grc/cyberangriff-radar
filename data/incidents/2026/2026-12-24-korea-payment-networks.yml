@@ -1,0 +1,39 @@
+id: 2026-12-24-korea-payment-networks
+organization: korea-payment-networks
+title:
+  de: "Datenabfluss bei Korea Payment Networks, Patienten einer Klinik betroffen"
+  en: "Data leak at Korea Payment Networks affects hospital patients"
+summary:
+  de: >-
+    Beim südkoreanischen Zahlungsdienstleister Korea Payment Networks sind
+    durch einen unbefugten Zugriff am 12. Dezember 2026 Daten abgeflossen.
+    Das Universitätsklinikum Seoul teilte am 24. Dezember mit, dass
+    Patientennummern sowie verschlüsselte und teilweise unkenntlich gemachte
+    Kartennummern eines Teils seiner Patienten betroffen sind. Prüfziffern
+    und Behandlungsdaten sind laut dem Klinikum nicht abgeflossen.
+  en: >-
+    Data leaked from South Korean payment service provider Korea Payment
+    Networks through unauthorized access on 12 December 2026. Seoul National
+    University Hospital said on 24 December that patient numbers and
+    encrypted, partly masked card numbers of some of its patients are
+    affected. According to the hospital, card security codes and medical
+    data did not leak.
+disclosedOn: "2026-12-24"
+occurred:
+  from: "2026-12-12"
+attackTypes: [supply-chain, data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+related:
+  - organization: seoul-national-university-hospital
+    role: customer
+sources:
+  - title: "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹"
+    publisher: "연합뉴스"
+    url: https://www.yna.co.kr/amp/view/AKR20261224170700002
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

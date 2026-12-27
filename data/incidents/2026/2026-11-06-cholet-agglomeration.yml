@@ -1,0 +1,53 @@
+id: 2026-11-06-cholet-agglomeration
+organization: cholet-agglomeration
+title:
+  de: "Phishing-Angriff auf Stadt und Gemeindeverband Cholet"
+  en: "Phishing attack on the city and agglomeration of Cholet"
+summary:
+  de: >-
+    Die französische Stadt Cholet und der Gemeindeverband Cholet
+    Agglomération im Département Maine-et-Loire haben am 30. Oktober 2026
+    einen Cyberangriff festgestellt. Nach Angaben der Verwaltungen begann er
+    mit betrügerischen E-Mails, die Zugangsdaten von Beschäftigten über ein
+    gefälschtes Anmeldeformular abgriffen. Die Verwaltungen sperrten die
+    betroffenen Konten und kappten den Internetzugang, wodurch mehrere
+    Dienste ausfielen.
+  en: >-
+    The French city of Cholet and the Cholet Agglomération intermunicipal
+    authority in Maine-et-Loire detected a cyberattack on 30 October 2026.
+    According to the authorities, it began with fraudulent emails that
+    harvested employees' credentials through a fake login form. They blocked
+    the compromised accounts and cut internet access, which left several
+    services inoperable.
+disclosedOn: "2026-11-06"
+occurred:
+  from: "2026-10-30"
+attackTypes: [account-takeover, unauthorized-access]
+vector: phishing
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Untersuchungen ergaben nach Angaben der Verwaltungen keine Spuren
+      von Schadsoftware oder eines massenhaften Datenabflusses.
+    en: >-
+      According to the authorities, investigations found no trace of malware
+      or of any mass data exfiltration.
+related:
+  - organization: ville-de-cholet
+    role: partner
+sources:
+  - title: "Cyberattaque à Cholet : on en sait plus sur la nature du piratage qui a touché la Ville et l'Agglomération"
+    publisher: "actu.fr"
+    url: https://actu.fr/pays-de-la-loire/cholet_49099/cyberattaque-a-cholet-on-en-sait-plus-sur-la-nature-du-piratage-qui-a-touche-la-ville-et-l-agglomeration_65040225.html
+    kind: media
+    publishedOn: "2026-11-10"
+    accessedOn: "2026-12-27"
+  - title: "Cholet bataille contre une cyberattaque partie d'un piège au mot de passe"
+    publisher: "Les Echos"
+    url: https://www.lesechos.fr/pme-regions/pays-de-la-loire/cholet-bataille-contre-une-cyberattaque-partie-dun-piege-au-mot-de-passe-2262041
+    kind: media
+    publishedOn: "2026-11-10"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

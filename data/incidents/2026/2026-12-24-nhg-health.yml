@@ -1,0 +1,59 @@
+id: 2026-12-24-nhg-health
+organization: nhg-health
+title:
+  de: "Unbefugter Zugriff auf Personendaten bei NHG Health in Singapur"
+  en: "Unauthorised access to personal data at NHG Health in Singapore"
+summary:
+  de: >-
+    Der öffentliche Gesundheitsverbund NHG Health aus Singapur und der
+    IT-Dienstleister Synapxe gaben am 24. Dezember 2026 bekannt, dass
+    Unbefugte auf Personendaten im CRM-System von NHG Health zugegriffen
+    haben. Betroffen sind Namen, Kontaktdaten, NRIC-Ausweisnummern, Alter
+    und Verwaltungscodes für chronische Erkrankungen. Der Vorfall wurde am
+    22. Dezember entdeckt; verdächtige Aktivitäten reichen nach vorläufigen
+    Erkenntnissen bis August und September zurück.
+  en: >-
+    On 24 December 2026, Singapore's public healthcare group NHG Health and
+    the IT provider Synapxe announced that personal data in NHG Health's CRM
+    system had been accessed without authorisation. The data includes names,
+    contact details, NRIC identity numbers, ages and administrative codes
+    for chronic diseases. The incident was detected on 22 December;
+    according to preliminary findings, suspicious activity dates back to
+    August and September.
+disclosedOn: "2026-12-24"
+occurred:
+  from: "2026-08"
+  to: "2026-09"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Rund 1,1 Millionen Menschen sind betroffen. Nach bisherigen
+      Erkenntnissen hängt der Zugriff offenbar mit einer Schwachstelle in
+      einer Anwendung eines Dienstleisters für Kundenbefragungen zusammen.
+      Belege für einen Abfluss oder eine Veränderung der Daten gibt es laut
+      den Angaben nicht.
+    en: >-
+      About 1.1 million people are affected. According to preliminary
+      findings, the access appears to involve an application weakness in a
+      vendor service used for customer surveys. There is no evidence so far
+      that data was extracted or tampered with.
+related:
+  - organization: synapxe
+    role: supplier
+sources:
+  - title: "Personal data of about 1.1 million people accessed in NHG Health cyber breach - CNA"
+    publisher: "CNA"
+    url: https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-27"
+  - title: "NHG Health cyberattack: Healthcare group discloses data breach affecting 1.1 mn people"
+    publisher: "Beinsure"
+    url: https://beinsure.com/news/nhg-health-discloses-data-breach-affecting-1-1-mn-people/
+    kind: media
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

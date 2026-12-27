@@ -1,0 +1,47 @@
+id: 2026-12-01-airbyte
+organization: airbyte
+title:
+  de: "Angreifer lesen Zugangsdaten aus Airbyte Cloud und manipulieren Container-Images"
+  en: "Attacker reads Airbyte Cloud credentials and tampers with container images"
+summary:
+  de: >-
+    Beim US-Softwareanbieter Airbyte verschaffte sich am 16. November 2026
+    ein Angreifer über zwei Schwachstellen an öffentlichen Endpunkten Zugang
+    zu Airbyte Cloud und griff auf einen Teil der dort hinterlegten
+    Zugangsdaten von Kunden zu. Am 25. November veröffentlichte er nach
+    Angaben des Unternehmens manipulierte Versionen von Plattform- und
+    Connector-Images auf Docker Hub. Airbyte nahm den Cloud-Dienst zur
+    Eindämmung vom Netz. Hinweise, dass synchronisierte Kundendaten
+    entwendet wurden, fand das Unternehmen nicht.
+  en: >-
+    At the US software provider Airbyte, an attacker got into Airbyte Cloud
+    on 16 November 2026 through two weaknesses in public endpoints and
+    accessed some of the credentials customers had stored there. On 25
+    November, according to the company, the attacker published tampered
+    versions of platform and connector images on Docker Hub. Airbyte took
+    its cloud service offline to contain the incident. It found no evidence
+    that customers' synced data was taken.
+disclosedOn: "2026-12-01"
+occurred:
+  from: "2026-11-16"
+  to: "2026-11-25"
+attackTypes: [unauthorized-access, supply-chain, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Bei rund 20 Prozent der Kunden von Airbyte Cloud wurde das Auslesen
+      von Zugangsdaten bestätigt oder konnte nicht ausgeschlossen werden.
+    en: >-
+      For about 20% of Airbyte Cloud customers, reading of credentials was
+      confirmed or could not be ruled out.
+sources:
+  - title: "A November update from our CEO"
+    publisher: "Airbyte"
+    url: https://airbyte.com/blog/what-happened-in-november
+    kind: organization
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

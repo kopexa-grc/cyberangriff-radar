@@ -1,0 +1,115 @@
+id: 2026-12-14-call-waves-solutions-finland
+organization: call-waves-solutions-finland
+title:
+  de: "Cyberangriff auf den finnischen Kundendienstleister Call Waves Solutions"
+  en: "Cyberattack on Finnish customer service provider Call Waves Solutions"
+summary:
+  de: >-
+    Der finnische Kundendienstleister Call Waves Solutions Finland wurde am
+    11. Dezember 2026 Ziel eines Cyberangriffs, der seine Dienste erheblich
+    störte. Zu den Auftraggebern, die den Vorfall meldeten, gehören mehrere
+    Energieversorger, das Wohnungsunternehmen VAV, die Gemeinde Kirkkonummi
+    und zwei Taxiunternehmen. Nach Angaben der Sozialversicherungsanstalt
+    Kela und von VAV sind möglicherweise Kundendaten wie Telefonnummern und
+    Anrufzeiten an Unbefugte gelangt. Call Waves hat Anzeige erstattet und
+    den Vorfall der Datenschutzaufsicht gemeldet.
+  en: >-
+    Finnish customer service provider Call Waves Solutions Finland was hit
+    by a cyberattack on 11 December 2026 that significantly disrupted its
+    services. Clients that reported the incident include several energy
+    companies, the housing company VAV, the municipality of Kirkkonummi and
+    two taxi firms. According to the Social Insurance Institution Kela and
+    VAV, customer data such as phone numbers and call times may have reached
+    unauthorised parties. Call Waves has filed a police report and notified
+    the data protection ombudsman.
+disclosedOn: "2026-12-14"
+occurred:
+  from: "2026-12-11"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Bei VAV können auch WhatsApp-Anfragen mit Namen und Anschriften
+      betroffen sein. Andere Auftraggeber hatten bis zu ihren Mitteilungen
+      keinen bestätigten Datenabfluss.
+    en: >-
+      At VAV, WhatsApp requests containing names and addresses may also be
+      affected. Other clients had no confirmed data leak at the time of
+      their notices.
+related:
+  - organization: vakka-suomen-puhelin
+    role: partner
+  - organization: lappeenrannan-energiaverkot
+    role: customer
+  - organization: keravan-energia
+    role: customer
+  - organization: oulun-energia
+    role: customer
+  - organization: kirkkonummen-kunta
+    role: customer
+  - organization: jarvi-suomen-energia
+    role: customer
+  - organization: meneva
+    role: customer
+  - organization: taksi-paijanne
+    role: customer
+  - organization: alva
+    role: customer
+  - organization: vav-asunnot
+    role: customer
+sources:
+  - title: "Tytäryhtiöömme Call Waves Solutions Finlandiin on kohdistunut kyberhyökkäys"
+    publisher: "VSP"
+    url: https://www.vsp.fi/ajankohtaista/callwaves
+    kind: organization
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-27"
+  - title: "Kyberhyökkäys alihankkijan järjestelmiin"
+    publisher: "Keravan Energia"
+    url: https://www.keravanenergia.fi/artikkelit/kyberhyokkays-alihankkijan-jarjestelmiin/
+    kind: related-party
+    publishedOn: "2026-12-14"
+    accessedOn: "2026-12-27"
+  - title: "Selvitämme Call Wavesiin kohdistuneen tietomurron vaikutuksia"
+    publisher: "Lappeenrannan Energia"
+    url: https://www.lappeenrannanenergia.fi/ajankohtaiset/selvitamme-call-wavesiin-kohdistuneen-tietomurron-vaikutuksia/
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "Asiakaspalvelukumppaniimme kohdistunut kyberhyökkäys 11.12.2026"
+    publisher: "Oulun Energia"
+    url: https://www.oulunenergia.fi/uutiset/12--2026/asiakaspalvelukumppaniimme-kohdistunut-kyberhyokkays-11.12.2026
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "Kirkkonummen kunnan kunnossapidon palautejärjestelmän häiriöiden syynä kyberhyökkäys palveluntuottajan järjestelmiin"
+    publisher: "Kirkkonummi"
+    url: https://kirkkonummi.fi/kirkkonummen-kunnan-kunnossapidon-palautejarjestelman-hairioiden-syyna-kyberhyokkays-palveluntuottajan-jarjestelmiin/
+    kind: related-party
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-27"
+  - title: "Järvi-Suomen Energian palveluntuottajaan on kohdistunut tietomurto"
+    publisher: "Järvi-Suomen Energia"
+    url: https://www.jseoy.fi/ajankohtaista/jarvi-suomen-energian-palveluntuottajaan-on-kohdistunut-tietomurto/
+    kind: related-party
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-27"
+  - title: "Kela-taksien tilauspalvelun alihankkijaan on kohdistunut tietomurto"
+    publisher: "Kela"
+    url: https://www.kela.fi/ajankohtaista/kela-taksien-tilauspalvelun-alihankkijaan-on-kohdistunut-tietomurto
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "Alva selvittää palveluntuottajansa alihankkijaan kohdistuneen tietomurron mahdollisia vaikutuksia"
+    publisher: "Alva"
+    url: https://www.alva.fi/alva-selvittaa-palveluntuottajansa-alihankkijaan-kohdistuneen-tietomurron-mahdollisia-vaikutuksia/
+    kind: related-party
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-27"
+  - title: "Asiakaspalvelua hoitavaan kumppaniimme kohdistunut tietomurto"
+    publisher: "VAV"
+    url: https://vav.fi/asiakaspalvelua-hoitavaan-kumppaniimme-kohdistunut-tietomurto/
+    kind: related-party
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

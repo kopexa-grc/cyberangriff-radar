@@ -1,0 +1,41 @@
+id: 2026-12-21-gist
+organization: gist
+title:
+  de: "Datenbank einer KI-Plattform der Hochschule GIST kopiert"
+  en: "Database of a GIST university AI platform copied"
+summary:
+  de: >-
+    Beim südkoreanischen Gwangju Institute of Science and Technology (GIST)
+    hat nach Angaben der Hochschule am 20. Dezember 2026 ein externer
+    Angreifer auf die KI-Plattform des Supercomputing-Zentrums zugegriffen.
+    Er kopierte die Datenbank mit Mitgliederdaten, betroffen sind 329
+    Personen. Die Hochschule stellte den Vorfall am 21. Dezember fest und
+    meldete ihn am 22. Dezember den Behörden.
+  en: >-
+    According to South Korea's Gwangju Institute of Science and Technology
+    (GIST), an external attacker accessed the AI platform of its
+    supercomputing centre on 20 December 2026. The attacker copied the
+    database of member data, affecting 329 people. The university detected
+    the incident on 21 December and reported it to the authorities on 22
+    December.
+disclosedOn: "2026-12-21"
+occurred:
+  from: "2026-12-20"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  peopleAffected: 329
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Ob die Kopie die Plattform verlassen hat, wurde noch geprüft.
+    en: >-
+      Whether the copy left the platform was still being checked.
+sources:
+  - title: "공지사항: OpenHPC 플랫폼 개인정보 유출 안내"
+    publisher: "GIST"
+    url: https://www.gist.ac.kr/kr/html/sub06/060101.html?GotoPage=1&mode=V&no=225198
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

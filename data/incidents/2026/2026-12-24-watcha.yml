@@ -1,0 +1,43 @@
+id: 2026-12-24-watcha
+organization: watcha
+title:
+  de: "Unbefugter Zugriff auf Kundendaten beim Streamingdienst Watcha"
+  en: "Unauthorised access to customer data at streaming service Watcha"
+summary:
+  de: >-
+    Beim südkoreanischen Streamingdienst Watcha sind nach
+    Unternehmensangaben vom 24. Dezember 2026 durch einen Angriff am 21.
+    Dezember Daten abgeflossen. Ein Angreifer nutzte eine Schwachstelle der
+    Geschenkabfrage, um Geschenkdaten von 694 Mitgliedern einzusehen. Durch
+    millionenfaches Durchprobieren von Codes für die TV-Anmeldung gelangte
+    er zudem in das Konto eines weiteren Mitglieds.
+  en: >-
+    According to the South Korean streaming service Watcha on 24 December
+    2026, data leaked in an attack on 21 December. An attacker exploited a
+    flaw in the gift lookup function to view gift data of 694 members. By
+    trying TV login codes millions of times, the attacker also got into the
+    account of one further member.
+disclosedOn: "2026-12-24"
+occurred:
+  from: "2026-12-21"
+attackTypes: [data-breach, account-takeover]
+vector: vulnerability
+status: reported
+impact:
+  peopleAffected: 695
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind 1.289 Geschenkvorgänge sowie bei einem Konto unter
+      anderem E-Mail-Adresse und Abonnement- und Zahlungsinformationen.
+    en: >-
+      1,289 gift transactions are affected and, for one account, data
+      including email address and subscription and payment information.
+sources:
+  - title: "왓챠, 외부 공격에 개인정보 유출…회원 695명 피해"
+    publisher: "서울경제TV"
+    url: https://www.sentv.co.kr/article/view/sentv202612240165
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,38 @@
+id: 2026-12-17-sony-bank
+organization: sony-bank
+title:
+  de: "Unbefugter Zugriff auf Kundendaten der Sony Bank"
+  en: "Unauthorised access to Sony Bank customer data"
+summary:
+  de: >-
+    Bei der japanischen Sony Bank kam es durch unbefugten Zugriff auf eine
+    Anwendung der Website zu einem Abfluss von Kundendaten. Nach Angaben der
+    Bank, die am 15. Dezember 2026 Auffälligkeiten bemerkte, sind Namen,
+    Adressen, Filialnummern und Kontonummern betroffen. Die Anwendung wurde
+    korrigiert.
+  en: >-
+    At Japan's Sony Bank, unauthorised access to a website application led
+    to a leak of customer data. According to the bank, which noticed
+    anomalies on 15 December 2026, names, addresses, branch numbers and
+    account numbers are affected. The application has been fixed.
+disclosedOn: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  peopleAffected: 121
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Passwörter, Debitkartennummern und Ausweisdokumente sind nicht
+      enthalten. Missbräuchliche Transaktionen wurden nicht festgestellt.
+    en: >-
+      Passwords, debit card numbers and identity documents are not included.
+      No fraudulent transactions have been found.
+sources:
+  - title: "当社ウェブサイトの一部アプリケーションへの不正アクセスによるお客さま情報の漏えいについて"
+    publisher: "ソニー銀行"
+    url: https://sonybank.jp/info/2026/1217-02.html
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

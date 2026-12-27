@@ -1,0 +1,42 @@
+id: 2026-12-17-aeat
+organization: aeat
+title:
+  de: "Unbefugte Massenabfragen von Namen bei Spaniens Steuerbehörde"
+  en: "Unauthorised mass lookups of names at Spain's tax agency"
+summary:
+  de: >-
+    Die spanische Steuerbehörde Agencia Tributaria hat massenhafte unbefugte
+    Abfragen von Namen anhand der Steueridentifikationsnummer in ihrem
+    Onlineportal festgestellt. Nach Behördenangaben erfolgten die Zugriffe
+    zwischen dem 4. und 9. Dezember 2026 über ein Formular und mit gültigen
+    Zertifikaten von Mittlern, die möglicherweise gestohlen wurden. Die
+    Behörde sperrte die Zugriffe und schloss das Formular.
+  en: >-
+    Spain's tax agency, the Agencia Tributaria, detected unauthorised mass
+    lookups of names by tax identification number on its online portal.
+    According to the agency, the access took place between 4 and 9 December
+    2026 through a form, using valid certificates of intermediaries that may
+    have been stolen. The agency blocked the access and closed the form.
+disclosedOn: "2026-12-17"
+occurred:
+  from: "2026-12-04"
+  to: "2026-12-09"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Abrufbar waren nach Behördenangaben nur die zu einer Nummer gehörenden
+      Namen oder Firmennamen, keine Steuererklärungen, Bankdaten oder
+      Passwörter.
+    en: >-
+      According to the agency, only the names or company names linked to a
+      number could be retrieved, not tax returns, bank details or passwords.
+sources:
+  - title: "Hacienda detecta accesos no autorizados a datos personales"
+    publisher: "RTVE.es"
+    url: https://www.rtve.es/noticias/20261217/agencia-tributaria-ciberataque-consultar-nombres-contribuyentes/17365062.shtml
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

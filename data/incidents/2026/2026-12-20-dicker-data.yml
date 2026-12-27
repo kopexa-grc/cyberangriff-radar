@@ -1,0 +1,45 @@
+id: 2026-12-20-dicker-data
+organization: dicker-data
+title:
+  de: "Unbefugter Zugriff auf Microsoft-Kundenumgebungen über Dicker Data"
+  en: "Unauthorised access to Microsoft tenancies via Dicker Data"
+summary:
+  de: >-
+    Beim australischen IT-Distributor Dicker Data verschaffte sich nach
+    Unternehmensangaben am 19. und 20. Dezember 2026 ein Unbefugter mit
+    gestohlenen Zugangsdaten Zugang zu den Umgebungen zur Verwaltung der
+    Microsoft-Dienste von Partnern. Ziel waren 62 Microsoft-Mandanten von 53
+    Partnern, auf mehrere wurde zugegriffen. Hinweise auf Datendiebstahl
+    oder -verlust hat das Unternehmen bisher nicht gefunden.
+  en: >-
+    According to the Australian IT distributor Dicker Data, an unauthorised
+    party used stolen credentials on 19 and 20 December 2026 to access the
+    environments it uses to administer partners' Microsoft services. 62
+    Microsoft tenancies of 53 partners were targeted and several were
+    accessed. The company has so far found no evidence that data was stolen
+    or lost.
+disclosedOn: "2026-12-20"
+occurred:
+  from: "2026-12-19"
+  to: "2026-12-20"
+attackTypes: [unauthorized-access, account-takeover, supply-chain]
+vector: stolen-credentials
+status: confirmed
+impact:
+  note:
+    de: >-
+      Der Angreifer umging die Mehrfaktor-Authentifizierung mit Temporary
+      Access Passes und legte Konten mit Administratorrechten in betroffenen
+      Mandanten an.
+    en: >-
+      The attacker bypassed multi-factor authentication using Temporary
+      Access Passes and created accounts with administrator privileges in
+      affected tenancies.
+sources:
+  - title: "Cyber Security Incident Update"
+    publisher: "Dicker Data"
+    url: https://www.dickerdata.com.au/blog/cyber-security-incident-update
+    kind: organization
+    publishedOn: "2026-12-20"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

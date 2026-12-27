@@ -1,0 +1,33 @@
+id: 2026-12-23-mapfre
+organization: mapfre
+title:
+  de: "Kundendaten von Mapfre über Maklerportal abgegriffen"
+  en: "Mapfre customer data taken via broker portal"
+summary:
+  de: >-
+    Beim spanischen Versicherer Mapfre España hat ein Angreifer mit gültigen
+    Zugangsdaten von Nutzern mehrerer Maklerbüros auf das Vermittlerportal
+    zugegriffen, wie EscudoDigital am 23. Dezember 2026 berichtete. Er
+    erlangte Namen, Ausweisnummern (DNI) und Angaben zu
+    Versicherungsbeiträgen samt Bankverbindung. Mapfre hat die Behörden und
+    die betroffenen Kunden informiert.
+  en: >-
+    An attacker used valid credentials of users from several brokerages to
+    access the broker portal of Spanish insurer Mapfre España, EscudoDigital
+    reported on 23 December 2026. The attacker obtained names, national ID
+    numbers (DNI) and premium details including bank account data. Mapfre
+    informed the authorities and affected customers.
+disclosedOn: "2026-12-23"
+attackTypes: [account-takeover, data-breach]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "Las aseguradoras españolas tampoco se escapan de la oleada de ciberataques"
+    publisher: "EscudoDigital"
+    url: https://www.escudodigital.com/ciberseguridad/aseguradoras-mapfre-occident-brechas-datos.html
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

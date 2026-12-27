@@ -1,0 +1,56 @@
+id: 2026-12-11-bravesoft
+organization: bravesoft
+title:
+  de: "Datenabfluss bei der Veranstaltungsplattform eventos von bravesoft"
+  en: "Data leak at bravesoft's event platform eventos"
+summary:
+  de: >-
+    Unbefugte haben sich in das Verwaltungssystem der
+    Veranstaltungsplattform eventos des japanischen Anbieters bravesoft
+    eingeloggt und personenbezogene Daten abgezogen. Nach Angaben des Kunden
+    KDDI geschah dies am 8. und 9. Dezember 2026; bravesoft gab den Vorfall
+    am 11. Dezember bekannt. Betroffen sind unter anderem Teilnehmende von
+    Veranstaltungen der Zeitung Asahi Shimbun und des
+    Telekommunikationskonzerns KDDI.
+  en: >-
+    Unauthorised parties logged into the management system of the event
+    platform eventos run by Japanese provider bravesoft and extracted
+    personal data. According to customer KDDI, this happened on 8 and 9
+    December 2026; bravesoft announced the incident on 11 December. Those
+    affected include participants in events of the Asahi Shimbun newspaper
+    and telecoms group KDDI.
+disclosedOn: "2026-12-11"
+occurred:
+  from: "2026-12-08"
+  to: "2026-12-09"
+attackTypes: [supply-chain, data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Allein bei Asahi Shimbun wurden 26.620 abgeflossene Datensätze
+      bestätigt. Passwörter von KDDI-Teilnehmenden waren nach Angaben von
+      KDDI nicht betroffen.
+    en: >-
+      Asahi Shimbun alone confirmed 26,620 leaked records. According to
+      KDDI, passwords of its participants were not leaked.
+related:
+  - organization: asahi-shimbun
+    role: customer
+  - organization: kddi
+    role: customer
+sources:
+  - title: "外部サービスへの不正アクセスによる個人情報漏えいに関するおわびとご報告"
+    publisher: "朝日新聞社"
+    url: https://www.asahi.com/corporate/info/17144776
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "当社委託先bravesoft社への不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ"
+    publisher: "KDDI"
+    url: https://www.kddi.com/important-news/20261217
+    kind: related-party
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

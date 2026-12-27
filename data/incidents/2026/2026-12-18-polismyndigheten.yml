@@ -1,0 +1,40 @@
+id: 2026-12-18-polismyndigheten
+organization: polismyndigheten
+title:
+  de: "Mutmaßlicher Ransomware-Angriff auf Systemlieferanten der schwedischen Polizei"
+  en: "Suspected ransomware attack on a system supplier of the Swedish police"
+summary:
+  de: >-
+    Ein Systemlieferant der schwedischen Polizei wurde nach Angaben der
+    Behörde Ziel eines Cyberangriffs. Ein externer Anbieter entdeckte eine
+    Schwachstelle im IT-System für das nationale Register der Jäger für
+    Nachsuchen, schaltete den Server ab und fand beim Beheben verschlüsselte
+    Dateien. Die Polizei vermutet einen Ransomware-Angriff und hat den
+    Vorfall der Datenschutzaufsicht gemeldet.
+  en: >-
+    According to the Swedish Police Authority, one of its system suppliers
+    was hit by a cyberattack. An external provider discovered a
+    vulnerability in the IT system handling the national register of hunters
+    who track wounded game, shut down the server and found encrypted files
+    while fixing it. The police suspect a ransomware attack and have
+    reported the incident to the data protection authority.
+disclosedOn: "2026-12-18"
+attackTypes: [ransomware, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Hinweise auf gestohlene Daten gibt es laut Polizei bisher nicht,
+      ausschließen lässt sich ein Abfluss personenbezogener Daten der Jäger
+      aber nicht.
+    en: >-
+      The police say there is currently no indication that data was stolen,
+      but a leak of the hunters' personal data cannot be ruled out.
+sources:
+  - title: "Misstänkt ransomwareattack hos en av polisens systemleverantörer"
+    publisher: "Polisen"
+    url: https://polisen.se/aktuellt/nyheter/nationell/2026/december/misstankt-ransomwareattack-hos-en-av-polisens-systemleverantorer/
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

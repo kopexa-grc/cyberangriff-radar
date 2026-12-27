@@ -1,0 +1,44 @@
+id: 2026-12-22-roompot
+organization: roompot
+title:
+  de: "Alte Buchungsdaten von Roompot bei IT-Partner kopiert"
+  en: "Old Roompot booking data copied at IT partner"
+summary:
+  de: >-
+    Hacker haben zwischen dem 9. und 15. Dezember 2026 einen IT-Partner des
+    niederländischen Ferienparkbetreibers Roompot angegriffen, der
+    inzwischen zu Landal gehört. Nach Angaben von Landal kopierten sie
+    Dateien aus älteren Buchungssystemen mit Daten von Gästen, die zwischen
+    Oktober 2022 und Januar 2025 in Roompot-Parks waren, und von einigen
+    Hauseigentümern. Passwörter und Zahlungskartendaten wurden nicht
+    kopiert.
+  en: >-
+    Between 9 and 15 December 2026, hackers attacked an IT partner of Dutch
+    holiday park operator Roompot, now part of Landal. According to Landal,
+    they copied files from older booking systems containing data of guests
+    who stayed at Roompot parks between October 2022 and January 2025 and of
+    some holiday home owners. No passwords or payment card data were copied.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-12-09"
+  to: "2026-12-15"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Je nach Gast sind Name, Anschrift, Geburtsdatum, E-Mail-Adresse,
+      Telefonnummer und Aufenthaltsdaten betroffen.
+    en: >-
+      Depending on the guest, name, home address, date of birth, email
+      address, phone number and stay details are affected.
+sources:
+  - title: "Informatie over een data-incident bij Roompot, nu onderdeel van Landal"
+    publisher: "Landal"
+    url: https://news.landal.com/informatie-over-een-data-incident-bij-roompot-nu-onderdeel-van-landal
+    kind: organization
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

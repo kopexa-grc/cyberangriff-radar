@@ -1,0 +1,48 @@
+id: 2026-12-02-einstein-hospital-israelita
+organization: einstein-hospital-israelita
+title:
+  de: "Datendiebstahl beim Einstein Hospital Israelita in São Paulo"
+  en: "Data theft at Einstein Hospital Israelita in São Paulo"
+summary:
+  de: >-
+    Das Einstein Hospital Israelita in São Paulo hat am 9. Dezember 2026
+    einen Cyberangriff bestätigt, bei dem unbefugt auf Teile seiner
+    Datenbank zugegriffen und Daten abgezogen wurden. Der Angriff war am 2.
+    Dezember durch eine Erpressungsnachricht der Gruppe WhiteArmor im
+    Darknet öffentlich geworden. Umfang der Daten wird noch geprüft;
+    darunter befinden sich auch Gesundheitsangaben aus
+    Behandlungsunterlagen.
+  en: >-
+    On 9 December 2026, Einstein Hospital Israelita in São Paulo confirmed a
+    cyberattack in which parts of its database were accessed without
+    authorisation and data was removed. The attack had become public on 2
+    December through an extortion message posted on the dark web by the
+    group WhiteArmor. The volume of data is still being analysed; it
+    includes health information from care documents.
+disclosedOn: "2026-12-02"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut Folha ist es der zweite vom Krankenhaus eingeräumte Vorfall
+      dieser Art innerhalb von zwei Monaten. Hinweise auf Zugriffe auf die
+      elektronischen Patientenakten und Befundsysteme fand das Krankenhaus
+      bisher nicht.
+    en: >-
+      According to Folha, this is the second incident of its kind
+      acknowledged by the hospital within two months. The hospital has so
+      far found no sign that the electronic medical record and test result
+      systems were accessed.
+actor:
+  name: "WhiteArmor"
+  attributedBy: "WhiteArmor (Selbstbezichtigung im Darknet, berichtet von Folha de S.Paulo)"
+sources:
+  - title: "Einstein confirma segundo ataque hacker em dois meses - 09/12/2026 - Equilíbrio e Saúde - Folha"
+    publisher: "Folha de S.Paulo"
+    url: https://www1.folha.uol.com.br/equilibrioesaude/2026/12/einstein-confirma-segundo-ataque-hacker-em-dois-meses-com-acesso-a-dados-de-pacientes.shtml
+    kind: media
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

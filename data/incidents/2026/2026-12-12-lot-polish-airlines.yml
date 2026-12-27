@@ -1,0 +1,39 @@
+id: 2026-12-12-lot-polish-airlines
+organization: lot-polish-airlines
+title:
+  de: "Datenabfluss bei LOT über Dienstleister für Reklamationssysteme"
+  en: "LOT data breach via provider of complaint systems"
+summary:
+  de: >-
+    Bei der polnischen Fluggesellschaft LOT haben Angreifer über einen
+    externen Anbieter ihrer Reklamationssysteme unbefugt auf einen Teil der
+    Daten zugegriffen, wie die Polska Grupa Lotnicza mitteilte. Dabei
+    nutzten sie Zugangsdaten, die sie bei dem Dienstleister erlangt hatten.
+    Ein Teil der Daten wurde heruntergeladen, bevor der Zugang gesperrt
+    wurde; LOT hat die polnische Datenschutzbehörde informiert.
+  en: >-
+    Attackers gained unauthorized access to some data of Polish airline LOT
+    through an external provider of its complaint systems, the Polish
+    Aviation Group (PGL) said. They used login details taken from that firm.
+    Some data had been downloaded before access was cut off; LOT has alerted
+    Poland's data protection regulator.
+disclosedOn: "2026-12-12"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Welche Daten genau und wie viele Personen betroffen sind, war noch
+      nicht bekannt.
+    en: >-
+      It was not yet known exactly which data and how many people are
+      affected.
+sources:
+  - title: "Polish airline LOT hit by data breach"
+    publisher: "PolskieRadio.pl"
+    url: https://www.polskieradio.pl/395/7786/Artykul/3763030%2Cpolish-airline-lot-hit-by-data-breach
+    kind: media
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

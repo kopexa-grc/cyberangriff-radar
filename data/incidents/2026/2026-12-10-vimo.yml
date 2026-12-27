@@ -1,0 +1,51 @@
+id: 2026-12-10-vimo
+organization: vimo
+title:
+  de: "Sicherheitsvorfall bei Vimo legt Krankenversicherungsbörsen in neun US-Staaten lahm"
+  en: "Security incident at Vimo takes health marketplaces offline in nine US states"
+summary:
+  de: >-
+    Ein Cybersicherheitsvorfall beim US-Softwareanbieter Vimo hat am 10.
+    Dezember 2026 die Websites staatlicher Krankenversicherungsbörsen in
+    neun Bundesstaaten ausfallen lassen. Die Börse Get Covered Illinois
+    bestätigte später, dass an diesem Tag ein Unbefugter auf
+    personenbezogene Daten in ihrem Anmeldesystem zugegriffen hat. Betroffen
+    sind dort 63.126 Kunden.
+  en: >-
+    A cyber security incident at US software vendor Vimo took the websites
+    of state health insurance marketplaces in nine states offline on 10
+    December 2026. The marketplace Get Covered Illinois later confirmed that
+    an unauthorised party accessed personal information in its enrollment
+    system that day. 63,126 customers there are affected.
+disclosedOn: "2026-12-10"
+occurred:
+  from: "2026-12-10"
+attackTypes: [supply-chain, unauthorized-access, data-breach]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl von 63.126 gilt nur für Illinois. Vimo erklärte laut dem
+      Bericht vom 15. Dezember, man gehe nicht davon aus, dass
+      Versichertendaten kompromittiert wurden.
+    en: >-
+      The figure of 63,126 applies to Illinois only. According to the report
+      of 15 December, Vimo said it did not believe enrollee data had been
+      compromised.
+related:
+  - organization: get-covered-illinois
+    role: customer
+sources:
+  - title: "Nine state ACA marketplaces went down during open enrollment. Here are the new deadlines"
+    publisher: "Insurance Business"
+    url: https://www.insurancebusinessmag.com/us/news/benefits/nine-state-aca-marketplaces-went-down-during-open-enrollment--here-are-the-new-deadlines-601143.aspx
+    kind: media
+    publishedOn: "2026-12-15"
+    accessedOn: "2026-12-27"
+  - title: "Get Covered Illinois confirms unauthorized access to customer information"
+    publisher: "Get Covered Illinois"
+    url: https://getcovered.illinois.gov/latest-news/release-1216202611
+    kind: related-party
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

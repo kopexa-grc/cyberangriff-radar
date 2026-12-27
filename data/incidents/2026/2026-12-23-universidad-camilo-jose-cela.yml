@@ -1,0 +1,43 @@
+id: 2026-12-23-universidad-camilo-jose-cela
+organization: universidad-camilo-jose-cela
+title:
+  de: "Unbefugter Zugriff auf einen Server der Universidad Camilo José Cela"
+  en: "Unauthorised access to a server of Universidad Camilo José Cela"
+summary:
+  de: >-
+    Bei der spanischen Privatuniversität Camilo José Cela hat sich ein
+    Unbefugter Zugang zu einem Server mit mehreren Verwaltungsanwendungen
+    verschafft. Laut brechas.es nutzte er eine Schwachstelle in einem
+    Microsoft-Programm und war zwischen dem 9. und 12. Dezember 2026 aktiv.
+    Die Universität informierte die Betroffenen am 23. Dezember.
+  en: >-
+    At the Spanish private university Camilo José Cela, an unauthorised
+    party gained access to a server running several administrative
+    applications. According to brechas.es, the intruder exploited a
+    vulnerability in a Microsoft program and was active between 9 and 12
+    December 2026. The university informed those affected on 23 December.
+disclosedOn: "2026-12-23"
+occurred:
+  from: "2026-12-09"
+  to: "2026-12-12"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen sein können Daten von Studierenden, Ehemaligen, Personal und
+      Partnern, darunter Ausweisnummern und Zugangsdaten. Eine Entnahme ist
+      nicht belegt, aber nicht ausgeschlossen.
+    en: >-
+      Data of students, alumni, staff and partners may be affected,
+      including ID numbers and login credentials. There is no proof that
+      data was extracted, but it is not ruled out.
+sources:
+  - title: "Brecha de la Universidad Camilo José Cela (2026)"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/ucjc-2026-12-23/
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

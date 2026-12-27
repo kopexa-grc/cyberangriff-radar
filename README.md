@@ -21,6 +21,7 @@ record is a smaller problem than a wrong one.
 | `src/schema.mjs`, `src/taxonomy.mjs` | Fields and fixed vocabularies |
 | `src/dataset.mjs` | Validation across records and assembly of the published file |
 | `CONTRIBUTING.md` | Inclusion and editorial rules |
+| `SOURCES.md` | Where to look for new incidents, by country, with access |
 
 ## Published files
 

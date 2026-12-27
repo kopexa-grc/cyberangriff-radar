@@ -1,0 +1,47 @@
+id: 2026-12-16-everspring
+organization: everspring
+title:
+  de: "Datendiebstahl beim Gutscheinkartenanbieter Everspring"
+  en: "Data breach at gift card provider Everspring"
+summary:
+  de: >-
+    Beim norwegischen Anbieter Everspring, der Gutscheinkartenlösungen für
+    Handelsmarken in Norwegen, Schweden und Dänemark betreibt, wurde am 11.
+    Dezember 2026 ein Datendiebstahl entdeckt. Nach Angaben des Unternehmens
+    vom 16. Dezember können E-Mail-Adressen und Telefonnummern von
+    Onlinekäufern betroffen sein, Zahlungsdaten nicht. NorgesGruppen
+    bestätigte, betroffen zu sein, und stoppte vorübergehend den Verkauf von
+    Gutscheinkarten in den Läden.
+  en: >-
+    Norwegian provider Everspring, which runs gift card solutions for retail
+    brands in Norway, Sweden and Denmark, discovered a data breach on 11
+    December 2026. The company said on 16 December that email addresses and
+    phone numbers of online buyers may be affected, but not payment data.
+    NorgesGruppen confirmed it was affected and temporarily stopped selling
+    gift cards in stores.
+disclosedOn: "2026-12-16"
+attackTypes: [data-breach, supply-chain, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+related:
+  - organization: norgesgruppen
+    role: customer
+  - organization: rema-1000
+    role: customer
+sources:
+  - title: "Datainnbrudd hos Everspring eksponerer kunders e-post og telefonnummer"
+    publisher: "Everspring"
+    url: https://kommunikasjon.ntb.no/pressemelding/19179077/datainnbrudd-hos-everspring-eksponerer-kunders-e-post-og-telefonnummer?lang=no
+    kind: organization
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-27"
+  - title: "Norgesgruppen stanser gavekortsalg etter datainnbrudd"
+    publisher: "E24"
+    url: https://e24.no/naeringsliv/i/z0rl5K/norgesgruppen-stanser-gavekortsalg-etter-datainnbrudd
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,42 @@
+id: 2026-12-22-upstage
+organization: upstage
+title:
+  de: "Datenabfluss bei Nutzern der Entwicklerkonsole des KI-Anbieters Upstage"
+  en: "Data leak affecting developer console users of AI firm Upstage"
+summary:
+  de: >-
+    Beim südkoreanischen KI-Unternehmen Upstage hat ein unbekannter
+    Angreifer seit dem 11. Dezember 2026 auf interne Systeme zugegriffen und
+    Daten von Nutzern der Entwicklerkonsole eingesehen; entdeckt wurde dies
+    am 15. Dezember. Nach Unternehmensangaben, über die Dailysecu berichtet,
+    sind unter anderem E-Mail-Adressen, Zahlungshistorien, die letzten vier
+    Ziffern von Kreditkarten und Ablaufdaten abgeflossen.
+  en: >-
+    At South Korean AI company Upstage, an unknown attacker accessed
+    internal systems from 11 December 2026 and viewed data of developer
+    console users; this was discovered on 15 December. According to the
+    company, as reported by Dailysecu, the leaked data includes email
+    addresses, payment histories, the last four digits of credit cards and
+    expiry dates.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-12-11"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Nach Unternehmensangaben ist etwa 1 % der Konsolennutzer betroffen.
+      Passwörter und vollständige Kartennummern sind nicht abgeflossen.
+    en: >-
+      According to the company, about 1% of console users are affected.
+      Passwords and full card numbers were not leaked.
+sources:
+  - title: "AI 기업 업스테이지, 개발자 콘솔 이용자 개인정보·결제정보 유출"
+    publisher: "데일리시큐"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210443
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

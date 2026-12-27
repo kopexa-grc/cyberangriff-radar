@@ -1,0 +1,42 @@
+id: 2026-12-23-gmo-internet
+organization: gmo-internet
+title:
+  de: "Unbefugter Zugriff auf Webhosting und E-Mail-Dienste von Onamae.com"
+  en: "Unauthorised access to Onamae.com web hosting and email services"
+summary:
+  de: >-
+    Das japanische Unternehmen GMO Internet hat am 21. und 22. Dezember 2026
+    einen unbefugten Zugriff auf seinen Shared-Hosting-Tarif Onamae.com SD
+    und auf Onamae Mail festgestellt. Es schaltete Server und Dienste ab und
+    machte betroffene Passwörter ungültig. Nach Angaben des Unternehmens
+    wurden Anmeldedaten eines Teils der Kunden für Verwaltungsoberfläche,
+    FTP und E-Mail möglicherweise abgegriffen.
+  en: >-
+    The Japanese company GMO Internet detected unauthorised access to its
+    Onamae.com shared hosting SD plan and Onamae Mail on 21 and 22 December
+    2026. It shut down servers and services and invalidated affected
+    passwords. According to the company, control panel, FTP and email
+    credentials of some customers may have been obtained.
+disclosedOn: "2026-12-23"
+occurred:
+  from: "2026-12-21"
+  to: "2026-12-22"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Passwörter waren nach Angaben des Unternehmens verschlüsselt
+      gespeichert. Die Mitgliedsdaten von Onamae.com sind nicht betroffen.
+    en: >-
+      According to the company, the passwords were stored in encrypted form.
+      Onamae.com membership data is not affected.
+sources:
+  - title: "お名前.com レンタルサーバー「共用サーバーSDプラン」および「お名前メール」における第三者による不正アクセスに関するお詫びとお知らせ"
+    publisher: "GMO Internet"
+    url: https://internet.gmo/info/news/9/
+    kind: organization
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

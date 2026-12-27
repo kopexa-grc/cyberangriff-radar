@@ -1,0 +1,39 @@
+id: 2026-12-09-japan-football-association
+organization: japan-football-association
+title:
+  de: "Unbefugter Zugriff auf Webdienste des japanischen Fußballverbands"
+  en: "Unauthorised access to Japan Football Association web services"
+summary:
+  de: >-
+    Beim japanischen Fußballverband JFA haben Dritte am 9. Dezember 2026
+    über eine Schwachstelle auf einen Server mit mehreren Diensten
+    zugegriffen. Nach Angaben des Verbands sind personenbezogene Daten eines
+    Teils der Nutzer abgeflossen, darunter E-Mail-Adressen und gehashte
+    Passwörter. Der Verband stoppte Teile der Dienste.
+  en: >-
+    Third parties exploited a vulnerability on 9 December 2026 to access a
+    server hosting several services of the Japan Football Association (JFA).
+    According to the association, personal data of some users was leaked,
+    including email addresses and hashed passwords. The association
+    suspended some of the services.
+disclosedOn: "2026-12-09"
+occurred:
+  from: "2026-12-09"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Kreditkartendaten sind nach Angaben des Verbands nicht betroffen.
+    en: >-
+      According to the association, no credit card information is affected.
+sources:
+  - title: "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告"
+    publisher: "日本サッカー協会"
+    url: https://www.jfa.jp/news/00037203/
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

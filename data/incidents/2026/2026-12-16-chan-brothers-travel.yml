@@ -1,0 +1,43 @@
+id: 2026-12-16-chan-brothers-travel
+organization: chan-brothers-travel
+title:
+  de: "Kundendaten von Chan Brothers Travel bei Dienstleister entwendet"
+  en: "Chan Brothers Travel customer data taken from service provider"
+summary:
+  de: >-
+    Beim Reiseveranstalter Chan Brothers Travel aus Singapur und bei Chan's
+    World Holidays wurden Kundendaten entwendet. Nach Angaben der
+    Unternehmensgruppe griffen Unbefugte auf einen Server eines externen
+    Dienstleisters zu, der Buchungssysteme unterstützte; entdeckt wurde dies
+    am 10. Dezember 2026. Betroffen sein können Passdaten, E-Mail-Adressen
+    und Telefonnummern.
+  en: >-
+    Customer data was extracted at Singapore travel company Chan Brothers
+    Travel and at Chan's World Holidays. According to the group,
+    unauthorised parties accessed a server of a third-party service provider
+    supporting booking systems; this was discovered on 10 December 2026.
+    Passport details, email addresses and contact numbers may be affected.
+disclosedOn: "2026-12-16"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind rund 80.000 Kunden. Kreditkarten- und Bankkontodaten
+      waren nach Angaben des Unternehmens nicht darunter.
+    en: >-
+      About 80,000 customers are affected. According to the company, no
+      credit card or bank account details were involved.
+related:
+  - organization: chans-world-holidays
+    role: partner
+sources:
+  - title: "Personal data of about 80,000 Chan Brothers customers compromised in cybersecurity incident"
+    publisher: "CNA"
+    url: https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

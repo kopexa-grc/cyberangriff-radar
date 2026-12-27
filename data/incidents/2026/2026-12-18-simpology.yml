@@ -1,0 +1,43 @@
+id: 2026-12-18-simpology
+organization: simpology
+title:
+  de: "Unbefugter Zugriff auf Kreditkundendaten der AMP Bank beim Dienstleister Simpology"
+  en: "Unauthorised access to AMP Bank home loan data at provider Simpology"
+summary:
+  de: >-
+    Beim Technologiedienstleister Simpology, der die australische AMP Bank
+    bei der Baufinanzierung unterstützt, kam es zu einem Cyberangriff. Nach
+    Angaben der Bank wurde unbefugt auf Daten eines Teils ihrer
+    Baufinanzierungskunden zugegriffen, darunter Ausweisdokumente,
+    persönliche Angaben und Kreditantragsunterlagen. Die Untersuchungen
+    dauern an.
+  en: >-
+    Simpology, a technology provider supporting the mortgage lending of
+    Australia's AMP Bank, suffered a cyber security breach. According to the
+    bank, there was unauthorised access to data of a subset of its home loan
+    customers, including identity documents, personal details and mortgage
+    application records. Investigations are continuing.
+disclosedOn: "2026-12-18"
+attackTypes: [supply-chain, data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Nach vorläufigen Erkenntnissen von Simpology wurde auf Informationen
+      zu rund 4.950 Personen zugegriffen. Spar- und Girokonten der AMP Bank
+      sind nicht betroffen.
+    en: >-
+      Simpology's preliminary investigation indicates that information on
+      approximately 4,950 individuals was accessed. AMP Bank savings and
+      transaction accounts are not affected.
+related:
+  - organization: amp-bank
+    role: customer
+sources:
+  - title: "AMP Bank home loan customer security update"
+    publisher: "AMP"
+    url: https://www.amp.com.au/about-amp/news/2026/december/AMP-Bank-home-loan-customer-security-update
+    kind: related-party
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

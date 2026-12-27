@@ -1,0 +1,35 @@
+id: 2026-11-20-new-zealand-defence-force
+organization: new-zealand-defence-force
+title:
+  de: "Unbefugter Zugriff auf eine Datenbank der neuseeländischen Streitkräfte"
+  en: "Unauthorized access to a New Zealand Defence Force database"
+summary:
+  de: >-
+    Die neuseeländischen Streitkräfte wurden am 20. November 2026 über
+    unbefugten Zugriff auf Systeme ihres Website-Anbieters informiert und
+    nahmen die betroffenen öffentlichen Websites vom Netz. Nach ersten
+    Erkenntnissen wurde auf eine Datenbank des Rabattprogramms
+    Force4Families zugegriffen, die Namen und E-Mail-Adressen registrierter
+    Personen enthielt. Auch der neuseeländische Datenschutzbeauftragte wurde
+    informiert.
+  en: >-
+    The New Zealand Defence Force was informed on 20 November 2026 of
+    unauthorized access to systems operated by its website provider and took
+    the affected public websites offline. Initial inquiries indicate that a
+    database of the Force4Families discount scheme, containing names and
+    email addresses of registered people, was accessed. The Privacy
+    Commissioner was informed.
+disclosedOn: "2026-11-20"
+attackTypes: [supply-chain, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+sources:
+  - title: "Defence Force takes websites offline after database security incident"
+    publisher: "Newsroom"
+    url: https://newsroomnz.com/article/nzdf-force4families-database-website-security-incident
+    kind: media
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

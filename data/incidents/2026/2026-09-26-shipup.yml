@@ -1,0 +1,41 @@
+id: 2026-09-26-shipup
+organization: shipup
+title:
+  de: "Unbefugter Zugriff beim Sendungsverfolgungsdienst Shipup"
+  en: "Unauthorised access at parcel tracking service Shipup"
+summary:
+  de: >-
+    Beim französischen Sendungsverfolgungsdienst Shipup kam es laut
+    Cyberattaque.org zu einem Sicherheitsvorfall, durch den Kundendaten
+    mehrerer Händler offengelegt wurden. Unbefugte Zugriffe waren demnach
+    zwischen dem 31. Juli und dem 17. August 2026 möglich. Das Portal bringt
+    den Vorfall mit einer Angriffskampagne gegen die Analysesoftware
+    Metabase in Verbindung.
+  en: >-
+    According to Cyberattaque.org, the French parcel tracking service Shipup
+    suffered a security incident that exposed customer data of several
+    retailers. Unauthorised access was possible between 31 July and 17
+    August 2026. The site links the incident to an attack campaign against
+    the analytics software Metabase.
+disclosedOn: "2026-09-26"
+attackTypes: [unauthorized-access, supply-chain]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Carrefour informierte Kunden über einen Vorfall bei einem nicht
+      namentlich genannten Dienstleister. Die Zuordnung zu Shipup stammt von
+      Cyberattaque.org und ist von Carrefour nicht bestätigt.
+    en: >-
+      Carrefour informed customers of an incident at an unnamed service
+      provider. The attribution to Shipup was made by Cyberattaque.org and
+      has not been confirmed by Carrefour.
+sources:
+  - title: "Carrefour : des données clients exposées après la cyberattaque de son prestataire"
+    publisher: "Cyberattaque.org"
+    url: https://www.cyberattaque.org/carrefour-des-donnees-clients-exposees-apres-la-cyberattaque-de-son-prestataire/
+    kind: media
+    publishedOn: "2026-09-26"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

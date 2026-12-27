@@ -1,0 +1,41 @@
+id: 2026-12-08-superb
+organization: superb
+title:
+  de: "Angriff auf Reservierungssystem Superb: Gästedaten für Betrug genutzt"
+  en: "Attack on booking system Superb: guest data used for fraud"
+summary:
+  de: >-
+    Beim dänischen Reservierungssystem Superb nutzten Unbefugte am 2. und 3.
+    Dezember 2026 eine Schwachstelle aus und luden Buchungsdaten vieler
+    angeschlossener Restaurants herunter. Betroffen sind nach Angaben eines
+    betroffenen Restaurants Namen, E-Mail-Adressen, Telefonnummern und
+    Buchungsdetails, aber keine Zahlungskarten oder Passwörter. Die Daten
+    werden bereits für betrügerische Zahlungsaufforderungen per WhatsApp
+    verwendet.
+  en: >-
+    Unauthorised parties exploited a flaw in the Danish restaurant booking
+    system Superb on 2 and 3 December 2026 and downloaded booking data of
+    many restaurants using it. According to one affected restaurant, names,
+    email addresses, phone numbers and booking details are involved, but no
+    payment cards or passwords. The data is already being used for
+    fraudulent payment requests via WhatsApp.
+disclosedOn: "2026-12-08"
+occurred:
+  from: "2026-12-02"
+  to: "2026-12-03"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+related:
+  - organization: fumo-aalborg
+    role: customer
+sources:
+  - title: "Nu igen: Din bordbestilling er endt hos svindlere | recordere.dk"
+    publisher: "recordere.dk"
+    url: https://www.recordere.dk/2026/12/nu-igen-din-bordbestilling-er-endt-hos-svindlere/
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

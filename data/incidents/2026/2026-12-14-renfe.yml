@@ -1,0 +1,34 @@
+id: 2026-12-14-renfe
+organization: renfe
+title:
+  de: "Abfluss von Daten registrierter Nutzer bei der spanischen Bahn Renfe"
+  en: "Data of registered users stolen from Spanish rail operator Renfe"
+summary:
+  de: >-
+    Der spanische Bahnbetreiber Renfe Viajeros entdeckte am 14. Dezember
+    2026 einen unbefugten Zugriff auf Unternehmenssysteme, der nach
+    bisherigen Erkenntnissen am 11. Dezember begonnen hatte. Nach Angaben
+    des Unternehmens wurden am 13. Dezember Daten registrierter
+    Website-Nutzer abgezogen: E-Mail-Adressen, Telefonnummern, gehashte
+    Passwörter und Nummern des Treueprogramms Más Renfe.
+  en: >-
+    Spanish rail operator Renfe Viajeros detected unauthorised access to
+    corporate systems on 14 December 2026 which, based on findings so far,
+    began on 11 December. According to the company, data of registered
+    website users was exfiltrated on 13 December: email addresses, phone
+    numbers, hashed passwords and Más Renfe loyalty card numbers.
+disclosedOn: "2026-12-14"
+occurred:
+  from: "2026-12-11"
+  to: "2026-12-13"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "Notificación Personas Afectadas"
+    publisher: "Renfe Viajeros"
+    url: https://www.renfe.com/es/es/ayuda/notificacion-personas-afectadas
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

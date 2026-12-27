@@ -1,0 +1,36 @@
+id: 2026-10-28-solaseed-air
+organization: solaseed-air
+title:
+  de: "Kundendaten von Solaseed Air bei externem Mailsystem abgeflossen"
+  en: "Solaseed Air customer data taken from external mail system"
+summary:
+  de: >-
+    Die japanische Fluggesellschaft Solaseed Air meldete einen unbefugten
+    Zugriff auf ein externes E-Mail-System, das sie nutzt; dabei wurden
+    Daten von den Servern entwendet, darunter personenbezogene
+    Informationen. Der beauftragte Betreiber hatte den Zugriff am 28.
+    Oktober 2026 gemeldet, am 2. November folgte der Hinweis, dass
+    E-Mail-Adressen von Kunden abgeflossen sein könnten. Am 4. November
+    informierte die Fluggesellschaft die japanische Datenschutzkommission.
+  en: >-
+    Japanese airline Solaseed Air reported unauthorised access to an
+    external email system it uses; data, including personal information, was
+    taken from the servers. The contracted operator had reported the access
+    on 28 October 2026 and on 2 November said customer email addresses may
+    have been taken. The airline reported to Japan's Personal Information
+    Protection Commission on 4 November.
+disclosedOn: "2026-10-28"
+occurred:
+  from: "2026-10-28"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "【重要】外部メール送信システムへの不正アクセスによる個人情報漏えいに関するお詫び"
+    publisher: "Solaseed Air"
+    url: https://www.solaseedair.jp/info/2026/11/post-20260912.html
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

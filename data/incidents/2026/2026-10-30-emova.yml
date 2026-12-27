@@ -1,0 +1,38 @@
+id: 2026-10-30-emova
+organization: emova
+title:
+  de: "Kundendaten von Emova-Blumengeschäften beim Kassendienstleister abgegriffen"
+  en: "Emova florist customer data taken from point-of-sale provider"
+summary:
+  de: >-
+    Ein Dienstleister für die Kassenverwaltung der französischen
+    Blumenketten Monceau Fleurs, Au nom de la rose, Happy cœur und Coeur de
+    Fleurs wurde am 30. Oktober 2026 Ziel eines Cyberangriffs. Nach Angaben
+    des Dienstleisters konnte der Angreifer Daten einer begrenzten Zahl von
+    Kunden einsehen und kopieren, darunter Namen, Geburtsdaten, Anschriften,
+    Telefonnummern, E-Mail-Adressen und Kundenkartennummern. Bankdaten sind
+    nicht als betroffen identifiziert; die Datenschutzbehörde CNIL wurde am
+    6. November informiert.
+  en: >-
+    A point-of-sale management provider of the French florist chains Monceau
+    Fleurs, Au nom de la rose, Happy cœur and Coeur de Fleurs was hit by a
+    cyberattack on 30 October 2026. According to the provider, the attacker
+    was able to access and extract data on a limited number of customers,
+    including names, dates of birth, postal addresses, phone numbers, email
+    addresses and loyalty card numbers. Bank data has not been identified as
+    affected; the data protection authority CNIL was notified on 6 November.
+disclosedOn: "2026-10-30"
+occurred:
+  from: "2026-10-30"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "Communication"
+    publisher: "Monceau Fleurs"
+    url: https://www.monceaufleurs.com/communication.html
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

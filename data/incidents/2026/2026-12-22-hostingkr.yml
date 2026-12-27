@@ -1,0 +1,34 @@
+id: 2026-12-22-hostingkr
+organization: hostingkr
+title:
+  de: "Abfluss von Kundendaten beim Domain- und Hostinganbieter HostingKR"
+  en: "Customer data leaked from domain and hosting provider HostingKR"
+summary:
+  de: >-
+    Beim südkoreanischen Domain- und Hostinganbieter HostingKR, einer Marke
+    von Megazone, sind nach Angaben des Unternehmens durch einen externen
+    Zugriff am 17. Dezember 2026 Kundendaten abgeflossen. Betroffen sind
+    einige Kunden, die einen Wechsel des Domaininhabers oder -administrators
+    beantragt hatten. Abgeflossen sind Namen, E-Mail-Adressen und
+    Domainnamen.
+  en: >-
+    According to HostingKR, a South Korean domain and hosting provider
+    operated by Megazone, customer data leaked following external access on
+    17 December 2026. Some customers who had applied for a change of domain
+    owner or administrator are affected. Names, email addresses and domain
+    names were leaked.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "메가존 호스팅케이알 해킹…고객 이름·이메일·도메인 정보 유출"
+    publisher: "데일리시큐"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210411
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

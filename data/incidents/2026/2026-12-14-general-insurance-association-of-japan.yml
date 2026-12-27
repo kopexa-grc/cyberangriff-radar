@@ -1,0 +1,39 @@
+id: 2026-12-14-general-insurance-association-of-japan
+organization: general-insurance-association-of-japan
+title:
+  de: "Unbefugter Zugriff auf ein Vermittlerregister des japanischen Versichererverbands"
+  en: "Unauthorised access to a Japanese insurance association's agent system"
+summary:
+  de: >-
+    Beim japanischen Verband der Schaden- und Unfallversicherer ist es am 9.
+    Dezember 2026 durch unbefugten Zugriff auf das System für Vermittler-
+    und Qualifikationsdaten zu einem Datenabfluss gekommen. Das System wurde
+    abgeschaltet.
+  en: >-
+    At the General Insurance Association of Japan, unauthorised access to
+    the system for insurance agent and qualification data led to a data leak
+    on 9 December 2026. The system was taken out of service.
+disclosedOn: "2026-12-14"
+occurred:
+  from: "2026-12-09"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Zudem gab es Anmeldungen mit offenbar zuvor erlangten
+      Vermittler-Kennungen und Passwörtern; dabei wurden möglicherweise
+      Daten von 11 Personen eingesehen.
+    en: >-
+      There were also logins using agent IDs and passwords apparently
+      obtained beforehand; data of 11 people may have been viewed this way.
+sources:
+  - title: "損保代理店試験／募集人・資格情報システムへの不正アクセスに伴う個人情報の漏えいに関するお知らせ"
+    publisher: "日本損害保険協会"
+    url: https://www.sonpo-dairiten.jp/oshirase/incident20261214.html
+    kind: organization
+    publishedOn: "2026-12-14"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

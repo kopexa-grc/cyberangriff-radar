@@ -1,0 +1,46 @@
+id: 2026-12-19-kyobo-book-centre
+organization: kyobo-book-centre
+title:
+  de: "Mitgliederdaten von Fachgesellschaften bei Kyobo Book Centre abgeflossen"
+  en: "Academic society member data leaked at Kyobo Book Centre"
+summary:
+  de: >-
+    Beim südkoreanischen Buchhandelsunternehmen Kyobo Book Centre wurde das
+    System für Websites wissenschaftlicher Gesellschaften seines
+    Fachartikeldienstes gehackt. Am 19. Dezember 2026 informierte der Dienst
+    über den Abfluss von Mitgliederdaten, unter anderem der Koreanischen
+    Archäologischen Gesellschaft. Nach Unternehmensangaben wurden am 9.
+    Dezember Auffälligkeiten entdeckt und der Abfluss am 16. Dezember
+    bestätigt.
+  en: >-
+    At South Korea's Kyobo Book Centre, the system for academic society
+    websites within its scholarly article service was hacked. On 19 December
+    2026 the service announced a leak of member data, including that of the
+    Korean Archaeological Society. According to the company, anomalies were
+    detected on 9 December and the leak was confirmed on 16 December.
+disclosedOn: "2026-12-19"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Unter den abgeflossenen Daten sind verschlüsselte und teilweise im
+      Klartext gespeicherte Passwörter. Die Zahl der betroffenen
+      Gesellschaften und Mitglieder wurde nicht genannt.
+    en: >-
+      The leaked data includes encrypted passwords, some of them stored in
+      plain text. The number of affected societies and members was not
+      disclosed.
+related:
+  - organization: korean-archaeological-society
+    role: customer
+sources:
+  - title: "교보문고 학술논문 서비스 해킹…한국고고학회 등 학회 회원 개인정보 유출"
+    publisher: "데일리시큐"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210366
+    kind: media
+    publishedOn: "2026-12-19"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

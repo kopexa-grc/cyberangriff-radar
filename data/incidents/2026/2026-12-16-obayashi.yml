@@ -1,0 +1,48 @@
+id: 2026-12-16-obayashi
+organization: obayashi
+title:
+  de: "Unbefugter Zugriff auf zwei Geschäftssysteme von Obayashi"
+  en: "Unauthorised access to two Obayashi business systems"
+summary:
+  de: >-
+    Der japanische Baukonzern Obayashi hat am 10. und 11. Dezember 2026
+    Cyberangriffe von außen auf zwei in Japan genutzte Geschäftssysteme
+    festgestellt und die betroffenen Server vom Netz getrennt. Nach Angaben
+    des Unternehmens wurde dabei offenbar eine Schwachstelle im Microsoft
+    .NET Framework ausgenutzt. Ein Abfluss vertraulicher und
+    personenbezogener Daten ließ sich mit Stand 15. Dezember nicht
+    vollständig ausschließen.
+  en: >-
+    Japanese construction group Obayashi detected external cyber attacks on
+    two business systems used in Japan on 10 and 11 December 2026 and
+    disconnected the affected servers. According to the company, a
+    vulnerability in the Microsoft .NET Framework appears to have been
+    exploited. As of 15 December, a leak of confidential and personal data
+    could not be ruled out completely.
+disclosedOn: "2026-12-16"
+occurred:
+  from: "2026-12-10"
+  to: "2026-12-11"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Über einen der Server waren bis zu 462 E-Mail-Adressen von
+      Ansprechpartnern bei Partnerfirmen abrufbar; der andere enthielt unter
+      anderem Namen und Mobilnummern. Spuren einer Übertragung nach außen
+      wurden bislang nicht festgestellt.
+    en: >-
+      Up to 462 email addresses of contacts at partner firms could be
+      accessed via one of the servers; the other contained names and mobile
+      numbers, among other data. No traces of external transmission have
+      been found so far.
+sources:
+  - title: "当社が利用する2つの業務システムへの不正アクセスによる情報漏えいの可能性について"
+    publisher: "大林組"
+    url: https://www.obayashi.co.jp/news/detail/news20261216_1.html
+    kind: organization
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

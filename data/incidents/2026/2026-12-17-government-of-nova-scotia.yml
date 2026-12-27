@@ -1,0 +1,44 @@
+id: 2026-12-17-government-of-nova-scotia
+organization: government-of-nova-scotia
+title:
+  de: "Unbefugter Zugriff auf internes System der Regierung von Nova Scotia"
+  en: "Unauthorised access to internal Nova Scotia government system"
+summary:
+  de: >-
+    Bei der Regierung der kanadischen Provinz Nova Scotia verschaffte sich
+    am 30. November 2026 ein Unbefugter Zugang zu einem internen System,
+    nachdem er sich als IT-Support ausgegeben und eine beschäftigte Person
+    zum Klick auf einen Link verleitet hatte. Nach bisherigen Erkenntnissen
+    enthielten die betroffenen Dokumente Verwaltungsdaten, personenbezogene
+    Daten wurden demnach nicht entwendet. Ob Gesundheitsdaten abgerufen oder
+    kopiert wurden, wird noch geprüft.
+  en: >-
+    On 30 November 2026 an unauthorised actor gained access to an internal
+    system of the government of the Canadian province of Nova Scotia after
+    posing as IT support and misleading an employee into clicking a link.
+    Based on the investigation to date, the documents contained government
+    operational data and no personal information was taken. Whether health
+    information was accessed or copied is still being examined.
+disclosedOn: "2026-12-17"
+occurred:
+  from: "2026-11-30"
+attackTypes: [unauthorized-access, data-breach]
+vector: social-engineering
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Personen, die sich als Vertreter einer Ransomware-Gruppe ausgeben,
+      haben die Regierung kontaktiert; dies ist Teil der Untersuchung.
+    en: >-
+      Individuals claiming to represent a ransomware group have contacted
+      the government; this is part of the investigation.
+sources:
+  - title: "Government Responding to Cyberattack | Government of Nova Scotia News Releases"
+    publisher: "Government of Nova Scotia"
+    url: https://news.novascotia.ca/en/2026/12/17/government-responding-cyberattack
+    kind: authority
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

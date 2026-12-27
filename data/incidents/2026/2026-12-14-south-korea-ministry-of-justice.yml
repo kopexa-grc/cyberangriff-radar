@@ -1,0 +1,39 @@
+id: 2026-12-14-south-korea-ministry-of-justice
+organization: south-korea-ministry-of-justice
+title:
+  de: "Datenabfluss beim südkoreanischen Portal für elektronische Reisegenehmigungen"
+  en: "Data leak at South Korea's electronic travel authorisation portal"
+summary:
+  de: >-
+    Das südkoreanische Justizministerium stellte nach eigenen Angaben fest,
+    dass durch einen Angriff über eine Sicherheitslücke der Website für die
+    elektronische Reisegenehmigung K-ETA personenbezogene Daten abgeflossen
+    sind. Am Folgetag wurde dieselbe Art von Angriff auch beim Visaportal
+    und bei HiKorea festgestellt; ob dort Daten abflossen, wurde noch
+    geprüft.
+  en: >-
+    South Korea's Ministry of Justice said it established that personal data
+    had leaked through an attack exploiting a security vulnerability on the
+    website of the K-ETA electronic travel authorisation. The following day
+    the same type of attack was also found on the visa portal and HiKorea;
+    whether data leaked there was still being checked.
+disclosedOn: "2026-12-14"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Nach vorläufiger Schätzung sind Antragsdaten von rund 12.000
+      ausländischen Personen abgeflossen.
+    en: >-
+      According to a preliminary estimate, application data of around 12,000
+      foreign nationals leaked.
+sources:
+  - title: "법무부"
+    publisher: "법무부"
+    url: https://mojhome.moj.go.kr/bbs/moj/183/613244/artclView.do
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

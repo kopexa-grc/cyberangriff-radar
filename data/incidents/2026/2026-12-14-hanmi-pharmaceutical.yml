@@ -1,0 +1,49 @@
+id: 2026-12-14-hanmi-pharmaceutical
+organization: hanmi-pharmaceutical
+title:
+  de: "Datendiebstahl bei Unternehmen der Hanmi-Gruppe"
+  en: "Data theft at Hanmi Group companies"
+summary:
+  de: >-
+    Beim südkoreanischen Arzneimittelhersteller Hanmi Pharmaceutical, der
+    Holding Hanmi Science und der Vertriebstochter Online Pharm sind nach
+    einem Cyberangriff personenbezogene Daten abgeflossen. Nach Angaben der
+    Unternehmen griff am 10. Dezember 2026 ein Unbefugter über ungewöhnliche
+    Systemaufrufe zu und entwendete Dokumente. Betroffen sein können Kunden,
+    Aktionäre, Beschäftigte und Bewerber.
+  en: >-
+    Personal data was leaked from South Korean drug maker Hanmi
+    Pharmaceutical, holding company Hanmi Science and distribution affiliate
+    Online Pharm after a cyber attack. According to the companies, on 10
+    December 2026 an unauthorised party gained access through abnormal
+    system calls and took documents. Customers, shareholders, employees and
+    job applicants may be affected.
+disclosedOn: "2026-12-14"
+occurred:
+  from: "2026-12-10"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Je nach Person können unter anderem Registrierungsnummern,
+      Kontonummern und Gesundheitsangaben betroffen sein. Die Zahl der
+      Betroffenen wurde nicht genannt.
+    en: >-
+      Depending on the person, data may include resident registration
+      numbers, account numbers and health information, among others. The
+      number of affected people was not disclosed.
+related:
+  - organization: hanmi-science
+    role: partner
+  - organization: online-pharm
+    role: partner
+sources:
+  - title: "한미약품그룹 해킹 피해…고객·주주 개인정보 유출"
+    publisher: "연합뉴스"
+    url: https://www.yna.co.kr/view/AKR20261214169700017
+    kind: media
+    publishedOn: "2026-12-14"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

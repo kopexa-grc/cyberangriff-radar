@@ -1,0 +1,44 @@
+id: 2026-12-16-cyber-folks
+organization: cyber-folks
+title:
+  de: "Unbefugter Zugriff auf Hostingserver von cyber_Folks"
+  en: "Unauthorized access to a cyber_Folks hosting server"
+summary:
+  de: >-
+    Beim polnischen Hostinganbieter cyber_Folks verschaffte sich in der
+    Nacht vom 12. auf den 13. Dezember 2026 eine unbefugte Person Zugang zu
+    einem Hostingserver, wie das Unternehmen am 16. Dezember mitteilte.
+    Ausgenutzt wurde eine Schwachstelle in der Software eines Kunden. In
+    einigen Fällen stellte der Anbieter Versuche fest, Daten zu kopieren;
+    betroffene Kunden wurden per E-Mail informiert.
+  en: >-
+    At Polish hosting provider cyber_Folks, an unauthorized person gained
+    access to a hosting server in the night of 12 to 13 December 2026, the
+    company said on 16 December. A vulnerability in a customer's software
+    was exploited. In a few cases the provider found attempts to copy data;
+    affected customers were informed by email.
+disclosedOn: "2026-12-16"
+occurred:
+  from: "2026-12-12"
+  to: "2026-12-13"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Es wurden einige Datenbankabzüge vorbereitet, deren Diebstahl nicht
+      bestätigt ist. Nach Angaben des Unternehmens wurden auch Hintertüren
+      angelegt und einige Postfächer nach Codes und Gutscheinen durchsucht.
+    en: >-
+      A small number of database dumps were prepared; their theft has not
+      been confirmed. According to the company, backdoors were also created
+      and some mailboxes were searched for codes and vouchers.
+sources:
+  - title: "Atak z użyciem AI na polskiego hostingodawcę. Incydent w CyberFolks"
+    publisher: "CyberDefence24"
+    url: https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-z-uzyciem-ai-na-polskiego-hostingodawce-incydent-w-cyberfolks
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

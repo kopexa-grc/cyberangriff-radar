@@ -1,0 +1,48 @@
+id: 2026-11-14-nextday
+organization: nextday
+title:
+  de: "Schadcode über Werbesystem von NextDay auf niederländischen Websites"
+  en: "Malicious code served on Dutch websites via NextDay's ad system"
+summary:
+  de: >-
+    Unbefugte gelangten in das Werbeverwaltungssystem, das der
+    niederländische Werbevermarkter NextDay laut NOS betreibt, und
+    schleusten im November 2026 Schadcode in ein Anzeigen-Skript ein. Der
+    Code sammelte Daten über Besuche und sollte Sicherheitslücken in nicht
+    aktualisierten iPhones ausnutzen. Mehr als ein Dutzend niederländische
+    Websites, darunter VI und GeenStijl, warnten am 14. November ihre
+    Besucher.
+  en: >-
+    An unauthorised party got into the ad management system that, according
+    to NOS, is run by Dutch ad sales company NextDay, and injected malicious
+    code into an ad tag in November 2026. The code collected data about
+    visits and was built to exploit security holes in iPhones that had not
+    been updated. More than a dozen Dutch websites, including VI and
+    GeenStijl, warned their visitors on 14 November.
+disclosedOn: "2026-11-14"
+occurred:
+  from: "2026-11-01"
+  to: "2026-11-11"
+attackTypes: [supply-chain, unauthorized-access, malware]
+status: reported
+impact:
+  note:
+    de: >-
+      Wie viele Menschen den Schadcode ausgeliefert bekamen, ist nach
+      Angaben der Quelle nicht bekannt.
+    en: >-
+      According to the source, it is not known how many people were served
+      the malicious code.
+related:
+  - organization: vi-nl
+    role: customer
+  - organization: geenstijl
+    role: customer
+sources:
+  - title: "Dutch Sites Spread iPhone Malware Through Ads (VI, GeenStijl)"
+    publisher: "PrivacyAffairs"
+    url: https://www.privacyaffairs.com/dutch-sites-iphone-malware-ads/
+    kind: media
+    publishedOn: "2026-11-15"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

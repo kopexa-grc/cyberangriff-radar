@@ -1,0 +1,38 @@
+id: 2026-12-20-khnp
+organization: khnp
+title:
+  de: "Abfluss von Beschäftigtendaten beim Kernkraftbetreiber KHNP"
+  en: "Employee data leak at nuclear operator KHNP"
+summary:
+  de: >-
+    Beim staatlichen südkoreanischen Kernkraftbetreiber Korea Hydro &
+    Nuclear Power (KHNP) sind nach Unternehmensangaben vom 20. Dezember 2026
+    durch einen Cyberangriff Daten von Beschäftigten abgeflossen. Der
+    Angreifer nutzte eine Schwachstelle in der Authentifizierung auf der
+    Website von KHNP. Die abgeschotteten Steuerungsnetze der Kernkraftwerke
+    waren demnach nicht betroffen.
+  en: >-
+    South Korea's state-run nuclear operator Korea Hydro & Nuclear Power
+    (KHNP) said on 20 December 2026 that employee data had leaked in a
+    cyberattack. The attacker used an authentication vulnerability on KHNP's
+    website. The company says the isolated control networks of its nuclear
+    plants were not affected.
+disclosedOn: "2026-12-20"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Nach Angaben des Unternehmens sind rund 17.000 Beschäftigte betroffen.
+    en: >-
+      According to the company, about 17,000 employees are affected.
+sources:
+  - title: "Cyberattack leaks personal data of 17,000 employees at Korea's nuclear operator"
+    publisher: "Korea JoongAng Daily"
+    url: https://www.koreajoongangdaily.com/business/cyberattack-leaks-personal-data-of-17000-employees-at-koreas-nuclear-operator/13032169
+    kind: media
+    publishedOn: "2026-12-20"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

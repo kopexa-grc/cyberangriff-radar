@@ -1,0 +1,45 @@
+id: 2026-09-24-renfe
+organization: renfe
+title:
+  de: "Unbefugter Zugriff auf Nutzerdaten von Renfe über Systeme von Adif"
+  en: "Unauthorised access to Renfe user data via Adif systems"
+summary:
+  de: >-
+    Das spanische Bahnunternehmen Renfe meldet einen Sicherheitsvorfall,
+    dessen Ursprung nach technischen Hinweisen auf zuvor kompromittierten
+    Servern des Infrastrukturbetreibers Adif liegt, die mit Systemen von
+    Renfe verbunden waren. Die Angreifer konnten nach dem Stand der
+    Untersuchung auf begrenzte Nutzerdaten zugreifen, vor allem Namen und
+    E-Mail-Adressen. Der Bahnbetrieb läuft weiter.
+  en: >-
+    Spanish rail company Renfe reports a security incident which, according
+    to technical indications, originated on previously compromised servers
+    of infrastructure operator Adif that were connected to Renfe systems.
+    According to the investigation so far, the attackers could access
+    limited user data, mainly names and email addresses. Rail services
+    continue to operate.
+disclosedOn: "2026-09-24"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Hinweise auf einen Zugriff auf Bank-, Zahlungs- oder Ausweisdaten gibt
+      es laut Renfe nicht, ebenso keine schlüssigen Belege für eine
+      Veröffentlichung der Daten.
+    en: >-
+      According to Renfe, there is no evidence of access to banking, payment
+      or ID data, and no conclusive evidence that the data has been
+      published.
+related:
+  - organization: adif
+    role: partner
+sources:
+  - title: "Renfe investiga un incidente de ciberseguridad vinculado a sistemas externos de Adif"
+    publisher: "Renfe"
+    url: https://grupo.renfe.com/es/es/sala-de-prensa/noticias/2026/09/renfe-investiga-un-incidente-de-ciberseguridad-vinculado-a-sistemas-externos-de-adif
+    kind: organization
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

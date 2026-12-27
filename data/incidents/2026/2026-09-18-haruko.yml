@@ -1,0 +1,48 @@
+id: 2026-09-18-haruko
+organization: haruko
+title:
+  de: "Cyberangriff auf den Kryptotechnologie-Anbieter Haruko"
+  en: "Cyberattack on crypto technology provider Haruko"
+summary:
+  de: >-
+    Beim Londoner Anbieter Haruko, der Software für institutionelle
+    Kryptofirmen bereitstellt, haben Angreifer im September 2026 eine
+    Schwachstelle ausgenutzt und auf den Prozessspeicher zugegriffen. Nach
+    Mitteilungen des Unternehmens an seine Kunden waren 15 Kunden betroffen;
+    erfasst werden konnten unter anderem Zugangsdaten zu
+    Börsenschnittstellen mit reinem Lesezugriff und Handelsdaten. Haruko hat
+    die Schwachstelle nach eigenen Angaben geschlossen.
+  en: >-
+    At London-based Haruko, which provides software to institutional crypto
+    firms, attackers exploited a vulnerability in September 2026 and
+    accessed process memory. According to the company's messages to clients,
+    15 clients were affected; the information that could be captured
+    included read-only exchange API details and trading data. Haruko said it
+    had patched the vulnerability.
+disclosedOn: "2026-09-18"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Berichten zufolge wurde möglicherweise auch ein kleiner Teil von
+      Kundengeldern gestohlen. Haruko hat sich nicht öffentlich geäußert.
+    en: >-
+      According to reports, a small amount of client funds may also have
+      been stolen. Haruko did not comment publicly.
+sources:
+  - title: "Haruko Breach Hits 15 Clients, Exposes Exchange API Keys"
+    publisher: "FinanceFeeds"
+    url: https://financefeeds.com/haruko-cyberattack-exposes-api-data-and-trading-information-for-15-clients/
+    kind: media
+    publishedOn: "2026-09-19"
+    accessedOn: "2026-12-27"
+  - title: "Haruko Breach Puts Crypto's Cyber Disclosure Standards Under Scrutiny"
+    publisher: "The Fintech Times"
+    url: https://thefintechtimes.com/haruko-breach-puts-cryptos-cyber-disclosure-standards-under-scrutiny
+    kind: media
+    publishedOn: "2026-10-02"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

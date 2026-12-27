@@ -1,0 +1,39 @@
+id: 2026-12-17-woori-bank
+organization: woori-bank
+title:
+  de: "Datenabfluss aus Antragssystem für Partnerdienste der Woori Bank"
+  en: "Data leaked from Woori Bank's partner service application system"
+summary:
+  de: >-
+    Bei der südkoreanischen Woori Bank wurde das System für Anträge zu
+    Partnerdiensten gehackt. Nach Branchenangaben vom 17. Dezember 2026
+    flossen 14.175 Datensätze ab, davon 738 von Antragstellern und 13.437
+    von Bankbeschäftigten. Sie enthalten Namen, Benutzerkennungen,
+    Telefonnummern und E-Mail-Adressen.
+  en: >-
+    The application system for partner services at South Korea's Woori Bank
+    was hacked. According to financial industry information of 17 December
+    2026, 14,175 records leaked, 738 from applicants and 13,437 from bank
+    employees. They contain names, user IDs, telephone numbers and email
+    addresses.
+disclosedOn: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  recordsAffected: 14175
+  dataExfiltrated: true
+  note:
+    de: >-
+      Ausweisnummern und Finanzdaten sind laut Bericht nicht abgeflossen.
+      Die Bank hat das System abgeschaltet.
+    en: >-
+      According to the report, no resident registration numbers or financial
+      data leaked. The bank shut the system down.
+sources:
+  - title: "우리은행·SC제일은행도 뚫렸다…개인정보 1만4천건 유출(종합2보)"
+    publisher: "연합뉴스"
+    url: https://www.yna.co.kr/view/AKR20261217100152002
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,44 @@
+id: 2026-12-10-cabonline
+organization: cabonline
+title:
+  de: "Datenabfluss bei Cabonline nach Angriff auf Systemlieferanten"
+  en: "Data taken from Cabonline after attack on a system supplier"
+summary:
+  de: >-
+    Der schwedische Taxidienstleister Cabonline teilte mit, dass einer
+    seiner Systemlieferanten Opfer eines Datenangriffs wurde und ein
+    Unbefugter Informationen über Taxibuchungen erlangt hat. Betroffen sein
+    können Kontaktdaten, Buchungs- und Fahrthistorie mit Abhol- und
+    Zieladressen sowie Angaben zu Zahlungen. Bankkontodaten und Passwörter
+    waren nach Angaben des Unternehmens nicht betroffen. Cabonline hat den
+    Vorfall der schwedischen Datenschutzbehörde und der Polizei gemeldet.
+  en: >-
+    The Swedish taxi service company Cabonline said that one of its system
+    suppliers was hit by a data intrusion and that an unauthorized actor
+    obtained information about taxi bookings. Contact details, booking and
+    trip history including pick-up and drop-off addresses, and payment
+    information may be affected. According to the company, bank account data
+    and passwords were not affected. Cabonline reported the incident to the
+    Swedish data protection authority and the police.
+disclosedOn: "2026-12-10"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut Cabonline gibt es Anzeichen, dass der Angreifer versucht hat,
+      Daten an andere weiterzugeben; Hinweise darauf, dass dies gelungen
+      ist, liegen dem Unternehmen nicht vor.
+    en: >-
+      According to Cabonline there are signs that the actor tried to pass on
+      some data to others; the company has no indication that this happened.
+sources:
+  - title: "Information till resenärer med anledning av personuppgiftsincident"
+    publisher: "Cabonline"
+    url: https://www.cabonline.se/it-incident
+    kind: organization
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

@@ -1,0 +1,197 @@
+id: 2026-09-30-sagawa-express
+organization: sagawa-express
+title:
+  de: "Unbefugter Zugriff auf die Sendungsabfrage von Sagawa Express"
+  en: "Unauthorised access to Sagawa Express's parcel tracking service"
+summary:
+  de: >-
+    Der japanische Paketdienst Sagawa Express hat am 30. September 2026
+    einen unbefugten Zugriff auf seine Online-Sendungsabfrage festgestellt
+    und öffentlich gemacht. Nach Angaben zahlreicher Auftraggeber könnten
+    dabei Namen, Anschriften und Telefonnummern aus Versanddaten vom 21.
+    Juni bis 30. September abgeflossen sein. Im Dezember informierte Sagawa
+    Unternehmen und Kommunen, dass auch Daten ihrer Sendungen betroffen sein
+    können.
+  en: >-
+    The Japanese parcel carrier Sagawa Express detected and disclosed
+    unauthorised access to its online parcel tracking service on 30
+    September 2026. According to numerous clients, names, addresses and
+    phone numbers from shipping data dated 21 June to 30 September may have
+    leaked. In December, Sagawa informed companies and municipalities that
+    data on their shipments may also be affected.
+disclosedOn: "2026-09-30"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Laut den zitierten Angaben von Sagawa können bis zu rund 53,23
+      Millionen Datensätze (einschließlich Dubletten) betroffen sein; ein
+      tatsächlicher Abfluss ist nach Stand der Mitteilungen nicht bestätigt.
+      Einzelne Auftraggeber nennen: BuySell bis zu 38.922 und 6.589
+      Sendungen, Tokio 7.891, Kitajima 164, Bizen 145, Tokyo FM 125. Bei TAC
+      können auch Mitgliedsdaten des Sagawa-Dienstes „Smart Club“ betroffen
+      sein.
+    en: >-
+      According to Sagawa figures quoted by clients, up to about 53.23
+      million records (including duplicates) may be affected; an actual leak
+      had not been confirmed at the time of the notices. Individual clients
+      report: BuySell up to 38,922 and 6,589 shipments, Tokyo 7,891,
+      Kitajima 164, Bizen 145, Tokyo FM 125. For TAC, member data of
+      Sagawa's "Smart Club" service may also be affected.
+related:
+  - organization: tajima-roofing
+    role: customer
+  - organization: jaeic
+    role: customer
+  - organization: tac
+    role: customer
+  - organization: akachan-honpo
+    role: customer
+  - organization: sharp
+    role: customer
+  - organization: bizen-city
+    role: customer
+  - organization: kasaoka-city
+    role: customer
+  - organization: kitajima-town
+    role: customer
+  - organization: mitaka-city
+    role: customer
+  - organization: yokkaichi-city
+    role: customer
+  - organization: buysell-technologies
+    role: customer
+  - organization: dainichi
+    role: customer
+  - organization: buffalo
+    role: customer
+  - organization: thermos-japan
+    role: customer
+  - organization: quality-first-japan
+    role: customer
+  - organization: mediagene
+    role: customer
+  - organization: tamiya
+    role: customer
+  - organization: tokyo-metropolitan-government
+    role: customer
+  - organization: tokyo-fm
+    role: customer
+  - organization: toto
+    role: customer
+  - organization: kyorinsha
+    role: customer
+sources:
+  - title: "佐川急便株式会社「お荷物問い合わせサービス」への不正アクセスに伴う個人情報漏えいのおそれについて"
+    publisher: "田島ルーフィング"
+    url: https://tajima.jp/corporate/news/20261223/
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "佐川急便株式会社への不正アクセスによる個人情報流出の可能性に伴う注意喚起"
+    publisher: "建築技術教育普及センター"
+    url: https://www.jaeic.or.jp/news/post-139.html
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "荷物配送委託先への不正アクセスによる情報漏洩に関するお詫びとお知らせ"
+    publisher: "TAC"
+    url: https://tacpub.jp/news/detail.php?i=454
+    kind: related-party
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-27"
+  - title: "配送委託先（佐川急便株式会社） への不正アクセスに伴うお客さま情報漏えいの可能性について"
+    publisher: "アカチャンホンポ"
+    url: https://www.akachan.jp/news/article/261225/
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "佐川急便「お荷物問い合わせサービス」への不正アクセスに伴うお客様情報流出の可能性に関するお詫びとお知らせ"
+    publisher: "シャープ"
+    url: https://corporate.jp.sharp/info/notices/261225-a.html
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "佐川急便株式会社への不正アクセスによる個人情報流出の可能性について"
+    publisher: "備前市"
+    url: https://www.city.bizen.okayama.jp/soshiki/109/41429.html
+    kind: related-party
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-27"
+  - title: "佐川急便株式会社への不正アクセスによる個人情報流出の可能性に伴う注意喚起"
+    publisher: "笠岡市"
+    url: https://www.city.kasaoka.okayama.jp/site/furusato/79227.html
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "佐川急便株式会社への不正アクセスによる個人情報流出の可能性に伴う注意喚起"
+    publisher: "北島町"
+    url: https://www.town.kitajima.lg.jp/mobile/docs/6668010.html
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "佐川急便株式会社への不正アクセスによる個人情報流出の可能性に伴う注意喚起"
+    publisher: "三鷹市"
+    url: https://www.city.mitaka.lg.jp/c_anzen/122/122686.html
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "佐川急便での個人情報流出に伴う注意喚起（令和8年12月22日）"
+    publisher: "四日市市"
+    url: https://www.city.yokkaichi.lg.jp/www/contents/1797934479129/index.html
+    kind: related-party
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+  - title: "【重要】佐川急便株式会社への不正アクセスによる、お客様情報漏えいの可能性についてのお知らせとお詫び"
+    publisher: "BuySell Technologies"
+    url: https://buysell-technologies.com/announcement/202612245593/
+    kind: related-party
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-27"
+  - title: "佐川急便株式会社における不正アクセスに伴う個人情報漏えいの可能性について"
+    publisher: "ダイニチ工業"
+    url: https://webshop.dainichi-net.co.jp/f/info202612241727
+    kind: related-party
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-27"
+  - title: "佐川急便株式会社への不正アクセスに伴うお客様情報流出の可能性について"
+    publisher: "バッファロー"
+    url: https://www.buffalo.jp/news/detail/20261225-01.html
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "佐川急便株式会社（配送委託先）への不正アクセスに伴うお客様情報流出の可能性について"
+    publisher: "サーモス"
+    url: https://www.thermos.jp/info/detail/20261224084131.html
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "佐川急便への不正アクセスによる個人情報の漏えいの可能性に関するお詫びとお知らせ"
+    publisher: "クオリティファースト"
+    url: https://q1st.jp/shop/information/news261224
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "佐川急便における不正アクセス事案に伴う、当社コマースサービスご利用者さまの個人情報漏えいの可能性について"
+    publisher: "メディアジーン"
+    url: https://www.mediagene.co.jp/news/20261223-sagawa-security-incident
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "佐川急便株式会社における不正アクセスに伴う個人情報漏えいの可能性について"
+    publisher: "タミヤ"
+    url: https://www.tamiya.com/japan/newstopics/news_2029
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "佐川急便株式会社への不正アクセスによる個人情報流出の可能性に伴う注意喚起"
+    publisher: "東京都"
+    url: https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122419
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "佐川急便への不正アクセスに伴う個人情報流出の可能性について"
+    publisher: "TOKYO FM"
+    url: https://www.tfm.co.jp/company/about/ir/news/108110
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "配送委託先（佐川急便株式会社）への不正アクセスに伴う個人情報漏えいの可能性について（第一報）"
+    publisher: "TOTO"
+    url: https://jp.toto.com/importantnews/info20261225_2/
+    kind: related-party
+    accessedOn: "2026-12-27"
+  - title: "配送委託先（佐川急便株式会社）における不正アクセスによる個人情報流出の可能性について"
+    publisher: "杏林舎"
+    url: https://www.kyorin.co.jp/news/2026-12-21/
+    kind: related-party
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"
