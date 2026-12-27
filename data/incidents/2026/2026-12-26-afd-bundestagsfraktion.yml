@@ -1,0 +1,39 @@
+id: 2026-12-26-afd-bundestagsfraktion
+organization: afd-bundestagsfraktion
+title:
+  de: "Mailverteiler der AfD-Bundestagsfraktion möglicherweise eingesehen"
+  en: "Mailing lists of the AfD parliamentary group possibly viewed"
+summary:
+  de: >-
+    Unbekannte könnten Einblick in die Empfängerlisten der
+    Pressemitteilungen und Newsletter der AfD-Bundestagsfraktion
+    bekommen haben. Nach Angaben der Fraktion nutzten die Täter eine
+    Sicherheitslücke beim Versanddienstleister CleverReach. Die Fraktion
+    informierte Journalisten und andere Empfänger per E-Mail.
+  en: >-
+    Unknown parties may have viewed the recipient lists for press
+    releases and newsletters of the AfD parliamentary group in the
+    Bundestag. According to the group, the perpetrators used a
+    vulnerability at the mailing provider CleverReach. The group
+    informed journalists and other recipients by email.
+disclosedOn: "2026-12-26"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen sein könnten die E-Mail-Adressen auf den Verteilern.
+    en: >-
+      The email addresses on the lists may be affected.
+related:
+  - organization: cleverreach
+    role: supplier
+sources:
+  - title: "AfD-Mailverteiler möglicherweise von Datenleck betroffen – Fraktion warnt ihre Kontakte"
+    publisher: "WELT"
+    url: https://www.welt.de/politik/deutschland/article6b2fd49563317b0431e5b05f/sicherheitsvorfall-afd-mailverteiler-moeglicherweise-von-datenleck-betroffen-fraktion-warnt-ihre-kontakte.html
+    kind: media
+    publishedOn: "2026-12-26"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

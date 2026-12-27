@@ -1,0 +1,52 @@
+id: 2026-12-24-nospamproxy
+organization: nospamproxy
+title:
+  de: "Unbefugter Zugriff auf die Infrastruktur der NoSpamProxy Cloud"
+  en: "Unauthorized access to the NoSpamProxy Cloud infrastructure"
+summary:
+  de: >-
+    Ein Angreifer verschaffte sich über eine Sicherheitslücke in einer
+    Komponente lesenden Zugriff auf die Betriebsinfrastruktur der
+    NoSpamProxy Cloud. Der Zugriff bestand nach Angaben des Anbieters
+    vom 22. bis zum 23. Dezember 2026. Der Angreifer hatte
+    möglicherweise Zugriff auf Zertifikate, mit denen sich der Dienst
+    gegenüber Microsoft 365 ausweist. NoSpamProxy hat sie widerrufen und
+    ersetzt.
+  en: >-
+    An attacker used a vulnerability in one component to gain read
+    access to the operating infrastructure of the NoSpamProxy Cloud.
+    According to the provider, the access lasted from 22 to 23 December
+    2026. The attacker may have had access to certificates the service
+    uses to authenticate to Microsoft 365. NoSpamProxy has revoked and
+    replaced them.
+disclosedOn: "2026-12-24"
+occurred:
+  from: "2026-12-22"
+  to: "2026-12-23"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      E-Mail-Inhalte waren nach Angaben des Anbieters nicht lesbar,
+      lokale Installationen sind nicht betroffen. Ob S/MIME-Zertifikate
+      aus laufenden Anforderungen abgeflossen sind, wird untersucht.
+    en: >-
+      According to the provider, email content was not readable and
+      local installations are not affected. Whether S/MIME certificates
+      from pending requests were taken is under investigation.
+sources:
+  - title: "Sicherheitsvorfall in der NoSpamProxy Cloud: Informationen zum aktuellen Stand"
+    publisher: "NoSpamProxy"
+    url: https://www.nospamproxy.de/de/sicherheitsvorfall-in-der-nospamproxy-cloud/
+    kind: organization
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-27"
+  - title: "Sicherheitsvorfälle bei NoSpamProxy und SEPPMail (zum 23.12.2026)"
+    publisher: "Borns IT- und Windows-Blog"
+    url: https://borncity.com/blog/2026/12/24/sicherheitsvorfaelle-bei-nospamproxy-und-seppmail-zum-23-12-2026/
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

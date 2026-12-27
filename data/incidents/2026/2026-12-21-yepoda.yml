@@ -1,0 +1,41 @@
+id: 2026-12-21-yepoda
+organization: yepoda
+title:
+  de: "Bestelldaten von Yepoda-Kunden über Yotpo heruntergeladen"
+  en: "Order data of Yepoda customers downloaded via Yotpo"
+summary:
+  de: >-
+    Bei dem Angriff auf den Dienstleister Yotpo wurden auch Daten von
+    Kunden der Kosmetikmarke Yepoda heruntergeladen. Laut brechas.es
+    informierte Yepoda seine Kundschaft am 21. Dezember 2026 per E-Mail.
+    Betroffen sind Namen, E-Mail-Adressen und bestellte Produkte, teils
+    auch Telefonnummern.
+  en: >-
+    In the attack on the provider Yotpo, data of customers of the
+    cosmetics brand Yepoda was also downloaded. According to brechas.es,
+    Yepoda informed its customers by email on 21 December 2026. Names,
+    email addresses and ordered products are affected, in some cases
+    also telephone numbers.
+disclosedOn: "2026-12-21"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Zahlungsdaten und Passwörter sind nach Angaben des Unternehmens
+      nicht betroffen. Eine Zahl der Betroffenen nennt es nicht.
+    en: >-
+      According to the company, payment data and passwords are not
+      affected. It does not state how many customers are affected.
+related:
+  - organization: yotpo
+    role: supplier
+sources:
+  - title: "Yepoda: brecha de seguridad (dic. 2026) y qué hacer"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/yepoda-2026-12-21/
+    kind: media
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

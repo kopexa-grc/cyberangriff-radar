@@ -1,0 +1,45 @@
+id: 2026-12-25-ccc-veranstaltungsgesellschaft
+organization: ccc-veranstaltungsgesellschaft
+title:
+  de: "Ticketsystem des CCC für falsche Warnmails missbraucht"
+  en: "CCC ticket system abused to send false warning emails"
+summary:
+  de: >-
+    Unbekannte nutzten am 25. Dezember 2026 das Ticketsystem der Chaos
+    Computer Club Veranstaltungsgesellschaft, um E-Mails zu versenden,
+    die zum Fernbleiben vom Kongress 40C3 aufforderten. Der Zugriff lief
+    über einen ungeschützten API-Endpunkt und wurde nach 18 Minuten
+    unterbunden. 5.144 E-Mail-Adressen wurden angeschrieben, der Versand
+    von weiteren 82.849 E-Mails wurde verhindert.
+  en: >-
+    On 25 December 2026, unknown parties used the ticket system of the
+    Chaos Computer Club's event company to send emails urging recipients
+    to stay away from the 40C3 congress. Access ran through an
+    unprotected API endpoint and was stopped after 18 minutes. 5,144
+    email addresses were contacted, and a further 82,849 emails were
+    prevented from being sent.
+disclosedOn: "2026-12-25"
+occurred:
+  from: "2026-12-25"
+attackTypes: [unauthorized-access]
+vector: misconfiguration
+status: confirmed
+impact:
+  dataExfiltrated: false
+  note:
+    de: >-
+      Ein Zugriff auf Kommunikationsinhalte oder E-Mail-Adressen war
+      nach dem Stand vom 26. Dezember 2026 nicht möglich. Der Endpunkt
+      dient laut CCC nur dem Senden.
+    en: >-
+      As of 26 December 2026, access to message content or email
+      addresses was not possible. According to the CCC, the endpoint is
+      for sending only.
+sources:
+  - title: "Massenhafter unautorisierter Versand über E-Mail-System zur Koordination von Veranstaltungen"
+    publisher: "Chaos Computer Club"
+    url: https://www.ccc.de/disclosure/2026-12-25-request-tracker-incident
+    kind: organization
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

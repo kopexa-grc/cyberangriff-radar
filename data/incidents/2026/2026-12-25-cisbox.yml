@@ -1,0 +1,63 @@
+id: 2026-12-25-cisbox
+organization: cisbox
+title:
+  de: "Zahlungsplattform konfipay nach Sicherheitsvorfall abgeschaltet"
+  en: "Payment platform konfipay taken offline after security incident"
+summary:
+  de: >-
+    Die Zahlungsplattform konfipay der cisbox GmbH ist nach einem
+    Sicherheitsvorfall nicht verfügbar. Das meldet der Betreiber seit
+    dem 25. Dezember 2026 auf seiner Statusseite. Laut einer
+    Kundenmitteilung, aus der Borns IT- und Windows-Blog berichtet,
+    hatten Unbefugte ab dem 17. Dezember Zugriff auf Teile der
+    Plattform, riefen Daten ab und reichten in Einzelfällen nicht
+    autorisierte Zahlungen ein. cisbox stuft die hinterlegten
+    EBICS-Zugänge demnach als kompromittiert ein.
+  en: >-
+    The payment platform konfipay operated by cisbox GmbH is unavailable
+    after a security incident, the operator has stated on its status
+    page since 25 December 2026. According to a customer notice reported
+    by Borns IT- und Windows-Blog, unauthorized parties had access to
+    parts of the platform from 17 December, retrieved data and in
+    individual cases submitted unauthorized payments. The notice says
+    cisbox regards the stored EBICS access credentials as compromised.
+disclosedOn: "2026-12-25"
+occurred:
+  from: "2026-12-17"
+  to: "2026-12-23"
+attackTypes: [unauthorized-access, data-breach, fraud]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen sind laut der Kundenmitteilung Namen und E-Mail-Adressen
+      von Benutzern, Bankverbindungen und EBICS-Zugänge, möglicherweise
+      auch Zahlungsdaten. Die Statusseite nennt diese Einzelheiten
+      nicht. Die Zahl der betroffenen Unternehmen ist nicht bekannt.
+    en: >-
+      According to the customer notice, user names and email addresses,
+      bank details and EBICS access credentials are affected, possibly
+      also payment data. The status page does not give these details.
+      The number of affected companies is not known.
+sources:
+  - title: "konfipay Status: Sicherheitsvorfall – konfipay derzeit nicht verfügbar"
+    publisher: "cisbox GmbH"
+    url: https://status.konfipay.de/
+    kind: organization
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-27"
+  - title: "Sicherheits-News – Sammelbeitrag zum 26.12.2026"
+    publisher: "Borns IT- und Windows-Blog"
+    url: https://borncity.com/blog/2026/12/26/sicherheits-news-sammelbeitrag-zum-26-12-2026/
+    kind: media
+    publishedOn: "2026-12-26"
+    accessedOn: "2026-12-27"
+  - title: "konfipay offline: Konten und EBICS-Zugänge prüfen"
+    publisher: "S-EDV"
+    url: https://s-edv.com/news/konfipay-sicherheitsvorfall-dezember-2026-ebics-konten-pruefen
+    kind: media
+    publishedOn: "2026-12-26"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"

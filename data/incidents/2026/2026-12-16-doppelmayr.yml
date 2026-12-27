@@ -10,36 +10,37 @@ summary:
     wurden die internen Systeme vorsorglich vom Internet getrennt und die
     Website vorübergehend abgeschaltet. Fertigung, Kundendienst und
     Notfallhotline seien weiterhin verfügbar, Kundenanlagen nicht betroffen.
-    Welche Daten betroffen sein könnten, werde mit externen
-    Sicherheitsexperten untersucht.
+    Am 23. Dezember 2026 teilte Doppelmayr mit, dass Unbefugte Daten kopiert
+    haben. Betroffen sein können Personen, die eine Anfrage gestellt, einen
+    Newsletter abonniert oder eine Kommunikationsplattform genutzt haben.
   en: >-
     On 16 December 2026, Doppelmayr confirmed to VOL.AT a cyberattack during
     the night before. According to the company, the internal systems were
     disconnected from the internet as a precaution and the website was
     temporarily taken offline. Manufacturing, customer service and the
     emergency hotline remain available, and customer installations are not
-    affected. Which data may be affected is being investigated with external
-    security experts.
+    affected. On 23 December 2026, Doppelmayr stated that unauthorized parties
+    had copied data. People who sent an enquiry, subscribed to a newsletter or
+    used a communication platform may be affected.
 disclosedOn: "2026-12-16"
 occurred:
   from: "2026-12-15"
   to: "2026-12-16"
-attackTypes: [other]
+attackTypes: [unauthorized-access, data-breach]
 status: reported
 impact:
+  dataExfiltrated: true
   note:
     de: >-
-      Art des Angriffs, Täter und Datenabfluss nennt die Quelle nicht; das
-      Unternehmen hatte noch keinen Zeitplan für die Wiederherstellung aller
-      Systeme. Die Aussagen des Unternehmens stammen aus einem Medienbericht
-      (Sprecherin des Unternehmens gegenüber VOL.AT); eine eigene Mitteilung
-      des Unternehmens war nicht abrufbar.
+      Kopiert worden sein können Namen, Telefonnummern, E-Mail-Adressen,
+      Geburtsdaten, Angaben zum Arbeitgeber und Inhalte von Nachrichten
+      sowie verschlüsselte Zugangsdaten. Eine Zahl der Betroffenen und
+      die Täter nennen die Quellen nicht.
     en: >-
-      The source does not state the type of attack, the perpetrators or any
-      data exfiltration; the company had no timeline for restoring all systems.
-      The company's statements come from a media report (company spokesperson
-      to VOL.AT); a statement published by the company itself could not be
-      accessed.
+      Names, telephone numbers, email addresses, dates of birth,
+      employer details and message contents as well as encrypted login
+      data may have been copied. The sources do not state the number of
+      people affected or the perpetrators.
 sources:
   - title: "Cyberangriff auf Doppelmayr: Website vorsorglich offline"
     publisher: VOL.AT
@@ -47,4 +48,10 @@ sources:
     kind: media
     publishedOn: "2026-12-16"
     accessedOn: "2026-12-20"
-reviewedAt: "2026-12-20"
+  - title: "Nach Cyberangriff: Doppelmayr meldet kopierte Kundendaten"
+    publisher: VOL.AT
+    url: https://www.vol.at/nach-cyberangriff-doppelmayr-meldet-datenleck/11695769
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-27"
