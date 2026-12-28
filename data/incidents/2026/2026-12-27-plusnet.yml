@@ -6,38 +6,47 @@ title:
 summary:
   de: >-
     Der Kölner Telekommunikationsanbieter Plusnet, eine Tochter von EnBW,
-    hat Kunden laut Borns IT- und Windows-Blog am 27. Dezember 2026 über
-    einen Cyberangriff informiert. Unbefugte griffen demnach auf Teile der
-    IT-Infrastruktur zu und entwendeten Kundendaten. Plusnet kann nicht
-    ausschließen, dass vertrauliche Zugangsinformationen für Zugriffe auf
-    die Infrastruktur von Kunden genutzt werden, und tauscht Passwörter und
-    Zugangsdaten aus.
+    hat Kunden am 27. Dezember 2026 über einen Cyberangriff informiert und
+    ihn am 28. Dezember auf seiner Website bestätigt. Unbefugte griffen
+    demnach auf Teile der IT-Infrastruktur zu und entwendeten Daten,
+    darunter Kundendaten. Der Zugriff ist laut Plusnet unterbunden, das One
+    Portal ist während der Untersuchung abgeschaltet, und das Unternehmen
+    hat Strafanzeige erstattet.
   en: >-
-    According to Borns IT- und Windows-Blog, the Cologne-based telecoms
-    provider Plusnet, a subsidiary of EnBW, informed customers of a
-    cyberattack on 27 December 2026. Unauthorised parties accessed parts of
-    its IT infrastructure and stole customer data, it says. Plusnet cannot
-    rule out that confidential access information will be used to access the
-    infrastructure of customers, and is replacing passwords and access
-    credentials.
+    The Cologne-based telecoms provider Plusnet, a subsidiary of EnBW,
+    informed customers of a cyberattack on 27 December 2026 and confirmed it
+    on its website on 28 December. Unauthorised parties accessed parts of
+    its IT infrastructure and stole data, including customer data, it says.
+    According to Plusnet, the access has been stopped, its One Portal is
+    switched off during the investigation, and it has filed a criminal
+    complaint.
 disclosedOn: "2026-12-27"
 attackTypes: [data-breach, unauthorized-access]
-status: reported
+status: confirmed
 impact:
   dataExfiltrated: true
   note:
     de: >-
       Zeitpunkt des Angriffs, Art der Daten und Zahl der Betroffenen nennt
-      das Schreiben laut den Berichten nicht. Die Behörden sind demnach
-      informiert. Laut Blogspan war das Kundenportal am 27. Dezember nicht
-      erreichbar; ob das mit dem Angriff zusammenhängt, ist offen.
+      Plusnet nicht. In der Kundenmail schließt das Unternehmen laut Borns
+      IT- und Windows-Blog nicht aus, dass vertrauliche
+      Zugangsinformationen für Zugriffe auf die Infrastruktur von Kunden
+      genutzt werden. Größere Ausfälle bei Internet und Telefonie gab es
+      nach Angaben von Plusnet nicht.
     en: >-
-      According to the reports, the letter does not state when the attack
-      took place, what kind of data was taken or how many are affected. The
-      authorities have been informed, it says. According to Blogspan, the
-      customer portal was unavailable on 27 December; whether this is
-      related to the attack is unclear.
+      Plusnet does not state when the attack took place, what kind of data
+      was taken or how many are affected. According to Borns IT- und
+      Windows-Blog, the company says in its email to customers that it
+      cannot rule out confidential access information being used to access
+      the infrastructure of customers. According to Plusnet, there were no
+      major internet or phone outages.
 sources:
+  - title: "IT-Sicherheitsvorfall bei Plusnet: Informationen für unsere Kunden und Partner"
+    publisher: "Plusnet"
+    url: https://www.plusnet.de/blog/2026/12/aktueller-sicherheitsvorfall
+    kind: organization
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
   - title: "Sicherheitsvorfall/Datenabfluss bei Plusnet (Dez. 2026)"
     publisher: "Borns IT- und Windows-Blog"
     url: https://borncity.com/blog/2026/12/27/sicherheitsvorfall-datenabfluss-bei-plusnet/
@@ -50,4 +59,5 @@ sources:
     kind: media
     publishedOn: "2026-12-27"
     accessedOn: "2026-12-28"
+blog: plusnet-cyberangriff-zugangsdaten-tauschen
 reviewedAt: "2026-12-28"
