@@ -1,0 +1,46 @@
+id: 2026-12-24-coupler-io
+organization: coupler-io
+title:
+  de: "Gespeicherte Zugangsdaten beim Datendienst Coupler.io abgegriffen"
+  en: "Stored credentials accessed at the data service Coupler.io"
+summary:
+  de: >-
+    Der Datenintegrationsdienst Coupler.io wurde nach eigenen Angaben am 21.
+    Dezember 2026 angegriffen. Der Angreifer nutzte Schwachstellen in der
+    Datentransformation aus und griff auf gespeicherte Verbindungsdaten
+    sowie einige Kundendaten zu. Das Unternehmen geht davon aus, dass
+    autonome KI-Agenten eingesetzt wurden, und fordert Kunden auf, alle
+    hinterlegten Zugangsdaten zu ersetzen.
+  en: >-
+    The data integration service Coupler.io was attacked on 21 December
+    2026, according to the company. The attacker exploited weaknesses in the
+    data transformation pipeline and accessed stored connection details and
+    some customer data. The company believes that autonomous AI agents were
+    used and asks customers to replace all stored credentials.
+disclosedOn: "2026-12-24"
+occurred:
+  from: "2026-12-21"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Coupler.io schätzt, dass etwa 15 Prozent der registrierten
+      Organisationen betroffen sind, die meisten mit Kontodaten wie
+      E-Mail-Adressen. Bei etwa 1,5 Prozent können gespeicherte Zugangsdaten
+      oder Daten betroffen sein.
+    en: >-
+      Coupler.io estimates that about 15 per cent of registered
+      organisations are affected, most of them with account information such
+      as email addresses. For about 1.5 per cent, stored credentials or data
+      may be affected.
+sources:
+  - title: "Security Incident December 2026 Update"
+    publisher: "Coupler.io"
+    url: https://blog.coupler.io/security-incident-dec-2026/
+    kind: organization
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

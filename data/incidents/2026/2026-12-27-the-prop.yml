@@ -1,0 +1,39 @@
+id: 2026-12-27-the-prop
+organization: the-prop
+title:
+  de: "Kunden- und Beschäftigtendaten beim Requisitenverleih The Prop abgeflossen"
+  en: "Customer and staff data leaked at prop rental company The Prop"
+summary:
+  de: >-
+    Der südkoreanische Requisitenverleih The Prop, der Film- und
+    Fernsehproduktionen beliefert, informierte ab dem 27. Dezember 2026 auf
+    seiner Website über einen Datenabfluss. Nach Angaben des Unternehmens
+    griffen Unbefugte am 21. Dezember rund fünf Minuten lang auf das
+    Verleihsystem zu, dessen Sicherheitseinstellungen teils unzureichend
+    waren. Abgeflossen sind Namen, Telefonnummern und Verleihdaten von
+    Kunden sowie Namen, Anwesenheitszeiten und Dienstpläne von
+    Beschäftigten.
+  en: >-
+    The South Korean prop rental company The Prop, which supplies film and
+    television productions, gave notice of a data leak on its website from
+    27 December 2026. According to the company, unauthorised parties
+    accessed its rental management system for about five minutes on 21
+    December, as some security settings were inadequate. Names, phone
+    numbers and rental details of customers were leaked, as well as names,
+    attendance records and work schedules of staff.
+disclosedOn: "2026-12-27"
+occurred:
+  from: "2026-12-21"
+attackTypes: [data-breach, unauthorized-access]
+vector: misconfiguration
+status: reported
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "영화·드라마 소품 렌탈업체 더프롭 해킹…고객정보에 근무자 출근기록·근무표까지 유출"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210536
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

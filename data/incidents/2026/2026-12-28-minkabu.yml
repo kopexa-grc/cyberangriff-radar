@@ -1,0 +1,45 @@
+id: 2026-12-28-minkabu
+organization: minkabu
+title:
+  de: "Rund 280.000 Zugangsdaten bei Minkabu abgeflossen"
+  en: "Around 280,000 login credentials leaked at Minkabu"
+summary:
+  de: >-
+    Der japanische Finanzinformationsanbieter Minkabu The Infonoid teilte am
+    28. Dezember 2026 mit, dass Dritte unbefugt auf einen Datenbankserver
+    seiner Finanzinformationsdienste für Firmenkunden zugegriffen haben.
+    Nach Angaben des Unternehmens sind Kennungen und Passwörter für den
+    Abruf von Informationen zum Devisen- und Warenterminhandel abgeflossen.
+    Auch Namen und E-Mail-Adressen wurden eingesehen. Festgestellt wurde der
+    Zugriff am 21. Dezember.
+  en: >-
+    The Japanese financial information provider Minkabu The Infonoid stated
+    on 28 December 2026 that a third party had gained unauthorised access to
+    a database server of its financial information services for corporate
+    clients. According to the company, IDs and passwords used to view
+    information on foreign exchange and commodity futures trading were
+    leaked. Names and email addresses were also viewed. The access was
+    detected on 21 December.
+disclosedOn: "2026-12-28"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind rund 280.000 Kombinationen aus Kennung und Passwort,
+      rund 2.300 Namen und rund 120 E-Mail-Adressen, Überschneidungen sind
+      möglich. Zugangsdaten zu Konten bei Finanzinstituten gehören nicht
+      dazu.
+    en: >-
+      Around 280,000 pairs of ID and password, around 2,300 names and around
+      120 email addresses are affected, and overlaps are possible. Login
+      credentials for accounts at financial institutions are not included.
+sources:
+  - title: "ミンカブにサイバー攻撃、FX・商品先物の情報閲覧用ID・パスワード約28万件が漏洩"
+    publisher: "セキュリティ対策Lab"
+    url: https://rocket-boys.co.jp/security-measures-lab/minkabu-fx-commodity-futures-id-password-leak-280000-20261228/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

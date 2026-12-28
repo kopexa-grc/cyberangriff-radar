@@ -1,0 +1,38 @@
+id: 2026-12-28-kyobo-securities
+organization: kyobo-securities
+title:
+  de: "Daten von 992 Kunden und Beschäftigten bei Kyobo Securities abgeflossen"
+  en: "Data of 992 customers and employees leaked at Kyobo Securities"
+summary:
+  de: >-
+    Beim südkoreanischen Wertpapierhaus Kyobo Securities sind
+    personenbezogene Daten von 857 Kunden und 135 Beschäftigten abgeflossen,
+    wie am 28. Dezember 2026 bekannt wurde. Nach Angaben des Unternehmens
+    griff eine externe IP-Adresse am 25. Dezember ab 1:54 Uhr wiederholt auf
+    eine Abfragefunktion der Website zu, die ohne Anmeldung nutzbar war. Zu
+    den Kundendaten gehören Kennungen, Namen, Telefonnummern, Anschriften,
+    E-Mail-Adressen, Kontonamen und verschlüsselte Identifikationsnummern.
+  en: >-
+    Personal data of 857 customers and 135 employees was leaked at the South
+    Korean brokerage Kyobo Securities, as became known on 28 December 2026.
+    According to the company, an external IP address repeatedly accessed a
+    website query function that could be used without logging in, starting
+    at 1:54 a.m. on 25 December. The customer data includes IDs, names,
+    phone numbers, addresses, email addresses, account names and encrypted
+    identification numbers.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-25"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 992
+  dataExfiltrated: true
+sources:
+  - title: "교보증권도 해킹…비로그인 조회 서비스 통해 고객·임직원 992명 개인정보 유출"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210565
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

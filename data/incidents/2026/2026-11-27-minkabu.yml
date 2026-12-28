@@ -1,0 +1,42 @@
+id: 2026-11-27-minkabu
+organization: minkabu
+title:
+  de: "Mitgliederdaten von „Minkabu Asset Planner“ abgeflossen"
+  en: "Member data of Minkabu Asset Planner leaked"
+summary:
+  de: >-
+    Der japanische Finanzinformationsanbieter Minkabu The Infonoid machte am
+    27. November 2026 einen unbefugten Zugriff auf Dienste wie die
+    Vermögensverwaltung „Minkabu Asset Planner“ öffentlich. Am 4. Dezember
+    teilte das Unternehmen mit, dass Daten von 152.924 Mitgliedern
+    abgeflossen sind, darunter auch von ehemaligen. Ausgenutzt wurde eine
+    Schwachstelle in der Software eines externen Anbieters.
+  en: >-
+    The Japanese financial information provider Minkabu The Infonoid
+    disclosed on 27 November 2026 unauthorised access to services including
+    its asset management service Minkabu Asset Planner. On 4 December, the
+    company stated that data of 152,924 members, including former members,
+    had been leaked. A vulnerability in software from an external vendor was
+    exploited.
+disclosedOn: "2026-11-27"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  peopleAffected: 152924
+  dataExfiltrated: true
+  note:
+    de: >-
+      Bei einem Teil der Mitglieder flossen auch Vermögenswerte, Buchgewinne
+      und -verluste sowie Namen verknüpfter Finanzinstitute ab.
+    en: >-
+      For some members, asset values, unrealised gains and losses and the
+      names of linked financial institutions were also leaked.
+sources:
+  - title: "ミンカブにサイバー攻撃、FX・商品先物の情報閲覧用ID・パスワード約28万件が漏洩"
+    publisher: "セキュリティ対策Lab"
+    url: https://rocket-boys.co.jp/security-measures-lab/minkabu-fx-commodity-futures-id-password-leak-280000-20261228/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

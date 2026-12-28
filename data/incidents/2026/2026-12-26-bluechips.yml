@@ -1,0 +1,52 @@
+id: 2026-12-26-bluechips
+organization: bluechips
+title:
+  de: "Mehrfache unbefugte Zugriffe auf Bluechips-Plattform GiftCoin"
+  en: "Repeated unauthorised access to Bluechips platform GiftCoin"
+summary:
+  de: >-
+    Das südkoreanische Unternehmen Bluechips, Betreiber der Prepaid- und
+    Geschenkkartenplattform GiftCoin für Cafés und Restaurants, machte am
+    26. Dezember 2026 drei unbefugte Zugriffe seit September 2025
+    öffentlich. Am 8. November 2026 wurde über ein altes Administratorkonto
+    eine Datei mit Transaktionen heruntergeladen, am 23. Dezember wurden
+    Mitglieder- und Filialdaten über Suchfunktionen abgegriffen. Betroffen
+    sind unter anderem E-Mail-Adressen, Telefonnummern, Transaktionsdaten
+    und verschlüsselte private Schlüssel von Filialen.
+  en: >-
+    The South Korean company Bluechips, operator of the prepayment and gift
+    card platform GiftCoin for cafés and restaurants, disclosed on 26
+    December 2026 three instances of unauthorised access since September
+    2025. On 8 November 2026, a transaction file was downloaded via an old
+    administrator account, and on 23 December member and store data was
+    taken through search functions. The data affected includes email
+    addresses, phone numbers, transaction data and encrypted private keys of
+    stores.
+disclosedOn: "2026-12-26"
+occurred:
+  from: "2025-09-30"
+  to: "2026-12-23"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen geht von rund 1.435 betroffenen Mitgliedern im
+      November und bis zu rund 930 im Dezember aus. Beim ersten Vorfall am
+      30. September 2025 meldeten sich Unbefugte bei fünf Konten an, der
+      Umfang abgeflossener Daten ließ sich mangels Protokollen nicht
+      feststellen.
+    en: >-
+      The company estimates around 1,435 affected members in November and up
+      to around 930 in December. In the first incident on 30 September 2025,
+      unauthorised parties logged in to five accounts, and the extent of any
+      data leak could not be determined for lack of logs.
+sources:
+  - title: "블루칩스 기프트코인, 1년 넘게 세 차례 침해…회원 거래내역·매장 비밀키 유출"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210534
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

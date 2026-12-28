@@ -1,0 +1,34 @@
+id: 2026-12-17-webzen
+organization: webzen
+title:
+  de: "Spielerdaten des Mobilspiels „MU Monarch“ von Webzen entwendet"
+  en: "Player data of Webzen's mobile game MU Monarch taken"
+summary:
+  de: >-
+    Beim südkoreanischen Spieleanbieter Webzen wurden am 17. Dezember 2026
+    auffällige Zugriffe auf einen Verwaltungsserver des Mobilspiels „MU
+    Monarch“ entdeckt. Die Untersuchung ergab, dass Angreifer eine
+    Schwachstelle ausnutzten und Daten entwendeten. Dazu gehören interne
+    Kontonummern, Angaben zu Spielfiguren, Aufladebeträge, Käufe und
+    Zugriffsprotokolle sowie bei einem Teil der Nutzer IP-Adressen.
+  en: >-
+    At the South Korean game publisher Webzen, abnormal access to an
+    administration server of the mobile game MU Monarch was discovered on 17
+    December 2026. The investigation found that attackers had exploited a
+    vulnerability and taken data. This includes internal account numbers,
+    character information, top-up amounts, purchases and access logs, as
+    well as IP addresses for some users.
+disclosedOn: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "[단독] 게임사 웹젠, ‘뮤 모나크’ 이어 글로벌 ‘뮤 온라인’도 해킹…계정 아이디·이메일 유출 확인"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210538
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

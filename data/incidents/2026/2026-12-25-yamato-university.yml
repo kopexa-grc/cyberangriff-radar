@@ -1,0 +1,48 @@
+id: 2026-12-25-yamato-university
+organization: yamato-university
+title:
+  de: "Angriff auf Einschreibesystem eines Dienstleisters der Yamato University"
+  en: "Attack on enrolment system of a Yamato University service provider"
+summary:
+  de: >-
+    Die japanische Yamato University in Suita (Präfektur Osaka) teilte am
+    25. Dezember 2026 mit, dass Dritte unbefugt auf das System eines
+    Dienstleisters für das Einschreibeverfahren zugegriffen haben. Namen,
+    Anschriften und E-Mail-Adressen von Bewerbern des laufenden Jahres
+    könnten abgeflossen sein. Der Dienstleister, den die Hochschule nicht
+    nennt, unterband den Zugriff und meldete, dass seit dem 24. Dezember um
+    14 Uhr keine Daten mehr abgeflossen seien.
+  en: >-
+    The Japanese Yamato University in Suita, Osaka Prefecture, stated on 25
+    December 2026 that a third party had gained unauthorised access to the
+    system of a service provider handling its enrolment procedure. Names,
+    addresses and email addresses of this year's applicants may have been
+    leaked. The provider, which the university does not name, blocked the
+    access and reported that no data had been leaked since 2 p.m. on 24
+    December.
+disclosedOn: "2026-12-25"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Zwei weitere Einrichtungen desselben Schulträgers, die
+      Hakuho-Kurzzeithochschule der Yamato University und die Nishiyamato
+      Gakuen Mittel- und Oberschule, meldeten am selben Tag ebenfalls
+      unbefugte Zugriffe auf externe Bewerbungssysteme. Ob es sich um
+      dasselbe System handelt, ist nicht bekannt.
+    en: >-
+      Two other institutions of the same school operator, the Hakuho junior
+      college of Yamato University and Nishiyamato Gakuen Junior and Senior
+      High School, also reported unauthorised access to external application
+      systems on the same day. Whether the same system is involved is not
+      known.
+sources:
+  - title: "大和大学、入学手続システムへのサイバー攻撃で出願者の個人情報漏洩の恐れ 西大和学園の関連校も被害公表"
+    publisher: "セキュリティ対策Lab"
+    url: https://rocket-boys.co.jp/security-measures-lab/yamato-university-admission-system-cyberattack-data-breach-20261225/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

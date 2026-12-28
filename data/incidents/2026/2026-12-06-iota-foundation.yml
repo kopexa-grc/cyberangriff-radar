@@ -1,0 +1,45 @@
+id: 2026-12-06-iota-foundation
+organization: iota-foundation
+title:
+  de: "Zwei Schwachstellen in der IOTA EVM ausgenutzt"
+  en: "Two vulnerabilities in the IOTA EVM exploited"
+summary:
+  de: >-
+    Zwischen dem 5. und 6. Dezember 2026 nutzten Angreifer nach Angaben der
+    IOTA Foundation zwei Schwachstellen in der Software der Blockchain IOTA
+    EVM aus. Dabei wurden gefälschte Übertragungen über 312.227,76 USDT
+    erzeugt und rund 8,63 Millionen IOTA aus einer Reserve entwendet. Die
+    Stiftung hielt das Netzwerk am 6. Dezember an. Die Verluste sollen
+    vollständig ausgeglichen werden.
+  en: >-
+    Between 5 and 6 December 2026, attackers exploited two vulnerabilities
+    in the software of the IOTA EVM blockchain, according to the IOTA
+    Foundation. Forged transfers totalling 312,227.76 USDT were generated
+    and around 8.63 million IOTA were taken from a reserve. The foundation
+    halted the network on 6 December. The losses are to be covered in full.
+disclosedOn: "2026-12-06"
+occurred:
+  from: "2026-12-05"
+  to: "2026-12-06"
+attackTypes: [other]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Guthaben auf Nutzerkonten wurden laut der Stiftung nicht verändert.
+      Das Netzwerk ist seit dem 18. Dezember nur noch für Auszahlungen in
+      Betrieb und wird am 31. Januar 2027 abgeschaltet.
+    en: >-
+      According to the foundation, balances on user accounts were not
+      altered. Since 18 December the network has been running for
+      withdrawals only, and it will be shut down on 31 January 2027.
+sources:
+  - title: "IOTA EVM Sunset: Incident Report and Withdrawal Guide"
+    publisher: "IOTA Foundation"
+    url: https://blog.iota.org/iota-evm-sunset/
+    kind: organization
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

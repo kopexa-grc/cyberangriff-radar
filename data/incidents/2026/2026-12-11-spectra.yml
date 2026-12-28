@@ -1,0 +1,49 @@
+id: 2026-12-11-spectra
+organization: spectra
+title:
+  de: "Angriff auf Beratungssoftware-Anbieter Spectra betrifft Kunden mehrerer Firmen"
+  en: "Attack on customer service software vendor Spectra affects several firms' customers"
+summary:
+  de: >-
+    Der südkoreanische Anbieter von Kundenservice-Software Spectra stellte
+    am 2. Dezember 2026 einen unbefugten Zugriff auf seine Server fest und
+    meldete ihn der Behörde KISA. Am 11. Dezember informierte der
+    Haushaltsgeräteverleiher Kyowon Wells, dass verschlüsselte Namen von
+    Kunden seines KakaoTalk-Chats abgeflossen sein könnten. Beim Portal
+    Nate, das ebenfalls das System von Spectra nutzt, flossen laut dem
+    Bericht E-Mail-Adressen von Kunden ab.
+  en: >-
+    The South Korean customer service software vendor Spectra detected
+    unauthorised access to its servers on 2 December 2026 and reported it to
+    the agency KISA. On 11 December, the home appliance rental company
+    Kyowon Wells gave notice that encrypted names of customers who used its
+    KakaoTalk chat may have been leaked. At the portal Nate, which also uses
+    Spectra's system, customer email addresses were leaked according to the
+    report.
+disclosedOn: "2026-12-11"
+attackTypes: [unauthorized-access, supply-chain]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Kundenunternehmen und Personen steht nicht
+      fest. Ein Angriff auf eigene Systeme von Kyowon Wells oder auf die
+      Plattform von Kakao war nicht festgestellt.
+    en: >-
+      The number of client companies and people affected has not been
+      determined. No attack on Kyowon Wells' own systems or on the Kakao
+      platform had been found.
+related:
+  - organization: kyowon-wells
+    role: customer
+  - organization: nate
+    role: customer
+sources:
+  - title: "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210529
+    kind: media
+    publishedOn: "2026-12-27"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

@@ -1,0 +1,58 @@
+id: 2026-12-24-tmaxtibero
+organization: tmaxtibero
+title:
+  de: "Unbefugte Datenbankabfragen im internen System von TmaxTibero"
+  en: "Unauthorised database queries in TmaxTibero's internal system"
+summary:
+  de: >-
+    Der südkoreanische Datenbankanbieter TmaxTibero informierte am 24.
+    Dezember 2026 über unbefugte Datenbankabfragen in seinem internen
+    Arbeitssystem GTIMS. Als Beginn gilt der 21. Dezember gegen 23:03 Uhr,
+    genutzt wurde die Suchfunktion eines Webdienstes. Namen,
+    Personalnummern, dienstliche E-Mail-Adressen, Mobilfunknummern und
+    Passwörter von Beschäftigten und Partnerunternehmen könnten abgeflossen
+    sein.
+  en: >-
+    The South Korean database vendor TmaxTibero gave notice on 24 December
+    2026 of unauthorised database queries in its internal work system GTIMS.
+    The start is put at around 11:03 p.m. on 21 December, and the search
+    function of a web service was used. Names, employee numbers, work email
+    addresses, mobile phone numbers and passwords of employees and partner
+    companies may have been leaked.
+disclosedOn: "2026-12-24"
+occurred:
+  from: "2026-12-21"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Der Softwareanbieter TmaxSoft meldete am selben Tag einen Vorfall mit
+      gleichem Zeitpunkt, gleicher Methode und gleichen Datenarten im System
+      eines nicht genannten verbundenen Unternehmens. Dass es derselbe
+      Vorfall ist, wurde nicht offiziell bestätigt. Produkte und
+      Kundensysteme sind laut TmaxTibero nicht betroffen, ein tatsächlicher
+      Datenabfluss war nicht bestätigt.
+    en: >-
+      On the same day, the software vendor TmaxSoft reported an incident
+      with the same time, method and data types in the system of an unnamed
+      affiliate. It has not been officially confirmed that this is the same
+      incident. According to TmaxTibero, products and customer systems are
+      not affected, and an actual data leak had not been confirmed.
+related:
+  - organization: tmaxsoft
+    role: partner
+sources:
+  - title: "티맥스티베로·티맥스소프트 개인정보 유출 가능성…관계사 시스템 침해 여파 주목"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210531
+    kind: media
+    publishedOn: "2026-12-27"
+    accessedOn: "2026-12-28"
+  - title: "티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210530
+    kind: media
+    publishedOn: "2026-12-27"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

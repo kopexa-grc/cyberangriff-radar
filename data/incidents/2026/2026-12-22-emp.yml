@@ -1,0 +1,39 @@
+id: 2026-12-22-emp
+organization: emp
+title:
+  de: "Unbefugter Zugriff auf Kundendaten des Versandhändlers EMP"
+  en: "Unauthorised access to customer data of the mail-order retailer EMP"
+summary:
+  de: >-
+    Der Versandhändler EMP hat mitgeteilt, dass unbefugte Dritte kurzzeitig
+    Zugriff auf Kundendaten aus seinem System hatten. Betroffen sein können
+    Name, Adresse, E-Mail-Adresse, Telefonnummer sowie Bestelldaten mit
+    Zahlungs- und Versandart. Kunden, bei denen ein Datenabfluss
+    festgestellt wurde, hat EMP nach eigenen Angaben per E-Mail informiert.
+  en: >-
+    The German mail-order retailer EMP has announced that unauthorised third
+    parties briefly had access to customer data from its system. Names,
+    addresses, email addresses, telephone numbers and order data including
+    payment and shipping method may be affected. EMP says it has informed
+    customers for whom an outflow of data was established by email.
+disclosedOn: "2026-12-22"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      EMP schließt nicht aus, dass weitere Kunden betroffen sind. Zeitpunkt
+      und Zahl der Betroffenen nennt die Mitteilung nicht. Das Datum richtet
+      sich nach der Aufnahme in die Übersicht von KonBriefing.
+    en: >-
+      EMP does not rule out that further customers are affected. The notice
+      gives neither the time of the incident nor the number of people
+      affected. The date follows the listing in the KonBriefing overview.
+sources:
+  - title: "Datenschutz-Information"
+    publisher: "EMP"
+    url: https://www.emp.de/terms-datenschutz-information.html/
+    kind: organization
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

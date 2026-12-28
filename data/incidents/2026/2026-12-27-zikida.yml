@@ -1,0 +1,40 @@
+id: 2026-12-27-zikida
+organization: zikida
+title:
+  de: "Datenabfluss beim Datenschutzdienstleister ZIKIDA"
+  en: "Data leak at privacy services provider ZIKIDA"
+summary:
+  de: >-
+    Beim südkoreanischen Datenschutzdienstleister ZIKIDA sind
+    personenbezogene Daten abgeflossen, wie am 27. Dezember 2026 berichtet
+    wurde. Nach Angaben des Unternehmens griffen Unbefugte am 23. Dezember
+    gegen 2:15 Uhr auf ein in der Cloud betriebenes System zu. Betroffen
+    sind Namen, E-Mail-Adressen und Mobilfunknummern. ZIKIDA schaltete die
+    Systeme ab und sperrte den Zugriffsweg.
+  en: >-
+    Personal data was leaked at the South Korean privacy services provider
+    ZIKIDA, as reported on 27 December 2026. According to the company,
+    unauthorised parties accessed a system operated in the cloud at around
+    2:15 a.m. on 23 December. Names, email addresses and mobile phone
+    numbers are affected. ZIKIDA shut down the systems and blocked the
+    access route.
+disclosedOn: "2026-12-27"
+occurred:
+  from: "2026-12-23"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen wurde nicht veröffentlicht.
+    en: >-
+      The number of people affected was not disclosed.
+sources:
+  - title: "개인정보보호 서비스 기업마저 해킹…지키다, 고객 개인정보 유출"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210527
+    kind: media
+    publishedOn: "2026-12-27"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

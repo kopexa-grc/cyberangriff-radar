@@ -1,0 +1,46 @@
+id: 2026-12-27-noda-general-hospital
+organization: noda-general-hospital
+title:
+  de: "Störung der Fernbefundung im Noda General Hospital nach mutmaßlichem Zugriff"
+  en: "Remote imaging disruption at Noda General Hospital after suspected intrusion"
+summary:
+  de: >-
+    Das japanische Krankenhaus Noda General Hospital in Noda (Präfektur
+    Chiba) meldete am 27. Dezember 2026 eine Störung in einem Teil seines
+    Systems zur Fernbefundung von Bildaufnahmen. Als Ursache nennt es einen
+    mutmaßlichen unbefugten Zugriff durch Dritte. Beschäftigte hatten ein
+    gesperrtes Endgerät entdeckt, das Krankenhaus trennte das Gerät und
+    zugehörige Server vom Netz. Die ambulante und stationäre Versorgung lief
+    laut dem Bericht normal weiter.
+  en: >-
+    The Japanese hospital Noda General Hospital in Noda, Chiba Prefecture,
+    reported a disruption in part of its remote image reading system on 27
+    December 2026. It names suspected unauthorised access by a third party
+    as the cause. Staff had discovered a locked terminal, and the hospital
+    isolated the device and related servers. According to the report,
+    outpatient and inpatient care continued as normal.
+disclosedOn: "2026-12-27"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Nach Angaben des Krankenhauses waren auf dem betroffenen Endgerät
+      keine Patientendaten gespeichert. Spuren eines Eindringens in das
+      Kernnetz oder eines Datenabflusses waren zum Zeitpunkt der ersten
+      Meldung nicht festgestellt. Ob es sich um Ransomware handelt, wurde
+      nicht mitgeteilt.
+    en: >-
+      According to the hospital, no patient data was stored on the affected
+      terminal. At the time of the first notice, no traces of an intrusion
+      into the core network or of a data leak had been found. Whether
+      ransomware was involved was not disclosed.
+sources:
+  - title: "徳洲会の野田総合病院に不正アクセスの疑い、遠隔読影システムの端末がロック 外来・入院診療は通常通り"
+    publisher: "セキュリティ対策Lab"
+    url: https://rocket-boys.co.jp/security-measures-lab/noda-general-hospital-remote-imaging-unauthorized-access-20261227/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

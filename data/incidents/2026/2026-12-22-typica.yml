@@ -1,0 +1,51 @@
+id: 2026-12-22-typica
+organization: typica
+title:
+  de: "Kundendaten der Kaffeehandelsplattform TYPICA bei früherem Dienstleister abgeflossen"
+  en: "Customer data of coffee trading platform TYPICA leaked at former provider"
+summary:
+  de: >-
+    Die japanische Handelsplattform für Rohkaffee TYPICA informierte am 22.
+    Dezember 2026 über den Abfluss von 2.101 Kundendatensätzen. Angegriffen
+    wurde am 14. November der frühere IT-Dienstleister Agileware. Betroffen
+    sind Kunden, die die alte Plattform zwischen März 2021 und September
+    2023 nutzten. Zu den Daten gehören Namen, E-Mail-Adressen,
+    Telefonnummern, Geschäftsadressen und Umsatzsteuernummern.
+  en: >-
+    The Japanese green coffee trading platform TYPICA gave notice on 22
+    December 2026 that 2,101 customer records had been leaked. The attack on
+    14 November targeted its former IT provider Agileware. Customers who
+    used the old platform between March 2021 and September 2023 are
+    affected. The data includes names, email addresses, phone numbers,
+    business addresses and VAT numbers.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-11-14"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  recordsAffected: 2101
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut Agileware nutzten die Angreifer eine Schwachstelle in einem
+      öffentlich erreichbaren Testserver und entwendeten Zugangsdaten eines
+      internen Servers. TYPICA hatte zum Vertragsende im Juli die Löschung
+      der Daten verlangt, ein Teil war beim Dienstleister verblieben.
+    en: >-
+      According to Agileware, the attackers exploited a vulnerability in a
+      publicly accessible test server and stole credentials of an internal
+      server. TYPICA had requested deletion of the data when the contract
+      ended in July, but some of it had remained with the provider.
+related:
+  - organization: agileware
+    role: supplier
+sources:
+  - title: "글로벌 커피 거래 플랫폼 티피카, 고객정보 2,101건 유출…계약 종료된 위탁업체에 개인정보 남아 있었다"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210539
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

@@ -1,0 +1,47 @@
+id: 2026-12-28-dongwon-fnb
+organization: dongwon-fnb
+title:
+  de: "5.168 Telefonnummern von Kunden von Dongwon F&B bei Dienstleister abgeflossen"
+  en: "5,168 phone numbers of Dongwon F&B customers leaked at service provider"
+summary:
+  de: >-
+    Der südkoreanische Lebensmittelhersteller Dongwon F&B informierte am 28.
+    Dezember 2026 über einen Hackerangriff auf seinen
+    Callcenter-Dienstleister Matrix Cloud. Nach Angaben des Unternehmens
+    griffen Unbefugte am 25. Dezember auf einen Server des Dienstleisters zu
+    und riefen eine Liste von Aufzeichnungsdateien ab. Abgeflossen sind
+    5.168 Telefonnummern sowie Gesprächskennungen und Gesprächsdaten.
+  en: >-
+    The South Korean food manufacturer Dongwon F&B gave notice on 28
+    December 2026 of a hacking attack on its call centre provider Matrix
+    Cloud. According to the company, unauthorised parties accessed a server
+    of the provider on 25 December and retrieved a list of recording files.
+    A total of 5,168 phone numbers were leaked, along with call identifiers
+    and call dates.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-25"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  recordsAffected: 5168
+  dataExfiltrated: true
+  note:
+    de: >-
+      Ein Abfluss von Namen, Anschriften, Gesprächsinhalten oder
+      Tonaufnahmen war nicht festgestellt.
+    en: >-
+      No leak of names, addresses, conversation contents or audio recordings
+      had been found.
+related:
+  - organization: matrix-cloud
+    role: supplier
+sources:
+  - title: "동원F&B, 고객센터 위탁업체 해킹으로 고객 전화번호 5,168개 유출"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210564
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

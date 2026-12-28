@@ -1,0 +1,47 @@
+id: 2026-12-28-jetro
+organization: jetro
+title:
+  de: "Umfragedaten von 6.358 Unternehmen bei Dienstleister von JETRO abgeflossen"
+  en: "Survey data of 6,358 companies leaked at JETRO contractor"
+summary:
+  de: >-
+    Die japanische Außenhandelsorganisation JETRO teilte am 28. Dezember
+    2026 mit, dass Unbefugte zwischen dem 20. und 21. Dezember auf den
+    Server eines beauftragten Dienstleisters zugegriffen haben. Dieser
+    betreute eine Umfrage unter japanischen Unternehmen im Ausland.
+    Abgeflossen sind personenbezogene Daten von 29.122 Personen und
+    Umfrageantworten von 6.358 Unternehmen. Dazu zählen Namen, Funktionen,
+    Kontaktdaten, Passwörter für die Umfrageseite sowie Angaben zu Umsatz,
+    Standorten und Produkten.
+  en: >-
+    The Japan External Trade Organization (JETRO) stated on 28 December 2026
+    that unauthorised parties had accessed the server of a contractor
+    between 20 and 21 December. The contractor was handling a survey of
+    Japanese companies operating abroad. Personal data of 29,122 people and
+    survey responses from 6,358 companies were leaked. This includes names,
+    job titles, contact details, passwords for the survey site and
+    information on revenue, locations and products.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-20"
+  to: "2026-12-21"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  peopleAffected: 29122
+  dataExfiltrated: true
+  note:
+    de: >-
+      Den Namen des Dienstleisters und den Angriffsweg nannte JETRO nicht.
+    en: >-
+      JETRO did not disclose the contractor's name or the method of
+      intrusion.
+sources:
+  - title: "일본무역진흥기구 해킹, 6,358개 기업 경영정보 유출…한국 진출 기업 87곳도 조사 참여"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210560
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"
