@@ -1,0 +1,54 @@
+id: 2026-12-25-mit-system-kenkyusho
+organization: mit-system-kenkyusho
+title:
+  de: "Ransomware-Angriff auf Clouddienst trifft Tokyo Gas Facility Service"
+  en: "Ransomware attack on cloud service affects Tokyo Gas Facility Service"
+summary:
+  de: >-
+    Ein Teil der Server des Clouddienstes von MIT System Kenkyusho wurde
+    Ziel eines Ransomware-Angriffs, wie dessen Kunde Tokyo Gas Facility
+    Service am 25. Dezember 2026 mitteilte. Das japanische Unternehmen nutzt
+    den Dienst unter anderem für die Telefonannahme im Auftrag anderer
+    Firmen. Die Störung begann am 12. Dezember gegen 23 Uhr. Möglicherweise
+    sind Kundendaten der Auftraggeber wie Namen, Anschriften, Telefon- und
+    Kundennummern sowie Daten von Beschäftigten abgeflossen.
+  en: >-
+    Some servers of the cloud service of MIT System Kenkyusho were hit by a
+    ransomware attack, its customer Tokyo Gas Facility Service announced on
+    25 December 2026. The Japanese company uses the service for tasks
+    including telephone answering on behalf of other firms. The disruption
+    began at around 11 p.m. on 12 December. Customer data of the client
+    companies such as names, addresses, phone numbers and customer numbers,
+    as well as employee data, may have been leaked.
+disclosedOn: "2026-12-25"
+occurred:
+  from: "2026-12-12"
+attackTypes: [ransomware]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Tokyo Gas Facility Service nennt rund 650.000 Kundendatensätze und
+      rund 5.000 Datensätze von Beschäftigten, Tokyo Gas Network rund 4.000
+      Datensätze von Beschäftigten seiner Kunden. Ein Abfluss ist nicht
+      bestätigt. Eine eigene Mitteilung von MIT System Kenkyusho lag laut
+      Bericht nicht vor.
+    en: >-
+      Tokyo Gas Facility Service cites around 650,000 customer records and
+      around 5,000 employee records, Tokyo Gas Network around 4,000 records
+      of its customers' employees. A leak has not been confirmed. According
+      to the report, no statement by MIT System Kenkyusho itself was found.
+related:
+  - organization: tokyo-gas-facility-service
+    role: customer
+  - organization: tokyo-gas-network
+    role: customer
+sources:
+  - title: "東京ガスファシリティサービス、委託先へのランサム攻撃で個人情報約65万5千件流出の恐れ｜サイバーセキュリティ.com"
+    publisher: "サイバーセキュリティ.com"
+    url: https://cybersecurity-jp.com/news/121680
+    kind: media
+    publishedOn: "2026-12-27"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

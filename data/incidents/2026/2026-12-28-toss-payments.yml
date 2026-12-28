@@ -1,0 +1,36 @@
+id: 2026-12-28-toss-payments
+organization: toss-payments
+title:
+  de: "Unbefugte Abfrage von Zahlungsdaten bei Toss Payments"
+  en: "Unauthorized retrieval of payment data at Toss Payments"
+summary:
+  de: >-
+    Beim südkoreanischen Zahlungsdienstleister Toss Payments wurden am 24.
+    Dezember 2026 zwischen 8:09 und 9:10 Uhr Zahlungs- und Abrechnungsdaten
+    unbefugt abgefragt. Genutzt wurde dafür laut einem Bericht des
+    Fachmediums Digital Post der API-Schlüssel eines internen Testshops. Das
+    Unternehmen stellte den Vorfall erst am 26. Dezember fest. Ein
+    Zusammenhang mit einem Datenvorfall beim Mutterunternehmen Toss am
+    selben Tag ist nicht bestätigt.
+  en: >-
+    At the South Korean payment provider Toss Payments, payment and
+    settlement records were retrieved without authorization between 8:09 and
+    9:10 a.m. on 24 December 2026. According to a report by the trade outlet
+    Digital Post, the API key of an internal test shop was used. The company
+    only discovered the incident on 26 December. A connection with a data
+    incident at its parent company Toss on the same day has not been
+    confirmed.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-24"
+attackTypes: [unauthorized-access]
+vector: stolen-credentials
+status: reported
+sources:
+  - title: "토스 탈취, 토스페이먼츠 노출... 같은 날 두 번 뚫렸다 - 디지털포스트(PC사랑 AI 에디션)"
+    publisher: "Digital Post"
+    url: https://www.ilovepc.co.kr/news/articleView.html?idxno=61786
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

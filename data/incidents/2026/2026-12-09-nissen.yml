@@ -1,0 +1,51 @@
+id: 2026-12-09-nissen
+organization: nissen
+title:
+  de: "Abfluss von Kundendaten beim japanischen Versandhändler Nissen"
+  en: "Leak of customer data at Japanese mail-order retailer Nissen"
+summary:
+  de: >-
+    Der japanische Versandhändler Nissen informierte am 9. Dezember 2026
+    über einen unbefugten Zugriff auf seinen Onlineshop. Am 25. Dezember
+    bezifferte er die Zahl der Betroffenen auf 10.012. Angreifer
+    missbrauchten eine Funktion der Website; betroffen sind Kunden, die sie
+    vom 26. November bis 8. Dezember angemeldet nutzten. Abgeflossen sind je
+    nach Person unter anderem Namen, Anschriften, Geburtsdaten,
+    Bestellverläufe und Teile von Kreditkartendaten, nicht aber vollständige
+    Kartennummern oder Sicherheitscodes.
+  en: >-
+    Japanese mail-order retailer Nissen disclosed unauthorised access to its
+    online shop on 9 December 2026. On 25 December it put the number of
+    people affected at 10,012. Attackers abused a function of the website;
+    those affected are customers who used it while logged in from 26
+    November to 8 December. Depending on the person, the leaked data
+    includes names, addresses, dates of birth, order histories and parts of
+    credit card data, but not full card numbers or security codes.
+disclosedOn: "2026-12-09"
+occurred:
+  from: "2026-11-26"
+  to: "2026-12-08"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 10012
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl kann sich laut Unternehmen noch ändern. Bei den Kartendaten
+      geht es um die ersten sechs und letzten zwei Ziffern, Ablaufdatum und
+      Name. Am 7. und 8. Dezember wurden zudem verdächtige E-Mails und
+      Push-Nachrichten über den Shop verschickt.
+    en: >-
+      According to the company, the figure may still change. The card data
+      comprises the first six and last two digits, expiry date and name. On
+      7 and 8 December, suspicious emails and push notifications were also
+      sent through the shop.
+sources:
+  - title: "ニッセンオンライン不正アクセス第2報、ログイン閲覧中の10,012名の情報が漏えい｜サイバーセキュリティ.com"
+    publisher: "サイバーセキュリティ.com"
+    url: https://cybersecurity-jp.com/news/121683
+    kind: media
+    publishedOn: "2026-12-27"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

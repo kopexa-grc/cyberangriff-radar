@@ -1,0 +1,59 @@
+id: 2026-12-27-credit-saison
+organization: credit-saison
+title:
+  de: "Unbefugter Zugriff auf ein Überwachungssystem von Credit Saison"
+  en: "Unauthorised access to a monitoring system of Credit Saison"
+summary:
+  de: >-
+    Der japanische Kreditkartenanbieter Credit Saison stellte am 24.
+    Dezember 2026 einen unbefugten Zugriff auf ein internes System zur
+    Überwachung seiner IT fest. Nach Angaben des Unternehmens haben Dritte
+    Protokolldaten der überwachten Systeme erlangt, die unter anderem
+    Kundenidentifikationsnummern und Token enthalten können. Der erste
+    Zugriff erfolgte vermutlich am 28. November über eine nicht vollständig
+    deaktivierte Systemkennung, verdächtige Datenabrufe gab es vom 17. bis
+    21. Dezember. Ein Abfluss von Kreditkartennummern, Ablaufdaten, PINs
+    oder Sicherheitscodes wurde bisher nicht festgestellt.
+  en: >-
+    Japanese credit card company Credit Saison detected unauthorised access
+    to an internal system for monitoring its IT on 24 December 2026.
+    According to the company, third parties obtained log data of the
+    monitored systems, which may include customer identification numbers and
+    tokens. Initial access is presumed to have taken place on 28 November
+    via a built-in system ID that had not been fully deactivated; suspicious
+    data retrieval occurred from 17 to 21 December. No leak of credit card
+    numbers, expiry dates, PINs or security codes has been found so far.
+disclosedOn: "2026-12-27"
+occurred:
+  from: "2026-11-28"
+  to: "2026-12-21"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sein können Inhaber von Saison Cards und UC Cards, die
+      Gesamtzahl steht nicht fest. UC Card nennt 15 möglicherweise
+      abgeflossene interne Kundennummern. Auch die E-Mail-Adressen von zwei
+      Beschäftigten könnten abgeflossen sein.
+    en: >-
+      Holders of Saison Cards and UC Cards may be affected; the total number
+      has not been established. UC Card cites 15 internal customer numbers
+      that may have been leaked. The email addresses of two employees may
+      also have been leaked.
+related:
+  - organization: uc-card
+    role: customer
+sources:
+  - title: "当社システムへの不正アクセスに伴う個人情報の漏えいのおそれに関するお知らせとお詫び | クレジットカードはセゾンカード"
+    publisher: "Credit Saison"
+    url: https://www.saisoncard.co.jp/customer-support/information/20261227/
+    kind: organization
+    accessedOn: "2026-12-28"
+  - title: "【ユーシーカードグループ発行のUCカードをお持ちの方】委託先システムへの不正アクセスに伴う情報漏えいの可能性についてのお知らせとお詫び｜クレジットカードはUCカード"
+    publisher: "UC Card"
+    url: https://www2.uccard.co.jp/important/pop/20261227_uc.html
+    kind: related-party
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

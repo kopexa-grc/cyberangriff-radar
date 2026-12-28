@@ -1,0 +1,41 @@
+id: 2026-12-23-woongjin
+organization: woongjin
+title:
+  de: "Abfluss von Beschäftigtendaten beim südkoreanischen Unternehmen Woongjin"
+  en: "Leak of employee data at South Korean company Woongjin"
+summary:
+  de: >-
+    Das südkoreanische Unternehmen Woongjin teilte am 23. Dezember 2026 mit,
+    dass durch einen Angriff von außen personenbezogene Daten eines Teils
+    der aktuellen und früheren Beschäftigten abgeflossen sind. Als Zeitpunkt
+    nennt es vermutlich den 10. Dezember. Zu den Daten gehören Namen und
+    Personalnummern. Das Unternehmen isolierte den Server, sperrte externe
+    Zugänge und informierte die Behörden.
+  en: >-
+    South Korean company Woongjin announced on 23 December 2026 that
+    personal data of some current and former employees had been leaked in an
+    external attack. It gives 10 December as the presumed date. The data
+    includes names and employee numbers. The company isolated the server,
+    blocked external access routes and informed the authorities.
+disclosedOn: "2026-12-23"
+occurred:
+  from: "2026-12-10"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Datum des Abflusses ist eine Schätzung des Unternehmens. Die Zahl
+      der Betroffenen nennt die Mitteilung nicht.
+    en: >-
+      The date of the leak is an estimate by the company. The notice does
+      not state how many people are affected.
+sources:
+  - title: "전·현직 임직원(일부)의 개인정보 유출 사실 안내 및 사과의 말씀"
+    publisher: "Woongjin"
+    url: https://www.woongjin.com/customer/media/notice/ko/630?back=page%3D1
+    kind: organization
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

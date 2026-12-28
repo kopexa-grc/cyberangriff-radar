@@ -1,0 +1,62 @@
+id: 2026-12-27-nightfall-ai
+organization: nightfall-ai
+title:
+  de: "Angriff auf Nightfall AI führt zu Datenabfluss beim Finanzdienst Toss"
+  en: "Attack on Nightfall AI leads to data leak at financial service Toss"
+summary:
+  de: >-
+    Der US-Anbieter von Software gegen Datenabfluss Nightfall wurde am 24.
+    Dezember 2026 angegriffen, wie südkoreanische Medien am 27. Dezember
+    berichteten. Die Angreifer erbeuteten einen Zugriffsschlüssel, den der
+    südkoreanische Finanzdienst Toss dem Anbieter erteilt hatte, und
+    gelangten damit in interne Arbeitswerkzeuge von Toss. Dort flossen
+    personenbezogene Daten von 4.507 Beschäftigten von Toss-Gesellschaften
+    und Partnerunternehmen ab, darunter Namen, E-Mail-Adressen und
+    Mobilnummern. Toss trennte die Anbindung und widerrief den Schlüssel;
+    Hinweise auf einen Zugriff auf die App oder Finanzsysteme gibt es nach
+    Angaben des Unternehmens nicht.
+  en: >-
+    Nightfall, a US provider of data loss prevention software, was attacked
+    on 24 December 2026, South Korean media reported on 27 December. The
+    attackers stole an access key that the South Korean financial service
+    Toss had issued to the provider and used it to enter internal work tools
+    at Toss. Personal data of 4,507 employees of Toss affiliates and partner
+    companies was leaked there, including names, email addresses and mobile
+    phone numbers. Toss disconnected the integration and revoked the key;
+    according to the company there are no signs of access to its app or
+    financial systems.
+disclosedOn: "2026-12-27"
+occurred:
+  from: "2026-12-24"
+attackTypes: [supply-chain, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von 4.507 Personen betrifft nur Toss. Welche weiteren Kunden
+      von Nightfall betroffen sind, geht aus den Berichten nicht hervor.
+      Toss meldete den Vorfall der Datenschutzkommission und der Behörde
+      KISA.
+    en: >-
+      The figure of 4,507 people relates to Toss only. The reports do not
+      say which other Nightfall customers are affected. Toss reported the
+      incident to the Personal Information Protection Commission and to the
+      agency KISA.
+related:
+  - organization: toss
+    role: customer
+sources:
+  - title: "토스, 외부 보안업체 해킹에 임직원 4507명 개인정보 유출 - 전자신문"
+    publisher: "전자신문"
+    url: https://www.etnews.com/20261227000138
+    kind: media
+    publishedOn: "2026-12-27"
+    accessedOn: "2026-12-28"
+  - title: "토스, 임직원 정보 유출…美 보안업체 해킹에 2차 피해 < 정책/금융 < 기사본문 - 연합인포맥스"
+    publisher: "연합인포맥스"
+    url: https://news.einfomax.co.kr/news/articleView.html?idxno=4451378
+    kind: media
+    publishedOn: "2026-12-27"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

@@ -1,0 +1,60 @@
+id: 2026-12-24-alpha-japan
+organization: alpha-japan
+title:
+  de: "Datenabfluss beim japanischen Kampagnendienstleister Alpha"
+  en: "Data leak at Japanese campaign service provider Alpha"
+summary:
+  de: >-
+    Beim japanischen Dienstleister für Verkaufsaktionen Alpha wurden Daten
+    von Teilnehmern an Gewinnspielen abgerufen. Das Unternehmen stellte den
+    unbefugten Zugriff am 16. Dezember 2026 fest. Am 24. Dezember teilte es
+    mit, dass über eine Schwachstelle in einer Funktion zur Bildanzeige
+    Daten von 23.548 Personen aus 247 Kampagnen ausgelesen wurden. Betroffen
+    sind auch Kampagnen der Lebensmittelhersteller Nagatanien mit 568
+    Personen und Imuraya mit 852 E-Mail-Adressen.
+  en: >-
+    Data of prize campaign participants was retrieved from Alpha, a Japanese
+    sales promotion service provider. The company detected the unauthorised
+    access on 16 December 2026. On 24 December it said that data of 23,548
+    people from 247 campaigns had been read out through a vulnerability in
+    an image display function. Campaigns of the food manufacturers
+    Nagatanien, with 568 people, and Imuraya, with 852 email addresses, are
+    also affected.
+disclosedOn: "2026-12-24"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  peopleAffected: 23548
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Hinzu kommen 10.000 Teilnahmedatensätze einer Kampagne, Kassenbons,
+      elektronische Geschenkcodes und Zugangsdaten zu externen Diensten. Die
+      Zahlen der Auftraggeber können in der Gesamtzahl enthalten sein. Das
+      Datum ist das der zweiten Mitteilung von Alpha.
+    en: >-
+      In addition, 10,000 entry records of one campaign, receipt images,
+      electronic gift codes and credentials for external services are
+      affected. The client figures may be included in the total. The date
+      given is that of Alpha's second notice.
+related:
+  - organization: nagatanien
+    role: customer
+  - organization: imuraya
+    role: customer
+sources:
+  - title: "永谷園、キャンペーン応募者ら568人の個人情報漏洩 委託先アルファへのサイバー攻撃で｜情報漏洩のニュース"
+    publisher: "セキュリティ対策Lab"
+    url: https://rocket-boys.co.jp/security-measures-lab/nagatanien-alpha-campaign-data-breach-568-20261225/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+  - title: "井村屋、キャンペーン委託先アルファへのサイバー攻撃で852件のメールアドレス流出 WEB応募の受付停止｜情報漏洩のニュース"
+    publisher: "セキュリティ対策Lab"
+    url: https://rocket-boys.co.jp/security-measures-lab/imuraya-alpha-campaign-email-data-breach-852-20261225/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

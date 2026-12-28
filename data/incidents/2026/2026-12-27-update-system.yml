@@ -1,0 +1,59 @@
+id: 2026-12-27-update-system
+organization: update-system
+title:
+  de: "Datenbanken des schwedischen Systemanbieters Update System kopiert"
+  en: "Databases of the Swedish system provider Update System copied"
+summary:
+  de: >-
+    Unbefugte haben sich Zugang zu Datenbanken des schwedischen
+    Systemanbieters Update System verschafft und Informationen kopiert. Der
+    Einbruch geschah bei einem externen Betriebsdienstleister. Betroffen ist
+    unter anderem das Unternehmensregister der Gemeinde Fagersta, die am 24.
+    Dezember 2026 davon erfuhr, sowie die Gemeinden Norberg und
+    Skinnskatteberg. Zu den möglicherweise betroffenen Daten zählen
+    Kontaktdaten von Unternehmen, Teilnehmerlisten von Veranstaltungen und
+    Personennummern einzelner Einzelunternehmen.
+  en: >-
+    Unauthorised parties gained access to databases of the Swedish system
+    provider Update System and copied information. The intrusion took place
+    at an external hosting provider. Among those affected are the business
+    register of the municipality of Fagersta, which learned of it on 24
+    December 2026, and the municipalities of Norberg and Skinnskatteberg.
+    The data that may be affected includes company contact details,
+    participant lists of events and personal identity numbers linked to some
+    sole proprietorships.
+disclosedOn: "2026-12-27"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Welche Unternehmen und Personen in welchem Umfang betroffen sind,
+      steht nach Angaben der Gemeinde Fagersta noch nicht fest.
+    en: >-
+      According to the municipality of Fagersta, it has not yet been
+      established which companies and people are affected and to what
+      extent.
+related:
+  - organization: fagersta-kommun
+    role: customer
+  - organization: skinnskattebergs-kommun
+    role: customer
+  - organization: norbergs-kommun
+    role: customer
+sources:
+  - title: "Skinnskattebergs kommun informerar om dataintrång hos extern systemleverantör - Skinnskatteberg"
+    publisher: "Skinnskattebergs kommun"
+    url: https://www.skinnskatteberg.se/nyheter/skinnskattebergs-kommun-informerar-om-dataintrang-hos-extern-systemleverantor/
+    kind: related-party
+    publishedOn: "2026-12-27"
+    accessedOn: "2026-12-28"
+  - title: "Fagersta ser allvarligt på omfattande dataintrång -"
+    publisher: "Fagersta Nyheter"
+    url: https://fagerstanyheter.com/2026/12/27/skinnskatteberg-ser-allvarligt-pa-omfattande-dataintrang/
+    kind: media
+    publishedOn: "2026-12-27"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

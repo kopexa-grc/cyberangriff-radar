@@ -1,0 +1,41 @@
+id: 2026-12-24-olistic
+organization: olistic
+title:
+  de: "Kundendaten von Olistic bei Dienstleister des Onlineshops heruntergeladen"
+  en: "Olistic customer data downloaded at an online shop supplier"
+summary:
+  de: >-
+    Unbefugte sind in ein internes System eines Dienstleisters eingedrungen,
+    der den Onlineshop der spanischen Haarpflegemarke Olistic mitbetreut,
+    und haben Informationen heruntergeladen. Olistic mit Sitz in Barcelona
+    informierte seine Kunden am 24. Dezember 2026 per E-Mail. Betroffen sein
+    können Namen, E-Mail-Adressen, Telefonnummern und Bestelldaten
+    einschließlich der gekauften Produkte. Den Dienstleister nennt das
+    Unternehmen nicht.
+  en: >-
+    Unauthorised parties entered an internal system of a supplier that helps
+    run the online shop of the Spanish hair care brand Olistic and
+    downloaded information. Olistic, based in Barcelona, informed its
+    customers by email on 24 December 2026. Names, email addresses, phone
+    numbers and order data including the products purchased may be affected.
+    The company does not name the supplier.
+disclosedOn: "2026-12-24"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Zeitpunkt des Vorfalls und Zahl der Betroffenen nennt das Unternehmen
+      nicht.
+    en: >-
+      The company does not state when the incident happened or how many
+      people are affected.
+sources:
+  - title: "Olistic: brecha de seguridad (dic. 2026) y qué hacer"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/olistic-2026-12-24/
+    kind: media
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

@@ -1,0 +1,32 @@
+id: 2026-12-24-mifal-hapayis
+organization: mifal-hapayis
+title:
+  de: "Unbefugter Zugriff auf Kundendaten der israelischen Lotterie Mifal Hapayis"
+  en: "Unauthorized access to subscriber data of Israeli lottery Mifal Hapayis"
+summary:
+  de: >-
+    Die israelische Lotteriegesellschaft Mifal Hapayis hat einen Teil ihrer
+    Abonnenten über einen unbefugten Zugriff auf den Server eines externen
+    Dienstleisters informiert. Betroffen ist eine Datenbank mit Angaben zu
+    Transaktionen des Vorteilsclubs aus dem Jahr 2026. Sie enthält
+    Ausweisnummern ohne Namen und die letzten vier Ziffern von Kreditkarten.
+    Transaktionen sind damit nach Angaben der Gesellschaft nicht möglich.
+  en: >-
+    The Israeli lottery operator Mifal Hapayis informed some of its
+    subscribers of unauthorized access to the server of an external vendor.
+    The incident involves a database with details of transactions in its
+    benefits club during 2026. It contains ID numbers without names and the
+    last four digits of credit cards. According to the operator, these do
+    not allow transactions to be carried out.
+disclosedOn: "2026-12-24"
+attackTypes: [supply-chain, unauthorized-access]
+vector: third-party
+status: reported
+sources:
+  - title: "Alarm at Mifal Hapayis: ID numbers and credit card details of subscribers leaked | The Jerusalem Post"
+    publisher: "The Jerusalem Post"
+    url: https://www.jpost.com/business-and-innovation/all-news/article-919269
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

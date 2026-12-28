@@ -1,0 +1,58 @@
+id: 2026-12-25-tenchijin
+organization: tenchijin
+title:
+  de: "Unbefugter Zugriff auf Systeme des Satellitendatenanbieters Tenchijin"
+  en: "Unauthorised access to systems of satellite data company Tenchijin"
+summary:
+  de: >-
+    Das japanische Unternehmen Tenchijin, das mit Satellitendaten
+    Leckagerisiken in Wassernetzen bewertet, informierte am 25. und 28.
+    Dezember 2026 über einen unbefugten Zugriff auf seine Systeme. Die
+    Angreifer drangen über einen Verwaltungsserver eines Dienstleisters ein
+    und erlangten Zugangsdaten zum Cloudspeicher. Darin lagen auch
+    personenbezogene Daten von Kommunen wie Namen, Anschriften und
+    Telefonnummern. Die Stadt Fukushima, die Präfektur Shiga und die Stadt
+    Shimonoseki meldeten mögliche Auswirkungen.
+  en: >-
+    Japanese company Tenchijin, which uses satellite data to assess leakage
+    risks in water networks, reported unauthorised access to its systems on
+    25 and 28 December 2026. The attackers got in via a management server of
+    a service provider and obtained credentials for its cloud storage. The
+    storage also contained personal data from municipalities such as names,
+    addresses and phone numbers. The city of Fukushima, Shiga Prefecture and
+    the city of Shimonoseki reported possible effects.
+disclosedOn: "2026-12-25"
+attackTypes: [supply-chain, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Ein Abfluss der Daten ist möglich, aber nicht bestätigt, da
+      Zugriffsprotokolle teilweise fehlen. Die Stadt Fukushima nennt bis zu
+      129.055 Datensätze einschließlich Mehrfachzählungen. Als Dienstleister
+      nennt die Stadt Shimonoseki Morgenrot; das Unternehmen meldete einen
+      unbefugten Zugriff vom 8. bis 11. Dezember.
+    en: >-
+      A leak of the data is possible but not confirmed, as some access logs
+      are missing. The city of Fukushima cites up to 129,055 records
+      including multiple counts. The city of Shimonoseki names Morgenrot as
+      the service provider; that company reported unauthorised access from 8
+      to 11 December.
+related:
+  - organization: morgenrot
+    role: supplier
+  - organization: fukushima-city
+    role: customer
+  - organization: shiga-prefecture
+    role: customer
+  - organization: shimonoseki-city
+    role: customer
+sources:
+  - title: "天地人「宇宙水道局」にサイバー攻撃、福島市で最大延べ12万9,055件の個人情報漏洩の恐れ 滋賀県や下関市にも影響|セキュリティニュースのセキュリティ対策Lab"
+    publisher: "セキュリティ対策Lab"
+    url: https://rocket-boys.co.jp/security-measures-lab/tenchijin-uchu-suidokyoku-cyberattack-fukushima-129055-20261228/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

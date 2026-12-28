@@ -1,0 +1,40 @@
+id: 2026-12-24-jka
+organization: jka
+title:
+  de: "Unbefugter Zugriff auf Keirin-System: alle Rennen in Japan verschoben"
+  en: "Unauthorized access to keirin system: all races in Japan postponed"
+summary:
+  de: >-
+    Die japanische Stiftung JKA hat am 24. Dezember 2026 mitgeteilt, dass
+    Unbefugte von außen auf einen Teil der Server des zentralen
+    Informationssystems für Keirin-Radrennen zugegriffen haben. Alle für
+    diesen Tag geplanten Rennen wurden auf den Folgetag verschoben.
+    Möglicherweise sind Daten von CTC-Mitgliedern der offiziellen Website
+    KEIRIN.JP abgeflossen, die während der Untersuchung abgeschaltet ist.
+  en: >-
+    The Japanese foundation JKA said on 24 December 2026 that some servers
+    of the core information system for keirin cycle racing had been accessed
+    from outside without authorization. All races scheduled for that day
+    were postponed to the following day. Data of CTC members of the official
+    website KEIRIN.JP may have been leaked; the site is offline during the
+    investigation.
+disclosedOn: "2026-12-24"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Umfang und Auswirkungen eines möglichen Datenabflusses werden noch
+      untersucht.
+    en: >-
+      The extent and impact of a possible data leak are still under
+      investigation.
+sources:
+  - title: "競輪の基幹システムに不正アクセス　24日は全開催中止 - Impress Watch"
+    publisher: "Impress Watch"
+    url: https://www.watch.impress.co.jp/docs/news/2167624.html
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

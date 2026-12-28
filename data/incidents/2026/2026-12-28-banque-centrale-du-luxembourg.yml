@@ -1,0 +1,43 @@
+id: 2026-12-28-banque-centrale-du-luxembourg
+organization: banque-centrale-du-luxembourg
+title:
+  de: "Datenleck beim Dienstleister des Münz-Onlineshops der BCL"
+  en: "Data leak at the service provider of the BCL coin online shop"
+summary:
+  de: >-
+    Die Luxemburger Zentralbank BCL hat nach einem Cyberangriff auf einen
+    externen Dienstleister ihren Onlineshop für Münzen und Sammlerprodukte
+    vorübergehend abgeschaltet. Der Dienstleister verwaltet die Kundendaten
+    des Shops. Nach Angaben der Bank könnten Namen, Postanschriften,
+    E-Mail-Adressen und Telefonnummern sowie Benutzernamen und Passwörter
+    von Kunden betroffen sein, die im Shop bestellt haben.
+  en: >-
+    The Banque centrale du Luxembourg (BCL), Luxembourg's central bank, has
+    temporarily shut down its online shop for coins and collectors' items
+    after a cyberattack on an external service provider. The provider
+    manages the shop's customer data. According to the bank, names, postal
+    addresses, email addresses and phone numbers as well as usernames and
+    passwords of customers who placed orders in the shop may be affected.
+disclosedOn: "2026-12-28"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die BCL spricht von einem Datenleck beim Dienstleister, dessen Namen
+      sie nicht nennt. Zur Zahl der betroffenen Kunden macht sie keine
+      Angaben, die Untersuchung läuft.
+    en: >-
+      The BCL refers to a data leak at the service provider, which it does
+      not name. It gives no figure for the customers affected; the
+      investigation is ongoing.
+sources:
+  - title: "Cyberangriff auf BCL: Hacker erbeuten Daten von Münzsammlern - L'essentiel"
+    publisher: "L'essentiel"
+    url: https://www.lessentiel.lu/de/story/luxemburg-hackerangriff-gefaehrdet-daten-von-muenzsammlern-103692332
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

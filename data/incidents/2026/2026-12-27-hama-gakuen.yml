@@ -1,0 +1,50 @@
+id: 2026-12-27-hama-gakuen
+organization: hama-gakuen
+title:
+  de: "Datenabfluss aus dem Mitgliederportal der japanischen Nachhilfeschule Hama Gakuen"
+  en: "Data leak from the member portal of Japanese cram school Hama Gakuen"
+summary:
+  de: >-
+    Aus dem Mitgliederportal der japanischen Nachhilfeschule Hama Gakuen
+    sind personenbezogene Daten abgeflossen. Nach Angaben des Unternehmens
+    griff ein Dritter am 24. Dezember 2026 unbefugt auf das Portal zu und
+    entnahm Informationen; bemerkt wurde das am Folgetag. Betroffen sind
+    Telefonnummern und Angaben zum Verwandtschaftsverhältnis, bei einem Teil
+    auch Namen und Login-Kennungen, bei einigen zudem E-Mail-Adressen, Noten
+    oder Zahlungsverläufe. Das Portal wurde ab dem 26. Dezember
+    vorübergehend abgeschaltet.
+  en: >-
+    Personal data was leaked from the member portal of the Japanese cram
+    school Hama Gakuen. According to the company, a third party gained
+    unauthorized access to the portal on 24 December 2026 and obtained
+    information; this was noticed the following day. The data comprises
+    phone numbers and family relationship details, for some people also
+    names and login IDs, and in some cases email addresses, grades or
+    payment histories. The portal was temporarily taken offline from 26
+    December.
+disclosedOn: "2026-12-27"
+occurred:
+  from: "2026-12-24"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt höchstens rund 270.000 betroffene Personen, bei
+      etwa 66.000 davon einschließlich Name und Login-Kennung. Passwörter,
+      Anschriften und Kartendaten waren nach bisherigem Stand nicht
+      enthalten.
+    en: >-
+      The company cites a maximum of around 270,000 people, for about 66,000
+      of them including name and login ID. Passwords, postal addresses and
+      card data were not included according to findings so far.
+sources:
+  - title: "不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ | 【中学受験】最難関・難関合格者、国内最大規模の浜学園"
+    publisher: "Hama Gakuen"
+    url: https://www.hamagakuen.co.jp/member/press/press-39837/
+    kind: organization
+    publishedOn: "2026-12-27"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

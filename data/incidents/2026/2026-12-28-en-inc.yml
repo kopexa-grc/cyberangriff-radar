@@ -1,0 +1,42 @@
+id: 2026-12-28-en-inc
+organization: en-inc
+title:
+  de: "Unbefugter Zugriff auf die Entwicklungsumgebung des Jobportalbetreibers en"
+  en: "Unauthorised access to the development environment of job site operator en"
+summary:
+  de: >-
+    Der japanische Betreiber von Jobportalen en stellte am 7. Dezember 2026
+    einen unbefugten Zugriff auf seine Entwicklungsumgebung fest, wie
+    ScanNetSecurity am 28. Dezember berichtete. Dort gespeicherte ältere
+    personenbezogene Daten könnten abgeflossen sein, darunter 23.371
+    Nutzerdatensätze und Angaben zu 1.722 Unternehmen aus den Jahren 2011
+    und 2012 sowie 198.967 E-Mail-Adressen mit Stand Oktober 2019. Das
+    Unternehmen sperrte die missbrauchten Zugangsdaten und den externen
+    Zugriff.
+  en: >-
+    Japanese job site operator en detected unauthorised access to its
+    development environment on 7 December 2026, ScanNetSecurity reported on
+    28 December. Older personal data stored there may have been leaked,
+    including 23,371 user records and details of 1,722 companies from 2011
+    and 2012 as well as 198,967 email addresses as of October 2019. The
+    company disabled the credentials used and blocked external access.
+disclosedOn: "2026-12-28"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Ein Abfluss ist möglich, aber nicht bestätigt. Die Daten waren früher
+      für Tests und Entwicklung verwendet worden und in der Umgebung
+      verblieben.
+    en: >-
+      A leak is possible but not confirmed. The data had previously been
+      used for testing and development and had remained in the environment.
+sources:
+  - title: "エン開発環境に不正アクセス、今後は本番環境のデータを使用しない運用を徹底 | ScanNetSecurity"
+    publisher: "ScanNetSecurity"
+    url: https://scan.netsecurity.ne.jp/article/2026/12/28/57177.html
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

@@ -1,0 +1,47 @@
+id: 2026-12-11-menicon
+organization: menicon
+title:
+  de: "Unbefugter Zugriff auf mehrere Dienste des Kontaktlinsenherstellers Menicon"
+  en: "Unauthorised access to several services of contact lens maker Menicon"
+summary:
+  de: >-
+    Der japanische Kontaktlinsenhersteller Menicon meldet Cyberangriffe auf
+    mehrere seiner Dienste. Am 2. Dezember 2026 stellte er einen unbefugten
+    Zugriff auf einen Server des Bestelldienstes ClickMiru fest, bei dem 813
+    Datensätze von Mitgliedern abgeflossen sein könnten. Dazu gehören Namen,
+    Anschriften, Telefonnummern, Geburtsdaten und Linsenwerte. Am 11.
+    Dezember wurde ein weiterer unbefugter Zugriff auf Dienste der
+    Menicon-Gruppe festgestellt, die daraufhin vorübergehend abgeschaltet
+    wurden.
+  en: >-
+    Japanese contact lens maker Menicon reports cyberattacks on several of
+    its services. On 2 December 2026 it detected unauthorised access to a
+    server of the ordering service ClickMiru, in which 813 member records
+    may have been leaked. They include names, addresses, phone numbers,
+    dates of birth and lens specifications. On 11 December further
+    unauthorised access to services of the Menicon group was detected, which
+    were then temporarily suspended.
+disclosedOn: "2026-12-11"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  recordsAffected: 813
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die 813 Datensätze betreffen ClickMiru, ein Abfluss ist möglich, aber
+      nicht bestätigt. Bei den im Dezember abgeschalteten Diensten wurde
+      eine Schwachstelle festgestellt. Ob beide Zugriffe zusammenhängen,
+      geht aus der Quelle nicht hervor.
+    en: >-
+      The 813 records relate to ClickMiru; a leak is possible but not
+      confirmed. A vulnerability was found in the services suspended in
+      December. The source does not say whether the two instances of access
+      are connected.
+sources:
+  - title: "コンタクトレンズ関連の複数システムで侵害 - メニコン"
+    publisher: "Security NEXT"
+    url: https://www.security-next.com/194463
+    kind: media
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

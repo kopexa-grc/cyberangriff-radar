@@ -1,0 +1,65 @@
+id: 2026-12-26-blackboard
+organization: blackboard
+title:
+  de: "Unbefugter Zugriff bei Blackboard: Lernplattform weltweit abgeschaltet"
+  en: "Unauthorized access at Blackboard: learning platform taken offline worldwide"
+summary:
+  de: >-
+    Der US-amerikanische Anbieter Blackboard hat seine Lernplattform am 26.
+    Dezember 2026 nach einem Sicherheitsvorfall weltweit vom Netz genommen.
+    Das Unternehmen spricht von einem unbefugten Zugriff und geht davon aus,
+    dass ein abgegrenzter Teil der Kunden betroffen ist. Am 27. Dezember
+    begann nach seinen Angaben die Wiederherstellung für die meisten Kunden,
+    sie sollte 24 bis 36 Stunden dauern. Unter anderem an der KU Leuven, der
+    Universität Lüttich und der Universität Antwerpen war die Plattform
+    nicht erreichbar.
+  en: >-
+    The US provider Blackboard took its learning platform offline worldwide
+    on 26 December 2026 following a security incident. The company refers to
+    unauthorized access and believes that an isolated subset of its
+    customers is affected. On 27 December it said it had begun restoring
+    service for most customers, which was expected to take 24 to 36 hours.
+    The platform was unavailable at KU Leuven, the University of Liège and
+    the University of Antwerp, among others.
+disclosedOn: "2026-12-26"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die KU Leuven teilte mit, sie habe die Bestätigung erhalten, dass ihre
+      Daten nicht betroffen sind.
+    en: >-
+      KU Leuven said it had received confirmation that its data was not
+      involved.
+related:
+  - organization: ku-leuven
+    role: customer
+  - organization: universite-de-liege
+    role: customer
+  - organization: universiteit-antwerpen
+    role: customer
+sources:
+  - title: "Blackboard Inc. Status - Blackboard LMS Service Interruption - Global"
+    publisher: "Blackboard"
+    url: https://status.blackboard.com/incidents/c35ypdd8l8zq
+    kind: organization
+    accessedOn: "2026-12-28"
+  - title: "Statuspagina ICTS - Toledo-platform opnieuw bereikbaar, back-up-oplossing ook nog online"
+    publisher: "KU Leuven"
+    url: https://status.kuleuven.io/posts/01marspn0kj5hpyp4rvk5pf5zs
+    kind: related-party
+    publishedOn: "2026-12-26"
+    accessedOn: "2026-12-28"
+  - title: "eCampus à nouveau opérationnel à l'ULiège"
+    publisher: "Université de Liège"
+    url: https://www.student.uliege.be/cms/c_20784998/fr/ecampus-temporairement-indisponible
+    kind: related-party
+    accessedOn: "2026-12-28"
+  - title: "Blackboard problemen: update  - Blackboard issues: update | Universiteit Antwerpen"
+    publisher: "Universiteit Antwerpen"
+    url: https://www.uantwerpen.be/nl/overuantwerpen/pers/persberichten-nieuws/2026/blackboard-update/
+    kind: related-party
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

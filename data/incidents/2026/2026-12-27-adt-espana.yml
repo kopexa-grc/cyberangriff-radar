@@ -1,0 +1,42 @@
+id: 2026-12-27-adt-espana
+organization: adt-espana
+title:
+  de: "Möglicher Zugriff auf Kundendaten von ADT España bei früherem Dienstleister"
+  en: "Possible access to ADT España customer data at a former supplier"
+summary:
+  de: >-
+    ADT hat Kunden in Spanien am 27. Dezember 2026 per E-Mail über einen
+    möglichen unbefugten Zugriff auf ihre Daten informiert. Die Daten lagen
+    auf einer Plattform eines früheren Dienstleisters, den das Unternehmen
+    nicht nennt. Es geht um Namen, Anschriften, Kontaktdaten, Kundennummern
+    sowie die Kennwörter, mit denen sich Kunden bei der Alarmzentrale
+    ausweisen. ADT nennt als Ursache einen inzwischen behobenen
+    Konfigurationsfehler.
+  en: >-
+    On 27 December 2026 ADT informed customers in Spain by email of possible
+    unauthorised access to their data. The data was held on a platform of a
+    former supplier, which the company does not name. It concerns names,
+    addresses, contact details, customer numbers and the passphrases
+    customers use to identify themselves to the alarm centre. ADT cites a
+    configuration error that has since been corrected.
+disclosedOn: "2026-12-27"
+attackTypes: [supply-chain, unauthorized-access]
+vector: misconfiguration
+status: reported
+impact:
+  note:
+    de: >-
+      Ob tatsächlich auf die Daten zugegriffen wurde, ist offen. Die PIN zum
+      Abschalten der Alarmanlage ist laut ADT nicht betroffen. Angaben zum
+      Zeitpunkt und zur Zahl der Betroffenen fehlen.
+    en: >-
+      Whether the data was actually accessed is open. According to ADT, the
+      PIN used to disarm the alarm is not affected. The time of the incident
+      and the number of people affected were not disclosed.
+sources:
+  - title: "ADT España: brecha de seguridad (dic. 2026) y qué hacer"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/adt-2026-12-27/
+    kind: media
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

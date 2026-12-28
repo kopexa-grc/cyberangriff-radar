@@ -1,0 +1,45 @@
+id: 2026-12-25-donio
+organization: donio
+title:
+  de: "Zugriff auf Spenderdaten von Donio über den Zahlungsdienstleister"
+  en: "Access to Donio donor data via its payment provider"
+summary:
+  de: >-
+    Die Spendenplattform Donio hat Spender, auch in Spanien, über einen
+    Zugriff auf Zahlungsdaten bei ihrem nicht genannten
+    Zahlungsdienstleister informiert. Ein Angreifer nutzte am 23. Dezember
+    2026 einen Fehler in der Anmeldung des Dienstleisterportals und gelangte
+    in die Konten mehrerer Kunden des Anbieters. Es geht um E-Mail-Adressen,
+    teils Namen und IP-Adressen, Zahlungsangaben sowie bei Kartenzahlungen
+    die ersten sechs und letzten vier Ziffern und das Ablaufdatum. Website
+    und Systeme von Donio sind nach dessen Angaben nicht betroffen.
+  en: >-
+    The donation platform Donio informed donors, including in Spain, of
+    access to payment data at its unnamed payment provider. On 23 December
+    2026 an attacker used a flaw in the login of the provider's portal and
+    entered the accounts of several of the provider's customers. The data
+    includes email addresses, in some cases names and IP addresses, payment
+    details and, for card payments, the first six and last four digits and
+    the expiry date. Donio's website and systems are not affected, according
+    to the platform.
+disclosedOn: "2026-12-25"
+occurred:
+  from: "2026-12-23"
+attackTypes: [supply-chain, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Slowakische Medien sprechen von Tausenden Spendern. Vollständige
+      Kartennummern und Prüfziffern sind laut Donio nicht betroffen.
+    en: >-
+      Slovak media refer to thousands of donors. According to Donio, full
+      card numbers and security codes are not affected.
+sources:
+  - title: "Donio: brecha de seguridad (dic. 2026) y qué hacer"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/donio-2026-12-25/
+    kind: media
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

@@ -1,0 +1,42 @@
+id: 2026-12-22-barnes-noble
+organization: barnes-noble
+title:
+  de: "Manipuliertes Dienstleister-Skript auf der Website von Barnes & Noble"
+  en: "Manipulated vendor script on the Barnes & Noble website"
+summary:
+  de: >-
+    Angreifer veränderten am 21. Dezember 2026 ein Skript eines
+    Dienstleisters, das auf der Website des US-Buchhändlers Barnes & Noble
+    läuft, wie das Sicherheitsunternehmen Sansec am 22. Dezember berichtete.
+    Sansec ordnet den Angriff der Gruppe QuickFetch zu, die Schadcode zum
+    Abgreifen von Kartendaten in Onlineshops platziert.
+  en: >-
+    On 21 December 2026 attackers changed a vendor script that runs on the
+    website of US bookseller Barnes & Noble, security company Sansec
+    reported on 22 December. Sansec attributes the attack to the group
+    QuickFetch, which places card-skimming code on online shops.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-12-21"
+attackTypes: [supply-chain, malware]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Den betroffenen Dienstleister und einen möglichen Abfluss von
+      Kundendaten nennt die Quelle nicht.
+    en: >-
+      The source does not name the vendor concerned or say whether customer
+      data was taken.
+actor:
+  name: "QuickFetch"
+  attributedBy: "Sansec"
+sources:
+  - title: "QuickFetch supply chain attacks hit DigiCert and Barnes & Noble | Sansec"
+    publisher: "Sansec"
+    url: https://sansec.io/research/quickfetch-supply-chain-attacks
+    kind: researcher
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

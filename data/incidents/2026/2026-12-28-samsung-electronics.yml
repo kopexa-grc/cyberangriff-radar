@@ -1,0 +1,51 @@
+id: 2026-12-28-samsung-electronics
+organization: samsung-electronics
+title:
+  de: "Unbefugter Zugriff auf eine Cloud der Chipsparte von Samsung Electronics"
+  en: "Unauthorised access to a cloud of Samsung Electronics' chip division"
+summary:
+  de: >-
+    Unbekannte hatten vom 6. bis 8. Dezember 2026 rund 53 Stunden lang
+    Zugriff auf die interne Arbeits-Cloud der Chipsparte des südkoreanischen
+    Konzerns Samsung Electronics, wie EscudoDigital am 28. Dezember unter
+    Berufung auf Unterlagen der südkoreanischen Datenschutzkommission
+    berichtete. Sie nutzten ein digitales Zertifikat eines Dienstleisters,
+    das versehentlich in einem Code-Speicher lag. Abgerufen wurden 1.625
+    Kontaktdatensätze, darunter Mobilnummern, dienstliche Telefonnummern und
+    Namen.
+  en: >-
+    Unknown attackers had access to the internal work cloud of the chip
+    division of South Korean group Samsung Electronics for around 53 hours
+    from 6 to 8 December 2026, EscudoDigital reported on 28 December, citing
+    documents of the South Korean Personal Information Protection
+    Commission. They used a digital certificate of a service provider that
+    had been left in a code repository by mistake. They obtained 1,625
+    contact records, including mobile numbers, company phone numbers and
+    names.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-06"
+  to: "2026-12-08"
+attackTypes: [supply-chain, data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  recordsAffected: 1625
+  dataExfiltrated: true
+  note:
+    de: >-
+      830 der Datensätze sind Mobilnummern ohne Namen. Vertrauliche
+      Informationen zur Halbleitertechnik sind nach Angaben von Samsung
+      nicht betroffen.
+    en: >-
+      830 of the records are mobile numbers without names. According to
+      Samsung, no confidential information on semiconductor technology was
+      compromised.
+sources:
+  - title: "Un hacker se cuela en la nube de Samsung Electronics durante más de dos días"
+    publisher: "EscudoDigital"
+    url: https://www.escudodigital.com/ciberseguridad/samsung-electronics-brecha-datos.html
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

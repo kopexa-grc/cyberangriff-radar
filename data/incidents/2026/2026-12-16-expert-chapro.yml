@@ -1,0 +1,46 @@
+id: 2026-12-16-expert-chapro
+organization: expert-chapro
+title:
+  de: "Datenabfluss aus dem eingestellten KI-Dienst Chapro des Anbieters Expert"
+  en: "Data leak from Expert's discontinued Chapro AI service"
+summary:
+  de: >-
+    Das japanische Unternehmen Expert teilte am 16. Dezember 2026 mit, dass
+    Unbefugte vom 13. bis 14. Dezember auf das System seines eingestellten
+    Dienstes Chapro zugegriffen haben. Daten eines Teils der
+    Vertriebspartner sind abgeflossen, weitere früher registrierte Angaben
+    könnten betroffen sein, darunter Namen, E-Mail-Adressen, Anschriften und
+    API-Schlüssel. Bei einigen Kunden wurden API-Schlüssel missbraucht,
+    wodurch Nutzungsgebühren entstanden. Expert will diese vollständig
+    erstatten.
+  en: >-
+    Japanese company Expert announced on 16 December 2026 that unauthorised
+    parties had accessed the system of its discontinued Chapro service from
+    13 to 14 December. Data of some sales partners was leaked, and other
+    previously registered information may be affected, including names,
+    email addresses, postal addresses and API keys. API keys of some
+    customers were misused, resulting in usage charges. Expert says it will
+    reimburse these in full.
+disclosedOn: "2026-12-16"
+occurred:
+  from: "2026-12-13"
+  to: "2026-12-14"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Der aktuelle Dienst Chapro AI läuft nach Angaben des Unternehmens auf
+      einem anderen System. Die Zahl der Betroffenen wird nicht genannt.
+    en: >-
+      According to the company, the current Chapro AI service runs on a
+      different system. The number of people affected is not stated.
+sources:
+  - title: "エキスパートが過去に提供していた「旧チャプロ」に不正アクセス、APIキーの不正利用と利用料金が発生 | ScanNetSecurity"
+    publisher: "ScanNetSecurity"
+    url: https://scan.netsecurity.ne.jp/article/2026/12/28/57176.html
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

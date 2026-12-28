@@ -1,0 +1,43 @@
+id: 2026-12-25-japan-post-bank
+organization: japan-post-bank
+title:
+  de: "Kundendaten aus dem Auslandsüberweisungsdienst der Japan Post Bank abgeflossen"
+  en: "Customer data leaked from the international transfer service of Japan Post Bank"
+summary:
+  de: >-
+    Die Japan Post Bank hat am 25. Dezember 2026 mitgeteilt, dass Dritte vom
+    20. bis 21. Dezember unbefugt auf die Website ihres Dienstes für
+    internationale Überweisungen zugegriffen haben. Dabei flossen Daten von
+    379 Absendern und 360 Empfängern ab, darunter Namen, Anschriften und
+    Kontonummern. Der Dienst wurde am 24. Dezember vorübergehend
+    abgeschaltet.
+  en: >-
+    Japan Post Bank announced on 25 December 2026 that third parties had
+    gained unauthorised access to the website of its international transfer
+    service from 20 to 21 December. Data of 379 senders and 360 recipients
+    was leaked, including names, addresses and account numbers. The service
+    was temporarily shut down on 24 December.
+disclosedOn: "2026-12-25"
+occurred:
+  from: "2026-12-20"
+  to: "2026-12-21"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Unbefugte Überweisungen und ein Abfluss von Kontoständen, PINs oder
+      Passwörtern wurden laut der Bank nicht festgestellt.
+    en: >-
+      According to the bank, no unauthorised transfers and no leak of
+      account balances, PINs or passwords were found.
+sources:
+  - title: "「ゆうちょの国際送金」webサイトへの不正アクセスに伴う情報漏えいに関するお詫びとご報告について"
+    publisher: "Japan Post Bank"
+    url: https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf
+    kind: organization
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

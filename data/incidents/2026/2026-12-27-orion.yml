@@ -1,0 +1,40 @@
+id: 2026-12-27-orion
+organization: orion
+title:
+  de: "Angriff auf Lieferantenportal und interne Systeme von Orion"
+  en: "Attack on supplier portal and internal systems of Orion"
+summary:
+  de: >-
+    Das südkoreanische Unternehmen Orion hat am 27. Dezember 2026
+    mitgeteilt, dass bei einem Angriff von außen 2.440 personenbezogene
+    Datensätze abgeflossen sind. Betroffen waren am 23. und 24. Dezember das
+    Portal für Zulieferer und ein Teil der internen Systeme. Zu den Daten
+    gehören Namen, Geburtsdaten, Mobilfunknummern, E-Mail-Adressen,
+    Anschriften und Einwohnerregisternummern sowie 65 Kontaktdatensätze von
+    Beschäftigten. Orion trennte die Server vorübergehend vom Netz und
+    entzog missbräuchlich genutzte Cloud-Zugriffsrechte.
+  en: >-
+    The South Korean company Orion said on 27 December 2026 that 2,440
+    personal data records were leaked in an external attack. The supplier
+    portal and some internal systems were affected on 23 and 24 December.
+    The data includes names, dates of birth, mobile phone numbers, email
+    addresses, postal addresses and resident registration numbers, as well
+    as 65 contact records of employees. Orion temporarily isolated the
+    servers and revoked misused cloud access rights.
+disclosedOn: "2026-12-27"
+occurred:
+  from: "2026-12-23"
+  to: "2026-12-24"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  recordsAffected: 2440
+  dataExfiltrated: true
+sources:
+  - title: "오리온 협력사 포털·내부 시스템 해킹…개인정보 2천440건 유출 | 연합뉴스"
+    publisher: "Yonhap"
+    url: https://www.yna.co.kr/view/AKR20261227016300030
+    kind: media
+    publishedOn: "2026-12-27"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

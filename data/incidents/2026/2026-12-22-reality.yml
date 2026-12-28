@@ -1,0 +1,51 @@
+id: 2026-12-22-reality
+organization: reality
+title:
+  de: "Abfluss von Nutzerkennungen bei der Avatar-Streaming-App REALITY"
+  en: "Leak of user IDs at avatar streaming app REALITY"
+summary:
+  de: >-
+    Das japanische Unternehmen REALITY teilte am 22. Dezember 2026 mit, dass
+    Unbefugte zweimal auf Server und Infrastruktur seiner gleichnamigen
+    Avatar-Streaming-App zugegriffen haben. Nach dem ersten Zugriff am 21.
+    Dezember folgte in der Nacht zum 22. Dezember ein zweiter mit einer
+    neuen Methode. Eingesehen oder abgeflossen sind Nutzerkennungen,
+    Gerätekennungen, Angaben zu gekauften Coins und Nutzernamen. Hinweise
+    auf einen Zugriff auf Klarnamen, Anschriften oder Kreditkartendaten fand
+    das Unternehmen nicht.
+  en: >-
+    Japanese company REALITY announced on 22 December 2026 that unauthorised
+    parties had twice accessed servers and infrastructure of its avatar
+    streaming app of the same name. The first access on 21 December was
+    followed by a second one using a new method in the night to 22 December.
+    User IDs, device identifiers, numbers of coins purchased and usernames
+    were viewed or leaked. The company found no signs of access to real
+    names, addresses or credit card data.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-12-21"
+  to: "2026-12-22"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt als Höchstzahl 7.000.788 Nutzerkennungen,
+      136.517 Gerätekennungen, 44.818 Angaben zu Coin-Käufen und 11.155
+      Nutzernamen. Der Dienst wurde am 22. Dezember für eine Notfallwartung
+      abgeschaltet und laut Bericht am 24. Dezember wieder aufgenommen.
+    en: >-
+      The company gives maximum figures of 7,000,788 user IDs, 136,517
+      device identifiers, 44,818 coin purchase entries and 11,155 usernames.
+      The service was taken offline for emergency maintenance on 22 December
+      and, according to the report, resumed on 24 December.
+sources:
+  - title: "REALITYのアバター配信アプリに不正アクセス、ユーザーID最大700万788件が流出｜サイバーセキュリティ.com"
+    publisher: "サイバーセキュリティ.com"
+    url: https://cybersecurity-jp.com/news/121679
+    kind: media
+    publishedOn: "2026-12-27"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

@@ -1,0 +1,43 @@
+id: 2026-12-27-dnb-finans
+organization: dnb-finans
+title:
+  de: "Unbefugter Zugriff auf Kundendaten von DNB Finans über externen Dienst"
+  en: "Unauthorized access to DNB Finans customer data via an external service"
+summary:
+  de: >-
+    Bei DNB Finans, einer Tochtergesellschaft der norwegischen Bank DNB,
+    haben Unbefugte möglicherweise Zugang zu Kundendaten erhalten. Der
+    Angriff lief nach Angaben des Unternehmens über ein Portal, das zu einem
+    externen Dienst gehört; der Zugang ist inzwischen gesperrt. Betroffen
+    sind Kunden mit Krediten und Leasingverträgen für Fahrzeuge. Es geht
+    unter anderem um Namen, Personennummern, Kontaktdaten und Angaben zu
+    Finanzierungsverträgen. Die norwegische Datenschutzbehörde wurde am 25.
+    Dezember 2026 informiert.
+  en: >-
+    At DNB Finans, a subsidiary of the Norwegian bank DNB, unauthorised
+    parties may have gained access to customer data. According to the
+    company, the attack took place through a portal linked to an external
+    service; the access has since been blocked. Customers with vehicle loans
+    and leases are affected. The data includes names, national identity
+    numbers, contact details and information on financing agreements. The
+    Norwegian data protection authority was notified on 25 December 2026.
+disclosedOn: "2026-12-27"
+attackTypes: [unauthorized-access, supply-chain]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      DNB Finans spricht von knapp 10.000 Kunden, rund 70 Prozent davon in
+      Norwegen. Ob Daten kopiert wurden, ließ das Unternehmen offen.
+    en: >-
+      DNB Finans refers to just under 10,000 customers, around 70 percent of
+      them Norwegian. The company did not say whether data was copied.
+sources:
+  - title: "DNB-datter rammet av datainnbrudd - E24"
+    publisher: "E24"
+    url: https://e24.no/boers-og-finans/i/2v3zax/dnb-datter-rammet-av-datainnbrudd
+    kind: media
+    publishedOn: "2026-12-27"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

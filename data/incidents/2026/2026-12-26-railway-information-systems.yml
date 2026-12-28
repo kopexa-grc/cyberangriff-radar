@@ -1,0 +1,47 @@
+id: 2026-12-26-railway-information-systems
+organization: railway-information-systems
+title:
+  de: "Unbefugter Zugriff auf japanisches Hotelbuchungssystem Raku-tsu"
+  en: "Unauthorized access to Japanese hotel booking system Raku-tsu"
+summary:
+  de: >-
+    Der japanische IT-Dienstleister Railway Information Systems hat am 26.
+    Dezember 2026 mitgeteilt, dass Unbefugte von außen auf einen Teil der
+    Server des Systems Raku-tsu (らく通) zugegriffen haben. Hotels und
+    Gasthäuser verwalten damit ihre Buchungskanäle. Der Dienst wurde für
+    eine Notfallwartung abgeschaltet, ein Termin für die Wiederaufnahme
+    stand nicht fest. Das Hotel Kaze no Yama in Iida informierte seine Gäste
+    über die Störung.
+  en: >-
+    The Japanese IT provider Railway Information Systems said on 26 December
+    2026 that some servers of its Raku-tsu (らく通) system had been accessed
+    from outside without authorization. Hotels and inns use it to manage
+    their booking channels. The service was taken down for emergency
+    maintenance, with no date set for its return. Hotel Kaze no Yama in Iida
+    informed its guests about the disruption.
+disclosedOn: "2026-12-26"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Ob personenbezogene Daten von Gästen betroffen sind, wird untersucht.
+    en: >-
+      Whether personal data of guests is affected is under investigation.
+related:
+  - organization: hotel-kaze-no-yama
+    role: customer
+sources:
+  - title: "【重要】「らく通」に関する不正アクセスに伴う緊急メンテナンスとサービス停止のお知らせ（第一報：2026年12月26日 午前10時00分時点）"
+    publisher: "Railway Information Systems"
+    url: https://www.jrs.co.jp/news/info/6273/
+    kind: organization
+    publishedOn: "2026-12-26"
+    accessedOn: "2026-12-28"
+  - title: "【重要】ホテル予約管理システムの不具合に関して | ホテル風の山 公式サイト- 長野県飯田市のマウンテンリゾート"
+    publisher: "Hotel Kaze no Yama"
+    url: https://kazenoyama.jp/news/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E3%83%9B%E3%83%86%E3%83%AB%E4%BA%88%E7%B4%84%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E4%B8%8D%E5%85%B7%E5%90%88%E3%81%AB%E9%96%A2%E3%81%97/
+    kind: related-party
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

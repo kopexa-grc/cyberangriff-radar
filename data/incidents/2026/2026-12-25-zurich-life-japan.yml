@@ -1,0 +1,49 @@
+id: 2026-12-25-zurich-life-japan
+organization: zurich-life-japan
+title:
+  de: "Abfluss von Kundendaten beim Versicherer Zurich Life Insurance Japan"
+  en: "Leak of customer data at insurer Zurich Life Insurance Japan"
+summary:
+  de: >-
+    Der japanische Lebensversicherer Zurich Life Insurance Japan teilte am
+    25. Dezember 2026 mit, dass durch einen unbefugten Zugriff Kundendaten
+    abgeflossen sind. Der Zugriff auf das Kundenportal und das
+    Vermittlerportal erfolgte vom 21. Dezember, 19 Uhr, bis zum 22.
+    Dezember, 15 Uhr. Betroffen sind unter anderem Policennummern, Namen,
+    Geburtsdaten, Adressen und Telefonnummern aktueller und früherer Kunden,
+    von Interessenten und von Vermittlern. Konto-, Kreditkarten- und
+    Gesundheitsdaten sind nach Angaben des Unternehmens nicht enthalten.
+  en: >-
+    Japanese life insurer Zurich Life Insurance Japan announced on 25
+    December 2026 that customer data had been leaked through unauthorised
+    access. The customer portal and the agency portal were accessed from 7
+    p.m. on 21 December to 3 p.m. on 22 December. The data includes policy
+    numbers, names, dates of birth, addresses and phone numbers of current
+    and former customers, prospective customers and sales agents. According
+    to the company, account, credit card and health data are not included.
+disclosedOn: "2026-12-25"
+occurred:
+  from: "2026-12-21"
+  to: "2026-12-22"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt bis zu 1,5 Millionen Datensätze; die Zahl
+      entspricht nicht der Zahl der Personen. Beide Portale und weitere
+      Onlinedienste wurden abgeschaltet, die Ursache wird untersucht.
+    en: >-
+      The company cites up to 1.5 million records; this is not the number of
+      people. Both portals and other online services were taken offline, and
+      the cause is being investigated.
+sources:
+  - title: "チューリッヒ生命、顧客や募集人の情報最大150万件が漏えい 口座や健康情報は含まず | ScanNetSecurity"
+    publisher: "ScanNetSecurity"
+    url: https://scan.netsecurity.ne.jp/article/2026/12/28/57179.html
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

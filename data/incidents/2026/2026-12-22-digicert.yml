@@ -1,0 +1,41 @@
+id: 2026-12-22-digicert
+organization: digicert
+title:
+  de: "Schadcode zum Abgreifen von Kartendaten im Warenkorb von DigiCert"
+  en: "Card-skimming code on DigiCert's shopping cart"
+summary:
+  de: >-
+    Das Sicherheitsunternehmen Sansec fand am 22. Dezember 2026 im Warenkorb
+    des US-Zertifikatsanbieters DigiCert Schadcode, der Kreditkartendaten
+    abgreift. Er gelangte laut Sansec über den eingebundenen
+    Übersetzungsdienst OneLink auf die Seite. Sansec ordnet den Angriff der
+    Gruppe QuickFetch zu.
+  en: >-
+    Security company Sansec found malicious code that steals credit card
+    data on the shopping cart of US certificate provider DigiCert on 22
+    December 2026. According to Sansec it came in through the embedded
+    translation service OneLink. Sansec attributes the attack to the group
+    QuickFetch.
+disclosedOn: "2026-12-22"
+attackTypes: [supply-chain, malware]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Eine Stellungnahme von DigiCert und Angaben zu betroffenen Kunden
+      enthält die Quelle nicht.
+    en: >-
+      The source contains no statement by DigiCert and no information on
+      customers affected.
+actor:
+  name: "QuickFetch"
+  attributedBy: "Sansec"
+sources:
+  - title: "QuickFetch supply chain attacks hit DigiCert and Barnes & Noble | Sansec"
+    publisher: "Sansec"
+    url: https://sansec.io/research/quickfetch-supply-chain-attacks
+    kind: researcher
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

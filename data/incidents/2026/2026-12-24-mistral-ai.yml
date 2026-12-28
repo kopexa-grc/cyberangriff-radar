@@ -1,0 +1,41 @@
+id: 2026-12-24-mistral-ai
+organization: mistral-ai
+title:
+  de: "Unbefugter Zugriff auf Arbeitsumgebungen des Assistenten Vibe von Mistral AI"
+  en: "Unauthorized access to work environments of Mistral AI's Vibe assistant"
+summary:
+  de: >-
+    Das französische KI-Unternehmen Mistral AI hat Nutzer seines Assistenten
+    Vibe per E-Mail über einen unbefugten Zugriff informiert; ein Nutzer in
+    Spanien erhielt die Nachricht am 24. Dezember 2026. Ein unbekannter
+    Dritter gelangte in eine begrenzte Zahl temporärer Cloud-Umgebungen, die
+    am 3. und 4. November 2026 angelegt worden waren. Darin können Quellcode
+    aus GitHub-Repositorys, hochgeladene Dateien, Sitzungsverläufe und
+    gespeicherte Schlüssel gelegen haben. Der Zugang ist nach Angaben des
+    Unternehmens gesperrt.
+  en: >-
+    The French AI company Mistral AI informed users of its Vibe assistant by
+    email of unauthorized access; one user in Spain received the notice on
+    24 December 2026. An unidentified third party entered a limited number
+    of temporary cloud environments created on 3 and 4 November 2026. These
+    may have contained source code from GitHub repositories, uploaded files,
+    session histories and stored keys. The company says it has revoked the
+    access.
+disclosedOn: "2026-12-24"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Mistral AI kann nach eigenen Angaben nicht genau sagen, welche Daten
+      in den einzelnen Umgebungen lagen und welche kopiert wurden.
+    en: >-
+      Mistral AI says it cannot specify which data was in each environment
+      or which data was copied.
+sources:
+  - title: "Mistral AI: brecha de seguridad (dic. 2026) y qué hacer"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/mistral-2026-12-24/
+    kind: media
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

@@ -1,0 +1,43 @@
+id: 2026-12-16-itochu-techno-solutions
+organization: itochu-techno-solutions
+title:
+  de: "Unbefugter Zugriff auf den Clouddienst StageCrew von ITOCHU Techno-Solutions"
+  en: "Unauthorised access to ITOCHU Techno-Solutions' StageCrew cloud service"
+summary:
+  de: >-
+    Der japanische IT-Dienstleister ITOCHU Techno-Solutions teilte am 16.
+    Dezember 2026 mit, dass Unbefugte am 12. Dezember auf seinen Clouddienst
+    StageCrew zugegriffen haben. Dabei flossen Zugangsdaten ab, auch
+    Kundendaten könnten betroffen sein. Von derselben IP-Adresse gab es am
+    selben Tag unbefugte Zugriffe auf andere Systeme von Kunden des
+    Dienstes. Das Unternehmen stoppte die KI- und Webdienste von StageCrew.
+  en: >-
+    Japanese IT service provider ITOCHU Techno-Solutions announced on 16
+    December 2026 that unauthorised parties had accessed its StageCrew cloud
+    service on 12 December. Authentication credentials were leaked, and
+    customer data may also be affected. On the same day, unauthorised access
+    to other systems of customers of the service came from the same IP
+    address. The company stopped the AI and web services of StageCrew.
+disclosedOn: "2026-12-16"
+occurred:
+  from: "2026-12-12"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Bestätigt ist der Abfluss von Zugangsdaten. Zahl und Namen der
+      betroffenen Kunden werden nicht genannt.
+    en: >-
+      The leak of credentials is confirmed. The number and names of the
+      customers affected are not stated.
+sources:
+  - title: "伊藤忠テクノソリューションズ提供のクラウドサービス「StageCrew」に不正アクセス | ScanNetSecurity"
+    publisher: "ScanNetSecurity"
+    url: https://scan.netsecurity.ne.jp/article/2026/12/28/57175.html
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"

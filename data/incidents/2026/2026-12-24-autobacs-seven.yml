@@ -1,0 +1,46 @@
+id: 2026-12-24-autobacs-seven
+organization: autobacs-seven
+title:
+  de: "Unbefugter Zugriff auf Kundendaten der App von Autobacs"
+  en: "Unauthorised access to customer data of the Autobacs app"
+summary:
+  de: >-
+    Der japanische Autozubehörhändler Autobacs Seven teilte am 24. Dezember
+    2026 mit, dass Unbefugte Daten von 409 Mitgliedern seiner offiziellen
+    App abgerufen haben könnten. Dritte hatten eine Schnittstelle (API) zum
+    Abruf von Mitgliedsdaten missbraucht. Das Unternehmen stellte den
+    Zugriff am 15. Dezember fest. Betroffen sein können Namen, Kontaktdaten
+    und Angaben zur Nutzung der Filialen, Kreditkartendaten speichert das
+    System nach Angaben des Unternehmens nicht.
+  en: >-
+    Japanese car accessories retailer Autobacs Seven announced on 24
+    December 2026 that unauthorised parties may have retrieved data of 409
+    members of its official app. Third parties had abused an interface (API)
+    for retrieving member data. The company detected the access on 15
+    December. Names, contact details and information on store use may be
+    affected; according to the company, the system does not store credit
+    card data.
+disclosedOn: "2026-12-24"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  peopleAffected: 409
+  note:
+    de: >-
+      Der Abfluss ist möglich, aber nicht bestätigt. Autobacs Seven hatte am
+      10. Dezember einen unbefugten Zugriff auf seine Anmeldeseite und am
+      23. Dezember einen auf das Videosystem für Werkstattarbeiten gemeldet.
+      Ob die Fälle zusammenhängen, ist nicht bekannt.
+    en: >-
+      The leak is possible but not confirmed. Autobacs Seven had reported
+      unauthorised access to its login site on 10 December and to its video
+      system for workshop jobs on 23 December. Whether the cases are
+      connected is not known.
+sources:
+  - title: "オートバックス公式アプリにサイバー攻撃、APIの不正利用で409人の個人情報漏洩の恐れ 来店状況や利用金額も対象｜情報漏洩のニュース"
+    publisher: "セキュリティ対策Lab"
+    url: https://rocket-boys.co.jp/security-measures-lab/autobacs-official-app-api-unauthorized-access-data-breach-409-20261224/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+reviewedAt: "2026-12-28"
