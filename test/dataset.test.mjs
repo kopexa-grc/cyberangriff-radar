@@ -7,7 +7,7 @@ import {
   monthlyStats,
   regionalStats,
 } from "../src/dataset.mjs";
-import { publicationFiles } from "../src/publish.mjs";
+import { MAX_PART_BYTES, publicationFiles } from "../src/publish.mjs";
 import { eventSchema, incidentSchema } from "../src/schema.mjs";
 
 const root = path.resolve(import.meta.dirname, "..", "data");
@@ -160,12 +160,46 @@ test("the published parts add up to the dataset and are addressed by content", a
     return list;
   });
   assert.deepEqual(incidents, dataset.incidents);
+  for (const part of index.months)
+    assert.ok(Buffer.byteLength(files.get(part.path)) <= MAX_PART_BYTES);
   assert.deepEqual(
     JSON.parse(files.get(index.organizations.path)),
     dataset.organizations,
   );
   assert.match(index.organizations.hash, /^[0-9a-f]{12}$/);
   assert.deepEqual(JSON.parse(files.get("radar.json")), dataset);
+});
+
+test("a large month is split; a newer incident leaves its older parts untouched", () => {
+  const big = (n) => ({
+    id: `2026-12-${n}`,
+    disclosedOn: `2026-12-${n}`,
+    summary: "ü".repeat(MAX_PART_BYTES / 5),
+  });
+  const small = { id: "2026-11-01", disclosedOn: "2026-11-01" };
+  const publish = (incidents) => {
+    const files = new Map(publicationFiles({ organizations: [], incidents }));
+    return { files, months: JSON.parse(files.get("index.json")).months };
+  };
+  const incidents = ["14", "13", "12", "11", "10"].map(big).concat(small);
+  const { files, months } = publish(incidents);
+  assert.deepEqual(
+    months.map((part) => [part.path, part.count]),
+    [
+      ["incidents/2026-12-3.json", 1],
+      ["incidents/2026-12-2.json", 2],
+      ["incidents/2026-12-1.json", 2],
+      ["incidents/2026-11.json", 1],
+    ],
+  );
+  assert.deepEqual(
+    months.flatMap((part) => JSON.parse(files.get(part.path))),
+    incidents,
+  );
+  // The whole month stays available at its documented address.
+  assert.equal(JSON.parse(files.get("incidents/2026-12.json")).length, 5);
+  const later = publish([big("15"), ...incidents]).months;
+  assert.deepEqual(later.slice(1), months.slice(1));
 });
 
 test("context events need a day, a known kind and a source; they are published oldest first", async () => {

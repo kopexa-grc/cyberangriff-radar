@@ -36,10 +36,12 @@ https://kopexa-grc.github.io/cyberangriff-radar/v1/
 | `index.json` | Entry point: `schemaVersion`, `generatedAt`, the vocabularies, totals, statistics and the list of parts |
 | `organizations.json` | All organizations |
 | `incidents/<YYYY-MM>.json` | The incidents disclosed in that month, newest first |
+| `incidents/<YYYY-MM>-<n>.json` | The same month in several parts, once it exceeds 1 MB; the highest number is the newest |
 | `radar.json` | Everything in one file, for consumers that want a single download |
 
 `index.json` lists each part with its `path`, a `hash` of its content and, for
-months, the `count`. Append the hash as `?v=<hash>` when fetching a part, so a
+incidents, the `month` and the `count`. A large month has several entries; read
+the paths from the index instead of building them. Append the hash as `?v=<hash>` when fetching a part, so a
 cached part is never combined with a newer index. `stats.months` is the
 precomputed number of incidents per month of disclosure and attack type;
 `stats.dach.months` holds the same for organizations headquartered in Germany,
