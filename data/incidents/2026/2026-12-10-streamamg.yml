@@ -1,0 +1,52 @@
+id: 2026-12-10-streamamg
+organization: streamamg
+title:
+  de: "Cyberangriff auf StreamAMG legt Streams englischer Fußballklubs lahm"
+  en: "Cyberattack on StreamAMG takes down English football clubs' streams"
+summary:
+  de: >-
+    Der britische Streaming-Anbieter StreamAMG hat nach einem Cyberangriff
+    sein gesamtes Netzwerk abgeschaltet. Dadurch fielen am 8. Dezember 2026
+    Video- und Spielübertragungen mehrerer Klubs der English Football League
+    aus, darunter Charlton Athletic, Leicester City, Plymouth Argyle und
+    Port Vale. Nach Angaben des Unternehmens betrifft der Angriff eine
+    Backup-Datenbank aus den Jahren 2020 bis 2022 und ist eingedämmt.
+  en: >-
+    British streaming provider StreamAMG suspended its entire network
+    following a cyberattack. As a result, video and match streams of several
+    English Football League clubs went down on 8 December 2026, including
+    Charlton Athletic, Leicester City, Plymouth Argyle and Port Vale.
+    According to the company, the attack relates to a backup database from
+    2020 to 2022 and has been contained.
+disclosedOn: "2026-12-10"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      StreamAMG hat nicht mitgeteilt, wie viele Klubs die Plattform nutzen
+      und ob die alte Datenbank personenbezogene Daten von Fans enthielt.
+      Leicester City erklärte, eigene Informationen des Klubs seien nicht
+      kompromittiert.
+    en: >-
+      StreamAMG has not said how many clubs use its platform or whether the
+      old database held supporters' personal data. Leicester City said the
+      club's own information had not been compromised.
+related:
+  - organization: charlton-athletic
+    role: customer
+  - organization: leicester-city
+    role: customer
+  - organization: plymouth-argyle
+    role: customer
+  - organization: port-vale
+    role: customer
+sources:
+  - title: "Hackers take down Charlton, Leicester streams"
+    publisher: "Inside World Football"
+    url: https://www.insideworldfootball.com/2026/12/10/hackers-take-down-charlton-leicester-streams/
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

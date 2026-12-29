@@ -1,0 +1,48 @@
+id: 2026-12-24-cash-nl
+organization: cash-nl
+title:
+  de: "Angreifer übernehmen Server mit Gehaltsdaten des Anbieters Cash"
+  en: "Attackers take control of a server holding payroll data at Cash"
+summary:
+  de: >-
+    Beim niederländischen Softwareanbieter Cash haben Unbefugte die volle
+    Kontrolle über einen Server der Lohnprogramme Microloon und CashLonen
+    erlangt. Nach Angaben des Unternehmens nutzten sie eine Schwachstelle in
+    der Webserver-Software. Der erste festgestellte Zugriff erfolgte am 10.
+    Dezember 2026, die letzte bekannte Aktivität am 23. Dezember. Am 24.
+    Dezember wurde der Einbruch entdeckt, der Server vom Internet getrennt
+    und die Kundschaft per E-Mail informiert.
+  en: >-
+    At Dutch software provider Cash, unauthorised parties gained full
+    control of a server used for the payroll programs Microloon and
+    CashLonen. According to the company, they exploited a vulnerability in
+    the web server software. The first identified access was on 10 December
+    2026 and the last known activity on 23 December. On 24 December the
+    intrusion was discovered, the server was disconnected from the internet
+    and customers were informed by email.
+disclosedOn: "2026-12-24"
+occurred:
+  from: "2026-12-10"
+  to: "2026-12-23"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Auf dem Server lagen unverschlüsselte Daten von Beschäftigten der
+      Kunden, darunter Name, Anschrift, Geburtsdatum, Bürgerservicenummer
+      und Lohndaten, bei CashLonen auch die IBAN. Ob sie eingesehen, kopiert
+      oder verändert wurden, kann das Unternehmen nicht feststellen.
+    en: >-
+      The server held unencrypted data on customers' employees, including
+      name, address, date of birth, citizen service number and payroll data,
+      and for CashLonen also the IBAN. The company cannot establish whether
+      the data were viewed, copied or altered.
+sources:
+  - title: "Datalek bij een server van Microloon en CashLonen"
+    publisher: "Cash"
+    url: https://cash.nl/knowledge/datalek-bij-een-server-van-microloon-en-cashlonen
+    kind: organization
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

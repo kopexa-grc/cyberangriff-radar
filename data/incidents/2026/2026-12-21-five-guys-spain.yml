@@ -1,0 +1,43 @@
+id: 2026-12-21-five-guys-spain
+organization: five-guys-spain
+title:
+  de: "Unbefugter Zugriff auf Dienstleister von Five Guys Spain mit Beschäftigtendaten"
+  en: "Unauthorised access at Five Guys Spain's service provider holding employee data"
+summary:
+  de: >-
+    Five Guys Spain hat seine Beschäftigten über einen unbefugten Zugriff
+    auf Systeme des Dienstleisters Squarepoint informiert, der die
+    Personalsoftware mit der Lohnabrechnung verbindet. Squarepoint stellte
+    den Zugriff nach Angaben von brechas.es am 11. Dezember 2026 fest, er
+    dauerte demnach wenige Minuten. In dem System lagen Namen,
+    Ausweisnummern, Kontaktdaten, Bankverbindungen, Gehaltsdaten und Angaben
+    zu Krankschreibungen.
+  en: >-
+    Five Guys Spain has informed its employees of unauthorised access to
+    systems of the service provider Squarepoint, which connects the HR
+    software with payroll. According to brechas.es, Squarepoint detected the
+    access on 11 December 2026 and says it lasted a few minutes. The system
+    held names, ID numbers, contact details, bank account numbers, salary
+    data and information on sick leave.
+disclosedOn: "2026-12-21"
+attackTypes: [supply-chain, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Laut der Mitteilung wurden keine Daten heruntergeladen. Ob sie
+      eingesehen wurden, lässt sich weder bestätigen noch ausschließen. Das
+      angegebene Datum ist der Tag, an dem brechas.es die Mitteilung
+      erhielt.
+    en: >-
+      According to the notice, no data were downloaded. Whether they were
+      viewed can neither be confirmed nor ruled out. The date given is the
+      day on which brechas.es received the notice.
+sources:
+  - title: "Five Guys: brecha de seguridad (dic. 2026) y qué hacer"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/fiveguys-2026-12-21/
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

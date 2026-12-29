@@ -1,0 +1,55 @@
+id: 2026-12-21-clickdimensions
+organization: clickdimensions
+title:
+  de: "Missbrauch von Zugangsschlüsseln der Kunden von ClickDimensions"
+  en: "Abuse of ClickDimensions customers' application secrets"
+summary:
+  de: >-
+    Der Marketingsoftware-Anbieter ClickDimensions (heute Click) nahm seine
+    Plattform am 21. Dezember 2026 wegen ungewöhnlicher Aktivitäten vom Netz
+    und forderte Kunden auf, die für die Anbindung an Microsoft Entra ID
+    genutzten Zugangsschlüssel zu löschen. Das Sicherheitsunternehmen
+    Huntress beobachtete, dass ein Angreifer solche Schlüssel in 18 von ihm
+    überwachten Kundenumgebungen missbrauchte. Auch eSentire sah passende
+    Aktivitäten bei mehreren Kunden; laut öffentlichen Berichten laufen sie
+    seit dem 18. Dezember.
+  en: >-
+    The marketing software provider ClickDimensions (now Click) took its
+    platform offline on 21 December 2026 because of unusual activity and
+    asked customers to delete the client secrets used for the connection to
+    Microsoft Entra ID. The security company Huntress observed a threat
+    actor abusing such secrets across 18 customer tenants it monitors.
+    eSentire also saw matching activity at multiple customers; according to
+    public reporting, it has been going on since 18 December.
+disclosedOn: "2026-12-21"
+attackTypes: [supply-chain, unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      ClickDimensions hatte laut eSentire weder eine Ursache genannt noch
+      eine Kompromittierung bestätigt. Später teilte das Unternehmen mit,
+      auch Zugangsdaten weiterer Anbindungen könnten betroffen sein.
+    en: >-
+      According to eSentire, ClickDimensions had not stated a root cause or
+      confirmed a compromise. The company later said that credentials for
+      further connectors may also be involved.
+sources:
+  - title: "ClickDimensions Application Secrets Abused to Access Microsoft Cloud Environments"
+    publisher: "eSentire"
+    url: https://www.esentire.com/security-advisories/clickdimensions-application-secrets-abused-to-access-microsoft-cloud-environments
+    kind: researcher
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-29"
+  - title: "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html
+    kind: media
+    accessedOn: "2026-12-29"
+  - title: "ClickDimensions Status"
+    publisher: "ClickDimensions"
+    url: https://status.clickdimensions.com/
+    kind: organization
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,71 @@
+id: 2026-12-06-nhn-cloud
+organization: nhn-cloud
+title:
+  de: "Angriff auf das Rechenzentrum von NHN Cloud in Gwangju"
+  en: "Attack on NHN Cloud's data center in Gwangju"
+summary:
+  de: >-
+    Der südkoreanische Cloudanbieter NHN Cloud hat am 6. Dezember 2026 einen
+    unbefugten Zugriff und die Installation von Schadsoftware in seinem
+    Rechenzentrum in Gwangju gemeldet. Der Angriff fiel in die Zeit vom 29.
+    November bis 5. Dezember und nutzte eine Schwachstelle in einem
+    Grafikkartentreiber von Nvidia. Einige Hypervisoren wurden infiziert,
+    einige virtuelle Server von Kunden kommunizierten mit externen Systemen.
+    NHN Cloud sperrte die Angriffswege und meldete den Vorfall der Behörde
+    KISA.
+  en: >-
+    The South Korean cloud provider NHN Cloud reported unauthorized access
+    and the installation of malware in its Gwangju data center on 6 December
+    2026. The attack took place between 29 November and 5 December and used
+    a vulnerability in an Nvidia graphics driver. Some hypervisors were
+    infected, and some customers' virtual servers communicated with external
+    systems. NHN Cloud blocked the attack paths and reported the incident to
+    the agency KISA.
+disclosedOn: "2026-12-06"
+occurred:
+  from: "2026-11-29"
+  to: "2026-12-05"
+attackTypes: [unauthorized-access, malware]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Ein Abfluss personenbezogener Daten war bei NHN Cloud bis zum 7.
+      Dezember nicht bestätigt. Am 8. Dezember meldete der Bezahldienst NHN
+      Payco einen Datenabfluss, der laut der Zeitung Hankyung auf diesen
+      Angriff zurückgeht.
+    en: >-
+      No leak of personal data had been confirmed at NHN Cloud by 7
+      December. On 8 December, the payment service NHN Payco reported a data
+      leak which, according to the newspaper Hankyung, stems from this
+      attack.
+related:
+  - organization: nhn-payco
+    role: customer
+sources:
+  - title: "NHN클라우드 광주 데이터센터 해킹…개인정보 유출 여부 조사 중"
+    publisher: "ZDNet Korea"
+    url: https://zdnet.co.kr/view/?no=20261207090646
+    kind: media
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-29"
+  - title: "NHN클라우드 광주 데이터센터 침해사고…GPU 드라이버 취약점 악용 추정"
+    publisher: "전자신문"
+    url: https://www.etnews.com/20261207000050
+    kind: media
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-29"
+  - title: "NHN Cloud Asks Customers to Check Their Logs for Two Hacker IP Addresses"
+    publisher: "Computing.net"
+    url: https://computing.net/nhn-cloud-asks-customers-to-check-their-logs-for-two-hacker-ip-addresses/
+    kind: media
+    publishedOn: "2026-12-07"
+    accessedOn: "2026-12-29"
+  - title: "NHN페이코 해킹, 개인정보 570만건 유출…결제정보 미포함"
+    publisher: "한국경제"
+    url: https://www.hankyung.com/article/2026120865667
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

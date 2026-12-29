@@ -1,0 +1,57 @@
+id: 2026-12-20-yodeck
+organization: yodeck
+title:
+  de: "Cyberangriff auf den Digital-Signage-Anbieter Yodeck"
+  en: "Cyberattack on digital signage provider Yodeck"
+summary:
+  de: >-
+    Beim US-Anbieter Yodeck, dessen Software Inhalte auf digitalen Anzeigen
+    steuert, verschaffte sich ein Angreifer am 19. Dezember 2026 Zugang zur
+    Cloud-Infrastruktur und schickte unbefugten Code an die Abspielgeräte
+    der Kunden. Bildschirme blieben dadurch leer. Das Unternehmen machte
+    dies am 20. Dezember bekannt und spielte die Plattform aus einer
+    Sicherung wieder ein. Nach einer vorläufigen Untersuchung wurde auf
+    Namen, E-Mail-Adressen, Telefonnummern, Rechnungs- und Lieferadressen
+    sowie Gerätestandorte von Kunden zugegriffen. Zahlungsdaten seien nicht
+    betroffen.
+  en: >-
+    At the US provider Yodeck, whose software manages content on digital
+    displays, an intruder accessed the cloud infrastructure on 19 December
+    2026 and sent unauthorized code to customers' media players. Screens
+    went blank as a result. The company disclosed this on 20 December and
+    restored the platform from a backup. A preliminary investigation
+    confirmed unauthorized access to customer names, email addresses, phone
+    numbers, billing and shipping addresses and device location details.
+    Payment information was unaffected, it said.
+disclosedOn: "2026-12-20"
+occurred:
+  from: "2026-12-19"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Geschäftsleitung sagte dem Fachmagazin invidis, der Zugang sei
+      über eine speziell präparierte Datei gelungen. Laut invidis drang
+      derselbe Angreifer bei mindestens sechs Plattformen für digitale
+      Anzeigen ein.
+    en: >-
+      Company executives told the trade publication invidis that a specially
+      crafted file had allowed the intruder to gain access. According to
+      invidis, the same attacker infiltrated at least six digital signage
+      platforms.
+sources:
+  - title: "Yodeck restores most digital signage devices after cyberattack"
+    publisher: "DysruptionHub"
+    url: https://dysruptionhub.com/yodeck-cyberattack-digital-signage-outage/
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-29"
+  - title: "Cyberattacker breaches six digital signage CMS platforms"
+    publisher: "AV Magazine"
+    url: https://www.avinteractive.com/news/cybersecurity/cyberattacker-breaches-six-digital-signage-cms-platforms-22-12-2026/
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,42 @@
+id: 2026-12-24-kernel-wealth
+organization: kernel-wealth
+title:
+  de: "Zugriff auf Kundenkonten des neuseeländischen Vorsorgeanbieters Kernel"
+  en: "Customer accounts accessed at New Zealand KiwiSaver provider Kernel"
+summary:
+  de: >-
+    Beim neuseeländischen Anbieter von KiwiSaver-Vorsorgekonten Kernel haben
+    sich Unbefugte in einzelne Kundenkonten eingeloggt. Das Unternehmen
+    informierte seine Kunden am 24. Dezember 2026 über Anmeldeversuche in
+    den vorangegangenen 48 Stunden. Verwendet wurden demnach E-Mail-Adressen
+    und Passwörter, die vermutlich aus Datenlecks bei anderen Unternehmen
+    stammen. In einer kleinen Zahl von Fällen ohne
+    Zwei-Faktor-Authentifizierung waren die Anmeldungen erfolgreich.
+  en: >-
+    Unauthorised parties logged in to some customer accounts at New Zealand
+    KiwiSaver provider Kernel. The company informed its customers on 24
+    December 2026 of login attempts over the previous 48 hours. It said the
+    attempts used email addresses and passwords believed to have been
+    exposed in data leaks from other companies. In a small number of cases
+    without two-factor authentication, the logins were successful.
+disclosedOn: "2026-12-24"
+attackTypes: [account-takeover]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      Kernel hat nach eigenen Angaben keine Hinweise auf einen Einbruch in
+      die eigenen Systeme gefunden. Die betroffenen Kunden wurden direkt
+      kontaktiert.
+    en: >-
+      Kernel says it has found no evidence that its own systems were
+      breached. The affected customers were contacted directly.
+sources:
+  - title: "Pak’nSave, New World, Coastguard NZ websites down after Xmas cyber attacks; KiwiSaver accounts also accessed"
+    publisher: "ZB"
+    url: https://z-umbraco-nzb-frontend-lin-as-ae-pr.azurewebsites.net/news/national/pak-nsave-new-world-coastguard-nz-websites-down-after-xmas-cyber-attacks-kiwisaver-accounts-also-accessed/
+    kind: media
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

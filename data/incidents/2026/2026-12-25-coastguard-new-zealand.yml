@@ -1,0 +1,50 @@
+id: 2026-12-25-coastguard-new-zealand
+organization: coastguard-new-zealand
+title:
+  de: "Unbefugter Zugriff auf Datenbank der neuseeländischen Seenotretter Coastguard"
+  en: "Unauthorised access to the database of New Zealand's Coastguard"
+summary:
+  de: >-
+    Die neuseeländische Seenotrettungsorganisation Coastguard Tautiaki Moana
+    hat am 25. Dezember 2026 einen unbefugten Zugriff auf ihre Datenbank
+    gemeldet. Er erfolgte nach ihren Angaben über eine externe Plattform für
+    den E-Mail-Versand. Vollständige Kreditkartennummern wurden demnach
+    nicht entwendet, welche weiteren Daten betroffen sind, wird noch
+    geprüft. Die Websites wurden vorsorglich abgeschaltet, Einsätze auf dem
+    Wasser waren nicht beeinträchtigt.
+  en: >-
+    New Zealand maritime search and rescue charity Coastguard Tautiaki Moana
+    reported unauthorised access to its database on 25 December 2026. It
+    said access was gained through a third-party platform used to send
+    emails. No full credit card numbers were taken, and it is still being
+    established what other information was involved. The websites were taken
+    offline as a precaution, and the on-water response was not affected.
+disclosedOn: "2026-12-25"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Mitgliedschaften, Spenden, Kursbuchungen und Rufzeichen konnten über
+      die Websites vorübergehend nicht bearbeitet werden. Die
+      Datenschutzbehörde wurde informiert.
+    en: >-
+      Memberships, donations, course bookings and callsigns could
+      temporarily not be handled through the websites. The Office of the
+      Privacy Commissioner was notified.
+sources:
+  - title: "Coastguard hit by Christmas Day cyber-attack"
+    publisher: "1News"
+    url: https://www.1news.co.nz/2026/12/25/coastguard-hit-by-christmas-day-cyber-attack/
+    kind: media
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-29"
+  - title: "Pak’nSave, New World, Coastguard NZ websites down after Xmas cyber attacks; KiwiSaver accounts also accessed"
+    publisher: "ZB"
+    url: https://z-umbraco-nzb-frontend-lin-as-ae-pr.azurewebsites.net/news/national/pak-nsave-new-world-coastguard-nz-websites-down-after-xmas-cyber-attacks-kiwisaver-accounts-also-accessed/
+    kind: media
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

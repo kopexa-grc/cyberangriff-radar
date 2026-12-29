@@ -1,0 +1,54 @@
+id: 2026-12-16-corrective-services-nsw
+organization: corrective-services-nsw
+title:
+  de: "Unbefugter Zugriff auf Daten von Straffälligen bei Corrective Services NSW"
+  en: "Unauthorized access to offender data at Corrective Services NSW"
+summary:
+  de: >-
+    Bei Corrective Services NSW, der Strafvollzugsbehörde des australischen
+    Bundesstaats New South Wales, gab es einen unbefugten Zugriff auf das
+    Online-System Just Connect, über das Besuche und Termine in
+    Haftanstalten gebucht werden. Betroffen sind nach einer am 16. Dezember
+    2026 veröffentlichten Mitteilung Informationen über aktuelle und frühere
+    Straffällige. Daten von Besuchern, Opfern und Beschäftigten seien nicht
+    betroffen. Das System wurde zeitweise abgeschaltet, Cyber Security NSW
+    stufte den Fall als schweren Cybervorfall ein.
+  en: >-
+    Corrective Services NSW, the prison authority of the Australian state of
+    New South Wales, experienced unauthorized access to its online system
+    Just Connect, which is used to arrange visits and appointments at
+    correctional centres. According to a statement published on 16 December
+    2026, information relating to current and former offenders is affected.
+    Visitor, victim and staff data were not affected, it said. The system
+    was temporarily taken offline, and Cyber Security NSW declared a major
+    cyber incident.
+disclosedOn: "2026-12-16"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Nach ersten Untersuchungen könnten rund 550.000 Datensätze betroffen
+      sein; die Zahl entspricht nicht zwingend der Zahl der Personen. Laut
+      Minister Anoulack Chanthivong wird angenommen, dass der Zugriff über
+      eine ungesicherte Schnittstelle (API) möglich war.
+    en: >-
+      Initial investigations indicate that approximately 550,000 records may
+      be affected; this does not necessarily represent the number of
+      individuals. According to minister Anoulack Chanthivong, the access is
+      believed to have been possible through an unsecured API.
+sources:
+  - title: "Corrective Services NSW Cyber Security Update"
+    publisher: "The National Tribune"
+    url: https://www.nationaltribune.com.au/corrective-services-nsw-cyber-security-update/
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-29"
+  - title: "Authorities say AI being weaponised by hackers amid spate of cyber attacks in NSW"
+    publisher: "ABC News"
+    url: https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

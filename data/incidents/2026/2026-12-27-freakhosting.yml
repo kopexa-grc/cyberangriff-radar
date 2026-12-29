@@ -1,0 +1,48 @@
+id: 2026-12-27-freakhosting
+organization: freakhosting
+title:
+  de: "Kundendatenbank des Hostinganbieters FREAKHOSTING kopiert"
+  en: "Customer database of hosting provider FREAKHOSTING copied"
+summary:
+  de: >-
+    Beim britischen Hostinganbieter FREAKHOSTING haben Unbefugte am 26. und
+    27. Dezember 2026 Kundendaten kopiert. Nach Angaben des Unternehmens
+    nutzten sie eine Schwachstelle in der Webhosting-Software Enhance und
+    gelangten von einem Server aus in das Abrechnungssystem und weitere
+    Plattformen. Kopiert wurden unter anderem Kontaktdaten, gehashte
+    Passwörter, Zugangsdaten zu Diensten und Rechnungsdaten. Betroffen sind
+    aktuelle und ehemalige Kunden.
+  en: >-
+    At UK hosting provider FREAKHOSTING, an unauthorised party copied
+    customer data on 26 and 27 December 2026. According to the company, a
+    weakness in the web hosting software Enhance was used to take over a
+    server and from there reach the billing system and other platforms. The
+    copied data include contact details, hashed passwords, service login
+    details and billing history. Current and former customers are affected.
+disclosedOn: "2026-12-27"
+occurred:
+  from: "2026-12-26"
+  to: "2026-12-27"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Kopiert wurden auch Sicherungen einiger Websites und Postfächer sowie
+      ein Teil der Supporttickets. Von gespeicherten Karten sind die letzten
+      vier Ziffern und das Ablaufdatum enthalten. Eine Veröffentlichung der
+      Daten ist dem Unternehmen nicht bekannt.
+    en: >-
+      Backups of some websites and mailboxes and some support tickets were
+      also copied. For saved cards, the last four digits and expiry date are
+      included. The company knows of no publication of the data.
+sources:
+  - title: "FREAKHOSTING data breach, December 2026: what happened and what to do | FREAKHOSTING"
+    publisher: "FREAKHOSTING"
+    url: https://freakhosting.com/blog/security-incident-december-2026/
+    kind: organization
+    publishedOn: "2026-12-27"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,44 @@
+id: 2026-12-22-polylang
+organization: polylang
+title:
+  de: "Cyberangriff auf den WordPress-Plugin-Anbieter Polylang"
+  en: "Cyberattack on WordPress plugin provider Polylang"
+summary:
+  de: >-
+    Der französische Anbieter des WordPress-Übersetzungsplugins Polylang hat
+    am 17. Dezember 2026 einen Einbruch in seine IT-Systeme festgestellt.
+    Das geht aus einer Mitteilung an Kunden hervor, die Cyberattaque.org
+    vorliegt. Auf personenbezogene Daten, gehashte Passwörter,
+    Lizenzschlüssel und die mit den Lizenzen verbundenen Domains könnte
+    zugegriffen worden sein. Polylang setzte alle Kundenpasswörter zurück
+    und erzeugte die Lizenzschlüssel neu, Zahlungsdaten sind nach eigenen
+    Angaben nicht betroffen.
+  en: >-
+    The French provider of the WordPress translation plugin Polylang
+    detected an intrusion into its IT systems on 17 December 2026. This is
+    stated in a customer notification obtained by Cyberattaque.org. Personal
+    data, hashed passwords, licence keys and the domains linked to the
+    licences may have been accessed. Polylang reset all customer passwords
+    and regenerated the licence keys; by its own account, payment data is
+    not affected.
+disclosedOn: "2026-12-22"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Der Zugriff auf die Daten ist als möglich beschrieben. Eine
+      Veränderung des Plugin-Codes oder ein direkter Zugriff auf Websites
+      von Kunden wird in der Mitteilung nicht erwähnt.
+    en: >-
+      Access to the data is described as possible. The notification does not
+      mention any modification of the plugin code or direct access to
+      customers' websites.
+sources:
+  - title: "Polylang piraté : les administrateurs WordPress menacés"
+    publisher: "Cyberattaque.org"
+    url: https://www.cyberattaque.org/wordpress-polylang-leader-des-extensions-multilingues-victime-dune-cyberattaque/
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

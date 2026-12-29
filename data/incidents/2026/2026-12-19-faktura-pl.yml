@@ -1,0 +1,34 @@
+id: 2026-12-19-faktura-pl
+organization: faktura-pl
+title:
+  de: "Unbefugter lädt Dokumente beim polnischen Rechnungsdienst Faktura.pl herunter"
+  en: "Unauthorised person downloads documents from Polish invoicing service Faktura.pl"
+summary:
+  de: >-
+    Beim polnischen Onlinedienst für Rechnungen Faktura.pl hat ein
+    Unbefugter einen Teil der gespeicherten Dokumente heruntergeladen. Nach
+    Angaben des Anbieters ermöglichte dies ein Fehler, der am 17. Dezember
+    2026 entdeckt und behoben wurde. 94 Prozent der Dateien stammen aus den
+    Jahren 2008 bis 2022. Rechnungen aus dem Jahr 2026, Passwörter,
+    Zahlungskartendaten und KSeF-Zertifikate sind demnach nicht betroffen.
+  en: >-
+    At Polish online invoicing service Faktura.pl, an unauthorised person
+    downloaded some of the stored documents. According to the provider, this
+    was made possible by a bug that was discovered and fixed on 17 December
+    2026. 94 percent of the files date from 2008 to 2022. Invoices from
+    2026, passwords, payment card data and KSeF certificates are not
+    affected, it says.
+disclosedOn: "2026-12-19"
+attackTypes: [data-breach]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "Duży wyciek danych finansowych / księgowych z faktura.pl Dane z kilkunastu lat (!)"
+    publisher: "Sekurak"
+    url: https://sekurak.pl/duzy-wyciek-danych-finansowych-ksiegowych-z-faktura-pl-dane-z-kilkunastu-lat/
+    kind: media
+    publishedOn: "2026-12-19"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

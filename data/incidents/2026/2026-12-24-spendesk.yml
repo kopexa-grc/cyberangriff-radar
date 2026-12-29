@@ -1,0 +1,45 @@
+id: 2026-12-24-spendesk
+organization: spendesk
+title:
+  de: "Unbefugter Zugriff auf Finanzdaten von Firmenkunden bei Spendesk"
+  en: "Unauthorised access to business customers' financial data at Spendesk"
+summary:
+  de: >-
+    Beim französischen Anbieter für Ausgabenmanagement Spendesk hat ein
+    Unbefugter am 13. Dezember 2026 auf ein Werkzeug für Ausgabenstatistiken
+    zugegriffen. Eingesehen wurden IBAN, Kontostände, personenbezogene Daten
+    und zusammengefasste Ausgabenstatistiken von Firmenkunden. Am 17.
+    Dezember stellte das Unternehmen fest, dass der Vorfall größer war als
+    zunächst angenommen. Kartennummern, einzelne Transaktionen und
+    Kundengelder waren nach Angaben von Spendesk nicht betroffen.
+  en: >-
+    At French spend management provider Spendesk, an unauthorised party
+    accessed a tool for spending statistics on 13 December 2026. IBANs,
+    account balances, personal data and aggregated spending statistics of
+    business customers were viewed. On 17 December the company found that
+    the incident was larger than first identified. Card numbers, individual
+    transactions and customer funds were not affected, according to
+    Spendesk.
+disclosedOn: "2026-12-24"
+occurred:
+  from: "2026-12-13"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl der betroffenen Unternehmen und Nutzer wurde nicht
+      mitgeteilt. Ob alle eingesehenen Daten auch abgeflossen sind, ist laut
+      Bericht offen.
+    en: >-
+      The number of companies and users affected was not disclosed.
+      According to the report, it is not established whether all the data
+      viewed was also exfiltrated.
+sources:
+  - title: "Spendesk victime d’une cyberattaque : les données financières des entreprises menacées"
+    publisher: "Cyberattaque.org"
+    url: https://www.cyberattaque.org/spendesk-victime-dune-cyberattaque-les-donnees-bancaires-et-financieres-des-entreprises-menacees/
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

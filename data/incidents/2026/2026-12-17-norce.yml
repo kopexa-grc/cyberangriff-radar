@@ -1,0 +1,47 @@
+id: 2026-12-17-norce
+organization: norce
+title:
+  de: "Unbefugter Zugriff auf Bestelldaten bei der E-Commerce-Plattform Norce"
+  en: "Unauthorised access to order data at e-commerce platform Norce"
+summary:
+  de: >-
+    Ein Unbefugter hatte vom Abend des 16. bis zum Morgen des 17. Dezember
+    2026 Zugriff auf Bestelldaten bei der schwedischen E-Commerce-Plattform
+    Norce. Nach Angaben des Unternehmens nutzte er gültige Zugangsdaten, die
+    außerhalb des Unternehmens abgeflossen waren. Betroffen sind Namen,
+    Kontaktdaten und Bestellinhalte von Kunden der angeschlossenen
+    Onlineshops, Karten- oder Bankdaten wurden nicht gefunden. Norce hat den
+    Zugriff beendet und Anzeige erstattet.
+  en: >-
+    An unauthorised party had access to order data at Swedish e-commerce
+    platform Norce from the evening of 16 December to the morning of 17
+    December 2026. According to the company, valid login credentials that
+    had leaked outside the company were used. Names, contact details and
+    order contents of customers of the connected online shops are affected;
+    no card or bank data was found. Norce has cut off the access and filed a
+    police report.
+disclosedOn: "2026-12-17"
+occurred:
+  from: "2026-12-16"
+  to: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen sind laut Geschäftsführer rund 30 Händler. Welche Daten
+      tatsächlich abgerufen wurden und wie viele Endkunden betroffen sind,
+      wurde noch untersucht.
+    en: >-
+      According to the CEO, around 30 merchants are affected. Which data was
+      actually retrieved and how many end customers are affected was still
+      being examined.
+sources:
+  - title: "E-handelsplattform drabbad av dataintrång – vd:n bekräftar"
+    publisher: "Ehandel.se"
+    url: https://www.ehandel.se/dataintrang-hos-norce-ett-30-tal-e-handlare-berors
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

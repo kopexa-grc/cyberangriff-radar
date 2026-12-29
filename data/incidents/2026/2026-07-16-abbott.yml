@@ -1,0 +1,52 @@
+id: 2026-07-16-abbott
+organization: abbott
+title:
+  de: "Angriff auf die Krebsdiagnostik-Sparte von Abbott"
+  en: "Attack on Abbott's Cancer Diagnostics business"
+summary:
+  de: >-
+    Beim US-Gesundheitskonzern Abbott verschafften sich Angreifer um den 19.
+    Juni 2026 Zugang zu Systemen der Krebsdiagnostik-Sparte, der früheren
+    Exact Sciences. Der Angriff wurde am 8. Juli entdeckt und am 16. Juli
+    bekannt gemacht. Nach Angaben des Unternehmens nutzten die Angreifer
+    Telefon-Phishing. Offengelegt wurden unter anderem Namen,
+    Sozialversicherungsnummern, Geburtsdaten, Finanz- und Kontaktdaten sowie
+    medizinische Unterlagen; seit Abschluss der Auswertung im Dezember
+    informiert Abbott die Betroffenen.
+  en: >-
+    At the US healthcare company Abbott, attackers gained access to systems
+    of the Cancer Diagnostics business, formerly Exact Sciences, on or
+    around 19 June 2026. The attack was detected on 8 July and disclosed on
+    16 July. According to the company, the attackers used voice phishing.
+    Exposed information includes names, Social Security numbers, dates of
+    birth, financial and contact information and medical records; having
+    completed its analysis in December, Abbott is notifying those affected.
+disclosedOn: "2026-07-16"
+attackTypes: [data-breach, unauthorized-access]
+vector: phishing
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Laut dem Generalstaatsanwalt von Texas sind rund 1,3 Millionen
+      Einwohner des Bundesstaats betroffen. Mehrere Verzeichnisse von
+      Datenschutzmeldungen nennen insgesamt 14.458.982 Betroffene, was
+      SecurityWeek nicht unabhängig prüfen konnte. Die Gruppe ShinyHunters
+      bekannte sich zu dem Angriff und veröffentlichte später die mutmaßlich
+      gestohlenen Daten.
+    en: >-
+      According to the Texas Attorney General, roughly 1.3 million residents
+      of the state are affected. Several breach-tracking websites report a
+      total of 14,458,982 affected individuals, which SecurityWeek could not
+      independently verify. The ShinyHunters group took credit for the
+      attack and later leaked the allegedly stolen data.
+sources:
+  - title: "Abbott Data Breach Reportedly Impacts 14.5 Million People"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

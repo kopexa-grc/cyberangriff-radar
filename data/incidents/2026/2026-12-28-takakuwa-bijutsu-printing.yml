@@ -1,0 +1,45 @@
+id: 2026-12-28-takakuwa-bijutsu-printing
+organization: takakuwa-bijutsu-printing
+title:
+  de: "Unbefugter Zugriff auf den Onlineshop Hako Meister für Verpackungsmaterial"
+  en: "Unauthorized access to packaging materials online shop Hako Meister"
+summary:
+  de: >-
+    Die japanische Druckerei Takakuwa Bijutsu Printing hat am 9. Dezember
+    2026 Hinweise auf einen unbefugten Zugriff auf ihren Onlineshop Hako
+    Meister für Verpackungsmaterial festgestellt und die Seite am selben Tag
+    abgeschaltet. Nach Angaben des Betreibers zeigen Spuren, dass Dritte am
+    10. und 11. Oktober 2026 eine Funktion der Seite missbrauchten. Als
+    Ursache gilt eine Schwachstelle in der eingesetzten Software.
+  en: >-
+    Japanese printing company Takakuwa Bijutsu Printing found signs of
+    unauthorized access to its packaging materials online shop Hako Meister
+    on 9 December 2026 and took the site offline the same day. According to
+    the operator, traces show that third parties abused a function of the
+    site on 10 and 11 October 2026. A vulnerability in the software used is
+    believed to be the cause.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-10-10"
+  to: "2026-10-11"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Schätzungsweise 15.641 Mitgliederdatensätze könnten abgeflossen sein,
+      darunter Namen, Geburtsdaten, Anschriften, Telefonnummern,
+      E-Mail-Adressen und Angaben zu Käufen.
+    en: >-
+      An estimated 15,641 member records may have been leaked, including
+      names, dates of birth, addresses, phone numbers, email addresses and
+      purchase details.
+sources:
+  - title: "包装資材通販サイトで個人情報流出か - サイトの一部機能を悪用"
+    publisher: "Security NEXT"
+    url: https://www.security-next.com/194466
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,47 @@
+id: 2026-12-27-kakao-enterprise
+organization: kakao-enterprise
+title:
+  de: "Unbefugter Zugriff auf Kakao Cloud und Abfluss von Zugangsdaten"
+  en: "Unauthorized access to Kakao Cloud and leak of credentials"
+summary:
+  de: >-
+    Der südkoreanische Cloudanbieter Kakao Enterprise hat am 27. Dezember
+    2026 einen Angriff auf seinen Dienst Kakao Cloud bekannt gegeben. Nach
+    Angaben des Unternehmens gibt es Hinweise, dass Angreifer am 24.
+    Dezember gegen 20:16 Uhr ein Administratorkonto übernahmen, auch ein
+    unbefugter Zugriff auf interne Systeme wurde festgestellt. Abgeflossen
+    sind E-Mail-Adressen, Benutzernamen und Passwörter. Zudem gibt es
+    Hinweise auf den Abfluss von Zugriffsschlüsseln für die Cloud.
+  en: >-
+    South Korean cloud provider Kakao Enterprise disclosed an attack on its
+    Kakao Cloud service on 27 December 2026. According to the company, there
+    are signs that attackers took over an administrator account at around
+    8:16 p.m. on 24 December, and unauthorized access to internal systems
+    was also confirmed. Email addresses, user names and passwords were
+    leaked. There are also indications that cloud access keys were leaked.
+disclosedOn: "2026-12-27"
+occurred:
+  from: "2026-12-24"
+attackTypes: [unauthorized-access, account-takeover, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Passwörter waren einweg-verschlüsselt gespeichert, einige wurden
+      offenbar entschlüsselt und daraufhin zurückgesetzt. Zahl der
+      betroffenen Personen und Kunden sowie der Weg zur Übernahme des
+      Administratorkontos sind nicht bekannt.
+    en: >-
+      The passwords were stored with one-way encryption; some appear to have
+      been cracked and were reset. The number of affected people and
+      customers and how the administrator account was taken over are not
+      known.
+sources:
+  - title: "카카오클라우드 해킹…개인정보 유출, 관리자 계정 탈취·인증키 유출 정황"
+    publisher: "데일리시큐 (Daily Secu)"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210575
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,51 @@
+id: 2026-12-28-instytut-lacznosci
+organization: instytut-lacznosci
+title:
+  de: "Datenbankkopie des polnischen Instytut Łączności bei Dienstleister verschlüsselt"
+  en: "Database copy of Poland's Instytut Łączności encrypted at a service provider"
+summary:
+  de: >-
+    Das polnische staatliche Forschungsinstitut Instytut Łączności hat am
+    28. Dezember 2026 über einen Cyberangriff auf seinen externen
+    Dienstleister für das Finanz- und Buchhaltungssystem informiert. Am 15.
+    September verschafften sich Unbefugte Zugang zur IT-Umgebung des
+    Dienstleisters, drei Tage später verschlüsselten sie Daten, darunter
+    eine Kopie der Datenbank des Instituts. Betroffen sein können
+    Beschäftigte, ehemalige Beschäftigte, Vertragspartner und Kunden. Die
+    Systeme im Institut selbst blieben verfügbar.
+  en: >-
+    Polish state research institute Instytut Łączności disclosed on 28
+    December 2026 a cyberattack on the external provider of its finance and
+    accounting system. On 15 September an unauthorised party gained access
+    to the provider's IT environment and three days later encrypted data,
+    including a copy of the institute's database. Current and former
+    employees, contractors and customers may be affected. The systems at the
+    institute itself remained available.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-09-15"
+  to: "2026-09-18"
+attackTypes: [supply-chain, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Ein Diebstahl oder eine Veröffentlichung von Daten ist nicht
+      bestätigt, das Institut schließt ein Auslesen oder Kopieren aber nicht
+      aus. Bei einem Teil der Beschäftigten können Gehaltsdaten von April
+      2014 bis August 2025 enthalten sein. Der Dienstleister wird nicht
+      genannt.
+    en: >-
+      Theft or publication of data has not been confirmed, but the institute
+      does not rule out that data were read or copied. For some employees
+      the data may include salary history from April 2014 to August 2025.
+      The provider is not named.
+sources:
+  - title: "Cyberatak u dostawcy państwowego instytutu"
+    publisher: "GSMONLINE.PL"
+    url: https://gsmonline.pl/artykuly/cyberatak-u-dostawcy-panstwowego-instytutu
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

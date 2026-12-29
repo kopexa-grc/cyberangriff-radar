@@ -1,0 +1,46 @@
+id: 2026-12-18-fujifilm-business-innovation
+organization: fujifilm-business-innovation
+title:
+  de: "Unbefugter Zugriff auf das Anmeldesystem der Clouddienste von FUJIFILM Business Innovation"
+  en: "Unauthorized access to the sign-in system of FUJIFILM Business Innovation cloud services"
+summary:
+  de: >-
+    FUJIFILM Business Innovation aus Japan hat am 18. Dezember 2026 einen
+    unbefugten Zugriff auf das Authentifizierungssystem seiner Clouddienste
+    gemeldet. E-Mail-Adressen einiger Kunden und Zugangsdaten für die
+    Verknüpfung mit Diensten anderer Anbieter sind nach Angaben des
+    Unternehmens möglicherweise abgeflossen. Ab etwa 1 Uhr am 18. Dezember
+    wurden einige Produkte und Dienste abgeschaltet oder eingeschränkt; seit
+    dem 24. Dezember gehen sie schrittweise wieder in Betrieb.
+  en: >-
+    FUJIFILM Business Innovation of Japan reported unauthorized access to
+    the authentication system of its cloud services on 18 December 2026.
+    According to the company, email addresses of some customers and
+    credentials used to link its services with those of other providers may
+    have leaked. From about 1 a.m. on 18 December, some products and
+    services were shut down or restricted; they have been returning in
+    stages since 24 December.
+disclosedOn: "2026-12-18"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Ein tatsächlicher Abfluss ist laut Unternehmen nicht festgestellt,
+      auch keine Veröffentlichung oder missbräuchliche Nutzung (Stand 28.
+      Dezember 2026). Administratoren sollen vorsorglich Client-Secrets und
+      Authentifizierungstoken sperren oder erneuern.
+    en: >-
+      According to the company, no actual leak has been established, nor any
+      publication or misuse (as of 28 December 2026). As a precaution,
+      administrators are asked to revoke or renew client secrets and
+      authentication tokens.
+sources:
+  - title: "不正アクセスによる情報流出の可能性に関するご報告とお詫び／一部の商品・サービスの提供再開について"
+    publisher: "富士フイルムビジネスイノベーション"
+    url: https://www.fujifilm.com/fb/ja/news/14942
+    kind: organization
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

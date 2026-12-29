@@ -1,0 +1,45 @@
+id: 2026-12-28-mitsui-fudosan-realty
+organization: mitsui-fudosan-realty
+title:
+  de: "Kundendaten aus dem Bewertungssystem von Mitsui Fudosan Realty abgeflossen"
+  en: "Customer data leaked from Mitsui Fudosan Realty's property valuation system"
+summary:
+  de: >-
+    Der japanische Immobilienvermittler Mitsui Fudosan Realty hat am 8.
+    Dezember 2026 festgestellt, dass sein Immobilienbewertungssystem der
+    Marke Mitsui no Rehouse kompromittiert wurde. Nach Angaben des
+    Unternehmens ergab die Untersuchung, dass Dateien mit personenbezogenen
+    Daten abgeflossen sind. Der betroffene Server wurde abgeschaltet, eine
+    zugehörige Supportseite für Verkäufer ist vorübergehend außer Betrieb.
+  en: >-
+    Japanese real estate broker Mitsui Fudosan Realty confirmed on 8
+    December 2026 that its property valuation system under the Mitsui no
+    Rehouse brand had been compromised. According to the company, the
+    investigation found that files containing personal data had been leaked.
+    The affected server was taken offline and a related support page for
+    sellers is temporarily suspended.
+disclosedOn: "2026-12-28"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Abgeflossen sind unter anderem 733 Datensätze von Kunden, die eine
+      Bewertung angefragt hatten, 3.012 Registerauszüge mit Angaben zu
+      Immobilien und Eigentümern, 1.239 Datensätze zu anderen Unternehmen
+      und deren Ansprechpartnern, 389 Vergleichsangebote sowie 1.073 Namen
+      von Beschäftigten.
+    en: >-
+      The leaked data includes 733 records of customers who had requested a
+      valuation, 3,012 registry records with property and owner details,
+      1,239 records on other companies and their contacts, 389 comparable
+      sales and listings, and 1,073 employee names.
+sources:
+  - title: "不動産査定システムから顧客情報などが流出 - 三井不動産リアルティ"
+    publisher: "Security NEXT"
+    url: https://www.security-next.com/194344
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

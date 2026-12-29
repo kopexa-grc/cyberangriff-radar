@@ -1,0 +1,55 @@
+id: 2026-12-08-nhn-payco
+organization: nhn-payco
+title:
+  de: "Abfluss von Kunden- und Händlerdaten beim Bezahldienst NHN Payco"
+  en: "Customer and merchant data taken from payment service NHN Payco"
+summary:
+  de: >-
+    Beim südkoreanischen Bezahldienst NHN Payco sind personenbezogene Daten
+    von Kunden und Händlern abgeflossen. Nach Angaben des Unternehmens vom
+    8. Dezember 2026 begann der Angriff am 29. November. Der Angreifer
+    nutzte eine Softwareschwachstelle, erlangte Administratorrechte,
+    installierte Schadsoftware und entwendete die Daten am 5. Dezember. Laut
+    der Zeitung Hankyung ist der Vorfall eine Folge des Angriffs auf ein
+    Rechenzentrum der Schwesterfirma NHN Cloud.
+  en: >-
+    Personal data of customers and merchants was taken from the South Korean
+    payment service NHN Payco. According to a company statement of 8
+    December 2026, the attack began on 29 November. The attacker exploited a
+    software vulnerability, obtained administrator rights, installed malware
+    and took the data on 5 December. According to the newspaper Hankyung,
+    the incident is a consequence of the attack on a data center of its
+    sister company NHN Cloud.
+disclosedOn: "2026-12-08"
+occurred:
+  from: "2026-11-29"
+  to: "2026-12-05"
+attackTypes: [data-breach, supply-chain, malware]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind rund 5,7 Millionen Privatkunden und etwa 360.000
+      Händler. Namen, Anschriften, Telefon- und Kontonummern waren
+      verschlüsselt, Geburtsdatum, Geschlecht und Staatsangehörigkeit nicht.
+      Zugangsdaten, Zahlungspasswörter, Kartendaten und der Schlüssel zur
+      Entschlüsselung sind laut Unternehmen nicht abgeflossen.
+    en: >-
+      Around 5.7 million private customers and about 360,000 merchants are
+      affected. Names, addresses, telephone and account numbers were
+      encrypted; dates of birth, gender and nationality were not. According
+      to the company, login details, payment passwords, card details and the
+      decryption key were not taken.
+related:
+  - organization: nhn-cloud
+    role: supplier
+sources:
+  - title: "NHN페이코 해킹, 개인정보 570만건 유출…결제정보 미포함"
+    publisher: "한국경제"
+    url: https://www.hankyung.com/article/2026120865667
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

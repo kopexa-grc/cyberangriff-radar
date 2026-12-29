@@ -1,0 +1,45 @@
+id: 2026-12-11-vestwell
+organization: vestwell
+title:
+  de: "Abfluss personenbezogener Daten beim Vorsorgeanbieter Vestwell"
+  en: "Personal data obtained from savings plan provider Vestwell"
+summary:
+  de: >-
+    Beim New Yorker Anbieter Vestwell, der staatlich geförderte
+    Vorsorgepläne verwaltet, hat ein Unbefugter personenbezogene Daten von
+    Nutzern der Plattform erlangt. Betroffen ist unter anderem der
+    Altersvorsorgeplan SecureSavings des US-Bundesstaats Colorado, wie
+    dessen Finanzministerium am 11. Dezember 2026 mitteilte. Entdeckt wurde
+    der Vorfall am 1. Dezember. Zu den Daten gehören
+    Sozialversicherungsnummern, E-Mail-Adressen und Telefonnummern; Hinweise
+    auf gestohlene Gelder gibt es nach vorläufiger Untersuchung nicht.
+  en: >-
+    At New York-based Vestwell, which manages state-facilitated savings
+    plans, an unauthorized party obtained personal information linked to
+    users of its platform. Those affected include users of SecureSavings,
+    the retirement plan of the US state of Colorado, as the state's
+    Department of the Treasury announced on 11 December 2026. The breach was
+    discovered on 1 December. The data includes Social Security numbers,
+    email addresses and phone numbers; the preliminary investigation found
+    no evidence of stolen funds.
+disclosedOn: "2026-12-11"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Nutzer in Colorado wurde nicht genannt.
+    en: >-
+      The number of Colorado users affected was not disclosed.
+related:
+  - organization: state-of-colorado
+    role: customer
+sources:
+  - title: "Colorado SecureSavings retirement plan attacked, data exposed"
+    publisher: "The Colorado Sun"
+    url: https://coloradosun.com/2026/12/11/colorado-securesavings-retirement-plan-impacted-by-data-breach/
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

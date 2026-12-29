@@ -1,0 +1,47 @@
+id: 2026-12-16-fator-rh
+organization: fator-rh
+title:
+  de: "Beschäftigtendaten von Kunden des Personalsoftware-Anbieters Fator RH kopiert"
+  en: "Employee data of clients of HR software provider Fator RH copied"
+summary:
+  de: >-
+    Beim brasilianischen Personalsoftware-Anbieter Fator RH haben Unbefugte
+    am 2. Dezember 2026 auf Systeme zugegriffen und Dateien mit Daten von
+    Beschäftigten der Kunden kopiert. Das teilte die Gesundheitsstiftung
+    Fundação de Saúde Itaiguapy, die das System GCPEC des Anbieters nutzt,
+    am 16. Dezember mit. Bei ihr betrifft dies Steuernummern,
+    Login-Kennungen, Namen und in einzelnen Fällen Angaben zum Berufsleben
+    wie Disziplinar- oder Kündigungsvermerke.
+  en: >-
+    At Brazilian HR software provider Fator RH, unauthorised parties
+    accessed systems on 2 December 2026 and copied files containing data on
+    clients' employees. The health foundation Fundação de Saúde Itaiguapy,
+    which uses the provider's GCPEC system, said this on 16 December. In its
+    case, the data are tax numbers, login identifiers, names and, in
+    specific cases, information on working life such as disciplinary or
+    termination records.
+disclosedOn: "2026-12-16"
+occurred:
+  from: "2026-12-02"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Weitere betroffene Kunden und die Zahl der Betroffenen werden nicht
+      genannt. Die Untersuchung dauert an.
+    en: >-
+      Other affected clients and the number of people affected are not
+      named. The investigation is continuing.
+related:
+  - organization: fundacao-de-saude-itaiguapy
+    role: customer
+sources:
+  - title: "COMUNICADO SOBRE INCIDENTE DE SEGURANÇA ENVOLVENDO DADOS PESSOAIS  – Hospital Itamed"
+    publisher: "Hospital Itamed"
+    url: https://itamed.com.br/2026/12/16/comunicado-sobre-incidente-de-seguranca-envolvendo-dados-pessoais/
+    kind: related-party
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

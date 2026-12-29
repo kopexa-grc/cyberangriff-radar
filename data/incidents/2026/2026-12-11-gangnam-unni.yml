@@ -1,0 +1,52 @@
+id: 2026-12-11-gangnam-unni
+organization: gangnam-unni
+title:
+  de: "Abfluss sensibler Nutzerdaten bei der Schönheitsplattform Gangnam Unni"
+  en: "Sensitive user data taken from aesthetic medicine platform Gangnam Unni"
+summary:
+  de: >-
+    Bei der südkoreanischen Plattform für ästhetische Medizin Gangnam Unni
+    sind im Juli 2026 Daten von Nutzern abgeflossen. Laut der Betreiberin
+    Healing Paper gab es vom 2. bis 6. Juli unbefugte Zugriffe auf eine
+    Schnittstelle zur Abfrage von Beratungsanfragen. Bekannt wurde das am
+    11. Dezember 2026, nachdem es bei der Untersuchung eines weiteren
+    Datenlecks vom September aufgefallen war. Betroffen sein können
+    Kontaktdaten, Angaben zu Behandlungen und Terminen, Zahlungsangaben und
+    Fotos.
+  en: >-
+    User data was taken from the South Korean aesthetic medicine platform
+    Gangnam Unni in July 2026. According to the operator Healing Paper,
+    there was unauthorized access from 2 to 6 July to an interface for
+    retrieving consultation requests. This became known on 11 December 2026
+    after it was noticed during the investigation of another data leak from
+    September. Contact details, information on treatments and appointments,
+    payment information and photos may be affected.
+disclosedOn: "2026-12-11"
+occurred:
+  from: "2026-07-02"
+  to: "2026-07-06"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Der Bericht nennt insgesamt 1,72 Millionen Betroffene, davon rund 1,25
+      Millionen in Südkorea und rund 470.000 im Ausland. Fotos flossen nur
+      bei Nutzern in Südkorea ab. Ursache war dieselbe Schwachstelle wie im
+      September; ob dieselben Täter dahinterstehen, ist nicht geklärt.
+    en: >-
+      The report gives a total of 1.72 million people affected, around 1.25
+      million of them in South Korea and around 470,000 abroad. Photos were
+      taken only from users in South Korea. The cause was the same
+      vulnerability as in September; whether the same perpetrators are
+      behind it has not been established.
+sources:
+  - title: "[단독] \"시술 사진 또 털렸다\"…강남언니, 172만명 피해"
+    publisher: "한스경제"
+    url: https://www.hansbiz.co.kr/news/articleView.html?idxno=893119
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

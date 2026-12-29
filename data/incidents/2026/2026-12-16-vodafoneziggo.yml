@@ -1,0 +1,53 @@
+id: 2026-12-16-vodafoneziggo
+organization: vodafoneziggo
+title:
+  de: "Abfluss von Daten von VodafoneZiggo beim Gutscheindienstleister Frontwave"
+  en: "VodafoneZiggo data taken from voucher provider Frontwave"
+summary:
+  de: >-
+    Bei einem Angriff auf den Dienstleister Frontwave sind Daten von Kunden
+    und Beschäftigten des niederländischen Telekommunikationsanbieters
+    VodafoneZiggo abgeflossen. Das teilte VodafoneZiggo am 16. Dezember 2026
+    mit. Frontwave gibt für das Unternehmen Gutscheine aus. Betroffen sind
+    Namen und E-Mail-Adressen, teils auch Mobilfunknummern, Kundennummern
+    und Gutscheinangaben. Die Einlösung der Gutscheine wurde vorübergehend
+    ausgesetzt.
+  en: >-
+    Data of customers and employees of the Dutch telecoms provider
+    VodafoneZiggo was taken in an attack on the service provider Frontwave.
+    VodafoneZiggo announced this on 16 December 2026. Frontwave issues
+    vouchers for the company. Names and email addresses are affected, in
+    some cases also mobile numbers, customer numbers and voucher details.
+    Redemption of the vouchers was temporarily suspended.
+disclosedOn: "2026-12-16"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind rund 148.000 Kunden und Beschäftigte. Passwörter,
+      Bankdaten und Anschriften sind laut VodafoneZiggo nicht abgeflossen.
+      Ob auch andere Kunden von Frontwave betroffen sind, ist nicht bekannt.
+    en: >-
+      Around 148,000 customers and employees are affected. According to
+      VodafoneZiggo, no passwords, bank details or addresses were leaked.
+      Whether other Frontwave clients are also affected is not known.
+related:
+  - organization: frontwave
+    role: supplier
+sources:
+  - title: "Almost 150,000 hit in latest data leak through VodafoneZiggo"
+    publisher: "DutchNews.nl"
+    url: https://www.dutchnews.nl/2026/12/almost-150000-hit-in-latest-data-leak-through-vodafoneziggo/
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-29"
+  - title: "Major supply chain hack at Dutch telco affects 148K customers and employees"
+    publisher: "Techzine"
+    url: https://www.techzine.eu/news/security/146620/major-supply-chain-hack-at-dutch-telco-affects-148k-customers-and-employees/
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

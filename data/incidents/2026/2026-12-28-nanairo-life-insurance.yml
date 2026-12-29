@@ -1,0 +1,43 @@
+id: 2026-12-28-nanairo-life-insurance
+organization: nanairo-life-insurance
+title:
+  de: "Unbefugter Zugriff auf Systeme des Versicherers Nanairo Life"
+  en: "Unauthorized access to systems of insurer Nanairo Life"
+summary:
+  de: >-
+    Der japanische Lebensversicherer Nanairo Life hat am 28. Dezember 2026
+    einen unbefugten Zugriff auf seine Systeme bekannt gegeben. Nach Angaben
+    des Unternehmens sind personenbezogene Daten von vier Kunden
+    abgeflossen, bei zweien davon auch Angaben zu Erkrankungen und
+    Krankengeschichte. Mehrere Online-Verfahren, darunter Angebote und
+    Anträge, sind vorübergehend abgeschaltet.
+  en: >-
+    Japanese life insurer Nanairo Life disclosed unauthorized access to its
+    systems on 28 December 2026. According to the company, personal data of
+    four customers was leaked, including details of illnesses and medical
+    history for two of them. Several online procedures, including quotes and
+    applications, have been temporarily suspended.
+disclosedOn: "2026-12-28"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 4
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Untersuchung läuft, die Zahl der betroffenen Kunden kann laut
+      Unternehmen noch steigen. Ein Abfluss von Konto- oder
+      Kreditkartendaten wurde nicht festgestellt.
+    en: >-
+      The investigation is ongoing and the company says the number of
+      affected customers may rise. No leak of bank account or credit card
+      data has been identified.
+sources:
+  - title: "なないろ生命保険、不正アクセスで顧客4人の個人情報が漏洩 うち2人は傷病名・傷病歴も"
+    publisher: "Security Measures Lab (Rocket Boys)"
+    url: https://rocket-boys.co.jp/security-measures-lab/nanairo-life-data-breach-20261228/
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

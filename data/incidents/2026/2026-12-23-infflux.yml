@@ -1,0 +1,46 @@
+id: 2026-12-23-infflux
+organization: infflux
+title:
+  de: "Kundendaten von Linvosges beim Logistiksoftware-Anbieter Infflux entwendet"
+  en: "Linvosges customer data stolen at logistics software provider Infflux"
+summary:
+  de: >-
+    Beim französischen Anbieter von Logistiksoftware Infflux hat ein
+    Unbefugter auf das interne System zugegriffen und Daten aus einer Datei
+    mit personenbezogenen Daten von Kunden des Wäschehändlers Linvosges
+    entnommen. Das geht aus einer Mitteilung von Linvosges hervor, die
+    Cyberattaque.org vorliegt. Linvosges wurde demnach am 18. Dezember 2026
+    von Infflux informiert.
+  en: >-
+    At French logistics software provider Infflux, an unauthorised party
+    accessed the internal system and extracted data from a file containing
+    personal data of customers of household linen retailer Linvosges. This
+    is stated in a Linvosges notification obtained by Cyberattaque.org.
+    According to it, Infflux informed Linvosges on 18 December 2026.
+disclosedOn: "2026-12-23"
+attackTypes: [data-breach, supply-chain]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen und der Zeitpunkt des Zugriffs sind nicht
+      bekannt. Die Ransomware-Gruppe The Gentlemen hatte Infflux Mitte
+      November 2026 als Opfer genannt, ein Zusammenhang ist laut Bericht
+      nicht belegt.
+    en: >-
+      The number of people affected and the time of the access are not
+      known. The ransomware group The Gentlemen had named Infflux as a
+      victim in mid-November 2026; according to the report, a link has not
+      been established.
+related:
+  - organization: linvosges
+    role: customer
+sources:
+  - title: "Infflux : la cyberattaque se confirme chez le géant français des logiciels logistiques"
+    publisher: "Cyberattaque.org"
+    url: https://www.cyberattaque.org/infflux-la-cyberattaque-se-confirme-chez-le-geant-francais-des-logiciels-logistiques/
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

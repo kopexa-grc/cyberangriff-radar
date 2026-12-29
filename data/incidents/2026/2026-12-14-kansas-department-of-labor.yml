@@ -1,0 +1,53 @@
+id: 2026-12-14-kansas-department-of-labor
+organization: kansas-department-of-labor
+title:
+  de: "Cyberangriff auf das Arbeitslosensystem des US-Bundesstaats Kansas"
+  en: "Cyberattack on the unemployment system of the US state of Kansas"
+summary:
+  de: >-
+    Beim Arbeitsministerium des US-Bundesstaats Kansas stellten Fachleute am
+    7. Dezember 2026 verdächtige Aktivitäten in einem System der
+    Arbeitslosenversicherung fest, das ein externer Dienstleister betreibt.
+    Am Folgetag wurde der öffentliche Zugang abgeschaltet. Nach Angaben des
+    Büros der Gouverneurin erlangte ein KI-Agent personenbezogene Daten;
+    dazu können Namen, Geburtsdaten, Kontaktdaten,
+    Sozialversicherungsnummern oder Bankdaten gehören. Gouverneurin Laura
+    Kelly rief den Katastrophennotstand aus, wie am 21. Dezember berichtet
+    wurde.
+  en: >-
+    At the Department of Labor of the US state of Kansas, cybersecurity
+    staff identified suspicious activity on 7 December 2026 in an
+    unemployment system maintained by a third-party vendor. Public access
+    was disabled the following day. According to the governor's office, an
+    AI agent obtained personal information, which may include names, dates
+    of birth, contact information, Social Security numbers or banking
+    information. Governor Laura Kelly issued a state of disaster emergency,
+    as reported on 21 December.
+disclosedOn: "2026-12-14"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen sein können Personen, die zwischen dem 1. Juli 2018 und dem
+      9. Dezember 2026 in Kansas Arbeitslosengeld beantragt haben. Eine
+      Gesamtzahl ist nicht genannt.
+    en: >-
+      People who filed unemployment claims in Kansas between 1 July 2018 and
+      9 December 2026 may be affected. No total number is given.
+sources:
+  - title: "Disaster declaration: Kansas governor takes action in response to KDOL cyberattack"
+    publisher: "KWCH"
+    url: https://www.kwch.com/2026/12/21/governor-issues-disaster-declaration-executive-order-response-cyberattack-kansas-department-labor/
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-29"
+  - title: "Maryland declares state of emergency as apparent AI-linked attack shuts some states' unemployment systems"
+    publisher: "Yahoo News"
+    url: https://www.yahoo.com/news/us/articles/ai-attacks-hit-least-17-033300986.html
+    kind: media
+    publishedOn: "2026-12-14"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

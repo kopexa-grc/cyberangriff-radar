@@ -1,0 +1,66 @@
+id: 2026-12-11-ntt-west
+organization: ntt-west
+title:
+  de: "Unbefugter Zugriff auf den Zertifikatsdienst von NTT West für Hochschulen"
+  en: "Unauthorized access to NTT West's certificate service for universities"
+summary:
+  de: >-
+    Der japanische Telekommunikationsanbieter NTT West hat am 11. Dezember
+    2026 einen unbefugten Zugriff auf seinen Dienst zur Ausstellung von
+    Bescheinigungen für Hochschulen bekannt gegeben. Am Vortag hatte das
+    Unternehmen verdächtige Zugriffsprotokolle entdeckt und den Dienst
+    abgeschaltet. Laut einer dritten Mitteilung vom 23. Dezember nutzten die
+    Angreifer eine Schwachstelle im System aus, ein Teil der Bescheinigungen
+    ist abgeflossen. Betroffen sind neun Hochschulen, darunter die
+    Universitäten Tokio und Nagoya.
+  en: >-
+    Japanese telecommunications provider NTT West disclosed unauthorized
+    access to its certificate issuing service for universities on 11
+    December 2026. The company had discovered suspicious access logs the day
+    before and shut the service down. According to a third notice dated 23
+    December, the attackers exploited a vulnerability in the system and some
+    of the certificates were leaked. Nine universities are affected,
+    including the University of Tokyo and Nagoya University.
+disclosedOn: "2026-12-11"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Abgeflossen ist ein Teil der PDF-Dateien von rund 120.000 Personen,
+      etwa Studienbescheinigungen, Abschlusszeugnisse und
+      Leistungsnachweise.
+    en: >-
+      Some of the PDF files belonging to around 120,000 people were leaked,
+      such as enrolment certificates, graduation certificates and academic
+      transcripts.
+related:
+  - organization: aichi-gakuin-university
+    role: customer
+  - organization: osaka-university-of-economics
+    role: customer
+  - organization: kanazawa-institute-of-technology
+    role: customer
+  - organization: kansai-university
+    role: customer
+  - organization: university-of-tokyo
+    role: customer
+  - organization: doshisha-university
+    role: customer
+  - organization: nagasaki-university
+    role: customer
+  - organization: nagoya-university
+    role: customer
+  - organization: rikkyo-university
+    role: customer
+sources:
+  - title: "NTT西日本「証明書発行サービス」に不正アクセス、一部の証明書が外部に漏えい"
+    publisher: "ScanNetSecurity"
+    url: https://scan.netsecurity.ne.jp/article/2026/12/29/57189.html
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,44 @@
+id: 2026-12-20-checkin-com
+organization: checkin-com
+title:
+  de: "Unbefugter Zugriff auf eine Entwicklungsumgebung von Checkin.com"
+  en: "Unauthorised access to a development environment of Checkin.com"
+summary:
+  de: >-
+    Die schwedische Checkin.com Group, Anbieter von Identitätsprüfungen, hat
+    am 17. Dezember 2026 einen unbefugten Zugriff auf eine isolierte
+    Entwicklungsumgebung festgestellt und nach eigenen Angaben am selben Tag
+    beendet. Produktivsysteme und die Dienste zur Identitätsprüfung waren
+    demnach nicht betroffen. Eine kleine Zahl von Kunden, deren
+    Informationen betroffen sein könnten, wurde direkt informiert.
+  en: >-
+    Sweden's Checkin.com Group, a provider of identity verification,
+    identified unauthorised access to an isolated development environment on
+    17 December 2026 and says it contained it the same day. Production
+    systems and identity verification services were not affected, according
+    to the company. A small number of customers whose information may have
+    been involved were contacted directly.
+disclosedOn: "2026-12-20"
+occurred:
+  from: "2026-12-17"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Kontaktdaten, Bilder von Ausweisdokumenten, Selfies, biometrische
+      Daten, Finanzdaten und Zugangsdaten sind laut dem Unternehmen nicht
+      betroffen. Welche Angaben betroffen sein können, unterscheidet sich
+      demnach je Datensatz.
+    en: >-
+      According to the company, contact details, images of identity
+      documents, selfies, biometric data, financial data and credentials are
+      not affected. The details that may be affected differ between records,
+      it says.
+sources:
+  - title: "Security Update: Resolved Event in Isolated Development Environment"
+    publisher: "Checkin.com Group"
+    url: https://group.checkin.com/newsroom/security-update-resolved-event-in-isolated-development-environment
+    kind: organization
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

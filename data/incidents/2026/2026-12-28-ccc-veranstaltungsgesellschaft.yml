@@ -1,0 +1,45 @@
+id: 2026-12-28-ccc-veranstaltungsgesellschaft
+organization: ccc-veranstaltungsgesellschaft
+title:
+  de: "E-Mails aus internen Mailinglisten des CCC kopiert und veröffentlicht"
+  en: "Emails from internal CCC mailing lists copied and published"
+summary:
+  de: >-
+    Unbekannte haben am 27. Dezember 2026 zwischen 3:30 und 6:30 Uhr 1949
+    E-Mails aus Mailinglistenarchiven der Chaos Computer Club
+    Veranstaltungsgesellschaft abgerufen und veröffentlicht. Sie nutzten
+    nach Angaben des CCC eine Schwachstelle in der Archivsoftware
+    Hyperkitty. Die Listen dienen der Organisation von Veranstaltungen wie
+    dem Kongress 40C3, abgeflossen sind Absender und Inhalte. Der Zugriff
+    auf das System wurde am selben Tag um 17:30 Uhr gesperrt.
+  en: >-
+    On 27 December 2026 between 3:30 and 6:30 a.m., unknown parties
+    retrieved 1949 emails from mailing list archives of the Chaos Computer
+    Club event company and published them. According to the CCC, they
+    exploited a vulnerability in the archive software Hyperkitty. The lists
+    are used to organise events such as the 40C3 congress, and both senders
+    and message contents were taken. Access to the system was blocked at
+    5:30 p.m. the same day.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-27"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  recordsAffected: 1949
+  dataExfiltrated: true
+sources:
+  - title: "Unautorisierter Abruf von E-Mails aus Mailinglistenarchiven"
+    publisher: "Chaos Computer Club"
+    url: https://www.ccc.de/disclosure/2026-12-27-cccv-mailinglist-incident
+    kind: organization
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-29"
+  - title: "Datenleck beim 40C3: Mailinglisten-Archive veröffentlicht"
+    publisher: "heise online"
+    url: https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

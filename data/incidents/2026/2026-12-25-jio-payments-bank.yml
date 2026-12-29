@@ -1,0 +1,58 @@
+id: 2026-12-25-jio-payments-bank
+organization: jio-payments-bank
+title:
+  de: "Unbefugte Überweisungen bei der Jio Payments Bank über einen Dienstleister"
+  en: "Unauthorized transfers at Jio Payments Bank through a service provider"
+summary:
+  de: >-
+    Bei der indischen Jio Payments Bank wurden am 19. Dezember 2026
+    innerhalb von 17 Minuten 36,3 Millionen Rupien durch unbefugte
+    Transaktionen abgezogen. Laut Free Press Journal verschafften sich die
+    Täter mutmaßlich über ein Softwareunternehmen, das Zahlungen der Agenten
+    der Bank abwickelt, Zugriff auf das Transaktionssystem. Das Geld floss
+    über das Sofortzahlungssystem IMPS auf mehrere Konten. Die Cyberpolizei
+    von Navi Mumbai ermittelt.
+  en: >-
+    At the Indian Jio Payments Bank, 36.3 million rupees were withdrawn
+    through unauthorized transactions within 17 minutes on 19 December 2026.
+    According to the Free Press Journal, the perpetrators allegedly gained
+    access to the transaction system through a software company that
+    processes payments for the bank's agents. The money went to several
+    accounts through the instant payment system IMPS. The Navi Mumbai cyber
+    police are investigating.
+disclosedOn: "2026-12-25"
+occurred:
+  from: "2026-12-19"
+attackTypes: [fraud, supply-chain, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Die Berichte nennen 111 beziehungsweise 110 Transaktionen. Die Polizei
+      hat rund 6,8 Millionen Rupien auf mehreren Konten eingefroren; ein
+      Teil des Geldes war bereits abgehoben. Der Name des
+      Softwareunternehmens wird in den Berichten unterschiedlich geschrieben
+      (Epicindify, EpiKInDiFi).
+    en: >-
+      The reports give 111 and 110 transactions respectively. Police have
+      frozen around 6.8 million rupees in several accounts; part of the
+      money had already been withdrawn. The name of the software company is
+      spelled differently in the reports (Epicindify, EpiKInDiFi).
+related:
+  - organization: epikindifi
+    role: supplier
+sources:
+  - title: "Navi Mumbai Cyber Fraud: Hackers Allegedly Siphon Off ₹3.63 Crore From Jio Payments Bank Through 111 Transactions In 17 Minutes"
+    publisher: "Free Press Journal"
+    url: https://www.freepressjournal.in/mumbai/navi-mumbai-cyber-fraud-hackers-allegedly-siphon-off-363-crore-from-jio-payments-bank-through-111-transactions-in-17-minutes
+    kind: media
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-29"
+  - title: "Jio Payments Bank loses Rs 3.63 crore in cyber fraud; 110 unauthorised transactions detected"
+    publisher: "The Head and Tale"
+    url: https://theheadandtale.com/fintech-news/jio-payments-bank-loses-rs-3-63-crore-in-cyber-fraud-110-unauthorised-transactions-detected/
+    kind: media
+    publishedOn: "2026-12-26"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

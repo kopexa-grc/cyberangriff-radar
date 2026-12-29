@@ -1,0 +1,44 @@
+id: 2026-12-07-goldwin
+organization: goldwin
+title:
+  de: "Unbefugter Zugriff auf den Onlineshop von Goldwin"
+  en: "Unauthorized access to Goldwin's online store"
+summary:
+  de: >-
+    Das japanische Unternehmen Goldwin hat am 4. Dezember 2026 einen
+    unbefugten Zugriff auf das System seines Onlineshops festgestellt und
+    den Shop abgeschaltet. Am 7. Dezember machte es den Vorfall auf seiner
+    Website bekannt. Die weitere Untersuchung ergab, dass Kundendaten
+    abgeflossen sein könnten, darunter Name, Anschrift, Telefonnummer,
+    E-Mail-Adresse, Geburtsdatum, gehashtes Passwort, Bestelldaten und die
+    letzten vier Ziffern der Kreditkartennummer.
+  en: >-
+    The Japanese company Goldwin detected unauthorized access to the system
+    of its online store on 4 December 2026 and took the store offline. It
+    disclosed the incident on its website on 7 December. Further
+    investigation showed that customer data may have leaked, including
+    names, addresses, telephone numbers, email addresses, dates of birth,
+    hashed passwords, order data and the last four digits of credit card
+    numbers.
+disclosedOn: "2026-12-07"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Ein Abfluss ist möglich, aber nicht bestätigt; die Zahl der
+      Betroffenen ist nicht genannt. Vollständige Kartennummern, Ablaufdaten
+      und Sicherheitscodes speichert das System laut Goldwin nicht.
+    en: >-
+      A leak is possible but not confirmed; the number of people affected is
+      not stated. According to Goldwin, the system does not store full card
+      numbers, expiry dates or security codes.
+sources:
+  - title: "ゴールドウインが不正アクセス被害　クレカ情報を含む顧客情報が外部に流出か"
+    publisher: "FASHIONSNAP"
+    url: https://www.fashionsnap.com/article/2026-12-11/goldwin-unauthorized-access/
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

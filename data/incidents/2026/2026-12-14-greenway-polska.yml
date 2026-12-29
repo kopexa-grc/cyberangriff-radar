@@ -1,0 +1,41 @@
+id: 2026-12-14-greenway-polska
+organization: greenway-polska
+title:
+  de: "Kundenkonten des Ladenetzbetreibers GreenWay für fremde Ladevorgänge missbraucht"
+  en: "Customer accounts of charging network GreenWay misused for charging sessions"
+summary:
+  de: >-
+    Angreifer haben sich mit Zugangsdaten aus anderen Datenlecks bei
+    Kundenkonten des polnischen Ladenetzbetreibers GreenWay angemeldet. Sie
+    starteten damit unbefugte Ladevorgänge an Partnerstationen im Ausland,
+    wie aus einer Mitteilung an Kunden hervorgeht. Nach Angaben des
+    Unternehmens wurden die Vorgänge am Abend des 6. Dezember 2026 gestoppt
+    und die gefährdeten Konten gesperrt. Betroffene sollen ihr Geld
+    zurückerhalten.
+  en: >-
+    Attackers used credentials from other data leaks to log in to customer
+    accounts of Polish charging network operator GreenWay. They used them to
+    start unauthorised charging sessions at partner stations abroad,
+    according to a message to customers. The company says the sessions were
+    stopped on the evening of 6 December 2026 and the accounts at risk were
+    blocked. Those affected are to be refunded.
+disclosedOn: "2026-12-14"
+attackTypes: [account-takeover, fraud]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      GreenWay betont, dass bei dem Unternehmen selbst keine Daten
+      abgeflossen seien. Ein Kunde verlor laut Sekurak 1.100 Zloty.
+    en: >-
+      GreenWay stresses that no data leaked from the company itself.
+      According to Sekurak, one customer lost 1,100 zloty.
+sources:
+  - title: "Ładujesz elektryka na GreenWay? Cyberprzestępcy nabijają rachunek"
+    publisher: "CyberDefence24"
+    url: https://cyberdefence24.pl/cyberbezpieczenstwo/ladujesz-elektryka-na-greenway-cyberprzestepcy-nabijaja-rachunek
+    kind: media
+    publishedOn: "2026-12-14"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

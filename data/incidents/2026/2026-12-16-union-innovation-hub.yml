@@ -1,0 +1,60 @@
+id: 2026-12-16-union-innovation-hub
+organization: union-innovation-hub
+title:
+  de: "Mitgliederdaten australischer Gewerkschaften über Union Innovation Hub betroffen"
+  en: "Australian union members' data affected via Union Innovation Hub"
+summary:
+  de: >-
+    Angreifer haben auf Mitgliederdaten mehrerer australischer
+    Gewerkschaften zugegriffen. Der Vorfall steht laut The Canberra Times in
+    Verbindung mit dem Union Innovation Hub, dem Technologiezentrum des
+    Gewerkschaftsbunds ACTU, das die Software iMIS nutzt. Die Gewerkschaft
+    MEAA führt ihn auf eine bekannte Microsoft-Schwachstelle zurück. Bei
+    CPSU, Australian Services Union und MEAA waren Namen, E-Mail-Adressen
+    und Telefonnummern betroffen, Teile des Dienstes wurden abgeschaltet.
+  en: >-
+    Attackers accessed member data of several Australian unions. According
+    to The Canberra Times, the incident is linked to the Union Innovation
+    Hub, the tech hub of the union federation ACTU, which uses the software
+    iMIS. The union MEAA links it to a known Microsoft vulnerability. Names,
+    email addresses and phone numbers were compromised at the CPSU, the
+    Australian Services Union and the MEAA, and parts of the service were
+    suspended.
+disclosedOn: "2026-12-16"
+attackTypes: [data-breach, supply-chain]
+vector: vulnerability
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      In den iMIS-Systemen der Gewerkschaften liegen laut Bericht Daten von
+      mehr als 840.000 Mitgliedern. Wie viele davon tatsächlich betroffen
+      sind, war nicht bekannt.
+    en: >-
+      According to the report, the unions' iMIS systems hold details of more
+      than 840,000 members. How many of them are actually affected was not
+      known.
+related:
+  - organization: cpsu
+    role: customer
+  - organization: australian-services-union
+    role: customer
+  - organization: meaa
+    role: customer
+  - organization: professionals-australia
+    role: customer
+sources:
+  - title: "Public servants' details exposed in Australian union hack"
+    publisher: "The Canberra Times"
+    url: https://www.canberratimes.com.au/story/9410896/public-servants-details-exposed-in-australian-union-hack/
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-29"
+  - title: "Exclusive: MEAA confirms cyber incident impacting technology provider, ‘some member details’ affected"
+    publisher: "Cyber Daily"
+    url: https://www.cyberdaily.au/security/14601-exclusive-meaa-confirms-cyber-incident-impacting-technology-provider-some-member-
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,50 @@
+id: 2026-10-02-ikegami-tsushinki
+organization: ikegami-tsushinki
+title:
+  de: "Ransomware-Angriff auf Ikegami Tsushinki"
+  en: "Ransomware attack on Ikegami Tsushinki"
+summary:
+  de: >-
+    Beim japanischen Unternehmen Ikegami Tsushinki sind Angreifer in einen
+    Teil des internen Netzwerks eingedrungen und haben Daten auf Servern mit
+    Ransomware verschlüsselt. Das Unternehmen begann nach einem externen
+    Hinweis vom 21. September 2026 mit der Untersuchung und trennte an allen
+    Standorten die Netzwerkverbindungen. Am 2. Oktober bestätigte es, dass
+    mutmaßlich eigene Daten auf einer Leak-Seite im Darknet veröffentlicht
+    wurden. Laut Abschlussbericht vom 25. Dezember könnten 481
+    personenbezogene Datensätze abgeflossen sein.
+  en: >-
+    Attackers broke into part of the internal network of Japanese company
+    Ikegami Tsushinki and encrypted server data with ransomware. The company
+    began investigating after an external tip-off on 21 September 2026 and
+    cut network connections at all sites. On 2 October it confirmed that
+    data believed to be its own had been published on a dark web leak site.
+    According to its final report of 25 December, 481 personal data records
+    may have been leaked.
+disclosedOn: "2026-10-02"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Von den 481 möglicherweise betroffenen Datensätzen entfallen 271 auf
+      Kunden und Geschäftspartner und 210 auf Beschäftigte. Das Unternehmen
+      nimmt an, dass ein Teil der gespeicherten Daten entwendet wurde. Die
+      Gruppe Qilin führte Ikegami auf ihrer Leak-Seite und behauptete, 66 GB
+      erbeutet zu haben, das Unternehmen selbst nennt keinen Angreifer.
+    en: >-
+      Of the 481 potentially affected records, 271 relate to customers and
+      business partners and 210 to employees. The company presumes that some
+      of the stored data was taken. The Qilin group listed Ikegami on its
+      leak site and claimed to have obtained 66 GB; the company itself does
+      not name an attacker.
+sources:
+  - title: "池上通信機、ランサムウェア攻撃で顧客・取引先・従業員の個人情報481件が漏洩の恐れ 最終報を公表"
+    publisher: "Security Measures Lab (Rocket Boys)"
+    url: https://rocket-boys.co.jp/security-measures-lab/ikegami-ransomware-481-potential-data-breach-20261225/
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

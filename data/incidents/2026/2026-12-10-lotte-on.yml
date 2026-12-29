@@ -1,0 +1,54 @@
+id: 2026-12-10-lotte-on
+organization: lotte-on
+title:
+  de: "Abfluss von Kundendaten beim südkoreanischen Onlinehändler Lotte ON"
+  en: "Customer data taken from South Korean online retailer Lotte ON"
+summary:
+  de: >-
+    Beim südkoreanischen Onlinehändler Lotte ON sind am 5. Dezember 2026
+    durch unbefugte Zugriffe von außen Kundendaten abgeflossen. Das teilte
+    das Unternehmen am 10. Dezember auf seiner Website mit. Möglicherweise
+    betroffen sind unter anderem Name, Telefonnummer, E-Mail-Adresse,
+    Geburtsdatum, Zollkennung, Erstattungskonto, Lieferadresse und Türcode
+    sowie Bestellungen. Lotte ON meldete den Vorfall der Behörde KISA und
+    der Datenschutzkommission und schaltete die Polizei ein.
+  en: >-
+    Customer data was taken from the South Korean online retailer Lotte ON
+    through unauthorized external access on 5 December 2026. The company
+    announced this on its website on 10 December. Data that may be affected
+    includes names, telephone numbers, email addresses, dates of birth,
+    customs codes, refund accounts, delivery addresses, building entrance
+    codes and orders. Lotte ON reported the incident to the agency KISA and
+    the privacy commission and called in the police.
+disclosedOn: "2026-12-10"
+occurred:
+  from: "2026-12-05"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind rund 7,14 Millionen Mitglieder. Bei 3,36 Millionen
+      davon floss nur die Kennung CI ab, die zur Identitätsprüfung dient;
+      bei 3,78 Millionen auch weitere Mitgliedsdaten. Welche Daten je Kunde
+      abgeflossen sind, lässt sich laut Lotte ON nicht genau bestimmen.
+    en: >-
+      Around 7.14 million members are affected. For 3.36 million of them,
+      only the CI identifier used for identity verification was taken; for
+      3.78 million, other member data as well. According to Lotte ON, it
+      cannot determine exactly which data was taken for each customer.
+sources:
+  - title: "롯데온, 714만 명 개인정보 유출…통관부호·환불계좌 등 포함"
+    publisher: "ZDNet Korea"
+    url: https://zdnet.co.kr/view/?no=20261210162445
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-29"
+  - title: "롯데ON 개인정보 ‘714만명’ 유출... 롯데멤버스 ‘고객번호’ 포함"
+    publisher: "보안뉴스"
+    url: https://www.boannews.com/news/articleView.html?idxno=147917
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

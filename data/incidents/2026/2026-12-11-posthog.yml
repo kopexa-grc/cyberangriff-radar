@@ -1,0 +1,50 @@
+id: 2026-12-11-posthog
+organization: posthog
+title:
+  de: "Diebstahl von KI-Zugangsschlüsseln bei PostHog"
+  en: "Theft of AI provider keys at PostHog"
+summary:
+  de: >-
+    Beim US-Anbieter von Produktanalyse-Software PostHog hat ein Angreifer
+    zwischen dem 6. und 8. Dezember 2026 mehrere Schwachstellen kombiniert
+    und sich so Zugang zu internen Systemen verschafft. Er entwendete nach
+    Angaben des Unternehmens 329 Zugangsschlüssel zu KI-Diensten von
+    Drittanbietern, die im Klartext an PostHog übermittelt worden waren.
+    Außerdem sah er Namen und E-Mail-Adressen von 321 Kunden ein. PostHog
+    hat die genutzten Fehler nach eigenen Angaben behoben und die
+    Betroffenen informiert.
+  en: >-
+    At the US product analytics software provider PostHog, an attacker
+    chained several vulnerabilities between 6 and 8 December 2026 to get
+    into internal systems. According to the company, the attacker took 329
+    third-party AI provider keys that had been sent to PostHog in plain
+    text. The attacker also viewed names and email addresses for 321
+    customers. PostHog says it has fixed the bugs used and contacted those
+    affected.
+disclosedOn: "2026-12-11"
+occurred:
+  from: "2026-12-06"
+  to: "2026-12-08"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Nach Angaben des Unternehmens sind weniger als 0,5 Prozent der
+      Organisationen betroffen, die PostHog nutzen. Hinweise auf
+      heruntergeladene Analysedaten oder Sitzungsaufzeichnungen von Kunden
+      gebe es nicht.
+    en: >-
+      According to the company, fewer than 0.5 percent of organizations
+      using PostHog are affected. It has no evidence that customers'
+      analytics events or session recordings were downloaded.
+sources:
+  - title: "PostHog got attacked. Here's what we're doing about it"
+    publisher: "PostHog"
+    url: https://posthog.com/blog/posthog-attack-dec-2026
+    kind: organization
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

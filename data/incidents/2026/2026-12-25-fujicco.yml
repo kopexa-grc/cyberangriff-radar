@@ -1,0 +1,52 @@
+id: 2026-12-25-fujicco
+organization: fujicco
+title:
+  de: "2.434.597 Kundendatensätze beim Lebensmittelhersteller Fujicco abgeflossen"
+  en: "2,434,597 customer records leaked at food manufacturer Fujicco"
+summary:
+  de: >-
+    Der japanische Lebensmittelhersteller Fujicco hat am 25. Dezember 2026
+    einen unbefugten Zugriff auf den Server seines Onlineshops bekannt
+    gegeben. Über eine eingeschleuste Datei griffen die Angreifer auf eine
+    Datenbank zu, die der Shop gemeinsam mit den internen Geschäftssystemen
+    nutzt, daher sind auch Telefonbesteller betroffen. Das Unternehmen
+    entdeckte die Datei am 21. Dezember, entfernte sie und schloss den Shop.
+    Nach seinen Angaben sind 2.434.597 Datensätze abgeflossen, unter anderem
+    mit Namen, Anschriften, Geburtsdaten und Telefonnummern.
+  en: >-
+    Japanese food manufacturer Fujicco disclosed unauthorized access to its
+    online shop server on 25 December 2026. Using a malicious file, the
+    attackers accessed a database shared by the shop and internal business
+    systems, so customers who ordered by phone are also affected. The
+    company discovered the file on 21 December, removed it and closed the
+    shop. It says 2,434,597 records were leaked, including names, addresses,
+    dates of birth and phone numbers.
+disclosedOn: "2026-12-25"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  recordsAffected: 2434597
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl kann Mehrfacheinträge und Geschenkempfänger enthalten, die
+      Zahl der Personen wird noch ermittelt. Bei 150 Datensätzen mit
+      weitgehend unkenntlich gemachten Kreditkartennummern wurde ein Zugriff
+      festgestellt, ein Abfluss jedoch nicht. Fujicco meldete außerdem einen
+      gesonderten unbefugten Zugriff auf seine extern verwaltete Website vom
+      14. Dezember.
+    en: >-
+      The figure may include duplicates and gift recipients, and the number
+      of people is still being determined. Access to 150 records with
+      largely masked credit card numbers was found, but no evidence that
+      they were taken. Fujicco also reported separate unauthorized access to
+      its externally managed website on 14 December.
+sources:
+  - title: "フジッコが通販サイトへの不正アクセスで顧客情報243万4,597件の漏えいを発表"
+    publisher: "サイバーセキュリティ.com"
+    url: https://cybersecurity-jp.com/news/121736
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

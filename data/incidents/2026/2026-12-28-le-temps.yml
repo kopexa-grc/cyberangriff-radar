@@ -1,0 +1,43 @@
+id: 2026-12-28-le-temps
+organization: le-temps
+title:
+  de: "Abfluss von Nutzerdaten bei der Zeitung Le Temps"
+  en: "User data stolen from the newspaper Le Temps"
+summary:
+  de: >-
+    Bei der Westschweizer Tageszeitung Le Temps haben Angreifer am 27.
+    Dezember 2026 zwischen 7 und 9 Uhr eine Schwachstelle in einem System
+    ausgenutzt, das mit einer digitalen Plattform verbunden ist. Sie
+    kopierten automatisiert Namen und teilweise E-Mail-Adressen von Personen
+    mit digitalem Konto und sahen die Art des Abonnements ein. Passwörter,
+    Postadressen und Bankdaten wurden nach Angaben der Zeitung nicht
+    gestohlen.
+  en: >-
+    On 27 December 2026 between 7 and 9 a.m., attackers exploited a
+    vulnerability in a system connected to a digital platform of the Swiss
+    newspaper Le Temps. They automatically copied names and in some cases
+    email addresses of people with a digital account and viewed the type of
+    subscription. According to the newspaper, no passwords, postal addresses
+    or bank details were stolen.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-27"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "«Le Temps» a aussi été victime d’une cyberattaque"
+    publisher: "Le Temps"
+    url: https://www.letemps.ch/cyber/cybersecurite/le-temps-a-aussi-ete-victime-d-une-cyberattaque
+    kind: organization
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-29"
+  - title: "Hacker erbeuten Namen und Abo-Daten"
+    publisher: "persoenlich.com"
+    url: https://www.persoenlich.com/digital/hacker-erbeuten-namen-und-abo-daten
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

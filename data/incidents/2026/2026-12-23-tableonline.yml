@@ -1,0 +1,41 @@
+id: 2026-12-23-tableonline
+organization: tableonline
+title:
+  de: "Abfluss von Gästedaten beim Reservierungsdienst TableOnline"
+  en: "Guest data taken from restaurant booking service TableOnline"
+summary:
+  de: >-
+    Aus einem alten System des finnischen Reservierungsdienstes TableOnline
+    wurden Daten von Restaurantgästen entwendet. Das berichtete der Rundfunk
+    Yle am 23. Dezember 2026. Das System enthielt Reservierungen aus den
+    Jahren 2010 bis 2026 für rund 1.700 Restaurants in Finnland und Estland.
+    Betroffen sind unter anderem Namen, Telefonnummern, E-Mail-Adressen und
+    Angaben zur Reservierung. Die Daten wurden bereits für Betrugsversuche
+    über WhatsApp genutzt.
+  en: >-
+    Data of restaurant guests was taken from an old system of the Finnish
+    booking service TableOnline. The broadcaster Yle reported this on 23
+    December 2026. The system held bookings from 2010 to 2026 for around
+    1,700 restaurants in Finland and Estonia. Names, telephone numbers,
+    email addresses and booking details are among the data affected. The
+    data has already been used in WhatsApp scams.
+disclosedOn: "2026-12-23"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Nach derzeitigem Stand sind 1,3 bis 1,6 Millionen Menschen betroffen.
+      Zahlungskartendaten speichert TableOnline nicht.
+    en: >-
+      As things stand, 1.3 to 1.6 million people are affected. TableOnline
+      does not store payment card data.
+sources:
+  - title: "Tietomurto ravintolavarausjärjestelmä Table onlineen"
+    publisher: "Yle"
+    url: https://yle.fi/a/74-20263934
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

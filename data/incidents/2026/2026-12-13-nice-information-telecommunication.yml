@@ -1,0 +1,46 @@
+id: 2026-12-13-nice-information-telecommunication
+organization: nice-information-telecommunication
+title:
+  de: "Abfluss von Kontaktdaten beim Zahlungsdienstleister NICE Information & Telecommunication"
+  en: "Contact data taken from payment provider NICE Information & Telecommunication"
+summary:
+  de: >-
+    Beim südkoreanischen Zahlungsdienstleister NICE Information &
+    Telecommunication sind 45.980 personenbezogene Datensätze abgeflossen.
+    Nach Angaben des Unternehmens vom 13. Dezember 2026 griffen Unbefugte ab
+    dem späten Abend des 9. Dezember auf den Händlerdienst MoneyPlus und ein
+    SAP-System für die Terminalausgabe zu. Betroffen sind Kontaktdaten von
+    Beschäftigten der Händler sowie Benutzernamen, Passwörter und
+    Kontaktdaten von Beschäftigten der Zentrale und der Vertretungen.
+  en: >-
+    45,980 personal data records were taken from the South Korean payment
+    provider NICE Information & Telecommunication. According to a company
+    statement of 13 December 2026, unauthorized parties accessed the
+    merchant service MoneyPlus and an SAP system for terminal dispatch from
+    late in the evening of 9 December. Contact details of merchants' staff
+    are affected, as well as user names, passwords and contact details of
+    staff at headquarters and agencies.
+disclosedOn: "2026-12-13"
+occurred:
+  from: "2026-12-09"
+  to: "2026-12-10"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  recordsAffected: 45980
+  dataExfiltrated: true
+  note:
+    de: >-
+      Karten-, Konto- und Personenkennnummern sind laut Unternehmen nicht
+      betroffen. Bei 9.899 Datensätzen floss nur der Name ab.
+    en: >-
+      According to the company, card, account and resident registration
+      numbers are not affected. For 9,899 records, only the name was taken.
+sources:
+  - title: "나이스정보통신, 가맹점·임직원 개인정보 4만5980건 유출"
+    publisher: "디지털투데이"
+    url: https://www.digitaltoday.co.kr/news/articleView.html?idxno=722282
+    kind: media
+    publishedOn: "2026-12-13"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

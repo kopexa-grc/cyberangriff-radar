@@ -1,0 +1,50 @@
+id: 2026-12-14-kakuyasu
+organization: kakuyasu
+title:
+  de: "Abfluss von Kundendaten beim Onlineshop des Getränkehändlers Kakuyasu"
+  en: "Customer data taken from the online shop of drinks retailer Kakuyasu"
+summary:
+  de: >-
+    Unbefugte haben Daten von 1.291.116 Konten des Onlineshops des
+    japanischen Getränkehändlers Kakuyasu entwendet. Das gab die
+    Betreibergesellschaft Hitomairu am 14. Dezember 2026 bekannt. Der
+    Zugriff begann am 11. Dezember um 20:40 Uhr und wurde bis 22:47 Uhr
+    unterbunden. Betroffen sind Name, Geburtsdatum, Geschlecht, Anschrift,
+    Telefonnummer und E-Mail-Adresse. Ausgenutzt wurde nach Angaben des
+    Unternehmens ein Programmfehler im System für die Kundendaten.
+  en: >-
+    Unauthorized parties took data from 1,291,116 accounts of the online
+    shop of the Japanese drinks retailer Kakuyasu. The operating company
+    Hitomairu announced this on 14 December 2026. The access began on 11
+    December at 8:40 p.m. and was cut off by 10:47 p.m. Names, dates of
+    birth, gender, addresses, telephone numbers and email addresses are
+    affected. According to the company, a program flaw in the customer data
+    system was exploited.
+disclosedOn: "2026-12-14"
+occurred:
+  from: "2026-12-11"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  recordsAffected: 1291116
+  dataExfiltrated: true
+  note:
+    de: >-
+      Passwörter, Kreditkarten- und Bankdaten sind nach Angaben des
+      Unternehmens nicht abgeflossen. Ein externer Sicherheitstest im Juli
+      2026 hatte den Fehler nicht aufgedeckt. Hinweise auf Missbrauch oder
+      eine Veröffentlichung der Daten lagen bei der Bekanntgabe nicht vor.
+    en: >-
+      According to the company, no passwords, credit card details or bank
+      details were taken. An external security test in July 2026 had not
+      found the flaw. At the time of the announcement there were no signs of
+      misuse or publication of the data.
+sources:
+  - title: "カクヤスの通販サイトに不正アクセス、129万アカウントの氏名や住所が流出　事前のテストでは不備を検出できず"
+    publisher: "TechnoEdge"
+    url: https://www.techno-edge.net/article/2026/12/15/6015.html
+    kind: media
+    publishedOn: "2026-12-15"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

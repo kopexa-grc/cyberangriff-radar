@@ -1,0 +1,48 @@
+id: 2026-12-01-tax-robot
+organization: tax-robot
+title:
+  de: "Monatelanger Zugriff auf Server des koreanischen Steuerdienstes Tax Robot"
+  en: "Months-long access to a server of South Korean tax service Tax Robot"
+summary:
+  de: >-
+    Beim südkoreanischen Steuerdienst Tax Robot ist ein Angreifer etwa im
+    Dezember 2025 über eine Softwareschwachstelle in einen Server
+    eingedrungen. Der Server blieb nach Angaben des Unternehmens zugänglich,
+    bis am 8. November 2026 die Schadsoftware vollständig entfernt war. Am
+    1. Dezember 2026 stellte Tax Robot zusätzlich fest, dass die Datenbank
+    exponiert war, und meldete dies der Datenschutzbehörde.
+  en: >-
+    At South Korean tax service Tax Robot, an attacker broke into a server
+    through a software vulnerability in around December 2025. According to
+    the company, the server remained accessible until the malware was
+    completely removed on 8 November 2026. On 1 December 2026 Tax Robot
+    additionally found that the database had been exposed and reported this
+    to the data protection authority.
+disclosedOn: "2026-12-01"
+occurred:
+  from: "2025-12"
+  to: "2026-11-08"
+attackTypes: [unauthorized-access, malware]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Spuren eines Datenabflusses wurden nicht gefunden, er lässt sich
+      mangels Zugriffsprotokollen aber nicht ausschließen. Betroffen sein
+      können, soweit hinterlegt, Einwohnernummern, Passwörter von
+      Mobilfunkkonten, Geschäftskarten- und Kontonummern sowie teilweise
+      Passwörter für das Steuerportal Hometax.
+    en: >-
+      No traces of data leaving the systems were found, but this cannot be
+      ruled out because access logs are missing. Where registered, resident
+      registration numbers, passwords for mobile carrier accounts, business
+      card and account numbers and some passwords for the tax portal Hometax
+      may be affected.
+sources:
+  - title: "개인정보 유출 가능성 안내 및 사과 | 절세로봇 | 절세로봇"
+    publisher: "Tax Robot"
+    url: https://www.taxrobot.co.kr/notice
+    kind: organization
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

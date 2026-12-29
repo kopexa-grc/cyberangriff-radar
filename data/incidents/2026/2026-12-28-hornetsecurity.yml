@@ -1,0 +1,50 @@
+id: 2026-12-28-hornetsecurity
+organization: hornetsecurity
+title:
+  de: "Partnerportal von Hornetsecurity nach Vorfall bei Unifyr offline"
+  en: "Hornetsecurity partner portal offline after incident at Unifyr"
+summary:
+  de: >-
+    Der IT-Sicherheitsanbieter Hornetsecurity aus Hannover informiert
+    Partner über einen Sicherheitsvorfall bei Unifyr, dem Betreiber seines
+    Partnerportals. Das Portal ist vorübergehend offline und soll erst nach
+    Abschluss der Sicherheitsprüfungen schrittweise zurückkehren.
+    Hornetsecurity empfiehlt Partnern, ihr Passwort zu ändern, sobald das
+    Portal wieder erreichbar ist.
+  en: >-
+    The IT security provider Hornetsecurity, based in Hanover, Germany, is
+    informing partners about a security incident at Unifyr, the operator of
+    its partner portal. The portal is temporarily offline and is to return
+    step by step only once security checks are complete. Hornetsecurity
+    advises partners to change their password as soon as the portal is
+    available again.
+disclosedOn: "2026-12-28"
+attackTypes: [supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Unifyr hatte Hornetsecurity bis dahin keine Einzelheiten zum Umfang
+      des Vorfalls mitgeteilt.
+    en: >-
+      At that point Unifyr had not given Hornetsecurity any details on the
+      scope of the incident.
+related:
+  - organization: unifyr
+    role: supplier
+sources:
+  - title: "Cybervorfall bei HornetSecurity über Partnerportal-Anbieter Unifyr"
+    publisher: "Borns Cyber-Security-News"
+    url: https://borncity.eu/security/2026/12/29/cybervorfall-bei-hornetsecurity-ueber-partnerportal-anbieter-unifyr/
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-29"
+  - title: "Hornetsecurity (Proofpoint): alert after a cyber incident"
+    publisher: "FrenchBreaches"
+    url: https://frenchbreaches.com/en/blog/hornetsecurity-proofpoint-unifyr-cyberattack-passwords
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

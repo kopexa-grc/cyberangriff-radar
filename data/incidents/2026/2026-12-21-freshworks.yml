@@ -1,0 +1,46 @@
+id: 2026-12-21-freshworks
+organization: freshworks
+title:
+  de: "Unbefugter Zugriff auf Freshdesk-Datenbanken von Freshworks"
+  en: "Unauthorized access to Freshworks' Freshdesk databases"
+summary:
+  de: >-
+    Beim US-Softwareanbieter Freshworks hat sich ein Angreifer unbefugt
+    Zugang zu Produktionsdatenbanken des Kundendienstsystems Freshdesk
+    verschafft und dort Abfragen ausgeführt, um Kundendaten abzurufen. Das
+    Unternehmen bemerkte den Vorfall nach eigenen Angaben am 20. und 21.
+    Dezember 2026 und ging gegen die festgestellte Schwachstelle vor.
+    Möglicherweise eingesehen und kopiert wurden Kundendaten und Angaben zur
+    Anmeldung sowie Betreff und Text von Supportanfragen, teils mit den
+    zugehörigen Unterhaltungen.
+  en: >-
+    At the US software provider Freshworks, a threat actor gained
+    unauthorized access to production databases of its customer service
+    product Freshdesk and ran queries there to retrieve customer
+    information. The company says it became aware of the incident on 20 and
+    21 December 2026 and took steps to address the identified vulnerability.
+    Customer data and authentication-related information as well as support
+    ticket subjects and bodies, in some cases with associated conversations,
+    may have been accessed and copied.
+disclosedOn: "2026-12-21"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Freshworks hat nach eigenen Angaben keine Belege für einen Abfluss
+      oder eine Veröffentlichung, rät aber, die Daten als möglicherweise
+      abgeflossen zu behandeln. Der genaue Umfang lasse sich aus den
+      Protokollen nicht bestimmen.
+    en: >-
+      Freshworks says it has no evidence of exfiltration or a public leak,
+      but suggests treating the information as potentially exfiltrated. The
+      exact scope cannot be determined from the logs, it says.
+sources:
+  - title: "Freshdesk Security Notification - FAQ"
+    publisher: "Freshworks"
+    url: https://support.freshdesk.com/support/solutions/articles/50000014592-freshdesk-security-notification-faq
+    kind: organization
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,43 @@
+id: 2026-12-14-acnc
+organization: acnc
+title:
+  de: "Unbefugter Zugriff auf Anmeldedaten im Charity Portal der australischen ACNC"
+  en: "Unauthorised access to log-in information in the Australian ACNC's Charity Portal"
+summary:
+  de: >-
+    Bei der australischen Aufsicht für gemeinnützige Organisationen ACNC gab
+    es einen unbefugten Zugriff auf Anmeldeinformationen des Charity
+    Portals. Nach Angaben der Behörde betrifft er den Zeitraum vom 2. bis 5.
+    Dezember 2026 und erfolgte über einen externen Dienstleister. Betroffen
+    sind Namen und E-Mail-Adressen in 352 Datensätzen. Die Betroffenen und
+    die Datenschutzbehörde OAIC wurden informiert.
+  en: >-
+    The Australian charities regulator ACNC experienced unauthorised access
+    to log-in information from its Charity Portal. According to the
+    authority, it covers the period from 2 to 5 December 2026 and occurred
+    through a third-party service provider. Names and email addresses in 352
+    records are affected. Those affected and the privacy regulator OAIC were
+    notified.
+disclosedOn: "2026-12-14"
+occurred:
+  from: "2026-12-02"
+  to: "2026-12-05"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  recordsAffected: 352
+  note:
+    de: >-
+      Hinweise darauf, dass die Informationen kopiert oder verändert wurden,
+      liegen der ACNC nicht vor.
+    en: >-
+      The ACNC has found no evidence that the information was copied or
+      altered.
+sources:
+  - title: "Unauthorised access to names and email addresses in 352 ACNC Charity Portal records"
+    publisher: "ACNC"
+    url: https://www.acnc.gov.au/media/news/unauthorised-access-names-and-email-addresses-352-acnc-charity-portal-records
+    kind: organization
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"
