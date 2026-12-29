@@ -1,0 +1,40 @@
+id: 2026-03-09-mgs-seguros
+organization: mgs-seguros
+title:
+  de: "Datendiebstahl bei MGS Seguros über das Konto eines Mitarbeiters"
+  en: "Data theft at MGS Seguros via a collaborator's account"
+summary:
+  de: >-
+    Der spanische Versicherer MGS meldete laut brechas.es am 9. März 2026
+    einen Cyberangriff, bei dem personenbezogene Daten gestohlen wurden. Die
+    Angreifer nutzten Konto und Passwort eines Mitarbeiters oder
+    Vertriebspartners. Betroffen sind bestimmte Kunden und Aktionäre mit
+    Namen, Steuernummern, Kontaktdaten und der IBAN für den Beitragseinzug.
+  en: >-
+    According to brechas.es, the Spanish insurer MGS reported on 9 March
+    2026 a cyberattack in which personal data were stolen. The attackers
+    used the account and password of a collaborator. Certain customers and
+    shareholders are affected, with names, tax identification numbers,
+    contact details and the IBAN used for premium collection.
+disclosedOn: "2026-03-09"
+attackTypes: [data-breach, account-takeover]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Passwörter und Gesundheitsdaten schließt MGS aus. Die Zahl der
+      Betroffenen wurde nicht genannt; eine missbräuchliche Nutzung ist dem
+      Unternehmen nicht bekannt.
+    en: >-
+      MGS rules out passwords and health data. The number of people affected
+      was not stated; the company is not aware of any fraudulent use.
+sources:
+  - title: "MGS Seguros: Robo de datos de clientes y accionistas de MGS Seguros"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/mgs-2026-03-09/
+    kind: media
+    publishedOn: "2026-03-09"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,44 @@
+id: 2026-12-19-tresc
+organization: tresc
+title:
+  de: "Angreifer erbeuten Datenbankschlüssel der Kulturgemeinschaft TRESC"
+  en: "Attackers obtain database keys of culture community TRESC"
+summary:
+  de: >-
+    TRESC, eine vom Club Català de Cultura betriebene Kulturgemeinschaft in
+    Spanien, informierte laut brechas.es seine Mitglieder über einen Angriff
+    auf die Server der Website. Zwischen dem 9. und 10. Dezember 2026
+    nutzten Angreifer eine Schwachstelle aus und erlangten die Schlüssel zur
+    Datenbank. Belege dafür, dass damit Daten eingesehen oder kopiert
+    wurden, hat das Unternehmen nicht, schließt es aber nicht aus.
+  en: >-
+    According to brechas.es, TRESC, a culture community in Spain run by Club
+    Català de Cultura, informed members of an attack on its web servers.
+    Between 9 and 10 December 2026 attackers exploited a vulnerability and
+    obtained the keys to the database. The company has no evidence that they
+    were used to view or copy data but does not rule it out.
+disclosedOn: "2026-12-19"
+occurred:
+  from: "2026-12-09"
+  to: "2026-12-10"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Die erbeuteten Schlüssel dienen dem Zugang von TRESC zur eigenen
+      Datenbank, nicht den Konten der Mitglieder. Laut TRESC betraf die
+      Schwachstelle zahlreiche Organisationen.
+    en: >-
+      The stolen keys are those TRESC uses to access its own database, not
+      members' credentials. TRESC says the vulnerability affected numerous
+      organizations.
+sources:
+  - title: "Robo de claves de la base de datos de TRESC, sin acceso a datos confirmado"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/tresc-2026-12-19/
+    kind: media
+    publishedOn: "2026-12-19"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

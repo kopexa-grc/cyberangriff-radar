@@ -1,0 +1,42 @@
+id: 2026-12-17-todostuslibros
+organization: todostuslibros
+title:
+  de: "Sicherheitsvorfall mit möglichem Datenzugriff bei Todos Tus Libros"
+  en: "Security incident with possible data access at Todos Tus Libros"
+summary:
+  de: >-
+    Das Buchverkaufsportal der spanischen Buchhandlungen todostuslibros.com
+    hat am 15. Dezember 2026 einen Sicherheitsvorfall in seinen Systemen
+    festgestellt und Nutzer vorsorglich informiert, wie brechas.es
+    berichtet. Ein Abfluss personenbezogener Daten ist dem Betreiber, dem
+    Buchhandelsverband CEGAL, nicht bekannt, er kann ihn aber nicht
+    ausschließen. Wie es zu dem Vorfall kam, ist nicht mitgeteilt.
+  en: >-
+    todostuslibros.com, the book sales website of Spanish bookshops,
+    detected a security incident in its systems on 15 December 2026 and
+    informed users as a precaution, brechas.es reports. Its operator, the
+    booksellers' confederation CEGAL, is not aware of personal data having
+    been extracted but cannot rule it out. It has not said how the incident
+    happened.
+disclosedOn: "2026-12-17"
+attackTypes: [other]
+status: reported
+impact:
+  note:
+    de: >-
+      Offengelegt worden sein könnten Name, Kontaktdaten, Liefer- und
+      Rechnungsanschrift, Bestellhistorie, gegebenenfalls die Steuernummer
+      und das gehashte Passwort. Kartendaten werden laut CEGAL nicht
+      gespeichert.
+    en: >-
+      Name, contact details, delivery and billing addresses, order history,
+      where stored the tax ID number, and the hashed password may have been
+      exposed. CEGAL says it does not store card data.
+sources:
+  - title: "Posible acceso a datos de usuarios de todostuslibros.com"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/todostuslibros-2026-12-17/
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

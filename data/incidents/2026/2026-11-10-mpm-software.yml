@@ -1,0 +1,46 @@
+id: 2026-11-10-mpm-software
+organization: mpm-software
+title:
+  de: "Abfluss von Versicherungskundendaten beim Softwareanbieter MPM Software"
+  en: "Insurance customer data taken from software provider MPM Software"
+summary:
+  de: >-
+    Beim spanischen Anbieter MPM Software hat sich ein Unbefugter am 3.
+    November 2026 Zugang zum Support-Werkzeug verschafft und die Datenbank
+    von TarifAI erreicht, mit der viele Versicherungsmakler Tarife
+    berechnen, wie brechas.es berichtet. Dabei wurden Daten entnommen. MPM
+    sperrte den Zugriff am selben Tag und informierte die Makler.
+  en: >-
+    An unauthorised party accessed the support tool of Spanish provider MPM
+    Software on 3 November 2026 and reached the database of TarifAI, which
+    many insurance brokers use to calculate premiums, brechas.es reports.
+    Data were extracted. MPM blocked the access the same day and notified
+    the brokers.
+disclosedOn: "2026-11-10"
+occurred:
+  from: "2026-11-03"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind Versicherungsnehmer, Eigentümer, Fahrer und
+      Begünstigte, unter anderem mit Name, Steuer- oder Passnummer,
+      Geburtsdatum und Führerscheindaten. MPM bestreitet den Abfluss von
+      Kontakt-, Vertrags- und Bankdaten; ein Makler nennt jedoch zusätzlich
+      E-Mail-Adresse, Telefonnummer und Policennummer.
+    en: >-
+      Policyholders, owners, drivers and beneficiaries are affected, with
+      data including name, tax or passport number, date of birth and driving
+      licence details. MPM denies that contact, policy or bank data were
+      taken, but one broker also lists email address, phone number and
+      policy number.
+sources:
+  - title: "Robo de datos de clientes de varias corredurías que usan MPM Software"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/mpmsoftware-2026-11-10/
+    kind: media
+    publishedOn: "2026-11-10"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

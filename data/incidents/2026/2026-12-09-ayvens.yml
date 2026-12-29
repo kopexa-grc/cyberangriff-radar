@@ -1,0 +1,41 @@
+id: 2026-12-09-ayvens
+organization: ayvens
+title:
+  de: "Angreifer fragen im Namen von Ayvens eine Bonitätsdatei ab"
+  en: "Attackers queried a credit file in Ayvens's name"
+summary:
+  de: >-
+    Angreifer haben nach Angaben des französischen Fahrzeugleasinganbieters
+    Ayvens ab dem 20. November 2026 in dessen Namen eine Bonitätsdatei
+    abgefragt. Sie nutzten dafür eine Liste spanischer Ausweis- und
+    Steuernummern, die laut Ayvens nicht aus den eigenen Systemen stammt.
+    Das Unternehmen bemerkte die Abfragen am 24. November, sperrte den
+    Zugang und meldete den Vorfall der spanischen Datenschutzbehörde AEPD.
+  en: >-
+    According to French vehicle leasing company Ayvens, attackers queried a
+    credit file in its name from 20 November 2026. They used a list of
+    Spanish ID and tax numbers that Ayvens says did not come from its
+    systems. The company noticed the queries on 24 November, blocked the
+    access and reported the incident to the Spanish data protection agency
+    AEPD.
+disclosedOn: "2026-12-09"
+occurred:
+  from: "2026-11-20"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Abfragen zeigten nur, ob eine Person in der Datei verzeichnet ist
+      oder nicht. Eine Zahl der Betroffenen nennt das Unternehmen nicht.
+    en: >-
+      The queries only showed whether a person was listed in the file or
+      not. The company does not give a number of affected people.
+sources:
+  - title: "Consultas a un fichero de solvencia hechas en nombre de Ayvens"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/ayvens-2026-12-09/
+    kind: media
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

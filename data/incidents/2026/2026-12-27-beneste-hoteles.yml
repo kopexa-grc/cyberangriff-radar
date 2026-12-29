@@ -1,0 +1,50 @@
+id: 2026-12-27-beneste-hoteles
+organization: beneste-hoteles
+title:
+  de: "Abfluss von Gästedaten von Beneste Hoteles über Fideltour"
+  en: "Guest data of Beneste Hoteles downloaded via Fideltour"
+summary:
+  de: >-
+    Die spanische Kette Beneste Hoteles informierte laut brechas.es ihre
+    Kunden, dass jemand Daten aus ihrer bei Fideltour gehosteten Datenbank
+    heruntergeladen hat, und zwar mit den Zugangsdaten von Hotelinking, dem
+    WLAN-Anbieter der Hotels. Fideltour entdeckte die Downloads am 18.
+    Dezember 2026. Betroffen sind unter anderem Namen, Kontaktdaten,
+    Geburtsdaten sowie Art und Nummer von Ausweisdokumenten.
+  en: >-
+    According to brechas.es, Spanish chain Beneste Hoteles informed
+    customers that someone had downloaded data from its database hosted by
+    Fideltour, using the credentials of Hotelinking, the hotels' Wi-Fi
+    provider. Fideltour detected the downloads on 18 December 2026. Names,
+    contact details, dates of birth and the type and number of identity
+    documents are among the data affected.
+disclosedOn: "2026-12-27"
+occurred:
+  from: "2026-12-18"
+attackTypes: [supply-chain, data-breach]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Nicht alle Datensätze enthalten alle Angaben. Dem Unternehmen ist
+      nicht bekannt, dass Bank- oder Kartendaten betroffen sind. Es weiß von
+      wenigen gefälschten Zahlungsaufforderungen an Kunden.
+    en: >-
+      Not every record contains every field. The company is not aware of any
+      bank or card data being affected. It knows of a few fake payment
+      requests sent to customers.
+related:
+  - organization: fideltour
+    role: supplier
+  - organization: hotelinking
+    role: supplier
+sources:
+  - title: "Descarga de datos de clientes de Beneste Hoteles a través de Fideltour"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/beneste-2026-12-27/
+    kind: media
+    publishedOn: "2026-12-27"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

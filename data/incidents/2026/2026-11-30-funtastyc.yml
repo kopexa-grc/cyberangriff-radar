@@ -1,0 +1,40 @@
+id: 2026-11-30-funtastyc
+organization: funtastyc
+title:
+  de: "Schadsoftware im Onlineshop Funtastyc: Käuferdaten abgezogen"
+  en: "Malware at online shop Funtastyc: buyer data extracted"
+summary:
+  de: >-
+    Der spanische Onlineshop Funtastyc entdeckte laut brechas.es am 20.
+    November 2026 ein Eindringen in sein Administrationspanel. Die Angreifer
+    installierten Schadsoftware und zogen eine Datei mit Käuferdaten ab.
+    Betroffen sind Postanschriften, E-Mail-Adressen und Telefonnummern; auch
+    die Passwörter registrierter Nutzer könnten kompromittiert sein.
+  en: >-
+    According to brechas.es, the Spanish online shop Funtastyc detected an
+    intrusion into its admin panel on 20 November 2026. The attackers
+    installed malware and extracted a file of buyer data. Postal addresses,
+    email addresses and phone numbers are affected; the passwords of
+    registered users may also have been compromised.
+disclosedOn: "2026-11-30"
+attackTypes: [malware, data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Zahlungsmittel sind nach Angaben des Unternehmens nicht betroffen. Es
+      setzte die Passwörter zurück, erstattete Anzeige bei der Guardia Civil
+      und informierte die spanische Datenschutzbehörde AEPD.
+    en: >-
+      According to the company, payment methods are not affected. It reset
+      passwords, reported the matter to the Guardia Civil and informed the
+      Spanish data protection authority AEPD.
+sources:
+  - title: "Funtastyc: Ataque a la tienda en línea Funtastyc con datos de sus compradores"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/funtastyc-2026-11-30/
+    kind: media
+    publishedOn: "2026-11-30"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

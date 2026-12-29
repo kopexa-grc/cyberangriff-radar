@@ -1,0 +1,44 @@
+id: 2026-11-18-destinia
+organization: destinia
+title:
+  de: "Abfluss von Kartendaten beim Reiseportal Destinia"
+  en: "Card data taken from online travel agency Destinia"
+summary:
+  de: >-
+    Das Online-Reisebüro Destinia entdeckte laut brechas.es am 19. Oktober
+    2026 einen unbefugten Zugriff auf seine Server und auf eine Datenbank
+    mit Kundenkarten und bestätigt, dass Informationen abgezogen wurden. Die
+    Daten waren verschlüsselt, der Schlüssel wurde jedoch ebenfalls
+    kompromittiert. Betroffen sind Kartennummern und möglicherweise
+    Kartentyp, Ablaufdatum, Prüfziffer und Name des Inhabers. Am 18.
+    November informierte Destinia weitere Kunden per E-Mail.
+  en: >-
+    According to brechas.es, online travel agency Destinia detected
+    unauthorised access to its servers and to a database of customer payment
+    cards on 19 October 2026 and confirms that information was extracted.
+    The data were encrypted, but the encryption key was also compromised.
+    Card numbers and possibly card type, expiry date, security code and
+    cardholder name are affected. On 18 November Destinia informed further
+    customers by email.
+disclosedOn: "2026-11-18"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Wie viele Personen oder Karten betroffen sind und wann der Zugriff
+      begann, ist nicht bekannt. Destinia hat nach eigenen Angaben keine
+      Hinweise auf einen Zugriff auf weitere personenbezogene Daten.
+    en: >-
+      How many people or cards are affected and when the access began is not
+      known. Destinia says it has found no evidence of access to other
+      personal data.
+sources:
+  - title: "Destinia: Robo de datos de tarjetas de clientes de la agencia de viajes Destinia"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/destinia-2026-11-18/
+    kind: media
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

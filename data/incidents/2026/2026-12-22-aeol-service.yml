@@ -1,0 +1,45 @@
+id: 2026-12-22-aeol-service
+organization: aeol-service
+title:
+  de: "Unbefugter Zugriff auf den Code des Fahrschulsoftware-Anbieters AEOL Service"
+  en: "Unauthorised access to the code of driving school software firm AEOL Service"
+summary:
+  de: >-
+    AEOL Service, ein spanischer Anbieter von Verwaltungs- und
+    Testprogrammen für Fahrschulen, stellte am 24. November 2026 einen
+    unbefugten Zugriff auf seinen Code fest und schloss ihn nach eigenen
+    Angaben in weniger als zwei Stunden. Das Unternehmen informierte die
+    Fahrschulen, die zu seinen Kunden gehören, per E-Mail. Daten von
+    Fahrschulen, Fahrschülern und Fahrlehrern könnten offengelegt worden
+    sein.
+  en: >-
+    AEOL Service, a Spanish maker of management and test software for
+    driving schools, detected unauthorised access to its code on 24 November
+    2026 and says it closed it in less than two hours. The company emailed
+    the driving schools that are its customers. Data of driving schools,
+    learners and instructors may have been exposed.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-11-24"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Möglicherweise betroffen sind Namen, Ausweisnummern, E-Mail-Adressen,
+      Telefonnummern und Anschriften sowie Benutzerkonten mit
+      verschlüsselten Passwörtern und initiale Passwörter von AEOL Cloud.
+      Eine Zahl der Betroffenen ist nicht bekannt.
+    en: >-
+      Names, national ID numbers, email addresses, phone numbers and postal
+      addresses may be affected, as well as user accounts with encrypted
+      passwords and initial AEOL Cloud passwords. No number of affected
+      people is known.
+sources:
+  - title: "Acceso a datos de autoescuelas, alumnos y profesores en AEOL Service"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/aeol-2026-12-22/
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

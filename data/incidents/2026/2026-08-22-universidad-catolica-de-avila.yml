@@ -1,0 +1,41 @@
+id: 2026-08-22-universidad-catolica-de-avila
+organization: universidad-catolica-de-avila
+title:
+  de: "Unbefugter Zugriff auf Daten an der Universidad Católica de Ávila"
+  en: "Unauthorized access to data at the Catholic University of Ávila"
+summary:
+  de: >-
+    Ein Dritter griff laut brechas.es am 20. August 2026 auf Daten von
+    Studierenden und Beschäftigten der spanischen Universidad Católica de
+    Ávila zu. Die Universität führte dies auf ein technisches Problem bei
+    einem IT-Dienstleister zurück. Betroffen sind unter anderem Namen,
+    Ausweisnummern, Kontaktdaten, Portalkennungen und Angaben zum
+    Studienverlauf.
+  en: >-
+    According to brechas.es, a third party accessed data of students and
+    staff of the Catholic University of Ávila in Spain on 20 August 2026.
+    The university attributed this to a technical problem at an IT service
+    provider. Names, national ID numbers, contact details, portal
+    identifiers and academic records are among the data affected.
+disclosedOn: "2026-08-22"
+occurred:
+  from: "2026-08-20"
+attackTypes: [unauthorized-access, supply-chain]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Finanz- und Bankdaten sind nach Angaben der Universität nicht
+      betroffen. Ihr war keine missbräuchliche Nutzung bekannt.
+    en: >-
+      The university says financial and bank data are not affected. It was
+      not aware of any misuse.
+sources:
+  - title: "Acceso a datos de estudiantes y plantilla de la UCAV"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/ucav-2026-08-22/
+    kind: media
+    publishedOn: "2026-08-22"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

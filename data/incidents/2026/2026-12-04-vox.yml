@@ -1,0 +1,42 @@
+id: 2026-12-04-vox
+organization: vox
+title:
+  de: "Abfluss einer internen Datei mit Mitgliederdaten der Partei Vox"
+  en: "Internal file with member data taken from Spanish party Vox"
+summary:
+  de: >-
+    Die spanische Partei Vox teilte laut brechas.es im Dezember 2026 ihren
+    Mitgliedern mit, dass eine interne Datei der regionalen Koordination
+    über einen Dienstleister unbefugt abgezogen wurde. Ein Sprecher datiert
+    dies auf den Vorwahlkampf. Vox erklärt, die spanische Datenschutzbehörde
+    informiert, Anzeige erstattet und die Mitglieder benachrichtigt zu
+    haben.
+  en: >-
+    According to brechas.es, Spanish party Vox told its members in December
+    2026 that an internal territorial coordination file had been extracted
+    without authorization through a provider. A spokesperson places this in
+    the pre-election campaign period. Vox says it informed the Spanish data
+    protection authority, filed a complaint and notified members.
+disclosedOn: "2026-12-04"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Welche Datenfelder betroffen sind, klärte die Partei noch. Sie warnt,
+      dass die Angaben die Funktion einzelner Personen in der Organisation
+      offenlegen könnten.
+    en: >-
+      The party was still establishing which data fields are affected. It
+      warns that the information could reveal each person's role in the
+      organization.
+sources:
+  - title: "Extracción de un fichero interno con datos de afiliados de Vox"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/vox-2026-12-04/
+    kind: media
+    publishedOn: "2026-12-04"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

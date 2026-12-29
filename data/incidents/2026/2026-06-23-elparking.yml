@@ -1,0 +1,39 @@
+id: 2026-06-23-elparking
+organization: elparking
+title:
+  de: "Unbefugter Zugriff auf Kundendaten der Parking-App ElParking"
+  en: "Unauthorized access to customer data of parking app ElParking"
+summary:
+  de: >-
+    Die spanische Parking-App ElParking, die auch in den Mobilitätsdienst
+    MutuaMás von Mutua Madrileña eingebunden ist, entdeckte laut brechas.es
+    am 14. Juni 2026 einen unbefugten Zugriff auf Kundendaten. Die
+    Benachrichtigung per E-Mail kam am 23. Juni. Betroffen sein können
+    Namen, E-Mail-Adressen, Telefonnummern, Kennzeichen oder Ausweisnummern.
+  en: >-
+    According to brechas.es, Spanish parking app ElParking, which is also
+    integrated into Mutua Madrileña's MutuaMás mobility service, detected
+    unauthorized access to customer data on 14 June 2026. The email notice
+    arrived on 23 June. Names, email addresses, phone numbers, licence
+    plates or national ID numbers may be affected.
+disclosedOn: "2026-06-23"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Passwörter und Zahlungsmittel sind nach Angaben des Unternehmens nicht
+      betroffen.
+    en: >-
+      The company says passwords and means of payment are not affected.
+related:
+  - organization: mutua-madrilena
+    role: partner
+sources:
+  - title: "Datos de clientes de la aplicación de aparcamiento ElParking y MutuaMás"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/elparking-2026-06-23/
+    kind: media
+    publishedOn: "2026-06-23"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

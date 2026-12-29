@@ -1,0 +1,45 @@
+id: 2026-12-18-recycl3r-solutions
+organization: recycl3r-solutions
+title:
+  de: "Daten aus dem Recyclingdienst ReciclaYa von Carrefour heruntergeladen"
+  en: "Data downloaded from Carrefour's ReciclaYa recycling service"
+summary:
+  de: >-
+    Recycl3r Solutions, Betreiber des Recyclingdienstes ReciclaYa für
+    Carrefour, entdeckte laut brechas.es am 8. Dezember 2026, dass jemand
+    über eine Schwachstelle Daten zu eingelösten Punkten heruntergeladen
+    hatte. Betroffen sind E-Mail-Adresse, interne Kennung,
+    Kundenkartennummer und der im Dezember eingelöste Betrag. Die Nutzer
+    wurden am 18. Dezember informiert; die Systeme von Carrefour waren nicht
+    betroffen.
+  en: >-
+    According to brechas.es, Recycl3r Solutions, which runs the ReciclaYa
+    recycling service for Carrefour, detected on 8 December 2026 that
+    someone had exploited a vulnerability to download points redemption
+    data. Email address, internal ID, loyalty card number and the amount
+    redeemed in December are affected. Users were informed on 18 December;
+    Carrefour's systems were not affected.
+disclosedOn: "2026-12-18"
+attackTypes: [data-breach, supply-chain]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Nutzer wurde nicht genannt. Der Zugang wurde
+      gesperrt und die Schwachstelle behoben.
+    en: >-
+      The number of affected users was not stated. The access was blocked
+      and the vulnerability fixed.
+related:
+  - organization: carrefour
+    role: customer
+sources:
+  - title: "Recycl3r Solutions: Descarga de datos de canjes de ReciclaYa, el servicio de reciclaje de Carrefour"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/reciclaya-2026-12-18/
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

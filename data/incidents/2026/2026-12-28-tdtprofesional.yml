@@ -1,0 +1,48 @@
+id: 2026-12-28-tdtprofesional
+organization: tdtprofesional
+title:
+  de: "Kundendaten beim Onlineshop TDTprofesional kopiert"
+  en: "Customer data copied from online shop TDTprofesional"
+summary:
+  de: >-
+    Bei TDTprofesional, einem Onlineshop für Telekommunikationsmaterial aus
+    Málaga, drang laut brechas.es am 19. Dezember 2026 jemand in die Server
+    ein und kopierte Daten von Kunden und Newsletter-Abonnenten. Je nach
+    Fall sind Namen, Kontaktdaten, Adressen, Steuernummern, Bestellungen und
+    verschlüsselte Passwörter betroffen, bei manchen Zahlungen auch die
+    letzten vier Kartenziffern. Das Unternehmen entdeckte den Vorfall noch
+    am selben Morgen.
+  en: >-
+    According to brechas.es, someone broke into the servers of
+    TDTprofesional, a Málaga online shop for telecommunications equipment,
+    on 19 December 2026 and copied data of customers and newsletter
+    subscribers. Depending on the case, names, contact details, addresses,
+    tax numbers, orders and encrypted passwords are affected, and for some
+    payments the last four card digits. The company detected the incident
+    the same morning.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-19"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Vollständige Kartennummern und Prüfziffern wurden nach Kenntnis des
+      Shops nicht entwendet. Er sperrte den Zugang, annullierte alle
+      Kundenpasswörter, informierte die AEPD und erstattete Anzeige. Das
+      Datum ist der Tag, an dem brechas.es die Mitteilung erhielt.
+    en: >-
+      As far as the shop knows, no full card numbers or security codes were
+      taken. It blocked the access, invalidated all customer passwords,
+      informed the AEPD and filed a police report. The date is the day
+      brechas.es received the notice.
+sources:
+  - title: "TDTprofesional: Copia de datos de clientes de la tienda TDTprofesional"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/tdtprofesional-2026-12-28/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

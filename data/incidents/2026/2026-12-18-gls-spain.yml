@@ -1,0 +1,42 @@
+id: 2026-12-18-gls-spain
+organization: gls-spain
+title:
+  de: "Abfluss von Empfängerdaten beim Paketdienst GLS Spain"
+  en: "Recipient data extracted from parcel carrier GLS Spain"
+summary:
+  de: >-
+    Der Paketdienst GLS Spain entdeckte laut brechas.es einen unbefugten
+    Zugriff auf sein Extranet, über das Unternehmen ihre Sendungen
+    verwalten, und machte dies am 18. Dezember 2026 auf seiner Website
+    bekannt. Die Angreifer zogen einen Teil der Informationen ab. Betroffen
+    sind je nach Fall Namen, Anschriften, E-Mail-Adressen und Telefonnummern
+    einiger Sendungsempfänger und Lieferanten.
+  en: >-
+    According to brechas.es, parcel carrier GLS Spain detected unauthorized
+    access to its extranet, which companies use to manage shipments, and
+    announced it on its website on 18 December 2026. The attackers extracted
+    part of the information. Depending on the case, names, addresses, email
+    addresses and phone numbers of some parcel recipients and suppliers are
+    affected.
+disclosedOn: "2026-12-18"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Zeitpunkt und Zahl der Betroffenen nennt die Mitteilung nicht. Von
+      einer missbräuchlichen Nutzung weiß das Unternehmen nach eigenen
+      Angaben nichts.
+    en: >-
+      The notice states neither when it happened nor how many people are
+      affected. The company says it is not aware of any fraudulent use of
+      the data.
+sources:
+  - title: "Robo de datos de destinatarios de envíos de GLS en España"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/gls-2026-12-18/
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

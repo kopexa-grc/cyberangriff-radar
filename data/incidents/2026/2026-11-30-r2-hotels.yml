@@ -1,0 +1,47 @@
+id: 2026-11-30-r2-hotels
+organization: r2-hotels
+title:
+  de: "Buchungsdaten von R2 Hotels für Betrug über WhatsApp genutzt"
+  en: "R2 Hotels booking data used for scams via WhatsApp"
+summary:
+  de: >-
+    Bei R2 Hotels, einer spanischen Kette mit Häusern auf Fuerteventura,
+    Lanzarote und Mallorca, sind Unbefugte zwischen dem 22. und 23. November
+    2026 in die Systeme eines externen Buchungsdienstleisters eingedrungen,
+    wie brechas.es berichtet. Die Kette hat gefälschte Nachrichten an Gäste
+    festgestellt, vor allem über WhatsApp, die Zahlungen im Namen des Hotels
+    verlangen. Der Dienstleister sperrte den Zugriff am 24. November.
+  en: >-
+    Unauthorised persons accessed the systems of an external booking
+    provider of R2 Hotels, a Spanish chain with hotels on Fuerteventura,
+    Lanzarote and Mallorca, between 22 and 23 November 2026, brechas.es
+    reports. The chain has detected fake messages to guests, mainly via
+    WhatsApp, demanding payments in the hotel's name. The provider blocked
+    the access on 24 November.
+disclosedOn: "2026-11-30"
+occurred:
+  from: "2026-11-22"
+  to: "2026-11-23"
+attackTypes: [unauthorized-access, supply-chain, fraud]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Name, E-Mail-Adresse, Telefonnummer, Buchungsnummer und
+      Aufenthaltsdaten könnten offengelegt worden sein, laut R2 Hotels keine
+      Karten-, Bank- oder Ausweisdaten. Die Mitteilung ist undatiert; das
+      Datum ist der Tag, an dem das Dokument erstellt wurde.
+    en: >-
+      Name, email address, phone number, booking number and stay dates may
+      have been exposed, but according to R2 Hotels no card, bank or ID
+      data. The notice is undated; the date is the day the document was
+      created.
+sources:
+  - title: "Datos de reservas de R2 Hotels, usados para estafar por WhatsApp"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/r2hotels-2026-11-30/
+    kind: media
+    publishedOn: "2026-11-30"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

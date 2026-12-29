@@ -1,0 +1,44 @@
+id: 2026-12-15-vertice-hoteles
+organization: vertice-hoteles
+title:
+  de: "Reservierungsdaten von Vértice Hoteles bei Technikdienstleister kopiert"
+  en: "Vértice Hoteles booking data copied at a technology provider"
+summary:
+  de: >-
+    Am 12. Dezember 2026 nutzte jemand eine kritische
+    Microsoft-Schwachstelle in den Systemen eines Technikdienstleisters der
+    spanischen Hotelkette Vértice Hoteles und kopierte eine Datei mit
+    Reservierungen. Die Kette informierte drei Tage später per E-Mail und
+    meldete den Vorfall der Datenschutzbehörde AEPD. Nach eigenen Angaben
+    hat sie Betrugsversuche per WhatsApp festgestellt.
+  en: >-
+    On 12 December 2026 someone exploited a critical Microsoft vulnerability
+    in the systems of a technology provider of Spanish hotel chain Vértice
+    Hoteles and copied a file with reservations. The chain sent emails three
+    days later and reported the incident to the data protection agency AEPD.
+    It says it has detected fraud attempts via WhatsApp.
+disclosedOn: "2026-12-15"
+occurred:
+  from: "2026-12-12"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Datei enthält Hotel, Name, An- und Abreisedatum, Telefonnummer,
+      Betrag und teils E-Mail-Adressen. Passwörter und Bankdaten schließt
+      das Unternehmen aus.
+    en: >-
+      The file contains hotel, name, check-in and check-out dates, phone
+      number, amount and in some cases email addresses. The company rules
+      out passwords and bank data.
+sources:
+  - title: "Robo de datos de reservas de Vértice Hoteles en un proveedor"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/vertice-2026-12-15/
+    kind: media
+    publishedOn: "2026-12-15"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

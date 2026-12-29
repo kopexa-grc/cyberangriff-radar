@@ -1,0 +1,44 @@
+id: 2026-12-28-elestio
+organization: elestio
+title:
+  de: "Einbruch beim Hosting-Dienst Elestio mit Zugriff auf Kundenserver"
+  en: "Intrusion at hosting service Elestio with access to customer servers"
+summary:
+  de: >-
+    Elestio, eine irische Firma, die Open-Source-Software auf Servern
+    installiert und betreut, hat Kunden per E-Mail über einen Einbruch am
+    26. Dezember 2026 informiert. Der Angreifer kam über einen
+    Entwicklungsserver in interne Systeme und nutzte dort hinterlegte
+    Schlüssel, um auf Kundenserver zuzugreifen. Die Prüfung der Kundenserver
+    lief noch.
+  en: >-
+    Elestio, an Irish company that installs and maintains open source
+    software on servers, emailed customers about an intrusion on 26 December
+    2026. The attacker got through a development server into internal
+    systems and used keys stored there to access customer servers. The
+    review of customer servers was still under way.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-26"
+attackTypes: [unauthorized-access, supply-chain]
+status: reported
+impact:
+  note:
+    de: >-
+      Auf geprüften Kundenservern öffnete der Angreifer Dateien mit
+      Passwörtern und API-Schlüsseln. Ob die Kontodatenbank von Elestio
+      kopiert wurde, ist nicht belegt, möglich war es laut Unternehmen. Eine
+      Zahl der betroffenen Kunden ist nicht bekannt.
+    en: >-
+      On the customer servers reviewed, the attacker opened files containing
+      passwords and API keys. There is no evidence that Elestio's account
+      database was copied, but the company says it was possible. No number
+      of affected customers is known.
+sources:
+  - title: "Intrusión en Elestio con acceso a servidores de sus clientes"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/elestio-2026-12-28/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

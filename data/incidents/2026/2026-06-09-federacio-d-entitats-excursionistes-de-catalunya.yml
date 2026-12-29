@@ -1,0 +1,40 @@
+id: 2026-06-09-federacio-d-entitats-excursionistes-de-catalunya
+organization: federacio-d-entitats-excursionistes-de-catalunya
+title:
+  de: "Datendiebstahl beim katalanischen Wanderverband FEEC"
+  en: "Data theft at Catalan hiking federation FEEC"
+summary:
+  de: >-
+    Beim katalanischen Wanderverband FEEC gelangte ein Cyberangriff bis in
+    einen Teil der Datenbank, und die Untersuchung bestätigte, dass
+    Informationen abgezogen wurden. Mehrere Vereine gaben den Hinweis am 9.
+    Juni 2026 an ihre Mitglieder weiter. Der Verband hat seine Systeme
+    verstärkt und die katalanische Datenschutzbehörde informiert.
+  en: >-
+    A cyberattack on the Catalan hiking federation FEEC reached part of its
+    database, and the investigation confirmed that information was
+    extracted. Several clubs passed the notice on to their members on 9 June
+    2026. The federation has strengthened its systems and informed the
+    Catalan data protection authority.
+disclosedOn: "2026-06-09"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind Name, E-Mail-Adresse, Telefonnummer, Anschrift,
+      Geburtsdatum, Ausweisnummer und Lizenznummer. Bank-, Versicherungs-
+      und Gesundheitsdaten schließt der Verband aus.
+    en: >-
+      Name, email address, phone number, postal address, date of birth, ID
+      number and licence number are affected. The federation rules out
+      access to bank, insurance or health data.
+sources:
+  - title: "Robo de datos de personas federadas en la FEEC"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/feec-2026-06-09/
+    kind: media
+    publishedOn: "2026-06-09"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,43 @@
+id: 2026-12-09-decantalo
+organization: decantalo
+title:
+  de: "Unbefugter Zugriff auf den Server des Weinhändlers Decántalo"
+  en: "Unauthorized access to the server of wine retailer Decántalo"
+summary:
+  de: >-
+    In den Server des spanischen Online-Weinhändlers Decántalo drang laut
+    brechas.es am 4. Dezember 2026 jemand über die Infrastruktur des
+    Hosting-Anbieters ein. Das Unternehmen entdeckte und blockierte den
+    Zugriff am selben Tag und informierte die Kunden am 9. Dezember. Ob
+    Daten wie Kontaktdaten, Bestellungen und geschützte Passwörter kopiert
+    wurden, kann es weder bestätigen noch ausschließen.
+  en: >-
+    According to brechas.es, someone got into the server of Spanish online
+    wine retailer Decántalo on 4 December 2026 through its hosting
+    provider's infrastructure. The company detected and blocked the access
+    the same day and informed customers on 9 December. It can neither
+    confirm nor rule out that data such as contact details, orders and
+    protected passwords were copied.
+disclosedOn: "2026-12-09"
+occurred:
+  from: "2026-12-04"
+attackTypes: [unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      In einigen Fällen könnten auch Ausweisdokumente und
+      Unternehmenssteuernummern betroffen sein. Kartendaten und Bankdaten
+      speichert das Unternehmen nach eigenen Angaben nicht.
+    en: >-
+      In some cases identity documents and company tax numbers may also be
+      affected. The company says it does not store card or bank data.
+sources:
+  - title: "Acceso al servidor de la tienda de vinos Decántalo"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/decantalo-2026-12-09/
+    kind: media
+    publishedOn: "2026-12-09"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

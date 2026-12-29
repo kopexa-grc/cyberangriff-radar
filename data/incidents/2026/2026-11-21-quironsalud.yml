@@ -1,0 +1,41 @@
+id: 2026-11-21-quironsalud
+organization: quironsalud
+title:
+  de: "Abfluss von E-Mail-Adressen aus dem Patientenportal von Quirónsalud"
+  en: "Email addresses extracted from the Quirónsalud patient portal"
+summary:
+  de: >-
+    Die spanische Klinikgruppe Quirónsalud meldete laut brechas.es im
+    November 2026 einen unbefugten Zugriff, bei dem E-Mail-Adressen von
+    Portalnutzern abgezogen wurden. Sie verortet den Angriff in ihrem Portal
+    in Kolumbien, informierte aber auch Patienten des öffentlichen
+    Gesundheitswesens in Madrid. Das Unternehmen bat um das Zurücksetzen der
+    Passwörter und informierte die Datenschutzbehörde und die
+    Sicherheitsbehörden.
+  en: >-
+    According to brechas.es, Spanish hospital group Quirónsalud reported in
+    November 2026 unauthorized access in which email addresses of portal
+    users were extracted. It places the attack in its portal in Colombia but
+    also notified public healthcare patients in Madrid. The company asked
+    users to reset passwords and informed the data protection authority and
+    law enforcement.
+disclosedOn: "2026-11-21"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Klinische Daten sind nach Angaben des Unternehmens nicht betroffen.
+      Eine Zahl der Betroffenen nennt es nicht.
+    en: >-
+      The company says clinical data are not affected. It gives no number of
+      people affected.
+sources:
+  - title: "Extracción de correos de usuarios del portal de Quirónsalud"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/quironsalud-2026-11-21/
+    kind: media
+    publishedOn: "2026-11-21"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,41 @@
+id: 2026-12-16-dosfarma
+organization: dosfarma
+title:
+  de: "Kundendaten von Dosfarma bei einem Dienstleister heruntergeladen"
+  en: "Dosfarma customer data downloaded at a service provider"
+summary:
+  de: >-
+    Der Dienstleister, der die Produktbewertungen der Online-Apotheke
+    Dosfarma verwaltet, teilte dieser laut brechas.es am 13. Dezember 2026
+    mit, dass Angreifer in ein internes System eingedrungen waren und
+    Kundendaten heruntergeladen hatten. Dosfarma informierte drei Tage
+    später per E-Mail. Betroffen sind Name, E-Mail-Adresse und
+    Telefonnummer; Passwörter und Zahlungsdaten sind nach Angaben des
+    Unternehmens nicht offengelegt worden.
+  en: >-
+    According to brechas.es, the provider that manages product reviews for
+    the Spanish online pharmacy Dosfarma told the company on 13 December
+    2026 that attackers had entered an internal system and downloaded
+    customer data. Dosfarma informed customers by email three days later.
+    Name, email address and phone number are affected; according to the
+    company, passwords and payment data were not exposed.
+disclosedOn: "2026-12-16"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Weder der Dienstleister noch die Zahl der betroffenen Kunden wurde
+      genannt.
+    en: >-
+      Neither the provider nor the number of affected customers was named.
+sources:
+  - title: "Dosfarma: Descarga de datos de clientes de Dosfarma a través de un proveedor"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/dosfarma-2026-12-16/
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,46 @@
+id: 2026-12-22-labsmobile
+organization: labsmobile
+title:
+  de: "Abfluss von Rechnungsdaten der Kunden beim SMS-Anbieter LabsMobile"
+  en: "Customer billing data extracted from SMS platform LabsMobile"
+summary:
+  de: >-
+    Bei LabsMobile, einer spanischen Plattform für den SMS-Versand, zog laut
+    brechas.es jemand zwischen dem 15. und 18. Dezember 2026 über die
+    Abrechnungsanwendung Informationen aus der Datenbank ab. Der Betreiber
+    001TECH entdeckte dies am 21. Dezember und informierte die Kunden per
+    E-Mail. Er deaktivierte die Anwendung, änderte Zugangsschlüssel und
+    informierte die spanische Datenschutzbehörde.
+  en: >-
+    According to brechas.es, someone extracted information from the database
+    of LabsMobile, a Spanish SMS platform, through its billing application
+    between 15 and 18 December 2026. The operator 001TECH detected this on
+    21 December and informed customers by email. It disabled the
+    application, changed access keys and notified the Spanish data
+    protection authority.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-12-15"
+  to: "2026-12-18"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut einem Kunden geht es um Name, Steuer- oder Ausweisnummer,
+      Rechnungsanschrift, Telefon, E-Mail und Rechnungshistorie. Bankdaten,
+      Karten, Passwörter, SMS-Inhalte und Empfängernummern schließt
+      LabsMobile bisher aus.
+    en: >-
+      According to a customer, the data are name, tax or ID number, billing
+      address, phone, email and billing history. LabsMobile so far rules out
+      bank data, cards, passwords, SMS content and recipient numbers.
+sources:
+  - title: "Robo de datos de facturación de clientes de LabsMobile"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/labsmobile-2026-12-22/
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

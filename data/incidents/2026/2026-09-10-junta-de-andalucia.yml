@@ -1,0 +1,43 @@
+id: 2026-09-10-junta-de-andalucia
+organization: junta-de-andalucia
+title:
+  de: "Unbefugter Zugriff auf Agrarförderanträge bei Dienstleister der Junta de Andalucía"
+  en: "Unauthorized access to farm aid applications at a Junta de Andalucía contractor"
+summary:
+  de: >-
+    Bei Tecnoabi, einem Auftragnehmer des Landwirtschaftsministeriums der
+    spanischen Region Andalusien, kam es laut brechas.es zu einem Zugriff
+    auf Dateien mit Anträgen auf EU-Agrarförderung aus den Jahren 2005 bis
+    2012 und 2016; der Stand ist vom 10. September 2026. Die
+    Regionalregierung schließt aus, dass ihre Systeme und die Zahlungen
+    betroffen sind. Das Unternehmen informierte die Polizei und die
+    spanische Datenschutzbehörde.
+  en: >-
+    According to brechas.es, files of EU farm aid applications for 2005 to
+    2012 and 2016 were accessed at Tecnoabi, a contractor of the agriculture
+    department of Spain's Andalusia region; the report is dated 10 September
+    2026. The regional government rules out any impact on its systems and on
+    payments. The company informed the police and the Spanish data
+    protection authority.
+disclosedOn: "2026-09-10"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Welche Datenfelder betroffen sind und wie viele Personen, ist nicht
+      bekannt.
+    en: >-
+      Which data fields and how many people are affected is not known.
+related:
+  - organization: tecnoabi
+    role: supplier
+sources:
+  - title: "Acceso a ficheros de solicitantes de la PAC en una contratista andaluza"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/juntaandalucia-2026-09-10/
+    kind: media
+    publishedOn: "2026-09-10"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

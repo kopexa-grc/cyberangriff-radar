@@ -1,0 +1,43 @@
+id: 2026-12-22-muchocamping
+organization: muchocamping
+title:
+  de: "Unbefugter Zugriff auf Systeme des Campinghändlers Muchocamping"
+  en: "Unauthorised access to systems of camping retailer Muchocamping"
+summary:
+  de: >-
+    Der spanische Campinghändler Muchocamping entdeckte laut brechas.es im
+    Dezember 2026 einen unbefugten Zugriff auf seine Systeme über eine
+    Schwachstelle in Microsoft-Software. Betroffen sein können Name oder
+    Firma, Anschrift, E-Mail-Adresse, Telefonnummer, Steuernummer sowie
+    Kauf- und Rechnungsdaten. Das Unternehmen informierte seine Kunden per
+    E-Mail.
+  en: >-
+    According to brechas.es, the Spanish camping retailer Muchocamping
+    detected unauthorised access to its systems through a Microsoft
+    vulnerability in December 2026. Name or company name, postal address,
+    email address, phone number, tax number and purchase and invoice data
+    may be affected. The company informed its customers by email.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-12"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Hinweise auf einen Datenabzug fand das Unternehmen nicht, kann ihn
+      wegen begrenzter Protokolle aber nicht ausschließen. Das Datum ist der
+      Tag, an dem brechas.es die Mitteilung erhielt.
+    en: >-
+      The company found no evidence that data were extracted but cannot rule
+      it out because its logs are limited. The date is the day brechas.es
+      received the notice.
+sources:
+  - title: "Muchocamping: Acceso a los sistemas de la tienda de camping Muchocamping"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/muchocamping-2026-12-22/
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,42 @@
+id: 2026-12-23-visiotech
+organization: visiotech
+title:
+  de: "Kundendaten beim Videoüberwachungs-Großhändler Visiotech heruntergeladen"
+  en: "Customer data downloaded from video surveillance wholesaler Visiotech"
+summary:
+  de: >-
+    Visiotech, ein spanischer Großhändler für Kameras und
+    Sicherheitssysteme, erfuhr am 20. Dezember 2026, dass jemand unbefugt in
+    seine Systeme eingedrungen war und Informationen und personenbezogene
+    Daten heruntergeladen hatte. Am 23. Dezember informierte das Unternehmen
+    seine Kunden per E-Mail. Nach eigenen Angaben hat es den Zugriff
+    gesperrt und kennt keinen Missbrauch der Daten.
+  en: >-
+    Visiotech, a Spanish wholesaler of cameras and security systems, learned
+    on 20 December 2026 that someone had entered its systems without
+    authorisation and downloaded information and personal data. The company
+    emailed its customers on 23 December. It says it has blocked the access
+    and knows of no fraudulent use of the data.
+disclosedOn: "2026-12-23"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Je nach genutztem Dienst betroffen sein können Benutzername und
+      Passwort, Name, Ausweis- oder Steuernummer, E-Mail-Adresse,
+      Telefonnummer, Bankverbindung, SIM-Kartendaten sowie Rechnungen und
+      Bestellungen.
+    en: >-
+      Depending on the service used, username and password, name, ID or tax
+      number, email address, phone number, bank account, SIM card data,
+      invoices and orders may be affected.
+sources:
+  - title: "Descarga de datos de clientes del mayorista de videovigilancia Visiotech"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/visiotech-2026-12-23/
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,44 @@
+id: 2026-12-18-cultura-jove
+organization: cultura-jove
+title:
+  de: "Angreifer dringen in Server der Jugendkulturplattform Cultura Jove ein"
+  en: "Attackers break into the server of youth culture platform Cultura Jove"
+summary:
+  de: >-
+    Angreifer sind zwischen dem 9. und 10. Dezember 2026 über eine
+    Schwachstelle, die zahlreiche Organisationen betraf, in den Server von
+    Cultura Jove eingedrungen, der Kulturplattform der katalanischen
+    Regierung für junge Menschen. Belege für einen Zugriff auf die Datenbank
+    gibt es nicht, die zuständige Stelle schließt ihn aber nicht aus. Sie
+    schloss die Lücke, ersetzte den Server und informierte die katalanische
+    Datenschutzbehörde.
+  en: >-
+    Attackers broke into the server of Cultura Jove, the Catalan
+    government's culture platform for young people, between 9 and 10
+    December 2026 through a vulnerability that affected many organisations.
+    There is no evidence that the database was accessed, but the responsible
+    body does not rule it out. It fixed the flaw, replaced the server and
+    informed the Catalan data protection authority.
+disclosedOn: "2026-12-18"
+occurred:
+  from: "2026-12-09"
+  to: "2026-12-10"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Offengelegt worden sein könnten Name, Geschlecht, Geburtsdatum,
+      E-Mail-Adresse, Telefonnummer, Steuernummer und Postleitzahl.
+    en: >-
+      Name, gender, date of birth, email address, phone number, tax ID and
+      postcode may have been exposed.
+sources:
+  - title: "Acceso al servidor de Cultura Jove, sin robo de datos confirmado"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/culturajove-2026-12-18/
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

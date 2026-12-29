@@ -1,0 +1,49 @@
+id: 2026-11-03-ebroker
+organization: ebroker
+title:
+  de: "Kundendaten von Maklern über die Software Ebroker kopiert"
+  en: "Brokers' client data copied through Ebroker software"
+summary:
+  de: >-
+    Zwischen dem 1. und 3. November 2026 ist jemand in Ebroker eingedrungen,
+    ein spanisches Verwaltungsprogramm für Versicherungsmakler, und hat
+    Kundendaten mehrerer Maklerbüros kopiert. Mindestens DCM Asesores de
+    Seguros und Aspuru haben Hinweise veröffentlicht. Ebroker schloss den
+    Zugang am Tag der Entdeckung.
+  en: >-
+    Between 1 and 3 November 2026, someone broke into Ebroker, a Spanish
+    management program for insurance brokers, and copied client data of
+    several brokerages. At least DCM Asesores de Seguros and Aspuru have
+    published notices. Ebroker closed the access route on the day it
+    detected it.
+disclosedOn: "2026-11-03"
+occurred:
+  from: "2026-11-01"
+  to: "2026-11-03"
+attackTypes: [data-breach, supply-chain, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut DCM sind Name, Geschlecht, Ausweisnummer, Geburtsdatum, IBAN,
+      E-Mail-Adresse und Telefonnummer betroffen. Aspuru nennt weniger
+      Datenarten, darunter auch Daten früherer Kunden. Eine Zahl der
+      Betroffenen ist nicht bekannt.
+    en: >-
+      According to DCM, name, gender, ID number, date of birth, IBAN, email
+      address and phone number are affected. Aspuru lists fewer data types
+      and includes former clients. No number of affected people is known.
+related:
+  - organization: dcm-asesores-de-seguros
+    role: customer
+  - organization: aspuru-correduria
+    role: customer
+sources:
+  - title: "Copia de datos de clientes de corredurías que usan el programa Ebroker"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/ebroker-2026-11-03/
+    kind: media
+    publishedOn: "2026-11-03"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

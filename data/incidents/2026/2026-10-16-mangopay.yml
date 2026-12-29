@@ -1,0 +1,48 @@
+id: 2026-10-16-mangopay
+organization: mangopay
+title:
+  de: "Möglicher Zugriff auf Anlegerdaten von Domoblock beim Zahlungsdienstleister Mangopay"
+  en: "Possible access to Domoblock investor data at payment provider Mangopay"
+summary:
+  de: >-
+    Die spanische Immobilien-Investmentplattform Domoblock hat ihre Nutzer
+    am 16. Oktober 2026 über einen Zugriff auf Daten beim
+    Zahlungsdienstleister Mangopay informiert, wie brechas.es berichtet.
+    Mangopay habe Anfang Oktober vor einem möglichen Zugriff auf
+    personenbezogene Daten gewarnt und am 13. Oktober die betroffenen Nutzer
+    benannt. Domoblock hatte am 23. September Fehler bei Ein- und
+    Auszahlungen festgestellt und den Dienst pausiert.
+  en: >-
+    Spanish property investment platform Domoblock informed its users on 16
+    October 2026 about access to data at payment service provider Mangopay,
+    brechas.es reports. According to Domoblock, Mangopay warned in early
+    October of possible access to personal data and confirmed the affected
+    users on 13 October. Domoblock had detected faults in deposits and
+    withdrawals on 23 September and paused the service.
+disclosedOn: "2026-10-16"
+attackTypes: [unauthorized-access, supply-chain]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Laut Domoblock geht es um Namen oder Firmenbezeichnungen, Anschriften,
+      IBAN und BIC; Passwörter und Ausweisdaten schließt das Unternehmen
+      aus. Eine eigene Mitteilung von Mangopay fand brechas.es nicht. Die
+      Zahl der Betroffenen ist nicht bekannt.
+    en: >-
+      According to Domoblock, names or company names, postal addresses, IBAN
+      and BIC are concerned; the company rules out passwords and ID data.
+      brechas.es found no statement from Mangopay. The number of people
+      affected is not known.
+related:
+  - organization: domoblock
+    role: customer
+sources:
+  - title: "Acceso a datos bancarios de inversores de Domoblock"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/domoblock-2026-10-16/
+    kind: media
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

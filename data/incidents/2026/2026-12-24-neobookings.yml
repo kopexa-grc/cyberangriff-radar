@@ -1,0 +1,45 @@
+id: 2026-12-24-neobookings
+organization: neobookings
+title:
+  de: "Unbefugter Zugriff auf die Schnittstelle des Buchungsanbieters Neobookings"
+  en: "Unauthorised access to the API of booking provider Neobookings"
+summary:
+  de: >-
+    Beim spanischen Anbieter der Buchungssoftware Neobookings hat sich
+    zwischen dem 20. und 21. Dezember 2026 jemand unbefugt Zugriff auf die
+    Programmierschnittstelle verschafft. Die Hotelkette Blue Sea Hotels aus
+    Palma wurde nach eigenen Angaben am 21. Dezember informiert und hat ihre
+    Gäste per E-Mail benachrichtigt. Ob die Daten aller aufgelisteten
+    Buchungen eingesehen wurden, ist noch offen.
+  en: >-
+    Someone gained unauthorised access to the API of Spanish booking
+    software provider Neobookings between 20 and 21 December 2026.
+    Palma-based hotel chain Blue Sea Hotels says it was informed on 21
+    December and has emailed its guests. It is not yet clear whether the
+    data of every listed booking was viewed.
+disclosedOn: "2026-12-24"
+occurred:
+  from: "2026-12-20"
+  to: "2026-12-21"
+attackTypes: [supply-chain, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen sein können grundlegende Buchungsdaten von Gästen und in
+      einigen Fällen Ausweis- oder Passnummern. Eine Zahl der Betroffenen
+      ist nicht bekannt.
+    en: >-
+      Basic guest booking data and in some cases ID or passport numbers may
+      be affected. No number of affected people is known.
+related:
+  - organization: blue-sea-hotels
+    role: customer
+sources:
+  - title: "Acceso a las reservas de Blue Sea Hotels a través de Neobookings"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/bluesea-2026-12-24/
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

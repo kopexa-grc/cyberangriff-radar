@@ -1,0 +1,52 @@
+id: 2026-12-21-carltonone
+organization: carltonone
+title:
+  de: "Unbefugter Zugriff beim Prämiendienstleister CarltonOne"
+  en: "Unauthorised access at rewards provider CarltonOne"
+summary:
+  de: >-
+    Eventbrite hat am 21. Dezember 2026 über einen Vorfall bei CarltonOne
+    informiert, einem Dienstleister der Mitarbeiterprämien-Plattform
+    WorkTango, wie brechas.es berichtet. Der Vorfall ereignete sich zwischen
+    dem 12. und 15. November und betraf nicht die Systeme von Eventbrite.
+    Daten aus der Belegschaft, darunter von ehemaligen Beschäftigten, können
+    offengelegt worden sein.
+  en: >-
+    On 21 December 2026, Eventbrite reported an incident at CarltonOne, a
+    provider of the employee rewards platform WorkTango, brechas.es reports.
+    The incident took place between 12 and 15 November and did not affect
+    Eventbrite's systems. Staff data, including that of former employees,
+    may have been exposed.
+disclosedOn: "2026-12-21"
+occurred:
+  from: "2026-11-12"
+  to: "2026-11-15"
+attackTypes: [unauthorized-access, supply-chain]
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen sein können Name, E-Mail-Adresse, Telefonnummer und
+      Anschrift, laut Eventbrite keine Passwörter. CarltonOne bemerkte nach
+      Angaben eines anderen Kunden am 13. November ungewöhnliche Aktivitäten
+      und schloss Ransomware aus. CarltonOne trennte die betroffenen Systeme
+      und behob die Schwachstelle.
+    en: >-
+      Name, email address, phone number and postal address may be affected,
+      but according to Eventbrite no passwords. According to another
+      customer, CarltonOne noticed unusual activity on 13 November and ruled
+      out ransomware. CarltonOne disconnected the affected systems and fixed
+      the vulnerability.
+related:
+  - organization: worktango
+    role: customer
+  - organization: eventbrite
+    role: customer
+sources:
+  - title: "Incidente en un proveedor de recompensas de Eventbrite con datos de su plantilla"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/eventbrite-2026-12-21/
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

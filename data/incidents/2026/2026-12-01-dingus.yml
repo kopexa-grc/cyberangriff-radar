@@ -1,0 +1,48 @@
+id: 2026-12-01-dingus
+organization: dingus
+title:
+  de: "Unbefugter Zugriff auf Hotelbuchungen beim Softwareanbieter Dingus"
+  en: "Unauthorised access to hotel bookings at software provider Dingus"
+summary:
+  de: >-
+    Ein Unbefugter hat mit den Zugangsdaten eines Kontos mit besonderen
+    Rechten ein System von Dingus betreten, einer spanischen Plattform, die
+    Hotels mit ihren Vertriebskanälen verbindet. Die Hotelkette Cordial
+    Hotels & Resorts erfuhr am 1. Dezember 2026 davon und erklärt, dass
+    viele weitere Ketten betroffen seien. Auch das Hotel Castilla Alicante
+    hat Gäste informiert.
+  en: >-
+    An unauthorised party used the credentials of an account with special
+    permissions to enter a system of Dingus, a Spanish platform that
+    connects hotels with their sales channels. Cordial Hotels & Resorts
+    learned of it on 1 December 2026 and says many other chains are
+    affected. Hotel Castilla Alicante also informed its guests.
+disclosedOn: "2026-12-01"
+attackTypes: [account-takeover, supply-chain]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      Laut Cordial können Name, E-Mail-Adresse, Telefonnummer, Ausweisdaten,
+      Hotel, Buchungsnummer und Anreisedatum betroffen sein. Dingus hat noch
+      nicht festgestellt, welche Daten eingesehen oder abgezogen wurden, und
+      schließt Kartennummern und Prüfziffern aus.
+    en: >-
+      According to Cordial, names, email addresses, phone numbers, ID
+      document data, hotel, booking number and arrival date may be affected.
+      Dingus has not yet determined which data was viewed or extracted and
+      rules out card numbers and security codes.
+related:
+  - organization: cordial-hotels-resorts
+    role: customer
+  - organization: hotel-castilla-alicante
+    role: customer
+sources:
+  - title: "Acceso a reservas de hoteles gestionadas con la plataforma Dingus"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/dingus-2026-12-01/
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,43 @@
+id: 2026-11-23-consejo-general-de-colegios-de-fisioterapeutas
+organization: consejo-general-de-colegios-de-fisioterapeutas
+title:
+  de: "Unbefugter Datenabruf beim spanischen Dachverband der Physiotherapiekammern"
+  en: "Unauthorised data access at Spain's council of physiotherapy associations"
+summary:
+  de: >-
+    Der spanische Generalrat der Physiotherapiekammern erfuhr am 29. Oktober
+    2026, dass ein Dritter über eine alte, von einem Dienstleister
+    betriebene Anwendung Daten abgefragt hatte. Der Dienstleister
+    deaktivierte den verwundbaren Zugang am 30. Oktober, und der Rat meldete
+    den Vorfall der Datenschutzbehörde AEPD. Bekannt wurde er am 23.
+    November.
+  en: >-
+    Spain's General Council of Physiotherapy Associations learned on 29
+    October 2026 that a third party had queried data through an old
+    application run by a service provider. The provider disabled the
+    vulnerable access on 30 October and the council took the incident to the
+    data protection agency AEPD. It became public on 23 November.
+disclosedOn: "2026-11-23"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Laut Schätzung des Rats waren nicht öffentliche Daten von 20.134 bis
+      21.344 Personen abrufbar, konkrete Belege für einen Zugriff gibt es in
+      158 Fällen. Dazu zählen E-Mail-Adressen und Telefonnummern. Ein
+      Abgriff von Ausweisnummern ist nicht nachgewiesen.
+    en: >-
+      The council estimates that non-public data of between 20,134 and
+      21,344 people was accessible, with concrete evidence of access in 158
+      cases. The data includes email addresses and phone numbers. There is
+      no proof that ID numbers were obtained.
+sources:
+  - title: "Acceso a datos de fisioterapeutas a través de una aplicación antigua"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/cgcfe-2026-11-23/
+    kind: media
+    publishedOn: "2026-11-23"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

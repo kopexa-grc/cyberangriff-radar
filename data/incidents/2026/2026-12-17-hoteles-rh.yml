@@ -1,0 +1,42 @@
+id: 2026-12-17-hoteles-rh
+organization: hoteles-rh
+title:
+  de: "Abfluss von Buchungsdaten bei Hoteles RH, genutzt für Betrugsmails"
+  en: "Booking data taken from Hoteles RH and used in fraudulent emails"
+summary:
+  de: >-
+    Bei der spanischen Kette Hoteles RH hat laut brechas.es ein Dritter auf
+    Buchungsdaten zugegriffen und sie abgezogen; entdeckt wurde dies am 15.
+    Dezember 2026, die Kunden wurden am 17. Dezember informiert. Das
+    Unternehmen verortet den Zugriff bei einem externen Dienstleister, den
+    es nicht nennt. Es hat gefälschte E-Mails in seinem Namen mit echten
+    Buchungsdaten und Zahlungslinks festgestellt.
+  en: >-
+    According to brechas.es, a third party accessed and extracted booking
+    data of Spanish chain Hoteles RH; it was detected on 15 December 2026
+    and customers were informed on 17 December. The company places the
+    access at an external provider that it does not name. It has found fake
+    emails in its name containing real booking data and payment links.
+disclosedOn: "2026-12-17"
+attackTypes: [supply-chain, data-breach, fraud]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sein könnten Name, E-Mail-Adresse, Hotel, An- und
+      Abreisedatum und Gesamtbetrag der Buchung. Bank- und Kartendaten
+      schließt die Kette aus.
+    en: >-
+      Name, email address, hotel, arrival and departure dates and total
+      booking amount may be affected. The chain rules out bank and card
+      data.
+sources:
+  - title: "Datos de reservas de Hoteles RH, usados en correos falsos que piden pagos"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/hotelesrh-2026-12-17/
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

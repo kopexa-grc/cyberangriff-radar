@@ -1,0 +1,40 @@
+id: 2026-11-20-wine-is-social
+organization: wine-is-social
+title:
+  de: "Zugriff auf die Kundendatenbank des Weinhändlers Wine is Social"
+  en: "Access to customer database of wine shop Wine is Social"
+summary:
+  de: >-
+    Der Weinhändler Wine is Social erfuhr laut brechas.es am 17. November
+    2026, dass jemand über eine Schwachstelle seiner Website in Server und
+    Kundendatenbank eingedrungen war. Betroffen sind Name, E-Mail-Adresse,
+    Telefonnummer, Anschrift, Bestellungen und geschütztes Passwort, teils
+    auch Geburtsdatum, Steuernummer und gekürzte Kartendaten. Am 20.
+    November informierte das Unternehmen auch frühere Kunden.
+  en: >-
+    According to brechas.es, wine shop Wine is Social learned on 17 November
+    2026 that someone had exploited a vulnerability in its website to get
+    into its servers and customer database. Name, email address, phone
+    number, address, orders and protected password are affected, in some
+    cases also date of birth, tax number and truncated card data. On 20
+    November the company also informed former customers.
+disclosedOn: "2026-11-20"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl der Betroffenen wurde nicht genannt. Vollständige
+      Kartennummern und Prüfziffern waren nicht gespeichert.
+    en: >-
+      The number of people affected was not stated. Full card numbers and
+      security codes were not stored.
+sources:
+  - title: "Wine is Social: Acceso a la base de datos de clientes de Wine is Social"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/wineissocial-2026-11-20/
+    kind: media
+    publishedOn: "2026-11-20"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

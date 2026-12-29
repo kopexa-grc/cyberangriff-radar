@@ -1,0 +1,41 @@
+id: 2026-07-17-prestige-software
+organization: prestige-software
+title:
+  de: "Vorfall bei Prestige Software: Reservierungsdaten von Hoteles Servigroup betroffen"
+  en: "Incident at Prestige Software affects Hoteles Servigroup booking data"
+summary:
+  de: >-
+    Prestige Software, Anbieter der Reservierungsplattform der spanischen
+    Hotelkette Hoteles Servigroup, meldete dieser laut brechas.es einen von
+    einem Außenstehenden verursachten Vorfall. Servigroup informierte seine
+    Kunden am 17. Juli 2026. Betroffen sind Identifikationsdaten,
+    E-Mail-Adressen, Telefonnummern und Reservierungsdaten.
+  en: >-
+    According to brechas.es, Prestige Software, provider of the booking
+    platform of the Spanish hotel chain Hoteles Servigroup, reported to the
+    chain an incident caused by an outside party. Servigroup informed its
+    customers on 17 July 2026. Identification data, email addresses, phone
+    numbers and booking data are affected.
+disclosedOn: "2026-07-17"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Zeitpunkt und Zahl der Betroffenen wurden nicht genannt. Dass
+      Zahlungsdaten betroffen sind, ist Servigroup nicht bekannt.
+    en: >-
+      Neither the date nor the number of people affected was stated.
+      Servigroup is not aware that payment data are affected.
+related:
+  - organization: hoteles-servigroup
+    role: customer
+sources:
+  - title: "Prestige Software: Datos de reservas de Hoteles Servigroup afectados en un proveedor"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/servigroup-2026-07-17/
+    kind: media
+    publishedOn: "2026-07-17"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

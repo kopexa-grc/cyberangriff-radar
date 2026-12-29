@@ -1,0 +1,45 @@
+id: 2026-12-11-creditilia
+organization: creditilia
+title:
+  de: "Unbefugter Zugriff auf den Server des Kreditvermittlers Creditilia"
+  en: "Unauthorized access to the server of loan broker Creditilia"
+summary:
+  de: >-
+    Der spanische Kreditvermittler Creditilia entdeckte laut brechas.es am
+    9. Dezember 2026, dass jemand seit mindestens Anfang des Monats seinen
+    Server vollständig kontrollierte. Dort lagen Kopien der Datenbank mit
+    Angaben wie Ausweisnummern, IBAN und Kontaktdaten von
+    Kreditantragstellern, und das Unternehmen schließt nicht aus, dass sie
+    mitgenommen wurden. Es trennte den Server vom Netz und informierte die
+    spanische Datenschutzbehörde.
+  en: >-
+    According to brechas.es, Spanish loan broker Creditilia detected on 9
+    December 2026 that someone had had full control of its server since at
+    least the start of the month. It held copies of the database with
+    details such as national ID numbers, IBANs and contact details of loan
+    applicants, and the company does not rule out that they were taken. It
+    disconnected the server and informed the Spanish data protection
+    authority.
+disclosedOn: "2026-12-11"
+occurred:
+  from: "2026-12"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Die gestohlenen Schlüssel, darunter die mehrerer Finanzinstitute und
+      des SMS-Anbieters, wurden nach Angaben des Unternehmens gesperrt. Eine
+      Zahl der Betroffenen nennt es nicht.
+    en: >-
+      The company says it revoked the stolen keys, including those of
+      several financial institutions and its SMS provider. It gives no
+      number of people affected.
+sources:
+  - title: "Acceso al servidor de Creditilia con datos de solicitantes de préstamos"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/creditilia-2026-12-11/
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

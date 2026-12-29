@@ -1,0 +1,47 @@
+id: 2026-11-06-noray
+organization: noray
+title:
+  de: "Angriff auf einen Server von Noray mit Hotelreservierungen"
+  en: "Attack on a Noray server holding hotel reservations"
+summary:
+  de: >-
+    Zwischen dem 2. und 3. November 2026 traf ein Angriff laut brechas.es
+    einen Server, auf dem der Softwareanbieter Noray Hotelreservierungen
+    zwischenspeichert, bevor sie in sein Hotelverwaltungsprogramm übertragen
+    werden. Noray informierte die Hotelkette Cordial Hotels & Resorts am 6.
+    November; nach Angaben der Kette waren auch viele weitere Unternehmen
+    betroffen. Es geht um Namen, Telefonnummern, E-Mail-Adressen, Hotel,
+    Aufenthaltsdaten und Buchungsnummern.
+  en: >-
+    According to brechas.es, an attack between 2 and 3 November 2026 reached
+    a server on which software provider Noray stores hotel reservations
+    before passing them to its hotel management program. Noray informed the
+    Cordial Hotels & Resorts chain on 6 November; according to the chain,
+    many others were also affected. Names, phone numbers, email addresses,
+    hotel, stay dates and reservation numbers are concerned.
+disclosedOn: "2026-11-06"
+occurred:
+  from: "2026-11-02"
+  to: "2026-11-03"
+attackTypes: [supply-chain, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Eine Zahl der Betroffenen gibt es nicht. Pässe und Anschriften sind
+      nach Angaben von Noray nicht kompromittiert.
+    en: >-
+      No number of people affected is available. According to Noray,
+      passports and home addresses were not compromised.
+related:
+  - organization: cordial-hotels-and-resorts
+    role: customer
+sources:
+  - title: "Noray: Ataque a un servidor de Noray con reservas de hoteles"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/noray-2026-11-06/
+    kind: media
+    publishedOn: "2026-11-06"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

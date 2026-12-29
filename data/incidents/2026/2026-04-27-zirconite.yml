@@ -1,0 +1,47 @@
+id: 2026-04-27-zirconite
+organization: zirconite
+title:
+  de: "Kundendaten von Iberdrola aus Bestand des Partners Zirconite veröffentlicht"
+  en: "Iberdrola customer data held by partner Zirconite published"
+summary:
+  de: >-
+    In einem Forum wurden Datensätze zu Verträgen veröffentlicht, die
+    Zirconite, ein Vertriebspartner des spanischen Energiekonzerns
+    Iberdrola, verwaltet hatte, wie am 27. April 2026 bekannt war. Iberdrola
+    bestreitet ein Eindringen in die eigenen Systeme und erklärte,
+    Informationen beim Partner angefordert zu haben. Der größere Teil der
+    Daten betrifft laut Iberdrola ehemalige Kunden.
+  en: >-
+    Records of contracts managed by Zirconite, a commercial partner of
+    Spanish energy group Iberdrola, were published on a forum, as reported
+    on 27 April 2026. Iberdrola denies any intrusion into its own systems
+    and said it had asked the partner for information. According to
+    Iberdrola, most of the data concerns former customers.
+disclosedOn: "2026-04-27"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Veröffentlicht wurden rund 153.000 Datensätze, laut Iberdrola
+      entfallen 13 % auf aktuelle Kunden. Laut einer Analyse von Escudo
+      Digital enthalten sie Namen, Ausweisnummern, Kontaktdaten,
+      Zählpunktnummern, Vertragsdaten und Verweise auf Bankkonten.
+    en: >-
+      About 153,000 records were published; Iberdrola says 13% relate to
+      current customers. According to an analysis by Escudo Digital, they
+      include names, ID numbers, contact details, supply point codes,
+      contract data and references to bank accounts.
+related:
+  - organization: iberdrola
+    role: customer
+sources:
+  - title: "Filtración de datos de clientes en Zirconite, socio comercial"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/iberdrola-2026-04-27/
+    kind: media
+    publishedOn: "2026-04-27"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

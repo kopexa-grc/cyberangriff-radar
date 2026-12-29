@@ -1,0 +1,47 @@
+id: 2026-05-20-konecta
+organization: konecta
+title:
+  de: "Kundendaten zweier Energieversorger über Konecta-Subunternehmer abgezogen"
+  en: "Data of two energy firms' customers extracted via Konecta subcontractor"
+summary:
+  de: >-
+    Im Mai 2024 nutzte ein Dritter laut brechas.es die Zugangsdaten von zwei
+    Beschäftigten eines chilenischen Subunternehmers des spanischen
+    Callcenter-Dienstleisters Konecta, drang in die Systeme zweier
+    Energieversorger einer Gruppe ein und zog Kundendaten ab. Betroffen sind
+    Namen, Ausweis- und Passnummern sowie Kontaktdaten. Am 20. Mai 2026
+    berichtete brechas.es über die Geldbuße der spanischen
+    Datenschutzbehörde AEPD gegen Konecta BTO.
+  en: >-
+    According to brechas.es, in May 2024 a third party used the credentials
+    of two employees of a Chilean subcontractor of the Spanish call centre
+    provider Konecta, entered the systems of two energy companies of one
+    group and extracted customer data. Names, identity and passport numbers
+    and contact details are affected. On 20 May 2026 brechas.es reported on
+    the fine imposed on Konecta BTO by the Spanish data protection authority
+    AEPD.
+disclosedOn: "2026-05-20"
+occurred:
+  from: "2024-05"
+attackTypes: [data-breach, supply-chain, account-takeover]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die AEPD verhängte eine Geldbuße von 500.000 Euro; Konecta erkannte
+      die Verantwortung an und zahlte 300.000 Euro. Die Berichte über den
+      Bescheid nennen die Energieversorger nicht.
+    en: >-
+      The AEPD imposed a fine of 500,000 euros; Konecta acknowledged
+      responsibility and paid 300,000 euros. Reports on the decision do not
+      name the energy companies.
+sources:
+  - title: "Konecta: Datos de clientes de dos energéticas en el centro de llamadas"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/konecta-2026-05-20/
+    kind: media
+    publishedOn: "2026-05-20"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

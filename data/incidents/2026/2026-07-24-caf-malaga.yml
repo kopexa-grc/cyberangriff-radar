@@ -1,0 +1,46 @@
+id: 2026-07-24-caf-malaga
+organization: caf-malaga
+title:
+  de: "Angriff auf die Website der Immobilienverwalterkammer Málaga und Melilla"
+  en: "Attack on the website of the Málaga and Melilla property managers' college"
+summary:
+  de: >-
+    Die Website der Berufskammer der Immobilienverwalter von Málaga und
+    Melilla (Spanien) wurde laut brechas.es am 18. Juli 2026 angegriffen;
+    entdeckt wurde dies zwei Tage später. Der Angriff nutzte im Rahmen einer
+    automatisierten Spam-Kampagne eine Schwachstelle in WordPress aus.
+    Betroffen sein könnten Name, Geschäftsadresse, Steuerdaten,
+    Telefonnummer, E-Mail-Adresse und auf der Website angegebene
+    Kontonummern von Mitgliedern.
+  en: >-
+    According to brechas.es, the website of the college of property managers
+    of Málaga and Melilla (Spain) was attacked on 18 July 2026, which was
+    detected two days later. The attack exploited a WordPress vulnerability
+    as part of an automated spam campaign. Members' names, business
+    addresses, tax data, phone numbers, email addresses and account numbers
+    entered on the website may be affected.
+disclosedOn: "2026-07-24"
+occurred:
+  from: "2026-07-18"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Die Kammer hält ein Herunterladen der Daten für wenig wahrscheinlich,
+      schließt es aber nicht aus. Sie nahm die Website vom Netz, baute sie
+      neu auf und informierte die andalusische Datenschutzstelle und die
+      Policía Nacional.
+    en: >-
+      The college considers it unlikely that data were downloaded but does
+      not rule it out. It took the website offline, rebuilt it and notified
+      the Andalusian data protection council and the National Police.
+sources:
+  - title: "Colegio de Administradores de Fincas de Málaga y Melilla: Posible acceso a datos de colegiados en la web de CAF Málaga"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/cafmalaga-2026-07-24/
+    kind: media
+    publishedOn: "2026-07-24"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

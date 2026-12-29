@@ -1,0 +1,40 @@
+id: 2026-12-16-hoteles-poseidon
+organization: hoteles-poseidon
+title:
+  de: "Angriff auf Dienstleister trifft Gästedaten der Hoteles Poseidón"
+  en: "Attack on a provider affects guest data of Hoteles Poseidón"
+summary:
+  de: >-
+    Ein Dienstleister stellte am 15. Dezember 2026 einen Vorfall mit
+    Kundendaten der Hoteles Poseidón im spanischen Benidorm fest. Die
+    Hotelgruppe informierte am Folgetag per E-Mail, auch Personen, deren
+    Aufenthalt Jahre zurückliegt. Nach eigenen Angaben wurden das System
+    isoliert, der Zugriff gesperrt und Anzeige erstattet.
+  en: >-
+    A service provider detected an incident involving customer data of
+    Hoteles Poseidón in Benidorm, Spain, on 15 December 2026. The hotel
+    group sent emails the next day, including to people who stayed years
+    ago. It says the system was isolated, the access blocked and a complaint
+    filed.
+disclosedOn: "2026-12-16"
+attackTypes: [supply-chain, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen sind Name, Ausweis- oder Passnummer, E-Mail-Adresse,
+      Telefonnummer und die Historie der genutzten Leistungen. Finanzdaten
+      und Passwörter schließt das Unternehmen aus.
+    en: >-
+      Name, ID or passport number, email address, phone number and history
+      of services used are affected. The company rules out financial data
+      and passwords.
+sources:
+  - title: "Datos de clientes de Hoteles Poseidón afectados por un ataque a un proveedor"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/hotelesposeidon-2026-12-16/
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,45 @@
+id: 2026-09-17-rcd-espanyol
+organization: rcd-espanyol
+title:
+  de: "Unbefugter Zugriff auf Mitgliederdaten beim RCD Espanyol"
+  en: "Unauthorised access to member data at RCD Espanyol"
+summary:
+  de: >-
+    Ein Dritter griff laut brechas.es zwischen dem 5. und 13. August 2026
+    auf den Server der von einem Dienstleister betriebenen Ticket- und
+    Dauerkartenplattform des Fußballklubs RCD Espanyol aus Barcelona zu. Der
+    Klub erfuhr davon am 28. August und informierte im September per E-Mail.
+    Die unbefugte Abfrage der Datenbank ist bestätigt; betroffen sind Name,
+    Ausweisnummer, E-Mail-Adresse, Telefonnummer und Anschrift, teils auch
+    die IBAN.
+  en: >-
+    According to brechas.es, a third party accessed the server of the
+    ticketing and season ticket platform of Barcelona football club RCD
+    Espanyol, run by a provider, between 5 and 13 August 2026. The club
+    learned of it on 28 August and informed people by email in September.
+    Unauthorised querying of the database is confirmed; name, identity
+    document number, email address, phone number and postal address are
+    affected, in some cases also the IBAN.
+disclosedOn: "2026-09-17"
+occurred:
+  from: "2026-08-05"
+  to: "2026-08-13"
+attackTypes: [unauthorized-access, data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Ein Abzug der Daten wurde weder bestätigt noch ausgeschlossen. Die
+      Plattform kann Daten von Minderjährigen enthalten haben.
+    en: >-
+      Extraction of the data was neither confirmed nor ruled out. The
+      platform may have held data of minors.
+sources:
+  - title: "RCD Espanyol: Consulta no autorizada de datos de socios y abonados del Espanyol"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/espanyol-2026-09-17/
+    kind: media
+    publishedOn: "2026-09-17"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

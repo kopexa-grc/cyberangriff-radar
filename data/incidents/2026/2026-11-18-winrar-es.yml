@@ -1,0 +1,41 @@
+id: 2026-11-18-winrar-es
+organization: winrar-es
+title:
+  de: "Einbruch auf dem Server von winrar.es mit geleaktem Passwort"
+  en: "Break-in on the winrar.es server using a leaked password"
+summary:
+  de: >-
+    Am 5. November 2026 gelangte jemand mit einem geleakten Passwort auf den
+    Server von winrar.es, der Website, die WinRAR in Spanien verkauft. Der
+    Angreifer hatte eine Stunde lang Administratorrechte und nutzte sie, um
+    Kryptowährungen zu schürfen. Das Unternehmen fand keine Belege dafür,
+    dass er Kundendaten sah, schließt es aber nicht aus.
+  en: >-
+    On 5 November 2026 someone used a leaked password to get into the server
+    of winrar.es, the website that sells WinRAR in Spain. The attacker had
+    administrator rights for an hour and used them to mine cryptocurrency.
+    The company found no evidence that customer data was viewed but does not
+    rule it out.
+disclosedOn: "2026-11-18"
+occurred:
+  from: "2026-11-05"
+attackTypes: [unauthorized-access, malware]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      Auf dem Server lagen Name, E-Mail-Adresse, Anschrift, Telefonnummer,
+      geschützte Passwörter und teils Steuernummern, aber keine Bankdaten.
+    en: >-
+      The server held names, email addresses, postal addresses, phone
+      numbers, protected passwords and in some cases tax IDs, but no bank
+      data.
+sources:
+  - title: "Acceso al servidor de winrar.es con datos de sus clientes"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/winrar-2026-11-18/
+    kind: media
+    publishedOn: "2026-11-18"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,44 @@
+id: 2026-12-28-alstom
+organization: alstom
+title:
+  de: "Vorfall bei Softwaredienstleister von Alstom: Lieferantendaten möglicherweise betroffen"
+  en: "Incident at an Alstom software provider: supplier data possibly affected"
+summary:
+  de: >-
+    Der französische Zughersteller Alstom hat Lieferanten per E-Mail über
+    einen Vorfall bei einem Softwareunternehmen informiert, das für seine
+    Lieferantenplattform Inspire arbeitet. Nach Angaben von Alstom behob der
+    Dienstleister die von den Angreifern genutzte Schwachstelle und tauschte
+    alle Schlüssel aus. Die eigenen Systeme seien sicher, und es gebe keine
+    Belege dafür, dass die Empfänger der E-Mail betroffen sind.
+  en: >-
+    French train maker Alstom emailed suppliers about an incident at a
+    software company that serves Inspire, one of its supplier platforms.
+    According to Alstom, the provider fixed the flaw used by the attackers
+    and replaced all keys. Alstom says its own systems are safe and that it
+    has no evidence that the recipients of the email are affected.
+disclosedOn: "2026-12-28"
+attackTypes: [supply-chain, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Möglicherweise betroffen sind Namen, Steuernummern, Anschriften,
+      E-Mail-Adressen, Ansprechpartner, Bankverbindungen mit IBAN sowie
+      Rechnungs- und Bestelldaten von Lieferanten. Laut dem
+      Softwareunternehmen ist keine Nutzung oder Veröffentlichung bekannt.
+      Wann der Vorfall geschah, ist nicht bekannt.
+    en: >-
+      Suppliers' names, tax numbers, addresses, email addresses, contact
+      persons, bank details including IBAN, and invoice and order data may
+      be affected. The software company says it knows of no use or
+      publication. When the incident happened is not known.
+sources:
+  - title: "Posible exposición de datos de proveedores de Alstom"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/alstom-2026-12-28/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

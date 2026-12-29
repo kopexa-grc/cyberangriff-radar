@@ -1,0 +1,46 @@
+id: 2026-12-20-videoedicion-org
+organization: videoedicion-org
+title:
+  de: "Einbruch in das Videoschnitt-Forum videoedicion.org"
+  en: "Intrusion into the video editing forum videoedicion.org"
+summary:
+  de: >-
+    Das spanische Videoschnitt-Forum videoedicion.org entdeckte laut
+    brechas.es am 20. Dezember 2026 einen Angriff. Der Angreifer war am 10.
+    Dezember über ein nie genutztes Konto von 2019 eingedrungen, lud am 15.
+    Dezember über eine Schwachstelle schädliche Dateien hoch und konnte am
+    20. Dezember den Datenbankschlüssel auslesen. Das Forum hält eine Kopie
+    der gesamten Datenbank für unwahrscheinlich, schließt einen Datenabfluss
+    aber nicht aus.
+  en: >-
+    According to brechas.es, Spanish video editing forum videoedicion.org
+    detected an attack on 20 December 2026. The attacker got in on 10
+    December through a never-used account from 2019, uploaded malicious
+    files via a vulnerability on 15 December and was able to read the
+    database key on 20 December. The forum considers a copy of the whole
+    database unlikely but does not rule out that data were taken.
+disclosedOn: "2026-12-20"
+occurred:
+  from: "2026-12-10"
+  to: "2026-12-20"
+attackTypes: [unauthorized-access, malware]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen sein können alle Konten, rund 57.700. Für 5.331 Konten geht
+      es auch um verschlüsselte Passwörter, bei 681 davon mit schwächerem
+      Verfahren. Ob jemand die Daten gelesen oder kopiert hat, ist offen.
+    en: >-
+      All accounts, about 57,700, may be affected. For 5,331 accounts
+      encrypted passwords are also involved, 681 of them with weaker
+      encryption. Whether anyone read or copied the data is open.
+sources:
+  - title: "Intrusión en el foro videoedicion.org, sin robo de datos confirmado"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/videoedicion-2026-12-20/
+    kind: media
+    publishedOn: "2026-12-20"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"
