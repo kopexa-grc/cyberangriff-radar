@@ -1,0 +1,51 @@
+id: 2025-03-03-palau-ministry-of-health-and-human-services
+organization: palau-ministry-of-health-and-human-services
+title:
+  de: "Ransomware-Angriff auf das Gesundheitsministerium von Palau"
+  en: "Ransomware attack on the health ministry of Palau"
+summary:
+  de: >-
+    Das Gesundheitsministerium des pazifischen Inselstaats Palau wurde am
+    17. Februar 2025 Ziel eines Ransomware-Angriffs. Angreifer mit
+    Verbindung zur Gruppe Qilin entwendeten nach Angaben der Behörden
+    Dateien und veröffentlichten einen Teil davon. Das Ministerium betreibt
+    das Belau National Hospital, dessen Betrieb innerhalb von 48 Stunden
+    wieder normal lief. Das Ministerium bestätigte, dass Patientendaten
+    betroffen sind.
+  en: >-
+    The health ministry of the Pacific island nation of Palau was hit by a
+    ransomware attack on 17 February 2025. According to officials, attackers
+    connected to the Qilin group stole files and published some of them. The
+    ministry runs the Belau National Hospital, whose operations returned to
+    normal within 48 hours. The ministry confirmed that patient data was
+    compromised.
+disclosedOn: "2025-03-03"
+occurred:
+  from: "2025-02-17"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen sein können Abrechnungsübersichten des Belau National
+      Hospital von 2018 bis 2022 sowie Namen, Anschriften, Telefonnummern
+      und Angaben zu Diagnosen und Behandlungen. Über ein Lösegeld wurde
+      nach Angaben der Behörden nicht verhandelt.
+    en: >-
+      Billing summaries of the Belau National Hospital from 2018 to 2022 as
+      well as names, addresses, phone numbers and data on diagnoses and
+      procedures may be affected. According to officials, no ransom was
+      negotiated.
+actor:
+  name: "Qilin"
+  attributedBy: "Palau officials, as reported by The Record"
+sources:
+  - title: "Palau health ministry on the mend after Qilin ransomware attack"
+    publisher: "The Record"
+    url: https://therecord.media/palau-health-ministry-ransomware-recover
+    kind: media
+    publishedOn: "2025-03-03"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

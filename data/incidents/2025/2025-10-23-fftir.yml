@@ -1,0 +1,44 @@
+id: 2025-10-23-fftir
+organization: fftir
+title:
+  de: "Eindringen in das Lizenzsystem ITAC des französischen Schießsportverbands"
+  en: "Intrusion into the ITAC system of the French shooting federation"
+summary:
+  de: >-
+    Der französische Schießsportverband FFTir entdeckte am 20. Oktober 2025
+    ein unbefugtes Eindringen in sein Informationssystem ITAC. Der Zugriff
+    fand nach Angaben des Verbands zwischen dem 18. und 20. Oktober 2025
+    statt. Die Server ITAC und EDEN wurden vom Netz genommen, die Behörden
+    ANSSI und CNIL informiert und Anzeige erstattet.
+  en: >-
+    The French shooting federation FFTir detected an unauthorised intrusion
+    into its ITAC information system on 20 October 2025. According to the
+    federation, the access took place between 18 and 20 October 2025. The
+    ITAC and EDEN servers were disconnected, the authorities ANSSI and CNIL
+    were informed and a criminal complaint was filed.
+disclosedOn: "2025-10-23"
+occurred:
+  from: "2025-10-18"
+  to: "2025-10-20"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut Verband könnten personenbezogene Daten einiger Mitglieder
+      abgeflossen sein: Lizenznummer, Personalien, Postanschrift,
+      E-Mail-Adresse und Telefonnummer. Medizinische Daten, Bankdaten und
+      Angaben zum Waffenbesitz seien nicht betroffen.
+    en: >-
+      According to the federation, personal data of some members may have
+      leaked: licence number, civil status details, postal address, email
+      address and telephone number. Medical data, bank details and
+      information on gun ownership are said not to be affected.
+sources:
+  - title: "Communication relative à un incident de sécurité | Fédération française de tir"
+    publisher: "Fédération française de tir"
+    url: https://www.fftir.org/communication-relative-a-un-incident-de-securite/
+    kind: organization
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

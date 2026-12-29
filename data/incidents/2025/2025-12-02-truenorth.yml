@@ -1,0 +1,45 @@
+id: 2025-12-02-truenorth
+organization: truenorth
+title:
+  de: "Cyberangriff auf den Dienstleister True North trifft drei Behörden in Puerto Rico"
+  en: "Cyberattack on the service provider True North affects three agencies in Puerto Rico"
+summary:
+  de: >-
+    Ein Cyberangriff auf das Unternehmen True North, das mindestens 14
+    Behörden in Puerto Rico beliefert, hat rund um Thanksgiving 2025 drei
+    Behörden getroffen. Betroffen waren nach Angaben des Regierungssekretärs
+    Francisco Domenech das Bildungsministerium, die
+    Krankenversicherungsbehörde ASES und die staatliche Unfallversicherung
+    Corporación del Fondo del Seguro del Estado. Systeme fielen aus und
+    wurden aus Datensicherungen wiederhergestellt. Daten von Bürgern seien
+    nicht abgeflossen und kein Lösegeld gefordert worden.
+  en: >-
+    A cyberattack on the company True North, which serves at least 14
+    government agencies in Puerto Rico, affected three agencies around
+    Thanksgiving 2025. According to the governor's chief of staff Francisco
+    Domenech, these were the Department of Education, the health insurance
+    administration ASES and the state accident insurer Corporación del Fondo
+    del Seguro del Estado. Systems went down and were restored from backups.
+    He said that no citizens' data was taken and no ransom was demanded.
+disclosedOn: "2025-12-02"
+occurred:
+  from: "2025-11"
+attackTypes: [supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+related:
+  - organization: departamento-de-educacion-de-puerto-rico
+    role: customer
+  - organization: ases-puerto-rico
+    role: customer
+  - organization: corporacion-del-fondo-del-seguro-del-estado
+    role: customer
+sources:
+  - title: "AAFAF - Puerto Rico Fiscal Agency and Financial Advisory Authority"
+    publisher: "Autoridad de Asesoría Financiera y Agencia Fiscal de Puerto Rico (AAFAF)"
+    url: https://www.aafaf.pr.gov/aafafinthenews/no-se-perdio-informacion-domenech-revela-ciberataque-a-tres-agencias-durante-accion-de-gracias
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

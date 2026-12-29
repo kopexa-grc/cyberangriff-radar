@@ -1,0 +1,47 @@
+id: 2025-08-15-miura
+organization: miura
+title:
+  de: "Unbefugter Zugriff auf das Netzwerk des Kesselherstellers Miura"
+  en: "Unauthorised access to the network of boiler manufacturer Miura"
+summary:
+  de: >-
+    Ein unbefugter Zugriff auf das Netzwerk des japanischen Herstellers von
+    Kesseln und Wasseraufbereitungsanlagen Miura hat am 14. August 2025 zu
+    Systemausfällen geführt. Das Unternehmen informierte am 15. August
+    erstmals darüber. Dienste für Kunden liefen nach eigenen Angaben ab dem
+    16. August wieder, das interne Netz weitgehend ab dem 21. August.
+    Möglicherweise abgeflossen sind Kunden-, Vertrags- und Lieferdaten sowie
+    Angaben zu Beschäftigten.
+  en: >-
+    Unauthorised access to the network of Miura, a Japanese manufacturer of
+    boilers and water treatment systems, caused system failures on 14 August
+    2025. The company first reported on it on 15 August. According to the
+    company, customer services were restored on 16 August and most of the
+    internal network on 21 August. Customer, contract and delivery data as
+    well as employee details may have been leaked.
+disclosedOn: "2025-08-15"
+occurred:
+  from: "2025-08-14"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Als Höchstzahlen nennt das Unternehmen 4.577 Kundendatensätze und
+      161.383 Transaktionsdatensätze aus der Exportkontrolle sowie
+      Lieferdaten von 20.112 Firmen- und 5.537 Privatkunden. Kreditkarten-
+      und Kontodaten sind demnach nicht darunter.
+    en: >-
+      The company gives maximum figures of 4,577 customer records and
+      161,383 transaction records from export control, as well as delivery
+      data of 20,112 corporate and 5,537 private customers. It says no
+      credit card or bank account data is included.
+sources:
+  - title: "当社ネットワークへの不正アクセスによるシステム障害について（続報）"
+    publisher: "Miura"
+    url: https://www.miuraz.co.jp/news/newsrelease/2025/1854.php
+    kind: organization
+    publishedOn: "2025-08-26"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

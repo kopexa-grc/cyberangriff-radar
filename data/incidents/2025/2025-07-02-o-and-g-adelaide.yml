@@ -1,0 +1,45 @@
+id: 2025-07-02-o-and-g-adelaide
+organization: o-and-g-adelaide
+title:
+  de: "Diebstahl von Patientendaten bei der Frauenklinik O&G in Adelaide"
+  en: "Theft of patient data at the women's health clinic O&G in Adelaide"
+summary:
+  de: >-
+    Das australische Zentrum für Frauengesundheit O&G in Adelaide
+    bestätigte, dass Unbefugte auf einen Teil seiner IT zugriffen. Die
+    Gruppe Kairos veröffentlichte laut Cyber Daily Beispieldaten mit Namen,
+    Kontaktdaten, Medicare-Nummern und Krankengeschichten von Patientinnen.
+    Die Praxisverwaltungssoftware mit den medizinischen Notizen ist nach
+    Angaben des Zentrums nicht betroffen. Es informierte alle Patientinnen
+    und das Australian Cyber Security Centre.
+  en: >-
+    The Australian women's health centre O&G in Adelaide confirmed that an
+    unauthorised party accessed part of its IT system. According to Cyber
+    Daily, the Kairos group published sample data with names, contact
+    details, Medicare numbers and medical histories of patients. The
+    practice management software containing medical notes is not affected,
+    the centre said. It informed all patients and the Australian Cyber
+    Security Centre.
+disclosedOn: "2025-07-02"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Kairos gibt an, 77 Gigabyte erbeutet zu haben. Diese Menge ist nicht
+      bestätigt.
+    en: >-
+      Kairos claims to have taken 77 gigabytes. This amount is not
+      confirmed.
+actor:
+  name: "Kairos"
+  attributedBy: "Kairos (own claim on its leak site), as reported by Cyber Daily"
+sources:
+  - title: "Exclusive: Adelaide women’s health clinic confirms cyber attack"
+    publisher: "Cyber Daily"
+    url: https://www.cyberdaily.au/security/12326-exclusive-adelaide-womens-health-clinic-confirms-cyber-attack
+    kind: media
+    publishedOn: "2025-07-02"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

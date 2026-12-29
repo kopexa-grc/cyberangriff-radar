@@ -1,0 +1,48 @@
+id: 2025-02-24-lanit
+organization: lanit
+title:
+  de: "Cyberangriff auf den russischen IT-Dienstleister LANIT"
+  en: "Cyberattack on the Russian IT service provider LANIT"
+summary:
+  de: >-
+    Das russische Koordinierungszentrum für Computervorfälle NKTsKI hat den
+    Finanzsektor vor einem Einbruch beim IT-Dienstleister LANIT gewarnt. Der
+    Angriff fand laut der Mitteilung am 21. Februar 2025 statt und betraf
+    möglicherweise die Tochterfirmen LANTER und LAN ATMservice, die auf
+    Technik für Banken und Geldautomaten spezialisiert sind. Das Zentrum
+    empfahl, Passwörter und Zugangsschlüssel für Systeme in den
+    Rechenzentren von LANIT zu ändern.
+  en: >-
+    The Russian National Coordination Center for Computer Incidents (NKTsKI)
+    warned the financial sector of a breach at the IT service provider
+    LANIT. According to the bulletin, the attack took place on 21 February
+    2025 and potentially affected the subsidiaries LANTER and LAN
+    ATMservice, which specialise in technology for banks and ATMs. The
+    centre recommended changing passwords and access keys for systems hosted
+    in LANIT's data centres.
+disclosedOn: "2025-02-24"
+occurred:
+  from: "2025-02-21"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Zugangsweg, mögliche Datenabflüsse und Urheber nannte die Behörde
+      nicht.
+    en: >-
+      The authority did not name the point of entry, any data theft or the
+      perpetrators.
+related:
+  - organization: lanter
+    role: subsidiary
+  - organization: lan-atmservice
+    role: subsidiary
+sources:
+  - title: "Russia warns financial sector of major IT service provider hack"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/russia-warns-financial-sector-of-major-it-service-provider-hack/
+    kind: media
+    publishedOn: "2025-02-24"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

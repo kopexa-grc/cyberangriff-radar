@@ -1,0 +1,40 @@
+id: 2025-10-04-artists-clients
+organization: artists-clients
+title:
+  de: "Nutzerdaten des Künstlermarktplatzes Artists&Clients veröffentlicht"
+  en: "User data of the artist marketplace Artists&Clients leaked"
+summary:
+  de: >-
+    Der Online-Marktplatz Artists&Clients, der Künstler mit Auftraggebern
+    zusammenbringt, war laut Have I Been Pwned im August 2025 von einem
+    Datenabfluss betroffen. Es folgte eine Lösegeldforderung über 50 Tausend
+    US-Dollar. Die Daten wurden anschließend veröffentlicht. Sie umfassen
+    E-Mail-Adressen, Benutzernamen, IP-Adressen und mit bcrypt gehashte
+    Passwörter.
+  en: >-
+    The online marketplace Artists&Clients, which connects artists with
+    clients, suffered a data breach in August 2025, according to Have I Been
+    Pwned. It was followed by a ransom demand of 50 thousand US dollars. The
+    data was subsequently published. It includes email addresses, usernames,
+    IP addresses and bcrypt password hashes.
+disclosedOn: "2025-10-04"
+occurred:
+  from: "2025-08"
+attackTypes: [data-breach]
+status: reported
+impact:
+  recordsAffected: 95351
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned zählt 95.351 betroffene Konten.
+    en: >-
+      Have I Been Pwned counts 95,351 affected accounts.
+sources:
+  - title: "Artists&Clients"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/ArtistsNClients
+    kind: researcher
+    publishedOn: "2025-10-04"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

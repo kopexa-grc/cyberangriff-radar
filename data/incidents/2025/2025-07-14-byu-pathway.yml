@@ -1,0 +1,46 @@
+id: 2025-07-14-byu-pathway
+organization: byu-pathway
+title:
+  de: "Unbefugter Zugriff auf Studierendendaten von BYU-Pathway Worldwide"
+  en: "Unauthorized access to student data at BYU-Pathway Worldwide"
+summary:
+  de: >-
+    Die US-Bildungseinrichtung BYU-Pathway Worldwide hat einen unbefugten
+    Netzwerkzugriff festgestellt, der personenbezogene Daten eines Teils der
+    Studierenden betrifft. Nach Angaben der Einrichtung wurde das Konto
+    eines Dienstleisters von Unbekannten kompromittiert und ermöglichte den
+    Zugang zu bestimmten Systemen. Seit dem 24. Juni 2025 wurden keine
+    weiteren unbefugten Zugriffe festgestellt. Die Systeme enthalten auch
+    Daten von Onlinestudierenden der Partner BYU-Idaho und Ensign College.
+  en: >-
+    The US education provider BYU-Pathway Worldwide detected unauthorized
+    network access affecting the personal data of some students. According
+    to the institution, a vendor's account was compromised by an unknown
+    third party, which allowed access to certain systems. No further
+    unauthorized access has been detected since June 24, 2025. The systems
+    also contain data of online students of its partners BYU-Idaho and
+    Ensign College.
+disclosedOn: "2025-07-14"
+attackTypes: [unauthorized-access, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Zu den möglicherweise eingesehenen Daten zählen Namen,
+      Sozialversicherungs- oder nationale Identifikationsnummern,
+      Kontaktdaten, Geschlecht, Familienstand und Religionszugehörigkeit.
+      Zur Zahl der Betroffenen macht die Einrichtung keine Angabe.
+    en: >-
+      Data that may have been accessed includes names, Social Security or
+      national identification numbers, contact information, gender, marital
+      status and religious affiliation. The institution does not state how
+      many people are affected.
+sources:
+  - title: "Statement and FAQ on BYU-Pathway Data Incident"
+    publisher: "BYU-Pathway Worldwide"
+    url: https://www.byupathway.edu/data-incident-2025
+    kind: organization
+    publishedOn: "2025-07-14"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

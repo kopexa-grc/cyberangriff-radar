@@ -1,0 +1,50 @@
+id: 2025-06-03-kiranapro
+organization: kiranapro
+title:
+  de: "Angreifer löschen Server und Quellcode des Lebensmittel-Lieferdienstes KiranaPro"
+  en: "Attackers delete servers and source code of grocery delivery service KiranaPro"
+summary:
+  de: >-
+    Der indische Lebensmittel-Lieferdienst KiranaPro ist um den 24. und 25.
+    Mai 2025 gehackt worden. Mitgründer Deepak Ravindran bestätigte
+    gegenüber TechCrunch, dass die Angreifer Zugriff auf die Hauptkonten bei
+    Amazon Web Services und GitHub erlangten und Quellcode sowie Server mit
+    Kundendaten wie Namen, Anschriften und Zahlungsangaben löschten. Das
+    Unternehmen bemerkte den Vorfall am 26. Mai. Laut dem Bericht vom 3.
+    Juni 2025 konnte die App keine Bestellungen verarbeiten.
+  en: >-
+    The Indian grocery delivery service KiranaPro was hacked around 24 and
+    25 May 2025. Co-founder Deepak Ravindran confirmed to TechCrunch that
+    the attackers gained access to its root accounts at Amazon Web Services
+    and GitHub and wiped source code and servers holding customer data such
+    as names, addresses and payment details. The company noticed the
+    incident on 26 May. According to the report of 3 June 2025, the app
+    could not process orders.
+disclosedOn: "2025-06-03"
+occurred:
+  from: "2025-05-24"
+  to: "2025-05-25"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Vom Unternehmen vorgelegte Protokolle deuten laut TechCrunch auf einen
+      Zugang über das Konto eines früheren Mitarbeiters hin; geklärt ist der
+      Hergang nicht. KiranaPro hat nach eigenen Angaben 55.000 Kunden. Ob
+      Kundendaten vor der Löschung kopiert wurden, geht aus dem Bericht
+      nicht hervor.
+    en: >-
+      According to TechCrunch, logs shared by the company suggest access via
+      a former employee's account; how the attack happened has not been
+      established. KiranaPro says it has 55,000 customers. The report does
+      not say whether customer data was copied before the deletion.
+sources:
+  - title: "Indian grocery startup KiranaPro was hacked and its servers deleted, CEO confirms"
+    publisher: "TechCrunch"
+    url: https://techcrunch.com/2025/06/03/indian-grocery-startup-kiranapro-was-hacked-and-its-servers-deleted-ceo-confirms/
+    kind: media
+    publishedOn: "2025-06-03"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

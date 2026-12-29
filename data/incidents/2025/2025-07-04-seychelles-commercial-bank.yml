@@ -1,0 +1,43 @@
+id: 2025-07-04-seychelles-commercial-bank
+organization: seychelles-commercial-bank
+title:
+  de: "Diebstahl von Kundendaten bei der Seychelles Commercial Bank"
+  en: "Theft of customer data at Seychelles Commercial Bank"
+summary:
+  de: >-
+    Die Seychelles Commercial Bank hat ihre Kunden über einen Cyberangriff
+    informiert, bei dem personenbezogene Daten von Nutzern des
+    Onlinebankings offengelegt wurden. Auf Guthaben sei nicht zugegriffen
+    worden, das Onlinebanking wurde vorübergehend ausgesetzt. Erstmals
+    öffentlich wurde der Vorfall am 4. Juli 2025, als ein Nutzer namens
+    ByteToBreach Kundendaten in einem Forum zum Verkauf anbot.
+  en: >-
+    Seychelles Commercial Bank informed its customers of a cyberattack in
+    which personal information of internet banking customers was exposed. It
+    said no funds had been accessed, and internet banking was temporarily
+    suspended. The incident first became public on 4 July 2025, when a user
+    called ByteToBreach offered customer data for sale on a forum.
+disclosedOn: "2025-07-04"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Nach eigener Darstellung entwendete der Angreifer 2,2 Gigabyte
+      Kundendaten. Die Echtheit der angebotenen Daten hatte die Bank nicht
+      bestätigt.
+    en: >-
+      The attacker claims to have stolen 2.2 gigabytes of customer data. The
+      bank had not confirmed that the data offered was genuine.
+actor:
+  name: "ByteToBreach"
+  attributedBy: "ByteToBreach (own claim), as reported by BankInfoSecurity"
+sources:
+  - title: "Seychelles Commercial Bank Confirms Customer Data Breach"
+    publisher: "BankInfoSecurity"
+    url: https://www.bankinfosecurity.com/seychelles-commercial-bank-confirms-customer-data-breach-a-28972
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

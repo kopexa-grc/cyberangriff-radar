@@ -1,0 +1,51 @@
+id: 2025-04-03-city-of-lubbock
+organization: city-of-lubbock
+title:
+  de: "Kartendaten über Bezahlseite der Stadtwerke von Lubbock abgegriffen"
+  en: "Card data captured via utility payment site of the city of Lubbock"
+summary:
+  de: >-
+    Die Stadt Lubbock im US-Bundesstaat Texas informierte Anfang April 2025
+    Menschen, die online Rechnungen für Wasser, Abwasser oder Müllabfuhr
+    bezahlt hatten. Angreifer hatten auf der von einem Dienstleister
+    betriebenen Bezahlseite ein gefälschtes Pop-up-Fenster platziert, das
+    zwischen dem 18. Dezember 2024 und dem 6. Januar 2025 Kreditkartendaten
+    abfragte. Laut The Record wurden Namen, Rechnungsadressen,
+    Kartennummern, Prüfziffern und Ablaufdaten gestohlen. Das interne
+    Netzwerk der Stadt war nach ihren Angaben nicht betroffen.
+  en: >-
+    In early April 2025, the city of Lubbock in the US state of Texas
+    notified people who had paid water, wastewater or solid waste bills
+    online. Attackers had placed a fake pop-up window on the payment site,
+    which is hosted by a third-party vendor, and it requested credit card
+    details between 18 December 2024 and 6 January 2025. According to The
+    Record, names, billing addresses, card numbers, CVVs and expiry dates
+    were stolen. The city says its internal network was not breached.
+disclosedOn: "2025-04-03"
+occurred:
+  from: "2024-12-18"
+  to: "2025-01-06"
+attackTypes: [data-breach, malware]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Meldeportal des Bundesstaats Texas nennt 12.503 Betroffene in
+      Texas, weitere Meldungen gingen in anderen Bundesstaaten ein. Die
+      Stadt schreibt, der Angreifer habe die Kartendaten möglicherweise
+      erfasst. Den Dienstleister nennt sie nicht.
+    en: >-
+      The Texas state breach portal lists 12,503 people affected in Texas;
+      further notices were filed in other states. The city writes that the
+      attacker may have collected the card details. It does not name the
+      vendor.
+sources:
+  - title: "Texas city warns thousands of utility payment site breach"
+    publisher: "The Record"
+    url: https://therecord.media/texas-city-warns-thousands-of-utility-site-breach
+    kind: media
+    publishedOn: "2025-04-03"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

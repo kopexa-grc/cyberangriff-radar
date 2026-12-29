@@ -1,0 +1,51 @@
+id: 2025-08-26-creative-box
+organization: creative-box
+title:
+  de: "Datendiebstahl bei der Nissan-Designtochter Creative Box"
+  en: "Data theft at Nissan design subsidiary Creative Box"
+summary:
+  de: >-
+    Beim Designstudio Creative Box in Tokio, einer Tochter des
+    Autoherstellers Nissan, sind nach einem unbefugten Zugriff Daten
+    abgeflossen. Nissan bestätigte gegenüber BleepingComputer, dass am 16.
+    August 2025 verdächtige Zugriffe auf den Datenserver festgestellt wurden
+    und einige Designdaten nach außen gelangten. Creative Box sperrte den
+    Zugang zum Server und erstattete Meldung bei der Polizei. Die
+    Ransomware-Gruppe Qilin hatte sich am 20. August zu dem Angriff bekannt.
+  en: >-
+    Data was leaked from the Tokyo design studio Creative Box, a subsidiary
+    of carmaker Nissan, following unauthorised access. Nissan confirmed to
+    BleepingComputer that suspicious access to the data server was detected
+    on 16 August 2025 and that some design data had been leaked. Creative
+    Box blocked access to the server and reported the incident to the
+    police. The Qilin ransomware group had claimed the attack on 20 August.
+disclosedOn: "2025-08-26"
+occurred:
+  from: "2025-08-16"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Qilin behauptet, vier Terabyte Daten kopiert zu haben. Laut Nissan
+      betreffen die abgeflossenen Daten nur Nissan selbst, den einzigen
+      Kunden von Creative Box.
+    en: >-
+      Qilin claims to have copied four terabytes of data. According to
+      Nissan, the leaked data only concerns Nissan itself, the sole customer
+      of Creative Box.
+actor:
+  name: "Qilin"
+  attributedBy: "Qilin (own claim on its leak site), as reported by BleepingComputer"
+related:
+  - organization: nissan
+    role: customer
+sources:
+  - title: "Nissan confirms design studio data breach claimed by Qilin ransomware"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/nissan-confirms-design-studio-data-breach-claimed-by-qilin-ransomware/
+    kind: media
+    publishedOn: "2025-08-26"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

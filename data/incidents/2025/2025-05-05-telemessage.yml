@@ -1,0 +1,47 @@
+id: 2025-05-05-telemessage
+organization: telemessage
+title:
+  de: "TeleMessage stellt Dienste nach mutmaßlichem Hackerangriff ein"
+  en: "TeleMessage suspends services after suspected hack"
+summary:
+  de: >-
+    TeleMessage, ein zum US-Unternehmen Smarsh gehörender Dienst zur
+    Archivierung von Chatnachrichten, setzte Anfang Mai 2025 alle Dienste
+    aus, nachdem Hacker angegeben hatten, Dateien entwendet zu haben. Smarsh
+    bestätigte am 5. Mai die Untersuchung eines möglichen
+    Sicherheitsvorfalls, den man nach der Entdeckung eingedämmt habe. Die
+    US-Zollbehörde CBP, die den Dienst nutzte, schaltete ihn nach eigenen
+    Angaben ab. Auch der frühere nationale Sicherheitsberater Mike Waltz
+    verwendete die App offenbar.
+  en: >-
+    TeleMessage, a chat archiving service owned by US company Smarsh,
+    suspended all services in early May 2025 after hackers claimed to have
+    stolen files from it. Smarsh confirmed on May 5 that it was
+    investigating a potential security incident, which it said it had
+    contained upon detection. US Customs and Border Protection, which used
+    the service, said it had disabled it. Former national security adviser
+    Mike Waltz also appeared to have used the app.
+disclosedOn: "2025-05-05"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Den von den Hackern behaupteten Datendiebstahl bestätigte Smarsh
+      nicht.
+    en: >-
+      Smarsh did not confirm the data theft claimed by the hackers.
+related:
+  - organization: smarsh
+    role: partner
+  - organization: us-customs-and-border-protection
+    role: customer
+sources:
+  - title: "App used by Mike Waltz suspends services after hacking claims"
+    publisher: "NBC News"
+    url: https://www.nbcnews.com/tech/security/telemessage-suspends-services-hackers-say-breached-app-rcna204925
+    kind: media
+    publishedOn: "2025-05-05"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,59 @@
+id: 2025-06-20-aflac
+organization: aflac
+title:
+  de: "Datendiebstahl beim US-Versicherer Aflac"
+  en: "Data theft at US insurer Aflac"
+summary:
+  de: >-
+    Der US-Versicherer Aflac gab am 20. Juni 2025 bekannt, dass Angreifer in
+    sein Netzwerk eingedrungen waren. Das Unternehmen bemerkte den Vorfall
+    am 12. Juni und stoppte ihn nach eigenen Angaben innerhalb weniger
+    Stunden, Dateien wurden jedoch entwendet. Sie enthalten Angaben zu
+    Versicherungsfällen, Gesundheitsdaten, Sozialversicherungsnummern und
+    weitere personenbezogene Daten von Kunden, Begünstigten, Beschäftigten
+    und Vertretern des US-Geschäfts. Der Geschäftsbetrieb war laut Aflac
+    nicht beeinträchtigt.
+  en: >-
+    US insurer Aflac disclosed on 20 June 2025 that attackers had gained
+    access to its network. The company identified the incident on 12 June
+    and says it stopped it within hours, but files were stolen. They contain
+    insurance claims information, health data, Social Security numbers and
+    other personal data of customers, beneficiaries, employees and agents of
+    its US business. According to Aflac, business operations were not
+    affected.
+disclosedOn: "2025-06-20"
+occurred:
+  from: "2025-06-12"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Im Dezember 2025 schloss Aflac die Untersuchung ab; rund 22,7
+      Millionen Personen sind betroffen. Aflac spricht von einer Kampagne
+      gegen die Versicherungsbranche. Laut einer mit dem Vorfall befassten
+      Quelle von The Record trägt der Angriff Merkmale der Gruppe Scattered
+      Spider, die Täter gaben sich nicht zu erkennen.
+    en: >-
+      Aflac concluded its investigation in December 2025; about 22.7 million
+      people are affected. Aflac describes a campaign against the insurance
+      industry. According to a source of The Record working on the incident,
+      the attack bears the hallmarks of the group Scattered Spider; the
+      attackers did not identify themselves.
+sources:
+  - title: "Aflac says it stopped attack launched by ‘sophisticated cybercrime group’"
+    publisher: "The Record"
+    url: https://therecord.media/aflac-cyberattack-potential-data-breach
+    kind: media
+    publishedOn: "2025-06-20"
+    accessedOn: "2026-12-29"
+  - title: "More than 22 million Aflac customers impacted by June data breach"
+    publisher: "The Record"
+    url: https://therecord.media/22-million-impacted-aflac-breach
+    kind: media
+    publishedOn: "2025-12-23"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,55 @@
+id: 2025-11-17-under-armour
+organization: under-armour
+title:
+  de: "Kundendaten des Sportartikelherstellers Under Armour veröffentlicht"
+  en: "Customer data of sportswear maker Under Armour leaked"
+summary:
+  de: >-
+    Die Ransomware-Gruppe Everest hat am 17. November 2025 den
+    US-amerikanischen Sportartikelhersteller Under Armour auf ihrer
+    Leak-Seite als Opfer genannt und versucht, ein Lösegeld zu erpressen.
+    Laut Have I Been Pwned wurden im Januar 2026 Kundendaten aus dem Vorfall
+    in einem Hackerforum veröffentlicht. Sie umfassen E-Mail-Adressen und in
+    vielen Fällen Namen, Geburtsdaten, Geschlecht, Orte und
+    Kaufinformationen.
+  en: >-
+    On 17 November 2025, the Everest ransomware group listed the US
+    sportswear maker Under Armour as a victim on its leak site and attempted
+    to extort a ransom. According to Have I Been Pwned, customer data from
+    the incident was published on a hacking forum in January 2026. It
+    includes email addresses and in many cases names, dates of birth,
+    genders, locations and purchase information.
+disclosedOn: "2025-11-17"
+occurred:
+  from: "2025-11"
+attackTypes: [data-breach]
+status: reported
+impact:
+  recordsAffected: 72742892
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned zählt 72.742.892 betroffene Konten. Everest
+      behauptet, 343 Gigabyte Daten erbeutet zu haben. Eine Stellungnahme
+      von Under Armour lag Hackread nicht vor.
+    en: >-
+      Have I Been Pwned counts 72,742,892 affected accounts. Everest claims
+      to have obtained 343 gigabytes of data. Hackread had no statement from
+      Under Armour.
+actor:
+  name: "Everest"
+  attributedBy: "Everest (own claim), as reported by Have I Been Pwned and Hackread"
+sources:
+  - title: "Under Armour"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/UnderArmour
+    kind: researcher
+    publishedOn: "2026-01-21"
+    accessedOn: "2026-12-29"
+  - title: "Everest Ransomware Says It Stole Data of Millions of Under Armour Users"
+    publisher: "Hackread"
+    url: https://hackread.com/everest-ransomware-under-armour-users-data/
+    kind: media
+    publishedOn: "2025-11-17"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,43 @@
+id: 2025-07-23-saae-barretos
+organization: saae-barretos
+title:
+  de: "Angreifer verschlüsseln Dateien des Wasserversorgers von Barretos"
+  en: "Attackers encrypt files at the Barretos water utility"
+summary:
+  de: >-
+    Der kommunale Wasser- und Abwasserbetrieb SAAEB der brasilianischen
+    Stadt Barretos hat am 21. Juli 2025 einen unbefugten Zugriff auf seine
+    Server festgestellt. Der Angreifer begann, Dateien zu verschlüsseln, und
+    verlangte eine Kontaktaufnahme, um über die Freigabe zu verhandeln.
+    Interne Systeme waren offline, der Kundenservice vor Ort war
+    eingeschränkt. Nach Angaben des Betriebs waren aktuelle Backups
+    vorhanden und es flossen keine sensiblen Informationen ab.
+  en: >-
+    SAAEB, the municipal water and wastewater utility of the Brazilian city
+    of Barretos, detected unauthorised access to its servers on 21 July
+    2025. The attacker began encrypting files and demanded contact to
+    negotiate their release. Internal systems were offline and in-person
+    customer service was restricted. According to the utility, up-to-date
+    backups were available and no sensitive information was leaked.
+disclosedOn: "2025-07-23"
+occurred:
+  from: "2025-07-21"
+attackTypes: [ransomware, unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der Betrieb selbst nannte die Angriffsart nicht. Security Leaders
+      beschreibt das Vorgehen als typisch für Ransomware-Gruppen.
+    en: >-
+      The utility itself did not name the type of attack. Security Leaders
+      describes the method as consistent with ransomware groups.
+sources:
+  - title: "Serviço de Água e Esgoto de Barretos (SP) sofre ataque cibernético"
+    publisher: "Security Leaders"
+    url: https://securityleaders.com.br/servico-de-agua-e-esgoto-de-barretos-sp-sofre-ataque-cibernetico/
+    kind: media
+    publishedOn: "2025-07-23"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

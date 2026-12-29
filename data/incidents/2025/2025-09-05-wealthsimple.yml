@@ -1,0 +1,42 @@
+id: 2025-09-05-wealthsimple
+organization: wealthsimple
+title:
+  de: "Unbefugter Zugriff auf Kundendaten von Wealthsimple über Softwarepaket"
+  en: "Unauthorized access to Wealthsimple customer data via software package"
+summary:
+  de: >-
+    Der kanadische Onlineanbieter für Geldanlagen Wealthsimple hat am 5.
+    September 2025 ein Datenleck bekannt gegeben. Ursache war nach Angaben
+    des Unternehmens ein kompromittiertes Softwarepaket eines nicht
+    genannten Drittanbieters. Der am 30. August entdeckte Zugriff betraf
+    Kontaktdaten, bei der Anmeldung vorgelegte Ausweise, IP-Adressen,
+    Sozialversicherungsnummern, Geburtsdaten und Finanzdaten wie
+    Kontonummern.
+  en: >-
+    Canadian online investment company Wealthsimple disclosed a data breach
+    on September 5, 2025. According to the company, the cause was a
+    compromised software package from an unnamed third party. The intrusion,
+    discovered on August 30, involved contact data, government IDs provided
+    during sign-up, IP addresses, Social Insurance Numbers, dates of birth
+    and financial data such as account numbers.
+disclosedOn: "2025-09-05"
+attackTypes: [supply-chain, data-breach]
+vector: malicious-package
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen sind laut Wealthsimple weniger als 1 Prozent der Kunden.
+      Passwörter wurden nicht kompromittiert, Gelder weder abgerufen noch
+      gestohlen.
+    en: >-
+      According to Wealthsimple, less than 1% of customers are affected.
+      Passwords were not compromised, and no funds were accessed or stolen.
+sources:
+  - title: "Fintech Firm Wealthsimple Says Supply Chain Attack Resulted in Data Breach"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/fintech-firm-wealthsimple-says-supply-chain-attack-resulted-in-data-breach/
+    kind: media
+    publishedOn: "2025-09-08"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

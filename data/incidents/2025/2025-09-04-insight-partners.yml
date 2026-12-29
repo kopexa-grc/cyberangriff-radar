@@ -1,0 +1,51 @@
+id: 2025-09-04-insight-partners
+organization: insight-partners
+title:
+  de: "Ransomware-Angriff und Datendiebstahl bei Insight Partners"
+  en: "Ransomware attack and data theft at Insight Partners"
+summary:
+  de: >-
+    Der US-amerikanische Risikokapitalgeber Insight Partners hat Tausende
+    Menschen über den Diebstahl ihrer personenbezogenen Daten informiert.
+    Laut der Meldung an die Generalstaatsanwaltschaft von Kalifornien
+    drangen Angreifer Mitte Oktober 2024 in das Personalsystem ein,
+    kopierten Daten und begannen am 16. Januar 2025 mit der Verschlüsselung.
+    In einer Mitteilung vom 4. September 2025 sprach das Unternehmen von
+    einem Social-Engineering-Angriff.
+  en: >-
+    The US venture capital firm Insight Partners has notified thousands of
+    people that their personal information was stolen. According to its
+    filing with California's attorney general, attackers broke into the
+    human resources system in mid-October 2024, exfiltrated data and began
+    encrypting systems on 16 January 2025. In a statement dated 4 September
+    2025, the company described the incident as a social engineering attack.
+disclosedOn: "2025-09-04"
+occurred:
+  from: "2024-10"
+  to: "2025-01-16"
+attackTypes: [ransomware, data-breach]
+vector: social-engineering
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Gegenüber der Generalstaatsanwaltschaft von Maine nannte Insight
+      Partners mehr als 12.600 Betroffene. Entwendet wurden nach Angaben des
+      Unternehmens Informationen zu Fonds, Management- und
+      Portfoliogesellschaften, Bank- und Steuerdaten sowie Daten aktueller
+      und früherer Beschäftigter und der Kommanditisten.
+    en: >-
+      Insight Partners told Maine's attorney general that more than 12,600
+      people are affected. According to the company, the stolen data
+      includes information on funds, management companies and portfolio
+      companies, banking and tax information, and data of current and former
+      employees and limited partners.
+sources:
+  - title: "VC firm Insight Partners says thousands of staff and limited partners had personal data stolen in a ransomware attack"
+    publisher: "TechCrunch"
+    url: https://techcrunch.com/2025/09/17/vc-giant-insight-partners-notifies-staff-and-limited-partners-after-data-breach/
+    kind: media
+    publishedOn: "2025-09-17"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

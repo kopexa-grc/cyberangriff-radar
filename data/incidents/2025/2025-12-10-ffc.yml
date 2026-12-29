@@ -1,0 +1,43 @@
+id: 2025-12-10-ffc
+organization: ffc
+title:
+  de: "Eindringen in das Informationssystem des französischen Radsportverbands"
+  en: "Intrusion into the information system of the French cycling federation"
+summary:
+  de: >-
+    Der französische Radsportverband FFC entdeckte am 10. Dezember 2025 ein
+    unbefugtes Eindringen in sein Informationssystem. Der Zugriff fand laut
+    Verband in der Nacht vom 9. auf den 10. Dezember statt und richtete sich
+    über kompromittierte Konten gegen die Seite zur Erfassung von
+    Lizenzanträgen. Der Verband informierte ANSSI und CNIL und erstattete
+    Anzeige.
+  en: >-
+    The French cycling federation FFC detected an unauthorised intrusion
+    into its information system on 10 December 2025. According to the
+    federation, the access took place in the night of 9 to 10 December and
+    targeted the licence application page through compromised accounts. The
+    federation informed ANSSI and CNIL and filed a criminal complaint.
+disclosedOn: "2025-12-10"
+occurred:
+  from: "2025-12-09"
+  to: "2025-12-10"
+attackTypes: [unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  note:
+    de: >-
+      Laut Verband könnten Name, Geburtsdatum, Staatsangehörigkeit,
+      Postanschrift, E-Mail-Adresse und Telefonnummer einiger Mitglieder
+      abgeflossen sein. Gespeicherte Ausweisdokumente seien nicht betroffen.
+    en: >-
+      According to the federation, name, date of birth, nationality, postal
+      address, email address and telephone number of some members may have
+      leaked. Stored identity documents are said not to be affected.
+sources:
+  - title: "Attention : attaque informatique détectée – réinitialisez votre mot de passe - Site fédéral"
+    publisher: "Fédération Française de Cyclisme"
+    url: https://structures.ffc.fr/incident-securite-informatique/
+    kind: organization
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

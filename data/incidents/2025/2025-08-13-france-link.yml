@@ -1,0 +1,47 @@
+id: 2025-08-13-france-link
+organization: france-link
+title:
+  de: "Ransomware-Angriff auf den französischen Hostinganbieter France Link"
+  en: "Ransomware attack on French hosting provider France Link"
+summary:
+  de: >-
+    Der französische Hostinganbieter France Link ist am 28. Juli 2025 Ziel
+    eines Ransomware-Angriffs geworden. Nach seinem Vorfallsbericht waren
+    rund 93 Prozent der Server und fast alle Hostingdienste betroffen. Die
+    Angreifer verschlüsselten Daten auf den Produktionsservern, alle Dienste
+    wurden unterbrochen. Für einige Kunden konnten am 7. und 8. August erste
+    Daten teilweise wiederhergestellt werden.
+  en: >-
+    French hosting provider France Link was hit by a ransomware attack on
+    July 28, 2025. According to its incident report, around 93 percent of
+    its servers and almost all hosting services were affected. The attackers
+    encrypted data on the production servers, and all services were
+    interrupted. Some data was partially recovered for certain customers on
+    August 7 and 8.
+disclosedOn: "2025-08-13"
+occurred:
+  from: "2025-07-28"
+attackTypes: [ransomware]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen hält einen Datenabfluss für sehr wahrscheinlich, das
+      Ausmaß war bei Veröffentlichung des Berichts unbekannt. Es informierte
+      die Datenschutzbehörde CNIL, die Behörde ANSSI und die
+      Staatsanwaltschaft.
+    en: >-
+      The company considers data exfiltration very likely; the extent was
+      unknown when the report was published. It notified the data protection
+      authority CNIL, the agency ANSSI and the public prosecutor.
+actor:
+  name: "Akira"
+  attributedBy: "France Link"
+sources:
+  - title: "Rapport d'incident – Cyberattaque du 28/07/2025"
+    publisher: "France Link"
+    url: https://status.francelink.net/rapport-dincident-cyberattaque-du-28-07-2025/
+    kind: organization
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

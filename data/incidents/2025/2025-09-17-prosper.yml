@@ -1,0 +1,60 @@
+id: 2025-09-17-prosper
+organization: prosper
+title:
+  de: "Abgriff von Kunden- und Antragsdaten bei Prosper"
+  en: "Theft of customer and applicant data at Prosper"
+summary:
+  de: >-
+    Der US-Kreditvermittler Prosper Marketplace entdeckte am 1. September
+    2025 unbefugte Aktivitäten in seinen Systemen und machte den Vorfall am
+    17. September öffentlich. Nach Angaben des Unternehmens wurden zwischen
+    Juni und August 2025 über Abfragen an Firmendatenbanken personenbezogene
+    Daten von Kunden und Antragstellern abgegriffen. Dazu gehören Namen,
+    Sozialversicherungsnummern, Geburtsdaten und Bankkontonummern. Hinweise
+    auf einen unbefugten Zugriff auf Kundenkonten oder Gelder fand Prosper
+    nicht.
+  en: >-
+    The US lending company Prosper Marketplace discovered unauthorized
+    activity on its systems on September 1, 2025 and made the incident
+    public on September 17. According to the company, personal data of
+    customers and applicants was obtained between June and August 2025
+    through queries on company databases. The data includes names, Social
+    Security numbers, dates of birth and bank account numbers. Prosper found
+    no evidence of unauthorized access to customer accounts or funds.
+disclosedOn: "2025-09-17"
+occurred:
+  from: "2025-06"
+  to: "2025-08"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  recordsAffected: 17605276
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Zahl der Datensätze nennt Have I Been Pwned: 17.605.276 betroffene
+      Konten.
+    en: >-
+      The number of records comes from Have I Been Pwned: 17,605,276
+      affected accounts.
+sources:
+  - title: "Cybersecurity Incident Customer FAQs"
+    publisher: "Prosper"
+    url: https://www.prosper.com/legal/incident-response
+    kind: organization
+    publishedOn: "2025-09-17"
+    accessedOn: "2026-12-29"
+  - title: "Prosper Notice of Data Breach"
+    publisher: "Prosper"
+    url: https://www.prosper.com/blog/prosper-notice-of-data-breach
+    kind: organization
+    publishedOn: "2025-12-09"
+    accessedOn: "2026-12-29"
+  - title: "Prosper"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Prosper
+    kind: researcher
+    publishedOn: "2025-10-16"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

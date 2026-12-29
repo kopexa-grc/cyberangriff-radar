@@ -1,0 +1,49 @@
+id: 2025-11-26-dartmouth-college
+organization: dartmouth-college
+title:
+  de: "Datendiebstahl beim Dartmouth College über Oracle E-Business Suite"
+  en: "Data theft at Dartmouth College via Oracle E-Business Suite"
+summary:
+  de: >-
+    Das US-amerikanische Dartmouth College meldete Behörden in Maine,
+    Kalifornien, Texas und New Hampshire einen Datendiebstahl über die
+    Software Oracle E-Business Suite, wie The Record am 26. November 2025
+    berichtete. Nach Angaben der Hochschule entwendete ein unbefugter Akteur
+    zwischen dem 9. und 12. August 2025 Dateien. Zu den Daten gehören Namen,
+    Sozialversicherungsnummern und Finanzkontodaten. Die Hochschule
+    installierte nach eigenen Angaben den Patch von Oracle für die
+    Zero-Day-Schwachstelle.
+  en: >-
+    The US university Dartmouth College notified regulators in Maine,
+    California, Texas and New Hampshire of a data theft via the Oracle
+    E-Business Suite software, as The Record reported on 26 November 2025.
+    According to the college, an unauthorized actor took files between 9 and
+    12 August 2025. The data includes names, Social Security numbers and
+    financial account data. The college says it installed Oracle's patch for
+    the zero-day vulnerability.
+disclosedOn: "2025-11-26"
+occurred:
+  from: "2025-08-09"
+  to: "2025-08-12"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      The Record nennt mehr als 35.000 Betroffene in mehreren Bundesstaaten,
+      darunter mehr als 31.000 in New Hampshire, 1.494 in Maine und 1.956 in
+      Texas. Eine Gesamtzahl teilte die Hochschule nicht mit.
+    en: >-
+      The Record cites more than 35,000 affected people in several states,
+      including more than 31,000 in New Hampshire, 1,494 in Maine and 1,956
+      in Texas. The college did not give a total.
+sources:
+  - title: "At least 35,000 impacted by Dartmouth College breach through Oracle EBS campaign"
+    publisher: "The Record"
+    url: https://therecord.media/dartmouth-data-breach-thousands
+    kind: media
+    publishedOn: "2025-11-26"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

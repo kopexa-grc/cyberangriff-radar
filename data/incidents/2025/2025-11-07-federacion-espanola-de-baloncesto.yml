@@ -1,0 +1,42 @@
+id: 2025-11-07-federacion-espanola-de-baloncesto
+organization: federacion-espanola-de-baloncesto
+title:
+  de: "Unbefugter Zugriff auf eine Plattform des spanischen Basketballverbands"
+  en: "Unauthorized access to a platform of the Spanish basketball federation"
+summary:
+  de: >-
+    Der spanische Basketballverband FEB hat einen unbefugten Zugriff auf
+    seine Online-Plattform für Vereine und Schiedsrichter am 28. Oktober
+    2025 gemeldet. Laut der von brechas.es wiedergegebenen Mitteilung gaben
+    sich die Angreifer als legitimer Nutzer aus. Die Computer der Personen,
+    deren Zugangsdaten gestohlen wurden, waren mit Schadsoftware infiziert.
+    Der Verband erstattete Anzeige bei der Polizei.
+  en: >-
+    The Spanish basketball federation FEB has reported unauthorized access
+    to its online platform for clubs and referees on 28 October 2025.
+    According to its notice as reported by brechas.es, the attackers
+    impersonated a legitimate user. The computers of the people whose
+    credentials were stolen were infected with malware. The federation filed
+    a police report.
+disclosedOn: "2025-11-07"
+occurred:
+  from: "2025-10-28"
+attackTypes: [account-takeover, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen sind Zugangsdaten zur Plattform. Ob weitere Daten eingesehen
+      wurden und wie viele Personen betroffen sind, teilte der Verband nicht
+      mit.
+    en: >-
+      Credentials for the platform are affected. The federation did not say
+      whether other data was viewed or how many people are affected.
+sources:
+  - title: "Brecha de la Federación Española de Baloncesto (2025)"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/feb-2025-11-07/
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

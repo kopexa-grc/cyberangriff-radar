@@ -1,0 +1,43 @@
+id: 2025-04-24-carrefour-belgium
+organization: carrefour-belgium
+title:
+  de: "Daten von 64.000 Kunden von Carrefour Mobile in Belgien im Internet"
+  en: "Data of 64,000 Carrefour Mobile customers in Belgium found online"
+summary:
+  de: >-
+    Daten von 64.000 Kunden des Mobilfunkangebots Carrefour Mobile in
+    Belgien sind nach einem Cyberangriff im Internet aufgetaucht. Laut dem
+    Fachmagazin Gondola umfassen sie Telefonnummern, Anschriften,
+    E-Mail-Adressen, Passwörter und Nummern von Reisepässen oder
+    Personalausweisen. Die Daten flossen nach Angaben von Carrefour Belgium
+    über einen Lieferanten ab. Das Unternehmen schloss das Kundenportal,
+    setzte alle Konten zurück und informierte die Datenschutzbehörde.
+  en: >-
+    Data of 64,000 customers of the Carrefour Mobile phone service in
+    Belgium appeared online after a cyberattack. According to trade magazine
+    Gondola, it includes phone numbers, addresses, email addresses,
+    passwords and passport or ID card numbers. Carrefour Belgium said the
+    data leaked via a supplier. The company closed the customer portal,
+    reset all accounts and informed the data protection authority.
+disclosedOn: "2025-04-24"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  peopleAffected: 64000
+  dataExfiltrated: true
+  note:
+    de: >-
+      Zahlungsdaten und andere Dienste der Handelskette sind laut Carrefour
+      Belgium nicht betroffen. Den Lieferanten nennt die Quelle nicht.
+    en: >-
+      According to Carrefour Belgium, payment details and the retailer's
+      other services are not affected. The source does not name the
+      supplier.
+sources:
+  - title: "64.000 clients de Carrefour Mobile victimes d'une fuite de données"
+    publisher: "Gondola"
+    url: https://www.gondola.be/fr/news/64000-clients-de-carrefour-mobile-victimes-dune-fuite-de-donnees
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

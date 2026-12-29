@@ -1,0 +1,50 @@
+id: 2025-01-20-ffta
+organization: ffta
+title:
+  de: "Mitgliederdaten des französischen Bogensportverbands bei Dienstleister abgeflossen"
+  en: "Member data of the French archery federation leaked at a service provider"
+summary:
+  de: >-
+    Der französische Bogensportverband FFTA wurde am 20. Januar 2025 über
+    einen Abfluss personenbezogener Daten informiert, der sich Anfang des
+    Monats ereignet hatte. Angreifer nutzten nach Angaben des Verbands eine
+    Sicherheitslücke bei dem Dienstleister aus, der die Portale für
+    Lizenzinhaber und Funktionäre mehrerer Sportverbände betreibt. Der
+    Verband meldete den Vorfall der CNIL und erstattete Anzeige.
+  en: >-
+    The French archery federation FFTA was notified on 20 January 2025 of a
+    leak of personal data that had occurred at the beginning of the month.
+    According to the federation, attackers exploited a security flaw at the
+    service provider that runs the portals for licence holders and officials
+    of several sports federations. The federation reported the incident to
+    the CNIL and filed a criminal complaint.
+disclosedOn: "2025-01-20"
+occurred:
+  from: "2025-01"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut Capital sind mehr als 77.000 Personen betroffen, unter anderem
+      mit Namen, Geburtsdaten, Postanschriften und Profilfotos. Passwörter
+      waren laut Verband verschlüsselt und wurden nicht kompromittiert.
+    en: >-
+      According to Capital, more than 77,000 people are affected, with data
+      including names, dates of birth, postal addresses and profile photos.
+      The federation says passwords were encrypted and not compromised.
+sources:
+  - title: "Information d'incident données personnelles | Fédération Française de tir à l'arc"
+    publisher: "Fédération Française de Tir à l'Arc"
+    url: https://www.ffta.fr/index.php/actualites/information-dincident-donnees-personnelles
+    kind: organization
+    accessedOn: "2026-12-29"
+  - title: "Deux fédérations sportives françaises visées par des cyberattaques : les données de 200 000 personnes dérobées - Capital.fr"
+    publisher: "Capital"
+    url: https://www.capital.fr/economie-politique/deux-federations-sportives-francaises-visees-par-des-cyberattaques-les-donnees-de-200-000-personnes-derobees-1508498
+    kind: media
+    publishedOn: "2025-01-26"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,52 @@
+id: 2025-06-27-ontario-medical-supply
+organization: ontario-medical-supply
+title:
+  de: "Ransomware-Angriff und Diebstahl von Patientendaten bei Ontario Medical Supply"
+  en: "Ransomware attack and theft of patient data at Ontario Medical Supply"
+summary:
+  de: >-
+    Beim kanadischen Medizinprodukte-Lieferanten Ontario Medical Supply
+    hatten Angreifer zwischen dem 17. März und dem 13. April 2025 Zugriff
+    auf das Netz und setzten Ransomware ein. Zuvor kopierten sie Daten von
+    Patienten der Pflegebehörde Ontario Health atHome: Namen, Kontaktdaten
+    sowie Angaben zu bestellten Medizinprodukten. Öffentlich wurde der
+    Vorfall am 27. Juni 2025 durch einen Abgeordneten des Provinzparlaments,
+    danach informierte die Behörde die Patienten.
+  en: >-
+    At Canadian medical supplier Ontario Medical Supply, attackers had
+    access to the network between 17 March and 13 April 2025 and deployed
+    ransomware. Beforehand they copied data of patients of the home care
+    agency Ontario Health atHome: names, contact details and information on
+    medical supplies ordered. The incident became public on 27 June 2025
+    through a member of the provincial parliament, after which the agency
+    informed patients.
+disclosedOn: "2025-06-27"
+occurred:
+  from: "2025-03-17"
+  to: "2025-04-13"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut Global News könnten bis zu 200.000 Patienten betroffen sein.
+    en: >-
+      According to Global News, as many as 200,000 patients may be affected.
+related:
+  - organization: ontario-health-athome
+    role: customer
+sources:
+  - title: "Ontario health agency informed of cyberattack more than 2 months before telling patients"
+    publisher: "Global News"
+    url: https://globalnews.ca/news/11308121/ontario-health-athome-cyberattack-notified/
+    kind: media
+    publishedOn: "2025-07-29"
+    accessedOn: "2026-12-29"
+  - title: "A Notice to Ontario Health atHome Patients"
+    publisher: "Ontario Health atHome"
+    url: https://ontariohealthathome.ca/ontario-medical-supply-data-breach/
+    kind: related-party
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

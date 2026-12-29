@@ -1,0 +1,48 @@
+id: 2025-06-03-fujipoly-hong-kong
+organization: fujipoly-hong-kong
+title:
+  de: "Ransomware-Angriff auf Fujipoly Hong Kong"
+  en: "Ransomware attack on Fujipoly Hong Kong"
+summary:
+  de: >-
+    Bei Fujipoly Hong Kong, einer Tochter des japanischen Herstellers Fuji
+    Polymer Industries, sind am 26. Mai 2025 einige Server ausgefallen. Die
+    Untersuchung ergab einen unbefugten Zugriff mit Ransomware, wie der
+    Mutterkonzern am 3. Juni mitteilte. Die betroffenen Server wurden vom
+    Netz getrennt. An den Arbeitsplatzrechnern fanden sich nach Angaben des
+    Unternehmens keine Auffälligkeiten.
+  en: >-
+    Several servers failed on May 26, 2025 at Fujipoly Hong Kong, a
+    subsidiary of Japanese manufacturer Fuji Polymer Industries. The
+    investigation found unauthorized access involving ransomware, as the
+    parent company announced on June 3. The affected servers were
+    disconnected from the network. According to the company, no anomalies
+    were found on the client PCs.
+disclosedOn: "2025-06-03"
+occurred:
+  from: "2025-05-26"
+attackTypes: [ransomware]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Schwerwiegende Folgen für den Geschäftsbetrieb gab es laut dem
+      Mutterkonzern nicht. Erpresserschreiben waren bis zur Mitteilung nicht
+      eingegangen.
+    en: >-
+      According to the parent company, there was no serious impact on
+      business operations. No extortion messages had been received by the
+      time of the announcement.
+sources:
+  - title: "海外グループ会社サーバーへの不正アクセス発生についての御報告"
+    publisher: "Fuji Polymer Industries"
+    url: https://www.fujipoly.co.jp/news/cat1/3d2e562c50e42bd1a29e3e0cdac607a21653f133/
+    kind: organization
+    accessedOn: "2026-12-29"
+  - title: "海外子会社がランサムウェア感染│富士高分子工業株式会社"
+    publisher: "サイバーセキュリティ.com"
+    url: https://cybersecurity-jp.com/news/110083
+    kind: media
+    publishedOn: "2025-06-09"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

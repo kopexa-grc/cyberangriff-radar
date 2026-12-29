@@ -1,0 +1,54 @@
+id: 2025-06-24-ciudad-autonoma-de-melilla
+organization: ciudad-autonoma-de-melilla
+title:
+  de: "Cyberangriff auf die Verwaltung der spanischen Stadt Melilla mit Datendiebstahl"
+  en: "Cyberattack on the administration of the Spanish city of Melilla with data theft"
+summary:
+  de: >-
+    Die IT-Systeme der spanischen autonomen Stadt Melilla sind seit dem
+    Abend des 22. Juni 2025 ausgefallen, darunter das Netz der Bürgerbüros.
+    Die Verwaltung ging am 24. Juni zunächst von einem möglichen
+    Cyberangriff aus. Laut brechas.es bestätigte die Stadtregierung später,
+    dass Daten entwendet und Lösegeld gefordert wurden. Die Stadt lehnte
+    Verhandlungen ab und stellte die Systeme mit Unterstützung des
+    Nachrichtendienstes CNI wieder her.
+  en: >-
+    The IT systems of the Spanish autonomous city of Melilla went down on
+    the evening of 22 June 2025, including the network of citizen service
+    offices. On 24 June the administration initially considered a
+    cyberattack possible. According to brechas.es, the city government later
+    confirmed that data had been stolen and a ransom demanded. The city
+    refused to negotiate and restored its systems with the support of the
+    intelligence service CNI.
+disclosedOn: "2025-06-24"
+occurred:
+  from: "2025-06-22"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Entwendet wurden nach Angaben der Stadtregierung zwischen 3 und 4
+      Terabyte Daten, darunter Benutzernamen und Passwörter der Systeme
+      sowie gemeinsame Ordner. Daten von Bürgern in Akten schloss der
+      technische Leiter nicht aus.
+    en: >-
+      According to the city government, between 3 and 4 terabytes of data
+      were taken, including system usernames and passwords and shared
+      folders. The technical head did not rule out that files contained
+      citizens' data.
+sources:
+  - title: "Melilla sigue sin fecha para restablecer sus sistemas tras el presunto ciberataque - El Faro de Melilla"
+    publisher: "El Faro de Melilla"
+    url: https://elfarodemelilla.es/melilla-sigue-sin-fecha-para-restablecer-sus-sistemas-tras-el-presunto-ciberataque/
+    kind: media
+    publishedOn: "2025-06-24"
+    accessedOn: "2026-12-29"
+  - title: "Ciudad Autónoma de Melilla: brecha de seguridad (jun. 2025)"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/melilla-2025-06-27/
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

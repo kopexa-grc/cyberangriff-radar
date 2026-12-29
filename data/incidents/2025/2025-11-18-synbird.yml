@@ -1,0 +1,52 @@
+id: 2025-11-18-synbird
+organization: synbird
+title:
+  de: "Daten aus Online-Terminbuchungen französischer Kommunen bei Synbird entwendet"
+  en: "Data from online appointment bookings of French municipalities stolen at Synbird"
+summary:
+  de: >-
+    Der französische Anbieter Synbird, über dessen Software Kommunen Termine
+    für Ausweisangelegenheiten vergeben, informierte am 18. November 2025
+    Betroffene über einen Datendiebstahl. Laut Sud Ouest sind 1.300 Kommunen
+    in Frankreich betroffen, darunter La Rochelle, das Anzeige erstattete.
+    Nach Angaben des Unternehmens gegenüber Le Parisien geht der Abfluss
+    vermutlich auf das Konto eines kommunalen Beschäftigten zurück, dessen
+    Passwort bekannt geworden war.
+  en: >-
+    The French provider Synbird, whose software municipalities use to
+    schedule appointments for identity documents, informed those affected
+    about a data theft on 18 November 2025. According to Sud Ouest, 1,300
+    municipalities in France are affected, including La Rochelle, which
+    filed a criminal complaint. The company told Le Parisien that the leak
+    probably originated from the account of a municipal employee whose
+    password had been disclosed.
+disclosedOn: "2025-11-18"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Entwendet werden konnten laut Sud Ouest Namen, Anschriften,
+      E-Mail-Adressen und Telefonnummern, jedoch keine Bankdaten.
+    en: >-
+      According to Sud Ouest, names, addresses, email addresses and
+      telephone numbers could be stolen, but no bank data.
+related:
+  - organization: ville-de-la-rochelle
+    role: customer
+sources:
+  - title: "Vol massif de données en Bretagne : au moins cinq communes touchées, l’enquête s’accélère. Voici ce que l'on sait"
+    publisher: "France 3 Bretagne"
+    url: https://france3-regions.franceinfo.fr/bretagne/finistere/quimper/vol-massif-de-donnees-en-bretagne-au-moins-cinq-communes-touchees-l-enquete-s-accelere-voici-ce-que-l-on-sait-3252205.html
+    kind: media
+    publishedOn: "2025-11-19"
+    accessedOn: "2026-12-29"
+  - title: "Fuite de données chez Synbird : La Rochelle touchée comme 1 300 communes de France"
+    publisher: "Sud Ouest"
+    url: https://www.sudouest.fr/charente-maritime/la-rochelle/fuite-de-donnees-chez-synbird-la-rochelle-touchee-comme-1-300-communes-de-france-26875312.php
+    kind: media
+    publishedOn: "2025-11-27"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

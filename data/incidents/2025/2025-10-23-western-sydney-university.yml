@@ -1,0 +1,58 @@
+id: 2025-10-23-western-sydney-university
+organization: western-sydney-university
+title:
+  de: "Studierendendaten der Western Sydney University kopiert"
+  en: "Student data of Western Sydney University copied"
+summary:
+  de: >-
+    Unbekannte haben sich zwischen dem 19. Juni und dem 3. September 2025
+    Zugang zum Studierendenverwaltungssystem der australischen Western
+    Sydney University verschafft und personenbezogene Daten kopiert. Das
+    System läuft nach Angaben der Universität bei einem Drittanbieter in der
+    Cloud; der Zugriff erfolgte über ein weiteres angebundenes externes
+    System. Betroffen sind unter anderem Namen, Geburtsdaten,
+    Bankverbindungen, Steuernummern, Pass- und Visadaten sowie
+    Gesundheitsangaben. Auffällige Aktivitäten hatte die Universität am 6.
+    und 11. August bemerkt.
+  en: >-
+    Between 19 June and 3 September 2025, unknown attackers gained access to
+    the student management system of the Australian Western Sydney
+    University and copied personal data. According to the university, the
+    system is hosted by a third-party provider in the cloud; access was
+    obtained through a further external system linked to it. The data
+    includes names, dates of birth, bank details, tax file numbers, passport
+    and visa data and health information. The university had noticed
+    suspicious activity on 6 and 11 August.
+disclosedOn: "2025-10-23"
+occurred:
+  from: "2025-06-19"
+  to: "2025-09-03"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Anfang Oktober 2025 erhielten Studierende und Ehemalige gefälschte
+      E-Mails, nach denen ihnen der Abschluss aberkannt worden sei. Die
+      Polizei von New South Wales ermittelte damals bereits wegen eines
+      mutmaßlichen Datenlecks an der Universität.
+    en: >-
+      In early October 2025, students and alumni received fraudulent emails
+      claiming that their degrees had been revoked. New South Wales police
+      were already investigating an alleged data breach at the university at
+      that time.
+sources:
+  - title: "Western Sydney University suffers major cyber attack | news.com.au — Australia’s leading news site for latest headlines"
+    publisher: "news.com.au"
+    url: https://www.news.com.au/technology/online/hacking/tax-file-numbers-and-health-information-western-sydney-university-suffers-major-cyber-breach/news-story/faa2779f1e42b7454e850f8bb92cc939
+    kind: media
+    accessedOn: "2026-12-29"
+  - title: "Western Sydney University cyber attack, email scam: Major Sydney university suffers cybersecurity breach with students told degrees 'revoked' | Nine.com.au"
+    publisher: "Nine.com.au"
+    url: https://www.nine.com.au/australia-news/western-sydney-university-email-cybersecurity-breach-20251007-p5zhl1.html
+    kind: media
+    publishedOn: "2025-10-07"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

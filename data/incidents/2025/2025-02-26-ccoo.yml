@@ -1,0 +1,50 @@
+id: 2025-02-26-ccoo
+organization: ccoo
+title:
+  de: "Cyberangriff auf die spanische Gewerkschaft CCOO mit Veröffentlichung interner Dateien"
+  en: "Cyberattack on the Spanish trade union CCOO with publication of internal files"
+summary:
+  de: >-
+    Die spanische Gewerkschaft Comisiones Obreras (CCOO) hat am 26. Februar
+    2025 einen Cyberangriff auf ihre Informationssysteme bekannt gegeben.
+    Wenige Tage später veröffentlichte die Gruppe Hunters International laut
+    brechas.es interne Dateien der Gewerkschaft. Medienberichten zufolge
+    enthalten sie Namen, Kontaktdaten, Gehaltsabrechnungen, Passwörter und
+    Ausweisdaten von Beschäftigten und Führungskräften. Kritische Systeme
+    waren nach Angaben der Gewerkschaft nicht betroffen.
+  en: >-
+    The Spanish trade union Comisiones Obreras (CCOO) announced a
+    cyberattack on its information systems on 26 February 2025. According to
+    brechas.es, the group Hunters International published internal files of
+    the union a few days later. Media reports say they contain names,
+    contact details, payslips, passwords and ID data of employees and
+    officials. According to the union, critical systems were not affected.
+disclosedOn: "2025-02-26"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Der Umfang wird mit rund 570 Gigabyte und knapp 690.000 Dateien
+      angegeben. Eine Liste der betroffenen Daten hat die Gewerkschaft nicht
+      veröffentlicht.
+    en: >-
+      The volume is put at around 570 gigabytes and close to 690,000 files.
+      The union has not published a list of the data affected.
+actor:
+  name: "Hunters International"
+  attributedBy: "elEconomista.es, citing sources familiar with the matter"
+sources:
+  - title: "CC.OO sufre un ataque informático que compromete 570 GB de información sensible"
+    publisher: "elEconomista.es"
+    url: https://www.eleconomista.es/tecnologia/noticias/13246960/03/25/ccoo-sufre-un-ataque-informatico-que-compromete-570-gb-de-informacion-sensible.html
+    kind: media
+    publishedOn: "2025-03-03"
+    accessedOn: "2026-12-29"
+  - title: "Comisiones Obreras: brecha de seguridad (mar. 2025)"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/ccoo-2025-03-03/
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

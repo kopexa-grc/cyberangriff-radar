@@ -1,0 +1,58 @@
+id: 2025-07-29-city-of-saint-paul
+organization: city-of-saint-paul
+title:
+  de: "Ransomware-Angriff auf die Stadtverwaltung von Saint Paul in Minnesota"
+  en: "Ransomware attack on the city government of Saint Paul, Minnesota"
+summary:
+  de: >-
+    Die Stadtverwaltung von Saint Paul, der Hauptstadt des US-Bundesstaats
+    Minnesota, wurde ab dem 25. Juli 2025 Ziel eines Cyberangriffs und
+    schaltete ihre Netzwerke ab. Online-Zahlungen und WLAN in städtischen
+    Gebäuden fielen aus, interne Systeme waren beeinträchtigt, der Notruf
+    911 blieb erreichbar. Gouverneur Tim Walz aktivierte am 29. Juli
+    Cyberkräfte der Nationalgarde. Am 10. August bestätigte die Stadt laut
+    The Record, dass es sich um Ransomware handelt und kein Lösegeld gezahlt
+    wurde.
+  en: >-
+    The city government of Saint Paul, the capital of the US state of
+    Minnesota, was hit by a cyberattack that began on 25 July 2025 and shut
+    off its networks. Online payments and Wi-Fi in city buildings were down
+    and internal systems were affected, while the 911 emergency number
+    remained available. Governor Tim Walz activated National Guard cyber
+    forces on 29 July. According to The Record, the city confirmed on 10
+    August that it was a ransomware attack and that no ransom had been paid.
+disclosedOn: "2025-07-29"
+occurred:
+  from: "2025-07-25"
+attackTypes: [ransomware]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Gruppe Interlock behauptete am 11. August 2025, 43 GB Daten
+      gestohlen zu haben. Welche Daten das sind, ist laut The Record unklar.
+      Daten der Einwohner liegen nach Angaben der Stadt in einer
+      Cloud-Anwendung und waren nicht betroffen.
+    en: >-
+      The Interlock group claimed on 11 August 2025 to have stolen 43 GB of
+      data. According to The Record, it is unclear which data this is. The
+      city says resident data is held in a cloud-based application and was
+      not affected.
+actor:
+  name: "Interlock"
+  attributedBy: "Interlock (own claim on its leak site), as reported by The Record"
+sources:
+  - title: "Minnesota governor activates National Guard after cyberattack on state capital"
+    publisher: "The Record"
+    url: https://therecord.media/minnesota-governor-activates-national-guard-st-paul-cyber-attack
+    kind: media
+    publishedOn: "2025-07-29"
+    accessedOn: "2026-12-29"
+  - title: "Ransomware gang claims attack on St. Paul city government"
+    publisher: "The Record"
+    url: https://therecord.media/ransomware-gang-behind-minnesota-attack
+    kind: media
+    publishedOn: "2025-08-11"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

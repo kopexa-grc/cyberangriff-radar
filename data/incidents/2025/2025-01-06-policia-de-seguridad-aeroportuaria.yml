@@ -1,0 +1,45 @@
+id: 2025-01-06-policia-de-seguridad-aeroportuaria
+organization: policia-de-seguridad-aeroportuaria
+title:
+  de: "Angriff auf Gehaltsdaten der argentinischen Flughafenpolizei PSA"
+  en: "Attack on payroll data of the Argentine airport security police PSA"
+summary:
+  de: >-
+    Unbekannte haben sich Zugang zu Gehaltsdaten der argentinischen
+    Flughafenpolizei PSA verschafft und den Beschäftigten kleine Beträge vom
+    Gehalt abgezogen. Das berichtet The Record unter Berufung auf
+    argentinische Medien, die sich auf Quellen in der Behörde stützen. Die
+    Abzüge lagen zwischen 2.000 und 5.000 Pesos und waren falsch
+    gekennzeichnet. Die PSA sperrte daraufhin einige ihrer Dienste.
+  en: >-
+    Unknown attackers gained access to payroll records of the Argentine
+    airport security police PSA and deducted small amounts from employees'
+    salaries. This is reported by The Record, citing Argentine media that
+    rely on sources at the agency. The deductions ranged from 2,000 to 5,000
+    pesos and were falsely labelled. The PSA then blocked some of its
+    services.
+disclosedOn: "2025-01-06"
+attackTypes: [unauthorized-access, fraud]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Den Berichten zufolge gelangten die Täter über eine Schwachstelle in
+      Systemen der Banco Nación, die die Gehälter abwickelt, an die Daten.
+      Weder die PSA noch die Bank hatten sich dazu geäußert.
+    en: >-
+      According to the reports, the perpetrators reached the data through a
+      vulnerability in systems of Banco Nación, which processes the payroll.
+      Neither the PSA nor the bank had commented.
+related:
+  - organization: banco-nacion
+    role: supplier
+sources:
+  - title: "Hackers reportedly compromise Argentina’s airport security payroll system | The Record from Recorded Future News"
+    publisher: "The Record"
+    url: https://therecord.media/hackers-target-airport-security-payroll
+    kind: media
+    publishedOn: "2025-01-06"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

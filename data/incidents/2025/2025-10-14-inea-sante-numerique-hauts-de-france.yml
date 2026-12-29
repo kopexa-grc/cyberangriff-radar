@@ -1,0 +1,55 @@
+id: 2025-10-14-inea-sante-numerique-hauts-de-france
+organization: inea-sante-numerique-hauts-de-france
+title:
+  de: "Diebstahl von Patienten-Identitätsdaten der Plattform Prédice in Hauts-de-France"
+  en: "Theft of patient identity data from the Prédice platform in Hauts-de-France"
+summary:
+  de: >-
+    Der öffentliche Verbund Inéa Sant& Numérique Hauts-de-France stellte
+    Anfang September einen Cyberangriff auf Server mit Identitätsdaten von
+    Patienten öffentlicher Krankenhäuser der nordfranzösischen Region fest.
+    Nach seinen Angaben drangen die Täter in die gemeinsam genutzte
+    Plattform Prédice ein, indem sie die Identität einer medizinischen
+    Fachkraft missbrauchten. Betroffene wurden per SMS oder E-Mail
+    informiert. Der Betrieb der Krankenhäuser war laut regionaler
+    Gesundheitsbehörde nicht beeinträchtigt.
+  en: >-
+    The public body Inéa Sant& Numérique Hauts-de-France discovered a
+    cyberattack in early September on servers holding identity data of
+    patients of public hospitals in the northern French region. It said the
+    attackers entered the shared Prédice platform by misusing the identity
+    of a healthcare professional. Those affected were informed by text
+    message or email. According to the regional health agency, hospital
+    operations were not affected.
+disclosedOn: "2025-10-14"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind unter anderem Namen, E-Mail-Adressen, Telefonnummern
+      und Postanschriften, in einigen Fällen auch die Schwangerschaftswoche
+      bei der Geburt. Daten aus Patientenakten wurden nach Angaben des
+      Verbunds nicht entwendet.
+    en: >-
+      The data includes names, email addresses, telephone numbers and postal
+      addresses, and in some cases the week of pregnancy at birth. According
+      to the body, no data from medical records was stolen.
+sources:
+  - title: "Inéa Sant& Numérique HdF : Information à destination des patients"
+    publisher: "Inéa Sant& Numérique Hauts-de-France"
+    url: https://info.inea.fr/
+    kind: organization
+    accessedOn: "2026-12-29"
+  - title: "Cyberattaque menée contre les données d’identité des patients des hôpitaux publics de la région | Agence régionale de santé Hauts-de-France"
+    publisher: "Agence régionale de santé Hauts-de-France"
+    url: https://www.hauts-de-france.ars.sante.fr/cyberattaque-menee-contre-les-donnees-didentite-des-patients-des-hopitaux-publics-de-la-region
+    kind: authority
+    accessedOn: "2026-12-29"
+  - title: "Une cyberattaque dirigée contre les données d’identité des patients des hôpitaux publics de la région | Agence régionale de santé Hauts-de-France"
+    publisher: "Agence régionale de santé Hauts-de-France"
+    url: https://www.hauts-de-france.ars.sante.fr/une-cyberattaque-dirigee-contre-les-donnees-didentite-des-patients-des-hopitaux-publics-de-la
+    kind: authority
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

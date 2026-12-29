@@ -1,0 +1,47 @@
+id: 2025-05-07-pr-times
+organization: pr-times
+title:
+  de: "Unbefugter Zugriff auf Nutzerdaten des Presseportals PR TIMES"
+  en: "Unauthorised access to user data at press release portal PR TIMES"
+summary:
+  de: >-
+    Das japanische Presseportal PR TIMES hat am 7. Mai 2025 einen unbefugten
+    Zugriff auf seinen Server gemeldet. Nach Angaben des Unternehmens
+    drangen Angreifer am 24. und 25. April über ein gemeinsam genutztes
+    internes Konto in die Administrationsoberfläche ein und richteten eine
+    Hintertür ein. Möglicherweise abgeflossen sind Namen, Kontaktdaten und
+    gehashte Passwörter von Nutzern sowie noch unveröffentlichte
+    Pressemitteilungen. Der Dienst lief ohne Unterbrechung weiter.
+  en: >-
+    The Japanese press release portal PR TIMES reported unauthorised access
+    to its server on 7 May 2025. According to the company, attackers entered
+    the administration interface on 24 and 25 April through a shared
+    internal account and set up a backdoor. Names, contact details and
+    hashed passwords of users as well as unpublished press releases may have
+    been leaked. The service continued to run without interruption.
+disclosedOn: "2025-05-07"
+occurred:
+  from: "2025-04-24"
+  to: "2025-04-28"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Betroffen sein können bis zu 901.603 personenbezogene Datensätze und
+      1.682 noch unveröffentlichte Pressemitteilungen von 1.182 Unternehmen.
+      Das Unternehmen stellte eine Datenübertragung fest, konnte einen
+      Abfluss aber nicht sicher belegen.
+    en: >-
+      Up to 901,603 personal data records and 1,682 unpublished press
+      releases from 1,182 companies may be affected. The company found that
+      a data transfer had taken place but could not establish a leak with
+      certainty.
+sources:
+  - title: "PR TIMES、不正アクセスによる情報漏えいの可能性に関するお詫びとご報告"
+    publisher: "PR TIMES"
+    url: https://prtimes.jp/main/html/rd/p/000001531.000000112.html
+    kind: organization
+    publishedOn: "2025-05-07"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

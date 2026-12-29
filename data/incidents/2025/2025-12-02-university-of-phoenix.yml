@@ -1,0 +1,49 @@
+id: 2025-12-02-university-of-phoenix
+organization: university-of-phoenix
+title:
+  de: "Datendiebstahl bei der University of Phoenix über Oracle E-Business Suite"
+  en: "Data theft at the University of Phoenix via Oracle E-Business Suite"
+summary:
+  de: >-
+    Die Muttergesellschaft der US-amerikanischen University of Phoenix,
+    Phoenix Education Partners, meldete der US-Börsenaufsicht SEC am 2.
+    Dezember 2025 einen Datendiebstahl. Unbekannte nutzten nach Angaben des
+    Unternehmens im August eine zuvor unbekannte Schwachstelle in Oracle
+    E-Business Suite aus; bemerkt wurde der Vorfall am 21. November.
+    Betroffen sind Namen, Kontaktdaten, Geburtsdaten,
+    Sozialversicherungsnummern und Bankverbindungen zahlreicher Personen.
+  en: >-
+    Phoenix Education Partners, the parent company of the US-based
+    University of Phoenix, reported a data theft to the US Securities and
+    Exchange Commission (SEC) on 2 December 2025. According to the company,
+    an unauthorized third party exploited a previously unknown vulnerability
+    in Oracle E-Business Suite in August; the incident was detected on 21
+    November. Names, contact information, dates of birth, Social Security
+    numbers and bank account details of numerous individuals are affected.
+disclosedOn: "2025-12-02"
+occurred:
+  from: "2025-08"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen war bei der Meldung nicht angegeben. Laut The
+      Record war die Hochschule zwei Wochen zuvor auf der Leak-Seite einer
+      russischen Erpressergruppe aufgeführt worden; nach Angaben der
+      Hochschule wurden die Daten nicht öffentlich verbreitet.
+    en: >-
+      The number of people affected was not stated in the filing. According
+      to The Record, the university had been listed on the leak site of a
+      Russian extortion group two weeks earlier; the university said the
+      data had not been publicly disseminated.
+sources:
+  - title: "University of Phoenix says 'numerous individuals' impacted by Oracle EBS breach"
+    publisher: "The Record"
+    url: https://therecord.media/university-of-phoenix-data-breach
+    kind: media
+    publishedOn: "2025-12-03"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

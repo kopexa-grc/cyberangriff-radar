@@ -1,0 +1,48 @@
+id: 2025-12-01-zilvia-net
+organization: zilvia-net
+title:
+  de: "Nutzerdaten des Autoforums Zilvia.net veröffentlicht"
+  en: "User data of the car forum Zilvia.net leaked"
+summary:
+  de: >-
+    Daten des Nissan-Autoforums Zilvia.net sind laut Have I Been Pwned im
+    November 2025 veröffentlicht worden. Betroffen sind E-Mail-Adressen,
+    Benutzernamen, IP-Adressen und mit Salt versehene MD5-Passwort-Hashes.
+    Sie stammen aus der vBulletin-Plattform des Forums. Versuche, Zilvia.net
+    zu dem Vorfall zu erreichen, blieben laut Have I Been Pwned erfolglos.
+  en: >-
+    Data from the Nissan car forum Zilvia.net was leaked in November 2025,
+    according to Have I Been Pwned. It includes email addresses, usernames,
+    IP addresses and salted MD5 password hashes. The data came from the
+    forum's vBulletin platform. Attempts to contact Zilvia.net about the
+    incident were unsuccessful, according to Have I Been Pwned.
+disclosedOn: "2025-12-01"
+occurred:
+  from: "2025-11"
+attackTypes: [data-breach]
+status: reported
+impact:
+  recordsAffected: 287863
+  dataExfiltrated: true
+  note:
+    de: >-
+      Have I Been Pwned zählt 287.863 betroffene Konten. Das Forum schloss
+      im Dezember 2025 dauerhaft; die Schließungsmitteilung erwähnt den
+      Vorfall nicht.
+    en: >-
+      Have I Been Pwned counts 287,863 affected accounts. The forum closed
+      permanently in December 2025; the closure notice does not mention the
+      incident.
+sources:
+  - title: "Zilvia.net"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Zilvia
+    kind: researcher
+    publishedOn: "2025-12-01"
+    accessedOn: "2026-12-29"
+  - title: "Zilvia.net Closure Notice"
+    publisher: "Zilvia.net"
+    url: https://www.zilvia.net/
+    kind: organization
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,41 @@
+id: 2025-02-11-landairsea
+organization: landairsea
+title:
+  de: "Kundendaten des GPS-Ortungsdienstes LandAirSea abgeflossen"
+  en: "Customer data of GPS tracking service LandAirSea exposed"
+summary:
+  de: >-
+    Beim US-Anbieter LandAirSea, der GPS-Ortung betreibt, kam es im Januar
+    2025 zu einem Datenleck. Das meldete Have I Been Pwned am 11. Februar
+    2025. Betroffen sind demnach 337.373 Konten mit E-Mail-Adressen, Namen,
+    Benutzernamen und Passwort-Hashes. Offengelegt wurden auch Teile von
+    Kreditkartendaten sowie Kennungen und Standorte von GPS-Geräten.
+  en: >-
+    The US GPS tracking provider LandAirSea suffered a data breach in
+    January 2025. Have I Been Pwned reported this on February 11, 2025.
+    According to the service, 337,373 accounts with email addresses, names,
+    usernames and password hashes are affected. Partial credit card data and
+    the identifiers and locations of GPS devices were also exposed.
+disclosedOn: "2025-02-11"
+occurred:
+  from: "2025-01-12"
+attackTypes: [data-breach]
+vector: vulnerability
+status: reported
+impact:
+  recordsAffected: 337373
+  note:
+    de: >-
+      LandAirSea ist das Datenleck laut Have I Been Pwned bekannt; die
+      zugrunde liegende Schwachstelle wurde behoben.
+    en: >-
+      According to Have I Been Pwned, LandAirSea is aware of the breach and
+      has remediated the underlying vulnerability.
+sources:
+  - title: "LandAirSea"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/LandAirSea
+    kind: researcher
+    publishedOn: "2025-02-11"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

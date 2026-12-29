@@ -1,0 +1,45 @@
+id: 2025-12-27-eni
+organization: eni
+title:
+  de: "Daten französischer Geschäftskunden von Eni im Netz veröffentlicht"
+  en: "Data of French business customers of Eni published online"
+summary:
+  de: >-
+    Unter dem Namen Lapsus-Group veröffentlichten Täter am 27. Dezember 2025
+    in einem Forum eine Datenbank mit Daten französischer Geschäftskunden
+    des italienischen Energiekonzerns Eni. Laut Clubic bestätigte Eni seinen
+    Kunden Anfang Januar 2026 eine unbefugte Verbreitung beruflicher Daten
+    und kündigte eine Anzeige an.
+  en: >-
+    Using the name Lapsus-Group, attackers published a database with data of
+    French business customers of the Italian energy group Eni in a forum on
+    27 December 2025. According to Clubic, Eni confirmed to its customers in
+    early January 2026 an unauthorised distribution of professional data and
+    announced a criminal complaint.
+disclosedOn: "2025-12-27"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Täter sprechen von 89.463 Datenzeilen, Eni nannte keine Zahl.
+      Enthalten sind laut Clubic Firmennamen, Kundennummern, berufliche
+      E-Mail-Adressen und Telefonnummern. Passwörter, Verbrauchsdaten und
+      Bankverbindungen sind laut Eni nicht betroffen.
+    en: >-
+      The attackers speak of 89,463 lines of data; Eni gave no figure.
+      According to Clubic, the data includes company names, customer
+      references, business email addresses and telephone numbers. Eni says
+      passwords, consumption data and bank details are not affected.
+actor:
+  name: "Lapsus$"
+  attributedBy: "Clubic"
+sources:
+  - title: "L'énergéticien ENI confirme avoir subi une cyberattaque en France : des milliers de clients exposés"
+    publisher: "Clubic"
+    url: https://www.clubic.com/actualite-593956-l-energeticien-eni-confirme-avoir-subi-une-cyberattaque-en-france-des-milliers-de-clients-exposes.html
+    kind: media
+    publishedOn: "2026-01-07"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

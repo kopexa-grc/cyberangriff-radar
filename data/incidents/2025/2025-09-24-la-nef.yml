@@ -1,0 +1,45 @@
+id: 2025-09-24-la-nef
+organization: la-nef
+title:
+  de: "E-Mail-Adressen von Kunden der Bank La Nef bei Dienstleister abgeflossen"
+  en: "Email addresses of La Nef bank customers leaked at a service provider"
+summary:
+  de: >-
+    Die französische Genossenschaftsbank La Nef informierte am Abend des 24.
+    September 2025 einen Teil ihrer Kunden über einen Sicherheitsvorfall.
+    Betroffen war nach Angaben der Bank ihr früherer Dienstleister SLIB,
+    Anbieter der Online-Abstimmungslösung Agathe: Ein dort genutztes
+    Statistikwerkzeug für den E-Mail-Versand wurde Ziel eines Cyberangriffs.
+    La Nef bestätigte den Vorfall nach eigenen Angaben am 9. September 2025.
+  en: >-
+    The French cooperative bank La Nef informed some of its customers about
+    a security incident on the evening of 24 September 2025. According to
+    the bank, the affected party was its former service provider SLIB, which
+    supplies the online voting solution Agathe: a statistics tool used there
+    for sending emails was hit by a cyberattack. La Nef says it confirmed
+    the incident on 9 September 2025.
+disclosedOn: "2025-09-24"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen sind laut La Nef nur die E-Mail-Adressen, an die Einladungen
+      zur Generalversammlung gingen. Kontaktdaten, Bankdaten, Ausweise und
+      Passwörter seien nicht betroffen.
+    en: >-
+      According to La Nef, only the email addresses used for invitations to
+      the general meeting are affected. Contact details, bank data, identity
+      documents and passwords are said not to be affected.
+related:
+  - organization: slib
+    role: supplier
+sources:
+  - title: "La banque coopérative La Nef alerte ses clients au sujet d’une fuite d’adresses email - Next"
+    publisher: "Next"
+    url: https://next.ink/201451/la-banque-cooperative-la-nef-alerte-ses-clients-au-sujet-dune-fuite-dadresses-email/
+    kind: media
+    publishedOn: "2025-09-25"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,55 @@
+id: 2025-03-06-berkeley-research-group
+organization: berkeley-research-group
+title:
+  de: "Ransomware-Angriff auf das Beratungsunternehmen Berkeley Research Group"
+  en: "Ransomware attack on consulting firm Berkeley Research Group"
+summary:
+  de: >-
+    Das US-Beratungsunternehmen Berkeley Research Group (BRG) entdeckte am
+    2. März 2025 einen Angriff auf seine Systeme, wie das Claims Journal am
+    6. März unter Berufung auf informierte Personen berichtete. Der
+    Angreifer behauptete demnach, Daten kopiert und Dateien verschlüsselt zu
+    haben. Der Versicherer Aetna teilte 2026 mit, dass Unbefugte zwischen
+    dem 28. Februar und dem 2. März 2025 Zugriff auf BRG-Systeme hatten und
+    Informationen kopierten, möglicherweise auch Daten von
+    Aetna-Versicherten.
+  en: >-
+    US consulting firm Berkeley Research Group (BRG) discovered a breach of
+    its systems on March 2, 2025, Claims Journal reported on March 6, citing
+    people with knowledge of the matter. The hacker claimed to have taken
+    data and encrypted files. Insurer Aetna said in 2026 that an
+    unauthorized party had access to BRG systems between February 28 and
+    March 2, 2025 and copied information, potentially including data on
+    Aetna members.
+disclosedOn: "2025-03-06"
+occurred:
+  from: "2025-02-28"
+  to: "2025-03-02"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Bei Aetna-Versicherten geht es laut Aetna um Namen sowie Adresse,
+      Geburtsdatum, Mitgliedsnummer oder Gesundheitsangaben.
+    en: >-
+      For Aetna members, the data comprises names plus address, date of
+      birth, member ID or health information, according to Aetna.
+related:
+  - organization: aetna
+    role: customer
+sources:
+  - title: "Consulting Firm BRG Suffers Cyberattack Amid LBO Debt Sale"
+    publisher: "Claims Journal"
+    url: https://www.claimsjournal.com/news/national/2025/03/06/329314.htm
+    kind: media
+    publishedOn: "2025-03-06"
+    accessedOn: "2026-12-29"
+  - title: "Notice of Data Privacy Incident"
+    publisher: "Aetna"
+    url: https://www.aetna.com/medicare/news/2026-07-07-data-privacy-incident.html
+    kind: related-party
+    publishedOn: "2026-07-07"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

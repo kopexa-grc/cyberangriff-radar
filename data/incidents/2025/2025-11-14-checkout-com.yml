@@ -1,0 +1,47 @@
+id: 2025-11-14-checkout-com
+organization: checkout-com
+title:
+  de: "Unbefugter Zugriff auf ein altes Cloud-Speichersystem von Checkout.com"
+  en: "Unauthorized access to a legacy cloud storage system of Checkout.com"
+summary:
+  de: >-
+    Der Zahlungsdienstleister Checkout.com hat nach einem Erpressungsversuch
+    einen Datenvorfall bekannt gegeben. Nach Angaben des Unternehmens
+    erhielten Angreifer Zugriff auf ein altes Cloud-Dateispeichersystem
+    eines Drittanbieters, das seit 2020 nicht mehr genutzt, aber nicht
+    ordnungsgemäß abgeschaltet worden war. Es enthielt interne
+    Betriebsdokumente und Unterlagen zur Händleraufnahme. Händlergelder,
+    Kartennummern und die Zahlungsplattform seien nicht betroffen.
+  en: >-
+    The payment service provider Checkout.com has disclosed a data breach
+    following an extortion attempt. According to the company, attackers
+    gained access to a legacy third-party cloud file storage system that had
+    not been used since 2020 but was not decommissioned properly. It
+    contained internal operational documents and merchant onboarding
+    materials. Merchant funds, card numbers and the payment platform were
+    said not to be affected.
+disclosedOn: "2025-11-14"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Checkout.com lehnte eine Zahlung ab und kündigte an, den geforderten
+      Betrag für Forschung an der Carnegie Mellon University und der
+      University of Oxford zu spenden. Wer betroffen ist, wurde noch
+      untersucht.
+    en: >-
+      Checkout.com refused to pay and said it would donate the ransom amount
+      to research at Carnegie Mellon University and the University of
+      Oxford. The affected entities were still being identified.
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Checkout.com (group claimed the attack), as reported by SecurityWeek"
+sources:
+  - title: "Checkout.com Discloses Data Breach After Extortion Attempt"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/checkout-com-discloses-data-breach-after-extortion-attempt/
+    kind: media
+    publishedOn: "2025-11-14"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

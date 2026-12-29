@@ -1,0 +1,41 @@
+id: 2025-11-06-ing-espana
+organization: ing-espana
+title:
+  de: "Datenbank mit Kundendaten von ING España abgeflossen"
+  en: "Database containing customer data of ING España leaked"
+summary:
+  de: >-
+    Die spanische Bank ING España hat am 6. November 2025 laut brechas.es
+    den Abfluss einer Datenbank mit Daten eigener Kunden und Kunden anderer
+    Institute bestätigt. Die Bank führt ihn auf ein Datenleck außerhalb des
+    eigenen Hauses zurück. Die Sicherheit der eigenen Systeme sei nicht
+    beeinträchtigt gewesen.
+  en: >-
+    The Spanish bank ING España confirmed on 6 November 2025, according to
+    brechas.es, the leak of a database containing data of its own customers
+    and customers of other institutions. The bank attributed it to a breach
+    outside the bank. It said the security of its own systems was not
+    affected.
+disclosedOn: "2025-11-06"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Der Angreifer sprach von rund 21.000 ING-Datensätzen mit
+      Ausweisnummer, Name, Geburtsdatum, Ort, Telefonnummer und IBAN. Die
+      Bank machte zu den Datenarten keine Angaben. Bei wem die Daten
+      abflossen, ist nicht bekannt.
+    en: >-
+      The attacker spoke of around 21,000 ING records with identity document
+      number, name, date of birth, city, phone number and IBAN. The bank did
+      not specify the data categories. Where the data was taken from is not
+      known.
+sources:
+  - title: "ING España: brecha de seguridad (nov. 2025) y qué hacer"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/ing-2025-11-06/
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

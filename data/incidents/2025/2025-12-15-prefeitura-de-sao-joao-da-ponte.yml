@@ -1,0 +1,40 @@
+id: 2025-12-15-prefeitura-de-sao-joao-da-ponte
+organization: prefeitura-de-sao-joao-da-ponte
+title:
+  de: "Ransomware-Angriff verzögert Gehaltszahlungen der Stadt São João da Ponte"
+  en: "Ransomware attack delays salary payments of the city of São João da Ponte"
+summary:
+  de: >-
+    Die Stadtverwaltung von São João da Ponte im brasilianischen Bundesstaat
+    Minas Gerais hat am 15. Dezember 2025 einen Cyberangriff bekannt
+    gegeben. Am 11. Dezember wurde ein unbefugter Zugriff auf die Server
+    festgestellt, bei dem Daten verschlüsselt wurden. Weil die
+    Gehaltsabrechnung vom betroffenen System abhängt, konnten die
+    Beschäftigten zunächst nicht bezahlt werden. Der Systemanbieter Contass
+    erhielt am 14. Dezember Erpressernachrichten, die Stadt zahlte nach
+    eigenen Angaben nicht.
+  en: >-
+    The city administration of São João da Ponte in the Brazilian state of
+    Minas Gerais announced a cyberattack on 15 December 2025. On 11
+    December, unauthorised access to the servers was detected in which data
+    was encrypted. Because payroll depends on the affected system, employees
+    could not be paid at first. The system provider Contass received
+    extortion messages on 14 December, and the city says it made no payment.
+disclosedOn: "2025-12-15"
+occurred:
+  from: "2025-12-11"
+attackTypes: [ransomware, unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+related:
+  - organization: contass
+    role: supplier
+sources:
+  - title: "Ataque hacker a prefeitura atrasa pagamento de servidores no interior de MG"
+    publisher: "Estado de Minas"
+    url: https://www.em.com.br/gerais/2025/12/7316393-ataque-hacker-a-prefeitura-atrasa-pagamento-de-servidores-no-interior-de-mg.html
+    kind: media
+    publishedOn: "2025-12-17"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

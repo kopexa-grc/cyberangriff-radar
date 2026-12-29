@@ -1,0 +1,42 @@
+id: 2025-07-11-land-sachsen-anhalt
+organization: land-sachsen-anhalt
+title:
+  de: "DDoS-Angriff auf das Landesportal Sachsen-Anhalt"
+  en: "DDoS attack on the state portal of Saxony-Anhalt"
+summary:
+  de: >-
+    Mehrere Internetseiten von Ministerien in Sachsen-Anhalt waren am
+    Vormittag des 10. Juli 2025 kurzzeitig nicht aufrufbar. Grund war nach
+    Angaben des Digitalministeriums ein anhaltender DDoS-Angriff der
+    prorussischen Gruppe NoName057(16) auf das Landesportal. Die Seiten
+    waren danach wieder erreichbar, luden aber teils langsamer; die Seite
+    mit den Pressemitteilungen wurde gesperrt, weil ein Großteil des
+    Angriffs auf sie zielte. Der IT-Dienstleister Dataport wollte Zugriffe
+    aus den Herkunftsregionen der Angriffe blockieren.
+  en: >-
+    Several ministry websites in the German state of Saxony-Anhalt were
+    briefly unavailable on the morning of 10 July 2025. According to the
+    state's digital ministry, the cause was an ongoing DDoS attack by the
+    pro-Russian group NoName057(16) on the state portal. The pages were then
+    reachable again but in some cases loaded more slowly; the press release
+    page was blocked because much of the attack was aimed at it. The IT
+    service provider Dataport planned to block access from the regions where
+    the attacks originated.
+disclosedOn: "2025-07-11"
+occurred:
+  from: "2025-07-10"
+attackTypes: [ddos]
+status: reported
+impact:
+  operationsDisrupted: true
+actor:
+  name: "NoName057(16)"
+  attributedBy: "Digitalministerium Sachsen-Anhalt, as reported by it-daily.net"
+sources:
+  - title: "NoName057(16)-Gruppe legt Sachsen-Anhalts Portal lahm"
+    publisher: "it-daily.net"
+    url: https://www.it-daily.net/it-management/sachsen-anhalts-portal-lahmgelegt
+    kind: media
+    publishedOn: "2025-07-11"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

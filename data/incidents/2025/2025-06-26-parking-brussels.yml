@@ -1,0 +1,43 @@
+id: 2025-06-26-parking-brussels
+organization: parking-brussels
+title:
+  de: "Datendiebstahl bei einem Dienstleister von parking.brussels"
+  en: "Data theft at a service provider of parking.brussels"
+summary:
+  de: >-
+    Die Brüsseler Parkraumbehörde parking.brussels informierte am 26. Juni
+    2025 über einen Angriff auf einen ihrer Dienstleister. Der Anbieter
+    verwaltet Ausnahmekarten für das Parken und meldete der Behörde am 19.
+    Juni ein Eindringen in sein System mit Datendiebstahl. Bestimmte Angaben
+    von Nutzern könnten gestohlen worden sein. Betroffene mit bekannter
+    E-Mail-Adresse wurden benachrichtigt, die Datenschutzbehörde informiert
+    und Anzeige erstattet.
+  en: >-
+    The Brussels parking agency parking.brussels disclosed on 26 June 2025
+    an attack on one of its service providers. The provider manages parking
+    exemption cards and informed the agency on 19 June of an intrusion into
+    its system involving data theft. Certain information supplied by users
+    may have been stolen. People with a known email address were notified,
+    the data protection authority was informed and a police complaint was
+    filed.
+disclosedOn: "2025-06-26"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Den Namen des Dienstleisters und die Art der Daten nennt die Behörde
+      nicht. Der 19. Juni 2025 ist der Tag der Meldung an parking.brussels.
+    en: >-
+      The agency does not name the service provider or the type of data. 19
+      June 2025 is the day parking.brussels was informed.
+sources:
+  - title: "Un sous-traitant de parking.brussels victime de pirates"
+    publisher: "parking.brussels"
+    url: https://parking.brussels/fr/un-sous-traitant-de-parkingbrussels-victime-de-pirates-informatiques
+    kind: organization
+    publishedOn: "2025-06-26"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

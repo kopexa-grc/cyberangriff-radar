@@ -1,0 +1,42 @@
+id: 2025-06-09-texas-department-of-transportation
+organization: texas-department-of-transportation
+title:
+  de: "Unfallberichte über kompromittiertes Konto beim Verkehrsministerium von Texas abgerufen"
+  en: "Crash reports downloaded via a compromised account at the Texas Department of Transportation"
+summary:
+  de: >-
+    Beim Verkehrsministerium des US-Bundesstaats Texas (TxDOT) haben
+    Unbekannte über ein kompromittiertes Konto fast 300.000 Unfallberichte
+    abgerufen und heruntergeladen. Die ungewöhnlichen Aktivitäten im
+    Unfallregister CRIS fielen am 12. Mai 2025 auf. Die Berichte enthalten
+    unter anderem Namen, Adressen, Führerschein- und Kennzeichennummern,
+    Versicherungsnummern sowie Angaben zu Verletzungen. Das Konto wurde nach
+    der Entdeckung gesperrt.
+  en: >-
+    At the Texas Department of Transportation (TxDOT), unknown attackers
+    used a compromised account to access and download almost 300,000 crash
+    reports. The unusual activity in the crash records system CRIS was
+    discovered on 12 May 2025. The reports include names, addresses,
+    driver's licence and licence plate numbers, insurance policy numbers and
+    information on injuries. The account was shut down after the discovery.
+disclosedOn: "2025-06-09"
+attackTypes: [account-takeover, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von fast 300.000 bezieht sich auf Unfallberichte, nicht auf
+      Personen. Wie das Konto übernommen wurde, teilte die Behörde nicht
+      mit.
+    en: >-
+      The figure of almost 300,000 refers to crash reports, not people. The
+      agency did not say how the account was compromised.
+sources:
+  - title: "Nearly 300,000 crash records stolen from Texas transportation department"
+    publisher: "The Record"
+    url: https://therecord.media/car-crash-records-stolen-texas-transportation-department
+    kind: media
+    publishedOn: "2025-06-09"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

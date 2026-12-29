@@ -1,0 +1,41 @@
+id: 2025-11-18-dinum
+organization: dinum
+title:
+  de: "Daten von der französischen Behördenplattform Resana abgeflossen"
+  en: "Data exfiltrated from the French government platform Resana"
+summary:
+  de: >-
+    Von Resana, der Dokumentenplattform für Beschäftigte des französischen
+    Staates, wurden Daten entwendet. Das geht aus einer E-Mail an
+    Staatsbedienstete vom 18. November 2025 hervor, aus der Numerama
+    zitiert. Nach Darstellung der Betreiberin, der interministeriellen
+    Digitaldirektion DINUM, wurde die Plattform selbst nicht angegriffen und
+    weist keine Schwachstelle auf; laut Numerama wurde ein Nutzerkonto
+    kompromittiert. Nutzer erhielten Erpressungsmails.
+  en: >-
+    Data was exfiltrated from Resana, the document platform for employees of
+    the French state. This is stated in an email to civil servants dated 18
+    November 2025 quoted by Numerama. According to the operator, the
+    interministerial digital directorate DINUM, the platform itself was not
+    attacked and has no flaw; Numerama says a user account was compromised.
+    Users received extortion emails.
+disclosedOn: "2025-11-18"
+attackTypes: [account-takeover, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Menge und Art der abgeflossenen Daten waren zum Zeitpunkt des Berichts
+      nicht bekannt.
+    en: >-
+      The volume and nature of the exfiltrated data were not known at the
+      time of the report.
+sources:
+  - title: "Chantage en cours sur des agents et fonctionnaires de l'État français, des hackers ont exfiltré des données d'une plateforme interministérielle - Numerama"
+    publisher: "Numerama"
+    url: https://www.numerama.com/cyberguerre/2120401-chantage-en-cours-sur-des-agents-et-fonctionnaires-de-letat-francais-des-hackers-ont-exfiltre-des-donnees-dune-plateforme-interministerielle.html
+    kind: media
+    publishedOn: "2025-11-18"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

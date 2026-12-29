@@ -1,0 +1,43 @@
+id: 2025-02-21-fff
+organization: fff
+title:
+  de: "Mitgliederdaten des französischen Fußballverbands entwendet"
+  en: "Member data of the French football federation stolen"
+summary:
+  de: >-
+    Der französische Fußballverband FFF informierte seine Mitglieder am 21.
+    Februar 2025 über einen Datendiebstahl. Angreifer gelangten nach Angaben
+    des Verbands über ein kompromittiertes Konto in die Verwaltungssoftware
+    für Daten von Lizenzinhabern, Beschäftigten und Ehrenamtlichen. Entdeckt
+    wurde das Eindringen am 17. Februar. Der Verband sperrte das Konto,
+    erstattete Anzeige und informierte ANSSI und CNIL.
+  en: >-
+    The French football federation FFF informed its members about a data
+    theft on 21 February 2025. According to the federation, attackers used a
+    compromised account to enter the management software for data of licence
+    holders, employees and volunteers. The intrusion was detected on 17
+    February. The federation revoked the account, filed a criminal complaint
+    and informed ANSSI and CNIL.
+disclosedOn: "2025-02-21"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind Personalien, Postanschrift, Telefonnummer,
+      E-Mail-Adresse, Foto und Kopie des Ausweisdokuments. Die Zahl der
+      Betroffenen nannte der Verband nicht.
+    en: >-
+      Identity details, postal address, telephone number, email address,
+      photo and copy of the identity document are affected. The federation
+      did not state the number of people affected.
+sources:
+  - title: "Fuite de données : les données de la FFF dans la nature - ZDNET"
+    publisher: "ZDNET"
+    url: https://www.zdnet.fr/actualites/fuite-de-donnees-les-donnees-de-la-fff-dans-la-nature-406956.htm
+    kind: media
+    publishedOn: "2025-02-25"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

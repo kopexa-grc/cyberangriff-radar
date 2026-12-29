@@ -1,0 +1,45 @@
+id: 2025-11-04-nikkei
+organization: nikkei
+title:
+  de: "Unbefugter Zugriff auf Slack-Konten von Beschäftigten bei Nikkei"
+  en: "Unauthorized access to employee Slack accounts at Nikkei"
+summary:
+  de: >-
+    Der japanische Medienkonzern Nikkei hat am 4. November 2025 einen
+    unbefugten Zugriff auf Slack-Konten von Beschäftigten bekannt gegeben.
+    Schadsoftware auf dem privaten Computer eines Mitarbeiters hatte
+    Slack-Zugangsdaten gestohlen, mit denen sich die Angreifer anmeldeten.
+    Kompromittiert wurden nach Angaben des Unternehmens Namen,
+    E-Mail-Adressen und Chatverläufe. Der Vorfall wurde im September
+    entdeckt.
+  en: >-
+    The Japanese media group Nikkei disclosed on 4 November 2025
+    unauthorized access to employee Slack accounts. Malware on an employee's
+    personal computer had stolen Slack credentials, which the attackers used
+    to log in. According to the company, names, email addresses and chat
+    histories were compromised. The incident was discovered in September.
+disclosedOn: "2025-11-04"
+attackTypes: [account-takeover, data-breach]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind mehr als 17.000 Slack-Nutzer. Ein Abfluss von
+      Informationen zu Quellen oder zur Berichterstattung wurde nach Angaben
+      des Unternehmens nicht festgestellt. Nikkei meldete den Vorfall
+      freiwillig der japanischen Datenschutzkommission.
+    en: >-
+      More than 17,000 Slack users are affected. The company said no leakage
+      of information related to sources or reporting activities had been
+      confirmed. Nikkei voluntarily reported the incident to Japan's
+      Personal Information Protection Commission.
+sources:
+  - title: "Nikkei Says 17,000 Impacted by Data Breach Stemming From Slack Account Hack"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/nikkei-says-17000-impacted-by-data-breach-stemming-from-slack-account-hack/
+    kind: media
+    publishedOn: "2025-11-05"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

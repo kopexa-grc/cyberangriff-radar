@@ -1,0 +1,45 @@
+id: 2025-11-11-ayuntamiento-de-salamanca
+organization: ayuntamiento-de-salamanca
+title:
+  de: "Unbefugter Zugriff auf Daten der Ortspolizei von Salamanca beim Anbieter EuroCop"
+  en: "Unauthorized access to Salamanca local police data at provider EuroCop"
+summary:
+  de: >-
+    Unbekannte haben sich Zugriff auf das externe Programm EuroCop
+    verschafft, mit dem die Ortspolizei der spanischen Stadt Salamanca
+    arbeitet. Die Stadtverwaltung erfuhr laut brechas.es durch die Guardia
+    Civil davon. Betroffen ist eine alte Datenbank aus dem Jahr 2017 mit
+    Namen, Ausweisnummern und Anschriften sowie teils E-Mail-Adressen und
+    Telefonnummern von Personen, die mit der Ortspolizei zu tun hatten.
+  en: >-
+    Unknown parties gained access to the external software EuroCop used by
+    the local police of the Spanish city of Salamanca. According to
+    brechas.es, the city administration learned of this from the Guardia
+    Civil. An old database from 2017 is affected, containing names, identity
+    document numbers and postal addresses, and in some cases email addresses
+    and phone numbers, of people who had dealings with the local police.
+disclosedOn: "2025-11-11"
+attackTypes: [supply-chain, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Wann der Zugriff stattfand und wie viele Personen betroffen sind, gab
+      die Stadt nicht an. Ihre eigenen Systeme waren nach ihren Angaben
+      nicht betroffen. Sie erstattete Anzeige und informierte die
+      Datenschutzbehörde AEPD.
+    en: >-
+      The city did not say when the access took place or how many people are
+      affected. It said its own systems were not affected. It filed a
+      complaint and informed the data protection authority AEPD.
+related:
+  - organization: eurocop
+    role: supplier
+sources:
+  - title: "Ayuntamiento de Salamanca: brecha de seguridad (nov. 2025)"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/salamanca-2025-11-11/
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

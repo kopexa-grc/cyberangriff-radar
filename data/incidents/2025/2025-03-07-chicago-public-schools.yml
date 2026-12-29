@@ -1,0 +1,49 @@
+id: 2025-03-07-chicago-public-schools
+organization: chicago-public-schools
+title:
+  de: "Schülerdaten der Chicago Public Schools über Dienstleister Cleo offengelegt"
+  en: "Chicago Public Schools student data exposed through vendor Cleo"
+summary:
+  de: >-
+    Die Chicago Public Schools, der Schulbezirk der US-Stadt Chicago,
+    teilten am 7. März 2025 mit, dass ein Server eines Dienstleisters
+    gehackt wurde. Betroffen war der Anbieter der Dateitransfer-Software
+    Cleo, dessen System Ende 2024 angegriffen wurde. Zugänglich waren Namen,
+    Geburtsdaten, Geschlecht und Schülernummern aktueller und ehemaliger
+    Schüler seit dem Schuljahr 2017/18, bei Medicaid-Versicherten auch die
+    Medicaid-Nummer und Anspruchszeiträume.
+  en: >-
+    Chicago Public Schools, the school district of the US city of Chicago,
+    announced on March 7, 2025 that a vendor's server had been hacked. The
+    vendor was Cleo, whose file transfer software the district uses and
+    whose system was attacked in late 2024. Names, dates of birth, gender
+    and student ID numbers of current and former students since the 2017-18
+    school year were exposed, as well as Medicaid ID numbers and eligibility
+    dates for students enrolled in Medicaid.
+disclosedOn: "2025-03-07"
+occurred:
+  from: "2024"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Sozialversicherungsnummern, Finanz- und Gesundheitsdaten waren laut
+      Schulbezirk nicht betroffen. Eine Zahl der Betroffenen nennt die
+      Quelle nicht.
+    en: >-
+      According to the district, Social Security numbers, financial
+      information and health data were not affected. The source gives no
+      number of people affected.
+related:
+  - organization: cleo
+    role: supplier
+sources:
+  - title: "Chicago Public Schools hit by massive data breach. What do you need to know?"
+    publisher: "CBS News Chicago"
+    url: https://www.cbsnews.com/chicago/news/chicago-public-schools-data-breach-what-you-need-to-know/
+    kind: media
+    publishedOn: "2025-03-07"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

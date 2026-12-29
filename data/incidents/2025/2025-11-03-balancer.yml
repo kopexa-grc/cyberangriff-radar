@@ -1,0 +1,45 @@
+id: 2025-11-03-balancer
+organization: balancer
+title:
+  de: "Diebstahl von Kryptowerten beim DeFi-Protokoll Balancer"
+  en: "Theft of cryptocurrency from the DeFi protocol Balancer"
+summary:
+  de: >-
+    Angreifer haben am 3. November 2025 Kryptowerte aus dem dezentralen
+    Finanzprotokoll Balancer gestohlen. Die meisten
+    Blockchain-Sicherheitsfirmen bezifferten den Schaden laut The Record auf
+    mehr als 120 Millionen US-Dollar. Sicherheitsexperten führten den
+    Vorfall auf eine fehlerhafte Zugriffskontrolle zurück. Balancer
+    pausierte nach eigenen Angaben alle Pools, bei denen das möglich war.
+  en: >-
+    On 3 November 2025, attackers stole cryptocurrency from the
+    decentralized finance protocol Balancer. According to The Record, most
+    blockchain security firms put the losses at more than 120 million US
+    dollars. Security experts traced the incident to faulty access control
+    mechanisms. Balancer said it had paused all pools that could be paused.
+disclosedOn: "2025-11-03"
+occurred:
+  from: "2025-11-03"
+attackTypes: [other]
+vector: vulnerability
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Mindestens 99 Millionen US-Dollar der Beute entfielen auf ETH. Die mit
+      Balancer verbundene Berachain Foundation hielt ihr Netzwerk an und
+      konnte einen Teil der auf ihrer Plattform gestohlenen Mittel
+      einfrieren.
+    en: >-
+      At least 99 million US dollars of the stolen funds were in ETH. The
+      Berachain Foundation, which is tied to Balancer, halted its network
+      and was able to freeze some of the funds stolen from its platform.
+sources:
+  - title: "More than $100 million stolen in exploit of Balancer DeFi protocol"
+    publisher: "The Record"
+    url: https://therecord.media/crypto-heist-balancer-exploit
+    kind: media
+    publishedOn: "2025-11-03"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

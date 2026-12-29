@@ -1,0 +1,44 @@
+id: 2025-03-24-adda
+organization: adda
+title:
+  de: "Mutmaßliche Nutzerdaten der Wohnanlagen-Plattform ADDA in Hackerforum veröffentlicht"
+  en: "Alleged user data of housing society platform ADDA posted on hacking forum"
+summary:
+  de: >-
+    In einem Hackerforum wurden im März 2025 Daten veröffentlicht, die
+    mutmaßlich von ADDA stammen, einer Verwaltungsplattform für Wohnanlagen.
+    Laut Have I Been Pwned umfasst der Datensatz 1.829.314 Konten mit
+    E-Mail-Adressen, Namen, Telefonnummern und MD5-Passwort-Hashes. Eine
+    Stellungnahme des Unternehmens lag laut Leakd zum Zeitpunkt des Berichts
+    am 24. März 2025 nicht vor.
+  en: >-
+    In March 2025, data allegedly originating from ADDA, a management
+    platform for housing societies, was posted on a hacking forum. According
+    to Have I Been Pwned, the dataset comprises 1,829,314 accounts with
+    email addresses, names, phone numbers and MD5 password hashes. According
+    to Leakd, the company had not issued a statement at the time of the
+    report on 24 March 2025.
+disclosedOn: "2025-03-24"
+occurred:
+  from: "2025-03"
+attackTypes: [data-breach]
+status: reported
+impact:
+  recordsAffected: 1829314
+actor:
+  name: "Blinkers"
+  attributedBy: "Blinkers (own claim on a hacking forum), as reported by Leakd"
+sources:
+  - title: "ADDA (Have I Been Pwned)"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/ADDA
+    kind: researcher
+    publishedOn: "2025-11-23"
+    accessedOn: "2026-12-29"
+  - title: "Massive ADDA.io Data Breach: 1.8 Million Users Exposed on Hacker Forum"
+    publisher: "Leakd"
+    url: https://leakd.com/leaks/massive-adda-io-data-breach-1-8-million-users-exposed-on-hacker-forum/
+    kind: media
+    publishedOn: "2025-03-24"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

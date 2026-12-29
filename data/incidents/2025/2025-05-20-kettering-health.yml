@@ -1,0 +1,54 @@
+id: 2025-05-20-kettering-health
+organization: kettering-health
+title:
+  de: "Ransomware-Angriff auf den Krankenhausverbund Kettering Health in Ohio"
+  en: "Ransomware attack on hospital network Kettering Health in Ohio"
+summary:
+  de: >-
+    Kettering Health, ein Krankenhausverbund mit 14 Kliniken im
+    US-Bundesstaat Ohio, meldete am 20. Mai 2025 einen
+    Cybersicherheitsvorfall durch unbefugten Zugriff, der zu einem
+    systemweiten Technikausfall führte. Geplante Eingriffe wurden abgesagt,
+    das Callcenter war nicht erreichbar, die Notaufnahmen blieben geöffnet.
+    Laut CNN fanden IT-Mitarbeiter eine Lösegeldforderung der Gruppe
+    Interlock.
+  en: >-
+    Kettering Health, a hospital network with 14 medical centers in the US
+    state of Ohio, reported a cybersecurity incident resulting from
+    unauthorized access on May 20, 2025 that caused a system-wide technology
+    outage. Elective procedures were canceled and the call center was down,
+    while emergency rooms stayed open. According to CNN, IT workers found a
+    ransom note from the Interlock group.
+disclosedOn: "2025-05-20"
+occurred:
+  from: "2025-05-20"
+attackTypes: [ransomware]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Kettering Health selbst hatte Ransomware und einen Datendiebstahl zum
+      Zeitpunkt der Berichte nicht bestätigt. PRODAFT ordnet den Angriff
+      ebenfalls dem Umfeld von Interlock zu.
+    en: >-
+      Kettering Health itself had not confirmed ransomware or data theft at
+      the time of the reports. PRODAFT also attributes the attack to the
+      Interlock cluster.
+actor:
+  name: "Interlock"
+  attributedBy: "CNN, PRODAFT"
+sources:
+  - title: "Ohio's Kettering Health system facing widespread outages after cyberattack"
+    publisher: "The Record"
+    url: https://therecord.media/kettering-health-system-ohio-cyberattack
+    kind: media
+    publishedOn: "2025-05-20"
+    accessedOn: "2026-12-29"
+  - title: "Kettering Health hit by system-wide outage after ransomware attack"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/kettering-health-hit-by-system-wide-outage-after-ransomware-attack/
+    kind: media
+    publishedOn: "2025-05-21"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

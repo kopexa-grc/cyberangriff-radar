@@ -1,0 +1,44 @@
+id: 2025-03-25-troy-hunt
+organization: troy-hunt
+title:
+  de: "Phishing-Angriff auf das Mailchimp-Konto von Troy Hunt"
+  en: "Phishing attack on Troy Hunt's Mailchimp account"
+summary:
+  de: >-
+    Der Blogger Troy Hunt hat am 25. März 2025 mitgeteilt, dass Angreifer
+    durch eine Phishing-Mail Zugriff auf sein Mailchimp-Konto erlangt haben.
+    Sie exportierten die Abonnentenliste des Newsletters seines Blogs. Laut
+    Have I Been Pwned umfasst die Liste 16.627 E-Mail-Adressen, außerdem von
+    Mailchimp erfasste Daten wie IP-Adressen und daraus abgeleitete
+    Standorte. Auch bereits abgemeldete Empfänger sind nach seinen Angaben
+    enthalten.
+  en: >-
+    The blogger Troy Hunt announced on 25 March 2025 that attackers had
+    gained access to his Mailchimp account through a phishing email. They
+    exported the subscriber list of his blog's newsletter. According to Have
+    I Been Pwned, the list comprises 16,627 email addresses and data
+    collected by Mailchimp such as IP addresses and locations derived from
+    them. He says it also includes people who had already unsubscribed.
+disclosedOn: "2025-03-25"
+occurred:
+  from: "2025-03-25"
+attackTypes: [account-takeover, data-breach]
+vector: phishing
+status: confirmed
+impact:
+  recordsAffected: 16627
+  dataExfiltrated: true
+sources:
+  - title: "A Sneaky Phish Just Grabbed my Mailchimp Mailing List"
+    publisher: "Troy Hunt"
+    url: https://www.troyhunt.com/a-sneaky-phish-just-grabbed-my-mailchimp-mailing-list/
+    kind: organization
+    publishedOn: "2025-03-25"
+    accessedOn: "2026-12-29"
+  - title: "Troy Hunt's Mailchimp List (Have I Been Pwned)"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/TroyHuntMailchimpList
+    kind: researcher
+    publishedOn: "2025-03-25"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,47 @@
+id: 2025-08-30-loyola-college-watsonia
+organization: loyola-college-watsonia
+title:
+  de: "Gestohlene Daten des Loyola College in Australien veröffentlicht"
+  en: "Stolen data of Loyola College in Australia published"
+summary:
+  de: >-
+    Das Loyola College, eine katholische Schule in Watsonia im australischen
+    Bundesstaat Victoria, informierte am 30. August 2025 über einen
+    Cybervorfall. Unbefugte hatten nach Angaben der Schulleitung das
+    IT-System kompromittiert. Die Ransomware-Gruppe Interlock bekannte sich
+    am 29. August zu dem Angriff und veröffentlichte laut Cyber Daily Daten,
+    darunter Pässe und Finanzunterlagen. Die Schule setzte die Passwörter
+    aller Beschäftigten, Schüler und Eltern zurück.
+  en: >-
+    Loyola College, a Catholic school in Watsonia in the Australian state of
+    Victoria, gave notice of a cyber incident on 30 August 2025. According
+    to the principal, an unauthorised third party had compromised its IT
+    system. The Interlock ransomware group claimed the attack on 29 August
+    and, according to Cyber Daily, published data including passports and
+    financial records. The school reset the passwords of all staff, students
+    and parents.
+disclosedOn: "2025-08-30"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Interlock gibt 591 Gigabyte mit mehr als 430.000 Dateien an. Das
+      Ausmaß der betroffenen personenbezogenen Daten ließ die Schule noch
+      untersuchen.
+    en: >-
+      Interlock states 591 gigabytes comprising more than 430,000 files. The
+      school was still having the extent of the affected personal
+      information investigated.
+actor:
+  name: "Interlock"
+  attributedBy: "Interlock (own claim on its leak site), as reported by Cyber Daily"
+sources:
+  - title: "Exclusive: Victoria’s Loyola College confirms cyber incident"
+    publisher: "Cyber Daily"
+    url: https://www.cyberdaily.au/security/12574-exclusive-victoria-s-loyola-college-confirms-cyber-incident
+    kind: media
+    publishedOn: "2025-09-01"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

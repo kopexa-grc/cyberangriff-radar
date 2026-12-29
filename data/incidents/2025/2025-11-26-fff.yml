@@ -1,0 +1,41 @@
+id: 2025-11-26-fff
+organization: fff
+title:
+  de: "Datendiebstahl aus Vereinssoftware des französischen Fußballverbands"
+  en: "Data theft from club software of the French football federation"
+summary:
+  de: >-
+    Der französische Fußballverband FFF teilte am 26. November 2025 mit,
+    dass aus der Verwaltungssoftware seiner Vereine Daten von Lizenzinhabern
+    gestohlen wurden. Der unbefugte Zugriff erfolgte nach Angaben des
+    Verbands über ein kompromittiertes Konto. Dieses wurde gesperrt, alle
+    Nutzerpasswörter wurden zurückgesetzt. Der Verband erstattete Anzeige
+    und informierte ANSSI und CNIL.
+  en: >-
+    The French football federation FFF announced on 26 November 2025 that
+    data of licence holders had been stolen from the administration software
+    used by its clubs. According to the federation, the unauthorised access
+    took place through a compromised account. That account was disabled and
+    all user passwords were reset. The federation filed a criminal complaint
+    and informed ANSSI and CNIL.
+disclosedOn: "2025-11-26"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind Name, Geschlecht, Geburtsdatum und -ort,
+      Staatsangehörigkeit, Postanschrift, E-Mail-Adresse, Telefonnummer und
+      Lizenznummer.
+    en: >-
+      Name, gender, date and place of birth, nationality, postal address,
+      email address, telephone number and licence number are affected.
+sources:
+  - title: "Communiqué du 26 novembre relatif au vol de données | Fédération Française de Football (FFF) | Site Officiel"
+    publisher: "Fédération Française de Football"
+    url: https://www.fff.fr/article/15831-communique-du-26-novembre-relatif-au-vol-de-donnees.html
+    kind: organization
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

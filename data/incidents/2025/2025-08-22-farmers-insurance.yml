@@ -1,0 +1,43 @@
+id: 2025-08-22-farmers-insurance
+organization: farmers-insurance
+title:
+  de: "Kundendaten von Farmers Insurance bei einem Dienstleister gestohlen"
+  en: "Farmers Insurance customer data stolen at a third-party vendor"
+summary:
+  de: >-
+    Bei einem Dienstleister des US-Versicherers Farmers Insurance haben
+    Angreifer Daten von 1.071.172 Menschen erbeutet. Der Dienstleister
+    informierte Farmers nach dessen Angaben am 30. Mai 2025 über den Zugriff
+    auf eine Kundendatenbank. Sie enthielt Namen, Geburtsdaten,
+    Führerscheinnummern und die letzten vier Ziffern der
+    Sozialversicherungsnummern. Farmers meldete den Vorfall am 22. August
+    2025 Behörden in Maine, Kalifornien und Massachusetts.
+  en: >-
+    At a third-party vendor of the US insurer Farmers Insurance, attackers
+    took data of 1,071,172 people. According to Farmers, the vendor informed
+    it on 30 May 2025 of the access to a customer database. It contained
+    names, dates of birth, driver's licence numbers and the last four digits
+    of Social Security numbers. Farmers reported the incident to authorities
+    in Maine, California and Massachusetts on 22 August 2025.
+disclosedOn: "2025-08-22"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  peopleAffected: 1071172
+  dataExfiltrated: true
+  note:
+    de: >-
+      Farmers nannte den Dienstleister auf Anfrage nicht. Farmers ist eine
+      Tochter der Zurich Insurance Group.
+    en: >-
+      Farmers did not respond to a request to name the vendor. Farmers is a
+      subsidiary of Zurich Insurance Group.
+sources:
+  - title: "Farmers Insurance says 1 million customers affected by cyberattack on third-party vendor"
+    publisher: "The Record"
+    url: https://therecord.media/farmers-insurance-million-data-breach
+    kind: media
+    publishedOn: "2025-08-25"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

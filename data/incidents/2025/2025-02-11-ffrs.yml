@@ -1,0 +1,45 @@
+id: 2025-02-11-ffrs
+organization: ffrs
+title:
+  de: "Daten aus 570.000 Konten des französischen Rollsportverbands entwendet"
+  en: "Data from 570,000 accounts of the French roller and skateboard federation stolen"
+summary:
+  de: >-
+    Der französische Roll- und Skateboardverband FFRS wurde im Januar 2025
+    Ziel eines Cyberangriffs auf sein Verwaltungsprogramm Rolskanet. Laut
+    dem Sender ici waren 570.000 Konten betroffen, ein Teil der
+    personenbezogenen Daten der Lizenzinhaber wurde abgegriffen. Am 11.
+    Februar 2025 rief der Verband seine Mitglieder erneut zur Wachsamkeit
+    auf. CNIL und ANSSI wurden informiert.
+  en: >-
+    The French roller and skateboard federation FFRS was hit by a
+    cyberattack on its management tool Rolskanet in January 2025. According
+    to the broadcaster ici, 570,000 accounts were affected and part of the
+    licence holders' personal data was taken. On 11 February 2025 the
+    federation again called on its members to be vigilant. CNIL and ANSSI
+    were notified.
+disclosedOn: "2025-02-11"
+occurred:
+  from: "2025-01"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  recordsAffected: 570000
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind unter anderem Name, E-Mail- und Postadresse,
+      Geburtsdatum und -ort sowie Telefonnummer. Passwörter sind laut
+      Verband nicht betroffen.
+    en: >-
+      Name, email and postal address, date and place of birth and telephone
+      number are among the data affected. According to the federation,
+      passwords are not affected.
+sources:
+  - title: "La Fédération Française de Roller et Skateboard victime d'un gros piratage informatique   - ICI"
+    publisher: "ici"
+    url: https://www.francebleu.fr/infos/faits-divers-justice/la-federation-francaise-de-roller-et-skateboard-victime-d-un-gros-piratage-informatique-4690884
+    kind: media
+    publishedOn: "2025-02-11"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

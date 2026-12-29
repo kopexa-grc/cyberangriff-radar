@@ -1,0 +1,52 @@
+id: 2025-03-27-oktatasi-hivatal
+organization: oktatasi-hivatal
+title:
+  de: "Nutzerdaten des ungarischen Bildungsportals Tehetségkapu veröffentlicht"
+  en: "User data of Hungarian education portal Tehetségkapu published"
+summary:
+  de: >-
+    Angreifer haben im März 2025 Nutzerdaten des Portals Tehetségkapu der
+    ungarischen Bildungsbehörde Oktatási Hivatal entwendet und in einem
+    Hackerforum veröffentlicht. Laut dem Nachrichtenportal 444 nutzten sie
+    eine Schwachstelle in einer Erweiterung aus. Betroffen sind Schüler,
+    Lehrkräfte und Beschäftigte der Behörde. Have I Been Pwned zählt 54.357
+    Konten mit Namen, Benutzernamen und E-Mail-Adressen. Die Behörde räumte
+    den Angriff ein und schaltete die zuständigen Stellen ein.
+  en: >-
+    In March 2025, attackers stole user data from the Tehetségkapu portal of
+    the Hungarian education authority Oktatási Hivatal and published it on a
+    hacking forum. According to the news site 444, they exploited a
+    vulnerability in a plug-in. Students, teachers and staff of the
+    authority are affected. Have I Been Pwned counts 54,357 accounts with
+    names, usernames and email addresses. The authority acknowledged the
+    attack and turned to the authorities.
+disclosedOn: "2025-03-27"
+occurred:
+  from: "2025-03"
+attackTypes: [data-breach]
+vector: vulnerability
+status: reported
+impact:
+  recordsAffected: 54357
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Behörde erklärte, Passwörter oder andere personenbezogene Daten
+      seien nicht abgeflossen.
+    en: >-
+      The authority stated that no passwords or other personal data had left
+      the system.
+sources:
+  - title: "TehetségKapu (Have I Been Pwned)"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/TehetsegKapu
+    kind: researcher
+    publishedOn: "2025-05-01"
+    accessedOn: "2026-12-29"
+  - title: "55 ezer személyes adat, magyar diákok, tanárok és az Oktatási Hivatal dolgozóinak információi szivároghattak ki"
+    publisher: "444"
+    url: https://444.hu/2025/03/27/55-ezer-szemelyes-adat-magyar-diakok-tanarok-es-az-oktatasi-hivatal-dolgozoinak-informacioi-szivaroghattak-ki
+    kind: media
+    publishedOn: "2025-03-27"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,46 @@
+id: 2025-12-27-notin
+organization: notin
+title:
+  de: "Angriff auf einen Server des Notariats-IT-Dienstleisters Notin"
+  en: "Attack on a server of Notin, an IT provider for notaries"
+summary:
+  de: >-
+    Die Gruppe Everest behauptete im Dezember 2025, 145 GB Daten beim
+    spanischen Softwareanbieter Notin entwendet zu haben, der Programme für
+    Notariate entwickelt. Notin bestätigte laut brechas.es einen Vorfall auf
+    einem externen Server, der für Datenmigrationen genutzt wurde. Der
+    spanische Notarrat schätzte die Zahl der betroffenen Notariate auf etwa
+    30. Nach Angaben von Notin wurden die zentralen Systeme nicht
+    kompromittiert; das Unternehmen schloss den Server und informierte die
+    Datenschutzbehörde AEPD.
+  en: >-
+    In December 2025 the group Everest claimed to have stolen 145 GB of data
+    from Notin, a Spanish provider of software for notaries. According to
+    brechas.es, Notin confirmed an incident on an external server used for
+    data migration. The Spanish General Council of Notaries estimated that
+    about 30 notary offices were affected. Notin says its central systems
+    were not compromised; the company shut down the server and notified the
+    data protection authority AEPD.
+disclosedOn: "2025-12-27"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Welche Daten auf dem Server lagen, teilte Notin nicht mit. Die
+      Angreifer behaupten, Kopien von Ausweisen und Pässen, vollständige
+      Urkunden und Kontonummern zu besitzen.
+    en: >-
+      Notin did not state which data was on the server. The attackers claim
+      to have copies of ID cards and passports, complete deeds and account
+      numbers.
+actor:
+  name: "Everest"
+  attributedBy: "Everest (own claim), as reported by brechas.es"
+sources:
+  - title: "Notin: brecha de seguridad (dic. 2025) y qué hacer"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/notin-2025-12-27/
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

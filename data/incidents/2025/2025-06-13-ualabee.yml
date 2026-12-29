@@ -1,0 +1,34 @@
+id: 2025-06-13-ualabee
+organization: ualabee
+title:
+  de: "Nutzerdaten der Mobilitätsplattform Ualabee über Schnittstelle abgegriffen"
+  en: "User data harvested from mobility platform Ualabee via an interface"
+summary:
+  de: >-
+    Von der südamerikanischen Mobilitätsplattform Ualabee wurden im Mai 2025
+    über eine Schnittstelle Hunderttausende Datensätze ausgelesen. Have I
+    Been Pwned nahm den Datensatz am 13. Juni 2025 auf und zählt 472.296
+    betroffene Konten. Enthalten sind E-Mail-Adressen, Namen, Profilbilder,
+    Geburtsdaten und Telefonnummern.
+  en: >-
+    Hundreds of thousands of records were scraped from an interface of the
+    South American mobility platform Ualabee in May 2025. Have I Been Pwned
+    added the data set on 13 June 2025 and counts 472,296 affected accounts.
+    It contains email addresses, names, profile photos, dates of birth and
+    phone numbers.
+disclosedOn: "2025-06-13"
+occurred:
+  from: "2025-05"
+attackTypes: [data-breach]
+status: reported
+impact:
+  recordsAffected: 472296
+  dataExfiltrated: true
+sources:
+  - title: "Ualabee"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Ualabee
+    kind: researcher
+    publishedOn: "2025-06-13"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,47 @@
+id: 2025-08-14-house-of-commons-canada
+organization: house-of-commons-canada
+title:
+  de: "Unbefugter Zugriff auf Beschäftigtendaten des kanadischen Unterhauses"
+  en: "Unauthorized access to employee data of Canada's House of Commons"
+summary:
+  de: >-
+    Beim kanadischen Unterhaus in Ottawa haben Unbekannte auf eine Datenbank
+    zur Verwaltung von Computern und Mobilgeräten zugegriffen. Das
+    berichtete CBC News am 14. August 2025 unter Berufung auf eine interne
+    E-Mail an die Beschäftigten. Demnach nutzten die Angreifer am Freitag
+    zuvor eine kurz zuvor bekannt gewordene Microsoft-Schwachstelle aus. Sie
+    erlangten unter anderem Namen, Funktionen, Bürostandorte und
+    E-Mail-Adressen sowie Angaben zu den verwalteten Geräten.
+  en: >-
+    Unknown attackers accessed a database used to manage computers and
+    mobile devices at Canada's House of Commons in Ottawa. CBC News reported
+    this on August 14, 2025, citing an internal email to staff. According to
+    the email, the attackers exploited a recent Microsoft vulnerability on
+    the preceding Friday. They obtained names, job titles, office locations
+    and email addresses, among other things, as well as information about
+    the managed devices.
+disclosedOn: "2025-08-14"
+occurred:
+  from: "2025-08-08"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Wie viele Beschäftigte betroffen sind, teilte das Unterhaus mit
+      Verweis auf die laufende Untersuchung nicht mit. Der kanadische
+      Nachrichtendienst CSE nannte eine Zuordnung zu einem Täter verfrüht.
+    en: >-
+      The House of Commons did not disclose how many employees are affected,
+      citing the ongoing investigation. Canada's intelligence agency CSE
+      said it was too early to attribute the attack.
+sources:
+  - title: "House of Commons hit by cyberattack from 'threat actor': internal email"
+    publisher: "CBC News"
+    url: https://www.cbc.ca/news/politics/house-of-commons-data-breach-1.7608061
+    kind: media
+    publishedOn: "2025-08-14"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

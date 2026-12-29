@@ -1,0 +1,52 @@
+id: 2025-07-30-pi-hole
+organization: pi-hole
+title:
+  de: "Spenderdaten des Werbeblocker-Projekts Pi-hole über WordPress-Plugin offengelegt"
+  en: "Donor data of the ad-blocking project Pi-hole exposed through WordPress plugin"
+summary:
+  de: >-
+    Namen und E-Mail-Adressen von Spendern des Werbeblocker-Projekts Pi-hole
+    waren durch eine Schwachstelle im WordPress-Plugin GiveWP öffentlich im
+    Quelltext der Spendenseite abrufbar. Pi-hole wurde nach eigenen Angaben
+    am 28. Juli 2025 aufmerksam, als Spender verdächtige E-Mails an Adressen
+    meldeten, die sie nur für die Spende genutzt hatten. Have I Been Pwned
+    zählt 29.926 betroffene Konten. Zahlungsdaten waren laut Pi-hole nicht
+    betroffen.
+  en: >-
+    Names and email addresses of donors to the ad-blocking project Pi-hole
+    were publicly retrievable in the source code of the donation page
+    because of a vulnerability in the WordPress plugin GiveWP. Pi-hole says
+    it became aware of the issue on 28 July 2025, when donors reported
+    suspicious emails to addresses they had used only for the donation. Have
+    I Been Pwned counts 29,926 affected accounts. According to Pi-hole,
+    payment data was not affected.
+disclosedOn: "2025-07-30"
+attackTypes: [data-breach]
+vector: vulnerability
+status: confirmed
+impact:
+  recordsAffected: 29926
+  note:
+    de: >-
+      Die Software Pi-hole selbst war nicht betroffen. Die Anbieter von
+      GiveWP schlossen die Lücke mit Version 4.6.1.
+    en: >-
+      The Pi-hole software itself was not affected. The makers of GiveWP
+      closed the flaw with version 4.6.1.
+related:
+  - organization: givewp
+    role: supplier
+sources:
+  - title: "Compromised Donor Emails: A post-mortem"
+    publisher: "Pi-hole"
+    url: https://pi-hole.net/blog/2025/07/30/compromised-donor-emails-a-post-mortem/
+    kind: organization
+    publishedOn: "2025-07-30"
+    accessedOn: "2026-12-29"
+  - title: "Pi-hole"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/ThePi-Hole
+    kind: researcher
+    publishedOn: "2025-07-31"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

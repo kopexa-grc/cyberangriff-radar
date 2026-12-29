@@ -1,0 +1,46 @@
+id: 2025-03-05-ntt-communications
+organization: ntt-communications
+title:
+  de: "Unbefugter Zugriff auf Geschäftskundendaten von NTT Communications"
+  en: "Unauthorised access to business customer data at NTT Communications"
+summary:
+  de: >-
+    Der japanische Telekommunikationsanbieter NTT Communications hat am 5.
+    März 2025 einen unbefugten Zugriff auf seine Systeme bekannt gegeben.
+    Nach Angaben des Unternehmens wurde der Zugriff am 5. Februar entdeckt;
+    betroffen war ein internes System zur Verwaltung von Aufträgen für
+    Geschäftskunden. Möglicherweise abgeflossen sind Vertragsnummern,
+    Kundennamen, Ansprechpartner, Telefonnummern, E-Mail-Adressen,
+    Anschriften und Nutzungsdaten. Dienste für Privatkunden waren nicht
+    betroffen.
+  en: >-
+    Japanese telecommunications provider NTT Communications disclosed
+    unauthorised access to its systems on 5 March 2025. According to the
+    company, the access was discovered on 5 February and affected an
+    internal system for managing business customer orders. Contract numbers,
+    customer names, contact persons, telephone numbers, email addresses,
+    postal addresses and service usage information may have been leaked.
+    Services for private customers were not affected.
+disclosedOn: "2025-03-05"
+occurred:
+  from: "2025-02"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Am 15. Februar stellte das Unternehmen einen Zugriff auf ein weiteres
+      Gerät im internen Netz fest und trennte es ab. Ein Abfluss der Daten
+      gilt als möglich, ein Missbrauch wurde nicht festgestellt.
+    en: >-
+      On 15 February the company identified access to a further device on
+      its internal network and disconnected it. A leak of the data is
+      considered possible; no misuse was found.
+sources:
+  - title: "当社への不正アクセスによる情報流出の可能性について"
+    publisher: "NTT Communications"
+    url: https://www.ntt.com/about-us/press-releases/news/article/2025/0305_2.html
+    kind: organization
+    publishedOn: "2025-03-05"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

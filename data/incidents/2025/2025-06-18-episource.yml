@@ -1,0 +1,50 @@
+id: 2025-06-18-episource
+organization: episource
+title:
+  de: "Diebstahl von Gesundheitsdaten von 5,4 Millionen Menschen bei Episource"
+  en: "Theft of health data of 5.4 million people at Episource"
+summary:
+  de: >-
+    Beim US-Dienstleister Episource, der medizinische Kodierung für Ärzte
+    und Krankenversicherer anbietet, haben Angreifer Daten von 5.418.866
+    Menschen erbeutet. Die Zahl geht aus Meldungen an das
+    US-Gesundheitsministerium hervor. Nach Angaben des Unternehmens
+    kopierten die Angreifer zwischen dem 27. Januar und dem 6. Februar 2025
+    Dateien aus seinen Systemen. Betroffen sind unter anderem Diagnosen,
+    Testergebnisse und Behandlungsdaten.
+  en: >-
+    At the US service provider Episource, which offers medical coding for
+    doctors and health plans, attackers took data of 5,418,866 people. The
+    figure comes from filings with the US Department of Health and Human
+    Services. According to the company, the attackers copied files from its
+    systems between 27 January and 6 February 2025. Diagnoses, test results
+    and treatment data are among the information affected.
+disclosedOn: "2025-06-18"
+occurred:
+  from: "2025-01-27"
+  to: "2025-02-06"
+attackTypes: [data-breach]
+status: reported
+impact:
+  peopleAffected: 5418866
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Episource schaltete nach eigenen Angaben sein Computersystem ab.
+      Kunden des Dienstleisters wie Sharp Healthcare veröffentlichten eigene
+      Mitteilungen.
+    en: >-
+      Episource says it turned off its computer system. Customers of the
+      provider such as Sharp Healthcare published their own notices.
+related:
+  - organization: sharp-healthcare
+    role: customer
+sources:
+  - title: "More than 5 million affected by data breach at healthcare tech firm Episource"
+    publisher: "The Record"
+    url: https://therecord.media/5-million-affected-episource-data-breach
+    kind: media
+    publishedOn: "2025-06-18"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,44 @@
+id: 2025-03-20-hospital-los-madronos
+organization: hospital-los-madronos
+title:
+  de: "Ransomware-Angriff auf das spanische Hospital Los Madroños"
+  en: "Ransomware attack on Spain's Hospital Los Madroños"
+summary:
+  de: >-
+    Das Hospital Los Madroños in Brunete bei Madrid wurde am 7. März 2025
+    von der Gruppe Qilin angegriffen. Laut brechas.es wurden Systeme
+    verschlüsselt und Daten kopiert. Betroffen sind Identitäts-, Kontakt-
+    und Behandlungsdaten von Patienten, Ausweisnummern und Bankverbindungen
+    von Beschäftigten sowie Daten von Lieferanten. Das Krankenhaus
+    veröffentlichte eine Mitteilung und trennte die betroffenen Systeme vom
+    Netz.
+  en: >-
+    Hospital Los Madroños in Brunete near Madrid was attacked by the Qilin
+    group on 7 March 2025. According to brechas.es, systems were encrypted
+    and data was copied. Identity, contact and treatment data of patients,
+    ID numbers and bank details of staff and data of suppliers are affected.
+    The hospital published a statement and disconnected the affected
+    systems.
+disclosedOn: "2025-03-20"
+occurred:
+  from: "2025-03-07"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Wie viele Personen betroffen sind, teilte das Krankenhaus nicht mit.
+    en: >-
+      The hospital did not specify how many people are affected.
+actor:
+  name: "Qilin"
+  attributedBy: "brechas.es"
+sources:
+  - title: "Hospital Los Madroños: brecha de seguridad (mar. 2025)"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/losmadronos-2025-03-20/
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

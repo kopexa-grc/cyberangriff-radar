@@ -1,0 +1,47 @@
+id: 2025-04-28-urban-one
+organization: urban-one
+title:
+  de: "Diebstahl von Beschäftigtendaten beim US-Medienkonzern Urban One"
+  en: "Theft of employee data at US media company Urban One"
+summary:
+  de: >-
+    Der Medienkonzern Urban One aus dem US-Bundesstaat Maryland meldete den
+    Behörden in Texas und Massachusetts einen Cyberangriff, der am 13.
+    Februar 2025 mit Social Engineering begann und am 15. März entdeckt
+    wurde. Laut den Schreiben an Betroffene wurden Namen, Adressen,
+    Sozialversicherungsnummern, Bankdaten für Gehaltszahlungen und
+    Steuerformulare entwendet. Die Gruppe Cactus hatte den Angriff am 12.
+    März für sich reklamiert.
+  en: >-
+    Media company Urban One, based in the US state of Maryland, reported a
+    cyberattack to authorities in Texas and Massachusetts that began with
+    social engineering on February 13, 2025 and was discovered on March 15.
+    According to the notification letters, names, addresses, Social Security
+    numbers, direct deposit information and W-2 tax information were taken.
+    The Cactus group had claimed the attack on March 12.
+disclosedOn: "2025-04-28"
+occurred:
+  from: "2025-02-13"
+attackTypes: [data-breach]
+vector: social-engineering
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Allein in Texas waren laut Meldung 355 Personen betroffen. Eine
+      Gesamtzahl ist nicht bekannt.
+    en: >-
+      According to the filing, 355 people were affected in Texas alone. No
+      total is known.
+actor:
+  name: "Cactus"
+  attributedBy: "Cactus (own claim), as reported by The Record"
+sources:
+  - title: "Media firm Urban One confirms data breach after cybercriminals claim February attack"
+    publisher: "The Record"
+    url: https://therecord.media/urban-one-data-breach-african-amercian-media
+    kind: media
+    publishedOn: "2025-04-28"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

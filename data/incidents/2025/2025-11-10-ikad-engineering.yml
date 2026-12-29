@@ -1,0 +1,59 @@
+id: 2025-11-10-ikad-engineering
+organization: ikad-engineering
+title:
+  de: "Unbefugter Zugriff auf interne Daten von IKAD Engineering"
+  en: "Unauthorized access to internal data of IKAD Engineering"
+summary:
+  de: >-
+    Das australische Ingenieurunternehmen IKAD Engineering, das unter
+    anderem für die Rüstungs- und Schifffahrtsbranche arbeitet, bestätigte
+    im November 2025 einen unbefugten Zugriff auf einen kleinen Teil seiner
+    IT-Systeme. Dabei wurde nach eigenen Angaben auf interne Daten
+    zugegriffen. Die J Group nannte das Unternehmen auf ihrer Leak-Seite und
+    veröffentlichte Dateien, die aus dem Zugriff stammen sollen. IKAD
+    informierte unter anderem das Australian Cyber Security Centre, die
+    Polizei und das Defence Industry Security Program.
+  en: >-
+    The Australian engineering firm IKAD Engineering, which works for the
+    defence and marine industries among others, confirmed in November 2025
+    unauthorised access to a small portion of its IT systems. By its own
+    account, internal data was accessed. The J Group named the company on
+    its leak site and published files said to originate from the intrusion.
+    IKAD notified the Australian Cyber Security Centre, the police and the
+    Defence Industry Security Program, among others.
+disclosedOn: "2025-11-10"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      J Group behauptet, 800 Gigabyte erbeutet und fünf Monate lang Zugang
+      über ein älteres VPN-Gerät gehabt zu haben. IKAD bestätigt diese
+      Angaben nicht.
+    en: >-
+      J Group claims to have taken 800 gigabytes and to have had access for
+      five months via an older VPN appliance. IKAD does not confirm these
+      claims.
+actor:
+  name: "J Group"
+  attributedBy: "J Group (own claim on its leak site), as reported by Cyber Daily"
+sources:
+  - title: "Australia's weapons programs exposed in defence industry cyber attacks"
+    publisher: "ABC News"
+    url: https://www.abc.net.au/news/2025-11-19/defence-cyber-attacks-adf-military-projects-redback-hackers/105999222
+    kind: media
+    publishedOn: "2025-11-19"
+    accessedOn: "2026-12-29"
+  - title: "Exclusive: Threat actor alleges treasure trove of sensitive Hunter, Collins class info"
+    publisher: "Cyber Daily"
+    url: https://www.cyberdaily.au/security/12887-exclusive-threat-actor-alleges-treasure-trove-of-sensitive-hunter-collins-class-info?utm_source=CyberDaily&utm_campaign=12_11_2025&utm_medium=email&utm_content=Daily&utm_emailID=fe740e8223e19c88ab5a9844d8dad2669ae410a794b23cad1d082072530b5507*|extra_tracking_tags|*
+    kind: media
+    publishedOn: "2025-11-11"
+    accessedOn: "2026-12-29"
+  - title: "Cyber Event"
+    publisher: "IKAD Engineering"
+    url: https://ikad.com.au/cyber-event/
+    kind: organization
+    publishedOn: "2025-11-10"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,50 @@
+id: 2025-10-20-dodd-group
+organization: dodd-group
+title:
+  de: "Datendiebstahl bei Dodd Group, einem Auftragnehmer des britischen Militärs"
+  en: "Data theft at Dodd Group, a contractor of the British military"
+summary:
+  de: >-
+    Angreifer haben am 23. September 2025 Daten des britischen Bau- und
+    Gebäudetechnikunternehmens Dodd Group gestohlen, das für das britische
+    Verteidigungsministerium arbeitet. Die Gruppe Lynx veröffentlichte laut
+    Security Affairs Hunderte Dateien, darunter Unterlagen zu acht
+    Stützpunkten von Royal Air Force und Royal Navy. Enthalten sind Namen
+    und Kontaktdaten von Personal und Auftragnehmern. Dodd Group bestätigte
+    den Vorfall und sprach von einer begrenzten Datenmenge.
+  en: >-
+    On 23 September 2025, attackers stole data from the British engineering
+    and facilities management firm Dodd Group, which works for the UK
+    Ministry of Defence. According to Security Affairs, the Lynx group
+    leaked hundreds of files, including documents on eight Royal Air Force
+    and Royal Navy bases. They contain names and contact details of staff
+    and contractors. Dodd Group disclosed the breach and said only limited
+    data had been stolen.
+disclosedOn: "2025-10-20"
+occurred:
+  from: "2025-09-23"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Lynx behauptet, rund 4 Terabyte Daten erbeutet zu haben. Das
+      Verteidigungsministerium leitete eine Untersuchung ein.
+    en: >-
+      Lynx claims to have stolen roughly 4 terabytes of data. The Ministry
+      of Defence launched an investigation.
+actor:
+  name: "Lynx"
+  attributedBy: "Security Affairs; Lynx (own claim on its leak site)"
+related:
+  - organization: uk-ministry-of-defence
+    role: customer
+sources:
+  - title: "Russian Lynk group leaks sensitive UK MoD files, including info on eight military bases"
+    publisher: "Security Affairs"
+    url: https://securityaffairs.com/183640/data-breach/russian-lynk-group-leaks-sensitive-uk-mod-files-including-info-on-eight-military-bases.html
+    kind: media
+    publishedOn: "2025-10-20"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

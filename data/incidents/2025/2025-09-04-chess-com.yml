@@ -1,0 +1,47 @@
+id: 2025-09-04-chess-com
+organization: chess-com
+title:
+  de: "Datendiebstahl bei Chess.com über ein Dateiübertragungsprogramm"
+  en: "Data theft at Chess.com via a file transfer application"
+summary:
+  de: >-
+    Die Online-Schachplattform Chess.com hat den Behörden in Maine und
+    Vermont gemeldet, dass personenbezogene Daten von 4.541 Personen
+    betroffen sind. Unbekannte hatten nach Angaben des Unternehmens zwischen
+    dem 5. und 18. Juni 2025 Zugriff auf ein von Chess.com genutztes
+    Dateiübertragungsprogramm eines Drittanbieters. Chess.com entdeckte den
+    Vorfall am 19. Juni und informierte die US-Bundesbehörden.
+  en: >-
+    The online chess platform Chess.com has reported to authorities in Maine
+    and Vermont that personal information of 4,541 people is affected.
+    According to the company, unknown attackers had access to a third-party
+    file transfer application used by Chess.com between 5 and 18 June 2025.
+    Chess.com discovered the incident on 19 June and notified US federal law
+    enforcement.
+disclosedOn: "2025-09-04"
+occurred:
+  from: "2025-06-05"
+  to: "2025-06-18"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  peopleAffected: 4541
+  dataExfiltrated: true
+  note:
+    de: >-
+      Welche Daten entwendet wurden und welches Programm betroffen war,
+      teilte Chess.com nicht mit. Bankdaten, Benutzernamen und Passwörter
+      seien nicht abgeflossen, der eigene Programmcode nicht kompromittiert.
+    en: >-
+      Chess.com did not say what information was stolen or which application
+      was breached. It said no banking information, usernames or passwords
+      were disclosed and its own code was not compromised.
+sources:
+  - title: "Chess.com says 4,500 people had data stolen during June breach"
+    publisher: "The Record"
+    url: https://therecord.media/chess-platform-data-breach-file-transfer-tool
+    kind: media
+    publishedOn: "2025-09-04"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

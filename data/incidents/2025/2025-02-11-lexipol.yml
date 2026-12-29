@@ -1,0 +1,44 @@
+id: 2025-02-11-lexipol
+organization: lexipol
+title:
+  de: "Hacker veröffentlichen Dokumente und Nutzerdaten von Lexipol"
+  en: "Hackers publish documents and user data of Lexipol"
+summary:
+  de: >-
+    Eine Hackergruppe hat im Februar 2025 mehr als 8.500 Dateien des
+    US-Unternehmens Lexipol veröffentlicht, das Richtlinien und Schulungen
+    für Polizei und Rettungskräfte anbietet. Laut dem Magazin Them gehören
+    dazu Handbücher und Schulungsunterlagen von Polizeibehörden sowie
+    Kontaktdaten von Beschäftigten. Have I Been Pwned zählt 672.546
+    betroffene Konten mit E-Mail-Adressen, Namen, Telefonnummern,
+    Benutzernamen und gehashten Passwörtern.
+  en: >-
+    In February 2025, a hacker group published more than 8,500 files of the
+    US company Lexipol, which provides policies and training for police and
+    first responders. According to the magazine Them, they include manuals
+    and training documents of police departments as well as contact details
+    of staff. Have I Been Pwned counts 672,546 affected accounts with email
+    addresses, names, phone numbers, usernames and hashed passwords.
+disclosedOn: "2025-02-11"
+attackTypes: [data-breach]
+status: reported
+impact:
+  recordsAffected: 672546
+  dataExfiltrated: true
+actor:
+  name: "Puppygirl Hacker Polycule"
+  attributedBy: "The group itself in a statement to The Daily Dot, as reported by Them"
+sources:
+  - title: "Lexipol (Have I Been Pwned)"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Lexipol
+    kind: researcher
+    publishedOn: "2025-03-19"
+    accessedOn: "2026-12-29"
+  - title: "“Puppygirl Hacker Polycule” Leaks Over 8,500 Privatized Police Files and Training Manuals"
+    publisher: "Them"
+    url: https://www.them.us/story/puppygirl-hacker-polycule-leak
+    kind: media
+    publishedOn: "2025-02-13"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

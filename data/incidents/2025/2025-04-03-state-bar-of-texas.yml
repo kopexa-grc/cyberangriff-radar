@@ -1,0 +1,48 @@
+id: 2025-04-03-state-bar-of-texas
+organization: state-bar-of-texas
+title:
+  de: "Datendiebstahl aus dem Netzwerk der Anwaltskammer State Bar of Texas"
+  en: "Data theft from the network of the State Bar of Texas"
+summary:
+  de: >-
+    Die State Bar of Texas, die Anwaltskammer des US-Bundesstaats Texas,
+    informierte Betroffene über einen unbefugten Zugriff auf ihr Netzwerk
+    zwischen dem 28. Januar und dem 9. Februar 2025. Laut dem Schreiben
+    entwendeten die Angreifer dabei Informationen, darunter vollständige
+    Namen. Entdeckt wurde der Vorfall am 12. Februar. Die Gruppe INC Ransom
+    hatte die Kammer am 9. März auf ihrer Erpressungsseite genannt.
+  en: >-
+    The State Bar of Texas, the bar association of the US state of Texas,
+    notified affected people of unauthorized access to its network between
+    January 28 and February 9, 2025. According to the letter, the attackers
+    took information including full names. The incident was discovered on
+    February 12. The INC ransomware group had listed the bar on its
+    extortion page on March 9.
+disclosedOn: "2025-04-03"
+occurred:
+  from: "2025-01-28"
+  to: "2025-02-09"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Weitere betroffene Datenarten sind in den öffentlichen Meldungen
+      geschwärzt. Ob die von INC veröffentlichten Proben aus dem Netz der
+      Kammer stammen, konnte BleepingComputer nicht überprüfen.
+    en: >-
+      Other affected data types are redacted in the public notifications.
+      BleepingComputer could not verify whether the samples leaked by INC
+      came from the bar's network.
+actor:
+  name: "INC Ransom"
+  attributedBy: "INC Ransom (own claim on its leak site), as reported by BleepingComputer"
+sources:
+  - title: "Texas State Bar warns of data breach after INC ransomware claims attack"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/texas-state-bar-warns-of-data-breach-after-inc-ransomware-claims-attack/
+    kind: media
+    publishedOn: "2025-04-03"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

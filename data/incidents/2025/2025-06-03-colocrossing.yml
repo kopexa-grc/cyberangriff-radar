@@ -1,0 +1,44 @@
+id: 2025-06-03-colocrossing
+organization: colocrossing
+title:
+  de: "Datenleck beim Hosting-Anbieter ColoCrossing"
+  en: "Data breach at hosting provider ColoCrossing"
+summary:
+  de: >-
+    Der Hosting-Anbieter ColoCrossing stellte im Mai 2025 ein Datenleck
+    fest, das Kunden seiner virtuellen Server der Marke ColoCloud betrifft.
+    Nach Angaben des Unternehmens beschränkte sich der Vorfall auf die
+    Cloud-Plattform und ging auf eine Schwachstelle in der Einmalanmeldung
+    zurück. Have I Been Pwned nahm den Datensatz am 3. Juni 2025 auf und
+    zählt 7.183 betroffene Konten mit E-Mail-Adressen, Namen und
+    Passwort-Hashes.
+  en: >-
+    The hosting provider ColoCrossing identified a data breach in May 2025
+    affecting customers of its ColoCloud virtual server product. According
+    to the company, the incident was isolated to the cloud platform and
+    stemmed from a single sign-on vulnerability. Have I Been Pwned added the
+    data set on 3 June 2025 and counts 7,183 affected accounts with email
+    addresses, names and password hashes.
+disclosedOn: "2025-06-03"
+occurred:
+  from: "2025-05"
+attackTypes: [data-breach]
+vector: vulnerability
+status: reported
+impact:
+  recordsAffected: 7183
+  note:
+    de: >-
+      Die Passwörter lagen als Hashwerte im Verfahren MD5-Crypt vor. Have I
+      Been Pwned datiert den Vorfall auf den 24. Mai 2025.
+    en: >-
+      The passwords were stored as MD5-Crypt hashes. Have I Been Pwned dates
+      the incident to 24 May 2025.
+sources:
+  - title: "ColoCrossing"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/ColoCrossing
+    kind: researcher
+    publishedOn: "2025-06-03"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

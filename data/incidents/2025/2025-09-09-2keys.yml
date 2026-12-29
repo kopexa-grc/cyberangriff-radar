@@ -1,0 +1,58 @@
+id: 2025-09-09-2keys
+organization: 2keys
+title:
+  de: "Unbefugter Zugriff auf Kontaktdaten beim MFA-Dienstleister 2Keys"
+  en: "Unauthorized access to contact data at MFA provider 2Keys"
+summary:
+  de: >-
+    Über eine Schwachstelle beim kanadischen Dienstleister 2Keys haben
+    Unbefugte auf Telefonnummern und E-Mail-Adressen von Nutzern staatlicher
+    Onlinekonten zugegriffen. Nach Angaben der kanadischen Regierung vom 9.
+    September 2025 entstand die Lücke durch ein reguläres Softwareupdate.
+    Betroffen waren Personen, die den Dienst zur
+    Mehrfaktor-Authentifizierung zwischen dem 3. und 15. August nutzten.
+    Telefonnummern gehörten zu Konten der Steuerbehörde CRA und des
+    Ministeriums ESDC, E-Mail-Adressen zu Konten der Grenzbehörde CBSA.
+  en: >-
+    Through a vulnerability at Canadian service provider 2Keys, an attacker
+    accessed phone numbers and email addresses of users of government online
+    accounts. According to a Canadian government statement of September 9,
+    2025, a routine software update had introduced the flaw. It affected
+    people who used the multi-factor authentication service between August 3
+    and 15. The phone numbers were linked to accounts at the tax agency CRA
+    and the department ESDC, the email addresses to accounts at the border
+    agency CBSA.
+disclosedOn: "2025-09-09"
+occurred:
+  from: "2025-08-03"
+  to: "2025-08-15"
+attackTypes: [data-breach, supply-chain]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      An einen Teil der Telefonnummern verschickte der Angreifer SMS mit
+      einem Link zu einer gefälschten Regierungswebsite. Hinweise auf den
+      Abfluss weiterer oder sensibler Daten gab es laut Regierung nicht. Sie
+      wurde am 17. August informiert.
+    en: >-
+      The attacker sent text messages with a link to a fake government
+      website to some of the phone numbers. According to the government,
+      there was no indication that further or sensitive data was disclosed.
+      It was alerted on August 17.
+related:
+  - organization: canada-revenue-agency
+    role: customer
+  - organization: employment-and-social-development-canada
+    role: customer
+  - organization: canada-border-services-agency
+    role: customer
+sources:
+  - title: "Statement from the Office of the Chief Information Officer of the Government of Canada on a Data Security Incident"
+    publisher: "Treasury Board of Canada Secretariat"
+    url: https://www.canada.ca/en/treasury-board-secretariat/news/2025/09/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-data-security-incident.html
+    kind: authority
+    publishedOn: "2025-09-09"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

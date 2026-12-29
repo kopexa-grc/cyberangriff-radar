@@ -1,0 +1,47 @@
+id: 2025-10-11-vietnam-airlines
+organization: vietnam-airlines
+title:
+  de: "Kundendaten von Vietnam Airlines aus Salesforce-Umgebung veröffentlicht"
+  en: "Vietnam Airlines customer data from Salesforce environment published"
+summary:
+  de: >-
+    Daten aus der Salesforce-Umgebung der Fluggesellschaft Vietnam Airlines
+    sind im Oktober 2025 veröffentlicht worden. Laut Have I Been Pwned
+    enthält der Datensatz 7.316.915 Konten mit E-Mail-Adressen, Namen,
+    Telefonnummern, Geburtsdaten und Nummern des Vielfliegerprogramms. Der
+    Zugriff auf die Umgebung fand demnach im Juni 2025 statt. Veröffentlicht
+    wurden die Daten von einer Gruppe, die sich Scattered LAPSUS$ Hunters
+    nennt.
+  en: >-
+    Data from the Salesforce environment of the airline Vietnam Airlines was
+    published in October 2025. According to Have I Been Pwned, the dataset
+    contains 7,316,915 accounts with email addresses, names, phone numbers,
+    dates of birth and loyalty programme numbers. The breach of the
+    environment took place in June 2025. The data was released by a group
+    calling itself Scattered LAPSUS$ Hunters.
+disclosedOn: "2025-10-11"
+occurred:
+  from: "2025-06"
+attackTypes: [data-breach]
+status: reported
+impact:
+  recordsAffected: 7316915
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Gruppe veröffentlichte zugleich Daten aus Salesforce-Umgebungen
+      mehrerer weiterer Unternehmen.
+    en: >-
+      The group released data from the Salesforce environments of several
+      other companies at the same time.
+actor:
+  name: "Scattered LAPSUS$ Hunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "Vietnam Airlines"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/VietnamAirlines
+    kind: researcher
+    publishedOn: "2025-10-11"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

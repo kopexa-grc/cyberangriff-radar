@@ -1,0 +1,44 @@
+id: 2025-03-13-les-automotive
+organization: les-automotive
+title:
+  de: "Schadcode über Videodienst LES Automotive auf Websites von Autohändlern"
+  en: "Malicious code on car dealership websites via video service LES Automotive"
+summary:
+  de: >-
+    Über den Videodienst LES Automotive, den Autohändler auf ihren Websites
+    einbinden, wurde Schadcode ausgeliefert. Das beschrieb der
+    Sicherheitsforscher Randy McEoin am 13. März 2025. Besucher der
+    betroffenen Händlerseiten wurden auf eine gefälschte Captcha-Seite
+    geleitet, die sie zur Ausführung eines Befehls bewegen sollte und die
+    Schadsoftware SectopRAT installierte. Nach Einschätzung des Forschers
+    hat LES Automotive das Problem behoben.
+  en: >-
+    Malicious code was delivered via LES Automotive, a video service that
+    car dealerships embed on their websites. Security researcher Randy
+    McEoin described this on March 13, 2025. Visitors to affected dealership
+    sites were sent to a fake captcha page that tried to get them to run a
+    command and installed the SectopRAT malware. According to the
+    researcher, LES Automotive appears to have remediated the issue.
+disclosedOn: "2025-03-13"
+attackTypes: [supply-chain, malware]
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen waren laut McEoin mehr als 100 Autohändler.
+    en: >-
+      According to McEoin, more than 100 car dealerships were affected.
+sources:
+  - title: "Auto Dealership Supply Chain Attack"
+    publisher: "Randy McEoin, Malware Analysis"
+    url: https://rmceoin.github.io/malware-analysis/2025/03/13/supply-chain.html
+    kind: researcher
+    publishedOn: "2025-03-13"
+    accessedOn: "2026-12-29"
+  - title: "100 Car Dealerships Hit by Supply Chain Attack"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/100-car-dealerships-hit-by-supply-chain-attack/
+    kind: media
+    publishedOn: "2025-03-17"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

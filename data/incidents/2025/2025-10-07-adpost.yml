@@ -1,0 +1,49 @@
+id: 2025-10-07-adpost
+organization: adpost
+title:
+  de: "Datenbank des Kleinanzeigenportals Adpost abgeflossen"
+  en: "Database of classifieds portal Adpost leaked"
+summary:
+  de: >-
+    Aus dem Kleinanzeigenportal Adpost sind Nutzerdaten abgeflossen. Laut
+    Have I Been Pwned tauchte der Datensatz im Februar 2025 auf und umfasst
+    3.339.512 Konten mit E-Mail-Adressen, Benutzernamen und Anzeigenamen.
+    Nach Angaben von Adpost war eine falsch konfigurierte sekundäre
+    Datenbank die Ursache; ein Sicherheitsforscher hatte das Unternehmen
+    Anfang Oktober 2025 darauf hingewiesen. Hinweise auf einen Zugriff auf
+    Passwörter, Zahlungsdaten oder Postanschriften gibt es demnach nicht.
+  en: >-
+    User data has leaked from the classifieds portal Adpost. According to
+    Have I Been Pwned, the dataset surfaced in February 2025 and comprises
+    3,339,512 accounts with email addresses, usernames and display names.
+    According to Adpost, a misconfigured secondary database was the cause; a
+    security researcher had alerted the company in early October 2025. The
+    company says there is no evidence that passwords, payment information or
+    physical addresses were accessed.
+disclosedOn: "2025-10-07"
+attackTypes: [data-breach]
+vector: misconfiguration
+status: confirmed
+impact:
+  recordsAffected: 3339512
+  dataExfiltrated: true
+  note:
+    de: >-
+      Adpost schloss die Lücke nach eigenen Angaben in der ersten
+      Dezemberwoche 2025.
+    en: >-
+      According to Adpost, it closed the gap in the first week of December
+      2025.
+sources:
+  - title: "Adpost (Have I Been Pwned)"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Adpost
+    kind: researcher
+    publishedOn: "2025-10-07"
+    accessedOn: "2026-12-29"
+  - title: "Security Update: Regarding the February 2025 Adpost Data Breach"
+    publisher: "Adpost"
+    url: https://www.adpost.com/article/security-update-regarding-the-february-2025-adpost-data-breach
+    kind: organization
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

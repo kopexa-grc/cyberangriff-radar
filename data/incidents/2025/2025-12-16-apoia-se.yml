@@ -1,0 +1,53 @@
+id: 2025-12-16-apoia-se
+organization: apoia-se
+title:
+  de: "Nutzerdaten der brasilianischen Crowdfunding-Plattform APOIA.se veröffentlicht"
+  en: "User data of Brazilian crowdfunding platform APOIA.se published"
+summary:
+  de: >-
+    Eine Datenbank der brasilianischen Crowdfunding-Plattform APOIA.se wurde
+    im Dezember 2025 in einem Onlineforum veröffentlicht; laut Canaltech
+    wurde das Leck am 16. Dezember entdeckt. Am 10. Januar 2026 bestätigte
+    das Unternehmen den Nutzern, dass eine Schwachstelle den Zugriff auf
+    eine Datenbank mit Stammdaten ermöglicht hatte. Laut Have I Been Pwned
+    enthält der Datensatz E-Mail-Adressen, Namen und Postanschriften.
+    Passwörter und Zahlungsdaten sind nach Angaben des Unternehmens nicht
+    betroffen.
+  en: >-
+    A database of the Brazilian crowdfunding platform APOIA.se was posted to
+    an online forum in December 2025; according to Canaltech, the leak was
+    discovered on 16 December. On 10 January 2026 the company confirmed to
+    users that a vulnerability had allowed access to a database of
+    registration data. According to Have I Been Pwned, the dataset contains
+    email addresses, names and physical addresses. The company says
+    passwords and payment data are not affected.
+disclosedOn: "2025-12-16"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  recordsAffected: 450764
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von 450.764 betroffenen Konten stammt von Have I Been Pwned.
+      Das Unternehmen nannte als betroffene Daten Name, E-Mail-Adresse und
+      interne Kennungen.
+    en: >-
+      The figure of 450,764 affected accounts comes from Have I Been Pwned.
+      The company named full name, email address and internal identifiers as
+      the affected data.
+sources:
+  - title: "APOIA.se"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/APOIAse
+    kind: researcher
+    publishedOn: "2026-02-16"
+    accessedOn: "2026-12-29"
+  - title: "APOIA.se confirma vazamento de dados de usuários; veja como se proteger"
+    publisher: "Canaltech"
+    url: https://canaltech.com.br/seguranca/apoiase-confirma-vazamento-de-dados-de-usuarios-veja-como-se-proteger/
+    kind: media
+    publishedOn: "2026-01-10"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

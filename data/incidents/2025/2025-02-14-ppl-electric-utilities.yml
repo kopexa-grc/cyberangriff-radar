@@ -1,0 +1,49 @@
+id: 2025-02-14-ppl-electric-utilities
+organization: ppl-electric-utilities
+title:
+  de: "Kundendaten von PPL Electric Utilities bei Dienstleister entwendet"
+  en: "Customer data of PPL Electric Utilities stolen from vendor"
+summary:
+  de: >-
+    Der US-Stromversorger PPL Electric Utilities aus Pennsylvania hat
+    bestätigt, dass bei einem Dienstleister entwendete Kundendaten im
+    Dezember 2024 im Internet veröffentlicht wurden. Der Dienstleister hatte
+    das Unternehmen im Juni 2023 über einen Angriff über die Schwachstelle
+    in der Dateiübertragungssoftware MOVEit informiert. Betroffen sind nach
+    Angaben des Unternehmens Namen, Anschriften, Telefonnummern,
+    E-Mail-Adressen und Kontonummern der Kunden. Die eigenen Systeme von PPL
+    waren demnach nicht betroffen.
+  en: >-
+    The US electricity provider PPL Electric Utilities from Pennsylvania has
+    confirmed that customer data stolen from a vendor was published online
+    in December 2024. The vendor had notified the company in June 2023 of a
+    breach through the vulnerability in the MOVEit file transfer software.
+    According to the company, names, addresses, phone numbers, email
+    addresses and customer account numbers are affected. PPL's own systems
+    were reportedly not affected.
+disclosedOn: "2025-02-14"
+occurred:
+  from: "2023"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Bank- und Kreditkartendaten, Sozialversicherungsnummern und Passwörter
+      waren nach Angaben des Unternehmens nicht betroffen, weil der
+      Dienstleister sie nicht erhalten hatte. Der Dienstleister wird nicht
+      genannt.
+    en: >-
+      According to the company, banking and credit card data, social
+      security numbers and passwords were not affected because the vendor
+      had not received them. The vendor is not named.
+sources:
+  - title: "Pennsylvania utility says MOVEit breach at vendor exposed some customer data"
+    publisher: "The Record"
+    url: https://therecord.media/pennsylvania-utility-says-moveit-vendor-breach-exposed-some-data
+    kind: media
+    publishedOn: "2025-02-14"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

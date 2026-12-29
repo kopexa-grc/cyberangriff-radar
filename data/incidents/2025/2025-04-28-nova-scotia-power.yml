@@ -1,0 +1,47 @@
+id: 2025-04-28-nova-scotia-power
+organization: nova-scotia-power
+title:
+  de: "Ransomware-Angriff und Datendiebstahl bei Nova Scotia Power"
+  en: "Ransomware attack and data theft at Nova Scotia Power"
+summary:
+  de: >-
+    Der kanadische Stromversorger Nova Scotia Power hat am 25. April 2025
+    einen Ransomware-Angriff entdeckt. Laut dem Schreiben an die kanadische
+    Datenschutzbehörde begann er um den 19. März, als ein Beschäftigter auf
+    einer manipulierten Website über ein Pop-up Schadsoftware herunterlud.
+    Zwischen dem 23. und 25. April kopierten die Täter Daten, danach
+    zerstörten sie Backups und setzten Ransomware ein. Betroffen sind
+    Kontaktdaten, Geburtsdaten, Kontodaten sowie Führerschein- und
+    Sozialversicherungsnummern.
+  en: >-
+    The Canadian electricity utility Nova Scotia Power discovered a
+    ransomware attack on 25 April 2025. According to the letter to Canada's
+    privacy commissioner, it began around 19 March when an employee
+    downloaded malware through a pop-up on a compromised website. Between 23
+    and 25 April the perpetrators copied data, then destroyed backups and
+    deployed ransomware. The data includes contact details, dates of birth,
+    bank account details, and driver's licence and social insurance numbers.
+disclosedOn: "2025-04-28"
+occurred:
+  from: "2025-03-19"
+  to: "2025-04-25"
+attackTypes: [ransomware, data-breach]
+vector: social-engineering
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen sind rund 375.000 aktuelle und rund 540.000 frühere Kunden.
+      Lösegeld wurde laut dem Schreiben nicht gezahlt.
+    en: >-
+      Around 375,000 current and around 540,000 former customers are
+      affected. According to the letter, no ransom was paid.
+sources:
+  - title: "Compliance Letter to the Office of the Privacy Commissioner of Canada (\"OPC\") By Nova Scotia Power"
+    publisher: "Office of the Privacy Commissioner of Canada"
+    url: https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2026/2026-ns-power-ca/
+    kind: authority
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

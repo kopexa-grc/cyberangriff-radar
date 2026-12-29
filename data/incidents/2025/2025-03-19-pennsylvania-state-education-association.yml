@@ -1,0 +1,52 @@
+id: 2025-03-19-pennsylvania-state-education-association
+organization: pennsylvania-state-education-association
+title:
+  de: "Datendiebstahl bei der US-Bildungsgewerkschaft PSEA"
+  en: "Data theft at US education union PSEA"
+summary:
+  de: >-
+    Bei der Pennsylvania State Education Association (PSEA), einer
+    Gewerkschaft für Beschäftigte an öffentlichen Schulen im US-Bundesstaat
+    Pennsylvania, haben Unbefugte Daten von 517.487 Personen erlangt. Der
+    Vorfall ereignete sich nach Angaben der Organisation um den 6. Juli
+    2024, die Auswertung der Daten endete am 18. Februar 2025. Betroffen
+    sind unter anderem Sozialversicherungsnummern, Kontonummern,
+    Zahlungskartendaten, Passnummern und medizinische Daten von aktuellen
+    und früheren Mitgliedern sowie Angehörigen.
+  en: >-
+    Unauthorized actors obtained data of 517,487 people from the
+    Pennsylvania State Education Association (PSEA), a union for public
+    school staff in the US state of Pennsylvania. According to the
+    organization, the incident occurred on or about 6 July 2024 and the
+    review of the data was completed on 18 February 2025. Social Security
+    numbers, account numbers, payment card data, passport numbers and
+    medical data of current and former members and dependants are among the
+    data affected.
+disclosedOn: "2025-03-19"
+occurred:
+  from: "2024-07-06"
+attackTypes: [data-breach]
+status: reported
+impact:
+  peopleAffected: 517487
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Ransomware-Gruppe Rhysida beanspruchte den Angriff im September
+      2024 für sich. PSEA erklärte, man habe nach bestem Wissen Schritte
+      unternommen, damit die entwendeten Daten gelöscht werden.
+    en: >-
+      The Rhysida ransomware group claimed the attack in September 2024.
+      PSEA said it had taken steps, to the best of its knowledge, to ensure
+      that the stolen data was deleted.
+actor:
+  name: "Rhysida"
+  attributedBy: "Rhysida (own claim), as reported by The Record"
+sources:
+  - title: "Half a million people impacted by Pennsylvania State Education Association data breach"
+    publisher: "The Record"
+    url: https://therecord.media/half-a-million-impacted-pennsylvania-education-data-breach
+    kind: media
+    publishedOn: "2025-03-19"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

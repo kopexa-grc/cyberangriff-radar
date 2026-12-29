@@ -1,0 +1,50 @@
+id: 2025-09-22-bmw
+organization: bmw
+title:
+  de: "Interne BMW-Dokumente bei US-Dienstleister abgeflossen"
+  en: "Internal BMW documents leaked from US service provider"
+summary:
+  de: >-
+    BMW hat gegenüber Cyber Daily eine Datenpanne bei einem externen
+    Dienstleister in den USA bestätigt. Betroffen sind nach Angaben des
+    Autoherstellers interne Dokumente zum Qualitätsmanagement. Die
+    Ransomware-Gruppe Everest hatte am 14. September 2025 behauptet, Zugriff
+    auf Auditunterlagen von BMW zu haben, und später mehrere Dokumente
+    veröffentlicht. Hinweise auf eine Kompromittierung der eigenen
+    Infrastruktur sieht BMW nicht.
+  en: >-
+    BMW confirmed to Cyber Daily a data breach at an external service
+    provider in the US. According to the car maker, internal quality
+    management documents are affected. The ransomware group Everest had
+    claimed on 14 September 2025 to have access to BMW audit documents and
+    later published several documents. BMW sees no evidence of a compromise
+    of its own infrastructure.
+disclosedOn: "2025-09-22"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      BMW nannte den Dienstleister nicht. Laut Cyber Daily deuten die
+      veröffentlichten Dokumente auf das Beratungsunternehmen change2target
+      hin; sie enthalten Namen und E-Mail-Adressen von Beschäftigten beider
+      Unternehmen. BMW sperrte vorsorglich den Zugriff auf betroffene
+      Konten.
+    en: >-
+      BMW did not name the service provider. According to Cyber Daily, the
+      published documents point to the consulting firm change2target; they
+      contain names and email addresses of staff of both companies. BMW
+      blocked access to affected accounts as a precaution.
+actor:
+  name: "Everest"
+  attributedBy: "Everest (own claim on its leak site), as reported by Cyber Daily"
+sources:
+  - title: "Exclusive: BMW confirms third-party cyber incident as hackers leak safety audits"
+    publisher: "Cyber Daily"
+    url: https://www.cyberdaily.au/security/12663-exclusive-bmw-confirms-third-party-cyber-incident-as-hackers-leak-safety-audits?utm_source=CyberDaily&utm_campaign=23_09_2025&utm_medium=email&utm_content=Daily&utm_emailID=fe740e8223e19c88ab5a9844d8dad2669ae410a794b23cad1d082072530b5507*|extra_tracking_tags|*
+    kind: media
+    publishedOn: "2025-09-22"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

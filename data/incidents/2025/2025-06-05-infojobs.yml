@@ -1,0 +1,40 @@
+id: 2025-06-05-infojobs
+organization: infojobs
+title:
+  de: "Datendiebstahl aus Nutzerkonten des spanischen Jobportals InfoJobs"
+  en: "Data theft from user accounts of the Spanish job portal InfoJobs"
+summary:
+  de: >-
+    Das spanische Jobportal InfoJobs hat am 5. Juni 2025 einen Cyberangriff
+    bekannt gegeben, bei dem Angaben aus Profilen von Bewerbern entwendet
+    wurden. Die Angreifer nutzten Passwörter, die aus Datenlecks bei anderen
+    Diensten stammten (Credential Stuffing). Laut brechas.es bemerkte
+    InfoJobs die Zugriffe in der Woche ab dem 26. Mai und forderte die
+    Nutzer auf, ihr Passwort zu ändern. Eine Zahl der Betroffenen nannte das
+    Portal nicht.
+  en: >-
+    The Spanish job portal InfoJobs announced a cyberattack on 5 June 2025
+    in which information from candidates' profiles was stolen. The attackers
+    used passwords originating from data breaches at other services
+    (credential stuffing). According to brechas.es, InfoJobs noticed the
+    access in the week of 26 May and asked users to change their password.
+    The portal did not give the number of people affected.
+disclosedOn: "2025-06-05"
+attackTypes: [account-takeover, data-breach]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "Un ciberataque contra Infojobs roba \"una cantidad significativa\" de datos de sus usuarios"
+    publisher: "elDiario.es"
+    url: https://www.eldiario.es/tecnologia/ciberataque-infojobs-roba-cantidad-significativa-datos-usuarios_1_12360048.html
+    kind: media
+    publishedOn: "2025-06-05"
+    accessedOn: "2026-12-29"
+  - title: "InfoJobs: brecha de seguridad (jun. 2025) y qué hacer"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/infojobs-2025-06-05/
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

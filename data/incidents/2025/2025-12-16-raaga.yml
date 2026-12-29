@@ -1,0 +1,47 @@
+id: 2025-12-16-raaga
+organization: raaga
+title:
+  de: "Mutmaßlich von Raaga stammende Nutzerdaten in Hackerforum angeboten"
+  en: "User data allegedly from Raaga offered on a hacking forum"
+summary:
+  de: >-
+    Im Dezember 2025 wurden Daten, die mutmaßlich vom indischen
+    Musikstreamingdienst Raaga stammen, in einem Hackerforum zum Verkauf
+    angeboten. Das Sicherheitsunternehmen Brinztech berichtete darüber am
+    16. Dezember 2025. Laut Have I Been Pwned enthält der Datensatz rund 10
+    Millionen E-Mail-Adressen sowie Namen, Geschlecht, Altersangaben,
+    Postleitzahlen und als ungesalzene MD5-Hashes gespeicherte Passwörter.
+  en: >-
+    In December 2025, data allegedly breached from the Indian music
+    streaming service Raaga was offered for sale on a hacking forum.
+    Security company Brinztech reported on it on 16 December 2025. According
+    to Have I Been Pwned, the dataset contains about 10 million email
+    addresses along with names, genders, ages, postcodes and passwords
+    stored as unsalted MD5 hashes.
+disclosedOn: "2025-12-16"
+attackTypes: [data-breach]
+status: reported
+impact:
+  recordsAffected: 10225145
+  note:
+    de: >-
+      Have I Been Pwned führt 10.225.145 betroffene Konten und kennzeichnet
+      den Datensatz als verifiziert. Eine Stellungnahme von Raaga liegt in
+      den Quellen nicht vor.
+    en: >-
+      Have I Been Pwned lists 10,225,145 affected accounts and marks the
+      dataset as verified. The sources contain no statement by Raaga.
+sources:
+  - title: "Raaga"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Raaga
+    kind: researcher
+    publishedOn: "2026-01-19"
+    accessedOn: "2026-12-29"
+  - title: "Brinztech Alert: The Alleged Database of Raaga is on Sale"
+    publisher: "Brinztech"
+    url: https://www.brinztech.com/breach-alerts/brinztech-alert-the-alleged-database-of-raaga-is-on-sale/
+    kind: researcher
+    publishedOn: "2025-12-16"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,48 @@
+id: 2025-11-28-federation-francaise-de-cardiologie
+organization: federation-francaise-de-cardiologie
+title:
+  de: "Mitgliederdaten und Passwörter der Fédération Française de Cardiologie entwendet"
+  en: "Member data and passwords stolen from the Fédération Française de Cardiologie"
+summary:
+  de: >-
+    Beim französischen Herzverband Fédération Française de Cardiologie hat
+    ein unbefugter Dritter über eine Sicherheitslücke auf das System
+    zugegriffen und personenbezogene Daten von Mitgliedern entwendet. Das
+    teilte der Verband den Betroffenen mit und bestätigte es dem Fachmedium
+    Next, das am 28. November 2025 berichtete. Der Angriff fiel laut Next
+    auf das verlängerte Wochenende um den 11. November.
+  en: >-
+    At the French heart association Fédération Française de Cardiologie, an
+    unauthorised third party accessed the system through a security flaw and
+    stole personal data of members. The association told those affected and
+    confirmed this to the trade outlet Next, which reported on 28 November
+    2025. According to Next, the attack happened over the long weekend
+    around 11 November.
+disclosedOn: "2025-11-28"
+occurred:
+  from: "2025-11"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen sind Namen, E-Mail- und Postadressen, Telefonnummern und
+      Passwörter. Ob die Passwörter verschlüsselt oder gehasht waren, blieb
+      offen. Bankdaten sind nach Angaben des Verbands nicht betroffen, der
+      Mitgliederbereich der Website war nicht verfügbar.
+    en: >-
+      Names, email and postal addresses, telephone numbers and passwords are
+      affected. Whether the passwords were encrypted or hashed remained
+      unclear. According to the association, no bank data is affected; the
+      member area of the website was unavailable.
+sources:
+  - title: "Fuite de données à la Fédération Française de Cardiologie… y compris des mots de passe - Next"
+    publisher: "Next"
+    url: https://next.ink/211477/fuite-de-donnees-a-la-federation-francaise-de-cardiologie-y-compris-des-mots-de-passe/
+    kind: media
+    publishedOn: "2025-11-28"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

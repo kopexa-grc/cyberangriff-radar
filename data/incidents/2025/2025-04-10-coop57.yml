@@ -1,0 +1,45 @@
+id: 2025-04-10-coop57
+organization: coop57
+title:
+  de: "Dokumente von einem Server der Finanzgenossenschaft Coop57 gestohlen"
+  en: "Documents stolen from a server of financial cooperative Coop57"
+summary:
+  de: >-
+    Die spanische Genossenschaft für ethische Finanzen Coop57 informierte
+    ihre Mitglieder im April 2025 über einen Cyberangriff auf einen Server,
+    auf dem Dokumente lagen. Nach Angaben der Genossenschaft enthielt er
+    Dateien mit sensiblen Informationen über Mitglieder. In den von den
+    Angreifern veröffentlichten Proben sah VilaWeb laut brechas.es Ausweise,
+    Zugangsdaten von Kunden, Kontobewegungen und notarielle Dokumente. Das
+    Onlineportal und die Finanzgeschäfte waren nach Angaben von Coop57 nicht
+    betroffen.
+  en: >-
+    The Spanish ethical finance cooperative Coop57 informed its members in
+    April 2025 of a cyberattack on a server that held documents. The
+    cooperative acknowledged that it contained files with sensitive
+    information about members. According to brechas.es, VilaWeb saw identity
+    documents, customer credentials, bank transactions and notarial
+    documents in the samples published by the attackers. Coop57 said its
+    online office and financial operations were not affected.
+disclosedOn: "2025-04-10"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Gruppe INC Ransom gab an, mehr als 12.000 Ausweisdokumente
+      gestohlen zu haben. Coop57 hat diese Zahl nicht bestätigt.
+    en: >-
+      The INC Ransom group said it had stolen more than 12,000 identity
+      documents. Coop57 has not confirmed this figure.
+actor:
+  name: "INC Ransom"
+  attributedBy: "INC Ransom (own claim), as reported by brechas.es"
+sources:
+  - title: "Coop57: brecha de seguridad (abr. 2025) y qué hacer"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/coop57-2025-04-10/
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"
