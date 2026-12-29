@@ -1,0 +1,64 @@
+id: 2026-09-21-fastr
+organization: fastr
+title:
+  de: "Gestohlene Schlüssel der Ribon-App: Kundendaten aus BigCommerce-Shops abgegriffen"
+  en: "Stolen Ribon app keys used to take shopper data from BigCommerce stores"
+summary:
+  de: >-
+    Angreifer haben Zugangsdaten der Shop-Apps Ribon und Ribon 1.5
+    kompromittiert, die Be A Part Of, eine Marke von Fastr, betreibt, wie am
+    21. September 2026 bekannt wurde. Mit ihnen schleusten sie nach Angaben
+    von BigCommerce Schadskripte in eine kleine Zahl von Händler-Shops ein
+    und griffen Daten von Käufern ab. BigCommerce zufolge geht die
+    Kompromittierung auf ein System von Fastr zurück; die eigene Plattform
+    war nicht betroffen.
+  en: >-
+    Attackers compromised credentials of the storefront apps Ribon and Ribon
+    1.5, operated by Be A Part Of, a Fastr brand, as became known on 21
+    September 2026. According to BigCommerce, they used them to inject
+    malicious scripts into a small number of merchant storefronts, and
+    shopper data was accessed. BigCommerce says the compromise stemmed from
+    a Fastr system compromise and that its own platform was not breached.
+disclosedOn: "2026-09-21"
+occurred:
+  from: "2026-09-13"
+  to: "2026-09-17"
+attackTypes: [supply-chain, data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Der britische Händler Master of Malt nennt Namen, E-Mail-Adressen,
+      Telefonnummern und Lieferadressen als betroffen. Fastr hat sich laut
+      SecurityWeek nicht öffentlich geäußert.
+    en: >-
+      The UK retailer Master of Malt lists names, email addresses, phone
+      numbers and shipping addresses as affected. According to SecurityWeek,
+      Fastr has not publicly acknowledged the incident.
+related:
+  - organization: bigcommerce
+    role: partner
+  - organization: master-of-malt
+    role: customer
+sources:
+  - title: "BigCommerce alerts merchants of data breach linked to Ribon apps"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/bigcommerce-alerts-merchants-of-data-breach-linked-to-ribon-apps/
+    kind: media
+    publishedOn: "2026-09-21"
+    accessedOn: "2026-12-29"
+  - title: "BigCommerce Data Stolen via Ribon Apps Hack"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/bigcommerce-data-stolen-via-ribon-apps-hack/
+    kind: media
+    publishedOn: "2026-09-22"
+    accessedOn: "2026-12-29"
+  - title: "BigCommerce merchants impacted by third-party app data breach"
+    publisher: "SC Media"
+    url: https://www.scworld.com/brief/bigcommerce-merchants-impacted-by-third-party-app-data-breach
+    kind: media
+    publishedOn: "2026-09-22"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

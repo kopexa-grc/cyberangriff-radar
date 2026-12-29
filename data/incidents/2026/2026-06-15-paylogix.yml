@@ -1,0 +1,51 @@
+id: 2026-06-15-paylogix
+organization: paylogix
+title:
+  de: "Dateien beim US-Benefits-Dienstleister Paylogix kopiert"
+  en: "Files copied from US benefits administrator Paylogix"
+summary:
+  de: >-
+    Unbefugte haben zwischen dem 13. und 18. November 2025 auf Systeme des
+    New Yorker Dienstleisters Paylogix zugegriffen und Dateien kopiert. Das
+    Unternehmen verwaltet Zusatzleistungen für Beschäftigte im Auftrag von
+    Arbeitgebern und Versicherern und informierte darüber im Juni 2026 auf
+    seiner Website.
+  en: >-
+    Unauthorized parties accessed systems of Paylogix, a New York benefits
+    administration company, and copied files between November 13 and 18,
+    2025. The company manages employee benefits for employers and insurers
+    and posted a notice about the incident on its website in June 2026.
+disclosedOn: "2026-06-15"
+occurred:
+  from: "2025-11-13"
+  to: "2025-11-18"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind unter anderem Sozialversicherungs-, Konto-,
+      Gesundheits- und Passdaten. Allein in South Carolina wurden 64.383
+      Betroffene gemeldet; eine Gesamtzahl ist nicht bekannt. Die
+      Ransomware-Gruppe Akira hatte Paylogix im Januar 2026 auf ihrer
+      Leak-Seite geführt.
+    en: >-
+      Affected data includes Social Security, financial account, health and
+      passport data. South Carolina alone was told of 64,383 affected
+      residents; no total is known. The Akira ransomware group listed
+      Paylogix on its leak site in January 2026.
+sources:
+  - title: "Paylogix data breach exposes sensitive employee and client information in ransomware attack"
+    publisher: "teiss"
+    url: https://www.teiss.co.uk/news/paylogix-data-breach-exposes-sensitive-employee-and-client-information-in-ransomware-attack-17656
+    kind: media
+    publishedOn: "2026-06-15"
+    accessedOn: "2026-12-29"
+  - title: "Employee benefits platform Paylogix says hackers stole financial and health data"
+    publisher: "The Record"
+    url: https://therecord.media/paylogix-cyberattack-akira-ransomware
+    kind: media
+    publishedOn: "2026-08-25"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,49 @@
+id: 2026-08-01-questel
+organization: questel
+title:
+  de: "Voice-Phishing: Daten aus Microsoft-365-Umgebung von Questel veröffentlicht"
+  en: "Voice phishing: data from Questel's Microsoft 365 environment published"
+summary:
+  de: >-
+    Die Gruppe ShinyHunters setzte am 1. August 2026 den französischen
+    Anbieter von Software für geistiges Eigentum Questel auf ihre
+    Leak-Seite. Questel bestätigte am 13. August gegenüber CyberInsider
+    einen unbefugten Zugriff auf eine SharePoint-Umgebung des Vertriebs nach
+    einem Voice-Phishing-Versuch und die Veröffentlichung von Daten. Nach
+    Angaben von Have I Been Pwned enthalten diese 1,2 Millionen eindeutige
+    E-Mail-Adressen.
+  en: >-
+    On 1 August 2026 the ShinyHunters group listed Questel, a French
+    provider of intellectual property software, on its leak site. On 13
+    August Questel confirmed to CyberInsider unauthorised access to a sales
+    SharePoint environment following a voice phishing attempt, and that data
+    had been published. According to Have I Been Pwned, it contains 1.2
+    million unique email addresses.
+disclosedOn: "2026-08-01"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: reported
+impact:
+  dataExfiltrated: true
+actor:
+  name: "ShinyHunters"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "Questel confirms Microsoft 365 breach after ShinyHunters leaks data"
+    publisher: "CyberInsider"
+    url: https://cyberinsider.com/questel-confirms-microsoft-365-breach-after-shinyhunters-
+    kind: media
+    publishedOn: "2026-08-13"
+    accessedOn: "2026-12-29"
+  - title: "Questel Confirms Vishing Breach After ShinyHunters Leak"
+    publisher: "SQ Magazine"
+    url: https://sqmagazine.co.uk/questel-confirms-vishing-breach-shinyhunters-leak/
+    kind: media
+    publishedOn: "2026-08-13"
+    accessedOn: "2026-12-29"
+  - title: "Have I Been Pwned: Questel Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Questel
+    kind: researcher
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

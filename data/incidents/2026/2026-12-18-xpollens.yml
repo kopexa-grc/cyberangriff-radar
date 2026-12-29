@@ -1,0 +1,44 @@
+id: 2026-12-18-xpollens
+organization: xpollens
+title:
+  de: "Sicherheitsvorfall beim Zahlungsdienstleister Xpollens"
+  en: "Security incident at payment provider Xpollens"
+summary:
+  de: >-
+    Beim französischen Zahlungsdienstleister Xpollens, einer Tochter der
+    Bankengruppe BPCE, gab es am 13. und 14. Dezember 2026 einen
+    Sicherheitsvorfall, wie aus Mitteilungen an Nutzer der Plattformen
+    Bitstack und Nirio hervorgeht. Möglicherweise offengelegt sind Namen,
+    Geburtsdaten, Kontaktdaten, IBAN und Kontostände. Xpollens sperrte die
+    betroffenen Zugänge und erstattete Anzeige.
+  en: >-
+    French payment provider Xpollens, a subsidiary of banking group BPCE,
+    had a security incident on 13 and 14 December 2026, according to
+    notifications to users of the Bitstack and Nirio platforms. Names, dates
+    of birth, contact details, IBANs and account balances may have been
+    exposed. Xpollens suspended the affected access and filed a complaint.
+disclosedOn: "2026-12-18"
+occurred:
+  from: "2026-12-13"
+  to: "2026-12-14"
+attackTypes: [supply-chain, data-breach]
+status: reported
+related:
+  - organization: bitstack
+    role: customer
+  - organization: nirio
+    role: customer
+sources:
+  - title: "Bitcoin : les données des clients de Bitstack exposées"
+    publisher: "FrenchBreaches"
+    url: https://frenchbreaches.com/alertes/bitstack-bitcoin-xpollens-fuite-donnees-bancaires-mxt9gazik090a77vm3q
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-29"
+  - title: "Nirio (FDJ) : fuite de données bancaires via XPollens"
+    publisher: "FrenchBreaches"
+    url: https://frenchbreaches.com/alertes/nirio-fdj-cyberattaque-fuite-donnees-bancaires-clients-xpollens-mxxvnn2vdl4drupp0ys
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

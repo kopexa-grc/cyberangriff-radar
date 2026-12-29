@@ -1,0 +1,46 @@
+id: 2026-09-08-chuv
+organization: chuv
+title:
+  de: "Patientendaten des CHUV nach Angriff auf externes Labor im Darknet"
+  en: "CHUV patient data exposed on the dark web after attack on external laboratory"
+summary:
+  de: >-
+    Das Universitätsspital Lausanne (CHUV) in der Schweiz hat über einen
+    Cyberangriff bei einem externen Dienstleister informiert, einem
+    Analyselabor einer auf Krebsdiagnostik spezialisierten Firma.
+    Personendaten von elf Patientinnen und Patienten des CHUV wurden im
+    Darknet offengelegt. Es handelt sich um Namen, Geburtsdatum,
+    Krankenversicherung und den Namen der zuständigen Fachperson. Die
+    Systeme des CHUV waren nach eigenen Angaben nicht betroffen.
+  en: >-
+    Lausanne University Hospital (CHUV) in Switzerland disclosed a
+    cyberattack at an external provider, an analysis laboratory of a company
+    specialising in cancer diagnostics. Personal data of eleven CHUV
+    patients was exposed on the dark web, namely names, date of birth,
+    health insurer and the name of the specialist in charge. CHUV says its
+    own systems were not affected.
+disclosedOn: "2026-09-08"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  peopleAffected: 11
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut CHUV deuten die Untersuchungen auf Telefon-Phishing gegen die
+      internen Systeme des Dienstleisters hin. Gesundheitsdaten wurden nach
+      damaligem Stand nicht offengelegt. Das Spital setzte die
+      Zusammenarbeit mit dem Dienstleister aus, dessen Namen es nicht nennt.
+    en: >-
+      According to CHUV, the investigation points to voice phishing against
+      the provider's internal systems. No health data was found to be
+      exposed at that stage. The hospital suspended its use of the provider,
+      which it does not name.
+sources:
+  - title: "Cyberincident chez un prestataire externe"
+    publisher: "CHUV"
+    url: https://www.chuv.ch/fr/eras/eras-home/liste-des-actualites/detail/news/65011-cyberincident-chez-un-prestataire-externe
+    kind: organization
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

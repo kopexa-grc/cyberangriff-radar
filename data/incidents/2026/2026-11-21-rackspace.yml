@@ -1,0 +1,53 @@
+id: 2026-11-21-rackspace
+organization: rackspace
+title:
+  de: "Unbefugter Zugriff auf die Cloud-Plattform Rackspace Spot"
+  en: "Unauthorized access to the Rackspace Spot cloud platform"
+summary:
+  de: >-
+    Beim US-Cloudanbieter Rackspace griffen Unbefugte am 17. November 2026
+    mit geleakten Zugangsdaten auf Teile der Kubernetes-Plattform Rackspace
+    Spot zu, wie aus einer von BleepingComputer zitierten Kundenmitteilung
+    hervorgeht. Sie konnten in einigen Kundenorganisationen Pods anlegen und
+    Kubernetes Secrets lesen. Rackspace bemerkte den Zugriff am 18. November
+    und kündigte anschließend an, den Dienst zum 8. Dezember 2026
+    einzustellen.
+  en: >-
+    At US cloud provider Rackspace, an unauthorized party used leaked
+    credentials on 17 November 2026 to access parts of the Kubernetes
+    platform Rackspace Spot, according to a customer notification quoted by
+    BleepingComputer. In some customer organizations they were able to
+    create pods and read Kubernetes Secrets. Rackspace learned of the access
+    on 18 November and later announced that it would discontinue the service
+    on 8 December 2026.
+disclosedOn: "2026-11-21"
+occurred:
+  from: "2026-11-17"
+attackTypes: [unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Rackspace hat laut der Mitteilung keine Hinweise auf Zugriffe auf
+      seine Kernsysteme festgestellt. Die Zahl der betroffenen Kunden ist
+      nicht bekannt.
+    en: >-
+      According to the notification, Rackspace has found no evidence of
+      access to its core systems. The number of affected customers is not
+      known.
+sources:
+  - title: "Rackspace Spot breach let hackers access customer Kubernetes secrets"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/
+    kind: media
+    publishedOn: "2026-11-21"
+    accessedOn: "2026-12-29"
+  - title: "Rackspace shuts down Spot cloud platform after security breach"
+    publisher: "BleepingComputer"
+    url: https://bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach
+    kind: media
+    publishedOn: "2026-11-24"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

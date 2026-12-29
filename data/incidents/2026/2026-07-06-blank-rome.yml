@@ -1,0 +1,49 @@
+id: 2026-07-06-blank-rome
+organization: blank-rome
+title:
+  de: "Social-Engineering-Angriff auf die US-Kanzlei Blank Rome"
+  en: "Social engineering attack on US law firm Blank Rome"
+summary:
+  de: >-
+    Ein Unbefugter gab sich am 21. Mai 2026 als IT-Abteilung der US-Kanzlei
+    Blank Rome aus und brachte einen Anwalt dazu, Dateien in ein externes
+    Google-Drive-Konto hochzuladen. Die Dateien enthielten unter anderem
+    Namen und Sozialversicherungsnummern. Am 6. Juli 2026 wurden dazu zwei
+    Sammelklagen bekannt; die Kanzlei erklärt, der Vorfall sei auf einen
+    Anwalt begrenzt und ihr Netzwerk nicht betroffen gewesen.
+  en: >-
+    On 21 May 2026, an unauthorised party posing as the IT department of US
+    law firm Blank Rome got an attorney to upload files to an external
+    Google Drive account. The files contained names and Social Security
+    numbers, among other things. Two proposed class actions over the
+    incident became public on 6 July 2026; the firm says it was limited to
+    one attorney and its network was not breached.
+disclosedOn: "2026-07-06"
+occurred:
+  from: "2026-05-21"
+attackTypes: [data-breach, fraud]
+vector: social-engineering
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Klageschriften nennen 57.554 Betroffene. Die Kanzlei bestreitet,
+      dass es sich durchweg um Mandanten handelt.
+    en: >-
+      The complaints put the number of affected people at 57,554. The firm
+      disputes that all of them were clients.
+sources:
+  - title: "Blank Rome Hit With Suits Over Breach of Client Data"
+    publisher: "Bloomberg Law"
+    url: https://news.bloomberglaw.com/business-and-practice/blank-rome-sued-over-breach-exposing-data-of-over-57-000-people
+    kind: media
+    publishedOn: "2026-07-06"
+    accessedOn: "2026-12-29"
+  - title: "A Blank Rome hack compromised thousands of clients' private information, lawsuits say"
+    publisher: "The Philadelphia Inquirer"
+    url: https://www.inquirer.com/business/law/blank-rome-cybersecurity-breach-hack-lawsuits-20260707.html
+    kind: media
+    publishedOn: "2026-07-07"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

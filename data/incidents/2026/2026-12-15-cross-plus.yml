@@ -1,0 +1,48 @@
+id: 2026-12-15-cross-plus
+organization: cross-plus
+title:
+  de: "Unbefugte Logins im Onlineshop des Modeanbieters Cross Plus"
+  en: "Unauthorized logins at the online store of fashion company Cross Plus"
+summary:
+  de: >-
+    Der japanische Damenmodeanbieter Cross Plus teilte am 15. Dezember 2026
+    mit, dass Kundendaten seines Onlineshops abgeflossen sein könnten.
+    Angreifer nutzten nach Angaben des Unternehmens eine Schwachstelle, um
+    an Kunden gerichtete E-Mails zu lesen, setzten darüber Passwörter zurück
+    und meldeten sich in Kundenkonten an. Der unbefugte Zugriff erfolgte am
+    8. und 9. Dezember.
+  en: >-
+    Japanese women's fashion company Cross Plus announced on 15 December
+    2026 that customer data from its online store may have leaked. According
+    to the company, attackers exploited a vulnerability to read emails
+    addressed to customers, used them to reset passwords and logged in to
+    customer accounts. The unauthorized access took place on 8 and 9
+    December.
+disclosedOn: "2026-12-15"
+occurred:
+  from: "2026-12-08"
+  to: "2026-12-09"
+attackTypes: [account-takeover, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Bei den 89.040 Personen, deren Daten abgeflossen sein könnten, handelt
+      es sich um Kunden und Beschäftigte; bei den meisten geht es nur um
+      E-Mail-Adressen. In angemeldeten Konten waren unter anderem Name,
+      Anschrift, Bestellhistorie und die letzten vier Ziffern der
+      Kreditkarte einsehbar.
+    en: >-
+      The 89,040 people whose data may have leaked include customers and
+      employees; for most of them only email addresses are concerned.
+      Logged-in accounts showed, among other things, name, address, order
+      history and the last four digits of the credit card.
+sources:
+  - title: "顧客宛てメール内容が閲覧されパスワード不正変更。クロスプラスのECサイトで発生した不正アクセス手口と遮断対応"
+    publisher: "ネットショップ担当者フォーラム"
+    url: https://netshop.impress.co.jp/n/2026/12/17/17217
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

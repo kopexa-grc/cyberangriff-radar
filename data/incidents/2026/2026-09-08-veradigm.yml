@@ -1,0 +1,49 @@
+id: 2026-09-08-veradigm
+organization: veradigm
+title:
+  de: "Patientendaten über Zugangsdaten eines Dienstleisters bei Veradigm heruntergeladen"
+  en: "Patient data downloaded from Veradigm using a vendor's credentials"
+summary:
+  de: >-
+    Das US-Unternehmen Veradigm, ein Anbieter von Gesundheitssoftware,
+    informierte am 8. September 2026 die Börsenaufsicht SEC über einen
+    Vorfall bei einem Dienstleister. Ein Unbefugter erlangte in dessen
+    Umgebung Zugangsdaten zu einer Programmierschnittstelle von Veradigm und
+    lud damit Kopien von Patientendaten herunter, teils einschließlich
+    Sozialversicherungsnummern. Medizinische Daten waren nach Angaben des
+    Unternehmens nicht betroffen.
+  en: >-
+    Veradigm, a US provider of healthcare software, informed the Securities
+    and Exchange Commission on 8 September 2026 of an incident at a
+    third-party vendor. An unauthorized party obtained credentials for a
+    Veradigm application programming interface from the vendor's environment
+    and used them to download copies of patient data, in some instances
+    including Social Security numbers. According to the company, no medical
+    data was involved.
+disclosedOn: "2026-09-08"
+attackTypes: [data-breach, supply-chain, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Ransomware-Gruppe The Gentlemen beansprucht den Angriff für sich;
+      Veradigm nennt keinen Angreifer und keine Zahl der Betroffenen.
+    en: >-
+      The ransomware group The Gentlemen has claimed the attack; Veradigm
+      names no attacker and no number of people affected.
+sources:
+  - title: "Form 8-K, Veradigm Inc."
+    publisher: "SEC"
+    url: https://www.sec.gov/Archives/edgar/data/0001124804/000119312526385249/mdrx-20260908.htm
+    kind: organization
+    publishedOn: "2026-09-08"
+    accessedOn: "2026-12-29"
+  - title: "Veradigm warns of patient data breach after ransomware gang claims attack"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/veradigm-discloses-patient-data-breach-after-gentlemen-gang-claims-attack/
+    kind: media
+    publishedOn: "2026-09-09"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

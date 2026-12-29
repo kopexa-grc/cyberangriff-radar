@@ -1,0 +1,46 @@
+id: 2026-07-11-jscrambler
+organization: jscrambler
+title:
+  de: "Schadhafte Versionen des npm-Pakets von Jscrambler veröffentlicht"
+  en: "Malicious versions of Jscrambler's npm package published"
+summary:
+  de: >-
+    Unbekannte haben ab dem 11. Juli 2026 mit Zugangsdaten zur
+    Veröffentlichung auf npm manipulierte Versionen des Pakets von
+    Jscrambler eingestellt. Diese installierten eine Schadsoftware, die
+    Zugangsdaten und Geheimnisse auf Entwicklerrechnern ausliest. Jscrambler
+    hat die Zugangsdaten nach eigenen Angaben widerrufen und saubere
+    Versionen bereitgestellt.
+  en: >-
+    Starting on 11 July 2026, an attacker used an npm publishing credential
+    to release tampered versions of Jscrambler's package. They installed
+    malware that harvests credentials and secrets from developer machines.
+    Jscrambler says it has revoked the credentials and released clean
+    versions.
+disclosedOn: "2026-07-11"
+occurred:
+  from: "2026-07-11"
+attackTypes: [supply-chain, malware]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      Laut Jscrambler wurden die schadhaften Versionen 1.479-mal
+      heruntergeladen.
+    en: >-
+      According to Jscrambler, the malicious versions were downloaded 1,479
+      times.
+sources:
+  - title: "Compromised jscrambler 8.14.0 npm Release Drops Rust Infostealer During Install"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/07/compromised-jscrambler-8140-npm-release.html
+    kind: media
+    accessedOn: "2026-12-29"
+  - title: "Multiple Jscrambler Packages Impacted by Supply Chain Attack"
+    publisher: "SecurityWeek"
+    url: https://securityweek.com/multiple-jscrambler-packages-impacted-by-supply-chain-attack
+    kind: media
+    publishedOn: "2026-07-14"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

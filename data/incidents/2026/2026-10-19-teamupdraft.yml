@@ -1,0 +1,55 @@
+id: 2026-10-19-teamupdraft
+organization: teamupdraft
+title:
+  de: "Kundendatenbank von TeamUpdraft gestohlen, WordPress-Seiten mit Backdoors versehen"
+  en: "TeamUpdraft customer database stolen, WordPress sites backdoored"
+summary:
+  de: >-
+    TeamUpdraft, Anbieter von WordPress-Plugins wie UpdraftPlus, meldete am
+    19. Oktober 2026 einen unbefugten Zugriff auf teamupdraft.com. Nach
+    Angaben des Unternehmens übernahm ein Angreifer ein Administratorkonto
+    und lud am 18. Oktober eine Kopie der Kundendatenbank herunter. Laut
+    Patchstack wurden mit gestohlenen UpdraftCentral-Schlüsseln
+    Backdoor-Plugins auf verbundenen WordPress-Seiten installiert.
+  en: >-
+    TeamUpdraft, a provider of WordPress plugins such as UpdraftPlus,
+    reported unauthorized access to teamupdraft.com on 19 October 2026.
+    According to the company, an attacker took over an administrator account
+    and downloaded a copy of the customer database on 18 October. According
+    to Patchstack, stolen UpdraftCentral keys were used to install backdoor
+    plugins on connected WordPress sites.
+disclosedOn: "2026-10-19"
+occurred:
+  from: "2026-10-16"
+  to: "2026-10-18"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut BleepingComputer könnten schätzungsweise rund 400.000 Websites
+      dem Angriff ausgesetzt gewesen sein.
+    en: >-
+      According to BleepingComputer, an estimated 400,000 or so websites may
+      have been exposed to the attack.
+sources:
+  - title: "TeamUpdraft security incident: What customers need to know"
+    publisher: "TeamUpdraft"
+    url: https://teamupdraft.com/blog/security-incident-october-2026/
+    kind: organization
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-29"
+  - title: "Stolen UpdraftCentral Keys Are Backdooring WordPress Sites"
+    publisher: "Patchstack"
+    url: https://patchstack.com/articles/updraftcentral-key-compromise-wordpress-backdoors/
+    kind: researcher
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-29"
+  - title: "Stolen UpdraftCentral keys used to backdoor WordPress sites"
+    publisher: "BleepingComputer"
+    url: https://bleepingcomputer.com/news/security/stolen-updraftcentral-keys-used-to-backdoor-wordpress-sites/
+    kind: media
+    publishedOn: "2026-10-20"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

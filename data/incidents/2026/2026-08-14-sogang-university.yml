@@ -1,0 +1,45 @@
+id: 2026-08-14-sogang-university
+organization: sogang-university
+title:
+  de: "Datenabfluss bei der südkoreanischen Sogang University"
+  en: "Data leak at South Korea's Sogang University"
+summary:
+  de: >-
+    Bei der Sogang University in Südkorea sind nach Angaben der Hochschule
+    durch einen Angriff von außen Daten von Studierenden, Ehemaligen und
+    Beschäftigten abgeflossen. Die Universität informierte am 14. August
+    2026 darüber. Sie sperrte die angreifende IP-Adresse, schränkte den
+    betroffenen Dienst ein und trennte das Netzwerk.
+  en: >-
+    South Korea's Sogang University says data of students, alumni and staff
+    was leaked in an outside cyberattack. The university informed those
+    concerned on August 14, 2026. It blocked the attacking IP address,
+    restricted the affected service and separated the network.
+disclosedOn: "2026-08-14"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind rund 180.000 Personen mit Matrikel- oder
+      Personalnummern, Namen, Zugehörigkeiten, E-Mail-Adressen, Mobilnummern
+      und verschlüsselten Passwörtern.
+    en: >-
+      About 180,000 people are affected, with student or staff ID numbers,
+      names, affiliations, email addresses, mobile numbers and encrypted
+      passwords.
+sources:
+  - title: "Sogang University data breach exposes information of 180,000 students and staff"
+    publisher: "Korea JoongAng Daily"
+    url: https://www.koreajoongangdaily.com/korea/sogang-university-data-breach-exposes-180000-student-staff-accounts/12826401
+    kind: media
+    publishedOn: "2026-08-15"
+    accessedOn: "2026-12-29"
+  - title: "Sogang University hit by personal information breach of 180,000"
+    publisher: "The Korea Herald"
+    url: https://koreaherald.com/article/10842345
+    kind: media
+    publishedOn: "2026-08-15"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

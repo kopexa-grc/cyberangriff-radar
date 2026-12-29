@@ -1,0 +1,56 @@
+id: 2026-09-02-dropbox
+organization: dropbox
+title:
+  de: "Unbefugter Zugriff auf Dropbox-Konten über die Anmeldung mit Lenovo ID"
+  en: "Unauthorized access to Dropbox accounts via Lenovo ID sign-in"
+summary:
+  de: >-
+    Beim Cloudspeicher-Anbieter Dropbox hat sich ein Unbefugter nach Angaben
+    des Unternehmens zwischen dem 4. und 21. August 2026 Zugang zu
+    Nutzerkonten verschafft. Wegen eines Problems bei der
+    E-Mail-Verifizierung von Lenovo konnte er Lenovo IDs auf fremde
+    E-Mail-Adressen registrieren und sich damit ohne Passwort in die
+    zugehörigen Dropbox-Konten einloggen. Dropbox beendete alle über Lenovo
+    ID angemeldeten Sitzungen und verlangt bei dieser Anmeldung nun
+    zusätzlich das Dropbox-Passwort.
+  en: >-
+    At the cloud storage provider Dropbox, an unauthorized party gained
+    access to user accounts between 4 and 21 August 2026, according to the
+    company. Because of an issue with Lenovo's email verification, the party
+    could register Lenovo IDs under other people's email addresses and use
+    them to log into the associated Dropbox accounts without a password.
+    Dropbox expired all sessions authenticated through Lenovo ID and now
+    additionally requires the Dropbox password for this sign-in.
+disclosedOn: "2026-09-02"
+occurred:
+  from: "2026-08-04"
+  to: "2026-08-21"
+attackTypes: [account-takeover, unauthorized-access, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Berichten zufolge waren rund 5.000 Konten betroffen; aus rund 1.500
+      davon wurden Dateien angesehen oder heruntergeladen.
+    en: >-
+      According to reports, around 5,000 accounts were affected; files were
+      viewed or downloaded from around 1,500 of them.
+related:
+  - organization: lenovo
+    role: supplier
+sources:
+  - title: "Dropbox accounts breached through Lenovo email verification flaw"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/dropbox-accounts-breached-through-lenovo-email-verification-flaw/
+    kind: media
+    publishedOn: "2026-09-02"
+    accessedOn: "2026-12-29"
+  - title: "Everything we know about the Dropbox breach so far"
+    publisher: "IT Pro"
+    url: https://www.itpro.com/security/data-breaches/everything-we-know-about-the-dropbox-breach-so-far
+    kind: media
+    publishedOn: "2026-09-03"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,50 @@
+id: 2026-12-22-metlifecare
+organization: metlifecare
+title:
+  de: "Unbefugter Zugriff auf ein Mitarbeiterkonto bei Metlifecare"
+  en: "Unauthorized access to an employee account at Metlifecare"
+summary:
+  de: >-
+    Beim neuseeländischen Betreiber von Seniorenwohnanlagen und
+    Pflegeeinrichtungen Metlifecare griffen Unbefugte am 18. Dezember 2026
+    auf das digitale Konto einer beschäftigten Person zu. Nach Angaben des
+    Unternehmens wurden Dateien kopiert, von denen einige Namen und
+    begrenzte Kontaktdaten von Bewohnern, Beschäftigten und Lieferanten
+    enthielten. Die zentralen Bewohner- und Pflegesysteme waren nicht
+    betroffen.
+  en: >-
+    At Metlifecare, a New Zealand operator of retirement villages and aged
+    care facilities, unauthorized access to an individual employee's digital
+    account occurred on 18 December 2026. According to the company, files
+    were copied, some of which included names and limited contact details of
+    residents, staff and suppliers. Core resident and care systems were not
+    accessed.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-12-18"
+attackTypes: [data-breach, account-takeover]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Nach bisheriger Prüfung handelt es sich laut Unternehmen überwiegend
+      um Schulungsunterlagen sowie Dokumente zu Immobilien und Bau.
+    en: >-
+      According to the company's review so far, the files were predominantly
+      training materials and documents relating to property and
+      construction.
+sources:
+  - title: "FMG Reveals 13,242 Files Accessed in Cyber Attack"
+    publisher: "Archyde"
+    url: https://www.archyde.com/fmg-reveals-13-242-files-accessed-cyber-attack-breach/
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-29"
+  - title: "Metlifecare Data Breach – What We Know So Far"
+    publisher: "UpGuard"
+    url: https://www.upguard.com/news/metlifecare-data-breach-2026-12-22
+    kind: researcher
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

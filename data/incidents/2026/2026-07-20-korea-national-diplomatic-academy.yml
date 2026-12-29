@@ -1,0 +1,64 @@
+id: 2026-07-20-korea-national-diplomatic-academy
+organization: korea-national-diplomatic-academy
+title:
+  de: "Datenabfluss bei Südkoreas Diplomatenakademie nach Hackerangriff"
+  en: "Data leak at South Korea's diplomatic academy after hack"
+summary:
+  de: >-
+    Unbekannte haben das Online-Lernsystem der Korea National Diplomatic
+    Academy, einer Einrichtung des südkoreanischen Außenministeriums,
+    kompromittiert. Nach Angaben des Ministeriums vom 20. Juli 2026 nutzten
+    sie eine Zero-Day-Schwachstelle und hatten von April oder Mai 2025 bis
+    Februar 2026 Zugriff auf den Server. Abgeflossen sind demnach unter
+    anderem Namen, Benutzerkennungen, E-Mail-Adressen und verschlüsselte
+    Passwörter von Diplomaten und Ministeriumspersonal.
+  en: >-
+    Unidentified attackers compromised the online education system of the
+    Korea National Diplomatic Academy, an institution of South Korea's
+    foreign ministry. According to the ministry on 20 July 2026, they
+    exploited a zero-day vulnerability and had access to the server from
+    April or May 2025 until February 2026. Leaked data includes names, user
+    IDs, email addresses and encrypted passwords of diplomats and ministry
+    staff.
+disclosedOn: "2026-07-20"
+occurred:
+  from: "2025-04"
+  to: "2026-02"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das System enthielt laut Berichten rund 10.000 Datensätze. Die
+      Behörden haben den Angriff niemandem zugeordnet.
+    en: >-
+      According to reports, the system held about 10,000 records.
+      Authorities have not attributed the attack.
+sources:
+  - title: "The Foreign Ministry's Affiliated Agency Didn't Know It Had Been Hacked for 9 Months"
+    publisher: "Financial News"
+    url: https://en.fnnews.com/news/202607201619214246
+    kind: media
+    publishedOn: "2026-07-20"
+    accessedOn: "2026-12-29"
+  - title: "South Korea probes diplomatic academy hack, eyes possible North Korea link"
+    publisher: "The Star (Reuters)"
+    url: https://www.thestar.com.my/news/world/2026/07/21/south-korea-probes-diplomatic-academy-hack-eyes-possible-north-korea-link
+    kind: media
+    publishedOn: "2026-07-21"
+    accessedOn: "2026-12-29"
+  - title: "Months-long breach exposes South Korean diplomats' personal data"
+    publisher: "Help Net Security"
+    url: https://www.helpnetsecurity.com/2026/07/23/south-korea-diplomatic-academy-data-breach/
+    kind: media
+    publishedOn: "2026-07-23"
+    accessedOn: "2026-12-29"
+  - title: "Foreign ministry plans to change diplomats' email addresses after data breach"
+    publisher: "Yonhap"
+    url: https://en.yna.co.kr/view/AEN20260723011200315
+    kind: media
+    publishedOn: "2026-07-23"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

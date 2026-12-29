@@ -1,0 +1,62 @@
+id: 2026-08-13-shipmonk
+organization: shipmonk
+title:
+  de: "Unbefugter Zugriff auf Bestelldaten von Trezor-Kunden beim Versanddienstleister ShipMonk"
+  en: "Unauthorized access to Trezor customer order data at fulfilment provider ShipMonk"
+summary:
+  de: >-
+    Der Hersteller von Krypto-Hardware-Wallets Trezor teilte am 13. August
+    2026 mit, dass es beim Versanddienstleister ShipMonk einen unbefugten
+    Zugriff auf Systeme mit Kundendaten gegeben habe, über den ShipMonk ihn
+    am 10. August informiert hatte. Betroffen waren Namen, E-Mail-Adressen,
+    Telefonnummern und Lieferadressen beziehungsweise Orte. Am 4. September
+    ergänzte Trezor, dass auch Bestelldaten aus den Jahren 2019 bis 2021
+    betroffen seien, deren Löschung ShipMonk schriftlich bestätigt habe.
+  en: >-
+    Trezor, a maker of crypto hardware wallets, said on 13 August 2026 that
+    there had been unauthorized access to systems holding customer data at
+    its fulfilment provider ShipMonk, which had informed it on 10 August.
+    Names, email addresses, phone numbers and shipping addresses or cities
+    were affected. On 4 September Trezor added that order data from 2019 to
+    2021 was also affected, although ShipMonk had confirmed in writing that
+    it had been deleted.
+disclosedOn: "2026-08-13"
+attackTypes: [supply-chain, data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Trezor nennt 11.742 Kunden mit vollständig und 1.947 mit teilweise
+      offengelegten Daten sowie rund 67.000 weitere US-Kunden. Laut
+      BleepingComputer nutzten die Angreifer nach den Benachrichtigungen
+      eine Schwachstelle in der Analyseplattform Metabase aus. Die eigenen
+      Systeme von Trezor waren nach dessen Angaben nicht betroffen.
+    en: >-
+      Trezor cites 11,742 customers with fully exposed and 1,947 with
+      partially exposed data, plus around 67,000 additional US customers.
+      According to BleepingComputer, notification emails said the attackers
+      exploited a vulnerability in the analytics platform Metabase. Trezor
+      says its own systems were not affected.
+related:
+  - organization: trezor
+    role: customer
+sources:
+  - title: "Recent customer data exposed in shipping provider incident"
+    publisher: "Trezor"
+    url: https://trezor.io/blog/news/recent-customer-data-exposed-in-shipping-provider-incident
+    kind: related-party
+    accessedOn: "2026-12-29"
+  - title: "Trezor data breach impact now reaches 81,000 customers"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/trezor-data-breach-impact-now-reaches-81-000-customers/
+    kind: media
+    publishedOn: "2026-09-07"
+    accessedOn: "2026-12-29"
+  - title: "Trezor Says ShipMonk Breach Exposed 67,000 U.S. Customers' Data It Said Was Deleted"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/09/trezor-says-shipmonk-breach-exposed.html
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

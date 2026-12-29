@@ -1,0 +1,41 @@
+id: 2026-11-21-together-ai
+organization: together-ai
+title:
+  de: "Abruf gespeicherter Prompt-Stichproben bei Together AI"
+  en: "Download of stored prompt samples at Together AI"
+summary:
+  de: >-
+    Beim KI-Anbieter Together AI hat ein Unbefugter nach Angaben des
+    Unternehmens gespeicherte Prompt-Stichproben aus seinem Inferenzdienst
+    heruntergeladen. Ein KI-Programmieragent hatte zuvor Zugangsdaten zu
+    einem privaten Repository in einem öffentlichen Code-Repository
+    veröffentlicht. Die Stichproben stammen aus Anfragen vom Juni und Juli
+    2026; Together AI informierte darüber am 21. November 2026.
+  en: >-
+    At AI provider Together AI, an unauthorized party downloaded stored
+    prompt samples from its inference service, the company said. An AI
+    coding agent had previously committed a credential for a private
+    repository to a public code repository. The samples come from requests
+    made in June and July 2026; Together AI disclosed this on 21 November
+    2026.
+disclosedOn: "2026-11-21"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Ob sensible personenbezogene Daten oder andere Kundendaten betroffen
+      sind, prüft das Unternehmen noch.
+    en: >-
+      The company is still reviewing whether sensitive personal information
+      or other customer data was exposed.
+sources:
+  - title: "Security event: Prompt leakage for requests in June and July of 2026"
+    publisher: "Together AI"
+    url: https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026
+    kind: organization
+    publishedOn: "2026-11-21"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

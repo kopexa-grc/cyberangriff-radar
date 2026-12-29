@@ -1,0 +1,52 @@
+id: 2026-09-01-idscan
+organization: idscan
+title:
+  de: "Unbefugter Zugriff auf Ausweisdaten beim Prüfdienstleister IDScan.net"
+  en: "Unauthorized access to identity document data at IDScan.net"
+summary:
+  de: >-
+    Am 1. September 2026 berichtete der Journalist Brian Krebs über eine
+    Datenpanne beim US-Ausweisprüfdienst IDScan.net aus Louisiana. Das
+    Unternehmen erklärte in einem Hinweis vom 4. September, ein Unbefugter
+    habe möglicherweise auf in seiner Cloud gespeicherte Kundendaten
+    zugegriffen oder sie kopiert, darunter Namen sowie Führerschein- und
+    andere Ausweisnummern. TechCrunch berichtete am 10. September, das
+    Unternehmen habe den Diebstahl von Führerscheindaten bestätigt.
+  en: >-
+    On 1 September 2026 journalist Brian Krebs reported a data breach at
+    IDScan.net, a Louisiana-based US identity document verification service.
+    In a notice dated 4 September the company said an unauthorized third
+    party may have accessed or copied customer information stored in its
+    cloud, including names and driver's license and other ID numbers.
+    TechCrunch reported on 10 September that the company had confirmed the
+    theft of driver's license data.
+disclosedOn: "2026-09-01"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Ein Angebot im Darknet bewarb mehr als 153 Millionen
+      Führerscheinscans. IDScan hat keine Zahl der Betroffenen genannt; laut
+      TechCrunch gibt das Unternehmen an, über 150 Millionen
+      Führerscheindatensätze zu speichern.
+    en: >-
+      A dark web service advertised more than 153 million driver's license
+      scans. IDScan has not given a number of people affected; according to
+      TechCrunch, the company states that it holds over 150 million driver's
+      license records.
+sources:
+  - title: "ID verification giant IDScan confirms data breach with more than 150 million driver’s licenses stolen"
+    publisher: "TechCrunch"
+    url: https://techcrunch.com/2026/09/10/id-verification-giant-idscan-confirms-data-breach-with-more-than-150-million-drivers-licenses-stolen/
+    kind: media
+    publishedOn: "2026-09-10"
+    accessedOn: "2026-12-29"
+  - title: "IDScan confirms breach tied to 153 million stolen driver’s licenses"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/idscan-confirms-breach-tied-to-153-million-stolen-drivers-licenses/
+    kind: media
+    publishedOn: "2026-09-10"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

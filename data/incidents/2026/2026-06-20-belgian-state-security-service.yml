@@ -1,0 +1,54 @@
+id: 2026-06-20-belgian-state-security-service
+organization: belgian-state-security-service
+title:
+  de: "Cyberangriff auf Belgiens Staatssicherheit über Ivanti-Schwachstelle"
+  en: "Cyberattack on Belgian State Security via Ivanti flaw"
+summary:
+  de: >-
+    Der belgische Nachrichtendienst Staatssicherheit (VSSE) wurde
+    Medienberichten vom Juni 2026 zufolge zwischen Mai 2025 und Frühjahr
+    2026 Opfer eines Cyberangriffs. Die Angreifer nutzten Schwachstellen in
+    der Mobilgeräteverwaltung von Ivanti und erhielten Zugriff auf Namen,
+    Telefonnummern und E-Mail-Adressen von Beschäftigten. Systeme mit
+    Verschlusssachen waren den Berichten zufolge nicht betroffen; der Dienst
+    äußerte sich nicht.
+  en: >-
+    According to media reports from June 2026, Belgium's State Security
+    Service (VSSE) was hit by a cyberattack between May 2025 and spring
+    2026. The attackers exploited flaws in Ivanti's mobile device management
+    software and gained access to employees' names, phone numbers and email
+    addresses. According to the reports, classified systems were not
+    affected; the service did not comment.
+disclosedOn: "2026-06-20"
+occurred:
+  from: "2025-05"
+  to: "2026"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Ob die Daten abgezogen wurden, ist nicht gesichert.
+    en: >-
+      It has not been established whether the data was taken.
+sources:
+  - title: "Staatsveiligheid slachtoffer van cyberaanval: mogelijk gegevens van agenten gestolen"
+    publisher: "VRT NWS"
+    url: https://www.vrt.be/vrtnws/nl/2026/06/20/staatsveiligheid-cyberaanval/
+    kind: media
+    publishedOn: "2026-06-20"
+    accessedOn: "2026-12-29"
+  - title: "Belgian State Security hit by Ivanti data breach"
+    publisher: "Techzine"
+    url: https://www.techzine.eu/news/security/142341/belgian-state-security-hit-by-ivanti-data-breach/
+    kind: media
+    publishedOn: "2026-06-22"
+    accessedOn: "2026-12-29"
+  - title: "Belgian State Security Service hit by data breach"
+    publisher: "ITdaily"
+    url: https://itdaily.com/news/security/belgian-state-security-service-hit-by-data-breach/
+    kind: media
+    publishedOn: "2026-06-22"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

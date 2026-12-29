@@ -1,0 +1,47 @@
+id: 2026-07-15-suno
+organization: suno
+title:
+  de: "Datendiebstahl beim KI-Musikdienst Suno"
+  en: "Data theft at AI music service Suno"
+summary:
+  de: >-
+    Im Juli 2026 wurde bekannt, dass ein Hacker beim US-KI-Musikdienst Suno
+    Quellcode und Kundendaten erbeutet hatte. Suno bestätigte einen
+    begrenzten Sicherheitsvorfall, der im November 2025 festgestellt worden
+    sei, und erklärte, sensible personenbezogene Daten seien nicht
+    betroffen. Nach Angaben von Have I Been Pwned enthalten die Daten mehr
+    als 55 Millionen eindeutige E-Mail-Adressen sowie teils Telefonnummern
+    und Zahlungsinformationen.
+  en: >-
+    In July 2026 it became known that a hacker had obtained source code and
+    customer data from the US AI music service Suno. Suno confirmed a
+    limited security incident identified in November 2025 and said no
+    sensitive personal information had been compromised. According to Have I
+    Been Pwned, the data contains over 55 million unique email addresses and
+    in some cases phone numbers and payment details.
+disclosedOn: "2026-07-15"
+occurred:
+  from: "2025-11"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "A Hacker Accessed Suno Source Code That Reportedly Details How The Company Scraped Millions Of Songs"
+    publisher: "Engadget"
+    url: https://engadget.com/2215772/a-hacker-accessed-suno-source-code-that-reportedly-details-how-the-company-scraped-millions-of-songs
+    kind: media
+    publishedOn: "2026-07-15"
+    accessedOn: "2026-12-29"
+  - title: "AI music generator Suno breach affects 55M users, per Have I Been Pwned"
+    publisher: "TechCrunch"
+    url: https://techcrunch.com/?p=3144712
+    kind: media
+    publishedOn: "2026-07-21"
+    accessedOn: "2026-12-29"
+  - title: "Have I Been Pwned: Suno Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Suno
+    kind: researcher
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

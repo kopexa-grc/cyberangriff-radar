@@ -1,0 +1,41 @@
+id: 2026-12-17-dsac
+organization: dsac
+title:
+  de: "Cyberangriff auf das französische Drohnenportal AlphaTango"
+  en: "Cyberattack on French drone portal AlphaTango"
+summary:
+  de: >-
+    Am 17. Dezember 2026 veröffentlichte eine Gruppe Daten aus AlphaTango,
+    dem Portal der französischen Zivilluftfahrtbehörde für Drohnennutzer.
+    Die Direktion für Flugsicherheit (DSAC) bestätigte laut FrenchBreaches
+    in einer Mitteilung an Betroffene, dass das Portal angegriffen und
+    personenbezogene Daten abgezogen wurden. Offengelegt sein können Angaben
+    zu Betreibern, Drohnen und Flugmeldungen.
+  en: >-
+    On 17 December 2026 a group published data from AlphaTango, the French
+    civil aviation authority's portal for drone users. According to
+    FrenchBreaches, the aviation safety directorate (DSAC) confirmed in a
+    notification to those affected that the portal had been attacked and
+    personal data extracted. Details of operators, drones and flight
+    declarations may have been exposed.
+disclosedOn: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      FrenchBreaches zählte in den veröffentlichten Dateien mehr als 1,7
+      Millionen Datensätze; eine amtliche Zahl der Betroffenen gibt es
+      nicht.
+    en: >-
+      FrenchBreaches counted more than 1.7 million records in the published
+      files; there is no official number of people affected.
+sources:
+  - title: "AlphaTango piraté : la DGAC confirme la fuite de données"
+    publisher: "FrenchBreaches"
+    url: https://frenchbreaches.com/alertes/alphatango-dgac-cyberattaque-fuite-donnees-drones-mxrubt1lq6xxd4sfzd
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

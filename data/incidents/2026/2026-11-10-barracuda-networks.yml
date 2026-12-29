@@ -1,0 +1,50 @@
+id: 2026-11-10-barracuda-networks
+organization: barracuda-networks
+title:
+  de: "Angreifer dringt mit altem Zugangsschlüssel in Cloud-Konten von Barracuda ein"
+  en: "Attacker uses old access key to get into Barracuda cloud accounts"
+summary:
+  de: >-
+    Der US-Sicherheitsanbieter Barracuda informierte am 10. November 2026
+    über einen Einbruch in Teile seiner Cloud-Umgebung am 1. und 2.
+    November. Nach Angaben des Unternehmens nutzte der Angreifer einen
+    gültigen Schlüssel, den ein früher beauftragter Dienstleister erhalten
+    hatte und der nicht deaktiviert worden war. Dabei setzte er das
+    KI-gestützte Werkzeug ARTEX ein.
+  en: >-
+    The US security company Barracuda reported on 10 November 2026 an
+    intrusion into parts of its cloud environment on 1 and 2 November.
+    According to the company, the attacker used a valid key that had been
+    given to a vendor for an earlier project and had not been retired. The
+    attacker used the AI-driven tool ARTEX.
+disclosedOn: "2026-11-10"
+occurred:
+  from: "2026-11-01"
+  to: "2026-11-02"
+attackTypes: [unauthorized-access, supply-chain]
+vector: stolen-credentials
+status: confirmed
+impact:
+  note:
+    de: >-
+      Betroffen waren etwa 10 Cloud-Konten. Ein System mit
+      Integrationszugangsdaten von XDR-Kunden wurde erreicht; Hinweise auf
+      Zugriff oder Diebstahl dieser Daten fand Barracuda nicht.
+    en: >-
+      About 10 cloud accounts were affected. The attacker reached a system
+      storing XDR customers' integration credentials; Barracuda found no
+      evidence that they were accessed or stolen.
+sources:
+  - title: "Forty-four hours: Anatomy of a machine-speed intrusion"
+    publisher: "Barracuda Blog"
+    url: https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion
+    kind: organization
+    publishedOn: "2026-11-11"
+    accessedOn: "2026-12-29"
+  - title: "Barracuda links cloud breach to ARTEX AI-powered cyberattack"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/
+    kind: media
+    publishedOn: "2026-11-16"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

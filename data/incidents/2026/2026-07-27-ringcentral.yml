@@ -1,0 +1,46 @@
+id: 2026-07-27-ringcentral
+organization: ringcentral
+title:
+  de: "Social-Engineering-Angriff auf RingCentral trifft Kundendaten"
+  en: "Social engineering attack on RingCentral affects customer data"
+summary:
+  de: >-
+    Der US-Anbieter für Unternehmenskommunikation RingCentral gab Ende Juli
+    2026 einen Social-Engineering-Angriff bekannt, der nach seinen Angaben
+    Daten eines begrenzten Teils der Kunden betraf. Die Gruppe ShinyHunters
+    reklamierte den Angriff für sich und veröffentlichte Daten. Nach Angaben
+    von Have I Been Pwned enthalten diese 1,6 Millionen eindeutige
+    E-Mail-Adressen sowie Namen, Anschriften und Telefonnummern.
+  en: >-
+    At the end of July 2026 the US business communications provider
+    RingCentral disclosed a social engineering attack that, it said,
+    affected data of a limited portion of customers. The ShinyHunters group
+    claimed the attack and published data. According to Have I Been Pwned,
+    it contains 1.6 million unique email addresses along with names,
+    physical addresses and phone numbers.
+disclosedOn: "2026-07-27"
+attackTypes: [data-breach]
+vector: social-engineering
+status: reported
+actor:
+  name: "ShinyHunters"
+  attributedBy: "BleepingComputer"
+sources:
+  - title: "RingCentral data breach exposed info of 1.6 million accounts"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/ringcentral-data-breach-exposed-info-of-16-million-accounts/
+    kind: media
+    publishedOn: "2026-08-14"
+    accessedOn: "2026-12-29"
+  - title: "1.6 Million Likely Impacted by RingCentral Data Breach"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/1-6-million-likely-impacted-by-ringcentral-data-breach/
+    kind: media
+    publishedOn: "2026-08-14"
+    accessedOn: "2026-12-29"
+  - title: "Have I Been Pwned: RingCentral Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/RingCentral
+    kind: researcher
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

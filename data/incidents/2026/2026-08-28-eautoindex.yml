@@ -1,0 +1,45 @@
+id: 2026-08-28-eautoindex
+organization: eautoindex
+title:
+  de: "Halterdaten aus fünf Schweizer Kantonen massenhaft über eAutoIndex abgerufen"
+  en: "Vehicle owner data of five Swiss cantons mass-harvested via eAutoIndex"
+summary:
+  de: >-
+    Über den eAutoIndex wurden Mitte August 2026 Daten von Fahrzeughaltenden
+    der Schweizer Kantone Aargau, Luzern, Schaffhausen, Waadt und Zug
+    automatisiert abgerufen. Dabei wurden nach Angaben der Kantone
+    Schutzmechanismen umgangen, die die Zahl der Abfragen beschränken.
+    Abgerufen wurden Kontrollschildnummer, Name und Adresse von Personen,
+    die ihre Daten nicht hatten sperren lassen. Die Betreiberin und der
+    Kanton Waadt erhielten danach Erpressungsversuche.
+  en: >-
+    In mid-August 2026, data of vehicle owners in the Swiss cantons of
+    Aargau, Lucerne, Schaffhausen, Vaud and Zug was harvested automatically
+    via the eAutoIndex. According to the cantons, safeguards limiting the
+    number of queries were bypassed. The data includes licence plate number,
+    name and address of people who had not blocked their data. The operator
+    and the canton of Vaud subsequently received extortion attempts.
+disclosedOn: "2026-08-28"
+occurred:
+  from: "2026-08"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die abgerufenen Angaben sind laut den Kantonen einzeln öffentlich
+      zugänglich, gesperrte Daten waren nicht betroffen. Der Abruf erfolgte
+      über eine technische Schnittstelle. Eine Zahl der Betroffenen ist
+      nicht genannt.
+    en: >-
+      According to the cantons, the records are individually public and
+      blocked data was not affected. The harvesting took place through a
+      technical interface. The number of people affected is not given.
+sources:
+  - title: "Abfluss von Fahrzeughalterdaten: Kantone warnen vor möglichen Betrugsversuchen"
+    publisher: "Kanton Zug"
+    url: https://zg.ch/de/news/2026/August/Datenabfluss-Autoindex
+    kind: authority
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

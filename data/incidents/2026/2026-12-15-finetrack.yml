@@ -1,0 +1,29 @@
+id: 2026-12-15-finetrack
+organization: finetrack
+title:
+  de: "Diebstahl einer Medienverteilerliste von der Website von finetrack"
+  en: "Media mailing list stolen from finetrack's website"
+summary:
+  de: >-
+    Das japanische Unternehmen finetrack teilte am 15. Dezember 2026 mit,
+    dass Unbefugte Dateien von seiner Marken-Website heruntergeladen haben.
+    Darunter war eine Mailingliste mit Medienkontakten aus dem Jahr 2016.
+    Der Serverbetreiber hatte am 1. Dezember auffällige Zugriffe gemeldet.
+  en: >-
+    Japanese company finetrack announced on 15 December 2026 that
+    unauthorized parties had downloaded files from its brand website. They
+    included a mailing list of media contacts from 2016. The server
+    administrator had reported suspicious access on 1 December.
+disclosedOn: "2026-12-15"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "2016年当時のメディア関係者メーリングリストの情報が漏えい ～ finetrackブランドサイトに不正アクセス"
+    publisher: "ScanNetSecurity"
+    url: https://scan.netsecurity.ne.jp/article/2026/12/25/57164.html
+    kind: media
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

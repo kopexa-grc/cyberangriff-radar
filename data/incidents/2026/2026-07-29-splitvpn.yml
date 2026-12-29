@@ -1,0 +1,46 @@
+id: 2026-07-29-splitvpn
+organization: splitvpn
+title:
+  de: "Datenbank des Anbieters SplitVPN in Hackerforum verbreitet"
+  en: "SplitVPN database distributed on hacking forum"
+summary:
+  de: >-
+    Ende Juli 2026 verbreitete ein Unbekannter in einem Forum eine Datenbank
+    des russischen VPN-Dienstes SplitVPN, früher NotVPN. Das Unternehmen
+    erklärte gegenüber TechRadar, die Abonnementdaten seien echt, die
+    Tabelle mit Verbindungsprotokollen dagegen erfunden. Nach Angaben von
+    Have I Been Pwned sind rund 865.000 eindeutige E-Mail-Adressen,
+    IP-Adressen und teilweise Kartendaten betroffen.
+  en: >-
+    At the end of July 2026 an unknown actor distributed a database of the
+    Russian VPN service SplitVPN, formerly NotVPN, on a forum. The company
+    told TechRadar that the subscription data is authentic but the table of
+    connection logs is fabricated. According to Have I Been Pwned, about
+    865,000 unique email addresses, IP addresses and partial payment card
+    data are affected.
+disclosedOn: "2026-07-29"
+occurred:
+  from: "2026-07-21"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "VPN Breach Exposes 58 Million Connection Logs Despite \"No-Logs\" Claims"
+    publisher: "Security Affairs"
+    url: https://securityaffairs.com/196197/security/vpn-breach-exposes-58-million-connection-logs-despite-no-logs-claims.html
+    kind: media
+    publishedOn: "2026-07-29"
+    accessedOn: "2026-12-29"
+  - title: "This Russian VPN has been accused of breaching its no-log policy"
+    publisher: "TechRadar"
+    url: https://techradar.com/vpn/vpn-privacy-security/this-russian-vpn-has-been-accused-of-breaching-its-no-log-policy-heres-what-we-know
+    kind: media
+    publishedOn: "2026-08-07"
+    accessedOn: "2026-12-29"
+  - title: "Have I Been Pwned: SplitVPN Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/SplitVPN
+    kind: researcher
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

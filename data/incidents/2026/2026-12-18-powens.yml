@@ -1,0 +1,48 @@
+id: 2026-12-18-powens
+organization: powens
+title:
+  de: "Unbefugter Zugriff auf Zahlungsdaten beim Dienstleister Powens"
+  en: "Unauthorised access to payment data at provider Powens"
+summary:
+  de: >-
+    Beim französischen Zahlungstechnologie-Anbieter Powens wurde laut einer
+    Kundenmitteilung, über die FrenchBreaches am 18. Dezember 2026
+    berichtete, unbefugt auf Daten eines für die Kryptoplattform Paymium
+    betriebenen Zahlungsdienstes zugegriffen. Die Zugriffe erfolgten
+    zwischen dem 8. und 13. Oktober 2026 über ein missbrauchtes
+    API-Authentifizierungstoken und wurden am 9. Dezember entdeckt.
+    Betroffen sein können Namen, Zahlungsdaten und Beträge sowie die
+    Empfänger-IBANs von Paymium.
+  en: >-
+    According to a customer notification reported by FrenchBreaches on 18
+    December 2026, data of a payment service that French payment technology
+    provider Powens operates for the crypto platform Paymium was accessed
+    without authorisation. The access took place between 8 and 13 October
+    2026 using a misused API authentication token and was detected on 9
+    December. Names, payment dates and amounts as well as Paymium's
+    beneficiary IBANs may be affected.
+disclosedOn: "2026-12-18"
+occurred:
+  from: "2026-10-08"
+  to: "2026-10-13"
+attackTypes: [unauthorized-access, supply-chain]
+status: reported
+impact:
+  note:
+    de: >-
+      Ob Daten abgezogen oder verbreitet wurden, geht aus der Mitteilung
+      nicht hervor.
+    en: >-
+      The notification does not establish whether data was extracted or
+      distributed.
+related:
+  - organization: paymium
+    role: customer
+sources:
+  - title: "Paymium : des données de paiement exposées chez Powens"
+    publisher: "FrenchBreaches"
+    url: https://frenchbreaches.com/alertes/paymium-cyberattaque-powens-fuite-donnees-mxszvaprzmkcbjyn
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

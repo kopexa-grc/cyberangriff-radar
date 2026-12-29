@@ -1,0 +1,46 @@
+id: 2026-10-16-pensionskasse-stadt-zuerich
+organization: pensionskasse-stadt-zuerich
+title:
+  de: "Versichertendaten der Pensionskasse Stadt Zürich bei PK Softech entwendet"
+  en: "Zurich city pension fund member data stolen at PK Softech"
+summary:
+  de: >-
+    Beim Cyberangriff auf den Softwareanbieter PK Softech wurden nach
+    Angaben der Pensionskasse Stadt Zürich (PKZH) Personendaten ihrer
+    Versicherten entwendet. Das teilte sie am 16. Oktober 2026 mit. Die
+    Daten waren zur Vorbereitung eines für Anfang 2027 geplanten
+    Systemwechsels an PK Softech übermittelt worden. Vorsorgegelder und
+    Renten sind laut der PKZH nicht gefährdet.
+  en: >-
+    Personal data of members of the Zurich city pension fund (PKZH) was
+    stolen in the cyberattack on software provider PK Softech, the fund said
+    on 16 October 2026. The data had been sent to PK Softech to prepare a
+    system change planned for early 2027. The PKZH says pension assets and
+    pensions are not at risk.
+disclosedOn: "2026-10-16"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Welche Daten entwendet wurden, war noch nicht geklärt. Im
+      ungünstigsten Fall sind laut der PKZH unter anderem Name,
+      Geburtsdatum, AHV-Nummer, Adresse, versicherter Verdienst,
+      Vorsorgeguthaben und IBAN betroffen.
+    en: >-
+      It was not yet clear which data was stolen. In the worst case,
+      according to the PKZH, this includes name, date of birth, social
+      security number, address, insured salary, retirement savings and IBAN.
+related:
+  - organization: pk-softech
+    role: supplier
+sources:
+  - title: "Hackerangriff auf IT-Dienstleister zieht weitere Kreise"
+    publisher: "finews.ch"
+    url: https://www.finews.ch/news/finanzplatz/74026-hacker-daten-pensionskasse-stadt-zuerich
+    kind: media
+    publishedOn: "2026-10-16"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

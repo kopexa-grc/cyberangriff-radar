@@ -1,0 +1,48 @@
+id: 2026-11-04-shift-up
+organization: shift-up
+title:
+  de: "Schadsoftware über den PC-Launcher des Spiels NIKKE verteilt"
+  en: "Malware distributed through the PC launcher of the game NIKKE"
+summary:
+  de: >-
+    Beim Spiel Goddess of Victory: NIKKE des südkoreanischen Entwicklers
+    Shift Up wurden Skriptdateien des Windows-Launchers manipuliert. Der
+    Publisher Level Infinite teilte am 4. November 2026 mit, dass Dritte die
+    Dateien verändert haben könnten, und spielte Korrekturen ein. Über die
+    manipulierten Dateien wurde nach Berichten von BleepingComputer und
+    Malwarebytes Schadsoftware verteilt, die Daten stehlen und Rechner
+    fernsteuern kann.
+  en: >-
+    Script files of the Windows launcher for Goddess of Victory: NIKKE, a
+    game by South Korean developer Shift Up, were tampered with. Publisher
+    Level Infinite said on 4 November 2026 that third parties may have
+    modified the files and rolled out fixes. According to BleepingComputer
+    and Malwarebytes, the tampered files were used to distribute malware
+    capable of stealing data and remotely controlling computers.
+disclosedOn: "2026-11-04"
+attackTypes: [supply-chain, malware]
+status: reported
+impact:
+  note:
+    de: >-
+      Level Infinite datiert die Verteilung der Schadsoftware ab dem 30.
+      Oktober 2026; ein unabhängiger Forscher sieht Änderungen bereits ab
+      dem 27. September. Wie viele Rechner infiziert wurden, ist unklar.
+    en: >-
+      Level Infinite dates the distribution of the malware from 30 October
+      2026; an independent researcher sees changes as early as 27 September.
+      It is unclear how many computers were infected.
+sources:
+  - title: "NIKKE PC game launcher hacked to spread remote access, data-stealing malware"
+    publisher: "BleepingComputer"
+    url: https://bleepingcomputer.com/news/security/nikke-pc-game-launcher-hacked-to-spread-remote-access-data-stealing-malware
+    kind: media
+    publishedOn: "2026-11-04"
+    accessedOn: "2026-12-29"
+  - title: "NIKKE PC launcher compromise put players' passwords and personal files at risk"
+    publisher: "Malwarebytes"
+    url: https://www.malwarebytes.com/blog/news/2026/11/nikke-pc-launcher-compromise-put-players-passwords-and-personal-files-at-risk
+    kind: media
+    publishedOn: "2026-11-05"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

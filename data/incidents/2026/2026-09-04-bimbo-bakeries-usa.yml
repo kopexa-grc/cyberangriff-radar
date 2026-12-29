@@ -1,0 +1,47 @@
+id: 2026-09-04-bimbo-bakeries-usa
+organization: bimbo-bakeries-usa
+title:
+  de: "Datendiebstahl bei Bimbo Bakeries USA über Zero-Day-Lücke in Oracle E-Business Suite"
+  en: "Data theft at Bimbo Bakeries USA via Oracle E-Business Suite zero-day"
+summary:
+  de: >-
+    Der US-Backwarenhersteller Bimbo Bakeries USA meldete am 4. September
+    2026 bei der Generalstaatsanwaltschaft von Kalifornien einen
+    Datenschutzvorfall. Nach Angaben des Unternehmens hatten Unbefugte über
+    eine Zero-Day-Schwachstelle in der Oracle E-Business Suite Dateien
+    erlangt, was die Untersuchung am 6. Dezember 2025 feststellte. Erst am
+    19. August 2026 bestätigte das Unternehmen, dass eine der Dateien Namen
+    und Sozialversicherungsnummern enthielt.
+  en: >-
+    The US bakery company Bimbo Bakeries USA filed a data breach notice with
+    the California Attorney General on 4 September 2026. According to the
+    company, unauthorized parties acquired files through a zero-day
+    vulnerability in Oracle E-Business Suite, as its investigation
+    determined on 6 December 2025. Only on 19 August 2026 did the company
+    confirm that one of the files contained names and Social Security
+    numbers.
+disclosedOn: "2026-09-04"
+attackTypes: [data-breach]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen wurde nicht veröffentlicht.
+    en: >-
+      The number of people affected has not been disclosed.
+sources:
+  - title: "Bimbo Bakeries confirms data stolen in Oracle EBS zero-day attack"
+    publisher: "CyberInsider"
+    url: https://cyberinsider.com/bimbo-bakeries-confirms-data-stolen-in-oracle-ebs-zero-day-attack/
+    kind: media
+    publishedOn: "2026-09-07"
+    accessedOn: "2026-12-29"
+  - title: "Bimbo Bakeries USA Confirms Data Breach in Oracle EBS Zero-Day Attack"
+    publisher: "Cyber Security News"
+    url: https://cybersecuritynews.com/bimbo-oracle-ebs-data-breach/
+    kind: media
+    publishedOn: "2026-09-07"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

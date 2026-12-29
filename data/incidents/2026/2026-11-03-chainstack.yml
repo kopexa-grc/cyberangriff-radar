@@ -1,0 +1,55 @@
+id: 2026-11-03-chainstack
+organization: chainstack
+title:
+  de: "Unbefugter Zugriff auf Kontodaten beim Blockchain-Anbieter Chainstack"
+  en: "Unauthorized access to account data at blockchain provider Chainstack"
+summary:
+  de: >-
+    Der Blockchain-Infrastrukturanbieter Chainstack teilte am 3. November
+    2026 mit, dass ein Angreifer am 26. Oktober in eine Entwicklungsumgebung
+    eingedrungen war und später Teile der Produktivumgebung erreichte. Er
+    griff auf eine Datenbank mit Namen, E-Mail-Adressen und Passwort-Hashes
+    zu. Ein Update vom 10. November nennt als Einstieg eine
+    Grafana-Testinstanz mit unverändertem Standardpasswort.
+  en: >-
+    The blockchain infrastructure provider Chainstack said on 3 November
+    2026 that an attacker had entered a development environment on 26
+    October and later reached parts of production. The attacker accessed a
+    database holding names, email addresses and password hashes. An update
+    of 10 November names a Grafana test instance with an unchanged default
+    password as the way in.
+disclosedOn: "2026-11-03"
+occurred:
+  from: "2026-10-26"
+  to: "2026-10-31"
+attackTypes: [data-breach, unauthorized-access]
+vector: misconfiguration
+status: reported
+impact:
+  note:
+    de: >-
+      Chainstack behandelt Zugangsdaten für Nodes vorsorglich als
+      offengelegt, hat aber keinen Beleg, dass sie gelesen wurden.
+    en: >-
+      Chainstack treats node credentials as exposed as a precaution but has
+      no evidence that they were read.
+sources:
+  - title: "Chainstack says an attacker reached production through a third-party component and took password hashes"
+    publisher: "Start with Identity"
+    url: https://startwithidentity.com/blog/2026-11-03-chainstack-says-attacker-reached-production-and-took-customer-password-hashes.md
+    kind: media
+    publishedOn: "2026-11-03"
+    accessedOn: "2026-12-29"
+  - title: "Chainstack says AI-powered security breach exposed customer data; threat now contained"
+    publisher: "The Block"
+    url: https://theblock.co/news/ecosystems/2026-11-12-chainstack-security-breach-438509
+    kind: media
+    publishedOn: "2026-11-12"
+    accessedOn: "2026-12-29"
+  - title: "Chainstack Breach May Have Exposed Customer Account Data"
+    publisher: "EconoTimes"
+    url: https://econotimes.com/Chainstack-Breach-May-Have-Exposed-Customer-Account-Data-1776115
+    kind: media
+    publishedOn: "2026-11-13"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

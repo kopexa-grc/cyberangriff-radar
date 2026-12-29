@@ -1,0 +1,50 @@
+id: 2026-07-02-mcbs
+organization: mcbs
+title:
+  de: "Datendiebstahl beim US-Abrechnungsdienstleister MCBS"
+  en: "Data theft at US medical billing firm MCBS"
+summary:
+  de: >-
+    Der US-Dienstleister MCBS aus dem Bundesstaat Georgia, der Abrechnungen
+    für Gesundheitseinrichtungen übernimmt, benachrichtigt Betroffene über
+    einen unbefugten Zugriff auf sein Netzwerk im September 2025. Nach
+    Angaben des Unternehmens wurden zwischen dem 22. und 26. September 2025
+    möglicherweise Dateien eingesehen oder entfernt. Laut der Meldedatenbank
+    des US-Gesundheitsministeriums sind 1.261.464 Personen betroffen.
+  en: >-
+    MCBS, a US medical billing company based in Georgia that serves
+    healthcare providers, is notifying people about unauthorized access to
+    its network in September 2025. According to the company, files may have
+    been accessed or removed between September 22 and 26, 2025. The US
+    health department's breach tracker lists 1,261,464 affected people.
+disclosedOn: "2026-07-02"
+occurred:
+  from: "2025-09-22"
+  to: "2025-09-26"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 1261464
+  note:
+    de: >-
+      Betroffen sein können Name, Anschrift, Sozialversicherungsnummer,
+      Geburtsdatum, Versicherungs- und medizinische Angaben. Die Gruppe PEAR
+      hatte den Angriff bereits Ende September 2025 für sich reklamiert.
+    en: >-
+      Data that may be affected includes names, addresses, Social Security
+      numbers, dates of birth, health insurance and medical information. The
+      PEAR group had claimed the attack in late September 2025.
+sources:
+  - title: "Medical billing firm MCBS warns 300,000+ patients of data breach"
+    publisher: "Comparitech"
+    url: https://www.comparitech.com/news/medical-billing-firm-mcbs-warns-300000-patients-of-data-breach/
+    kind: media
+    publishedOn: "2026-07-02"
+    accessedOn: "2026-12-29"
+  - title: "MCBS Data Breach Affects 1.2 Million Individuals"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/mcbs-data-breach-affects-1-2-million-individuals/
+    kind: media
+    publishedOn: "2026-07-27"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

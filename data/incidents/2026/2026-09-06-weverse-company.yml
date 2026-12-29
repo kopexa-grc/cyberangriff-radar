@@ -1,0 +1,45 @@
+id: 2026-09-06-weverse-company
+organization: weverse-company
+title:
+  de: "Datenabfluss bei der Fanplattform Weverse"
+  en: "Data leak at fan platform Weverse"
+summary:
+  de: >-
+    Weverse Company, die südkoreanische HYBE-Tochter hinter der Fanplattform
+    Weverse, teilte am 6. September 2026 mit, dass Nutzerdaten abgeflossen
+    sind. Betroffen sind interne Nutzerkennungen sowie Angaben zu Zahlungen
+    und Erstattungen, nach Angaben des Unternehmens jedoch keine Namen oder
+    Kontaktdaten. Auslöser der Untersuchung war ein externer Hinweis auf
+    eine mögliche Sicherheitslücke.
+  en: >-
+    Weverse Company, the South Korean HYBE subsidiary behind the fan
+    platform Weverse, said on 6 September 2026 that user data had leaked. It
+    comprises internal user identifiers and details of payments and refunds,
+    but according to the company no names or contact information. The
+    investigation was triggered by an external report of a possible security
+    vulnerability.
+disclosedOn: "2026-09-06"
+attackTypes: [data-breach]
+status: reported
+impact:
+  recordsAffected: 422584
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl 422.584 bezieht sich auf Datensätze auf Ebene der Konto-IDs.
+    en: >-
+      The figure of 422,584 refers to records at account ID level.
+sources:
+  - title: "Korea’s entertainment platforms hit by major data breaches"
+    publisher: "The Korea Herald"
+    url: https://www.koreaherald.com/article/10864971
+    kind: media
+    publishedOn: "2026-09-07"
+    accessedOn: "2026-12-29"
+  - title: "Weverse data breach exposes information of 420,000 users"
+    publisher: "Korea JoongAng Daily"
+    url: https://www.koreajoongangdaily.com/korea/weverse-data-leak-affects-420000-users/12862760
+    kind: media
+    publishedOn: "2026-09-07"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

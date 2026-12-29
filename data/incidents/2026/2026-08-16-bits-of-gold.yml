@@ -1,0 +1,51 @@
+id: 2026-08-16-bits-of-gold
+organization: bits-of-gold
+title:
+  de: "Unbefugter Zugriff auf Kundendaten des Kryptobrokers Bits of Gold"
+  en: "Unauthorized access to customer data of crypto broker Bits of Gold"
+summary:
+  de: >-
+    Der israelische Kryptobroker Bits of Gold hat seine Kundschaft am 16.
+    August 2026 über einen unbefugten Zugriff auf ein System eines
+    Drittanbieters für Support und Datenanalyse informiert. Nach Angaben des
+    Unternehmens wurde möglicherweise auf Namen, Ausweisnummern,
+    Kontaktdaten, IP-Adressen, Bankverbindungen und öffentliche
+    Wallet-Adressen zugegriffen. Kryptoguthaben, Passwörter und Ausweisscans
+    waren demnach nicht betroffen.
+  en: >-
+    Israeli crypto broker Bits of Gold told customers on August 16, 2026
+    about unauthorized access to a third-party system used for support and
+    data analysis. According to the company, names, ID numbers, contact
+    details, IP addresses, bank account details and public wallet addresses
+    may have been accessed. It says crypto assets, passwords and ID scans
+    were not affected.
+disclosedOn: "2026-08-16"
+attackTypes: [supply-chain, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Berichten zufolge sind rund 200.000 bis 250.000 Kunden betroffen; das
+      Unternehmen hat keine Zahl bestätigt. CTech führt den Vorfall auf eine
+      Schwachstelle in selbst betriebenen Versionen der Analysesoftware
+      Metabase zurück.
+    en: >-
+      Reports put the number of affected customers at roughly 200,000 to
+      250,000; the company has not confirmed a figure. CTech attributed the
+      incident to an exploit affecting self-hosted releases of the analytics
+      software Metabase.
+sources:
+  - title: "Israel crypto broker Bits of Gold probes customer data breach"
+    publisher: "crypto.news"
+    url: https://crypto.news/bits-of-gold-probes-customer-data-breach/
+    kind: media
+    publishedOn: "2026-08-16"
+    accessedOn: "2026-12-29"
+  - title: "Bitcoin purchases halted after data breach puts 250,000 crypto users at risk"
+    publisher: "CryptoSlate"
+    url: https://cryptoslate.com/bitcoin-purchases-halted-after-data-breach-puts-250000-crypto-users-at-risk/
+    kind: media
+    publishedOn: "2026-08-17"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,39 @@
+id: 2026-12-24-clickeat
+organization: clickeat
+title:
+  de: "Unbefugter Zugriff auf Bestelldaten beim Anbieter Clickeat"
+  en: "Unauthorised access to order data at provider Clickeat"
+summary:
+  de: >-
+    Beim französischen Anbieter Clickeat, dessen Bestellsoftware Restaurants
+    nutzen, wurden laut FrenchBreaches mit gestohlenen Zugangsdaten eines
+    Restaurantkontos Bestellhistorien seit Anfang 2023 samt Kundendaten
+    abgerufen. Ein Unbekannter hatte die Daten am 24. Dezember 2026 zum
+    Verkauf angeboten. Nach Angaben von Clickeat sind keine Bankdaten und
+    Passwörter abgeflossen.
+  en: >-
+    According to FrenchBreaches, stolen credentials of a restaurant account
+    were used to access order histories including customer data since early
+    2023 at Clickeat, a French provider of ordering software for
+    restaurants. An unknown person had offered the data for sale on 24
+    December 2026. Clickeat says no bank data or passwords left its systems.
+disclosedOn: "2026-12-24"
+attackTypes: [account-takeover, data-breach]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      Die vom Anbieter der Daten genannten Zahlen von fast 1,6 Millionen
+      Bestellungen sind nicht bestätigt.
+    en: >-
+      The figure of almost 1.6 million orders claimed by the seller of the
+      data is not confirmed.
+sources:
+  - title: "Clickeat : piratage confirmé, 1,6 M de commandes revendiquées"
+    publisher: "FrenchBreaches"
+    url: https://frenchbreaches.com/alertes/click-eat-piratage-fuite-donnees-clients-restaurants-commandes-mxy3lykyuso7wimiii
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

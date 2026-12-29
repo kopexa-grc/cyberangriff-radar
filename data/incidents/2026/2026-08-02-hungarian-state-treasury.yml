@@ -1,0 +1,50 @@
+id: 2026-08-02-hungarian-state-treasury
+organization: hungarian-state-treasury
+title:
+  de: "Cyberangriff mit Verschlüsselung beim ungarischen Schatzamt"
+  en: "Cyberattack with file encryption at Hungary's State Treasury"
+summary:
+  de: >-
+    Das ungarische Schatzamt (Magyar Államkincstár) hat einen Angriff auf
+    seine Zahlstelle für Agrar- und ländliche Entwicklungsförderung
+    bestätigt, über den am 2. August 2026 zuerst berichtet wurde. Dateien
+    auf Rechnern einiger Beschäftigter wurden verschlüsselt, einige
+    elektronische Dienste liefen eingeschränkt. Nach Angaben der Behörde
+    gingen keine Kundendaten verloren.
+  en: >-
+    Hungary's State Treasury (Magyar Államkincstár) confirmed an attack on
+    its paying agency for agricultural and rural development subsidies,
+    first reported on August 2, 2026. Files on some employees' computers
+    were encrypted and some electronic services ran at reduced capacity. The
+    authority says no customer data was lost.
+disclosedOn: "2026-08-02"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut Risky Business wurden Daten abgezogen und teilweise in einem
+      Untergrundforum zum Kauf angeboten. Das Schatzamt führt den Angriff
+      technisch auf Server in Russland zurück.
+    en: >-
+      According to Risky Business, data was exfiltrated and portions were
+      put up for sale on an underground forum. The Treasury says technical
+      findings point to servers in Russia as the origin.
+actor:
+  name: "ByteToBreach"
+  attributedBy: "Risky Business"
+sources:
+  - title: "Russia-Linked Cyberattack Encrypts Hungary's EU Farm Subsidy Payment Agency"
+    publisher: "Tech Times"
+    url: https://www.techtimes.com/articles/322766/20260803/russia-linked-cyberattack-encrypts-hungarys-eu-farm-subsidy-payment-agency.htm
+    kind: media
+    publishedOn: "2026-08-03"
+    accessedOn: "2026-12-29"
+  - title: "Risky Bulletin: Hacker breaches Hungary's State Treasury"
+    publisher: "Risky Business"
+    url: https://news.risky.biz/risky-bulletin-hacker-breaches-hungarys-state-treasury/
+    kind: media
+    publishedOn: "2026-08-05"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

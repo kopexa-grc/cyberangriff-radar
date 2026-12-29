@@ -1,0 +1,39 @@
+id: 2026-12-24-kaliti
+organization: kaliti
+title:
+  de: "Cyberangriff auf den Immobiliensoftware-Anbieter Kaliti"
+  en: "Cyberattack on property software vendor Kaliti"
+summary:
+  de: >-
+    Der französische Anbieter Kaliti, dessen Software Bauträger nutzen, hat
+    Kunden laut FrenchBreaches über einen am 21. Dezember 2026 entdeckten
+    Einbruch in seine Hosting-Infrastruktur informiert, bei dem Teile einer
+    Datenbank abgezogen wurden. Betroffen sein können Zugangskennungen,
+    E-Mail-Adressen und geschützt gespeicherte Passwörter. Der
+    Immobilienkonzern Nexity bestätigte seinen Kunden am 25. Dezember, dass
+    bei Kaliti Daten kopiert wurden.
+  en: >-
+    According to FrenchBreaches, French vendor Kaliti, whose software is
+    used by property developers, informed customers of an intrusion into its
+    hosting infrastructure detected on 21 December 2026, in which part of a
+    database was extracted. Login identifiers, email addresses and protected
+    passwords may be affected. Property group Nexity confirmed to its
+    customers on 25 December that data had been copied at Kaliti.
+disclosedOn: "2026-12-24"
+occurred:
+  from: "2026-12-21"
+attackTypes: [data-breach, supply-chain]
+status: reported
+impact:
+  dataExfiltrated: true
+related:
+  - organization: nexity
+    role: customer
+sources:
+  - title: "Kaliti piraté : les données des acheteurs de logements exposées"
+    publisher: "FrenchBreaches"
+    url: https://frenchbreaches.com/alertes/kaliti-piratage-fuite-donnees-acheteurs-logements-immobilier-my1m6k1findjzem8uzd
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

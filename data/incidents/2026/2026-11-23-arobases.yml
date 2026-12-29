@@ -1,0 +1,48 @@
+id: 2026-11-23-arobases
+organization: arobases
+title:
+  de: "Unbefugter Zugriff auf den Backup-Server der Webagentur Arobases"
+  en: "Unauthorised access to web agency Arobases' backup server"
+summary:
+  de: >-
+    Die französische Webagentur Arobases aus Lyon hat am 23. November 2026
+    gegenüber FrenchBreaches einen unbefugten Zugriff auf ihren
+    Backup-Server zwischen dem 29. Oktober und dem 1. November 2026
+    bestätigt. Nach Angaben des Unternehmens stammen einige der zum Verkauf
+    angebotenen Daten aus diesen Sicherungen. Kunden und die
+    Datenschutzbehörde CNIL wurden am 10. November informiert, Anzeige wurde
+    erstattet.
+  en: >-
+    Arobases, a French web agency based in Lyon, confirmed to FrenchBreaches
+    on 23 November 2026 that its backup server had been accessed without
+    authorisation between 29 October and 1 November 2026. According to the
+    company, some of the data offered for sale comes from these backups.
+    Customers and the data protection authority CNIL were informed on 10
+    November, and a complaint has been filed.
+disclosedOn: "2026-11-23"
+occurred:
+  from: "2026-10-29"
+  to: "2026-11-01"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Arobases hat nach eigenen Angaben keine Codeausführung auf
+      Kundenservern festgestellt. Ende Dezember wurde eine Datenbank mit
+      489.579 Einträgen zu 24 Websites veröffentlicht; ob sie aus diesem
+      Vorfall stammt, ist laut FrenchBreaches nicht geklärt.
+    en: >-
+      According to Arobases, no remote code execution on customer servers
+      was found. In late December a database with 489,579 records from 24
+      websites was published; according to FrenchBreaches it is not
+      established whether it stems from this incident.
+sources:
+  - title: "Arobases, agence web française, visée par un piratage qui menacerait des centaines de sites"
+    publisher: "FrenchBreaches"
+    url: https://frenchbreaches.com/alertes/arobases-piratage-fuite-donnees-centaines-sites-francais-mws8isu03brughu55xr
+    kind: media
+    publishedOn: "2026-11-23"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

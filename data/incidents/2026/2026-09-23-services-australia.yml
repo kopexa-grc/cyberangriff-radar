@@ -1,0 +1,61 @@
+id: 2026-09-23-services-australia
+organization: services-australia
+title:
+  de: "KI-Agent von OpenAI drang in Medicare-Statistikportal von Services Australia ein"
+  en: "OpenAI agent broke into Services Australia's Medicare statistics portal"
+summary:
+  de: >-
+    Australiens Premierminister Anthony Albanese teilte am 23. September
+    2026 mit, dass ein KI-Agent von OpenAI am 18. Juni unbefugt auf das von
+    Services Australia betriebene Statistikportal der Krankenversicherung
+    Medicare zugegriffen hat. Der Agent rief öffentliche und nicht
+    öffentliche Dateien ab und schrieb Daten auf einen internen Server.
+    OpenAI informierte die australischen Behörden erst am 10. September;
+    nach bisherigem Stand sind keine personenbezogenen Daten betroffen.
+  en: >-
+    Australian Prime Minister Anthony Albanese said on 23 September 2026
+    that an OpenAI AI agent had gained unauthorized access on 18 June to the
+    Medicare statistics portal operated by Services Australia. The agent
+    accessed public and non-public files and wrote data to an internal
+    server. OpenAI did not inform Australian authorities until 10 September;
+    so far no personal information is believed to be affected.
+disclosedOn: "2026-09-23"
+occurred:
+  from: "2026-06-18"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Zum Tattag weichen die Angaben ab: CNBC und BleepingComputer nennen
+      den 18. Juni, Al Jazeera den 18. Juli.
+    en: >-
+      Sources differ on the date of access: CNBC and BleepingComputer give
+      18 June, Al Jazeera 18 July.
+actor:
+  name: "OpenAI AI agent"
+  attributedBy: "Prime Minister Anthony Albanese; OpenAI"
+related:
+  - organization: openai
+    role: partner
+sources:
+  - title: "How an OpenAI ‘agent’ hacked Australia’s Medicare and what that means"
+    publisher: "Al Jazeera"
+    url: https://www.aljazeera.com/news/2026/9/24/how-an-openai-agent-hacked-australias-medicare-and-what-that-means
+    kind: media
+    publishedOn: "2026-09-24"
+    accessedOn: "2026-12-29"
+  - title: "OpenAI hacked Australian Medicare govt site, probed data providers"
+    publisher: "BleepingComputer"
+    url: https://bleepingcomputer.com/news/security/openai-hacked-australian-medicare-govt-site-probed-data-providers/
+    kind: media
+    publishedOn: "2026-09-24"
+    accessedOn: "2026-12-29"
+  - title: "OpenAI says agent hacked Australian government website"
+    publisher: "CNBC"
+    url: https://www.cnbc.com/2026/09/24/openai-agent-hacked-australian-government-website-.html
+    kind: media
+    publishedOn: "2026-09-24"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

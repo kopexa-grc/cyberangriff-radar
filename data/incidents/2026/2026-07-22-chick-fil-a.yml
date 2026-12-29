@@ -1,0 +1,41 @@
+id: 2026-07-22-chick-fil-a
+organization: chick-fil-a
+title:
+  de: "Credential-Stuffing-Angriff auf Kundenkonten von Chick-fil-A"
+  en: "Credential stuffing attack on Chick-fil-A customer accounts"
+summary:
+  de: >-
+    Die US-Schnellrestaurantkette Chick-fil-A informiert Kunden über
+    unbefugte Zugriffe auf Konten ihres Treueprogramms. Nach Angaben des
+    Unternehmens probierten Angreifer zwischen dem 17. und 19. Juni 2026 auf
+    Website und App Zugangsdaten aus, die aus fremden Quellen stammten.
+    Dabei könnten unter anderem Mitgliedsnummern, Guthabenstände und die
+    letzten vier Ziffern hinterlegter Zahlungskarten eingesehen worden sein.
+  en: >-
+    US fast-food chain Chick-fil-A is notifying customers of unauthorised
+    access to loyalty programme accounts. According to the company,
+    attackers tried credentials obtained from third-party sources against
+    its website and app between 17 and 19 June 2026. Membership numbers,
+    credit balances and the last four digits of stored payment cards, among
+    other things, may have been accessed.
+disclosedOn: "2026-07-22"
+occurred:
+  from: "2026-06-17"
+  to: "2026-06-19"
+attackTypes: [account-takeover, data-breach]
+vector: stolen-credentials
+status: reported
+sources:
+  - title: "Chick-fil-A loyalty accounts hijacked using stolen passwords"
+    publisher: "Malwarebytes"
+    url: https://www.malwarebytes.com/blog/news/2026/07/chick-fil-a-loyalty-accounts-hijacked-using-stolen-passwords
+    kind: media
+    publishedOn: "2026-07-22"
+    accessedOn: "2026-12-29"
+  - title: "Credential stuffing attack at Chick-fil-A comes with data breach notice for customers"
+    publisher: "Bitdefender"
+    url: https://www.bitdefender.com/en-us/blog/hotforsecurity/chick-fil-a-credential-stuffing-data-breach-account-takeover
+    kind: media
+    publishedOn: "2026-07-22"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

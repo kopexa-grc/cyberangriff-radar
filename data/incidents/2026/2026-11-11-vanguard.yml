@@ -1,0 +1,46 @@
+id: 2026-11-11-vanguard
+organization: vanguard
+title:
+  de: "Unbefugter Zugriff auf Kundendaten von Vanguard nach Social Engineering"
+  en: "Unauthorized access to Vanguard client data after social engineering"
+summary:
+  de: >-
+    Beim US-Vermögensverwalter Vanguard griffen Unbefugte nach einem
+    Social-Engineering-Angriff auf Dateien in Cloud-Anwendungen mit
+    persönlichen Kundendaten zu. Der Angriff fand laut UpGuard zwischen dem
+    29. und 31. Juli 2026 statt; bekannt wurde er im November 2026.
+    Kundenkonten waren nach Angaben des Unternehmens nicht betroffen.
+  en: >-
+    At US asset manager Vanguard, unauthorized parties accessed files in
+    cloud applications containing clients' personal information following a
+    social engineering attack. According to UpGuard, the attack took place
+    between 29 and 31 July 2026; it became known in November 2026. The
+    company says no client accounts were accessed.
+disclosedOn: "2026-11-11"
+occurred:
+  from: "2026-07-29"
+  to: "2026-07-31"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: reported
+impact:
+  note:
+    de: >-
+      Laut ThinkAdvisor benachrichtigt Vanguard rund 200.000 Kunden.
+    en: >-
+      According to ThinkAdvisor, Vanguard is notifying about 200,000
+      clients.
+sources:
+  - title: "Vanguard Faces Class Actions Over Data Breach"
+    publisher: "ThinkAdvisor"
+    url: https://thinkadvisor.com/2026/11/11/vanguard-faces-class-actions-over-data-breach/
+    kind: media
+    publishedOn: "2026-11-11"
+    accessedOn: "2026-12-29"
+  - title: "Vanguard data breach: what happened and what's at risk"
+    publisher: "UpGuard"
+    url: https://www.upguard.com/news/vanguard-data-breach-2026-11-11
+    kind: researcher
+    publishedOn: "2026-11-13"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

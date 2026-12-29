@@ -1,0 +1,57 @@
+id: 2026-09-16-helpfeel
+organization: helpfeel
+title:
+  de: "Diebstahl von Nutzerdaten beim Bildschirmfoto-Dienst Gyazo"
+  en: "Theft of user data from screenshot service Gyazo"
+summary:
+  de: >-
+    Das japanische Unternehmen Helpfeel, Betreiber des
+    Bildschirmfoto-Dienstes Gyazo, meldete am 16. September 2026 einen
+    unbefugten Zugriff. Ein Dritter nutzte am 11. September eine
+    Schwachstelle im Bild-Upload-Server, führte Befehle aus und griff auf
+    die Datenbank zu. Abgeflossen sind nach Angaben des Unternehmens
+    Nutzerdaten wie Namen, E-Mail-Adressen und Passwort-Hashes sowie
+    Metadaten zu Bildern.
+  en: >-
+    The Japanese company Helpfeel, operator of the screenshot service Gyazo,
+    reported unauthorized access on 16 September 2026. On 11 September a
+    third party exploited a vulnerability in the image upload server,
+    executed commands and accessed the database. According to the company,
+    user data such as names, email addresses and password hashes as well as
+    image metadata were disclosed.
+disclosedOn: "2026-09-16"
+occurred:
+  from: "2026-09-11"
+  to: "2026-09-12"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Rund 23,62 Millionen Nutzerdatensätze sind betroffen, darunter auch
+      anonyme Konten, sowie rund 490 Millionen Metadatensätze zu Bildern.
+    en: >-
+      About 23.62 million user records are affected, including anonymous
+      accounts, as well as about 490 million image metadata records.
+sources:
+  - title: "画像共有サービス「Gyazo」に不正アクセス、非公開画像が閲覧された可能性も"
+    publisher: "窓の杜"
+    url: https://forest.watch.impress.co.jp/docs/news/2141601.html
+    kind: media
+    publishedOn: "2026-09-17"
+    accessedOn: "2026-12-29"
+  - title: "Gyazo server flaw exploited to steal 23.6 million user records"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/gyazo-server-flaw-exploited-to-steal-236-million-user-records/
+    kind: media
+    publishedOn: "2026-09-18"
+    accessedOn: "2026-12-29"
+  - title: "23 Million User Records Compromised in Gyazo Data Breach"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/23-million-user-records-compromised-in-gyazo-data-breach/
+    kind: media
+    publishedOn: "2026-09-18"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

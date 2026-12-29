@@ -1,0 +1,47 @@
+id: 2026-08-28-jetbrains
+organization: jetbrains
+title:
+  de: "Angriff auf den Cloud-Dienst Cadence von JetBrains über eine TeamCity-Schwachstelle"
+  en: "Attack on JetBrains cloud service Cadence via a TeamCity vulnerability"
+summary:
+  de: >-
+    Der Softwarehersteller JetBrains meldete am 28. August 2026 einen
+    unbefugten Zugriff auf seinen Cloud-Dienst Cadence, bei dem Kundendaten
+    offengelegt wurden. Nach Angaben des Unternehmens wurde die Umgebung
+    über die Schwachstelle CVE-2026-63077 in TeamCity kompromittiert, und
+    der Angreifer griff auf Daten in einer Server-Sicherung von 2024 zu.
+    JetBrains forderte die Nutzer auf, alle in Cadence verwendeten
+    Zugangsdaten zu widerrufen oder zu erneuern.
+  en: >-
+    The software company JetBrains reported on 28 August 2026 unauthorized
+    access to its cloud service Cadence that exposed customer data.
+    According to the company, the environment was exploited through the
+    TeamCity vulnerability CVE-2026-63077, and the threat actor accessed
+    data contained in a 2024 server backup. JetBrains urged users to revoke
+    or rotate all credentials used with Cadence.
+disclosedOn: "2026-08-28"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut The Hacker News wurden aus der Sicherung AWS-Zugangsdaten
+      extrahiert; die Ausnutzung wurde am 23. August 2026 entdeckt.
+    en: >-
+      According to The Hacker News, AWS credentials were extracted from the
+      backup; the exploitation was discovered on 23 August 2026.
+sources:
+  - title: "Security Incident Affecting JetBrains Cadence"
+    publisher: "The JetBrains Blog"
+    url: https://blog.jetbrains.com/pycharm/2026/08/cadence-security-incident-august-2026/
+    kind: organization
+    publishedOn: "2026-08-28"
+    accessedOn: "2026-12-29"
+  - title: "Attackers Breached JetBrains Cadence via Unpatched TeamCity, Extracting AWS Credentials"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/09/attackers-breached-jetbrains-cadence.html
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

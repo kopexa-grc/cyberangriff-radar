@@ -1,0 +1,49 @@
+id: 2026-03-26-sound-radix
+organization: sound-radix
+title:
+  de: "Unbefugter Zugriff auf Support-Plattform und Nutzerdatenbank von Sound Radix"
+  en: "Unauthorised access to Sound Radix support platform and user database"
+summary:
+  de: >-
+    Der Audiosoftware-Hersteller Sound Radix aus Israel meldete im März
+    2026, ein Unbefugter habe auf seine externe Support-Plattform
+    zugegriffen und vom Konto eines Support-Mitarbeiters betrügerische
+    E-Mails verschickt. Nach Angaben des Unternehmens gibt es Hinweise, dass
+    auch die Nutzerdatenbank mit Namen, E-Mail-Adressen und Passwort-Hashes
+    betroffen war. Have I Been Pwned erfasste 293.000 eindeutige
+    E-Mail-Adressen.
+  en: >-
+    In March 2026 the Israeli audio software maker Sound Radix reported that
+    an unauthorised party had accessed its external support platform and
+    sent fraudulent emails from a support agent's account. According to the
+    company, there is evidence that its user database with names, email
+    addresses and hashed passwords was also accessed. Have I Been Pwned
+    recorded 293,000 unique email addresses.
+disclosedOn: "2026-03-26"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Finanzdaten waren nach Angaben des Unternehmens nicht betroffen.
+    en: >-
+      According to the company, financial data was not exposed.
+sources:
+  - title: "Security Update: Important Information Regarding Your Sound Radix Account"
+    publisher: "Sound Radix"
+    url: https://support.soundradix.com/support/solutions/articles/5000900043
+    kind: organization
+    accessedOn: "2026-12-29"
+  - title: "IT incident at music plug-in maker Sound Radix: Nearly 300,000 accounts leaked"
+    publisher: "heise online"
+    url: https://heise.de/-11226653
+    kind: media
+    publishedOn: "2026-03-27"
+    accessedOn: "2026-12-29"
+  - title: "Have I Been Pwned: Sound Radix Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/SoundRadix
+    kind: researcher
+    publishedOn: "2026-03-26"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

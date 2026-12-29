@@ -1,0 +1,45 @@
+id: 2026-09-22-astrana-health
+organization: astrana-health
+title:
+  de: "Unbefugter Zugriff auf Server von Astrana Health nach Social Engineering"
+  en: "Unauthorized access to Astrana Health servers after social engineering"
+summary:
+  de: >-
+    Das US-Gesundheitsunternehmen Astrana Health informierte am 22.
+    September 2026 die Börsenaufsicht SEC über einen Cybervorfall. Angreifer
+    gaben sich als Mitarbeiter aus, fälschten die zentrale Telefonnummer des
+    Unternehmens und verschafften sich so Zugang zu Servern. Nach Angaben
+    des Unternehmens wurde auf vertrauliche Informationen zugegriffen oder
+    sie wurden abgezogen.
+  en: >-
+    The US healthcare company Astrana Health informed the Securities and
+    Exchange Commission of a cyber incident on 22 September 2026. Attackers
+    impersonated company personnel, spoofed the company's main telephone
+    number and thereby gained access to servers. According to the company,
+    confidential information was accessed and/or acquired.
+disclosedOn: "2026-09-22"
+attackTypes: [data-breach, unauthorized-access]
+vector: social-engineering
+status: confirmed
+impact:
+  note:
+    de: >-
+      Ob und in welchem Umfang Patienten- oder Mitarbeiterdaten betroffen
+      sind, wird laut Meldung noch untersucht.
+    en: >-
+      According to the filing, it is still being investigated whether and to
+      what extent patient or employee data is affected.
+sources:
+  - title: "Form 8-K, Astrana Health, Inc."
+    publisher: "SEC"
+    url: https://www.sec.gov/Archives/edgar/data/0001083446/000110465926109813/asth-20260922x8k.htm
+    kind: organization
+    publishedOn: "2026-09-22"
+    accessedOn: "2026-12-29"
+  - title: "Astrana latest healthcare tech firm to report data breach to SEC"
+    publisher: "The Record"
+    url: https://therecord.media/astrana-cyberattack-sec-ransomware
+    kind: media
+    publishedOn: "2026-09-24"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"
