@@ -1,0 +1,43 @@
+id: 2026-12-02-easybooking
+organization: easybooking
+title:
+  de: Unbefugter Abruf von Gäste- und Buchungsdaten bei easybooking
+  en: Unauthorized retrieval of guest and booking data at easybooking
+summary:
+  de: >-
+    easybooking bestätigte unbefugte Abrufe von Gäste-, Buchungs- und
+    Betriebsdaten sowie Dokumentlinks. Die Unternehmenschronologie nennt am
+    2. Dezember 2026 die Ankündigung direkter Kundeninformationen. Am 17.
+    Dezember meldete der Anbieter weitere betroffene Beherbergungsbetriebe.
+    Er entfernte eine betroffene Schnittstelle, sicherte Zugriffswege ab und
+    erneuerte Check-in-Codes; bestehende Links können dadurch ungültig werden.
+  en: >-
+    easybooking confirmed unauthorized retrieval of guest, booking and
+    business data, as well as document links. Its timeline dates the
+    announcement of direct customer notifications to 2 December 2026. On
+    17 December, the provider reported additional affected accommodation
+    businesses. It removed an affected interface, secured access paths and
+    renewed check-in codes, potentially invalidating existing links.
+disclosedOn: "2026-12-02"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffenenzahlen und Angriffszeitraum bleiben offen. Dokumentdownloads
+      und ein Zusammenhang mit gemeldeten Betrugsnachrichten sind nicht
+      nachgewiesen. Der technische Zwischenbericht vom 1. Dezember belegt
+      kein Veröffentlichungsdatum.
+    en: >-
+      Affected numbers and the attack period remain unknown. Document
+      downloads and a connection to reported scam messages are unproven.
+      The technical interim report dated 1 December does not establish a
+      publication date.
+sources:
+  - title: "Aktuelle Sicherheitshinweise – Stand 17. Dezember 2026"
+    publisher: easybooking / zadego GmbH
+    url: https://www.easybooking.eu/sicherheit
+    kind: organization
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"
