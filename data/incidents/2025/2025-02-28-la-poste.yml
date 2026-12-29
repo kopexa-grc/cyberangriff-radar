@@ -1,0 +1,52 @@
+id: 2025-02-28-la-poste
+organization: la-poste
+title:
+  de: "Datenabfluss bei einem Briefmarken-Wettbewerb von La Poste"
+  en: "Data leak from a La Poste stamp competition website"
+summary:
+  de: >-
+    Ein Angreifer bot am 28. Februar 2025 Daten von Nutzern des
+    französischen Postkonzerns La Poste zum Verkauf an, wie ZATAZ
+    berichtete. Laut Econostrum drangen Unbekannte über eine Schwachstelle
+    in die Website „Élection du Timbre“ ein, über die La Poste einen
+    Briefmarken-Wettbewerb veranstaltet. La Poste informierte die
+    Betroffenen, meldete den Vorfall der Datenschutzbehörde CNIL und
+    erstattete Anzeige.
+  en: >-
+    On 28 February 2025 an attacker offered data of users of the French
+    postal group La Poste for sale, as ZATAZ reported. According to
+    Econostrum, unknown attackers used a flaw to break into the "Élection du
+    Timbre" website, on which La Poste runs a stamp competition. La Poste
+    informed those affected, reported the incident to the data protection
+    authority CNIL and filed a criminal complaint.
+disclosedOn: "2025-02-28"
+occurred:
+  from: "2025-02-25"
+attackTypes: [data-breach]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Der Angreifer sprach von knapp 50.000 Datensätzen mit Namen,
+      E-Mail-Adressen, Telefonnummern und Postanschriften. Passwörter und
+      Bankdaten sind laut La Poste nicht betroffen.
+    en: >-
+      The attacker spoke of almost 50,000 records with names, email
+      addresses, telephone numbers and postal addresses. According to La
+      Poste, passwords and bank details are not affected.
+sources:
+  - title: "Une nouvelle fuite de données chez La Poste ? Un pirate revend 50 000 informations sensibles"
+    publisher: "ZATAZ"
+    url: https://www.zataz.com/une-nouvelle-fuite-de-donnees-chez-la-poste-un-pirate-revend-50-000-informations-sensibles/
+    kind: media
+    publishedOn: "2025-02-28"
+    accessedOn: "2026-12-29"
+  - title: "Fuite de données chez La Poste : 50 000 clients ciblés par des cybercriminels"
+    publisher: "Econostrum"
+    url: https://econostrum.info/fuite-de-donnees-chez-la-poste/
+    kind: media
+    publishedOn: "2025-03-09"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,31 @@
+id: 2025-02-22-rubrik
+organization: rubrik
+title:
+  de: "Unbefugter Zugriff auf einen Protokollserver von Rubrik"
+  en: "Unauthorized access to a log server at Rubrik"
+summary:
+  de: >-
+    Das US-Softwareunternehmen Rubrik hat einen unbefugten Zugriff auf einen
+    Server mit Protokolldateien gemeldet. Nach Angaben des Unternehmens
+    griff ein Unbefugter auf eine kleine Zahl von Protokolldateien zu, von
+    denen eine in begrenztem Umfang Zugangsinformationen enthielt. Rubrik
+    nahm den Server vom Netz und tauschte vorsorglich Schlüssel aus.
+    Hinweise auf einen Zugriff auf Kundendaten oder internen Code gebe es
+    nicht.
+  en: >-
+    US software company Rubrik has reported unauthorized access to a server
+    containing log files. According to the company, an unauthorized actor
+    accessed a small number of log files, one of which contained limited
+    access information. Rubrik took the server offline and rotated keys as a
+    precaution. It found no evidence of unauthorized access to customer data
+    or internal code.
+disclosedOn: "2025-02-22"
+attackTypes: [unauthorized-access]
+status: confirmed
+sources:
+  - title: "Rubrik Information Security Team - Update"
+    publisher: "Rubrik"
+    url: https://www.rubrik.com/blog/company/25/rubrik-information-security-team-update
+    kind: organization
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

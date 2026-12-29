@@ -1,0 +1,52 @@
+id: 2025-09-08-npm
+organization: npm
+title:
+  de: "Schadcode in 18 npm-Paketen nach Übernahme eines Entwicklerkontos"
+  en: "Malicious code in 18 npm packages after developer account takeover"
+summary:
+  de: >-
+    Am 8. September 2025 wurden über das Paketverzeichnis npm schädliche
+    Versionen von mindestens 18 weit verbreiteten Paketen verteilt, darunter
+    debug und chalk. Angreifer hatten das npm-Konto des Entwicklers Josh
+    Junon übernommen, der nach eigenen Angaben auf eine gefälschte npm-Mail
+    zur Zwei-Faktor-Anmeldung hereingefallen war. Der Schadcode leitete
+    Kryptozahlungen im Browser auf Konten der Angreifer um. Die Versionen
+    wurden nach rund zwei Stunden nach und nach entfernt.
+  en: >-
+    On 8 September 2025 malicious versions of at least 18 widely used
+    packages, including debug and chalk, were distributed through the npm
+    package registry. Attackers had taken over the npm account of developer
+    Josh Junon, who said he had fallen for a fake npm email about two-factor
+    authentication. The malicious code redirected crypto payments in the
+    browser to the attackers' accounts. Removal of the versions began after
+    about two hours.
+disclosedOn: "2025-09-08"
+occurred:
+  from: "2025-09-08"
+attackTypes: [supply-chain, account-takeover, malware]
+vector: phishing
+status: reported
+impact:
+  note:
+    de: >-
+      Die betroffenen Pakete kommen zusammen auf rund zwei Milliarden
+      Downloads pro Woche. Wie viele Anwendungen die schädlichen Versionen
+      übernommen haben, ist nicht bekannt.
+    en: >-
+      Together, the affected packages account for about two billion
+      downloads per week. It is not known how many applications incorporated
+      the malicious versions.
+sources:
+  - title: "Dev snared in crypto phishing net, 18 npm packages compromised"
+    publisher: "The Register"
+    url: https://www.theregister.com/2025/09/08/dev_falls_for_phishing_email
+    kind: media
+    publishedOn: "2025-09-08"
+    accessedOn: "2026-12-29"
+  - title: "Fake npm 2FA reset email led to compromise of popular code packages"
+    publisher: "Help Net Security"
+    url: https://www.helpnetsecurity.com/2025/09/09/npm-packages-supply-chain-compromise/
+    kind: media
+    publishedOn: "2025-09-09"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

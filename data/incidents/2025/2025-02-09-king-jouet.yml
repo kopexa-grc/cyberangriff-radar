@@ -1,0 +1,49 @@
+id: 2025-02-09-king-jouet
+organization: king-jouet
+title:
+  de: "Unbefugter Zugriff auf Bestelldaten von King-Jouet-Kunden"
+  en: "Unauthorised access to order data of King Jouet customers"
+summary:
+  de: >-
+    In der Nacht zum 9. Februar 2025 bot ein Angreifer eine Kundendatenbank
+    der französischen Spielwarenkette King Jouet zum Verkauf an, wie ZATAZ
+    berichtete. King Jouet bestätigte den Angriff am 12. Februar. Ziel war
+    nach Angaben des Unternehmens die Oberfläche zur Verfolgung von
+    Onlinebestellungen, betroffen seien nur zwei Filialen. Das Unternehmen
+    informierte die CNIL und die Kunden und erstattete Anzeige.
+  en: >-
+    On the night of 8 to 9 February 2025 an attacker offered a customer
+    database of the French toy retailer King Jouet for sale, as ZATAZ
+    reported. King Jouet confirmed the attack on 12 February. According to
+    the company, the target was the interface for tracking online orders and
+    only two stores were affected. The company informed the CNIL and its
+    customers and filed a criminal complaint.
+disclosedOn: "2025-02-09"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut King Jouet sind weniger als 25.000 Kunden betroffen, der
+      Angreifer sprach von mehr als 4 Millionen Einträgen. Entwendet wurden
+      Namen, Telefonnummern, Post- und E-Mail-Adressen sowie Angaben zu
+      Bestellungen.
+    en: >-
+      King Jouet says fewer than 25,000 customers are affected, while the
+      attacker spoke of more than 4 million entries. Names, telephone
+      numbers, postal and email addresses and order details were taken.
+sources:
+  - title: "King Jouet a été piratée : l'enseigne et le hacker se livrent à une bataille des chiffres digne d'une manifestation !"
+    publisher: "Clubic"
+    url: https://www.clubic.com/actualite-553575-king-jouet-a-ete-piratee-l-enseigne-et-le-hacker-se-livrent-a-une-bataille-des-chiffres-digne-d-une-manifestation.html
+    kind: media
+    publishedOn: "2025-02-13"
+    accessedOn: "2026-12-29"
+  - title: "Piratage chez King Jouet : plus de 4 millions de données compromises"
+    publisher: "ZATAZ"
+    url: https://www.zataz.com/un-piratage-dampleur-frappe-king-jouet-plus-de-4-millions-de-donnees-compromises/
+    kind: media
+    publishedOn: "2025-02-09"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

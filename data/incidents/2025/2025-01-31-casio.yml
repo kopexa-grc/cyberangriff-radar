@@ -1,0 +1,49 @@
+id: 2025-01-31-casio
+organization: casio
+title:
+  de: "Schadcode zum Abgreifen von Kartendaten im britischen Onlineshop von Casio"
+  en: "Payment card skimmer in the UK online shop of Casio"
+summary:
+  de: >-
+    In den britischen Onlineshop casio.co.uk des Elektronikherstellers Casio
+    haben Angreifer Schadcode eingeschleust, der persönliche Daten und
+    Kreditkartendaten abfragte. Das meldete das Sicherheitsunternehmen
+    Jscrambler am 31. Januar 2025. Der Code zeigte Kunden im Warenkorb ein
+    gefälschtes Zahlungsformular und wurde zwischen dem 14. und 24. Januar
+    2025 aktiv. Jscrambler entdeckte ihn am 28. Januar und informierte Casio
+    UK; in weniger als 24 Stunden war er entfernt.
+  en: >-
+    Attackers planted malicious code in the UK online shop casio.co.uk of
+    electronics maker Casio that asked for personal data and credit card
+    details. The security company Jscrambler reported this on 31 January
+    2025. The code showed customers a fake payment form in the shopping cart
+    and became active between 14 and 24 January 2025. Jscrambler detected it
+    on 28 January and informed Casio UK; it was removed in less than 24
+    hours.
+disclosedOn: "2025-01-31"
+occurred:
+  from: "2025-01"
+attackTypes: [malware]
+status: reported
+impact:
+  note:
+    de: >-
+      Wie viele Kunden Daten eingegeben haben, ist nicht bekannt. Jscrambler
+      fand denselben Schadcode auf 16 weiteren Websites.
+    en: >-
+      It is not known how many customers entered data. Jscrambler found
+      similar malicious code on 16 other websites.
+sources:
+  - title: "Stealing Seconds: Web Skimmer Compromises Casio UK and Growing Number of Websites"
+    publisher: "Jscrambler"
+    url: https://jscrambler.com/blog/stealing-seconds-web-skimmer-compromises-websites
+    kind: researcher
+    publishedOn: "2025-01-31"
+    accessedOn: "2026-12-29"
+  - title: "Casio Website Infected With Skimmer"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/casio-website-infected-with-skimmer/
+    kind: media
+    publishedOn: "2025-02-03"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

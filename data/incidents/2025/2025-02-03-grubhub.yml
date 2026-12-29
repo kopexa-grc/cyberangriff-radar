@@ -1,0 +1,44 @@
+id: 2025-02-03-grubhub
+organization: grubhub
+title:
+  de: "Unbefugter Zugriff auf Kontaktdaten von Grubhub über ein Dienstleisterkonto"
+  en: "Unauthorised access to Grubhub contact data via a service provider account"
+summary:
+  de: >-
+    Der US-Essenslieferdienst Grubhub hat am 3. Februar 2025 einen
+    unbefugten Zugriff auf seine Systeme gemeldet. Ausgangspunkt war nach
+    Angaben des Unternehmens das Konto eines externen Dienstleisters für
+    Supportleistungen. Eingesehen wurden Namen, E-Mail-Adressen und
+    Telefonnummern von Kunden, Händlern und Fahrern, bei einigen
+    Campus-Kunden auch Kartentyp und die letzten vier Ziffern der
+    Zahlungskarte. Hinzu kamen gehashte Passwörter für ältere Systeme.
+  en: >-
+    US food delivery company Grubhub reported unauthorised access to its
+    systems on 3 February 2025. According to the company, the intrusion
+    originated with the account of a third-party provider of support
+    services. Names, email addresses and phone numbers of customers,
+    merchants and drivers were accessed, as well as the card type and last
+    four digits of the payment card for some campus diners. Hashed passwords
+    for certain legacy systems were also accessed.
+disclosedOn: "2025-02-03"
+attackTypes: [unauthorized-access, data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl der Betroffenen nannte Grubhub nicht. Vollständige
+      Kartennummern, Bankdaten und Sozialversicherungsnummern waren nach
+      Angaben des Unternehmens nicht betroffen.
+    en: >-
+      Grubhub did not state the number of people affected. According to the
+      company, full card numbers, bank details and Social Security numbers
+      were not affected.
+sources:
+  - title: "GrubHub data breach impacts customers, drivers, and merchants"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/grubhub-data-breach-impacts-customers-drivers-and-merchants/
+    kind: media
+    publishedOn: "2025-02-04"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

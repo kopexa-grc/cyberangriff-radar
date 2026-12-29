@@ -1,0 +1,40 @@
+id: 2025-02-14-mutuelle-des-motards
+organization: mutuelle-des-motards
+title:
+  de: "Unbefugter Zugriff auf Kontaktdaten der Mutuelle des Motards"
+  en: "Unauthorised access to contact data of Mutuelle des Motards"
+summary:
+  de: >-
+    Der französische Motorradversicherer Mutuelle des Motards informierte
+    Kunden per E-Mail über einen am 10. Februar 2025 entdeckten Vorfall, wie
+    Next am 14. Februar berichtete. Nach Angaben des Versicherers griff ein
+    Unbefugter auf die Datenbank eines Werkzeugs für Marketingkontakte zu.
+    Betroffen sind Versicherte und Interessenten.
+  en: >-
+    The French motorcycle insurer Mutuelle des Motards informed customers by
+    email about an incident detected on 10 February 2025, as Next reported
+    on 14 February. According to the insurer, an unauthorised person
+    accessed the database of a marketing contact tool. Policyholders and
+    prospective customers are affected.
+disclosedOn: "2025-02-14"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind Name, E-Mail-Adresse, Telefonnummer und Postleitzahl.
+      Passwörter, Bankdaten, Postanschriften und Geburtsdaten sind laut
+      Versicherer nicht betroffen.
+    en: >-
+      Name, email address, telephone number and postcode are affected.
+      According to the insurer, passwords, bank details, postal addresses
+      and dates of birth are not.
+sources:
+  - title: "Nouvelle fuite de données : la Mutuelle des Motards piratée"
+    publisher: "Next"
+    url: https://next.ink/brief_article/nouvelle-fuite-de-donnees-la-mutuelle-des-motards-piratee/
+    kind: media
+    publishedOn: "2025-02-14"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

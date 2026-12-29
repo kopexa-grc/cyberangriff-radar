@@ -1,0 +1,46 @@
+id: 2025-06-16-cock-li
+organization: cock-li
+title:
+  de: "Diebstahl von Nutzerdaten beim E-Mail-Anbieter Cock.li"
+  en: "Theft of user data at email provider Cock.li"
+summary:
+  de: >-
+    Der in Deutschland ansässige E-Mail-Anbieter Cock.li hat am 16. Juni
+    2025 einen Datendiebstahl bestätigt. Angreifer nutzten demnach eine
+    Schwachstelle in der inzwischen abgeschalteten Webmail-Software
+    Roundcube aus. Betroffen sind 1.023.800 Nutzerkonten, die sich seit 2016
+    beim Webmail-Dienst angemeldet hatten. Bei 10.400 Konten flossen auch
+    Kontaktdaten Dritter ab. Passwörter, E-Mail-Inhalte und IP-Adressen sind
+    nach Angaben des Anbieters nicht betroffen.
+  en: >-
+    Germany-based email provider Cock.li confirmed a data theft on 16 June
+    2025. According to the provider, attackers exploited a vulnerability in
+    the since-retired Roundcube webmail software. Affected are 1,023,800
+    user accounts that had logged in to the webmail service since 2016. For
+    10,400 accounts, contact details of third parties were also taken.
+    According to the provider, passwords, email content and IP addresses are
+    not affected.
+disclosedOn: "2025-06-16"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  recordsAffected: 1023800
+  dataExfiltrated: true
+  note:
+    de: >-
+      Zuvor hatte ein Angreifer zwei Datenbanken des Anbieters zum Verkauf
+      angeboten. Cock.li vermutet als Ursache die Schwachstelle
+      CVE-2021-44026.
+    en: >-
+      An attacker had earlier offered two of the provider's databases for
+      sale. Cock.li believes the vulnerability CVE-2021-44026 to be the
+      cause.
+sources:
+  - title: "Hacker steals 1 million Cock.li user records in webmail data breach"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/hacker-steals-1-million-cockli-user-records-in-webmail-data-breach/
+    kind: media
+    publishedOn: "2025-06-17"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

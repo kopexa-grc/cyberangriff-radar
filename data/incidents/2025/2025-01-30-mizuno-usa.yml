@@ -1,0 +1,54 @@
+id: 2025-01-30-mizuno-usa
+organization: mizuno-usa
+title:
+  de: "Datendiebstahl beim Sportartikelhersteller Mizuno USA"
+  en: "Data theft at sporting goods maker Mizuno USA"
+summary:
+  de: >-
+    Mizuno USA, die US-Tochter des japanischen Sportartikelherstellers
+    Mizuno, hat am 30. Januar 2025 einen Datendiebstahl gemeldet. Nach
+    Angaben des Unternehmens kopierten Unbekannte zwischen dem 21. August
+    und 29. Oktober 2024 mehrfach Dateien aus seinem Netzwerk; bemerkt wurde
+    das am 6. November 2024. Die Dateien können Namen,
+    Sozialversicherungsnummern, Finanzkontodaten sowie Führerschein- und
+    Passnummern enthalten.
+  en: >-
+    Mizuno USA, the US subsidiary of the Japanese sporting goods maker
+    Mizuno, reported a data theft on 30 January 2025. According to the
+    company, unknown individuals copied files from its network on several
+    occasions between 21 August and 29 October 2024; suspicious activity was
+    detected on 6 November 2024. The files may contain names, Social
+    Security numbers, financial account information and driver's license and
+    passport numbers.
+disclosedOn: "2025-01-30"
+occurred:
+  from: "2024-08-21"
+  to: "2024-10-29"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Gruppe BianLian hatte den Angriff bereits Anfang November 2024 für
+      sich beansprucht. Die Zahl der Betroffenen wurde nicht genannt.
+    en: >-
+      The BianLian group had already claimed the attack in early November
+      2024. The number of people affected was not disclosed.
+actor:
+  name: "BianLian"
+  attributedBy: "BianLian (own claim), as reported by BleepingComputer"
+sources:
+  - title: "Mizuno USA says hackers stayed in its network for two months"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/mizuno-usa-says-hackers-stayed-in-its-network-for-two-months/
+    kind: media
+    publishedOn: "2025-01-31"
+    accessedOn: "2026-12-29"
+  - title: "Mizuno USA Confirms Data Breach Following Ransomware Claim"
+    publisher: "CyberInsider"
+    url: https://cyberinsider.com/mizuno-usa-confirms-data-breach-following-bianlian-ransomware-claim/
+    kind: media
+    publishedOn: "2025-01-31"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

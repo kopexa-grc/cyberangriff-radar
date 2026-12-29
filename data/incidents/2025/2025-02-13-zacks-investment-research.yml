@@ -1,0 +1,50 @@
+id: 2025-02-13-zacks-investment-research
+organization: zacks-investment-research
+title:
+  de: "Mutmaßlicher Abfluss von Kontodaten bei Zacks Investment Research"
+  en: "Alleged leak of account data at Zacks Investment Research"
+summary:
+  de: >-
+    Kontodaten von Nutzern des US-Finanzanalyseanbieters Zacks Investment
+    Research sind in einem Hackerforum veröffentlicht worden. Laut Have I
+    Been Pwned soll das Unternehmen im Juni 2024 angegriffen worden sein;
+    der Dienst nahm die Daten am 13. Februar 2025 auf. Der Datensatz enthält
+    unter anderem E-Mail-Adressen, Namen, Anschriften, Telefonnummern,
+    IP-Adressen und Passwort-Hashes. Zacks reagierte nicht auf Anfragen von
+    Have I Been Pwned und BleepingComputer.
+  en: >-
+    Account data of users of the US investment research company Zacks
+    Investment Research was published on a hacking forum. According to Have
+    I Been Pwned, the company was allegedly breached in June 2024; the
+    service added the data on 13 February 2025. The dataset includes email
+    addresses, names, postal addresses, phone numbers, IP addresses and
+    password hashes. Zacks did not respond to enquiries from Have I Been
+    Pwned and BleepingComputer.
+disclosedOn: "2025-02-13"
+occurred:
+  from: "2024-06"
+attackTypes: [data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Der Datensatz umfasst rund 12 Millionen E-Mail-Adressen; etwa 93
+      Prozent davon waren bereits aus früheren Vorfällen bekannt. Erste
+      Auszüge erschienen laut BleepingComputer Ende Januar 2025.
+    en: >-
+      The dataset contains around 12 million email addresses; roughly 93
+      percent of them were already known from earlier incidents. First
+      samples appeared in late January 2025, according to BleepingComputer.
+sources:
+  - title: "Zacks (2024) Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Zacks2024
+    kind: researcher
+    accessedOn: "2026-12-29"
+  - title: "Hacker leaks account data of 12 million Zacks Investment users"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/hacker-leaks-account-data-of-12-million-zacks-investment-users/
+    kind: media
+    publishedOn: "2025-02-13"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

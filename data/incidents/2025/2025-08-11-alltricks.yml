@@ -1,0 +1,41 @@
+id: 2025-08-11-alltricks
+organization: alltricks
+title:
+  de: "Angreifer verschicken Phishing-Mails über das Versandsystem von Alltricks"
+  en: "Attackers send phishing emails through the mailing system of Alltricks"
+summary:
+  de: >-
+    Der französische Fahrrad-Onlinehändler Alltricks teilte Kunden am 11.
+    August 2025 mit, dass Unbefugte in sein E-Mail-Versandsystem
+    eingedrungen sind. Kunden erhielten von Adressen des Unternehmens
+    Nachrichten, die etwa zum Erneuern des Passworts oder zum Öffnen eines
+    OneDrive-Dokuments aufforderten. Nach Beobachtung von Next lief der
+    Versand über die Plattform Sendinblue (Brevo).
+  en: >-
+    The French online bicycle retailer Alltricks told customers on 11 August
+    2025 that intruders had gained access to its email sending system.
+    Customers received messages from company addresses asking them, for
+    example, to renew their password or open a OneDrive document. Next
+    observed that the emails were sent through the Sendinblue (Brevo)
+    platform.
+disclosedOn: "2025-08-11"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Bank- und Zahlungsdaten sind laut Alltricks nicht betroffen. Ob
+      personenbezogene Daten abgeflossen sind, war zum Zeitpunkt des
+      Berichts offen.
+    en: >-
+      According to Alltricks, bank and payment data are not affected.
+      Whether personal data was taken was still open at the time of the
+      report.
+sources:
+  - title: "Alltricks piraté : de faux mails avec de vrais pièges envoyés aux clients"
+    publisher: "Next"
+    url: https://next.ink/195409/alltricks-pirate-de-faux-mails-avec-de-vrais-pieges-envoyes-aux-clients/
+    kind: media
+    publishedOn: "2025-08-12"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

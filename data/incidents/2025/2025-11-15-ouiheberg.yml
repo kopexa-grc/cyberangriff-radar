@@ -1,0 +1,46 @@
+id: 2025-11-15-ouiheberg
+organization: ouiheberg
+title:
+  de: "Unbefugter Zugriff auf den Kundenbereich des Hosters OuiHeberg"
+  en: "Unauthorised access to the client area of hosting provider OuiHeberg"
+summary:
+  de: >-
+    Der Hostinganbieter OuiHeberg hat seine Kunden über einen Einbruch in
+    den Kundenbereich informiert, wie LowEndBox am 15. November 2025
+    berichtete. Der Anbieter setzte Passwörter zurück, zog einen Teil der
+    Kunden auf neue Server um und informierte Behörden. OuiHeberg
+    bezeichnete seine Virtualizor-Infrastruktur als Einfallstor; der
+    Hersteller Virtualizor widersprach.
+  en: >-
+    The hosting provider OuiHeberg informed its customers of a breach of its
+    client area, LowEndBox reported on 15 November 2025. The provider reset
+    passwords, moved some customers to new servers and notified authorities.
+    OuiHeberg described its Virtualizor infrastructure as the entry point;
+    the vendor Virtualizor disagreed.
+disclosedOn: "2025-11-15"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Laut LowEndBox hatte OuiHeberg bis zum 11. Dezember 2025 keinen Beleg
+      für die behauptete Schwachstelle in Virtualizor vorgelegt. Welche
+      Kundendaten betroffen sind, nennen die Berichte nicht.
+    en: >-
+      According to LowEndBox, OuiHeberg had not provided proof of the
+      claimed Virtualizor vulnerability by 11 December 2025. The reports do
+      not say which customer data was affected.
+sources:
+  - title: "Provider Claims Virtualizor WHMCS Plugin Vulnerability Caused Breach. Virtualizor Doesn't Agree."
+    publisher: "LowEndBox"
+    url: https://lowendbox.com/?p=50585
+    kind: media
+    publishedOn: "2025-11-15"
+    accessedOn: "2026-12-29"
+  - title: "Whatever Happened About that Provider Who Claimed a Virtualizor Bug Caused a Breach?"
+    publisher: "LowEndBox"
+    url: https://lowendbox.com/?p=50882
+    kind: media
+    publishedOn: "2025-12-11"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

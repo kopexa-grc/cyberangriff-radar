@@ -1,0 +1,56 @@
+id: 2025-03-04-wemix
+organization: wemix
+title:
+  de: "Diebstahl von rund 8,65 Millionen WEMIX-Token"
+  en: "Theft of around 8.65 million WEMIX tokens"
+summary:
+  de: >-
+    Bei der südkoreanischen Blockchain-Spieleplattform WEMIX, einer Tochter
+    des Spieleentwicklers Wemade, haben Angreifer am 28. Februar 2025
+    insgesamt 8.654.860 WEMIX-Token gestohlen. Die Stiftung machte den
+    Vorfall am 4. März 2025 bekannt. Nach Angaben des Geschäftsführers Kim
+    Seok-hwan nutzten die Täter gestohlene Authentifizierungsschlüssel eines
+    Überwachungsdienstes der NFT-Plattform Nile. Der Dienst wurde
+    abgeschaltet und in eine neue Umgebung verlagert.
+  en: >-
+    Attackers stole a total of 8,654,860 WEMIX tokens on 28 February 2025
+    from South Korean blockchain gaming platform WEMIX, a subsidiary of game
+    developer Wemade. The foundation disclosed the incident on 4 March 2025.
+    According to CEO Kim Seok-hwan, the perpetrators used stolen
+    authentication keys of a monitoring service for the NFT platform Nile.
+    The service was taken offline and migrated to a new environment.
+disclosedOn: "2025-03-04"
+occurred:
+  from: "2025-02-28"
+attackTypes: [unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der Wert der Token wird in den Berichten mit 6,1 bis 6,2 Millionen
+      US-Dollar angegeben.
+    en: >-
+      The reports put the value of the tokens at 6.1 to 6.2 million US
+      dollars.
+sources:
+  - title: "Blockchain gaming platform WEMIX hacked to steal $6.1 million"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/blockchain-gaming-platform-wemix-hacked-to-steal-61-million/
+    kind: media
+    publishedOn: "2025-03-18"
+    accessedOn: "2026-12-29"
+  - title: "Wemix says delay in disclosing $6.2 million hack was to prevent panic: report"
+    publisher: "The Block"
+    url: https://www.theblock.co/post/346565/wemix-hack-delayed-report
+    kind: media
+    publishedOn: "2025-03-17"
+    accessedOn: "2026-12-29"
+  - title: "'Wemade Faces Second Delisting Crisis After WEMIX 9 Billion Hacking'"
+    publisher: "Asia Business Daily"
+    url: https://www.asiae.co.kr/en/article/2025030518554998454
+    kind: media
+    publishedOn: "2025-03-05"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

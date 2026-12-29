@@ -1,0 +1,47 @@
+id: 2025-07-24-toptal
+organization: toptal
+title:
+  de: "Übernahme des GitHub-Kontos von Toptal und Verbreitung schädlicher npm-Pakete"
+  en: "Takeover of Toptal's GitHub account and release of malicious npm packages"
+summary:
+  de: >-
+    Angreifer haben am 20. Juli 2025 das GitHub-Konto von Toptal übernommen,
+    einem Vermittler freiberuflicher Entwickler. Sie machten laut einem
+    Bericht vom 24. Juli 2025 73 Repositories öffentlich und
+    veröffentlichten zehn schädliche npm-Pakete, die GitHub-Zugangstoken
+    stehlen und Systeme löschen sollten. Am 23. Juli wurden die Pakete
+    zurückgezogen. Nach Angaben von Toptal gehen die verwendeten
+    Zugangsdaten auf die Datenlecks bei LastPass zurück.
+  en: >-
+    On 20 July 2025, attackers took over the GitHub account of Toptal, a
+    marketplace for freelance developers. According to a report of 24 July
+    2025, they made 73 repositories public and released ten malicious npm
+    packages designed to steal GitHub authentication tokens and wipe
+    systems. The packages were deprecated on 23 July. According to Toptal,
+    the credentials used were traced back to the LastPass breaches.
+disclosedOn: "2025-07-24"
+occurred:
+  from: "2025-07-20"
+  to: "2025-07-23"
+attackTypes: [account-takeover, supply-chain, malware]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      Die Pakete wurden laut Bericht rund 5.000 Mal heruntergeladen. Toptal
+      erklärte Anfang August, die Abrufe stammten fast nur von automatischen
+      Sicherheitsscannern, Geschädigte seien nicht bekannt.
+    en: >-
+      According to the report, the packages were downloaded roughly 5,000
+      times. Toptal stated in early August that almost all downloads came
+      from automated security scanners and that no one was known to have
+      been affected.
+sources:
+  - title: "Hackers breach Toptal GitHub account, publish malicious npm packages"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/hackers-breach-toptal-github-account-publish-malicious-npm-packages/
+    kind: media
+    publishedOn: "2025-07-24"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

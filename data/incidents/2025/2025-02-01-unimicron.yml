@@ -1,0 +1,44 @@
+id: 2025-02-01-unimicron
+organization: unimicron
+title:
+  de: "Ransomware-Angriff auf eine Tochtergesellschaft von Unimicron"
+  en: "Ransomware attack on a subsidiary of Unimicron"
+summary:
+  de: >-
+    Der taiwanische Leiterplattenhersteller Unimicron hat am 1. Februar 2025
+    über die Börse Taiwan einen Ransomware-Angriff gemeldet. Betroffen war
+    laut Mitteilung am 30. Januar 2025 die chinesische Tochtergesellschaft
+    Unimicron Technology (Shenzhen) Corp. Das Unternehmen bezeichnete die
+    Auswirkungen als begrenzt und beauftragte externe Forensiker.
+  en: >-
+    Taiwanese printed circuit board maker Unimicron reported a ransomware
+    attack via the Taiwan Stock Exchange on 1 February 2025. According to
+    the bulletin, its China-based subsidiary Unimicron Technology (Shenzhen)
+    Corp. was affected on 30 January 2025. The company described the impact
+    as limited and engaged external forensic experts.
+disclosedOn: "2025-02-01"
+occurred:
+  from: "2025-01-30"
+attackTypes: [ransomware]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Gruppe Sarcoma behauptete, 377 GB an Daten erbeutet zu haben, und
+      veröffentlichte Proben. Unimicron hat einen Datenabfluss nicht
+      bestätigt.
+    en: >-
+      The Sarcoma group claimed to have taken 377 GB of data and published
+      samples. Unimicron did not confirm a data breach.
+related:
+  - organization: unimicron-shenzhen
+    role: subsidiary
+sources:
+  - title: "Sarcoma ransomware claims breach at giant PCB maker Unimicron"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/sarcoma-ransomware-claims-breach-at-giant-pcb-maker-unimicron/
+    kind: media
+    publishedOn: "2025-02-12"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

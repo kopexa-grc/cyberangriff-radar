@@ -1,0 +1,57 @@
+id: 2025-03-20-klickitat-valley-health
+organization: klickitat-valley-health
+title:
+  de: "Diebstahl von Patientendaten bei Klickitat Valley Health"
+  en: "Theft of patient data at Klickitat Valley Health"
+summary:
+  de: >-
+    Das gemeinnützige Krankenhaus Klickitat Valley Health in Goldendale im
+    US-Bundesstaat Washington informierte im März 2025 Patienten über einen
+    Datendiebstahl. Nach eigenen Angaben bemerkte es am 23. Februar 2025
+    ungewöhnliche Aktivitäten in seinen IT-Systemen. Die Untersuchung ergab,
+    dass ein Unbefugter am 18. Februar Kopien bestimmter Dateien erlangt
+    hatte. Sie enthalten unter anderem Namen, Geburtsdaten,
+    Sozialversicherungsnummern, Versicherungs- und Behandlungsdaten.
+  en: >-
+    The non-profit hospital Klickitat Valley Health in Goldendale in the US
+    state of Washington informed patients of a data theft in March 2025. It
+    said it identified unusual activity in its IT systems on 23 February
+    2025. The investigation determined that an unauthorized person had
+    obtained copies of certain files on 18 February. They contain names,
+    dates of birth, Social Security numbers, insurance data and treatment
+    data, among other things.
+disclosedOn: "2025-03-20"
+occurred:
+  from: "2025-02-18"
+  to: "2025-02-23"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Datum der Patientenmitteilung nennen die Quellen nicht, angegeben
+      ist das Datum des ersten gefundenen Berichts. Die Ransomware-Gruppe
+      Kraken beanspruchte den Angriff für sich, das Krankenhaus hat das
+      nicht bestätigt.
+    en: >-
+      The sources do not give the date of the notice to patients; the date
+      shown is that of the first report found. The ransomware group Kraken
+      claimed the attack, which the hospital has not verified.
+actor:
+  name: "Kraken"
+  attributedBy: "Kraken (own claim), as reported by Comparitech"
+sources:
+  - title: "Ransomware gang says it hacked Klickitat Valley Health, stole SSNs and PHI"
+    publisher: "Comparitech"
+    url: https://comparitech.com/news/ransomware-gang-says-it-hacked-klickitat-valley-health-stole-ssns-and-phi
+    kind: media
+    publishedOn: "2025-03-20"
+    accessedOn: "2026-12-29"
+  - title: "Cyber attack on Klickitat Valley Health compromised patients' sensitive information"
+    publisher: "teiss"
+    url: https://www.teiss.co.uk/news/cyber-attack-on-klickitat-valley-health-compromised-patients-sensitive-information-15532
+    kind: media
+    publishedOn: "2025-03-24"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

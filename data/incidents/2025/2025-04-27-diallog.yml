@@ -1,0 +1,48 @@
+id: 2025-04-27-diallog
+organization: diallog
+title:
+  de: "Unbefugter Zugriff auf interne Systeme von Diallog Telecommunications"
+  en: "Unauthorised access to internal systems of Diallog Telecommunications"
+summary:
+  de: >-
+    Der kanadische Telekommunikationsanbieter Diallog Telecommunications hat
+    am 26. April 2025 einen unbefugten Zugriff Dritter auf interne Systeme
+    festgestellt. Einen Tag später führte die Gruppe RALord das Unternehmen
+    auf ihrer Leak-Seite. Nach Angaben von Diallog können die betroffenen
+    Systeme Dateien mit Kunden- und Kontodaten enthalten haben, bei einer
+    begrenzten Zahl von Privatkunden auch Zahlungsunterlagen. Das
+    Unternehmen informierte die kanadische Datenschutzbehörde.
+  en: >-
+    Canadian telecommunications provider Diallog Telecommunications
+    identified unauthorised third-party access to internal systems on 26
+    April 2025. One day later, the RALord group listed the company on its
+    leak site. According to Diallog, the affected systems may have included
+    files containing customer and account data and, for a limited number of
+    residential customers, payment-related records. The company notified the
+    Canadian privacy commissioner.
+disclosedOn: "2025-04-27"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Passwörter, Zugangsdaten und aktive Kreditkartendaten waren nach
+      Angaben des Unternehmens nicht betroffen. Einen Datenabfluss oder
+      Ransomware erwähnt die Mitteilung nicht.
+    en: >-
+      According to the company, passwords, login credentials and active
+      credit card information were not affected. The notice does not mention
+      data theft or ransomware.
+sources:
+  - title: "Security Notice from Diallog Telecommunications"
+    publisher: "Diallog Telecommunications"
+    url: https://diallog.com/?p=266780
+    kind: organization
+    accessedOn: "2026-12-29"
+  - title: "Diallog claimed by Ralord"
+    publisher: "Ransomware.live"
+    url: https://www.ransomware.live/id/RElBTExPRyBjb21wYW55QHJhbG9yZA==
+    kind: researcher
+    publishedOn: "2025-04-27"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

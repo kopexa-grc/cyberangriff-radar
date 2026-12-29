@@ -1,0 +1,57 @@
+id: 2025-07-15-us-army-national-guard
+organization: us-army-national-guard
+title:
+  de: "Salt Typhoon im Netz der Army National Guard eines US-Bundesstaats"
+  en: "Salt Typhoon in the network of a US state's Army National Guard"
+summary:
+  de: >-
+    Die Gruppe Salt Typhoon ist in das Netzwerk der Army National Guard
+    eines US-Bundesstaats eingedrungen und blieb dort von März bis Dezember
+    2024 unentdeckt. Das geht aus einem Vermerk des
+    US-Heimatschutzministeriums vom Juni 2025 hervor, über den NBC News am
+    15. Juli 2025 berichtete. Laut dem Vermerk wurden
+    Netzwerkkonfigurationen, Netzpläne, Administratorzugangsdaten und
+    personenbezogene Daten von Militärangehörigen entwendet. Ein Sprecher
+    des National Guard Bureau bestätigte das Eindringen, nannte aber keine
+    Einzelheiten.
+  en: >-
+    The Salt Typhoon group broke into the network of a US state's Army
+    National Guard and remained undetected there from March to December
+    2024. This is stated in a US Department of Homeland Security memo of
+    June 2025, on which NBC News reported on 15 July 2025. According to the
+    memo, network configurations, network diagrams, administrator
+    credentials and personal data of service members were stolen. A National
+    Guard Bureau spokesperson confirmed the compromise but gave no details.
+disclosedOn: "2025-07-15"
+occurred:
+  from: "2024-03"
+  to: "2024-12"
+attackTypes: [espionage, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Um welchen Bundesstaat es geht, nennt der Vermerk nicht. Die
+      chinesische Botschaft erklärte, die USA hätten keine schlüssigen
+      Beweise für eine Verbindung zur chinesischen Regierung vorgelegt.
+    en: >-
+      The memo does not name the state. The Chinese embassy said the US had
+      not produced conclusive evidence of a link to the Chinese government.
+actor:
+  name: "Salt Typhoon"
+  attributedBy: "US Department of Homeland Security"
+sources:
+  - title: "National Guard was hacked by China's 'Salt Typhoon' campaign, DHS says"
+    publisher: "NBC News"
+    url: https://www.nbcnews.com/security/national-security/national-guard-was-hacked-chinas-salt-typhoon-dhs-says-rcna218648
+    kind: media
+    publishedOn: "2025-07-15"
+    accessedOn: "2026-12-29"
+  - title: "Chinese hackers breached National Guard to steal network configurations"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/chinese-hackers-breached-national-guard-to-steal-network-configurations/
+    kind: media
+    publishedOn: "2025-07-17"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

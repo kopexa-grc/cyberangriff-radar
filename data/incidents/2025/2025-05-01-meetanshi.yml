@@ -1,0 +1,48 @@
+id: 2025-05-01-meetanshi
+organization: meetanshi
+title:
+  de: "Server des Magento-Entwicklers Meetanshi gehackt"
+  en: "Server of Magento extension developer Meetanshi hacked"
+summary:
+  de: >-
+    Der Anbieter von Erweiterungen für die Shopsoftware Magento Meetanshi
+    hat bestätigt, dass sein Server gehackt wurde. Das berichtete die
+    Sicherheitsfirma Sansec am 1. Mai 2025. Sansec fand in 21 Erweiterungen
+    der Anbieter Tigren, Magesolution und Meetanshi die gleiche Hintertür,
+    die zum Teil schon 2019 eingebaut und spätestens ab dem 20. April 2025
+    ausgenutzt wurde. Meetanshi erklärte, die eigene Software sei nicht
+    manipuliert worden.
+  en: >-
+    Meetanshi, a provider of extensions for the Magento shop software,
+    confirmed that its server was hacked. Security firm Sansec reported this
+    on 1 May 2025. Sansec found the same backdoor in 21 extensions by the
+    vendors Tigren, Magesolution and Meetanshi, some of it planted as early
+    as 2019 and exploited since at least 20 April 2025. Meetanshi stated
+    that its software had not been tampered with.
+disclosedOn: "2025-05-01"
+attackTypes: [supply-chain, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Sansec schätzt, dass 500 bis 1.000 Onlineshops Software mit der
+      Hintertür einsetzten. Tigren bestritt gegenüber Sansec einen Angriff,
+      Magesolution antwortete nicht.
+    en: >-
+      Sansec estimates that 500 to 1,000 online stores were running
+      backdoored software. Tigren denied to Sansec that it had been hacked,
+      and Magesolution did not respond.
+sources:
+  - title: "Backdoor found in popular ecommerce components"
+    publisher: "Sansec"
+    url: https://sansec.io/research/license-backdoor
+    kind: researcher
+    publishedOn: "2025-05-01"
+    accessedOn: "2026-12-29"
+  - title: "Magento supply chain attack compromises hundreds of e-stores"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/magento-supply-chain-attack-compromises-hundreds-of-e-stores/
+    kind: media
+    publishedOn: "2025-05-02"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

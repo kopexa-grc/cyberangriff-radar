@@ -1,0 +1,64 @@
+id: 2025-11-14-rdv360
+organization: rdv360
+title:
+  de: "Daten aus Terminbuchungen französischer Rathäuser bei RDV360 entwendet"
+  en: "Data from appointment bookings at French town halls taken from RDV360"
+summary:
+  de: >-
+    Angreifer drangen in die Terminplattform RDV360 ein, über die
+    französische Kommunen Termine für Ausweise und Pässe vergeben. Die Stadt
+    Brest machte am 14. November 2025 als eine der ersten ein Eindringen in
+    ihre Terminplattform bekannt, schaltete die Onlinebuchung ab und
+    informierte die CNIL. RDV360 erstattete laut Banque des Territoires
+    Anzeige und arbeitet mit der Cybersicherheitsbehörde ANSSI und den
+    Ermittlern der OFAC zusammen.
+  en: >-
+    Attackers broke into the appointment platform RDV360, which French
+    municipalities use to schedule appointments for identity cards and
+    passports. On 14 November 2025 the city of Brest was among the first to
+    disclose an intrusion on its appointment platform; it took online
+    booking offline and informed the CNIL. According to Banque des
+    Territoires, RDV360 filed a criminal complaint and is working with the
+    cybersecurity agency ANSSI and the investigators of OFAC.
+disclosedOn: "2025-11-14"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Brest nannte rund 50.000 Kontaktdatensätze mit Namen und teils
+      Geschlecht, Postanschrift, E-Mail-Adresse und Telefonnummer. Zur
+      gleichen Zeit wurde auch der Anbieter Synbird angegriffen.
+    en: >-
+      Brest cited around 50,000 contact records with names and in some cases
+      gender, postal address, email address and telephone number. The
+      provider Synbird was attacked around the same time.
+related:
+  - organization: ville-de-brest
+    role: customer
+sources:
+  - title: "Fuite de données dans 1.300 communes, les prestataires en cause"
+    publisher: "Banque des Territoires"
+    url: https://www.banquedesterritoires.fr/fuite-de-donnees-dans-1300-communes-les-prestataires-en-cause
+    kind: media
+    accessedOn: "2026-12-29"
+  - title: "Piratage informatique. La ville de Brest victime d'une intrusion malveillante, 50 000 personnes concernées"
+    publisher: "France 3 Bretagne"
+    url: https://france3-regions.franceinfo.fr/bretagne/finistere/brest/piratage-informatique-la-ville-de-brest-victime-d-une-intrusion-malveillante-50-000-personnes-concernees-3249715.html
+    kind: media
+    publishedOn: "2025-11-14"
+    accessedOn: "2026-12-29"
+  - title: "Vol de données : plus de 1 300 mairies françaises touchées par un piratage"
+    publisher: "Mac4Ever"
+    url: https://www.mac4ever.com/divers/193414-vol-de-donnees-plus-de-1-300-mairies-francaises-touchees-par-un-piratage
+    kind: media
+    publishedOn: "2025-12-02"
+    accessedOn: "2026-12-29"
+  - title: "Cette société développe l'IA pour mieux gérer les demandes des citoyens dans les mairies"
+    publisher: "France 3 Bretagne"
+    url: https://france3-regions.franceinfo.fr/bretagne/ille-et-vilaine/rennes/c-est-le-sens-de-l-histoire-cette-societe-developpe-l-ia-pour-mieux-gerer-les-demandes-des-citoyens-dans-les-mairies-3339908.html
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

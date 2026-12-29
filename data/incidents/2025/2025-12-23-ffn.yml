@@ -1,0 +1,51 @@
+id: 2025-12-23-ffn
+organization: ffn
+title:
+  de: "Mitgliederdaten des französischen Schwimmverbands entwendet"
+  en: "Member data of the French swimming federation stolen"
+summary:
+  de: >-
+    Angreifer entwendeten in der Nacht vom 6. auf den 7. Dezember 2025 Daten
+    aus Extranat, der Verwaltungsplattform des französischen Schwimmverbands
+    FFN. Der Verband informierte seine Mitgliedsorganisationen noch im
+    Dezember. Die Server wurden vorübergehend in den Wartungsmodus versetzt.
+    Der Verband erstattete Anzeige und informierte CNIL und ANSSI.
+  en: >-
+    On the night of 6 to 7 December 2025 attackers stole data from Extranat,
+    the administration platform of the French swimming federation FFN. The
+    federation informed the members of its network in December. The servers
+    were temporarily put into maintenance mode. The federation filed a
+    criminal complaint and informed CNIL and ANSSI.
+disclosedOn: "2025-12-23"
+occurred:
+  from: "2025-12-06"
+  to: "2025-12-07"
+attackTypes: [data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen sein können Name, Geschlecht, Geburtsdatum und -ort,
+      Staatsangehörigkeit, Kontaktdaten, Lizenznummer sowie Ergebnisse und
+      Diplome. Hinweise auf abgeflossene Bankdaten gab es laut Verband
+      nicht.
+    en: >-
+      Name, gender, date and place of birth, nationality, contact details,
+      licence number as well as results and diplomas may be affected.
+      According to the federation, no bank data was identified among the
+      compromised data.
+sources:
+  - title: "Communiqué FFN - Vol de données Extranat"
+    publisher: "Fédération Française de Natation"
+    url: https://www.ffnatation.fr/actualites/actu-reseau/communique-ffn-vol-de-donnees-extranat
+    kind: organization
+    accessedOn: "2026-12-29"
+  - title: "Natation. La Fédération française porte plainte après une cyberattaque"
+    publisher: "Ouest-France"
+    url: https://www.ouest-france.fr/sport/natation/natation-la-federation-francaise-porte-plainte-apres-une-cyberattaque-686e675c-fb95-11f0-b421-129bd2858122
+    kind: media
+    publishedOn: "2026-01-27"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,56 @@
+id: 2025-11-12-weda
+organization: weda
+title:
+  de: "Cyberangriff auf den Arztsoftware-Anbieter Weda"
+  en: "Cyberattack on medical software provider Weda"
+summary:
+  de: >-
+    Der französische Anbieter von Praxissoftware Weda, eine Tochter der
+    Vidal-Gruppe, hat am 10. November 2025 nach ungewöhnlichen Aktivitäten
+    auf Nutzerkonten den Zugang zu seinem Dienst abgeschaltet und seine
+    Kunden am 12. November informiert. Mehr als 23.000 Ärzte und
+    Einrichtungen konnten mehrere Tage nicht auf Patientendaten zugreifen;
+    seit dem 14. November lief die Software wieder eingeschränkt. Die
+    Datenschutzbehörde CNIL teilte mit, Weda habe sie über eine
+    Datenschutzverletzung informiert.
+  en: >-
+    The French practice software provider Weda, a subsidiary of the Vidal
+    group, shut down access to its service on 10 November 2025 after unusual
+    activity on user accounts and informed its customers on 12 November.
+    More than 23,000 doctors and facilities could not access patient data
+    for several days; the software was running again with limited functions
+    from 14 November. The data protection authority CNIL said Weda had
+    notified it of a data breach.
+disclosedOn: "2025-11-12"
+occurred:
+  from: "2025-11-10"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut der Mitteilung an die Kunden könnten die Zugriffe einen
+      teilweisen Abzug von Daten ermöglicht haben; bestätigt war das zu
+      diesem Zeitpunkt nicht.
+    en: >-
+      According to the message to customers, the access may have allowed a
+      partial extraction of data; this had not been confirmed at that point.
+sources:
+  - title: "Question : Vous êtes professionnel de santé et concerné par la violation de données affectant la société WEDA"
+    publisher: "CNIL"
+    url: https://cnil.fr/fr/cnil-direct/question/2652
+    kind: authority
+    accessedOn: "2026-12-29"
+  - title: "Weda : une cyberattaque et une semaine de galère pour 23 000 médecins"
+    publisher: "Next"
+    url: https://next.ink/209097/weda-une-cyberattaque-et-une-semaine-de-galere-pour-23-000-medecins/
+    kind: media
+    publishedOn: "2025-11-17"
+    accessedOn: "2026-12-29"
+  - title: "Cible d’une cyberattaque, le logiciel Weda reprend du service en mode dégradé, les généralistes inquiets"
+    publisher: "Le Quotidien du Médecin"
+    url: https://www.lequotidiendumedecin.fr/liberal-soins-de-ville/gestion-cabinet/cible-dune-cyberattaque-le-logiciel-weda-reprend-du-service-en-mode-degrade-les-generalistes
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

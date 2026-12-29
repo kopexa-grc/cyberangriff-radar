@@ -1,0 +1,60 @@
+id: 2025-01-08-baymark-health-services
+organization: baymark-health-services
+title:
+  de: "Unbefugter Zugriff auf Patientendaten des Suchthilfeanbieters BayMark"
+  en: "Unauthorised access to patient data at addiction treatment provider BayMark"
+summary:
+  de: >-
+    Der texanische Suchthilfeanbieter BayMark Health Services hat am 8.
+    Januar 2025 mit der Benachrichtigung von Patienten über einen
+    Cyberangriff begonnen. Das Unternehmen hatte am 11. Oktober 2024 eine
+    Störung seiner IT bemerkt. Nach seinen Angaben griffen Unbefugte
+    zwischen dem 24. September und dem 14. Oktober 2024 auf Dateien zu.
+    Betroffen sein können Sozialversicherungs- und Führerscheinnummern sowie
+    Angaben zu Behandlung und Diagnose.
+  en: >-
+    Texas-based addiction treatment provider BayMark Health Services began
+    notifying patients of a cyberattack on 8 January 2025. The company had
+    noticed a disruption of its IT on 11 October 2024. According to the
+    company, unauthorised parties accessed files between 24 September and 14
+    October 2024. Social Security and driver's license numbers as well as
+    treatment and diagnostic information may be affected.
+disclosedOn: "2025-01-08"
+occurred:
+  from: "2024-09-24"
+  to: "2024-10-14"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Gruppe RansomHub reklamierte den Angriff im Oktober 2024 für sich
+      und stellte nach eigenen Angaben 1,5 TB an Daten ins Netz. BayMark
+      erwähnt in seinen Mitteilungen keine Ransomware. Die Zahl der
+      Betroffenen ist in den Quellen nicht genannt.
+    en: >-
+      The RansomHub group claimed the attack in October 2024 and, by its own
+      account, published 1.5 TB of data. BayMark does not mention ransomware
+      in its notices. The sources do not state the number of people
+      affected.
+sources:
+  - title: "Largest US addiction treatment provider notifies patients of data breach"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/largest-us-addiction-treatment-provider-notifies-patients-of-data-breach/
+    kind: media
+    publishedOn: "2025-01-09"
+    accessedOn: "2026-12-29"
+  - title: "Major Addiction Treatment Firm BayMark Confirms Ransomware Attack Caused Data Breach"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/major-addiction-treatment-firm-baymark-confirms-ransomware-attack-caused-data-breach/
+    kind: media
+    publishedOn: "2025-01-10"
+    accessedOn: "2026-12-29"
+  - title: "Drug addiction treatment company fesses up to data theft"
+    publisher: "The Register"
+    url: https://theregister.com/security/2025/01/10/drug-addiction-treatment-company-fesses-up-to-data-theft/390711
+    kind: media
+    publishedOn: "2025-01-10"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

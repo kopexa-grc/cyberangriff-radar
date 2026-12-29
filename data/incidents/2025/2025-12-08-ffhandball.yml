@@ -1,0 +1,40 @@
+id: 2025-12-08-ffhandball
+organization: ffhandball
+title:
+  de: "Unbefugter Zugriff auf Verwaltungssoftware des französischen Handballverbands"
+  en: "Unauthorised access to administration software of the French handball federation"
+summary:
+  de: >-
+    Der französische Handballverband informierte per E-Mail über einen
+    unbefugten Zugriff auf seine Software GestHand, wie Next am 8. Dezember
+    2025 berichtete. Vereine, Komitees und Ligen nutzen sie für ihre
+    Verwaltung. Der Verband sperrte nach eigenen Angaben die betroffenen
+    Zugänge und setzte die Passwörter der Nutzer zurück. Er informierte CNIL
+    und ANSSI und erstattete Anzeige.
+  en: >-
+    The French handball federation informed people by email about
+    unauthorised access to its GestHand software, as Next reported on 8
+    December 2025. Clubs, committees and leagues use it for their
+    administration. The federation says it disabled the access in question
+    and reset user passwords. It informed CNIL and ANSSI and filed a
+    criminal complaint.
+disclosedOn: "2025-12-08"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind laut Next Name, Geschlecht, Geburtsdatum,
+      E-Mail-Adresse und Telefonnummer.
+    en: >-
+      According to Next, name, gender, date of birth, email address and
+      telephone number are affected.
+sources:
+  - title: "Nouvelles fuites de données personnelles : Fédération française de handball et Cuisinella"
+    publisher: "Next"
+    url: https://next.ink/brief_article/nouvelles-fuites-de-donnees-personnelles-federation-francaise-de-handball-et-cuisinella/
+    kind: media
+    publishedOn: "2025-12-08"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,54 @@
+id: 2025-12-03-medecindirect
+organization: medecindirect
+title:
+  de: "Gesundheitsdaten von Nutzern der Telemedizin-Plattform MédecinDirect betroffen"
+  en: "Health data of users of telemedicine platform MédecinDirect affected"
+summary:
+  de: >-
+    Die französische Telemedizin-Plattform MédecinDirect entdeckte nach
+    eigenen Angaben am 28. November 2025 einen unbefugten Zugriff auf ihre
+    Systeme und unterband ihn. Am 3. Dezember informierte sie die
+    Betroffenen. Das Unternehmen meldete den Vorfall der Datenschutzbehörde
+    CNIL und erstattete Anzeige bei der Staatsanwaltschaft Paris.
+  en: >-
+    The French telemedicine platform MédecinDirect says it detected and
+    stopped unauthorised access to its systems on 28 November 2025. It
+    informed those affected on 3 December. The company reported the incident
+    to the data protection authority CNIL and filed a criminal complaint
+    with the Paris public prosecutor.
+disclosedOn: "2025-12-03"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Rund 285.000 Personen wurden informiert, die Gruppe Dumpsec sprach von
+      323.069 Patienten. Betroffen sein können Kontaktdaten, Anlass der
+      Sprechstunde, Fragebögen, schriftlicher Austausch mit Ärzten und in
+      begrenzter Zahl Sozialversicherungsnummern. Libération prüfte laut
+      Caducee.net einen Auszug entwendeter Daten und hielt ihn für echt.
+    en: >-
+      Around 285,000 people were informed, while the group Dumpsec spoke of
+      323,069 patients. Contact details, reason for consultation,
+      questionnaires, written exchanges with doctors and, in a limited
+      number of cases, social security numbers may be affected. According to
+      Caducee.net, Libération authenticated an extract of stolen data.
+sources:
+  - title: "Incident récent de sécurité informatique : Informations sur la réponse de MédecinDirect"
+    publisher: "MédecinDirect"
+    url: https://www.medecindirect.fr/blog/incident-securite-medecindirect-informations
+    kind: organization
+    accessedOn: "2026-12-29"
+  - title: "MédecinDirect : fuite de données de santé, jusqu'à 323 069 patients concernés"
+    publisher: "Caducee.net"
+    url: https://www.caducee.net/actualite-medicale/16715/medecindirect-fuite-de-donnees-de-sante-jusqu-a-323-069-patients-concernes.html
+    kind: media
+    accessedOn: "2026-12-29"
+  - title: "MédecinDirect piraté : les données médicales de Français ont été volées"
+    publisher: "KultureGeek"
+    url: https://kulturegeek.fr/news-343304/medecindirect-pirate-donnees-medicales-francais-ete-volees
+    kind: media
+    publishedOn: "2025-12-05"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

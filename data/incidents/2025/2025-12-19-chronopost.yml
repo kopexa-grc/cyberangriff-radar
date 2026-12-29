@@ -1,0 +1,51 @@
+id: 2025-12-19-chronopost
+organization: chronopost
+title:
+  de: "Daten zu Chronopost-Sendungen aus dem Pickup-Netz veröffentlicht"
+  en: "Data on Chronopost parcels from the Pickup network published"
+summary:
+  de: >-
+    Ein Angreifer veröffentlichte am 19. Dezember 2025 im Forum BreachForums
+    eine Datenbank, die nach seinen Angaben aus den Pickup-Systemen des
+    französischen Paketdienstes Chronopost stammt. Pickup betreibt das Netz
+    der Paketshops. Chronopost bestätigte den Vorfall laut Génération NT und
+    führte ihn auf eine Sicherheitslücke vom Frühjahr 2025 zurück, die
+    damals behandelt worden sei.
+  en: >-
+    On 19 December 2025 an attacker published a database on BreachForums
+    that, by his account, came from the Pickup systems of the French parcel
+    service Chronopost. Pickup operates the network of parcel shops.
+    According to Génération NT, Chronopost confirmed the incident and
+    attributed it to a security flaw in spring 2025 that it said had been
+    dealt with at the time.
+disclosedOn: "2025-12-19"
+attackTypes: [data-breach]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von 860.000 Datensätzen stammt vom Angreifer. Enthalten sind
+      Namen, E-Mail-Adressen, Sendungsnummern und Paketdaten zu Sendungen,
+      die laut dem Experten Christophe Boutry zwischen dem 25. Februar und
+      dem 10. April 2025 aufgegeben wurden.
+    en: >-
+      The figure of 860,000 records comes from the attacker. The data
+      contains names, email addresses, tracking numbers and parcel details
+      for shipments that, according to the expert Christophe Boutry, were
+      dropped off between 25 February and 10 April 2025.
+sources:
+  - title: "Chronopost confirme une nouvelle fuite de données via son réseau Pickup"
+    publisher: "Génération NT"
+    url: https://www.generation-nt.com/actualites/chronopost-fuite-donnees-pickup-piratage-colis-2068262
+    kind: media
+    publishedOn: "2025-12-23"
+    accessedOn: "2026-12-29"
+  - title: "Chronopost piraté ? Les données de 860 000 Français ont fuité"
+    publisher: "KultureGeek"
+    url: https://kulturegeek.fr/news-344103/chronopost-pirate-donnees-860-000-francais-fuite
+    kind: media
+    publishedOn: "2025-12-22"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

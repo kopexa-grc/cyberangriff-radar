@@ -1,0 +1,40 @@
+id: 2025-11-23-iberia
+organization: iberia
+title:
+  de: "Unbefugter Zugriff auf Kundendaten von Iberia bei einem Drittanbieter"
+  en: "Unauthorized access to Iberia customer data at a third party"
+summary:
+  de: >-
+    Die spanische Fluggesellschaft Iberia hat laut Antena 3 einen unbefugten
+    externen Zugriff auf ein Kommunikations-Repository gemeldet, das ein
+    Drittanbieter hostet und verwaltet. Betroffen sein können Namen,
+    E-Mail-Adressen, Telefonnummern und Kartennummern des Programms Iberia
+    Club. Auch einige Buchungscodes für künftige Flüge wurden entwendet.
+    Vollständige Zahlungsdaten und Zugangsdaten zu Iberia-Konten seien nicht
+    abgeflossen.
+  en: >-
+    The Spanish airline Iberia has reported unauthorized external access to
+    a communication repository hosted and managed by a third party,
+    according to Antena 3. Names, email addresses, phone numbers and Iberia
+    Club card numbers may be affected. Some booking codes for future flights
+    were also extracted. No complete payment data or login credentials for
+    Iberia accounts were obtained, the airline said.
+disclosedOn: "2025-11-23"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "Iberia sufre un ciberataque que compromete datos personales de sus clientes"
+    publisher: "Antena 3 Noticias"
+    url: https://www.antena3.com/noticias/economia/iberia-sufre-ciberataque-que-compromete-datos-personales-sus-clientes_202511236922eec6df41134465e5f8b1.html
+    kind: media
+    publishedOn: "2025-11-23"
+    accessedOn: "2026-12-29"
+  - title: "Iberia: brecha de seguridad (28/11/2025)"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/iberia-2025-11-28/
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,50 @@
+id: 2025-06-17-scania
+organization: scania
+title:
+  de: "Dokumente zu Versicherungsfällen bei Scania entwendet"
+  en: "Insurance claim documents stolen from Scania"
+summary:
+  de: >-
+    Der schwedische Nutzfahrzeughersteller Scania hat gegenüber
+    BleepingComputer einen Angriff auf die Anwendung insurance.scania.com
+    bestätigt, die ein externer IT-Partner bereitstellt. Am 28. und 29. Mai
+    2025 nutzte ein Angreifer die Zugangsdaten eines externen Nutzers und
+    lud Dokumente zu Versicherungsfällen herunter. Nach Annahme des
+    Unternehmens stammten die Zugangsdaten aus einer Infektion mit
+    Schadsoftware zum Passwortdiebstahl. Am 30. Mai drohte der Angreifer
+    Beschäftigten per E-Mail mit der Veröffentlichung.
+  en: >-
+    The Swedish commercial vehicle manufacturer Scania has confirmed to
+    BleepingComputer an attack on the application insurance.scania.com,
+    which is provided by an external IT partner. On 28 and 29 May 2025 an
+    attacker used the credentials of an external user and downloaded
+    documents related to insurance claims. The company assumes that the
+    credentials were leaked by password stealer malware. On 30 May the
+    attacker emailed employees and threatened to publish the data.
+disclosedOn: "2025-06-17"
+occurred:
+  from: "2025-05-28"
+  to: "2025-05-29"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Personen war nicht bekannt. Laut Scania
+      veröffentlichte ein Akteur namens Hensi die Daten später.
+    en: >-
+      The number of people affected was not known. According to Scania, an
+      actor named Hensi later leaked the data.
+actor:
+  name: "Hensi"
+  attributedBy: "Scania, as reported by BleepingComputer"
+sources:
+  - title: "Scania confirms insurance claim data breach in extortion attempt"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/scania-confirms-insurance-claim-data-breach-in-extortion-attempt/
+    kind: media
+    publishedOn: "2025-06-17"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

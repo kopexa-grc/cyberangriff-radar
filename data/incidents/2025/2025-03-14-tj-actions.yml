@@ -1,0 +1,62 @@
+id: 2025-03-14-tj-actions
+organization: tj-actions
+title:
+  de: "Manipulierte GitHub Action tj-actions/changed-files legt Zugangsdaten offen"
+  en: "Compromised GitHub Action tj-actions/changed-files exposes secrets"
+summary:
+  de: >-
+    Angreifer haben die verbreitete GitHub Action tj-actions/changed-files
+    manipuliert, sodass sie Zugangsdaten aus Build-Abläufen in Protokolle
+    schrieb. Entdeckt wurde das am 14. März 2025. Nach Angaben der
+    US-Behörde CISA konnten unter anderem Zugriffsschlüssel, GitHub-Token,
+    npm-Token und private RSA-Schlüssel offengelegt werden; mit Version
+    46.0.1 wurde das behoben. Ermöglicht wurde der Angriff laut CISA
+    möglicherweise durch die vorherige Kompromittierung der Action
+    reviewdog/action-setup.
+  en: >-
+    Attackers tampered with the widely used GitHub Action
+    tj-actions/changed-files so that it wrote secrets from build workflows
+    to logs. This was discovered on 14 March 2025. According to the US
+    agency CISA, access keys, GitHub tokens, npm tokens and private RSA
+    keys, among other things, could be exposed; version 46.0.1 fixed the
+    problem. According to CISA, the attack was potentially enabled by a
+    compromise of the action reviewdog/action-setup.
+disclosedOn: "2025-03-14"
+occurred:
+  from: "2025-03"
+attackTypes: [supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Action wird laut InfoWorld in mehr als 23.000 GitHub-Repositories
+      verwendet. Nach Erkenntnissen von Unit 42 galt der Angriff zunächst
+      Coinbase.
+    en: >-
+      According to InfoWorld, the action is used in more than 23,000 GitHub
+      repositories. Unit 42 found that the attack initially targeted
+      Coinbase.
+related:
+  - organization: reviewdog
+    role: supplier
+sources:
+  - title: "Supply Chain Compromise of Third-Party tj-actions/changed-files (CVE-2025-30066) and reviewdog/action-setup@v1 (CVE-2025-30154)"
+    publisher: "CISA"
+    url: https://www.cisa.gov/news-events/alerts/2025/03/18/supply-chain-compromise-third-party-github-action-cve-2025-30066
+    kind: authority
+    publishedOn: "2025-03-18"
+    accessedOn: "2026-12-29"
+  - title: "GitHub Actions Supply Chain Attack: A Targeted Attack on Coinbase Expanded to the Widespread tj-actions/changed-files Incident"
+    publisher: "Unit 42"
+    url: https://unit42.paloaltonetworks.com/github-actions-supply-chain-attack/
+    kind: researcher
+    publishedOn: "2025-03-21"
+    accessedOn: "2026-12-29"
+  - title: "GitHub suffers a cascading supply chain attack compromising CI/CD secrets"
+    publisher: "InfoWorld"
+    url: https://www.infoworld.com/article/3849245/github-suffers-a-cascading-supply-chain-attack-compromising-ci-cd-secrets.html
+    kind: media
+    publishedOn: "2025-03-19"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"
