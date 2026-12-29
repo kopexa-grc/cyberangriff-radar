@@ -5,52 +5,45 @@ title:
   en: Unauthorized access to user data of the nutrition app Yazio
 summary:
   de: >-
-    Der Erfurter App-Anbieter Yazio informierte laut Medienberichten vom 2.
-    Dezember 2026 Nutzer per E-Mail über einen Sicherheitsvorfall. Demnach
-    verschaffte sich Mitte November ein unbefugter Dritter mit kompromittierten
-    technischen Zugangsdaten Zugriff auf Nutzerdaten. Betroffen sein können
-    laut der Mitteilung E-Mail-Adresse, Name, Geburtsdatum, Angaben aus dem
-    Ernährungs- und Fitnessprofil wie Gewicht, Größe und Ernährungsziele sowie
-    bestimmte Abo- und Abrechnungsinformationen. Passwörter sowie vollständige
-    Kreditkarten- und Kontonummern sind nach Angaben des Unternehmens nicht
-    betroffen. Yazio blockierte den Zugriff nach eigenen Angaben, tauschte
-    Zugangsdaten und Schlüssel aus und informierte die zuständige
-    Datenschutzbehörde.
+    Yazio bestätigt, dass ein Unbefugter am 15. und 16. November 2026 mit
+    kompromittierten Zugangsdaten Nutzerinformationen kopierte. Betroffen
+    sein können Kontakt-, Ernährungs-, Fitness- und Abrechnungsangaben.
+    Passwörter sowie vollständige Kreditkarten- und Kontonummern wurden laut
+    Unternehmen nicht eingesehen. Yazio sperrte den Zugriff, ersetzte
+    Zugangsdaten und trennte verknüpfte Polar-Konten. Die Mitteilung betrifft
+    ausdrücklich den bereits im Dezember gemeldeten November-Vorfall.
   en: >-
-    According to media reports of 2 December 2026, the Erfurt-based app
-    provider Yazio informed users by email about a security incident. According
-    to the notice, an unauthorized third party gained access to user data in
-    mid-November using compromised technical credentials. According to the
-    notice, the email address, name, date of birth, information from the
-    nutrition and fitness profile such as weight, height and nutrition goals,
-    and certain subscription and billing information may be affected.
-    According to the company, passwords and full credit card and bank account
-    numbers are not affected. Yazio said it blocked the access, replaced
-    credentials and keys and informed the competent data protection authority.
+    Yazio confirms that an unauthorized person copied user information on
+    15 and 16 November 2026 using compromised credentials. Contact, nutrition,
+    fitness and billing information may be affected. The company says
+    passwords and full credit card and bank account numbers were not accessed.
+    Yazio blocked access, replaced credentials and disconnected linked Polar
+    accounts. The notice explicitly concerns the November incident already
+    reported in December.
 disclosedOn: "2026-12-02"
 occurred:
-  from: "2026-11"
+  from: "2026-11-15"
+  to: "2026-11-16"
 attackTypes: [unauthorized-access, data-breach]
 vector: stolen-credentials
-status: reported
+status: confirmed
 impact:
+  dataExfiltrated: true
   note:
     de: >-
-      Die Zahl der Betroffenen nennen die Quellen nicht. Die Mitteilung an die
-      Nutzer liegt nur in der Wiedergabe durch Blogs vor; eine öffentliche
-      Erklärung des Unternehmens wurde nicht gefunden. Bei einer kleineren
-      Gruppe können laut Mitteilung auch Wohnort oder Postleitzahl sowie Daten
-      verknüpfter Dienste wie Polar betroffen sein. Hinweise auf eine
-      Veröffentlichung oder einen Missbrauch der Daten lagen dem Unternehmen
-      laut Mitteilung nicht vor.
+      Betroffenenzahl und Veröffentlichungsdatum der Unternehmensmitteilung
+      fehlen. Bei wenigen Nutzern können zusätzlich Ortsangaben, technische
+      Kennungen, Supportnachrichten und Daten verknüpfter Dienste betroffen sein.
     en: >-
-      The sources do not state the number of people affected. The notice to
-      users is available only as reproduced by blogs; no public statement by
-      the company was found. According to the notice, for a smaller group the
-      place of residence or postal code and data of linked services such as
-      Polar may also be affected. According to the notice, the company had no
-      indication that the data had been published or misused.
+      The affected total and publication date of the company notice are
+      unavailable. For a small number of users, location details, technical
+      identifiers, support messages and linked-service data may also be affected.
 sources:
+  - title: Notice of Data Breach
+    publisher: Yazio
+    url: https://help.yazio.com/hc/en-us/articles/54372061906577-Notice-of-Data-Breach
+    kind: organization
+    accessedOn: "2026-12-29"
   - title: "Sicherheitsvorfall bei Ernährungs-App Yazio mit Datenabfluss"
     publisher: Borns IT- und Windows-Blog
     url: https://borncity.com/blog/2026/12/02/sicherheitsvorfall-bei-ernaehrungs-app-yazio-mit-datenabfluss/
@@ -63,4 +56,4 @@ sources:
     kind: media
     publishedOn: "2026-12-02"
     accessedOn: "2026-12-13"
-reviewedAt: "2026-12-13"
+reviewedAt: "2026-12-29"

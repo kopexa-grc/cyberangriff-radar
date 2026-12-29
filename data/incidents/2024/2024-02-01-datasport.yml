@@ -31,7 +31,7 @@ occurred:
   from: "2024-01-22"
 attackTypes: [data-breach]
 vector: vulnerability
-status: reported
+status: confirmed
 impact:
   dataExfiltrated: true
   note:
@@ -52,6 +52,12 @@ impact:
       director said that most of the affected information had been made public
       by users themselves on datasport.com.
 sources:
+  - title: Cyberangriff auf Datasport
+    publisher: Datasport
+    url: https://datasport.com/de/cyberangriff
+    kind: organization
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-29"
   - title: "Daten von bis zu einer Million Hobbysportlern wurden gehackt"
     publisher: derStandard
     url: https://www.derstandard.at/story/3000000205694/daten-von-bis-zu-einer-million-hobbysportlern-wurden-gehackt
@@ -63,4 +69,4 @@ sources:
     kind: media
     publishedOn: "2024-02-02"
     accessedOn: "2026-12-13"
-reviewedAt: "2026-12-13"
+reviewedAt: "2026-12-29"

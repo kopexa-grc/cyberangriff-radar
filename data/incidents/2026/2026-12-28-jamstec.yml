@@ -1,0 +1,42 @@
+id: 2026-12-28-jamstec
+organization: jamstec
+title:
+  de: Datenabfluss von Forschungsservern bei JAMSTEC
+  en: Data breach affecting research servers at JAMSTEC
+summary:
+  de: >-
+    JAMSTEC bestätigte unbefugte Serverzugriffe auf drei Forschungsschiffen am
+    21. Dezember und in Yokohama am 24. Dezember 2026. Abgeflossen sind Berichte
+    mit Angaben zu 267 Personen, bereits öffentliche Forschungsangaben zu
+    1.040 Personen und 118 Beobachtungsdateien, teils unveröffentlicht. Betroffene
+    Netze und ein Publikationsserver wurden vom Internet getrennt. Schiffsbetrieb
+    und Earth Simulator liefen weiter.
+  en: >-
+    JAMSTEC confirmed unauthorized server access on three research vessels on
+    21 December and in Yokohama on 24 December 2026. Leaked material includes
+    reports about 267 people, already public research information about 1,040
+    people and 118 observation files, some unpublished. Affected networks and
+    a publication server were disconnected from the internet. Vessel operations
+    and the Earth Simulator continued.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-21"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Untersuchung läuft. Überschneidungen zwischen den Personengruppen sind
+      unbekannt; eine Gesamtzahl wird deshalb nicht gebildet.
+    en: >-
+      The investigation continues. Overlap between the groups of people is
+      unknown, so no total is calculated.
+sources:
+  - title: 機構が所有する情報サーバーへの不正アクセスによる情報漏えいについて
+    publisher: JAMSTEC
+    url: https://www.jamstec.go.jp/j/about/press_release/20261228/
+    kind: organization
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"
