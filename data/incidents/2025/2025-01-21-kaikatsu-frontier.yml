@@ -1,0 +1,59 @@
+id: 2025-01-21-kaikatsu-frontier
+organization: kaikatsu-frontier
+title:
+  de: "Unbefugter Zugriff auf Mitgliederdaten der japanischen Internetcafékette Kaikatsu Club"
+  en: "Unauthorised access to member data of Japanese internet café chain Kaikatsu Club"
+summary:
+  de: >-
+    Kaikatsu Frontier, japanischer Betreiber der Internetcafékette Kaikatsu
+    Club und der Fitnesskette FiT24, stellte am 18. Januar 2025 einen
+    unbefugten Zugriff auf seine Server fest. Am 21. Januar machte das
+    Unternehmen den Vorfall gemeinsam mit dem Mutterkonzern AOKI Holdings
+    öffentlich. Nach Angaben vom 28. Januar können 7.290.087 Datensätze von
+    Mitgliedern abgeflossen sein. Am 4. Dezember 2025 gab die Tokioter
+    Polizei die Festnahme eines Verdächtigen bekannt.
+  en: >-
+    Kaikatsu Frontier, the Japanese operator of the internet café chain
+    Kaikatsu Club and the gym chain FiT24, detected unauthorised access to
+    its servers on 18 January 2025. The company and its parent AOKI Holdings
+    disclosed the incident on 21 January. According to an update on 28
+    January, 7,290,087 member records may have leaked. On 4 December 2025,
+    Tokyo police announced the arrest of a suspect.
+disclosedOn: "2025-01-21"
+occurred:
+  from: "2025-01-18"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  recordsAffected: 7290087
+  note:
+    de: >-
+      Der Abfluss der Daten ist möglich, aber nicht bestätigt. Zu den
+      Angaben gehören Name, Anschrift, Telefonnummer, Geburtsdatum und
+      Mitgliedsnummer. Ausweisdaten, Kreditkartendaten, E-Mail-Adressen und
+      App-Passwörter sind laut Unternehmen nicht darunter.
+    en: >-
+      The data may have leaked, but this is not confirmed. It includes name,
+      address, phone number, date of birth and membership number. According
+      to the company, ID documents, credit card data, email addresses and
+      app passwords are not included.
+sources:
+  - title: "快活CLUB会員の個人情報が外部に漏えいか、サーバーへの不正アクセス発覚 AOKIホールディングスが発表"
+    publisher: "FASHIONSNAP"
+    url: https://www.fashionsnap.com/article/2025-01-21/aoki-unauthorized-access/
+    kind: media
+    publishedOn: "2025-01-21"
+    accessedOn: "2026-12-29"
+  - title: "「快活CLUB」「FiT24」に不正アクセス、会員情報約729万件が漏えいの可能性 - INTERNET Watch"
+    publisher: "INTERNET Watch"
+    url: https://internet.watch.impress.co.jp/docs/news/1658143.html
+    kind: media
+    publishedOn: "2025-01-28"
+    accessedOn: "2026-12-29"
+  - title: "729万件情報漏えい可能性の「快活CLUB」 パスワード「平文で」SMS送信が波紋→運営「復元不可能な状態で保管」: J-CAST ニュース"
+    publisher: "J-CAST News"
+    url: https://www.j-cast.com/2025/12/05509940.html
+    kind: media
+    publishedOn: "2025-12-05"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,69 @@
+id: 2025-03-18-eetaa
+organization: eetaa
+title:
+  de: "Ransomware-Angriff auf die griechische Kommunalentwicklungsgesellschaft EETAA"
+  en: "Ransomware attack on Greek local development agency EETAA"
+summary:
+  de: >-
+    Die griechische Gesellschaft für kommunale Entwicklung und
+    Selbstverwaltung EETAA wurde zwischen dem 1. und 5. März 2025
+    angegriffen. Medien berichteten am 18. März über ihre Mitteilung, wonach
+    personenbezogene Daten von Teilnehmern ihrer Förderprogramme verletzt
+    worden sein könnten. Nach der Entscheidung der griechischen
+    Datenschutzbehörde handelte es sich um Ransomware, die Datenbanken der
+    Programme für Kinderkrippen und Kinderbetreuung verschlüsselte. Die
+    Behörde verhängte 2026 Bußgelder gegen EETAA und das zuständige
+    Ministerium.
+  en: >-
+    The Greek agency for local development and local government EETAA was
+    attacked between 1 and 5 March 2025. On 18 March media reported on its
+    announcement that personal data of beneficiaries of its programmes may
+    have been breached. According to the decision of the Greek data
+    protection authority, this was ransomware that encrypted databases of
+    the programmes for nurseries and childcare. In 2026 the authority
+    imposed fines on EETAA and the responsible ministry.
+disclosedOn: "2025-03-18"
+occurred:
+  from: "2025-03-01"
+  to: "2025-03-05"
+attackTypes: [ransomware]
+vector: vulnerability
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut Lawspot geht es im Krippenprogramm um rund 700.000 Anträge und
+      etwa 2,5 Millionen Personen, darunter Steuer- und
+      Sozialversicherungsnummern, Einkommen, Bankkonten und Angaben zu
+      Behinderungen. Ob die Datenbanken auch kopiert wurden, ist nicht
+      gesichert. Die Angreifer nutzten nach Feststellung der
+      Datenschutzbehörde eine bekannte Schwachstelle eines veralteten
+      Servers.
+    en: >-
+      According to Lawspot, the nursery programme involves around 700,000
+      applications and about 2.5 million people, including tax and social
+      security numbers, income, bank accounts and information on
+      disabilities. It is not certain whether the databases were also
+      copied. The data protection authority found that the attackers
+      exploited a known vulnerability in an outdated server.
+sources:
+  - title: "Κυβερνοεπίθεση στα συστήματα της ΕΕΤΑΑ - Πιθανή η παραβίαση προσωπικών δεδομένων"
+    publisher: "CNN Greece"
+    url: https://www.cnn.gr/tech/story/467747/kyvernoepithesi-sta-systimata-tis-eetaa-pithani-i-paraviasi-prosopikon-dedomenon
+    kind: media
+    publishedOn: "2025-03-18"
+    accessedOn: "2026-12-29"
+  - title: "Κυβερνοεπίθεση στα συστήματα της ΕΕΤΑΑ: Πιθανή διαρροή προσωπικών δεδομένων"
+    publisher: "PowerGame"
+    url: https://www.powergame.gr/start-ups-digital/833442/kyvernoepithesi-sta-systimata-tis-eetaa-pithani-diarroi-prosopikon-dedomenon/
+    kind: media
+    publishedOn: "2025-03-18"
+    accessedOn: "2026-12-29"
+  - title: "Ransomware στην ΕΕΤΑΑ: Πρόστιμα 350.000 ευρώ για την παραβίαση δεδομένων 2,5 εκατ. προσώπων"
+    publisher: "Lawspot"
+    url: https://www.lawspot.gr/nomika-nea/ransomware-sten-eetaa-prostima-350000-euro-gia-ten-parabiase-dedomenon-25-ekat-prosopon/
+    kind: media
+    publishedOn: "2026-09-01"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

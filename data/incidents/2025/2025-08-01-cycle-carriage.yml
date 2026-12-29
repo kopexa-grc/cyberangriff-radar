@@ -1,0 +1,52 @@
+id: 2025-08-01-cycle-carriage
+organization: cycle-carriage
+title:
+  de: "Kundendaten von Cycle & Carriage aus dem CRM-System kopiert"
+  en: "Customer data of Cycle & Carriage copied from its CRM system"
+summary:
+  de: >-
+    Der Autohändler Cycle & Carriage in Singapur bestätigte am 1. August
+    2025 einen unbefugten Zugriff auf sein System für das Kundenmanagement.
+    Das Unternehmen hatte ihn nach eigenen Angaben am 14. Juli festgestellt.
+    Dabei wurden rund 147.000 Datensätze heruntergeladen, die Namen und
+    Kontaktdaten enthalten können. Rund 2 Prozent enthielten auch
+    Ausweisnummern (NRIC) und Anzahlungsbeträge, Bank- und Kreditkartendaten
+    waren nicht betroffen.
+  en: >-
+    Car distributor Cycle & Carriage in Singapore confirmed on 1 August 2025
+    that there had been unauthorised access to its customer relationship
+    management system. The company said it had detected this on 14 July.
+    About 147,000 data records were downloaded, which may contain names and
+    contact details. Around 2 per cent also contained identity card numbers
+    (NRIC) and deposit amounts; no banking or credit card details were
+    affected.
+disclosedOn: "2025-08-01"
+occurred:
+  from: "2025-07-14"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind rund 147.000 Datensätze, von denen nach Angaben des
+      Unternehmens die meisten unvollständig waren. Laut The Business Times
+      wurden Betroffene ab dem 30. Juli 2025 informiert.
+    en: >-
+      About 147,000 records are affected, most of which were incomplete
+      according to the company. The Business Times reports that affected
+      individuals were informed from 30 July 2025.
+sources:
+  - title: "In Singapore, 147,000 customer records exposed in Cycle & Carriage data breach"
+    publisher: "Malay Mail"
+    url: https://www.malaymail.com/news/singapore/2025/08/01/in-singapore-147000-customer-records-exposed-in-cycle-carriage-data-breach/186124
+    kind: media
+    publishedOn: "2025-08-01"
+    accessedOn: "2026-12-29"
+  - title: "Automotive distributor Cycle & Carriage suffers customer data breach"
+    publisher: "The Business Times (via DPEX Network)"
+    url: https://www.dpexnetwork.org/news/view/FjDMnppoyhXFJ2RRE4dTWS
+    kind: media
+    publishedOn: "2025-08-01"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

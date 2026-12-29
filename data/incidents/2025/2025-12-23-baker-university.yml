@@ -1,0 +1,51 @@
+id: 2025-12-23-baker-university
+organization: baker-university
+title:
+  de: "Datendiebstahl an der Baker University"
+  en: "Data theft at Baker University"
+summary:
+  de: >-
+    Die Baker University im US-Bundesstaat Kansas informierte im Dezember
+    2025 über einen Angriff auf ihr Netzwerk ein Jahr zuvor. Unbekannte
+    hatten zwischen dem 2. und 19. Dezember 2024 Zugriff auf Dateien und
+    kopierten laut Medienberichten Daten. Laut Meldung an die
+    Generalstaatsanwaltschaft von Maine sind 53.624 Personen betroffen. Zu
+    den Daten gehören Namen, Sozialversicherungsnummern sowie Finanz- und
+    Gesundheitsdaten.
+  en: >-
+    Baker University in the US state of Kansas gave notice in December 2025
+    of an attack on its network a year earlier. Unknown attackers had access
+    to files between 2 and 19 December 2024 and, according to media reports,
+    copied data. According to the filing with the Maine Attorney General,
+    53,624 people are affected. The data includes names, Social Security
+    numbers and financial and medical information.
+disclosedOn: "2025-12-23"
+occurred:
+  from: "2024-12-02"
+  to: "2024-12-19"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 53624
+  dataExfiltrated: true
+  note:
+    de: >-
+      In der Meldung spricht die Universität von unbefugtem Zugriff auf
+      Dateien und/oder deren Aneignung.
+    en: >-
+      In its filing, the university refers to unauthorised access to and/or
+      acquisition of files.
+sources:
+  - title: "Baker University Data Breach Exposes Personal Information of Over 50,000 Individuals"
+    publisher: "teiss"
+    url: https://www.teiss.co.uk/news/baker-university-data-breach-exposes-personal-information-of-over-50000-individuals-16898
+    kind: media
+    publishedOn: "2025-12-23"
+    accessedOn: "2026-12-29"
+  - title: "More than 53K impacted by Baker University hack"
+    publisher: "SC Media"
+    url: https://www.scworld.com/news/more-than-53k-impacted-by-baker-university-hack
+    kind: media
+    publishedOn: "2025-12-24"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

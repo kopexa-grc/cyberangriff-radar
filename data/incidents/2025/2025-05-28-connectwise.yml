@@ -1,0 +1,56 @@
+id: 2025-05-28-connectwise
+organization: connectwise
+title:
+  de: "Unbefugter Zugriff auf die Umgebung von ConnectWise"
+  en: "Unauthorised access to ConnectWise's environment"
+summary:
+  de: >-
+    Der US-Anbieter von IT-Management-Software ConnectWise teilte am 28. Mai
+    2025 mit, dass er verdächtige Aktivitäten in seiner Umgebung
+    festgestellt habe. Das Unternehmen führt sie auf einen staatlichen
+    Akteur zurück. Betroffen war nach seinen Angaben eine sehr kleine Zahl
+    von Kunden der Fernwartungssoftware ScreenConnect, die alle informiert
+    wurden. ConnectWise beauftragte Mandiant mit der Untersuchung und
+    schaltete die Strafverfolgungsbehörden ein.
+  en: >-
+    US IT management software provider ConnectWise said on 28 May 2025 that
+    it had found suspicious activity in its environment. The company
+    attributes it to a nation-state actor. By its account, a very small
+    number of customers of the remote support software ScreenConnect were
+    affected, all of whom were informed. ConnectWise engaged Mandiant for
+    the investigation and involved law enforcement.
+disclosedOn: "2025-05-28"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Gegenüber The Hacker News bestätigte ConnectWise den Zusammenhang mit
+      der Schwachstelle CVE-2025-3935, für die seit dem 24. April 2025 ein
+      Patch vorliegt. Zeitpunkt des Zugriffs und Zahl der betroffenen Kunden
+      nannte das Unternehmen nicht.
+    en: >-
+      ConnectWise confirmed to The Hacker News that the activity was linked
+      to the vulnerability CVE-2025-3935, for which a patch has been
+      available since 24 April 2025. The company did not say when the access
+      took place or how many customers were affected.
+sources:
+  - title: "ConnectWise breached in cyberattack linked to nation-state hackers"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/connectwise-breached-in-cyberattack-linked-to-nation-state-hackers/
+    kind: media
+    publishedOn: "2025-05-29"
+    accessedOn: "2026-12-29"
+  - title: "ConnectWise Hit by Cyberattack; Nation-State Actor Suspected in Targeted Breach"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2025/05/connectwise-hit-by-cyberattack-nation.html
+    kind: media
+    accessedOn: "2026-12-29"
+  - title: "ConnectWise Discloses Suspected State-Sponsored Hack"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/connectwise-discloses-suspected-state-sponsored-hack/
+    kind: media
+    publishedOn: "2025-05-30"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

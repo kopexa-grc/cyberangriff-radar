@@ -1,0 +1,65 @@
+id: 2025-04-18-sprava-sluzeb-hlavniho-mesta-prahy
+organization: sprava-sluzeb-hlavniho-mesta-prahy
+title:
+  de: "Cyberangriff auf die Prager Dienstleistungsverwaltung Správa služeb"
+  en: "Cyberattack on Prague services administration Správa služeb"
+summary:
+  de: >-
+    Die Správa služeb hlavního města Prahy, ein städtischer Betrieb in Prag,
+    der unter anderem Autos abschleppt, bestätigte einen Cyberangriff.
+    Darüber berichtete iROZHLAS.cz am 18. April 2025. Die Täter
+    veröffentlichten Unterlagen, darunter Namen und Kennzeichen von Haltern
+    abgeschleppter Fahrzeuge sowie Verträge, und forderten Verhandlungen
+    über ein Lösegeld. E-Mail und Telefon des Betriebs waren eingeschränkt;
+    Polizei und die tschechische Cybersicherheitsbehörde NÚKIB befassen sich
+    mit dem Fall.
+  en: >-
+    Správa služeb hlavního města Prahy, a municipal body in Prague whose
+    tasks include towing cars, confirmed a cyberattack. iROZHLAS.cz reported
+    this on 18 April 2025. The perpetrators published documents, including
+    names and licence plates of owners of towed vehicles as well as
+    contracts, and demanded negotiations over a ransom. The body's e-mail
+    and telephone were restricted; the police and the Czech cybersecurity
+    authority NÚKIB are dealing with the case.
+disclosedOn: "2025-04-18"
+occurred:
+  from: "2025-04-10"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Täter behaupten, 200 Gigabyte Daten erbeutet zu haben. Der Betrieb
+      äußerte sich nicht dazu, welche Daten abgeflossen sind, und bestätigte
+      die Echtheit der Unterlagen nicht. Der 10. April als Tag des Angriffs
+      stammt von Check Point.
+    en: >-
+      The perpetrators claim to have taken 200 gigabytes of data. The body
+      did not comment on which data was taken and did not confirm the
+      authenticity of the documents. The attack date of 10 April comes from
+      Check Point.
+actor:
+  name: "Cicada3301"
+  attributedBy: "Check Point Software Technologies"
+sources:
+  - title: "Kyberzločinci útočili na pražskou Správu služeb, ta se potýká s následky"
+    publisher: "ČeskéNoviny.cz"
+    url: https://www.ceskenoviny.cz/zpravy/2662784
+    kind: media
+    publishedOn: "2025-04-18"
+    accessedOn: "2026-12-29"
+  - title: "Útočníci napadli Správu služeb hlavního města Prahy. Stáhli jsme 200 GB dat, říkají"
+    publisher: "Lupa.cz"
+    url: https://www.lupa.cz/aktuality/utocnici-napadli-spravu-sluzeb-hlavniho-mesta-prahy-stahli-jsme-200-gb-dat-rikaji/
+    kind: media
+    publishedOn: "2025-04-18"
+    accessedOn: "2026-12-29"
+  - title: "Únik jmen i SPZ odtažených aut, hackeři zaútočili na pražskou odtahovku"
+    publisher: "Seznam Zprávy"
+    url: https://www.seznamzpravy.cz/clanek/domaci-kybetutok-na-prazskou-spravu-sluzeb-zlocinci-zverejnili-osobni-data-274561
+    kind: media
+    publishedOn: "2025-04-18"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

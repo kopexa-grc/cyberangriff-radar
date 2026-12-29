@@ -1,0 +1,57 @@
+id: 2025-05-16-miyagi-gakuin
+organization: miyagi-gakuin
+title:
+  de: "Ransomware-Angriff auf den japanischen Hochschulträger Miyagi Gakuin"
+  en: "Ransomware attack on Japanese university operator Miyagi Gakuin"
+summary:
+  de: >-
+    Am 12. Mai 2025 fiel bei Miyagi Gakuin in Sendai, dem Träger der
+    japanischen Frauenuniversität Miyagi Gakuin, ein Server aus. Die Prüfung
+    ergab eine Ransomware-Infektion mehrerer Server, das gesamte Netzwerk
+    wurde abgeschaltet. Am 16. Mai machte der Träger den Vorfall öffentlich.
+    Der Unterricht fand weiter statt, Portal und Verwaltungssysteme waren
+    nicht erreichbar.
+  en: >-
+    On 12 May 2025, a server failed at Miyagi Gakuin in Sendai, the operator
+    of Japan's Miyagi Gakuin Women's University. An investigation found that
+    several servers had been infected with ransomware, and the entire
+    network was shut down. The operator disclosed the incident on 16 May.
+    Classes continued, while the portal and administrative systems were
+    unavailable.
+disclosedOn: "2025-05-16"
+occurred:
+  from: "2025-05-12"
+attackTypes: [ransomware]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Im September 2025 bestätigte der Träger den Abfluss von Daten von neun
+      ehemaligen Studierenden. Bei rund 30.000 weiteren Personen ist ein
+      Abfluss möglich. Als Ursache werden gestohlene Zugangsdaten vermutet.
+    en: >-
+      In September 2025, the operator confirmed that data of nine former
+      students had leaked. A leak is possible for around 30,000 other
+      people. Stolen login credentials are presumed to be the cause.
+sources:
+  - title: "宮城学院女子大学でランサムウェアで全学ネットワークを遮断-授業は通常実施|セキュリティニュースのセキュリティ対策Lab"
+    publisher: "Security Measures Lab (Rocket Boys)"
+    url: https://rocket-boys.co.jp/?p=17350
+    kind: media
+    publishedOn: "2025-05-17"
+    accessedOn: "2026-12-29"
+  - title: "2017年度から2019年度入学 学生 9 名の情報漏えい確認 ～ 宮城学院へのランサムウェア攻撃 | ScanNetSecurity"
+    publisher: "ScanNetSecurity"
+    url: https://scan.netsecurity.ne.jp/article/2025/05/27/52924.html
+    kind: media
+    publishedOn: "2025-05-27"
+    accessedOn: "2026-12-29"
+  - title: "宮城学院、5月のランサムウェアによるサイバー攻撃で約3万人の個人情報漏洩の可能性|セキュリティニュースのセキュリティ対策Lab"
+    publisher: "Security Measures Lab (Rocket Boys)"
+    url: https://rocket-boys.co.jp/?p=23114
+    kind: media
+    publishedOn: "2025-09-25"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,56 @@
+id: 2025-08-27-nx
+organization: nx
+title:
+  de: "Schadhafte Versionen des Build-Systems Nx im npm-Verzeichnis"
+  en: "Malicious versions of the Nx build system in the npm registry"
+summary:
+  de: >-
+    Angreifer veröffentlichten am 26. August 2025 schadhafte Versionen
+    mehrerer Pakete des Build-Systems Nx im npm-Verzeichnis. Sie hatten nach
+    Angaben der Entwickler über eine Schwachstelle in einem
+    GitHub-Actions-Workflow das Token zum Veröffentlichen gestohlen. Der
+    Schadcode suchte auf den Rechnern der Nutzer nach Zugangsdaten und lud
+    sie in öffentliche GitHub-Verzeichnisse hoch. Die Pakete waren laut Nx
+    etwa vier Stunden verfügbar, am 27. August warnte das Projekt in einem
+    Sicherheitshinweis.
+  en: >-
+    On 26 August 2025, attackers published malicious versions of several
+    packages of the Nx build system in the npm registry. According to the
+    developers, they had stolen the publishing token through a vulnerability
+    in a GitHub Actions workflow. The malicious code searched users'
+    machines for credentials and uploaded them to public GitHub
+    repositories. According to Nx, the packages were available for about
+    four hours; the project issued a warning in a security advisory on 27
+    August.
+disclosedOn: "2025-08-27"
+occurred:
+  from: "2025-08-26"
+attackTypes: [supply-chain, malware]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Der Vorfall ist unter dem Namen s1ngularity bekannt. Der Dienst Nx
+      Cloud war nach Angaben des Unternehmens nicht betroffen.
+    en: >-
+      The incident is known by the name s1ngularity. According to the
+      company, the Nx Cloud service was not affected.
+sources:
+  - title: "S1ngularity - What Happened, How We Responded, What We Learned"
+    publisher: "Nx"
+    url: https://nx.dev/blog/s1ngularity-postmortem
+    kind: organization
+    accessedOn: "2026-12-29"
+  - title: "Malicious versions of Nx and some supporting plugins were published"
+    publisher: "Nx (GitHub Security Advisory)"
+    url: https://github.com/nrwl/nx/security/advisories/GHSA-cxm3-wv7p-598c
+    kind: organization
+    accessedOn: "2026-12-29"
+  - title: "Malicious Nx Packages in 's1ngularity' Attack Leaked 2,349 GitHub, Cloud, and AI Credentials"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2025/08/malicious-nx-packages-in-s1ngularity.html
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

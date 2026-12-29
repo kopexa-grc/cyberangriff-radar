@@ -1,0 +1,55 @@
+id: 2025-03-07-commvault
+organization: commvault
+title:
+  de: "Unbefugter Zugriff auf die Azure-Umgebung von Commvault"
+  en: "Unauthorised access to Commvault's Azure environment"
+summary:
+  de: >-
+    Der US-Anbieter von Datensicherungssoftware Commvault machte am 7. März
+    2025 einen unbefugten Zugriff auf seine Azure-Umgebung bekannt.
+    Microsoft hatte das Unternehmen am 20. Februar darauf hingewiesen,
+    vermutet wird ein staatlicher Akteur. Die Angreifer nutzten eine bis
+    dahin unbekannte Schwachstelle (CVE-2025-3928). Betroffen war nach
+    Angaben von Commvault eine Handvoll Kunden, auf gesicherte Kundendaten
+    wurde nicht zugegriffen.
+  en: >-
+    US data backup software provider Commvault disclosed unauthorised access
+    to its Azure environment on 7 March 2025. Microsoft had notified the
+    company on 20 February; a nation-state actor is suspected. The attackers
+    exploited a previously unknown vulnerability (CVE-2025-3928). According
+    to Commvault, a handful of customers were affected and there was no
+    access to backed-up customer data.
+disclosedOn: "2025-03-07"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Im Mai 2025 ergänzte Commvault, dass der Akteur möglicherweise auf
+      App-Zugangsdaten zugegriffen hat, mit denen sich bestimmte Kunden an
+      ihren Microsoft-365-Umgebungen anmelden. Die Zugangsdaten wurden
+      ausgetauscht.
+    en: >-
+      In May 2025 Commvault added that the actor may have accessed app
+      credentials that certain customers use to authenticate to their
+      Microsoft 365 environments. The credentials were rotated.
+sources:
+  - title: "Notice: Security Advisory"
+    publisher: "Commvault"
+    url: https://www.commvault.com/blogs/security-advisory-march-7-2025
+    kind: organization
+    publishedOn: "2025-03-07"
+    accessedOn: "2026-12-29"
+  - title: "Notice: Security Advisory (Update)"
+    publisher: "Commvault"
+    url: https://www.commvault.com/blogs/customer-security-update
+    kind: organization
+    publishedOn: "2025-05-04"
+    accessedOn: "2026-12-29"
+  - title: "Commvault Confirms Hackers Exploited CVE-2025-3928 as Zero-Day in Azure Breach"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2025/05/commvault-confirms-hackers-exploited.html
+    kind: media
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

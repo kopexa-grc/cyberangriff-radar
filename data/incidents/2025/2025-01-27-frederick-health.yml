@@ -1,0 +1,58 @@
+id: 2025-01-27-frederick-health
+organization: frederick-health
+title:
+  de: "Ransomware-Angriff auf den Gesundheitsversorger Frederick Health"
+  en: "Ransomware attack on healthcare provider Frederick Health"
+summary:
+  de: >-
+    Frederick Health, ein Gesundheitsversorger im US-Bundesstaat Maryland,
+    hat am 27. Januar 2025 einen Ransomware-Angriff festgestellt und seine
+    Systeme vom Netz genommen. Es kam zu Verzögerungen, Termine wurden
+    verschoben und ein Labor blieb geschlossen. Nach Angaben des
+    Unternehmens kopierten die Angreifer am selben Tag Dateien von einem
+    Server. Darunter waren Namen, Geburtsdaten, Sozialversicherungsnummern
+    und Gesundheitsdaten von 934.326 Patienten.
+  en: >-
+    Frederick Health, a healthcare provider in the US state of Maryland,
+    detected a ransomware attack on 27 January 2025 and took its systems
+    offline. There were delays, appointments were rescheduled and one
+    laboratory remained closed. According to the organisation, the attackers
+    copied files from a server on the same day. They included names, dates
+    of birth, Social Security numbers and health information of 934,326
+    patients.
+disclosedOn: "2025-01-27"
+occurred:
+  from: "2025-01-27"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  peopleAffected: 934326
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen stammt aus dem Meldeverzeichnis des
+      US-Gesundheitsministeriums.
+    en: >-
+      The number of people affected comes from the breach list of the US
+      Department of Health and Human Services.
+sources:
+  - title: "Maryland healthcare network forced to shut down IT systems after ransomware attack"
+    publisher: "The Record"
+    url: https://therecord.media/maryland-healthcare-ransomware-frederick-health
+    kind: media
+    publishedOn: "2025-01-29"
+    accessedOn: "2026-12-29"
+  - title: "Frederick Health Hit by Ransomware Attack"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/frederick-health-hit-by-ransomware-attack/
+    kind: media
+    publishedOn: "2025-01-30"
+    accessedOn: "2026-12-29"
+  - title: "Frederick Health data breach impacts nearly 1 million patients"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/frederick-health-data-breach-impacts-nearly-1-million-patients/
+    kind: media
+    publishedOn: "2025-04-24"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

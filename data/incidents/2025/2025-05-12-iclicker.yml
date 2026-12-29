@@ -1,0 +1,54 @@
+id: 2025-05-12-iclicker
+organization: iclicker
+title:
+  de: "Website der Lernplattform iClicker verbreitete Schadcode über falsches CAPTCHA"
+  en: "iClicker website spread malicious code through a fake CAPTCHA"
+summary:
+  de: >-
+    Die Website der US-Lernplattform iClicker, die zu Macmillan gehört,
+    wurde vom 12. bis 16. April 2025 kompromittiert. Angreifer blendeten auf
+    der Anmeldeseite ein falsches CAPTCHA ein, das Besucher zum Ausführen
+    eines Befehls verleitete, der Schadsoftware nachladen konnte. Nach
+    Angaben von iClicker waren die App und die gespeicherten Nutzerdaten
+    nicht betroffen. Medien berichteten im Mai 2025 darüber.
+  en: >-
+    The website of US learning platform iClicker, which belongs to
+    Macmillan, was compromised from 12 to 16 April 2025. Attackers placed a
+    fake CAPTCHA on the login page that led visitors to run a command which
+    could download malware. According to iClicker, the app and stored user
+    data were not affected. Media reported on it in May 2025.
+disclosedOn: "2025-05-12"
+occurred:
+  from: "2025-04-12"
+  to: "2025-04-16"
+attackTypes: [malware, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Die University of Colorado Boulder gab an, dass knapp 14.000 ihrer
+      Nutzer die Website in diesem Zeitraum besuchten. Bekannt war ihr nur
+      ein Fall, in dem jemand den Anweisungen folgte.
+    en: >-
+      The University of Colorado Boulder said that just under 14,000 of its
+      users visited the website during this period. It was aware of only one
+      case in which someone followed the prompts.
+sources:
+  - title: "iClicker fake captcha security incident"
+    publisher: "University of Colorado Boulder"
+    url: https://oit.colorado.edu/news/iclicker-fake-captcha-security-incident
+    kind: related-party
+    accessedOn: "2026-12-29"
+  - title: "Malware disguised as CAPTCHA targets iClicker users"
+    publisher: "SC Media"
+    url: https://www.scworld.com/brief/malware-disguised-as-captcha-targets-iclicker-users
+    kind: media
+    publishedOn: "2025-05-12"
+    accessedOn: "2026-12-29"
+  - title: "iClicker Website Hacked with Fake CAPTCHA in ClickFix Attack"
+    publisher: "Hackread"
+    url: https://hackread.com/iclicker-website-hacked-fake-captcha-clickfix-attack/
+    kind: media
+    publishedOn: "2025-05-13"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,55 @@
+id: 2025-04-24-barnstable-county-sheriffs-office
+organization: barnstable-county-sheriffs-office
+title:
+  de: "Beschäftigtendaten des Barnstable County Sheriff's Office intern abgeflossen"
+  en: "Insider leak of staff data at Barnstable County Sheriff's Office"
+summary:
+  de: >-
+    Beim Barnstable County Sheriff's Office im US-Bundesstaat Massachusetts
+    schickte eine beschäftigte Person eine Tabelle mit Personaldaten an ihr
+    privates E-Mail-Konto. Die Behörde erfuhr am 22. April 2025 davon und
+    spricht von einer offenbar vorsätzlichen Handlung. Die Datei enthielt
+    Namen, Privatanschriften, Telefonnummern, Geburtsdaten und
+    Sozialversicherungsnummern. Die Person wurde für die Dauer der
+    Untersuchung freigestellt.
+  en: >-
+    At the Barnstable County Sheriff's Office in the US state of
+    Massachusetts, an employee sent a spreadsheet containing staff data to
+    their personal email account. The office was advised of this on 22 April
+    2025 and says it appears to be an intentional act. The file contained
+    names, home addresses, telephone numbers, dates of birth and Social
+    Security numbers. The employee was placed on leave during the
+    investigation.
+disclosedOn: "2025-04-24"
+attackTypes: [data-breach]
+vector: insider
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind eine aktive und mehr als 100 ehemalige beschäftigte
+      Personen. Die Sicherheitssysteme der Behörde hatten nach ihren Angaben
+      nicht versagt.
+    en: >-
+      One current and more than 100 former employees are affected. By the
+      office's account, its security safeguards had not failed.
+sources:
+  - title: "Data Breach Investigation"
+    publisher: "Barnstable County Sheriff's Office"
+    url: https://bsheriff.net/CivicAlerts.asp?AID=56
+    kind: organization
+    accessedOn: "2026-12-29"
+  - title: "Data Breach Strikes Barnstable County Sheriff's Department"
+    publisher: "Newsradio 95 WXTK"
+    url: https://95wxtk.iheart.com/content/2025-04-24-data-breach-strikes-barnstable-county-sheriffs-department
+    kind: media
+    publishedOn: "2025-04-25"
+    accessedOn: "2026-12-29"
+  - title: "Barnstable Sheriff Employee On Leave After 'Data Breach'"
+    publisher: "Patch"
+    url: https://patch.com/massachusetts/falmouth/barnstable-sheriff-employee-leave-after-data-breach
+    kind: media
+    publishedOn: "2025-04-28"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

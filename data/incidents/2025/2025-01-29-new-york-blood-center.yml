@@ -1,0 +1,56 @@
+id: 2025-01-29-new-york-blood-center
+organization: new-york-blood-center
+title:
+  de: "Ransomware-Angriff auf den Blutspendedienst New York Blood Center"
+  en: "Ransomware attack on the blood donation service New York Blood Center"
+summary:
+  de: >-
+    New York Blood Center Enterprises, ein gemeinnütziger Blutspendedienst
+    in den USA, hat am 26. Januar 2025 verdächtige Aktivitäten in seinem
+    Netz bemerkt. Hinzugezogene Fachleute bestätigten einen
+    Ransomware-Angriff, daraufhin wurden Systeme abgeschaltet. Blutspenden
+    wurden weiter angenommen, Termine konnten sich aber verschieben. Im
+    September 2025 informierte die Organisation Betroffene, dass die
+    Angreifer Kopien von Dateien entwendet hatten.
+  en: >-
+    New York Blood Center Enterprises, a non-profit blood donation service
+    in the US, noticed suspicious activity on its network on 26 January
+    2025. Outside experts confirmed a ransomware attack, and systems were
+    taken offline. Blood donations were still accepted, but appointments
+    could be rescheduled. In September 2025 the organisation notified
+    affected people that the attackers had acquired copies of files.
+disclosedOn: "2025-01-29"
+occurred:
+  from: "2025-01-26"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen sein können Namen, Sozialversicherungs- und
+      Führerscheinnummern, Kontodaten und Angaben zum Arbeitsverhältnis.
+    en: >-
+      Names, Social Security and driver's license numbers, financial account
+      data and employment information may be affected.
+sources:
+  - title: "New York Blood Bank Hit by Ransomware"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/new-york-blood-bank-hit-by-ransomware/
+    kind: media
+    publishedOn: "2025-01-31"
+    accessedOn: "2026-12-29"
+  - title: "New York Blood Center Enterprises discloses data breach"
+    publisher: "TechTarget"
+    url: https://www.techtarget.com/healthtechsecurity/news/366630428/New-York-Blood-Center-Enterprises-discloses-data-breach
+    kind: media
+    publishedOn: "2025-09-09"
+    accessedOn: "2026-12-29"
+  - title: "Ransomware attack hits New York Blood Center Enterprises"
+    publisher: "TechTarget"
+    url: https://www.techtarget.com/healthtechsecurity/news/366618347/Ransomware-attack-hits-New-York-Blood-Center-Enterprises
+    kind: media
+    publishedOn: "2025-01-30"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

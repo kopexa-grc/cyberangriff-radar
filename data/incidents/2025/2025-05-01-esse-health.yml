@@ -1,0 +1,60 @@
+id: 2025-05-01-esse-health
+organization: esse-health
+title:
+  de: "Diebstahl von Patientendaten bei Esse Health in St. Louis"
+  en: "Theft of patient data at Esse Health in St. Louis"
+summary:
+  de: >-
+    Esse Health, eine unabhängige Ärztegruppe in St. Louis im US-Bundesstaat
+    Missouri, stellte am 21. April 2025 verdächtige Aktivitäten in ihrem
+    Netzwerk fest. Telefonanlage und weitere Systeme für Patienten fielen
+    aus und waren erst Anfang Juni wiederhergestellt. Nach Angaben des
+    Unternehmens konnte ein Angreifer an diesem Tag Dateien einsehen und
+    kopieren. 263.601 Personen wurden benachrichtigt.
+  en: >-
+    Esse Health, an independent physicians' group in St. Louis in the US
+    state of Missouri, identified suspicious activity in its network on
+    April 21, 2025. The phone system and other patient-facing systems went
+    down and were not restored until early June. According to the company,
+    an attacker was able to view and copy files that day. 263,601 people
+    were notified.
+disclosedOn: "2025-05-01"
+occurred:
+  from: "2025-04-21"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  peopleAffected: 263601
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen sein können Name, Anschrift, Geburtsdatum,
+      Krankenversicherungs- und Gesundheitsdaten, bei einer begrenzten Zahl
+      von Personen auch die Sozialversicherungsnummer. Auf das elektronische
+      Patientenaktensystem wurde laut Esse Health nicht zugegriffen.
+    en: >-
+      The data may include name, address, date of birth, health insurance
+      and health information and, for a limited number of people, Social
+      Security numbers. According to Esse Health, its electronic medical
+      record system was not accessed.
+sources:
+  - title: "Network Updates"
+    publisher: "Esse Health"
+    url: https://www.essehealth.com/network-updates/
+    kind: organization
+    publishedOn: "2025-05-01"
+    accessedOn: "2026-12-29"
+  - title: "Independent provider group hit by cyberattack, delays patient care"
+    publisher: "Health Exec"
+    url: https://healthexec.com/topics/health-it/cybersecurity/independent-provider-group-hit-cyberattack-delays-patient-care
+    kind: media
+    publishedOn: "2025-05-09"
+    accessedOn: "2026-12-29"
+  - title: "Esse Health says recent data breach affects over 263,000 patients"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/esse-health-says-recent-data-breach-affects-over-263-000-patients/
+    kind: media
+    publishedOn: "2025-07-01"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

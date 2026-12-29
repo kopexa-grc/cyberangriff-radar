@@ -1,0 +1,47 @@
+id: 2025-09-08-lovesac
+organization: lovesac
+title:
+  de: "Datendiebstahl beim Möbelhändler Lovesac"
+  en: "Data theft at furniture retailer Lovesac"
+summary:
+  de: >-
+    Der US-Möbelhersteller und -händler Lovesac informierte im September
+    2025 Betroffene über einen Datendiebstahl. Unbekannte hatten zwischen
+    dem 12. Februar und dem 3. März 2025 Zugriff auf interne Systeme und
+    entwendeten Daten. Entdeckt wurde der Angriff am 28. Februar. Betroffen
+    sind Namen und weitere personenbezogene Daten, die das Unternehmen im
+    Musterschreiben nicht näher bezeichnete.
+  en: >-
+    US furniture maker and retailer Lovesac notified people affected by a
+    data theft in September 2025. Unknown attackers had access to internal
+    systems between 12 February and 3 March 2025 and stole data. The attack
+    was discovered on 28 February. Names and other personal information are
+    affected, which the company did not specify in the sample notice.
+disclosedOn: "2025-09-08"
+occurred:
+  from: "2025-02-12"
+  to: "2025-03-03"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      RansomHub beanspruchte den Angriff am 3. März 2025 für sich. Eine
+      Verschlüsselung erwähnte Lovesac in den Schreiben nicht, auch die Zahl
+      der Betroffenen blieb offen.
+    en: >-
+      RansomHub claimed the attack on 3 March 2025. Lovesac did not mention
+      any encryption in the letters, and the number of people affected was
+      not disclosed.
+actor:
+  name: "RansomHub"
+  attributedBy: "RansomHub (own claim), as reported by BleepingComputer"
+sources:
+  - title: "Lovesac confirms data breach after ransomware attack claims"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/lovesac-confirms-data-breach-after-ransomware-attack-claims/
+    kind: media
+    publishedOn: "2025-09-08"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

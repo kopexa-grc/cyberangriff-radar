@@ -1,0 +1,62 @@
+id: 2025-02-25-city-of-fort-st-john
+organization: city-of-fort-st-john
+title:
+  de: "Ransomware-Angriff auf die Stadtverwaltung von Fort St. John in Kanada"
+  en: "Ransomware attack on the City of Fort St. John in Canada"
+summary:
+  de: >-
+    Die Stadt Fort St. John in der kanadischen Provinz British Columbia
+    bemerkte am 25. Februar 2025, dass Unbefugte in einen Teil ihres Netzes
+    eingedrungen waren und Daten verschlüsselt hatten. Die Stadt trennte die
+    Verbindungen; Internet, Serverzugriff, E-Mail und ein Teil der Telefonie
+    fielen aus. Später bestätigte sie, dass es sich um Ransomware handelte
+    und kein Lösegeld gezahlt wurde. Anfang April 2025 waren alle Dienste
+    wiederhergestellt.
+  en: >-
+    The City of Fort St. John in the Canadian province of British Columbia
+    discovered on 25 February 2025 that an unauthorised third party had
+    gained access to part of its network and encrypted data. The city
+    severed its connections; internet, server access, e-mail and some phone
+    lines went down. It later confirmed that this was ransomware and that no
+    ransom was paid. By early April 2025 all services had been restored.
+disclosedOn: "2025-02-25"
+occurred:
+  from: "2025-02-25"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Nach Angaben der Stadt gibt es Belege dafür, dass eine kleine
+      Teilmenge der Daten entwendet wurde. Ob personenbezogene Daten
+      darunter sind, wurde zu diesem Zeitpunkt noch geprüft.
+    en: >-
+      According to the city, there is evidence that a small subset of its
+      data was taken. Whether personal information was included was still
+      being reviewed at that time.
+sources:
+  - title: "City Experiences Cyber Incident"
+    publisher: "City of Fort St. John"
+    url: https://www.fortstjohn.ca/local-government/news-and-notices/latest-news/city-experiences-cyber-incident
+    kind: organization
+    accessedOn: "2026-12-29"
+  - title: "Cyber Incident Update"
+    publisher: "City of Fort St. John"
+    url: https://www.fortstjohn.ca/local-government/news-and-notices/latest-news/cyber-incident-update-0
+    kind: organization
+    accessedOn: "2026-12-29"
+  - title: "All services fully restored including 'My City Hall' online payment system after cyber attack on FSJ City Hall"
+    publisher: "CJDC-TV"
+    url: https://www.cjdctv.com/news/article/all-services-fully-restored-including-my-city-hall-online-payment-service-after-cyber-attack-on-fsj-city-hall
+    kind: media
+    publishedOn: "2025-04-03"
+    accessedOn: "2026-12-29"
+  - title: "No word if personal data has been comprised after cyber attack sees city services 'severely impacted' in Fort St. John"
+    publisher: "CJDC-TV"
+    url: https://www.cjdctv.com/news/article/no-word-if-personal-data-has-been-comprised-after-cyber-incident-sees-city-services-severely-impacted-in-fort-st-john/
+    kind: media
+    publishedOn: "2025-02-27"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

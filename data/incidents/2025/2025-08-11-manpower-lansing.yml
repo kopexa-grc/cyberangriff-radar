@@ -1,0 +1,67 @@
+id: 2025-08-11-manpower-lansing
+organization: manpower-lansing
+title:
+  de: "Ransomware-Angriff auf den Personaldienstleister Manpower in Lansing"
+  en: "Ransomware attack on staffing firm Manpower in Lansing"
+summary:
+  de: >-
+    Der Personaldienstleister Manpower in Lansing im US-Bundesstaat
+    Michigan, ein Franchisebetrieb der ManpowerGroup, benachrichtigte am 11.
+    August 2025 Betroffene eines Datenabflusses. Bei der Untersuchung eines
+    IT-Ausfalls am 20. Januar 2025 hatte sich gezeigt, dass Unbekannte
+    zwischen dem 29. Dezember 2024 und dem 12. Januar 2025 Zugriff auf das
+    Netzwerk hatten und möglicherweise Dateien kopierten. Laut Meldung an
+    die Generalstaatsanwaltschaft von Maine sind 144.189 Personen betroffen.
+  en: >-
+    Staffing firm Manpower in Lansing in the US state of Michigan, a
+    franchise of ManpowerGroup, notified people affected by a data breach on
+    11 August 2025. The investigation into an IT outage on 20 January 2025
+    had shown that unknown attackers had access to the network between 29
+    December 2024 and 12 January 2025 and potentially copied files.
+    According to the filing with the Maine Attorney General, 144,189 people
+    are affected.
+disclosedOn: "2025-08-11"
+occurred:
+  from: "2024-12-29"
+  to: "2025-01-12"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  peopleAffected: 144189
+  operationsDisrupted: true
+  note:
+    de: >-
+      RansomHub hatte den Angriff am 22. Januar 2025 für sich beansprucht
+      und behauptet, 500 GB kopiert zu haben. SecurityWeek nennt 144.180
+      Betroffene. Systeme der ManpowerGroup waren nach deren Angaben nicht
+      betroffen.
+    en: >-
+      RansomHub had claimed the attack on 22 January 2025 and said it had
+      copied 500 GB. SecurityWeek gives a figure of 144,180 people affected.
+      According to ManpowerGroup, its own systems were not affected.
+actor:
+  name: "RansomHub"
+  attributedBy: "RansomHub (own claim), as reported by Infosecurity Magazine"
+related:
+  - organization: manpowergroup
+    role: partner
+sources:
+  - title: "Headhunting firm Manpower notifies 144,000 people of data breach"
+    publisher: "Comparitech"
+    url: https://www.comparitech.com/news/headhunting-firm-manpower-notifies-144000-people-of-data-breach
+    kind: media
+    publishedOn: "2025-08-12"
+    accessedOn: "2026-12-29"
+  - title: "Staffing Company Manpower Discloses Large-Scale Data Breach"
+    publisher: "Infosecurity Magazine"
+    url: https://www.infosecurity-magazine.com/news/manpower-discloses-data-breach/
+    kind: media
+    publishedOn: "2025-08-13"
+    accessedOn: "2026-12-29"
+  - title: "Manpower Says Data Breach Stemming From Ransomware Attack Impacts 140,000"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/manpower-says-data-breach-stemming-from-ransomware-attack-impacts-140000/
+    kind: media
+    publishedOn: "2025-08-13"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

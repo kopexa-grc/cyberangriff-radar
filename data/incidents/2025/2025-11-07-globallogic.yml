@@ -1,0 +1,57 @@
+id: 2025-11-07-globallogic
+organization: globallogic
+title:
+  de: "Diebstahl von Personaldaten bei GlobalLogic über Oracle E-Business Suite"
+  en: "Theft of staff data at GlobalLogic via Oracle E-Business Suite"
+summary:
+  de: >-
+    Der US-Softwaredienstleister GlobalLogic, eine Tochter von Hitachi,
+    meldete am 7. November 2025 den Behörden in Kalifornien und Maine einen
+    Datendiebstahl. Angreifer hatten eine bis dahin unbekannte Schwachstelle
+    in Oracle E-Business Suite ausgenutzt. Betroffen sind 10.471 aktuelle
+    und ehemalige Beschäftigte, unter anderem mit Anschriften,
+    Sozialversicherungsnummern, Pass- und Bankdaten. Nach Angaben des
+    Unternehmens fanden die Zugriffe zwischen dem 10. Juli und dem 20.
+    August 2025 statt, entdeckt wurden sie am 9. Oktober.
+  en: >-
+    US software services company GlobalLogic, a Hitachi subsidiary, reported
+    a data theft to the authorities in California and Maine on 7 November
+    2025. Attackers had exploited a previously unknown vulnerability in
+    Oracle E-Business Suite. 10,471 current and former employees are
+    affected, with data including addresses, Social Security numbers,
+    passport information and bank details. According to the company, the
+    access took place between 10 July and 20 August 2025 and was discovered
+    on 9 October.
+disclosedOn: "2025-11-07"
+occurred:
+  from: "2025-07-10"
+  to: "2025-08-20"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  peopleAffected: 10471
+  dataExfiltrated: true
+  note:
+    de: >-
+      Medien ordnen den Vorfall der Angriffsserie der Gruppe Clop auf
+      Oracle-Kunden zu. Systeme außerhalb der Oracle-Plattform waren nach
+      Angaben von GlobalLogic nicht betroffen.
+    en: >-
+      Media link the incident to the Clop group's series of attacks on
+      Oracle customers. According to GlobalLogic, systems outside the Oracle
+      platform were not affected.
+sources:
+  - title: "Hitachi-owned GlobalLogic admits data stolen on 10k current and former staff"
+    publisher: "The Register"
+    url: https://www.theregister.com/2025/11/11/hitachiowned_globallogic_admits_data_stolen/
+    kind: media
+    publishedOn: "2025-11-11"
+    accessedOn: "2026-12-29"
+  - title: "Hitachi subsidiary GlobalLogic impacted by Clop's attack spree on Oracle customers"
+    publisher: "CyberScoop"
+    url: https://cyberscoop.com/globallogic-oracle-clop-attacks/
+    kind: media
+    publishedOn: "2025-11-11"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

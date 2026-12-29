@@ -1,0 +1,59 @@
+id: 2025-08-19-inotiv
+organization: inotiv
+title:
+  de: "Ransomware-Angriff auf das Pharmaforschungsunternehmen Inotiv"
+  en: "Ransomware attack on pharmaceutical research company Inotiv"
+summary:
+  de: >-
+    Das Auftragsforschungsunternehmen Inotiv aus dem US-Bundesstaat Indiana
+    meldete der US-Börsenaufsicht SEC im August 2025 einen
+    Ransomware-Angriff. Der am 8. August entdeckte Angriff verschlüsselte
+    Systeme und störte den Geschäftsbetrieb. Nach späteren Angaben hatten
+    Unbefugte etwa vom 5. bis 8. August Zugriff. Im Dezember 2025
+    benachrichtigte Inotiv 9.542 Personen, deren Daten laut BleepingComputer
+    gestohlen wurden.
+  en: >-
+    Inotiv, a contract research organization based in the US state of
+    Indiana, reported a ransomware attack to the US Securities and Exchange
+    Commission in August 2025. The attack, discovered on August 8, encrypted
+    systems and disrupted business operations. The company later said an
+    unauthorized party had access between approximately August 5 and 8. In
+    December 2025 Inotiv notified 9,542 people whose data was stolen,
+    according to BleepingComputer.
+disclosedOn: "2025-08-19"
+occurred:
+  from: "2025-08-05"
+  to: "2025-08-08"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  peopleAffected: 9542
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Gruppe Qilin beanspruchte den Angriff für sich und gab an, 176 GB
+      Daten kopiert zu haben. Inotiv hat die Tat keiner Gruppe zugeordnet.
+    en: >-
+      The Qilin group claimed the attack and said it had copied 176 GB of
+      data. Inotiv has not attributed the attack to any group.
+sources:
+  - title: "Drug development company Inotiv reports ransomware attack to SEC"
+    publisher: "The Record"
+    url: https://therecord.media/drug-development-innotiv-ransomware-sec
+    kind: media
+    publishedOn: "2025-08-19"
+    accessedOn: "2026-12-29"
+  - title: "Pharmaceutical Company Inotiv Confirms Ransomware Attack"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/pharmaceutical-company-inotiv-confirms-ransomware-attack/
+    kind: media
+    publishedOn: "2025-08-20"
+    accessedOn: "2026-12-29"
+  - title: "Pharma firm Inotiv discloses data breach after ransomware attack"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/pharma-firm-inotiv-discloses-data-breach-after-ransomware-attack/
+    kind: media
+    publishedOn: "2025-12-05"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

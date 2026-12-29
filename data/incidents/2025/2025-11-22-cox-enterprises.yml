@@ -1,0 +1,57 @@
+id: 2025-11-22-cox-enterprises
+organization: cox-enterprises
+title:
+  de: "Datendiebstahl bei Cox Enterprises über Oracle E-Business Suite"
+  en: "Data theft at Cox Enterprises via Oracle E-Business Suite"
+summary:
+  de: >-
+    Der US-Mischkonzern Cox Enterprises, zu dem Cox Communications und Cox
+    Automotive gehören, informierte im November 2025 über einen Angriff auf
+    seine Oracle E-Business Suite. Angreifer hatten zwischen dem 9. und 14.
+    August 2025 eine bis dahin unbekannte Schwachstelle ausgenutzt und
+    personenbezogene Daten von 9.479 Personen erlangt. Verdächtige
+    Aktivitäten fielen dem Konzern nach eigenen Angaben am 29. September
+    auf. Die Gruppe Cl0p führte Cox am 27. Oktober auf ihrer Leak-Seite auf
+    und veröffentlichte Dateien.
+  en: >-
+    US conglomerate Cox Enterprises, which includes Cox Communications and
+    Cox Automotive, gave notice in November 2025 of an attack on its Oracle
+    E-Business Suite. Between 9 and 14 August 2025, attackers had exploited
+    a previously unknown vulnerability and obtained personal data of 9,479
+    people. By its own account, the group became aware of suspicious
+    activity on 29 September. The Cl0p group listed Cox on its leak site on
+    27 October and published files.
+disclosedOn: "2025-11-22"
+occurred:
+  from: "2025-08-09"
+  to: "2025-08-14"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  peopleAffected: 9479
+  dataExfiltrated: true
+  note:
+    de: >-
+      Welche Datenarten betroffen sind, nannte der Konzern in der Mitteilung
+      laut BleepingComputer nicht.
+    en: >-
+      According to BleepingComputer, the group did not specify in its notice
+      which types of data are affected.
+actor:
+  name: "Cl0p"
+  attributedBy: "Cl0p (own claim), as reported by BleepingComputer"
+sources:
+  - title: "Cox Enterprises discloses Oracle E-Business Suite data breach"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/cox-enterprises-discloses-oracle-e-business-suite-data-breach/
+    kind: media
+    publishedOn: "2025-11-22"
+    accessedOn: "2026-12-29"
+  - title: "Cox Confirms Oracle EBS Hack as Cybercriminals Name 100 Alleged Victims"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/cox-confirms-oracle-ebs-hack-as-cybercriminals-name-100-alleged-victims/
+    kind: media
+    publishedOn: "2025-11-24"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

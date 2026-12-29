@@ -1,0 +1,50 @@
+id: 2025-05-08-tomoku
+organization: tomoku
+title:
+  de: "Ransomware-Angriff auf den japanischen Verpackungshersteller Tomoku"
+  en: "Ransomware attack on Japanese packaging manufacturer Tomoku"
+summary:
+  de: >-
+    Beim japanischen Verpackungshersteller Tomoku verschlüsselte ein
+    Ransomware-Angriff am 3. Mai 2025 einen Teil der Server der
+    Unternehmensgruppe. Das Unternehmen machte die Störung am 8. Mai
+    öffentlich, das Online-Bestellsystem war ausgefallen. Die Produktion
+    lief nach Unternehmensangaben normal weiter, Bestellungen wurden per Fax
+    und E-Mail angenommen. Am 22. Juli teilte Tomoku mit, dass interne
+    Informationen abgeflossen sein können.
+  en: >-
+    At Japanese packaging manufacturer Tomoku, a ransomware attack on 3 May
+    2025 encrypted some of the group's servers. The company disclosed the
+    disruption on 8 May; its online ordering system had failed. According to
+    the company, production continued as normal and orders were taken by fax
+    and email. On 22 July, Tomoku said that internal information may have
+    leaked.
+disclosedOn: "2025-05-08"
+occurred:
+  from: "2025-05-03"
+attackTypes: [ransomware]
+vector: vulnerability
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Als Einfallstor gilt eine Schwachstelle in einem Netzwerkgerät. Die
+      Ransomware-Gruppe Gunra beansprucht den Angriff für sich.
+    en: >-
+      A vulnerability in a network device is considered the point of entry.
+      The ransomware group Gunra claims responsibility for the attack.
+sources:
+  - title: "ランサムウェア グループ Gunraがトーモクへの不正アクセスによるサイバー攻撃を主張|セキュリティニュースのセキュリティ対策Lab"
+    publisher: "Security Measures Lab (Rocket Boys)"
+    url: https://rocket-boys.co.jp/?p=17265
+    kind: media
+    publishedOn: "2025-05-15"
+    accessedOn: "2026-12-29"
+  - title: "トーモク、5月のランサムウェアによるサイバー攻撃と不正アクセスで情報漏洩の可能性|セキュリティニュースのセキュリティ対策Lab"
+    publisher: "Security Measures Lab (Rocket Boys)"
+    url: https://rocket-boys.co.jp/?p=20388
+    kind: media
+    publishedOn: "2025-07-23"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

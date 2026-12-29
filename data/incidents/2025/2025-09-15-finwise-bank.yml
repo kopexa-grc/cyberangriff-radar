@@ -1,0 +1,62 @@
+id: 2025-09-15-finwise-bank
+organization: finwise-bank
+title:
+  de: "Ehemaliger Mitarbeiter griff auf Kundendaten der FinWise Bank zu"
+  en: "Former employee accessed customer data at FinWise Bank"
+summary:
+  de: >-
+    Bei der FinWise Bank im US-Bundesstaat Utah griff eine ehemals
+    beschäftigte Person am 31. Mai 2024 nach dem Ende ihres
+    Arbeitsverhältnisses auf Daten der Bank zu. Entdeckt wurde dies laut
+    Meldung an die Generalstaatsanwaltschaft von Maine am 18. Juni 2025,
+    Medien berichteten am 15. September 2025. Betroffen sind 689.000
+    Personen, deren Daten vom Finanzierungsanbieter American First Finance
+    stammen. Für dessen Kunden vergibt FinWise Ratenkredite.
+  en: >-
+    At FinWise Bank in the US state of Utah, a former employee accessed the
+    bank's data on 31 May 2024 after their employment had ended. According
+    to the filing with the Maine Attorney General, this was discovered on 18
+    June 2025; media reported on it on 15 September 2025. 689,000 people are
+    affected, whose data relates to finance provider American First Finance.
+    FinWise issues instalment loans to its customers.
+disclosedOn: "2025-09-15"
+occurred:
+  from: "2024-05-31"
+attackTypes: [unauthorized-access, data-breach]
+vector: insider
+status: reported
+impact:
+  peopleAffected: 689000
+  note:
+    de: >-
+      Laut SecurityWeek ist unklar, ob die Person in böser Absicht handelte.
+      In einem Quartalsbericht nannte FinWise rund 600.000 Betroffene.
+      Welche Daten außer Namen betroffen sind, wurde nicht veröffentlicht.
+    en: >-
+      According to SecurityWeek it is unclear whether the person acted
+      maliciously. In a quarterly report FinWise cited approximately 600,000
+      people affected. It was not disclosed which data other than names is
+      affected.
+related:
+  - organization: american-first-finance
+    role: partner
+sources:
+  - title: "FinWise insider breach impacts 689K American First Finance customers"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/finwise-insider-breach-impacts-689k-american-first-finance-customers/
+    kind: media
+    publishedOn: "2025-09-15"
+    accessedOn: "2026-12-29"
+  - title: "Insider blamed for FinWise data breach affecting nearly 700K"
+    publisher: "The Register"
+    url: https://www.theregister.com/2025/09/15/finwise_insider_data_breach
+    kind: media
+    publishedOn: "2025-09-15"
+    accessedOn: "2026-12-29"
+  - title: "689,000 Affected by Insider Breach at FinWise Bank"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/689000-affected-by-insider-breach-at-finwise-bank/
+    kind: media
+    publishedOn: "2025-09-15"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

@@ -1,0 +1,54 @@
+id: 2025-04-19-tokai-university
+organization: tokai-university
+title:
+  de: "Ransomware-Angriff auf die japanische Tokai University"
+  en: "Ransomware attack on Japan's Tokai University"
+summary:
+  de: >-
+    Die japanische Tokai University machte am 19. April 2025 eine
+    Ransomware-Infektion von Servern in ihrem Netzwerk öffentlich. Am Morgen
+    des 17. April waren Websites der Universität nicht mehr erreichbar, auf
+    einem Webserver des Campus Shonan waren Dateien verändert worden. Die
+    Universität trennte ihr Netzwerk vom Internet, dadurch fielen
+    Studierendenportal und Lernplattform aus. Ein Teil der
+    Lehrveranstaltungen entfiel.
+  en: >-
+    Japan's Tokai University disclosed on 19 April 2025 that servers in its
+    network had been infected with ransomware. On the morning of 17 April,
+    university websites had become unavailable and files on a web server at
+    the Shonan campus had been altered. The university cut its network
+    connection, which took down the student portal and learning platform.
+    Some classes were cancelled.
+disclosedOn: "2025-04-19"
+occurred:
+  from: "2025-04-16"
+  to: "2025-04-17"
+attackTypes: [ransomware]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut Security Measures Lab waren mehrere Campusstandorte und eine
+      angeschlossene Fernoberschule betroffen, die Auswirkungen reichten
+      demnach auf mehr als 30.000 Personen. Zugriffsprotokolle zeigten
+      unzulässige Vorgänge bereits am Abend des 16. April.
+    en: >-
+      According to Security Measures Lab, several campuses and an affiliated
+      correspondence high school were affected, with an impact on more than
+      30,000 people. Access logs showed unauthorised activity as early as
+      the evening of 16 April.
+sources:
+  - title: "東海大学、ランサムウェアによるサイバー攻撃で通信を遮断し復旧・調査中|ITとセキュリティのニュース"
+    publisher: "Security Measures Lab (Rocket Boys)"
+    url: https://rocket-boys.co.jp/?p=16182
+    kind: media
+    publishedOn: "2025-04-20"
+    accessedOn: "2026-12-29"
+  - title: "学園関係者の認証情報が暗号化 ～ 東海大学へのランサムウェア攻撃 | ScanNetSecurity"
+    publisher: "ScanNetSecurity"
+    url: https://scan.netsecurity.ne.jp/article/2025/07/23/53266.html
+    kind: media
+    publishedOn: "2025-07-23"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"
