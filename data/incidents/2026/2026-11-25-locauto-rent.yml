@@ -1,0 +1,61 @@
+id: 2026-11-25-locauto-rent
+organization: locauto-rent
+title:
+  de: Unbefugter Zugriff auf Kundendaten bei Locauto Rent
+  en: Unauthorized access to customer data at Locauto Rent
+summary:
+  de: >-
+    Locauto bestätigte am 28. Dezember 2026 in einer öffentlichen
+    Unternehmensantwort auf Trustpilot eine Verletzung personenbezogener
+    Daten. Eine von einem Kunden veröffentlichte Benachrichtigung nennt
+    unbefugten Zugriff auf das Verwaltungssystem vom 18. bis 21. November
+    und erste Kundeninformationen am 25. und 27. November. Laut dieser
+    E-Mail können Kontakt-, Führerschein-, Steuer-, Buchungs- und
+    Vertragsdaten sowie Passwort-Hashes betroffen sein. Betrügerische
+    Nachrichten an Kunden deuteten darauf hin, dass Dritte zumindest über
+    einige Kontakt- und Buchungsangaben verfügen.
+  en: >-
+    On 28 December 2026, Locauto acknowledged a personal data breach in a
+    public company response on Trustpilot. A notification published by a
+    customer describes unauthorized access to the management system from
+    18 to 21 November and initial customer notices on 25 and 27 November.
+    According to that email, contact, driving licence, tax, booking and
+    contract data, as well as password hashes, may be affected. Fraudulent
+    messages received by customers indicated that third parties held at
+    least some contact and booking details.
+disclosedOn: "2026-11-25"
+occurred:
+  from: "2026-11-18"
+  to: "2026-11-21"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Unternehmensantwort bestätigt die Datenverletzung, nennt aber
+      keine technischen Einzelheiten. Zeitraum und erste Benachrichtigung
+      stammen aus der wiedergegebenen Kunden-E-Mail; das Original wurde
+      nicht unabhängig geprüft. Diese nennt keinen Nachweis einer externen
+      Datenkopie. Betroffenenzahl, Betriebsunterbrechung und Schaden sind
+      nicht beziffert.
+    en: >-
+      The company response acknowledges the data breach but gives no
+      technical details. The period and first notification date come from
+      the reproduced customer email; the original was not independently
+      verified. It states that there is no evidence of an external data
+      copy. Affected numbers, operational disruption and financial loss
+      are not quantified.
+sources:
+  - title: "Locauto Group's response to a customer review about the data breach"
+    publisher: Locauto Group (Trustpilot company response)
+    url: https://it.trustpilot.com/reviews/6b30b60d60bf33f0f599f113
+    kind: organization
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-29"
+  - title: "Locauto Rent – customer notification reproduced in issue 6"
+    publisher: rainer-klute / GitHub
+    url: https://github.com/kopexa-grc/cyberangriff-radar/issues/6
+    kind: related-party
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

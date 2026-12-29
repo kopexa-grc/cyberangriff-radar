@@ -1,0 +1,65 @@
+id: 2026-12-17-shelly-group
+formerIds: [2026-12-22-shelly-group]
+organization: shelly-group
+title:
+  de: "Datendiebstahl aus Sicherungen der Shelly Cloud"
+  en: "Data theft from Shelly Cloud backups"
+summary:
+  de: >-
+    Shelly bestätigte in einer auf den 17. Dezember 2026 datierten
+    Mitteilung unbefugten Zugriff auf Teile seiner Cloud-Infrastruktur.
+    Laut dem am 22. Dezember veröffentlichten Unternehmensupdate nutzte
+    der Angreifer einen gestohlenen technischen Zugangsschlüssel und lud
+    Teile von Datenbanksicherungen mit E-Mail-Adressen, Passwort-Hashes,
+    externen IP-Adressen und Gerätelisten herunter. Shelly erzwang
+    Passwortwechsel und unterbrach Firmware-Updates vorübergehend. Diese
+    waren laut Update wieder verfügbar; die lokale Gerätesteuerung war
+    nicht beeinträchtigt.
+  en: >-
+    In a notice dated 17 December 2026, Shelly confirmed unauthorized access
+    to parts of its cloud infrastructure. According to the company update
+    published on 22 December, the attacker used a stolen technical access
+    key and downloaded parts of database backups containing email addresses,
+    password hashes, external IP addresses and device lists. Shelly required
+    password changes and temporarily suspended firmware updates. These had
+    resumed by the update; local device control was unaffected.
+disclosedOn: "2026-12-17"
+occurred:
+  from: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Shelly nennt rund 180 MB heruntergeladene Daten und schätzt weniger
+      als 1 % der Cloud-Konten als möglicherweise betroffen ein. Eine genaue
+      Betroffenenzahl bleibt offen. Google-Home-Verknüpfungen mussten nach
+      dem Widerruf von Tokens erneuert werden. Die Untersuchung dauert an.
+    en: >-
+      Shelly reports about 180 MB downloaded and estimates that fewer than
+      1% of cloud accounts may be affected. The exact number remains unknown.
+      Google Home integrations required reconnection after tokens were
+      revoked. The investigation is ongoing.
+sources:
+  - title: "Security Notice: Security Updates and Cloud API Integrations"
+    publisher: Shelly
+    url: https://community.shelly.cloud/announcement/64-%E2%9A%A0%EF%B8%8F-security-notice-security-updates-and-cloud-api-integrations
+    kind: organization
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-29"
+  - title: "Update on the Shelly Cloud security incident"
+    publisher: Shelly Group
+    url: https://community.shelly.cloud/topic/16312-update-on-the-shelly-cloud-security-incident/
+    kind: organization
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-29"
+  - title: "Cyberangriff auf Shelly: Nutzer von Smart-Home-Geräten müssen handeln"
+    publisher: "Netzwelt"
+    url: https://www.netzwelt.de/news/262459-cyberangriff-shelly-smart-home-geraete-herstellers-nutzt-muss-handeln.html
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-27"
+reviewedAt: "2026-12-29"
