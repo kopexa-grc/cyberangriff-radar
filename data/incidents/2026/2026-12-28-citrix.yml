@@ -1,0 +1,44 @@
+id: 2026-12-28-citrix
+organization: citrix
+title:
+  de: Kundendaten aus Citrix Endpoint Management Cloud entwendet
+  en: Customer data stolen from Citrix Endpoint Management Cloud
+summary:
+  de: >-
+    Citrix bestätigte, dass ein Angreifer am 24. Dezember 2026 über eine
+    Schwachstelle einer Drittanbieterkomponente in die CEM-Cloud eindrang und
+    Kundendaten kopierte. Betroffen sein können Kontakt- und Gerätedaten,
+    Standortverläufe sowie hinterlegte Zugangsdaten und Schlüssel. Citrix
+    sperrte den Zugriff, ersetzte eigene Zugangsdaten und baute die Umgebung
+    auf neuen Servern wieder auf.
+  en: >-
+    Citrix confirmed that an attacker entered its CEM cloud through a
+    vulnerability in a third-party component on 24 December 2026 and copied
+    customer data. Affected information may include contact and device data,
+    location history, and stored credentials and keys. Citrix blocked access,
+    replaced its own credentials and rebuilt the environment on new servers.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-24"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffenenzahl und Ausfalldauer bleiben offen. Citrix behandelt sämtliche
+      hinterlegten Zugangsdaten betroffener Kunden als offengelegt. Lokal
+      betriebene XenMobile-Server gehören nicht zu diesem Datenvorfall.
+    en: >-
+      The affected total and outage duration remain unknown. Citrix treats all
+      stored credentials of affected customers as exposed. On-premises XenMobile
+      servers are outside this data incident.
+sources:
+  - title: "Notice of Security Incident: Citrix Endpoint Management Cloud Service"
+    publisher: Citrix
+    url: https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/
+    kind: organization
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"

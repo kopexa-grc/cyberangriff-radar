@@ -1,0 +1,41 @@
+id: 2026-12-28-datasport
+organization: datasport
+title:
+  de: Erneuter Datendiebstahl bei Datasport und Ausfall der Anmeldeplattform
+  en: Further data theft at Datasport and registration platform outage
+summary:
+  de: >-
+    Datasport bestätigte einen neuen Angriff vom 28. Dezember 2026. Angreifer
+    kopierten Anmeldungen und myDS-Sportlerdaten einschließlich nicht öffentlicher
+    Kontaktangaben sowie einzelner IBANs. Datasport nahm die Anmeldeplattform
+    offline. Laut Update vom 29. Dezember um 07:15 Uhr war sie wieder verfügbar.
+    Kreditkarten- und Zugangsdaten waren laut Unternehmen nicht betroffen.
+  en: >-
+    Datasport confirmed a new attack on 28 December 2026. Attackers copied
+    registrations and myDS athlete data, including non-public contact details
+    and some IBANs. Datasport took its registration platform offline. An update
+    on 29 December at 07:15 reported its restoration. According to the company,
+    credit card data and login credentials were not affected.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-28"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Genannt werden rund 100.000 Anmeldungen und über eine Million myDS-Einträge.
+      Eine überschneidungsfreie Gesamtzahl und die genaue Ausfalldauer fehlen.
+    en: >-
+      The company reports around 100,000 registrations and over a million myDS
+      entries. A deduplicated total and exact outage duration are unavailable.
+sources:
+  - title: Cyberangriff auf Datasport
+    publisher: Datasport
+    url: https://datasport.com/de/cyberangriff
+    kind: organization
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-29"
+reviewedAt: "2026-12-29"
