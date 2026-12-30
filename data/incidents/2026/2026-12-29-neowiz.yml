@@ -1,0 +1,46 @@
+id: 2026-12-29-neowiz
+organization: neowiz
+title:
+  de: "Nutzerdaten des Spieleportals Pmang von Neowiz abgeflossen"
+  en: "User data leaked from Neowiz's game portal Pmang"
+summary:
+  de: >-
+    Der südkoreanische Spieleanbieter Neowiz hat am 29. Dezember 2026 einen
+    Abfluss von Nutzerdaten seines Spieleportals Pmang bekannt gegeben. Nach
+    Angaben des Unternehmens verschaffte sich ein Angreifer um den 10.
+    Dezember mit einem Zugriffsschlüssel unbefugt Zugang zu einem
+    Cloud-Dienst und übertrug einen Teil der dort gespeicherten Dateien nach
+    außen. Am 11. Dezember sperrte Neowiz alle Zugriffsschlüssel.
+  en: >-
+    South Korean games provider Neowiz disclosed a leak of user data from
+    its game portal Pmang on 29 December 2026. According to the company, an
+    attacker used an access key to gain unauthorized access to a cloud
+    service around 10 December and transferred some of the files stored
+    there to the outside. Neowiz blocked all access keys on 11 December.
+disclosedOn: "2026-12-29"
+occurred:
+  from: "2026-12"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Auch Daten ehemaliger Mitglieder können betroffen sein. Namen,
+      Geburtsdaten, Telefonnummern, E-Mail-Adressen, Passwörter und
+      Zahlungsdaten sind laut Neowiz nicht abgeflossen. Die Zahl der
+      Betroffenen wurde nicht veröffentlicht.
+    en: >-
+      Data of former members may also be affected. According to Neowiz,
+      names, dates of birth, phone numbers, email addresses, passwords and
+      payment data were not leaked. The number of people affected was not
+      published.
+sources:
+  - title: "네오위즈 피망 해킹…클라우드 접근 키 악용해 개인정보 유출, 탈퇴회원도 포함 가능성"
+    publisher: "데일리시큐"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210594
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

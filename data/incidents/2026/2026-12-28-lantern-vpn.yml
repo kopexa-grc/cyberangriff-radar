@@ -1,0 +1,60 @@
+id: 2026-12-28-lantern-vpn
+organization: lantern-vpn
+title:
+  de: "Signaturschlüssel des VPN-Anbieters Lantern bei Angriff offengelegt"
+  en: "Signing keys of VPN provider Lantern exposed in attack"
+summary:
+  de: >-
+    Beim VPN-Anbieter Lantern, dessen App Internetzensur umgehen soll, hat
+    ein Angreifer im Dezember 2026 Zugriff auf Signaturschlüssel erlangt.
+    Betroffen sind laut den öffentlichen Entwicklernotizen der Schlüssel für
+    die Android-App und der Schlüssel für die Linux-Paketquellen. Der
+    Linux-Schlüssel wurde ersetzt, für Google Play gilt ein neuer Schlüssel.
+    Direkt heruntergeladene Android-Dateien werden weiterhin mit dem
+    offengelegten Schlüssel signiert, weil installierte Apps sonst keine
+    Aktualisierungen mehr annehmen.
+  en: >-
+    At VPN provider Lantern, whose app is designed to get around internet
+    censorship, an attacker gained access to signing keys in December 2026.
+    According to the developers' public notes, the key for the Android app
+    and the key for the Linux package repositories are affected. The Linux
+    key has been replaced and a new key applies for Google Play. Android
+    files for direct download are still signed with the exposed key, because
+    installed apps would otherwise no longer accept updates.
+disclosedOn: "2026-12-28"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Hinweise auf eine manipulierte App liegen laut den Medienberichten
+      nicht vor. PrivacyAffairs verweist zudem auf die Zusammenfassung eines
+      Forennutzers, wonach Lantern Nutzer per E-Mail über kopierte
+      E-Mail-Adressen informiert und der Angreifer am 15. und 16. Dezember
+      auf den Rechner eines Beschäftigten zugegriffen habe. Die E-Mail
+      selbst lag der Redaktion nicht vor.
+    en: >-
+      According to the media reports, there is no evidence of a manipulated
+      app. PrivacyAffairs also cites a forum user's summary saying that
+      Lantern is informing users by email about copied email addresses and
+      that the attacker accessed an employee's computer on 15 and 16
+      December. The publication had not seen the email itself.
+sources:
+  - title: "android: sign the Play bundle with the new upload key by myleshorton · Pull Request #9435 · getlantern/lantern · GitHub"
+    publisher: "Lantern (GitHub)"
+    url: https://github.com/getlantern/lantern/pull/9435
+    kind: organization
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-30"
+  - title: "Lantern VPN Data Breach: Emails and App Signing Key Exposed"
+    publisher: "PrivacyAffairs"
+    url: https://www.privacyaffairs.com/lantern-vpn-data-breach/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-30"
+  - title: "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html
+    kind: media
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

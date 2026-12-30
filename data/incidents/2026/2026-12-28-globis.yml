@@ -1,0 +1,44 @@
+id: 2026-12-28-globis
+organization: globis
+title:
+  de: "Zugangsdaten aus dem Bewerbungssystem der Globis-Hochschule abgeflossen"
+  en: "Login data leaked from the application system of Globis' graduate school"
+summary:
+  de: >-
+    Der japanische Bildungsanbieter Globis hat am 28. Dezember 2026 einen
+    unbefugten Zugriff auf das Bewerbungssystem seiner Managementhochschule
+    bekannt gegeben. Dabei flossen E-Mail-Adressen und gehashte Passwörter
+    ab, bei einem Teil der Nutzer auch von der Verwaltung vergebene
+    Erstpasswörter im Klartext. Am 24. Dezember war das Unternehmen zu dem
+    Schluss gekommen, dass ein Zugriff von außen sehr wahrscheinlich ist,
+    und hatte Teile seiner Systeme abgeschaltet.
+  en: >-
+    Japanese education provider Globis disclosed unauthorized access to the
+    application system of its graduate school of management on 28 December
+    2026. Email addresses and hashed passwords were leaked, along with
+    initial passwords set by the administration in plain text for some
+    users. On 24 December the company had concluded that access from outside
+    was highly likely and shut down some of its systems.
+disclosedOn: "2026-12-28"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen war mit Stand vom 28. Dezember 2026 nicht
+      veröffentlicht. Die im Klartext abgeflossenen Erstpasswörter sind laut
+      Bericht nicht mehr für die Anmeldung nutzbar.
+    en: >-
+      The number of people affected had not been published as of 28 December
+      2026. According to the report, the initial passwords leaked in plain
+      text can no longer be used to log in.
+sources:
+  - title: "グロービス経営大学院の出願システムにサイバー攻撃 平文の初期パスワードも漏洩"
+    publisher: "セキュリティ対策Lab"
+    url: https://rocket-boys.co.jp/security-measures-lab/globis-mba-application-system-password-leak-20261228/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

@@ -1,0 +1,45 @@
+id: 2026-12-29-visma-cash
+organization: visma-cash
+title:
+  de: "Angreifer übernehmen Server mit Gehaltsdaten bei Visma Cash"
+  en: "Attackers take over server holding payroll data at Visma Cash"
+summary:
+  de: >-
+    Beim niederländischen Softwareanbieter Visma Cash haben Unbefugte die
+    vollständige Kontrolle über einen Server mit unverschlüsselten
+    Gehaltsdaten erlangt. Der Server wurde für die Lohnprogramme Microloon
+    und CashLonen genutzt, die kleine und mittlere Unternehmen sowie
+    Steuerkanzleien einsetzen. Nach Angaben des Unternehmens nutzten die
+    Angreifer eine schwere Schwachstelle in der Webserver-Software aus.
+  en: >-
+    At Dutch software provider Visma Cash, unauthorized persons gained full
+    control of a server holding unencrypted payroll data. The server was
+    used for the payroll programs Microloon and CashLonen, which are used by
+    small and medium-sized businesses and accounting firms. According to the
+    company, the attackers exploited a serious vulnerability in the web
+    server software.
+disclosedOn: "2026-12-29"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Auf dem Server lagen unter anderem Namen, Anschriften, Geburtsdaten,
+      Bürgerservicenummern (BSN) und Lohndaten von Beschäftigten, bei
+      CashLonen auch Bankverbindungen. Ob Daten eingesehen oder kopiert
+      wurden, lässt sich laut Unternehmen anhand der Protokolle nicht
+      feststellen. Die Zahl der Betroffenen ist nicht bekannt.
+    en: >-
+      The server held names, addresses, dates of birth, citizen service
+      numbers (BSN) and payroll data of employees, among other things, and
+      for CashLonen also bank account numbers. According to the company, the
+      logs do not show whether data was viewed or copied. The number of
+      people affected is not known.
+sources:
+  - title: "Datalek Visma Cash raakt salarisgegevens van Nederlanders"
+    publisher: "Security.NL"
+    url: https://www.security.nl/posting/967881/Datalek+Visma+Cash+raakt+salarisgegevens+van+Nederlanders
+    kind: media
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

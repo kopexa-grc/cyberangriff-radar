@@ -1,0 +1,45 @@
+id: 2026-12-29-anicom-insurance
+organization: anicom-insurance
+title:
+  de: "Unbefugte Anmeldungen legen Kundendaten von Anicom Insurance offen"
+  en: "Unauthorised logins expose customer data of Anicom Insurance"
+summary:
+  de: >-
+    Beim japanischen Tierkrankenversicherer Anicom Insurance haben sich
+    Unbefugte im Kundenportal und in einem System für Tierarztpraxen
+    angemeldet. Das teilte das Unternehmen am 29. Dezember 2026 mit. Über
+    missbrauchte Praxiskonten wurden auch Abrechnungen anderer Praxen
+    eingesehen, betroffen sind dort 510 Kunden. Im Kundenportal bestätigte
+    Anicom unbefugte Anmeldungen bei 45 Konten, bei 9 weiteren sind sie
+    möglich.
+  en: >-
+    Unauthorised parties logged into the customer portal and a system for
+    veterinary clinics at Japanese pet insurer Anicom Insurance. The company
+    announced this on 29 December 2026. Misused clinic accounts were also
+    used to view claims of other clinics, affecting 510 customers there. In
+    the customer portal, Anicom confirmed unauthorised logins to 45
+    accounts, with 9 more possibly affected.
+disclosedOn: "2026-12-29"
+attackTypes: [account-takeover, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Die Gruppen können sich überschneiden, die tatsächliche Zahl der
+      Betroffenen wird noch ermittelt. Einsehbar waren möglicherweise
+      Kontakt- und Zahlungsangaben sowie Behandlungs- und Abrechnungsdaten
+      der Tiere. Konto- und Kartennummern zeigt das Portal nur mit den
+      letzten drei oder vier Stellen an.
+    en: >-
+      The groups may overlap, and the actual number of people affected is
+      still being determined. Contact and payment details as well as the
+      pets' treatment and claims data may have been viewed. The portal shows
+      only the last three or four digits of account and card numbers.
+sources:
+  - title: "アニコム損保に不正アクセス、動物病院のアカウント悪用で顧客情報が漏洩 他院のレセプトも閲覧"
+    publisher: "セキュリティ対策Lab"
+    url: https://rocket-boys.co.jp/security-measures-lab/anicom-insurance-unauthorized-access-20261229/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

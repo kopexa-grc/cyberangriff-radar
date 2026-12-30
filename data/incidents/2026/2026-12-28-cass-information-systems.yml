@@ -1,0 +1,45 @@
+id: 2026-12-28-cass-information-systems
+organization: cass-information-systems
+title:
+  de: "Datendiebstahl bei der Kirchensoftware TouchPoint von Cass Information Systems"
+  en: "Data theft at Cass Information Systems' church software TouchPoint"
+summary:
+  de: >-
+    Das US-Unternehmen Cass Information Systems hat am 21. Dezember 2026
+    einen unbefugten Zugriff auf eine Softwareplattform seiner Sparte
+    TouchPoint festgestellt, die Kirchen für ihre Verwaltung nutzen. Nach
+    bisherigem Stand der Untersuchung erlangte der Angreifer bestimmte
+    Daten, darunter Angaben zu einigen Gemeindemitgliedern und Spendern.
+    Außerdem löste er eine begrenzte Zahl unbefugter Zahlungen aus. Alle
+    bislang erkannten Zahlungen wurden laut Pflichtmitteilung an die
+    Börsenaufsicht SEC storniert.
+  en: >-
+    US company Cass Information Systems identified unauthorised access to a
+    software platform of its TouchPoint division, which churches use for
+    their administration, on 21 December 2026. Based on the investigation to
+    date, the attacker obtained certain data, including information of some
+    congregants and donors. It also initiated a limited number of
+    unauthorised payments. According to the filing with the SEC, all
+    payments identified so far have been voided.
+disclosedOn: "2026-12-28"
+attackTypes: [data-breach, unauthorized-access, fraud]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Hinweise auf einen Zugriff auf die eigenen Unternehmenssysteme oder
+      die der Tochter Cass Commercial Bank fand das Unternehmen bislang
+      nicht, ebenso wenig Ransomware. Quelle und Umfang sind noch nicht
+      vollständig geklärt.
+    en: >-
+      The company has so far found no evidence of access to its corporate
+      systems or those of its subsidiary Cass Commercial Bank, and no
+      ransomware. The full source and scope are not yet known.
+sources:
+  - title: "Form 8-K, Cass Information Systems, Inc."
+    publisher: "U.S. Securities and Exchange Commission"
+    url: https://www.sec.gov/Archives/edgar/data/708781/000070878126000040/cass-20261221.htm
+    kind: organization
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

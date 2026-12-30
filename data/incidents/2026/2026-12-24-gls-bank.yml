@@ -1,0 +1,65 @@
+id: 2026-12-24-gls-bank
+formerIds:
+  - 2026-12-29-gls-bank
+organization: gls-bank
+title:
+  de: "Newsletter-Daten der GLS Bank beim Dienstleister CleverReach betroffen"
+  en: "GLS Bank newsletter data affected at service provider CleverReach"
+summary:
+  de: >-
+    Die Bochumer GLS Bank ist vom Angriff auf den Newsletter-Dienstleister
+    CleverReach betroffen, der sich in der Nacht zum 22. Dezember 2026
+    ereignete. Die Bank informierte die Abonnenten ihres Newsletters und warnte
+    vor täuschend echten Betrugsmails. Das Onlinebanking ist nach ihren Angaben
+    technisch von der Newsletter-Plattform getrennt. Die eigene Mitteilung vom
+    28. Dezember nennt den 24. Dezember als Benachrichtigungstag. Laut FAQ
+    wurden Newsletter-Adressen ausgelesen; Bank- und Onlinebanking-Daten sind
+    nicht betroffen.
+  en: >-
+    The German GLS Bank is affected by the attack on the newsletter provider
+    CleverReach, which took place in the night leading to 22 December 2026. The
+    bank informed its newsletter subscribers and warned of convincing fraudulent
+    emails. According to the bank, online banking is technically separate from
+    the newsletter platform. The bank's announcement of 28 December gives 24
+    December as the notification date. Its FAQ confirms that newsletter
+    addresses were accessed; banking and online banking data are unaffected.
+disclosedOn: "2026-12-24"
+occurred:
+  from: "2026-12-22"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: Keine Betroffenenzahl genannt. Eine Veröffentlichung oder missbräuchliche
+      Nutzung der Adressen ist laut FAQ nicht bestätigt.
+    en: No affected-person count is given. Publication or misuse of the addresses is
+      not confirmed, according to the FAQ.
+related:
+  - organization: cleverreach
+    role: supplier
+sources:
+  - title: "CleverReach-Einbruch: Betrugsmails drohen auch Abonnenten"
+    publisher: "Blogspan.net"
+    url: https://www.blogspan.net/cleverreach-datenleck-newsletter-abonnenten-phishing/
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-30"
+  - title: "CleverReach: Kontakte von unter anderem AfD und Union ausgeleitet"
+    publisher: "heise online"
+    url: https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-30"
+  - title: GLS Newsletter-Mailadressen geklaut
+    publisher: GLS Bank
+    url: https://www.gls.de/konten-karten/banking/sicherheit/alle-sicherheitshinweise-zum-onlinebanking/newsletter-mailadressen-geklaut/
+    kind: organization
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-30"
+  - title: Sicherheitsvorfall bei Newsletter-Dienstleister
+    publisher: GLS Bank
+    url: https://www.gls.de/konten-karten/banking/sicherheit/sicherheitsvorfall-bei-newsletterverteiler/
+    kind: organization
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

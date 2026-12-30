@@ -1,23 +1,24 @@
 id: 2026-12-29-shogakukan
 organization: shogakukan
 title:
-  de: Unbefugter Zugriff und Unterbrechung von Shogakukan ID
-  en: Unauthorized access and interruption of Shogakukan ID
+  de: "Unbefugter Zugriff auf Kundendaten des Verlags Shogakukan"
+  en: "Unauthorised access to customer data of publisher Shogakukan"
 summary:
   de: >-
-    Shogakukan bestätigte am 29. Dezember 2026 unbefugte Zugriffe auf
-    Shogakukan ID und verbundene Systeme mit entwendeten Administrator-
-    Zugangsdaten. Nach der Entdeckung am 25. Dezember wurden Dienste
-    abgeschaltet und Server neu aufgebaut. Shogakukan ID ist laut
-    Mitteilung wieder verfügbar. Zugriff auf personenbezogene Daten ist
-    bestätigt; ein Abfluss wird noch untersucht.
+    Beim japanischen Verlag Shogakukan sind Unbefugte mit missbräuchlich
+    erlangten Administrator-Zugangsdaten in Systeme des Dienstes „Shogakukan ID“
+    und verwandter Angebote eingedrungen. Der Verlag bemerkte den verdächtigen
+    Zugriff am 25. Dezember 2026 und informierte am 29. Dezember die
+    Öffentlichkeit. Abgeflossen sein könnten E-Mail-Adressen, Namen sowie Kauf-
+    und Lieferdaten einzelner Dienste. Die Dienste wurden zeitweise
+    abgeschaltet, Shogakukan ID läuft wieder.
   en: >-
-    On 29 December 2026, Shogakukan confirmed unauthorized access to
-    Shogakukan ID and connected systems using stolen administrator
-    credentials. Services were suspended after detection on 25 December
-    and servers rebuilt. According to the notice, Shogakukan ID has
-    resumed. Access to personal data is confirmed; exfiltration remains
-    under investigation.
+    Unauthorised parties used illegitimately obtained administrator credentials
+    to break into systems of the “Shogakukan ID” service and related offerings
+    of Japanese publisher Shogakukan. The publisher noticed the suspicious
+    access on 25 December 2026 and went public on 29 December. Email addresses,
+    names, and purchase and delivery data of some services may have leaked. The
+    services were temporarily shut down; Shogakukan ID is running again.
 disclosedOn: "2026-12-29"
 attackTypes: [unauthorized-access, data-breach]
 vector: stolen-credentials
@@ -26,14 +27,20 @@ impact:
   operationsDisrupted: true
   note:
     de: >-
-      Rund 2,28 Millionen möglicherweise Betroffene sind eine vorläufige
-      Schätzung, keine bestätigte Abflusszahl. Möglicherweise betroffen
-      sind Namen, E-Mail-Adressen sowie teilweise Kauf- und Lieferdaten.
+      Der Verlag schätzt die Zahl der möglicherweise Betroffenen auf rund 2,28
+      Millionen. Ob und wie viele Daten tatsächlich abgeflossen sind, wird noch
+      untersucht.
     en: >-
-      Approximately 2.28 million potentially affected people is a
-      preliminary estimate, not a confirmed exfiltration count. Names,
-      email addresses and some purchase and delivery data may be involved.
+      The publisher estimates the number of people potentially affected at
+      around 2.28 million. Whether and how much data actually leaked is still
+      being investigated.
 sources:
+  - title: "小学館が小学館IDなどへの不正アクセスを公表、推計約228万人分の個人情報が漏えいのおそれ"
+    publisher: "サイバーセキュリティ.com"
+    url: https://cybersecurity-jp.com/news/121796
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-30"
   - title: "弊社システムへの不正アクセスによる個人情報漏えいのおそれに関するお詫びとお知らせ"
     publisher: Shogakukan
     url: https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf

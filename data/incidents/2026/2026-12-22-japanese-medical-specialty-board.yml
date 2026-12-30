@@ -1,0 +1,46 @@
+id: 2026-12-22-japanese-medical-specialty-board
+organization: japanese-medical-specialty-board
+title:
+  de: "Daten von 204.664 Ärzten der japanischen Facharztorganisation abgeflossen"
+  en: "Data of 204,664 doctors leaked from Japan's medical specialty board"
+summary:
+  de: >-
+    Beim Angriff auf einen Systemdienstleister der japanischen
+    Facharztorganisation Japanese Medical Specialty Board sind
+    personenbezogene Daten von 204.664 Ärzten abgeflossen. Die Organisation
+    machte den Vorfall am 22. Dezember 2026 öffentlich und nannte am 28.
+    Dezember die Zahl. Zu den Daten gehören Namen, Geburtsdaten, Adressen,
+    Registrierungsnummern und Anmeldepasswörter, in 40 Fällen auch Kopien
+    der Approbation. Das Registrierungssystem ist abgeschaltet.
+  en: >-
+    Personal data of 204,664 doctors leaked in an attack on a system
+    contractor of the Japanese Medical Specialty Board. The organisation
+    disclosed the incident on 22 December 2026 and gave the figure on 28
+    December. The data includes names, dates of birth, addresses,
+    registration numbers and login passwords, and in 40 cases copies of the
+    medical licence. The registration system is offline.
+disclosedOn: "2026-12-22"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  peopleAffected: 204664
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Passwörter waren laut Bericht unverschlüsselt gespeichert und
+      wurden deaktiviert. Der Name des Dienstleisters und die
+      Angriffsmethode sind nicht veröffentlicht.
+    en: >-
+      According to the report, the passwords were stored unencrypted and
+      have been disabled. The name of the contractor and the method of
+      attack have not been published.
+sources:
+  - title: "日本専門医機構、委託先攻撃で医師20万4,664人分の情報漏えいを確認"
+    publisher: "サイバーセキュリティ.com"
+    url: https://cybersecurity-jp.com/news/121773
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

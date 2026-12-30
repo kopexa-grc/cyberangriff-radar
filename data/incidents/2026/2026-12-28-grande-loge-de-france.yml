@@ -1,0 +1,45 @@
+id: 2026-12-28-grande-loge-de-france
+organization: grande-loge-de-france
+title:
+  de: "Dokumente der Grande Loge de France bei Dienstleister entwendet"
+  en: "Documents of the Grande Loge de France stolen at a service provider"
+summary:
+  de: >-
+    Die französische Freimaurer-Großloge Grande Loge de France hat am 28.
+    Dezember 2026 einen Datendiebstahl bekannt gegeben. Die entwendeten
+    Dokumente stammen von einer Plattform zum Austausch von Dateien, die ein
+    Unterauftragnehmer betreibt. Nach bisherigem Stand handelt es sich
+    überwiegend um Unterlagen aus dem laufenden Betrieb von Logen und
+    regionalen Gremien wie Einladungen, Tagesordnungen und Arbeitsprogramme.
+    Die Organisation informierte ihre Mitglieder, erstattete Anzeige und
+    meldete den Vorfall der Datenschutzbehörde CNIL.
+  en: >-
+    The French Masonic grand lodge Grande Loge de France disclosed a data
+    theft on 28 December 2026. The stolen documents come from a file-sharing
+    platform run by a subcontractor. According to findings so far, they are
+    mostly papers from the day-to-day running of lodges and regional bodies,
+    such as meeting notices, agendas and work programmes. The organisation
+    informed its members, filed a criminal complaint and reported the
+    incident to the data protection authority CNIL.
+disclosedOn: "2026-12-28"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die zentralen Dateien der Großloge sind nach eigenen Angaben nicht
+      betroffen. Eine Offenlegung personenbezogener Daten von Mitgliedern
+      ist möglich.
+    en: >-
+      According to the grand lodge, its central files are not affected.
+      Disclosure of personal data of members is possible.
+sources:
+  - title: "Diffusion de documents attribués à la GLDF : une plainte a été déposée - Grande loge de France"
+    publisher: "Grande Loge de France"
+    url: https://www.gldf.org/diffusion-de-documents-plainte-deposee/
+    kind: organization
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

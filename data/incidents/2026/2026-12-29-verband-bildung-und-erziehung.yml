@@ -1,0 +1,46 @@
+id: 2026-12-29-verband-bildung-und-erziehung
+organization: verband-bildung-und-erziehung
+title:
+  de: "VBE vom Angriff auf CleverReach betroffen"
+  en: "VBE affected by the attack on CleverReach"
+summary:
+  de: >-
+    Der Verband Bildung und Erziehung (VBE) ist nach Medienberichten vom
+    Angriff auf den Newsletter-Dienstleister CleverReach betroffen.
+    Unbekannte hatten in der Nacht zum 22. Dezember 2026 über eine
+    Sicherheitslücke auf Systeme des Dienstleisters zugegriffen.
+  en: >-
+    According to media reports, the German education association VBE is
+    affected by the attack on the newsletter provider CleverReach. Unknown
+    parties had accessed the provider's systems through a vulnerability in
+    the night leading to 22 December 2026.
+disclosedOn: "2026-12-29"
+occurred:
+  from: "2026-12-22"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Welche Daten in diesem Fall betroffen sind, geht aus den Berichten
+      nicht hervor.
+    en: >-
+      The reports do not say which data is affected in this case.
+related:
+  - organization: cleverreach
+    role: supplier
+sources:
+  - title: "CleverReach-Einbruch: Betrugsmails drohen auch Abonnenten"
+    publisher: "Blogspan.net"
+    url: https://www.blogspan.net/cleverreach-datenleck-newsletter-abonnenten-phishing/
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-30"
+  - title: "CleverReach-Datenleck: Bundestagsfraktionen und GLS-Bank unter den Kunden"
+    publisher: "ad-hoc-news.de"
+    url: https://www.ad-hoc-news.de/wirtschaft/cleverreach-datenleck-bundestagsfraktionen-und-gls-bank-unter-den-kunden/70710059
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

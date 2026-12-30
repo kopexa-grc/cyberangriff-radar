@@ -1,0 +1,60 @@
+id: 2026-12-25-medistaff
+organization: medistaff
+title:
+  de: "Mitgliederdaten der Ärzte-Community Medistaff abgeflossen"
+  en: "Member data leaked from doctors' community Medistaff"
+summary:
+  de: >-
+    Bei Medistaff, einer südkoreanischen Online-Community für Ärzte und
+    Medizinstudierende, hat ein externer Angreifer über Schwachstellen
+    Mitgliederdaten abgefragt. Nach Angaben des Unternehmens in einer
+    Mitteilung vom 25. Dezember 2026 griff er am 23. Dezember auf einzelne
+    Konten zu und rief am 24. Dezember zwischen 4:23 und 7:43 Uhr
+    Mitgliederdaten in großer Menge ab. Medistaff stoppte daraufhin den
+    App-Server und meldete den Vorfall der Behörde KISA. Einige Dienste
+    blieben wegen der Sicherheitsprüfung ausgesetzt.
+  en: >-
+    At Medistaff, a South Korean online community for doctors and medical
+    students, an external attacker queried member data by exploiting
+    vulnerabilities. According to a company notice of 25 December 2026, the
+    attacker accessed individual accounts on 23 December and retrieved
+    member data in bulk between 4:23 and 7:43 on 24 December. Medistaff then
+    stopped its app server and reported the incident to the agency KISA.
+    Some services remained suspended for security checks.
+disclosedOn: "2026-12-25"
+occurred:
+  from: "2026-12-23"
+  to: "2026-12-24"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen sind verschlüsselte Namen und Mobilfunknummern von jeweils
+      64.984 Personen, dazu 537 unverschlüsselte Namen und 46
+      unverschlüsselte Mobilfunknummern. Hinzu kommen unter anderem
+      Lizenznummern, E-Mail-Adressen und Geburtsdaten. Angaben zu Verfassern
+      von Beiträgen und Chatinhalte sind laut Unternehmen nicht abgeflossen.
+    en: >-
+      Encrypted names and mobile phone numbers of 64,984 people each are
+      affected, as well as 537 unencrypted names and 46 unencrypted mobile
+      phone numbers. Licence numbers, email addresses and dates of birth are
+      among the other data. According to the company, information on authors
+      of posts and chat contents were not leaked.
+sources:
+  - title: "의료인 커뮤니티 플랫폼 ‘메디스태프’, 외부 공격으로 개인정보 유출 < 긴급경보 < 사건·사고 < 기사본문 - 보안뉴스"
+    publisher: "Boannews"
+    url: https://www.boannews.com/news/articleView.html?idxno=148318
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-30"
+  - title: "의협 이어 메디스태프·미소몰 연쇄 해킹…의료계 비상 | 한국경제"
+    publisher: "Hankyung"
+    url: https://www.hankyung.com/article/202612286992i
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

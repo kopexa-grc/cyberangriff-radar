@@ -1,0 +1,31 @@
+id: 2026-11-09-glowpick
+organization: glowpick
+title:
+  de: "Unbefugter Zugriff auf das Verwaltungssystem der Kosmetikplattform Glowpick"
+  en: "Unauthorised access to the administration system of beauty platform Glowpick"
+summary:
+  de: >-
+    Bei der südkoreanischen Kosmetikplattform Glowpick ist ein externer
+    Angreifer unbefugt in das Verwaltungssystem eingedrungen. Dabei flossen
+    personenbezogene Daten aus 1.176.994 Mitgliedskonten ab. Als Datum nennt
+    der Bericht den 9. November 2026. Zu den Daten gehörten auch
+    verschlüsselte Passwörter.
+  en: >-
+    An external attacker gained unauthorised access to the administration
+    system of South Korean beauty platform Glowpick. Personal data from
+    1,176,994 member accounts was leaked. The report gives the date as 9
+    November 2026. The data also included encrypted passwords.
+disclosedOn: "2026-11-09"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  recordsAffected: 1176994
+  dataExfiltrated: true
+sources:
+  - title: "글로우픽, 기존 해킹과 별개로 8만3858명 개인정보 추가 유출…2021년부터 외부 수집 확인 < 긴급속보 < 이슈 < 기사본문 - 데일리시큐"
+    publisher: "Daily Secu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210590
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

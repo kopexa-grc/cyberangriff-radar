@@ -10,32 +10,39 @@ summary:
     mit. Sie setzte einen Krisenstab ein und untersucht den Vorfall mit der
     kantonalen Einsatztruppe für Cybersicherheit und externen Fachleuten.
     Die Website lausanne.ch war am Montag nicht erreichbar, auch die
-    Velobox-Anlagen zum Abstellen von Fahrrädern funktionierten nicht.
+    Velobox-Anlagen zum Abstellen von Fahrrädern funktionierten nicht. Laut
+    Keystone-ATS bestätigte die Stadt am 30. Dezember den Diebstahl
+    personenbezogener Daten. Externe Zugänge blieben gesperrt; Polizei,
+    Feuerwehr, Rettungsdienst und grundlegende Versorgungsdienste arbeiteten
+    laut Stadt normal weiter.
   en: >-
     The IT department of the city of Lausanne detected an attack on Sunday,
     27 December 2026, the city announced on 28 December. It set up a crisis
     unit and is investigating the incident with the cantonal cybersecurity
     response force and external specialists. The website lausanne.ch was
     unavailable on Monday, and the Velobox bicycle parking facilities were
-    not working either.
+    not working either. According to Keystone-ATS, the city confirmed the
+    theft of personal data on 30 December. External access remained blocked;
+    police, fire, ambulance and essential utility services continued operating
+    normally, according to the city.
 disclosedOn: "2026-12-28"
 occurred:
   from: "2026-12-27"
-attackTypes: [other]
+attackTypes: [data-breach]
 status: reported
 impact:
+  dataExfiltrated: true
   operationsDisrupted: true
   note:
     de: >-
-      Die Gruppe WASP führt die Stadt auf ihrer Leak-Seite und droht mit
-      einer Veröffentlichung. Ein Datenabfluss war am 28. Dezember 2026
-      nicht bestätigt, die Folgen für Verwaltung und Bevölkerung wurden noch
-      geprüft.
+      Datenarten, Umfang und Betroffenenzahl sind weiterhin offen. Die neue
+      Bestätigung ist über Keystone-ATS belegt; eine direkt geöffnete
+      städtische Mitteilung liegt nicht vor. Die Selbstbezichtigung von WASP
+      ist keine bestätigte Täterzuordnung.
     en: >-
-      The group WASP lists the city on its leak site and threatens to
-      publish data. A data theft had not been confirmed as of 28 December
-      2026, and the consequences for the administration and residents were
-      still being assessed.
+      Data types, scope and the number affected remain unknown. The new
+      confirmation is documented by Keystone-ATS; no city statement was
+      opened directly. WASP's claim is not a confirmed attribution.
 sources:
   - title: "Lausanne et Le Temps visés par une cyberattaque"
     publisher: "RTS"
@@ -55,4 +62,10 @@ sources:
     kind: media
     publishedOn: "2026-12-28"
     accessedOn: "2026-12-29"
-reviewedAt: "2026-12-29"
+  - title: Ville de Lausanne – vol de données confirmé lors de la cyberattaque
+    publisher: La Télé / Keystone-ATS
+    url: https://latele.ch/articles/ville-de-lausanne-vol-de-donnees-confirme-lors-de-la-cyberattaque
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

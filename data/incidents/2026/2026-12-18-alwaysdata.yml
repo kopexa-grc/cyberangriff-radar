@@ -1,0 +1,51 @@
+id: 2026-12-18-alwaysdata
+organization: alwaysdata
+title:
+  de: "Unbefugter Zugriff auf die Infrastruktur des Hostinganbieters alwaysdata"
+  en: "Unauthorized access to the infrastructure of hosting provider alwaysdata"
+summary:
+  de: >-
+    Der französische Hostinganbieter alwaysdata hat am 18. Dezember 2026
+    über einen Einbruch in seine Infrastruktur informiert. Ein Angreifer
+    hatte vom 15. bis 16. Dezember rund 30 Stunden lang Zugriff auf Systeme
+    des Unternehmens und seiner Kunden und suchte nach Angaben des Anbieters
+    gezielt nach Zugangsdaten. Zugänglich waren unter anderem Namen,
+    Anschriften, Telefonnummern, IBAN sowie Dateien, Datenbanken und E-Mails
+    der Kunden. Einige Dienste wurden vorsorglich ausgesetzt und am 17.
+    Dezember wieder vollständig bereitgestellt.
+  en: >-
+    French hosting provider alwaysdata reported a break-in to its
+    infrastructure on 18 December 2026. From 15 to 16 December an attacker
+    had access to systems of the company and its customers for around 30
+    hours and, according to the provider, specifically searched for
+    credentials. Accessible data included names, addresses, phone numbers
+    and IBANs as well as customers' files, databases and emails. Some
+    services were suspended as a precaution and were fully restored on 17
+    December.
+disclosedOn: "2026-12-18"
+occurred:
+  from: "2026-12-15"
+  to: "2026-12-16"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Einen Download von Dateien oder Kundendatenbanken hat das Unternehmen
+      nicht beobachtet, wohl aber eine Durchsuchung von Dateien nach
+      Zugangsdaten. Es empfiehlt, Passwörter, SSH-Schlüssel und API-Token zu
+      ändern.
+    en: >-
+      The company did not observe any download of files or customer
+      databases, but it did observe files being searched for credentials. It
+      recommends changing passwords, SSH keys and API tokens.
+sources:
+  - title: "Włamanie do infrastruktury Alwaysdata. Atakujący uzyskał dostęp do danych klientów"
+    publisher: "Sekurak"
+    url: https://sekurak.pl/wlamanie-do-infrastruktury-alwaysdata-atakujacy-uzyskal-dostep-do-danych-klientow/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

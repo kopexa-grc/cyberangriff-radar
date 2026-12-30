@@ -1,0 +1,55 @@
+id: 2026-12-27-misomall
+organization: misomall
+title:
+  de: "Kunden- und Bestelldaten des Praxisbedarf-Onlineshops Misomall abgeflossen"
+  en: "Customer and order data leaked from medical supplies shop Misomall"
+summary:
+  de: >-
+    Beim südkoreanischen Onlineshop Misomall, der Arzneimittel und
+    Medizinbedarf an Praxen und Kliniken verkauft, ist am 23. und 24.
+    Dezember 2026 ein externer Angreifer eingedrungen. Er installierte
+    Schadsoftware und fragte die Datenbank mit Mitglieder- und Bestelldaten
+    ab. Der Betreiber GC Mediai, ein Unternehmen der Gruppe GC Green Cross,
+    informierte die Mitglieder am 27. Dezember per E-Mail.
+  en: >-
+    An external attacker broke into South Korean online shop Misomall, which
+    sells medicines and medical supplies to practices and clinics, on 23 and
+    24 December 2026. The attacker installed malware and queried the
+    database holding member and order data. The operator GC Mediai, a
+    company of the GC Green Cross group, informed members by email on 27
+    December.
+disclosedOn: "2026-12-27"
+occurred:
+  from: "2026-12-23"
+  to: "2026-12-24"
+attackTypes: [data-breach, unauthorized-access, malware]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Zu den Daten gehören Namen, Kennungen, verschlüsselte Passwörter,
+      E-Mail-Adressen und Mobilfunknummern sowie bei Einrichtungen unter
+      anderem Steuerrechnungen, Registrierungs- und Lizenznummern und
+      Angaben zum eingesetzten Praxissystem. Eine Zahl der Betroffenen liegt
+      nicht vor. Der Shop hat rund 30.000 Einrichtungen als Mitglieder.
+    en: >-
+      The data includes names, user IDs, encrypted passwords, email
+      addresses and mobile phone numbers, and for institutions also tax
+      invoices, registration and licence numbers and details of the medical
+      records system used. No number of people affected is available. The
+      shop has around 30,000 institutions as members.
+sources:
+  - title: "의협 이어 메디스태프·미소몰 연쇄 해킹…의료계 비상 | 한국경제"
+    publisher: "Hankyung"
+    url: https://www.hankyung.com/article/202612286992i
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-30"
+  - title: "의협·미소몰·메디스태프…동시다발로 뚫린 의료계 | 한국경제"
+    publisher: "Hankyung"
+    url: https://www.hankyung.com/article/2026122992631
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

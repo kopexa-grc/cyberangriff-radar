@@ -1,0 +1,44 @@
+id: 2026-12-29-kg-steel
+organization: kg-steel
+title:
+  de: "Personenbezogene Daten aus drei Geschäftssystemen von KG Steel abgeflossen"
+  en: "Personal data leaked from three business systems of KG Steel"
+summary:
+  de: >-
+    Beim südkoreanischen Stahlhersteller KG Steel sind durch unbefugten
+    Zugriff von außen personenbezogene Daten von Kunden und Ansprechpartnern
+    bei Partnerunternehmen abgeflossen. Betroffen sind das Kundenportal BIZ
+    PLAZA, das elektronische Einkaufssystem und das Arbeitsschutzsystem.
+    Laut der am 29. Dezember 2026 veröffentlichten Mitteilung stellte das
+    Unternehmen den Abfluss am 24. Dezember fest.
+  en: >-
+    Personal data of customers and of contacts at partner companies has been
+    leaked from South Korean steelmaker KG Steel through unauthorized access
+    from outside. The BIZ PLAZA portal, the electronic procurement system
+    and the occupational safety system are affected. According to the notice
+    published on 29 December 2026, the company identified the leak on 24
+    December.
+disclosedOn: "2026-12-29"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Je nach System gehören Namen, Kontaktdaten, Einwohnerregisternummern,
+      Geburtsdaten und Kontonummern zu den abgeflossenen Daten, außerdem
+      Passwörter früherer Auktionsmitglieder. Eine Zahl der Betroffenen
+      wurde nicht genannt.
+    en: >-
+      Depending on the system, the leaked data includes names, contact
+      details, resident registration numbers, dates of birth and bank
+      account numbers, as well as passwords of former auction members. No
+      number of people affected was given.
+sources:
+  - title: "KG스틸 업무시스템 3곳 해킹…주민등록번호·계좌번호 등 개인정보 유출"
+    publisher: "데일리시큐"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210598
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"
