@@ -1,0 +1,49 @@
+id: 2026-12-29-th-rosenheim
+organization: th-rosenheim
+title:
+  de: IT-Dienste der TH Rosenheim nach Angriff auf Dienstleister eingeschränkt
+  en: TH Rosenheim IT services restricted after attack on provider
+summary:
+  de: >-
+    Die Technische Hochschule Rosenheim teilte am 29. Dezember 2026 mit,
+    dass ein externer IT-Dienstleister am 24. Dezember angegriffen wurde.
+    Die Hochschule isolierte Teile ihrer IT-Umgebung; einzelne Dienste
+    sind eingeschränkt. Forensische Untersuchungen laufen. Den für den
+    7. Januar vorgesehenen Vorlesungsbeginn sieht die Hochschule bislang
+    nicht gefährdet.
+  en: >-
+    On 29 December 2026, Rosenheim Technical University of Applied Sciences
+    reported an attack on an external IT provider on 24 December.
+    The university isolated parts of its IT environment; some services
+    are restricted. Forensic investigations are ongoing. The university
+    currently expects lectures to begin as planned on 7 January.
+disclosedOn: "2026-12-29"
+occurred:
+  from: "2026-12-24"
+attackTypes: [supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Es gibt Hinweise auf eingesehene Daten, bislang aber keine auf
+      Datenabfluss. Kategorien und Umfang sind offen. Der Dienstleister
+      wird nicht genannt.
+    en: >-
+      There are indications that data was viewed, but none so far of
+      exfiltration. Categories and scope remain unknown. The provider
+      is not named.
+sources:
+  - title: "Cyberangriff auf IT-Dienstleister: TH Rosenheim betroffen"
+    publisher: Technische Hochschule Rosenheim
+    url: https://www.th-rosenheim.de/news-detailseite-startseite/cyberangriff-auf-it-dienstleister-th-rosenheim-betroffen
+    kind: organization
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-30"
+  - title: "News der Technischen Hochschule Rosenheim"
+    publisher: Technische Hochschule Rosenheim
+    url: https://www.th-rosenheim.de/
+    kind: organization
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

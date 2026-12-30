@@ -1,0 +1,50 @@
+id: 2026-12-28-dgfip
+organization: dgfip
+title:
+  de: Datendiebstahl und Abschaltung des französischen Katasterportals
+  en: Data theft and shutdown of the French cadastral portal
+summary:
+  de: >-
+    Das französische Wirtschaftsministerium meldete am 28. Dezember 2026
+    einen Einbruch in cadastre.gouv.fr in der Nacht vom 23. auf den
+    24. Dezember. Die DGFiP bestätigte Datendiebstahl und schaltete das
+    Portal am 24. Dezember ab. Betroffen sind portalbezogene Zugänge
+    und Katasterdaten. Die Steuerkonten auf impots.gouv.fr und deren
+    Inhalte sind laut Behörde nicht betroffen.
+  en: >-
+    On 28 December 2026, the French economy ministry reported an intrusion
+    into cadastre.gouv.fr overnight on 23–24 December. DGFiP confirmed
+    data theft and shut down the portal on 24 December. Portal-specific
+    access information and cadastral data are affected. According to the
+    authority, tax accounts on impots.gouv.fr and their contents are
+    unaffected.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-23"
+  to: "2026-12-24"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Umfang, Zahl der Betroffenen und Zeitpunkt des Wiederanlaufs sind
+      in den geöffneten Quellen nicht abschließend angegeben.
+    en: >-
+      The opened sources do not establish the full scope, number of
+      affected people or restoration date.
+sources:
+  - title: "Accès illégitimes au service de consultation du plan cadastral"
+    publisher: Direction générale des Finances publiques
+    url: https://www.impots.gouv.fr/actualite/acces-illegitimes-au-service-de-consultation-du-plan-cadastral
+    kind: organization
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-30"
+  - title: "Le service de consultation du plan cadastral victime d’une cyberattaque et d’un vol de données, annonce le ministère de l’Économie"
+    publisher: Ouest-France
+    url: https://www.ouest-france.fr/societe/cyberattaque/le-service-de-consultation-du-plan-cadastral-victime-dune-cyberattaque-et-dun-vol-de-donnees-annonce-le-ministere-de-leconomie-8947b81c-02fa-11f2-8655-5e6c9321deed
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

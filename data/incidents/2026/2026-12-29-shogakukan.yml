@@ -1,0 +1,43 @@
+id: 2026-12-29-shogakukan
+organization: shogakukan
+title:
+  de: Unbefugter Zugriff und Unterbrechung von Shogakukan ID
+  en: Unauthorized access and interruption of Shogakukan ID
+summary:
+  de: >-
+    Shogakukan bestätigte am 29. Dezember 2026 unbefugte Zugriffe auf
+    Shogakukan ID und verbundene Systeme mit entwendeten Administrator-
+    Zugangsdaten. Nach der Entdeckung am 25. Dezember wurden Dienste
+    abgeschaltet und Server neu aufgebaut. Shogakukan ID ist laut
+    Mitteilung wieder verfügbar. Zugriff auf personenbezogene Daten ist
+    bestätigt; ein Abfluss wird noch untersucht.
+  en: >-
+    On 29 December 2026, Shogakukan confirmed unauthorized access to
+    Shogakukan ID and connected systems using stolen administrator
+    credentials. Services were suspended after detection on 25 December
+    and servers rebuilt. According to the notice, Shogakukan ID has
+    resumed. Access to personal data is confirmed; exfiltration remains
+    under investigation.
+disclosedOn: "2026-12-29"
+attackTypes: [unauthorized-access, data-breach]
+vector: stolen-credentials
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Rund 2,28 Millionen möglicherweise Betroffene sind eine vorläufige
+      Schätzung, keine bestätigte Abflusszahl. Möglicherweise betroffen
+      sind Namen, E-Mail-Adressen sowie teilweise Kauf- und Lieferdaten.
+    en: >-
+      Approximately 2.28 million potentially affected people is a
+      preliminary estimate, not a confirmed exfiltration count. Names,
+      email addresses and some purchase and delivery data may be involved.
+sources:
+  - title: "弊社システムへの不正アクセスによる個人情報漏えいのおそれに関するお詫びとお知らせ"
+    publisher: Shogakukan
+    url: https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf
+    kind: organization
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"
