@@ -10,14 +10,23 @@ summary:
     Dienstleisters Ivanti, die einige Kunden von Cegedim Outsourcing nutzen.
     Nach Angaben des Unternehmens ist der Vorfall eingedämmt und die
     Fachlösungen, darunter die Software für Arztpraxen, sind nicht
-    betroffen. Die Untersuchungen dauern an.
+    betroffen. Die Untersuchungen dauern an. SYNLAB France bestätigte am
+    29. Dezember, dass am 10. Dezember der Inhalt seines früheren
+    IT-Support-Portals SM managers heruntergeladen wurde. Die bei Cegedim
+    betriebene Anwendung enthielt personenbezogene Informationen in alten
+    Support-Tickets. Die heutigen Systeme zur Patientenversorgung seien
+    nicht betroffen.
   en: >-
     On 12 December 2026, the French health technology company Cegedim
     confirmed data exfiltration through an application of its provider
     Ivanti used by some customers of Cegedim Outsourcing. According to the
     company, the incident has been contained and its business solutions,
     including medical software, are not affected. Investigations are
-    ongoing.
+    ongoing. On 29 December, SYNLAB France confirmed that the contents of
+    its former SM managers IT support portal had been downloaded on
+    10 December. The application operated by Cegedim contained personal
+    information in old support tickets. Current patient care systems were
+    said to be unaffected.
 disclosedOn: "2026-12-12"
 attackTypes: [supply-chain, data-breach]
 vector: third-party
@@ -27,13 +36,21 @@ impact:
   note:
     de: >-
       Die Gruppe ScarlettGroup hat den Angriff für sich beansprucht. Die von
-      ihr genannten Datenmengen sind nicht bestätigt.
+      ihr genannten Datenmengen sind nicht bestätigt. SYNLAB nennt vor allem
+      Namen und E-Mail-Adressen, daneben Gesundheits- und Kontaktdaten sowie
+      in geringerem Umfang Sozialversicherungs- und Bankdaten. Eine
+      Betroffenenzahl fehlt; nicht jeder Datensatz enthält alle Kategorien.
     en: >-
       The group ScarlettGroup claimed the attack. The data volumes it cites
-      have not been confirmed.
+      have not been confirmed. SYNLAB lists mainly names and email addresses,
+      alongside health and contact data and smaller amounts of social security
+      and banking data. No affected-person count is given; not every record
+      contains all categories.
 related:
   - organization: ivanti
     role: supplier
+  - organization: synlab-france
+    role: customer
 sources:
   - title: "Cyberattaque chez Cegedim : des données liées aux pharmacies potentiellement dérobées"
     publisher: "Le Moniteur des pharmacies"
@@ -41,4 +58,10 @@ sources:
     kind: media
     publishedOn: "2026-12-14"
     accessedOn: "2026-12-27"
-reviewedAt: "2026-12-27"
+  - title: "ALERTE CYBERSECURITE : information concernant une cyberattaque"
+    publisher: SYNLAB France
+    url: https://www.synlab.fr/alertergpddec2026/
+    kind: related-party
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

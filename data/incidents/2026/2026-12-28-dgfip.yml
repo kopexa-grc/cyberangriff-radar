@@ -6,39 +6,52 @@ title:
 summary:
   de: >-
     In der Nacht zum 24. Dezember 2026 ist ein Angreifer in den Dienst zur
-    Einsicht in Katasterpläne auf cadastre.gouv.fr eingedrungen. Das teilte
-    die französische Finanzverwaltung DGFiP am 28. Dezember mit. Nach ersten
-    Ermittlungen betrifft der Datendiebstahl Angaben zu Katasterparzellen
-    auf dieser Website. Das Portal wurde am 24. Dezember abgeschaltet, die
-    DGFiP kündigte eine Strafanzeige an.
+    Einsicht in Katasterpläne auf cadastre.gouv.fr eingedrungen. Das teilte die
+    französische Finanzverwaltung DGFiP am 28. Dezember mit. Nach ersten
+    Ermittlungen betrifft der Datendiebstahl Angaben zu Katasterparzellen auf
+    dieser Website. Das Portal wurde am 24. Dezember abgeschaltet, die DGFiP
+    kündigte eine Strafanzeige an.
   en: >-
     In the night to 24 December 2026, an attacker broke into the service for
     viewing cadastral plans on cadastre.gouv.fr. The French public finance
     administration DGFiP announced this on 28 December. According to initial
-    investigations, the data theft concerns information on cadastral parcels
-    on that website. The portal was taken offline on 24 December, and the
-    DGFiP said it would file a criminal complaint.
+    investigations, the data theft concerns information on cadastral parcels on
+    that website. The portal was taken offline on 24 December, and the DGFiP
+    said it would file a criminal complaint.
 disclosedOn: "2026-12-28"
 occurred:
-  from: "2026-12-24"
+  from: "2026-12-23"
+  to: "2026-12-24"
 attackTypes: [data-breach, unauthorized-access]
-status: reported
+status: confirmed
 impact:
   dataExfiltrated: true
   operationsDisrupted: true
   note:
     de: >-
-      Die Bereiche für Privatpersonen und Unternehmen auf impots.gouv.fr
-      sind nach Angaben der DGFiP nicht betroffen. Der Umfang der
-      entwendeten Daten ist nicht genannt.
+      Die Bereiche für Privatpersonen und Unternehmen auf impots.gouv.fr sind
+      nach Angaben der DGFiP nicht betroffen. Der Umfang der entwendeten Daten
+      ist nicht genannt.
     en: >-
       According to the DGFiP, the areas for individuals and businesses on
-      impots.gouv.fr are not affected. The amount of data taken is not
-      stated.
+      impots.gouv.fr are not affected. The amount of data taken is not stated.
 sources:
   - title: "Le site des données cadastrales victime d'une cyberattaque"
     publisher: "franceinfo"
     url: https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-des-donnees-cadastrales-victime-d-une-cyberattaque_8347592.html
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-30"
+  - title: "Accès illégitimes au service de consultation du plan cadastral"
+    publisher: Direction générale des Finances publiques
+    url: https://www.impots.gouv.fr/actualite/acces-illegitimes-au-service-de-consultation-du-plan-cadastral
+    kind: organization
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-30"
+  - title: "Le service de consultation du plan cadastral victime d’une cyberattaque
+      et d’un vol de données, annonce le ministère de l’Économie"
+    publisher: Ouest-France
+    url: https://www.ouest-france.fr/societe/cyberattaque/le-service-de-consultation-du-plan-cadastral-victime-dune-cyberattaque-et-dun-vol-de-donnees-annonce-le-ministere-de-leconomie-8947b81c-02fa-11f2-8655-5e6c9321deed
     kind: media
     publishedOn: "2026-12-28"
     accessedOn: "2026-12-30"

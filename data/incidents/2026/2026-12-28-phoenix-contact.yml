@@ -9,13 +9,19 @@ summary:
     Datendiebstahl. Vorsorglich abgeschaltete IT-Systeme schränkten den
     Geschäftsbetrieb ein. Das Unternehmen untersuchte mit externen Fachleuten
     das Ausmaß und bereitete den Wiederanlauf vor. Nach damaliger Einschätzung
-    sollten die Einschränkungen im weiteren Wochenverlauf anhalten.
+    sollten die Einschränkungen im weiteren Wochenverlauf anhalten. Der WDR
+    berichtete am 30. Dezember von einem Produktionsstillstand am Hauptsitz
+    Blomberg und unterschiedlich starken Auswirkungen auf alle Standorte
+    weltweit. Ein Termin für die Wiederaufnahme der Produktion war offen.
   en: >-
     Phoenix Contact confirmed a cyberattack involving data theft on
     28 December 2026. IT systems shut down as a precaution restricted
     business operations. The company was investigating the extent with
     external specialists and preparing to restore systems. At that time,
-    it expected restrictions to continue during the rest of the week.
+    it expected restrictions to continue during the rest of the week. On
+    30 December, WDR reported that production at the Blomberg headquarters
+    had stopped and all locations worldwide were affected to varying degrees.
+    No date for resuming production was given.
 disclosedOn: "2026-12-28"
 attackTypes: [data-breach]
 status: confirmed
@@ -25,10 +31,13 @@ impact:
   note:
     de: >-
       Datenarten und Umfang sind offen. Das Unternehmen vermutet die Vorbereitung
-      eines Ransomware-Angriffs; eine Verschlüsselung ist nicht bestätigt.
+      eines Ransomware-Angriffs. Der WDR bezeichnet den Vorfall als Ransomware;
+      eine tatsächlich erfolgte Verschlüsselung ist in der geöffneten
+      Unternehmensmitteilung nicht bestätigt.
     en: >-
       Data types and scope remain unknown. The company suspects preparations
-      for a ransomware attack; encryption has not been confirmed.
+      for a ransomware attack. WDR describes the incident as ransomware;
+      the company statement that was opened does not confirm actual encryption.
 sources:
   - title: IT-Sicherheitsvorfall bei Phoenix Contact
     publisher: Phoenix Contact
@@ -36,4 +45,10 @@ sources:
     kind: organization
     publishedOn: "2026-12-28"
     accessedOn: "2026-12-29"
-reviewedAt: "2026-12-29"
+  - title: "Daten gestohlen, IT offline: Cyberangriff auf Phoenix Contact in Blomberg"
+    publisher: WDR / tagesschau.de
+    url: https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-daten-gestohlen-it-bleibt-offline-cyberangriff-auf-phoenix-contact-in-blomberg-100.html
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

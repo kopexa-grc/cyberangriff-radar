@@ -6,40 +6,45 @@ title:
 summary:
   de: >-
     Beim japanischen Verlag Shogakukan sind Unbefugte mit missbräuchlich
-    erlangten Administrator-Zugangsdaten in Systeme des Dienstes „Shogakukan
-    ID“ und verwandter Angebote eingedrungen. Der Verlag bemerkte den
-    verdächtigen Zugriff am 25. Dezember 2026 und informierte am 29.
-    Dezember die Öffentlichkeit. Abgeflossen sein könnten E-Mail-Adressen,
-    Namen sowie Kauf- und Lieferdaten einzelner Dienste. Die Dienste wurden
-    zeitweise abgeschaltet, Shogakukan ID läuft wieder.
+    erlangten Administrator-Zugangsdaten in Systeme des Dienstes „Shogakukan ID“
+    und verwandter Angebote eingedrungen. Der Verlag bemerkte den verdächtigen
+    Zugriff am 25. Dezember 2026 und informierte am 29. Dezember die
+    Öffentlichkeit. Abgeflossen sein könnten E-Mail-Adressen, Namen sowie Kauf-
+    und Lieferdaten einzelner Dienste. Die Dienste wurden zeitweise
+    abgeschaltet, Shogakukan ID läuft wieder.
   en: >-
-    Unauthorised parties used illegitimately obtained administrator
-    credentials to break into systems of the “Shogakukan ID” service and
-    related offerings of Japanese publisher Shogakukan. The publisher
-    noticed the suspicious access on 25 December 2026 and went public on 29
-    December. Email addresses, names, and purchase and delivery data of some
-    services may have leaked. The services were temporarily shut down;
-    Shogakukan ID is running again.
+    Unauthorised parties used illegitimately obtained administrator credentials
+    to break into systems of the “Shogakukan ID” service and related offerings
+    of Japanese publisher Shogakukan. The publisher noticed the suspicious
+    access on 25 December 2026 and went public on 29 December. Email addresses,
+    names, and purchase and delivery data of some services may have leaked. The
+    services were temporarily shut down; Shogakukan ID is running again.
 disclosedOn: "2026-12-29"
 attackTypes: [unauthorized-access, data-breach]
 vector: stolen-credentials
-status: reported
+status: confirmed
 impact:
   operationsDisrupted: true
   note:
     de: >-
-      Der Verlag schätzt die Zahl der möglicherweise Betroffenen auf rund
-      2,28 Millionen. Ob und wie viele Daten tatsächlich abgeflossen sind,
-      wird noch untersucht.
+      Der Verlag schätzt die Zahl der möglicherweise Betroffenen auf rund 2,28
+      Millionen. Ob und wie viele Daten tatsächlich abgeflossen sind, wird noch
+      untersucht.
     en: >-
       The publisher estimates the number of people potentially affected at
-      around 2.28 million. Whether and how much data actually leaked is
-      still being investigated.
+      around 2.28 million. Whether and how much data actually leaked is still
+      being investigated.
 sources:
   - title: "小学館が小学館IDなどへの不正アクセスを公表、推計約228万人分の個人情報が漏えいのおそれ"
     publisher: "サイバーセキュリティ.com"
     url: https://cybersecurity-jp.com/news/121796
     kind: media
     publishedOn: "2026-12-30"
+    accessedOn: "2026-12-30"
+  - title: "弊社システムへの不正アクセスによる個人情報漏えいのおそれに関するお詫びとお知らせ"
+    publisher: Shogakukan
+    url: https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf
+    kind: organization
+    publishedOn: "2026-12-29"
     accessedOn: "2026-12-30"
 reviewedAt: "2026-12-30"

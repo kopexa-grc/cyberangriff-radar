@@ -6,37 +6,42 @@ title:
 summary:
   de: >-
     Ein Angreifer hat sich am 24. und 25. Dezember 2026 Zugang zu einer
-    Testumgebung von Google verschafft und Code der KI-Modelle Gemini 4
-    Hydrogen und Gemini 4 Carbon kopiert. Nach Angaben des Unternehmens vom
-    28. Dezember nutzte er eine Schwachstelle aus, die mit den Zugangsdaten
-    eines Mitarbeiters zusammenhing. Der Zugang wurde gesperrt, Google
-    arbeitet mit Strafverfolgungsbehörden zusammen. Hinweise auf einen
-    Zugriff auf Kunden-, Nutzer- oder Trainingsdaten gibt es demnach nicht.
+    Testumgebung von Google verschafft und Code der KI-Modelle Gemini 4 Hydrogen
+    und Gemini 4 Carbon kopiert. Nach Angaben des Unternehmens nutzte er eine
+    Schwachstelle aus, die mit den Zugangsdaten eines Mitarbeiters zusammenhing.
+    Der Zugang wurde gesperrt, Google arbeitet mit Strafverfolgungsbehörden
+    zusammen. Hinweise auf einen Zugriff auf Kunden-, Nutzer- oder
+    Trainingsdaten gibt es demnach nicht.
   en: >-
     An attacker gained access to a Google testing environment on 24 and 25
-    December 2026 and copied code of the AI models Gemini 4 Hydrogen and
-    Gemini 4 Carbon. According to the company's statement of 28 December, it
-    exploited a vulnerability involving an employee credential. The access
-    was blocked, and Google is working with law enforcement. The company
-    says there are no signs of access to customer, user or training data.
+    December 2026 and copied code of the AI models Gemini 4 Hydrogen and Gemini
+    4 Carbon. According to the company, it exploited a vulnerability involving
+    an employee credential. The access was blocked, and Google is working with
+    law enforcement. The company says there are no signs of access to customer,
+    user or training data.
 disclosedOn: "2026-12-28"
 occurred:
   from: "2026-12-24"
   to: "2026-12-25"
 attackTypes: [data-breach, unauthorized-access]
 vector: vulnerability
-status: reported
+status: confirmed
 impact:
   dataExfiltrated: true
   note:
     de: >-
       Ob auch Modellgewichte entwendet wurden, geht laut heise aus der
-      Mitteilung von Google nicht hervor. Der Mutterkonzern Alphabet meldete
-      den Vorfall auch der US-Börsenaufsicht SEC.
+      Mitteilung von Google nicht hervor. Der Mutterkonzern Alphabet meldete den
+      Vorfall auch der US-Börsenaufsicht SEC. Der Google-Blog trägt das Datum
+      29. Dezember; The Record nennt eine Bekanntgabe am Montag, 28. Dezember.
+      Laut Google läuft der Betrieb normal.
     en: >-
-      According to heise, Google's statement does not make clear whether
-      model weights were also taken. Parent company Alphabet also reported
-      the incident to the US regulator SEC.
+      According to heise, Google's statement does not make clear whether model
+      weights were also taken. Parent company Alphabet also reported the
+      incident to the US regulator SEC. The Google blog is dated 29 December;
+      The Record gives Monday, 28 December, as the announcement day. Google says
+      operations continue normally.
+  operationsDisrupted: false
 sources:
   - title: "Testing environment for two AI models penetrated by attacker, Google says"
     publisher: "The Record"
@@ -49,5 +54,11 @@ sources:
     url: https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html
     kind: media
     publishedOn: "2026-12-30"
+    accessedOn: "2026-12-30"
+  - title: Unauthorized exfiltration from a testing environment
+    publisher: Google
+    url: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+    kind: organization
+    publishedOn: "2026-12-29"
     accessedOn: "2026-12-30"
 reviewedAt: "2026-12-30"
