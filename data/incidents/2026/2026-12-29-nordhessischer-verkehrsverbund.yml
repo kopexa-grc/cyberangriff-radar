@@ -1,0 +1,36 @@
+id: 2026-12-29-nordhessischer-verkehrsverbund
+organization: nordhessischer-verkehrsverbund
+title:
+  de: "E-Mail-Adressen von Newsletter-Empfängern des NVV betroffen"
+  en: "Email addresses of NVV newsletter recipients affected"
+summary:
+  de: >-
+    Der Nordhessische VerkehrsVerbund (NVV) informierte über einen
+    Sicherheitsvorfall bei CleverReach, dem Dienstleister für seinen
+    Newsletter. Unbekannte griffen in der Nacht zum 22. Dezember 2026
+    kurzzeitig auf dessen Systeme zu. Betroffen sind nach Angaben des
+    Dienstleisters die E-Mail-Adressen der Empfänger. Die Systeme des NVV
+    selbst waren nicht betroffen, die Datenschutzaufsicht wurde informiert.
+  en: >-
+    The North Hesse transport association NVV reported a security incident
+    at CleverReach, the service provider for its newsletter. Unknown parties
+    briefly accessed the provider's systems in the night leading to 22
+    December 2026. According to the provider, the recipients' email
+    addresses are affected. NVV's own systems were not affected, and the
+    data protection authority was informed.
+disclosedOn: "2026-12-29"
+occurred:
+  from: "2026-12-22"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+related:
+  - organization: cleverreach
+    role: supplier
+sources:
+  - title: "Sicherheitsvorfall beim Dienstleister des NVV-Newsletters"
+    publisher: "NVV"
+    url: https://www.nvv.de/presse/detail/sicherheitsvorfall-beim-dienstleister-des-nvv-newsletters
+    kind: organization
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

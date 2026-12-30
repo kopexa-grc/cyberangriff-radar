@@ -1,0 +1,47 @@
+id: 2026-12-29-iriam
+organization: iriam
+title:
+  de: "Avatar- und Profildaten der Streaming-App IRIAM unbefugt abgerufen"
+  en: "Avatar and profile data of streaming app IRIAM retrieved without authorisation"
+summary:
+  de: >-
+    Bei der japanischen Livestreaming-App IRIAM haben Dritte Daten zu
+    Avataren und Profilen von Nutzern auf unzulässigem Weg von den Servern
+    abgerufen. Der Betreiber stellte dies am 23. Dezember 2026 bei einer
+    internen Untersuchung fest und informierte am 29. Dezember. Betroffen
+    sind Modelldaten für Avatare sowie Nutzerkennungen, Spitznamen,
+    Profilbilder und Titel von Übertragungen, teils auch
+    Selbstbeschreibungen und Links zu sozialen Netzwerken. Auch Daten
+    ehemaliger Nutzer sind darunter.
+  en: >-
+    Third parties improperly retrieved data on users' avatars and profiles
+    from the servers of Japanese live streaming app IRIAM. The operator
+    established this in an internal investigation on 23 December 2026 and
+    disclosed it on 29 December. Avatar model data, user IDs, nicknames,
+    profile images and stream titles are affected, and in some cases
+    self-descriptions and social media links. Data of former users is also
+    included.
+disclosedOn: "2026-12-29"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Bei der Illustrationsfunktion geht es um Modelle, die zwischen dem 2.
+      Oktober und dem 27. Dezember 2026 in Übertragungen genutzt wurden. Ein
+      Abruf von Klarnamen, Anschriften, E-Mail-Adressen, Passwörtern oder
+      Zahlungsdaten wurde laut Betreiber nicht festgestellt.
+    en: >-
+      For the illustration feature, the models concerned are those used in
+      streams between 2 October and 27 December 2026. According to the
+      operator, no retrieval of real names, addresses, email addresses,
+      passwords or payment data has been found.
+sources:
+  - title: "【重要なお知らせ】モデル関連データなどの不正取得に関するお詫びとご報告 | IRIAM（イリアム） - Vライブコミュニケーションアプリ"
+    publisher: "IRIAM"
+    url: https://iriam.com/news/notice-20261229
+    kind: organization
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

@@ -1,0 +1,43 @@
+id: 2026-12-28-packeta
+organization: packeta
+title:
+  de: "Unbefugter Zugriff auf Kundendaten von Packeta bei einem Dienstleister"
+  en: "Unauthorised access to Packeta customer data at a supplier"
+summary:
+  de: >-
+    Beim tschechischen Paketdienst Packeta, der die Marke Zásilkovna
+    betreibt, könnten Kundendaten über das System eines Dienstleisters
+    abgeflossen sein. Das System dient der technischen Hilfe beim Abholen
+    von Sendungen aus Paketautomaten. Packeta stellte den unbefugten Zugriff
+    nach eigenen Angaben am 26. Dezember 2026 fest und blockierte ihn.
+    Betroffen sein können Name, Telefonnummer, E-Mail-Adresse und
+    Sendungsnummer von Kunden, die diese Hilfe angefordert hatten.
+  en: >-
+    Customer data of Czech parcel service Packeta, which operates the
+    Zásilkovna brand, may have leaked through a supplier's system. The
+    system is used for technical support when collecting parcels from
+    lockers. Packeta says it detected the unauthorised access on 26 December
+    2026 and blocked it. The name, phone number, email address and parcel
+    number of customers who had requested this support may be affected.
+disclosedOn: "2026-12-28"
+attackTypes: [supply-chain, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Der Vorfall betrifft nach Angaben des Unternehmens 0,1 Prozent der
+      Sendungen. Eigene Systeme von Packeta wurden demnach nicht
+      kompromittiert. Der Dienstleister ist nicht genannt.
+    en: >-
+      According to the company, the incident concerns 0.1 percent of
+      parcels. It says none of Packeta's own systems were breached. The
+      supplier is not named.
+sources:
+  - title: "Data zákazníků unikla Zásilkovně i webům GoOut nebo Donio"
+    publisher: "e15.cz"
+    url: https://www.e15.cz/byznys/doprava-a-logistika/zasilkovne-unikly-udaje-zakazniku-utoky-hlasi-i-darcovsky-web-donio-nebo-prodejce-vstupenek-goout-1438416
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

@@ -1,0 +1,59 @@
+id: 2026-12-07-sompo-japan
+organization: sompo-japan
+title:
+  de: "Unbefugter Zugriff auf Umfragedaten von Sompo Japan beim Dienstleister Scala"
+  en: "Unauthorised access to Sompo Japan survey data at vendor Scala"
+summary:
+  de: >-
+    Beim japanischen Versicherer Sompo Japan könnten nach einem Angriff auf
+    das Umfragesystem i-entry des Dienstleisters Scala Communications
+    Kundendaten abgeflossen sein. Der Zugriff fand am 4. Dezember 2026
+    statt, Sompo Japan informierte erstmals am 7. Dezember. Betroffen sein
+    können Namen, Kontaktdaten, Geburtsdaten und Policennummern sowie
+    Freitextantworten, die zum Teil Gesundheitsangaben enthalten können.
+    Einen Zugriff auf eigene interne Systeme hat das Unternehmen nach
+    eigenen Angaben nicht festgestellt.
+  en: >-
+    Customer data of Japanese insurer Sompo Japan may have leaked after an
+    attack on the i-entry survey system of its vendor Scala Communications.
+    The access took place on 4 December 2026, and Sompo Japan first gave
+    notice on 7 December. Names, contact details, dates of birth and policy
+    numbers may be affected, as well as free-text answers, some of which may
+    contain health information. The company says it has found no access to
+    its own internal systems.
+disclosedOn: "2026-12-07"
+occurred:
+  from: "2026-12-04"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Sompo Japan nennt bis zu rund 27,57 Millionen möglicherweise
+      betroffene Datensätze, Dubletten sind darin noch enthalten. Scala
+      bestätigte, dass Daten aus der von acht Kunden genutzten Datenbank
+      entwendet wurden. Auch Beschäftigte und Ehemalige können betroffen
+      sein.
+    en: >-
+      Sompo Japan gives a figure of up to about 27.57 million potentially
+      affected records, which may still include duplicates. Scala confirmed
+      that data was taken from the database used by eight clients. Current
+      and former employees may also be affected.
+related:
+  - organization: scala-communications
+    role: supplier
+sources:
+  - title: "損保ジャパン、顧客情報など最大2757万件漏えいか──同じ委託先で2度目の不正アクセス"
+    publisher: "ITmedia NEWS"
+    url: https://www.itmedia.co.jp/news/article/2612/21/2000004258/
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-30"
+  - title: "Sompo Japan Warns of Up to 27.57M Records Exposed in Second Vendor Breach"
+    publisher: "Hackread"
+    url: https://hackread.com/sompo-japan-27m-records-exposed-second-vendor-breach/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

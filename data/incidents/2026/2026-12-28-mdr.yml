@@ -1,0 +1,50 @@
+id: 2026-12-28-mdr
+organization: mdr
+title:
+  de: "E-Mail-Adressen von Newsletter-Abonnenten des MDR erbeutet"
+  en: "Email addresses of MDR newsletter subscribers stolen"
+summary:
+  de: >-
+    Beim Angriff auf den Newsletter-Dienstleister CleverReach am 22.
+    Dezember 2026 erbeuteten Unbefugte auch Daten von Newsletter-Abonnenten
+    des MDR. Betroffen sind nach Angaben des MDR die E-Mail-Adressen der
+    Empfänger und ein DKIM-Schlüssel, mit dem Mails signiert werden.
+    Passwörter, Namen, Anschriften und Zahlungsinformationen sind demnach
+    nicht betroffen. Der MDR will den Schlüssel austauschen.
+  en: >-
+    In the attack on the newsletter provider CleverReach on 22 December
+    2026, unauthorized parties also obtained data of MDR newsletter
+    subscribers. According to MDR, the recipients' email addresses and a
+    DKIM key used to sign emails are affected. Passwords, names, postal
+    addresses and payment information are not affected, it says. MDR intends
+    to replace the key.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-22"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Abonnenten ist nicht bekannt.
+    en: >-
+      The number of affected subscribers is not known.
+related:
+  - organization: cleverreach
+    role: supplier
+sources:
+  - title: "MDR und ARD Kultur von Cyberangriff betroffen"
+    publisher: "DIGITAL FERNSEHEN"
+    url: https://www.digitalfernsehen.de/news/technik/web/mdr-und-ard-kultur-von-cyberangriff-betroffen-newsletter-adressen-gestohlen-1193926/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-30"
+  - title: "MDR und ARD Kultur: Vorsicht bei falschen Newsletter-Mails"
+    publisher: "teltarif.de"
+    url: https://www.teltarif.de/mdr-ard-cyberangriff-datenleck-cleverreach/news/108947.html
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

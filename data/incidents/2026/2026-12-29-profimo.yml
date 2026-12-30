@@ -1,0 +1,46 @@
+id: 2026-12-29-profimo
+organization: profimo
+title:
+  de: "Kundendaten des polnischen Kreditanbieters Profimo gestohlen"
+  en: "Customer data stolen from Polish lender Profimo"
+summary:
+  de: >-
+    Beim polnischen Kreditanbieter Profimo hat sich ein Unbefugter Zugriff
+    auf personenbezogene Daten von Kunden verschafft. Das Unternehmen wurde
+    am 27. Dezember 2026 vom Cybersicherheitsteam der Finanzaufsicht (CSIRT
+    KNF) informiert, bestätigte den Zugriff am selben Tag und
+    veröffentlichte am 29. Dezember eine Mitteilung. Es nahm die
+    angegriffene Website vom Netz und setzte die Passwörter der Nutzer
+    zurück.
+  en: >-
+    An unauthorized person gained access to personal data of customers of
+    Polish lender Profimo. The company was informed by the financial
+    supervisor's cybersecurity team (CSIRT KNF) on 27 December 2026,
+    confirmed the access the same day and published a notice on 29 December.
+    It took the attacked website offline and reset users' passwords.
+disclosedOn: "2026-12-29"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Nach einem Bericht von Zaufana Trzecia Strona wird eine Datenbank mit
+      Angaben zu rund 407.000 Personen zum Verkauf angeboten. Das
+      Unternehmen hat den Umfang noch nicht beziffert. Betroffen sind unter
+      anderem Angaben zu Beschäftigung und Einkommen sowie Benutzernamen und
+      Passwort-Hashes.
+    en: >-
+      According to a report by Zaufana Trzecia Strona, a database with
+      details of around 407,000 people is being offered for sale. The
+      company has not yet quantified the scope. The data includes details of
+      employment and income as well as usernames and password hashes.
+sources:
+  - title: "Cyberatak na polską firmę pożyczkową. Wyciekły dane klientów"
+    publisher: "CyberDefence24"
+    url: https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/cyberatak-na-polska-firme-pozyczkowa-wyciekly-dane-klientow
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

@@ -1,0 +1,59 @@
+id: 2026-12-29-ibusz
+organization: ibusz
+title:
+  de: "Unbefugter Zugriff auf Kundendatenbank des Reisebüros IBUSZ"
+  en: "Unauthorised access to the customer database of travel agency IBUSZ"
+summary:
+  de: >-
+    Das ungarische Reisebüro IBUSZ ist am 24. Dezember 2026 Ziel eines
+    Angriffs geworden, wie das Unternehmen am 29. Dezember mitteilte. Die
+    Angreifer griffen unbefugt auf die Datenbank des Verwaltungssystems zu,
+    die personenbezogene Daten zu Reisebestellungen enthält. Nach bisherigem
+    Stand gelangten E-Mail-Adressen eines kleinen Kundenkreises aus früheren
+    Onlinezahlungen in fremde Hände. IBUSZ trennte die betroffenen Systeme
+    ab, setzte einzelne Onlinedienste vorübergehend aus und meldete den
+    Vorfall der ungarischen Datenschutzbehörde.
+  en: >-
+    Hungarian travel agency IBUSZ was the target of an attack on 24 December
+    2026, the company said on 29 December. The attackers gained unauthorised
+    access to the database of its administration system, which holds
+    personal data relating to travel orders. According to findings so far,
+    email addresses of a small group of customers from earlier online
+    payments fell into unauthorised hands. IBUSZ isolated the affected
+    systems, temporarily suspended some online services and reported the
+    incident to the Hungarian data protection authority.
+disclosedOn: "2026-12-29"
+occurred:
+  from: "2026-12-24"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Datenbank kann Namen, Anschriften, Geburtsdaten, Telefonnummern,
+      E-Mail-Adressen und in einigen Fällen Kennungen von Reisedokumenten
+      enthalten. Einen Abfluss weiterer Daten schließt das Unternehmen bis
+      zum Ende der Untersuchung nicht aus. Die bisher ermittelten Dateien
+      enthielten keine Bankkartennummern.
+    en: >-
+      The database may contain names, addresses, dates of birth, phone
+      numbers, email addresses and in some cases travel document
+      identifiers. The company does not rule out that further data was taken
+      until the investigation is complete. The files identified so far
+      contained no bank card numbers.
+sources:
+  - title: "Kiadták a figyelmeztetést: támadás érte az egyik legismertebb magyar utazási irodát, adatok kerültek illetéktelen kézbe - Portfolio.hu"
+    publisher: "Portfolio.hu"
+    url: https://www.portfolio.hu/uzlet/20261229/kiadtak-a-figyelmeztetest-tamadas-erte-az-egyik-legismertebb-magyar-utazasi-irodat-adatok-kerultek-illetektelen-kezbe-886135
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-30"
+  - title: "Index - Belföld - Külső támadás érte az IBUSZ rendszerét, e-mail-címek kerülhettek ki"
+    publisher: "Index"
+    url: https://index.hu/belfold/2026/12/29/ibusz-informatikai-rendszer-tamadas-adatbazis-ugyfelek/
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

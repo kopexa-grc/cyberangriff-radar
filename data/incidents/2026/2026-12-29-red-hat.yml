@@ -1,0 +1,57 @@
+id: 2026-12-29-red-hat
+organization: red-hat
+title:
+  de: "Produktionsserver der Red-Hat-Plattform Ansible Galaxy kompromittiert"
+  en: "Production servers of Red Hat platform Ansible Galaxy compromised"
+summary:
+  de: >-
+    Red Hat hat die Plattform Ansible Galaxy, über die Nutzer
+    Automatisierungscode austauschen, wegen eines Sicherheitsvorfalls
+    abgeschaltet. Nach Angaben des Sicherheitsunternehmens Lava Security
+    drangen Angreifer am 7. Dezember 2026 über eine zuvor unbekannte
+    Schwachstelle in die Produktionsserver ein. Sie nutzten dafür sechs
+    schädliche Collections. Lava Security entdeckte den Angriff am 26.
+    Dezember und informierte Red Hat, das die Plattform daraufhin vom Netz
+    nahm.
+  en: >-
+    Red Hat has taken offline Ansible Galaxy, a platform where users share
+    automation code, because of a security incident. According to security
+    company Lava Security, attackers broke into the production servers on 7
+    December 2026 using a previously unknown vulnerability. They used six
+    malicious collections to do so. Lava Security discovered the attack on
+    26 December and informed Red Hat, which then took the platform offline.
+disclosedOn: "2026-12-29"
+occurred:
+  from: "2026-12-07"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut Lava Security erhielten die Angreifer Zugang zu 31
+      Galaxy-API-Token, 62 GitHub-Token von Nutzern, dem Passwort der
+      Produktionsdatenbank, einem AWS-Schlüsselpaar und Passwort-Hashes von
+      vier Administratoren. Nutzer sollen seit dem 7. Dezember
+      heruntergeladene Collections prüfen. Die Untersuchung von Red Hat
+      dauert an.
+    en: >-
+      According to Lava Security, the attackers gained access to 31 Galaxy
+      API tokens, 62 GitHub user tokens, the production database password,
+      an AWS key pair and password hashes of four administrators. Users are
+      asked to check collections downloaded since 7 December. Red Hat's
+      investigation is continuing.
+sources:
+  - title: "Red Hat haalt Ansible Galaxy offline wegens security-incident - Security.NL"
+    publisher: "Security.NL"
+    url: https://www.security.nl/posting/967838/Red+Hat+haalt+Ansible+Galaxy+offline+wegens+security-incident
+    kind: media
+    accessedOn: "2026-12-30"
+  - title: "Cybervorfall bei HornetSECURITY, N-able MarketPlace und Ansible GalaxyBorns IT- und Windows-Blog"
+    publisher: "Borns IT- und Windows-Blog"
+    url: https://borncity.com/blog/2026/12/29/cybervorfall-bei-hornetsecurity/
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

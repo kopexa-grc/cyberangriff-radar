@@ -1,0 +1,56 @@
+id: 2026-12-28-goout
+organization: goout
+title:
+  de: "Unbefugter Zugriff auf Kundendaten der Ticketplattform GoOut"
+  en: "Unauthorised access to customer data of ticket platform GoOut"
+summary:
+  de: >-
+    Die tschechische Kultur- und Ticketplattform GoOut hat ihre Kunden am
+    28. Dezember 2026 über einen Cyberangriff vom 20. Dezember informiert.
+    Nach Angaben des Unternehmens griff ein Unbefugter über eine
+    Schwachstelle im Code auf ein Cloud-System zu. Er konnte vorübergehend
+    Zugriff auf Namen, E-Mail-Adressen und gehashte Passwörter erhalten.
+    Zahlungsdaten flossen demnach nicht ab, auch Nutzer in Polen erhielten
+    die Warnung.
+  en: >-
+    Czech culture and ticket platform GoOut informed its customers on 28
+    December 2026 about a cyberattack on 20 December. According to the
+    company, an unauthorised party accessed a cloud system through a
+    vulnerability in the code. It may have temporarily gained access to
+    names, email addresses and hashed passwords. Payment data did not leak,
+    the company says; users in Poland also received the warning.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-20"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl der Betroffenen ist nicht genannt. Das Portal Ticketportal.cz
+      desselben Eigentümers war nach Angaben des Unternehmens nicht
+      betroffen.
+    en: >-
+      The number of people affected is not stated. According to the company,
+      Ticketportal.cz, which has the same owner, was not affected.
+sources:
+  - title: "Kyberútok oznámil také GoOut, útočníci můžou odhadnout hesla"
+    publisher: "Lupa.cz"
+    url: https://www.lupa.cz/aktuality/kyberutok-oznamil-take-goout-utocnici-muzou-odhadnout-hesla/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-30"
+  - title: "Cyberatak na czeską platformę biletową. Możliwy wyciek danych Polaków"
+    publisher: "CyberDefence24"
+    url: https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-czeska-platforme-biletowa-mozliwy-wyciek-danych-polakow
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-30"
+  - title: "Data zákazníků unikla Zásilkovně i webům GoOut nebo Donio"
+    publisher: "e15.cz"
+    url: https://www.e15.cz/byznys/doprava-a-logistika/zasilkovne-unikly-udaje-zakazniku-utoky-hlasi-i-darcovsky-web-donio-nebo-prodejce-vstupenek-goout-1438416
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

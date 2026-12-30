@@ -1,0 +1,45 @@
+id: 2026-12-28-dgfip
+organization: dgfip
+title:
+  de: "Datendiebstahl beim französischen Katasterportal cadastre.gouv.fr"
+  en: "Data theft at the French land registry portal cadastre.gouv.fr"
+summary:
+  de: >-
+    In der Nacht zum 24. Dezember 2026 ist ein Angreifer in den Dienst zur
+    Einsicht in Katasterpläne auf cadastre.gouv.fr eingedrungen. Das teilte
+    die französische Finanzverwaltung DGFiP am 28. Dezember mit. Nach ersten
+    Ermittlungen betrifft der Datendiebstahl Angaben zu Katasterparzellen
+    auf dieser Website. Das Portal wurde am 24. Dezember abgeschaltet, die
+    DGFiP kündigte eine Strafanzeige an.
+  en: >-
+    In the night to 24 December 2026, an attacker broke into the service for
+    viewing cadastral plans on cadastre.gouv.fr. The French public finance
+    administration DGFiP announced this on 28 December. According to initial
+    investigations, the data theft concerns information on cadastral parcels
+    on that website. The portal was taken offline on 24 December, and the
+    DGFiP said it would file a criminal complaint.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-24"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Bereiche für Privatpersonen und Unternehmen auf impots.gouv.fr
+      sind nach Angaben der DGFiP nicht betroffen. Der Umfang der
+      entwendeten Daten ist nicht genannt.
+    en: >-
+      According to the DGFiP, the areas for individuals and businesses on
+      impots.gouv.fr are not affected. The amount of data taken is not
+      stated.
+sources:
+  - title: "Le site des données cadastrales victime d'une cyberattaque"
+    publisher: "franceinfo"
+    url: https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-des-donnees-cadastrales-victime-d-une-cyberattaque_8347592.html
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

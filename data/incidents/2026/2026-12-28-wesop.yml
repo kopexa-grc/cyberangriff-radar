@@ -1,0 +1,50 @@
+id: 2026-12-28-wesop
+organization: wesop
+title:
+  de: "Daten von 48.469 Filialbetreibern und Beschäftigten der Kette CU bei Wesop betroffen"
+  en: "Data of 48,469 CU store owners and staff affected in attack on Wesop"
+summary:
+  de: >-
+    Angreifer sind in den Server des südkoreanischen IT-Dienstleisters Wesop
+    eingedrungen, der die App CU School für die Convenience-Store-Kette CU
+    entwickelt und betreibt. Das teilte der CU-Betreiber BGF Retail am 28.
+    Dezember 2026 mit. Daten von 33.122 Filialbetreibern, 15.317
+    Filialbeschäftigten und 30 Schulungsverantwortlichen wurden abgezogen
+    oder eingesehen. Wesop bemerkte den Vorfall am 22. Dezember und stellte
+    den Betrieb der betroffenen Dienste ein.
+  en: >-
+    Attackers broke into the server of South Korean IT service provider
+    Wesop, which develops and runs the CU School app for the convenience
+    store chain CU. CU operator BGF Retail announced this on 28 December
+    2026. Data of 33,122 store owners, 15,317 store workers and 30 training
+    managers was taken or viewed. Wesop noticed the incident on 22 December
+    and suspended the affected services.
+disclosedOn: "2026-12-28"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 48469
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Bei 1.690 Personen flossen unmaskierte Daten ab, bei 46.779 wurden
+      teilweise unkenntlich gemachte Daten eingesehen. Betroffen sind unter
+      anderem Namen, Mobilfunknummern, verschlüsselte Passwörter und
+      Filialadressen, bei einem Teil der Beschäftigten auch Lohnangaben.
+    en: >-
+      Unmasked data was leaked for 1,690 people, while partially masked data
+      was viewed for 46,779. The data includes names, mobile phone numbers,
+      encrypted passwords and store addresses, and for some workers also pay
+      information.
+related:
+  - organization: bgf-retail
+    role: customer
+sources:
+  - title: "CU 점주·근무자 4만8469명 정보 유출·조회…위탁업체 위솝의 다른 고객사 피해 여부는"
+    publisher: "데일리시큐"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210596
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

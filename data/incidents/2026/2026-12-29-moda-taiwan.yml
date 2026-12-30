@@ -1,0 +1,56 @@
+id: 2026-12-29-moda-taiwan
+organization: moda-taiwan
+title:
+  de: "Unbefugter Abruf von Haushaltsregisterdaten über Taiwans Portal MyData"
+  en: "Unauthorised retrieval of household registration data via Taiwan's MyData portal"
+summary:
+  de: >-
+    Über das staatliche taiwanische Datenportal MyData haben Unbefugte Daten
+    aus dem Haushaltsregister und zu Personalausweisen abgerufen. Das
+    zuständige Ministerium für digitale Angelegenheiten bemerkte am 16.
+    Dezember 2026 ungewöhnlich viele Zugriffe und erläuterte den Vorfall am
+    29. Dezember. Nach Angaben des Ministeriums umging der Angreifer
+    mithilfe von KI-Werkzeugen ein Programm zur Identitätsprüfung und
+    gelangte über eine Schnittstelle an Daten des Innenministeriums. Seit
+    Anfang November wurden demnach vermutlich täglich kleine Mengen
+    abgerufen.
+  en: >-
+    Unauthorised parties retrieved household registration and national ID
+    card data through Taiwan's government data portal MyData. The
+    responsible Ministry of Digital Affairs noticed unusually high traffic
+    on 16 December 2026 and explained the incident on 29 December. According
+    to the ministry, the attacker used AI tools to bypass an identity
+    verification program and obtained data of the Ministry of the Interior
+    through an interface. Small amounts were probably retrieved daily since
+    early November.
+disclosedOn: "2026-12-29"
+occurred:
+  from: "2026-11"
+  to: "2026-12-16"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Registerdaten von 458.986 Haushalten wurden möglicherweise
+      unbefugt heruntergeladen oder eingesehen, das sind etwa 4,6 Prozent
+      aller Haushalte. Finanzdaten, Mobilfunknummern und E-Mail-Adressen
+      sind laut Ministerium nicht enthalten. In die Systeme von MyData und
+      des Innenministeriums selbst sei der Angreifer nicht direkt
+      eingedrungen.
+    en: >-
+      The registration data of 458,986 households may have been improperly
+      downloaded or read, about 4.6 per cent of all households. According to
+      the ministry, it contains no financial data, mobile phone numbers or
+      email addresses. The ministry says the attacker did not directly break
+      into the MyData system or the systems of the Ministry of the Interior.
+sources:
+  - title: "因應AI新型態資安風險　數發部籲強化API驗證及系統安全管理｜新聞發布 - 公告訊息｜moda — 數位發展部 Ministry of Digital Affairs"
+    publisher: "Ministry of Digital Affairs (Taiwan)"
+    url: https://moda.gov.tw/press/press-releases/21940
+    kind: organization
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

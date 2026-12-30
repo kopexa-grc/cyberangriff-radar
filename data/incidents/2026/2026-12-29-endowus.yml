@@ -1,0 +1,48 @@
+id: 2026-12-29-endowus
+organization: endowus
+title:
+  de: "Dateien mit Kundendaten von Endowus über den Dienstleister Nightfall abgerufen"
+  en: "Files with Endowus client data downloaded via vendor Nightfall"
+summary:
+  de: >-
+    Beim Vermögensverwalter Endowus aus Singapur hat ein Unbefugter am 24.
+    Dezember 2026 Dateien aus der internen Dokumentenablage heruntergeladen.
+    Er nutzte dafür nach Angaben des Unternehmens den Zugang des
+    Sicherheitsdienstleisters Nightfall. Einige Dateien enthielten
+    personenbezogene Daten von Kunden, Passwörter oder Einmalpasswörter
+    fanden sich darin nicht. Endowus hat die Finanzaufsicht MAS und die
+    Datenschutzbehörde PDPC informiert.
+  en: >-
+    An unauthorised party downloaded files from the internal document
+    storage of Endowus, a wealth manager in Singapore, on 24 December 2026.
+    According to the company, it used the access of the security vendor
+    Nightfall. Some of the files contained personal information of clients;
+    no passwords or one-time passwords were found in them. Endowus has
+    notified the financial regulator MAS and the data protection authority
+    PDPC.
+disclosedOn: "2026-12-29"
+occurred:
+  from: "2026-12-24"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Endowus nennt keine Zahl der Betroffenen. Hinweise auf einen Zugriff
+      auf App, Website oder Kundenkonten gibt es nach Angaben des
+      Unternehmens nicht.
+    en: >-
+      Endowus gives no number of people affected. The company says it found
+      no sign of access to its app, website or client accounts.
+related:
+  - organization: nightfall-ai
+    role: supplier
+sources:
+  - title: "Important update: Cybersecurity incident at Nightfall, a third-party vendor"
+    publisher: "Endowus"
+    url: https://endowus.com/important-notices/cybersecurity-incident-at-nightfall-a-third-party-vendor
+    kind: organization
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

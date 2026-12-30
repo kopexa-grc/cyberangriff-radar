@@ -1,22 +1,26 @@
 id: 2026-12-14-south-korea-ministry-of-justice
 organization: south-korea-ministry-of-justice
 title:
-  de: "Datenabfluss beim südkoreanischen Portal für elektronische Reisegenehmigungen"
-  en: "Data leak at South Korea's electronic travel authorisation portal"
+  de: "Datenabfluss bei drei südkoreanischen Einwanderungsportalen"
+  en: "Data leak at three South Korean immigration portals"
 summary:
   de: >-
     Das südkoreanische Justizministerium stellte nach eigenen Angaben fest,
     dass durch einen Angriff über eine Sicherheitslücke der Website für die
     elektronische Reisegenehmigung K-ETA personenbezogene Daten abgeflossen
     sind. Am Folgetag wurde dieselbe Art von Angriff auch beim Visaportal
-    und bei HiKorea festgestellt; ob dort Daten abflossen, wurde noch
-    geprüft.
+    und bei HiKorea festgestellt, bei HiKorea am 19. Dezember 2026 ein
+    weiteres Mal. Am 29. Dezember erklärte das Ministerium, dass
+    wahrscheinlich bei allen drei Portalen Daten abgeflossen sind, darunter
+    Namen, Geburtsdaten, Staatsangehörigkeiten und Passnummern.
   en: >-
     South Korea's Ministry of Justice said it established that personal data
     had leaked through an attack exploiting a security vulnerability on the
     website of the K-ETA electronic travel authorisation. The following day
-    the same type of attack was also found on the visa portal and HiKorea;
-    whether data leaked there was still being checked.
+    the same type of attack was also found on the visa portal and HiKorea,
+    and again on HiKorea on 19 December 2026. On 29 December the ministry
+    said that data had probably leaked from all three portals, including
+    names, dates of birth, nationalities and passport numbers.
 disclosedOn: "2026-12-14"
 attackTypes: [data-breach, unauthorized-access]
 vector: vulnerability
@@ -25,15 +29,23 @@ impact:
   dataExfiltrated: true
   note:
     de: >-
-      Nach vorläufiger Schätzung sind Antragsdaten von rund 12.000
-      ausländischen Personen abgeflossen.
+      Nach vorläufiger Schätzung sind rund 398.000 Datensätze abgeflossen:
+      etwa 352.000 Visumanträge, 34.000 Aufenthaltsdaten und 12.000
+      K-ETA-Anträge.
     en: >-
-      According to a preliminary estimate, application data of around 12,000
-      foreign nationals leaked.
+      According to a preliminary estimate, around 398,000 records leaked:
+      about 352,000 visa applications, 34,000 stay records and 12,000 K-ETA
+      applications.
 sources:
   - title: "법무부"
     publisher: "법무부"
     url: https://mojhome.moj.go.kr/bbs/moj/183/613244/artclView.do
     kind: organization
     accessedOn: "2026-12-27"
-reviewedAt: "2026-12-27"
+  - title: "About 398,000 records of foreign nationals likely leaked in cyberattacks on immigration site"
+    publisher: "The Korea Times"
+    url: https://www.koreatimes.co.kr/southkorea/law-crime/20261229/about-398000-records-of-foreign-nationals-likely-leaked-in-cyberattacks-on-immigration-site
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

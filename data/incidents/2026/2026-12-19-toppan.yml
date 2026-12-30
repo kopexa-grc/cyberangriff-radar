@@ -1,0 +1,42 @@
+id: 2026-12-19-toppan
+organization: toppan
+title:
+  de: "Unbefugter Zugriff auf den Hostingdienst TOPICA von TOPPAN"
+  en: "Unauthorized access to TOPPAN's hosting service TOPICA"
+summary:
+  de: >-
+    Beim japanischen Konzern TOPPAN gab es einen unbefugten Zugriff auf den
+    Hostingdienst TOPICA (TMCX Basic). TOPPAN bemerkte die Auffälligkeit am
+    16. Dezember 2026 und schaltete am selben Tag alle zugehörigen Systeme
+    ab. Am 19. Dezember informierte der Konzern über Spuren eines Zugriffs
+    auf eine Datenbank, am 29. Dezember über Spuren, dass ein Dritter einen
+    Teil der Daten nach außen übertragen hat.
+  en: >-
+    Japanese group TOPPAN suffered unauthorized access to its hosting
+    service TOPICA (TMCX Basic). TOPPAN noticed the anomaly on 16 December
+    2026 and shut down all related systems the same day. On 19 December the
+    group reported traces of access to a database, and on 29 December traces
+    showing that a third party had transferred some data to the outside.
+disclosedOn: "2026-12-19"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Einige der auf TOPICA betriebenen Websites enthielten personenbezogene
+      Daten. Ob solche Daten abgeflossen sind und welche Kunden betroffen
+      sind, war am 29. Dezember 2026 noch offen.
+    en: >-
+      Some of the websites running on TOPICA contained personal data.
+      Whether such data was taken and which customers are affected was still
+      open on 29 December 2026.
+sources:
+  - title: "TOPPANのホスティングサービス「TOPICA」にサイバー攻撃、一部データの外部持ち出しの痕跡を確認"
+    publisher: "セキュリティ対策Lab"
+    url: https://rocket-boys.co.jp/security-measures-lab/toppan-topica-tmcx-basic-data-exfiltration-20261229/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

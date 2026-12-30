@@ -1,0 +1,51 @@
+id: 2026-12-30-mazda
+organization: mazda
+title:
+  de: "Unbefugter Zugriff auf einen Authentifizierungsserver von Mazda"
+  en: "Unauthorized access to a Mazda authentication server"
+summary:
+  de: >-
+    Der japanische Autohersteller Mazda hat am 30. Dezember 2026 einen
+    unbefugten Zugriff auf den Server eines intern betriebenen
+    Authentifizierungssystems bekannt gegeben. Zwischen dem 24. und 25.
+    Dezember nutzte ein Dritter eine Schwachstelle aus und versuchte,
+    Kontodaten abzurufen. Betroffen sein können Beschäftigte von Mazda, von
+    Konzerngesellschaften, Händlern und Geschäftspartnern. Mazda setzte die
+    Passwörter der möglicherweise betroffenen Konten zurück und schaltete
+    einen Teil der Geschäftssysteme ab, was auch Geschäftspartner und
+    Händler beeinträchtigt.
+  en: >-
+    Japanese carmaker Mazda disclosed unauthorized access to the server of
+    an internally operated authentication system on 30 December 2026.
+    Between 24 and 25 December a third party exploited a vulnerability and
+    attempted to retrieve account data. Employees of Mazda, group companies,
+    dealers and business partners may be affected. Mazda reset the passwords
+    of the potentially affected accounts and shut down some business
+    systems, which also affects business partners and dealers.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-24"
+  to: "2026-12-25"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Möglicherweise abgeflossen sind bis zu 10.831 Datensätze mit Name,
+      E-Mail-Adresse, Benutzerkennung und Passwort. Die Zahl enthält
+      Mehrfachnennungen. Wie viele Daten tatsächlich abgerufen wurden, ist
+      nicht bekannt.
+    en: >-
+      Up to 10,831 records with name, email address, user ID and password
+      may have been leaked. The figure includes duplicates. How much data
+      was actually retrieved is not known.
+sources:
+  - title: "マツダの認証サーバーに不正アクセス、従業員のID・パスワードなど最大1万831件が漏洩した恐れ"
+    publisher: "セキュリティ対策Lab"
+    url: https://rocket-boys.co.jp/security-measures-lab/mazda-auth-server-10831-20261230/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"

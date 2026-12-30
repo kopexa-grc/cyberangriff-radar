@@ -1,0 +1,53 @@
+id: 2026-12-28-korean-medical-association
+organization: korean-medical-association
+title:
+  de: "Mitgliederdaten der koreanischen Ärztevereinigung über Website entwendet"
+  en: "Member data of the Korean Medical Association stolen via its website"
+summary:
+  de: >-
+    Die südkoreanische Ärztevereinigung Korean Medical Association hat ihre
+    Mitglieder am 28. Dezember 2026 über einen Angriff auf ihre Website
+    informiert. Ein Angreifer legte am 24. Dezember unbefugt ein
+    Administratorkonto an und lud Mitgliederdaten herunter. Die Vereinigung
+    erfuhr am 27. Dezember durch den Dienstleister der Website davon und
+    meldete den Vorfall der Behörde KISA und der Datenschutzkommission.
+  en: >-
+    The Korean Medical Association, South Korea's doctors' association,
+    informed its members on 28 December 2026 about an attack on its website.
+    An attacker created an administrator account without authorisation on 24
+    December and downloaded member data. The association learned of it on 27
+    December from its website contractor and reported the incident to the
+    agency KISA and the data protection commission.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-24"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind unter anderem Namen, Kontaktdaten, Privatanschriften,
+      Lizenznummern, Arbeitsstätten, Beitragszahlungen und Angaben zu
+      Disziplinarmaßnahmen. Passwörter sind laut Vereinigung nicht
+      abgeflossen. Sie hat rund 143.000 Mitglieder, die Zahl der Betroffenen
+      nannte sie nicht.
+    en: >-
+      The data includes names, contact details, home addresses, licence
+      numbers, workplaces, fee payments and details of disciplinary
+      measures. According to the association, passwords were not leaked. It
+      has around 143,000 members and did not state how many are affected.
+sources:
+  - title: "'회원 14만명' 의협 홈페이지 털렸다 … 면허번호·징계 정보까지 유출 | 뉴데일리"
+    publisher: "NewDaily"
+    url: https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850408.html
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-30"
+  - title: "의사들 개인정보도 털렸다…해킹 사흘 만에 알아챈 의협 - 머니투데이"
+    publisher: "Money Today"
+    url: https://www.mt.co.kr/society/2026/12/28/2026122821485269005
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-30"
+reviewedAt: "2026-12-30"
