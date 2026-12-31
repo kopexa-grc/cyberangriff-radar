@@ -20,7 +20,7 @@ summary:
     invoice data was taken.
 disclosedOn: "2026-12-22"
 occurred:
-  from: "2026-12-18"
+  from: "2026-12-15"
 attackTypes: [data-breach, supply-chain, unauthorized-access]
 status: reported
 impact:
@@ -30,11 +30,17 @@ impact:
     de: >-
       Die belgische Europabank nennt laut RTBF rund 20.000 möglicherweise
       betroffene Kunden. Varma erklärt nach Angaben von Basware, die eigenen
-      Daten seien nicht gefährdet. Die Untersuchung läuft.
+      Daten seien nicht gefährdet. Der Zugriff begann nach Angaben von
+      Basware, die Peab wiedergibt, am 15. Dezember 2026 und wurde am 21.
+      Dezember entdeckt. ENGIE hatte den 18. Dezember als Tag des Vorfalls
+      genannt. Peab liegt noch kein vollständiger Vorfallbericht vor.
     en: >-
       According to RTBF, Belgium's Europabank says around 20,000 customers
       may be affected. Varma states, based on information from Basware, that
-      its data is not compromised. The investigation is ongoing.
+      its data is not compromised. According to Basware, as relayed by Peab,
+      the access began on 15 December 2026 and was discovered on 21 December.
+      ENGIE had named 18 December as the day of the incident. Peab has not yet
+      received a full incident report.
 related:
   - organization: europabank
     role: customer
@@ -60,7 +66,15 @@ related:
     role: customer
   - organization: islington-council
     role: customer
+  - organization: peab
+    role: customer
 sources:
+  - title: "Security incident at Peab's service provider Basware"
+    publisher: "Peab"
+    url: https://www.peab.com/news/security-incident-at-peabs-service-provider-basware/
+    kind: related-party
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-31"
   - title: "Security incident at our service provider Basware"
     publisher: "Ramirent"
     url: https://www.ramirent.com/stories/security-incident-at-our-service-provider-basware/
@@ -76,7 +90,7 @@ sources:
     publisher: "ENGIE"
     url: https://www.engie.be/fr/professionals/support/faq/facture/basware-securite/
     kind: related-party
-    accessedOn: "2026-12-27"
+    accessedOn: "2026-12-31"
   - title: "Baswaren tietoturvapoikkeama ja sen mahdolliset vaikutukset yhteistyökumppaneillemme"
     publisher: "SRV"
     url: https://www.srv.fi/srv-yrityksena/ajankohtaista/uutiset/baswaren-tietoturvapoikkeama-ja-sen-mahdolliset-vaikutukset-yhteistyokumppaneillemme/
@@ -131,4 +145,4 @@ sources:
     kind: media
     publishedOn: "2026-12-24"
     accessedOn: "2026-12-27"
-reviewedAt: "2026-12-27"
+reviewedAt: "2026-12-31"
