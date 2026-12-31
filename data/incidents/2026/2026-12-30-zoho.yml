@@ -1,0 +1,41 @@
+id: 2026-12-30-zoho
+organization: zoho
+title:
+  de: Kundendaten nach Übernahme von Mitarbeiterkonten bei Zoho kopiert
+  en: Customer data copied after employee accounts compromised at Zoho
+summary:
+  de: >-
+    Zoho bestätigte am 30. Dezember 2026, dass zwei Mitarbeiterkonten durch
+    Social Engineering übernommen worden waren. Über eines der Konten
+    wurden Kundendaten kopiert. Betroffen sein können Kontakt-, Vertrags- und
+    Abrechnungsinformationen sowie Vertriebs- und Supportkontakte. Zoho sperrte
+    den Zugriff und sicherte die Konten.
+  en: >-
+    On 30 December 2026, Zoho confirmed that social engineering had compromised
+    two employees' work accounts. One account was used to copy customer
+    records. These may include contact, contract and billing information and
+    sales and support interactions. Zoho shut off access and secured the
+    accounts.
+disclosedOn: "2026-12-30"
+attackTypes: [data-breach, account-takeover]
+vector: social-engineering
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut Zoho sind in Anwendungen gespeicherte Geschäftsdaten, Anmeldedaten,
+      Karten- und Bankkontonummern nicht betroffen. Die Zahl betroffener Kunden
+      und der Angriffszeitpunkt wurden nicht genannt.
+    en: >-
+      According to Zoho, application business data, login credentials, card
+      numbers and bank account numbers are unaffected. The number of affected
+      customers and the attack date were not disclosed.
+sources:
+  - title: "Security incident involving some customers’ information: application data and logins unaffected"
+    publisher: Zoho
+    url: https://cdn.zoho.com/blog/general/security-notice.html
+    kind: organization
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"
