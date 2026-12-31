@@ -1,0 +1,43 @@
+id: 2026-12-02-landtag-schleswig-holstein
+organization: landtag-schleswig-holstein
+title:
+  de: "Website des Landtags Schleswig-Holstein nach Vorfall bei Dienstleister offline"
+  en: "Website of the Schleswig-Holstein state parliament offline after incident at provider"
+summary:
+  de: >-
+    Der Schleswig-Holsteinische Landtag nahm seine Website und das
+    Informationssystem LIS-SH vom Netz, nachdem am 24. November 2026 ein
+    möglicher unbefugter Zugriff auf einen Server seines externen
+    IT-Dienstleisters bekannt geworden war. Ein Medienbericht vom 2. Dezember
+    griff dies auf.
+  en: >-
+    The state parliament of Schleswig-Holstein took its website and the
+    information system LIS-SH offline after possible unauthorized access to a
+    server of its external IT provider became known on 24 November 2026. A
+    media report of 2 December picked this up.
+disclosedOn: "2026-12-02"
+attackTypes: [supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Den Dienstleister nennt der Landtag nicht. Wann sein Hinweis erschien,
+      ist nicht angegeben.
+    en: >-
+      The parliament does not name the provider. When its notice was published
+      is not stated.
+sources:
+  - title: "Eingeschränkt verfügbar"
+    publisher: "Schleswig-Holsteinischer Landtag"
+    url: https://landtag.ltsh.de/aktuelles/eingeschraenkt-verfuegbar.html
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Cyberangriff in Schleswig-Holstein: Landtag-Website weiter offline"
+    publisher: "telefontarifrechner.de"
+    url: https://www.telefontarifrechner.de/Cyberangriff-in-Schleswig-Holstein:-Landtag-Website-weiter-offline-news30336.html
+    kind: media
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

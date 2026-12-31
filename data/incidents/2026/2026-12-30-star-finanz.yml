@@ -1,0 +1,47 @@
+id: 2026-12-30-star-finanz
+organization: star-finanz
+title:
+  de: "E-Mail-Adressen nach Angriff auf Newsletter-Dienst CleverReach betroffen"
+  en: "Email addresses affected after attack on newsletter service CleverReach"
+summary:
+  de: >-
+    Die Star Finanz GmbH, Anbieterin der Software StarMoney, informierte
+    Kunden über den Angriff auf CleverReach, wo sie ihren Newsletter
+    verwaltet. Das berichtete Borns Cyber-Security-News am 30. Dezember 2026
+    auf Basis der Kundenmitteilung. Das Unternehmen erfuhr demnach am 28.
+    Dezember davon. Unbefugte nutzten in der Nacht zum 22. Dezember 2026 eine
+    bis dahin unbekannte Sicherheitslücke bei CleverReach aus und griffen
+    kurzzeitig auf einen Teil der Systeme zu.
+  en: >-
+    Star Finanz GmbH, provider of the software StarMoney, informed customers
+    about the attack on CleverReach, where it manages its newsletter. Borns
+    Cyber-Security-News reported this on 30 December 2026 based on the
+    customer notice. According to the notice, the company learned of it on 28
+    December. In the night leading to 22 December 2026, unauthorized parties
+    exploited a previously unknown vulnerability at CleverReach and briefly
+    accessed part of its systems.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-22"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen ist laut der Mitteilung nur die E-Mail-Adresse, nicht der Name
+      oder das Geldinstitut.
+    en: >-
+      According to the notice, only the email address is affected, not the
+      name or the financial institution.
+related:
+  - organization: cleverreach
+    role: supplier
+sources:
+  - title: "Sicherheits-News 30.12.2026: DKV Mobility, Datasport, TimeRide / bookingkit, Starfinanz/CleverReach, Aldi etc."
+    publisher: "Borns Cyber-Security-News"
+    url: https://borncity.eu/security/2026/12/30/sicherheits-news-sammelbeitrag-zum-30-12-2026/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

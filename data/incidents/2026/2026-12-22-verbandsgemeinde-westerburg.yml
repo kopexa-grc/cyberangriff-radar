@@ -1,0 +1,44 @@
+id: 2026-12-22-verbandsgemeinde-westerburg
+organization: verbandsgemeinde-westerburg
+title:
+  de: "Gästedaten nach Angriff auf Buchungssystem von feratel möglicherweise betroffen"
+  en: "Guest data possibly affected after attack on feratel booking system"
+summary:
+  de: >-
+    Die Tourist-Information WällerLand der Verbandsgemeinde Westerburg
+    informierte am 22. Dezember 2026 über einen Sicherheitsvorfall bei
+    feratel, dem Betreiber ihres Buchungssystems Deskline. Unbefugte
+    verschafften sich über eine Sicherheitslücke in einer Server-Software
+    Zugang; der Zugriff ist beendet.
+  en: >-
+    On 22 December 2026, the tourist information office WällerLand of the
+    Westerburg municipal association gave notice of a security incident at
+    feratel, the operator of its booking system Deskline. Unauthorized parties
+    gained access through a vulnerability in server software; the access has
+    ended.
+disclosedOn: "2026-12-22"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Nach Stand der Mitteilung sind Buchungsdaten betroffen, etwa Name,
+      Adresse, Telefonnummer, E-Mail-Adresse oder Reisedaten. Welche Buchungen
+      es sind, wird geprüft. Kreditkartendaten sind laut feratel nicht
+      abgeflossen.
+    en: >-
+      As of the notice, booking data is affected, such as name, address, phone
+      number, email address or travel dates. Which bookings are involved is
+      being examined. According to feratel, no credit card data flowed out.
+related:
+  - organization: feratel
+    role: supplier
+sources:
+  - title: "Sicherheitsvorfall bei unserem Buchungssystem: Das solltet ihr wissen"
+    publisher: "WällerLand"
+    url: https://waellerland.com/sicherheitsvorfall-bei-unserem-buchungssystem-das-solltet-ihr-wissen/
+    kind: organization
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

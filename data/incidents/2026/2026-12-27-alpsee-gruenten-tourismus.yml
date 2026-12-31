@@ -1,0 +1,55 @@
+id: 2026-12-27-alpsee-gruenten-tourismus
+organization: alpsee-gruenten-tourismus
+title:
+  de: "Gästedaten nach Angriff auf Buchungssystem von feratel abgegriffen"
+  en: "Guest data taken after attack on feratel booking system"
+summary:
+  de: >-
+    Alpsee-Grünten Tourismus im Allgäu informiert Gäste über einen
+    IT-Sicherheitsvorfall bei seinem Buchungsdienstleister feratel. Unbefugte
+    griffen vom 9. bis 13. Dezember 2026 über eine Sicherheitslücke in einer
+    Serversoftware von Microsoft auf Systeme von feratel zu. Netz-Trends
+    berichtete am 27. Dezember darüber.
+  en: >-
+    Alpsee-Grünten Tourismus in the Allgäu region informs guests about an IT
+    security incident at its booking service provider feratel. From 9 to 13
+    December 2026, unauthorized parties accessed systems of feratel through a
+    vulnerability in server software by Microsoft. Netz-Trends reported on it
+    on 27 December.
+disclosedOn: "2026-12-27"
+occurred:
+  from: "2026-12-09"
+  to: "2026-12-13"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Abgegriffen wurden nach Stand der Mitteilung Telefonnummern und
+      Buchungsdaten von Gästen. Mit den Nummern werden betrügerische
+      WhatsApp-Nachrichten verschickt. Kreditkartendaten sind nach Kenntnis
+      des Unternehmens nicht abgeflossen. Die Mitteilung selbst trägt kein
+      Datum.
+    en: >-
+      As of the notice, phone numbers and booking data of guests were taken.
+      The numbers are being used to send fraudulent WhatsApp messages. As far
+      as the company knows, no credit card data flowed out. The notice itself
+      is undated.
+related:
+  - organization: feratel
+    role: supplier
+sources:
+  - title: "Aktuelle Information zu IT-Sicherheitsvorfällen"
+    publisher: "Alpsee-Grünten Tourismus"
+    url: https://www.alpsee-gruenten.de/aktuelle-information
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Phishing nach Feratel-Vorfall: Warnung für Gäste"
+    publisher: "Netz-Trends"
+    url: https://www.netz-trends.de/phishing-feratel-alpsee-gruenten/
+    kind: media
+    publishedOn: "2026-12-27"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

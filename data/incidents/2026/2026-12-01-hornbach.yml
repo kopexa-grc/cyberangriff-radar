@@ -1,0 +1,43 @@
+id: 2026-12-01-hornbach
+organization: hornbach
+title:
+  de: "Kundendaten von Hornbach bei Dienstleister Bazaarvoice entwendet"
+  en: "Hornbach customer data stolen at service provider Bazaarvoice"
+summary:
+  de: >-
+    Die Baumarktkette Hornbach informierte Kunden per E-Mail, dass bei ihrem
+    Dienstleister Bazaarvoice Daten aus dem Online-Shop entwendet wurden.
+    ChannelPartner berichtete am 1. Dezember 2026 darüber. Bazaarvoice
+    verarbeitet Kundenbewertungen; die internen Systeme von Hornbach sind
+    nicht betroffen.
+  en: >-
+    The DIY chain Hornbach informed customers by email that data from its
+    online shop had been stolen at its service provider Bazaarvoice.
+    ChannelPartner reported on it on 1 December 2026. Bazaarvoice handles
+    customer reviews; Hornbach's internal systems are not affected.
+disclosedOn: "2026-12-01"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind Bestellungen vom 10. September bis 22. Oktober 2026 mit
+      E-Mail-Adresse, IP-Adresse, Bestellnummer, Bestelldatum und allgemeinen
+      Standortinformationen.
+    en: >-
+      Orders from 10 September to 22 October 2026 are affected, with email
+      address, IP address, order number, order date and general location
+      information.
+related:
+  - organization: bazaarvoice
+    role: supplier
+sources:
+  - title: "Shop-Dienstleister von Hornbach und DM gehackt"
+    publisher: "ChannelPartner"
+    url: https://www.channelpartner.de/article/4255022/hornbach-und-dm-gehackt.html
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

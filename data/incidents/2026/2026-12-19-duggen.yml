@@ -1,0 +1,47 @@
+id: 2026-12-19-duggen
+organization: duggen
+title:
+  de: "Gästedaten über Buchungssoftware eines Dienstleisters ausgelesen"
+  en: "Guest data read out through a service provider's booking software"
+summary:
+  de: >-
+    Die Appartement-Vermittlung Duggen in St. Peter-Ording informierte am 19.
+    Dezember 2026 Gäste und Eigentümer über einen Sicherheitsvorfall beim
+    Anbieter ihrer Buchungssoftware. Ein Unbefugter griff am 16. und 17.
+    Dezember lesend auf den Datenbestand zu; der Angriffsweg wurde am 18.
+    Dezember geschlossen.
+  en: >-
+    On 19 December 2026, the holiday apartment agency Duggen in St.
+    Peter-Ording informed guests and owners about a security incident at the
+    provider of its booking software. An unauthorized party had read access to
+    the data on 16 and 17 December; the attack path was closed on 18 December.
+disclosedOn: "2026-12-19"
+occurred:
+  from: "2026-12-16"
+  to: "2026-12-17"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Abgerufen wurden Name, Land, Kontaktdaten, Belegungszeitraum, Preis,
+      Portal, Mietobjekt und Angaben im Notizfeld. Wohnanschriften, Zahlungs-,
+      Geburts- und Ausweisdaten sind nicht betroffen. Gäste erhielten
+      betrügerische WhatsApp-Nachrichten. Die Mitteilung nennt den
+      Softwareanbieter nicht.
+    en: >-
+      Name, country, contact data, occupancy period, price, portal, rental
+      property and entries in the notes field were retrieved. Home addresses
+      and payment, birth and ID data are not affected. Guests received
+      fraudulent WhatsApp messages. The notice does not name the software
+      provider.
+sources:
+  - title: "Wichtige Informationen an unsere Gäste!"
+    publisher: "Appartement-Vermittlung Duggen"
+    url: https://www.nordseeduggen.de/blog/Wichtige.Informationen.an.unsere.Gaeste-
+    kind: organization
+    publishedOn: "2026-12-19"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

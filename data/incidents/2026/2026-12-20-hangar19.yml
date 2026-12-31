@@ -1,0 +1,49 @@
+id: 2026-12-20-hangar19
+organization: hangar19
+title:
+  de: "Gästedaten über Buchungssoftware vOffice ausgelesen"
+  en: "Guest data read out through booking software vOffice"
+summary:
+  de: >-
+    Die Hangar 19 GmbH in Schwerin, Vermieterin von Ferienwohnungen und
+    Wohnmobilstellplätzen, warnte am 20. Dezember 2026 vor gefälschten
+    WhatsApp-Nachrichten. Ein Unbekannter las zwischen dem 16. und 17.
+    Dezember über eine Sicherheitslücke Daten aus der Software des
+    Dienstleisters vOffice aus. Das Unternehmen meldete den Vorfall dem
+    Datenschutzbeauftragten von Mecklenburg-Vorpommern.
+  en: >-
+    On 20 December 2026, Hangar 19 GmbH in Schwerin, which rents out holiday
+    apartments and motorhome pitches, warned of fake WhatsApp messages.
+    Between 16 and 17 December, an unknown party used a vulnerability to read
+    data from the software of the service provider vOffice. The company
+    reported the incident to the data protection commissioner of
+    Mecklenburg-Vorpommern.
+disclosedOn: "2026-12-20"
+occurred:
+  from: "2026-12-16"
+  to: "2026-12-17"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind alle nicht stornierten Buchungen mit Anreise ab dem 17.
+      Dezember 2026 mit Name, Land, E-Mail-Adresse, Telefonnummer,
+      Reisezeitraum, Preis, Status, Portal und Unterkunft.
+    en: >-
+      All bookings not cancelled with arrival from 17 December 2026 are
+      affected, with name, country, email address, phone number, travel dates,
+      price, status, portal and accommodation.
+related:
+  - organization: voffice
+    role: supplier
+sources:
+  - title: "Sicherheitshinweis"
+    publisher: "Hangar 19 GmbH"
+    url: https://hangar-19.de/sicherheitshinweis/
+    kind: organization
+    publishedOn: "2026-12-20"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

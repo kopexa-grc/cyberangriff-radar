@@ -27,6 +27,9 @@ summary:
     competent authority. It is the second incident at Feratel after the data
     retrieval of late October 2026.
 disclosedOn: "2026-12-14"
+occurred:
+  from: "2026-12-09"
+  to: "2026-12-13"
 attackTypes: [unauthorized-access]
 vector: vulnerability
 status: confirmed
@@ -41,7 +44,11 @@ impact:
       automatisch auf den eigenen Vorfall zurückzuführen sind, da auch andere
       Anbieter von Tourismussoftware ähnliche Vorfälle meldeten. Laut Tiroler
       Tageszeitung wurde kein Lösegeld gefordert und die Urheber sind nicht
-      bekannt.
+      bekannt. Nach Mitteilungen der Kunden Ravensburg und Alpsee-Grünten
+      Tourismus bestand der Zugriff vom 9. bis 13. Dezember; Ravensburg nennt
+      eine Sicherheitslücke in Microsoft Internet Information Services. Laut
+      Alpsee-Grünten Tourismus wurden Telefonnummern und Buchungsdaten von
+      Gästen abgegriffen, Kreditkartendaten nach damaliger Kenntnis nicht.
     en: >-
       According to Feratel, booking data is affected as far as currently
       known; which data and which customers was not yet determined on 14
@@ -49,9 +56,40 @@ impact:
       out that fraudulent messages cannot automatically be traced to its own
       incident, as other providers of tourism software also reported similar
       incidents. According to Tiroler Tageszeitung, no ransom was demanded and
-      the perpetrators are not known.
+      the perpetrators are not known. According to notices by the customers
+      Ravensburg and Alpsee-Grünten Tourismus, the access lasted from 9 to 13
+      December; Ravensburg names a vulnerability in Microsoft Internet
+      Information Services. According to Alpsee-Grünten Tourismus, phone numbers and
+      booking data of guests were taken, but no credit card data as far as
+      known at the time.
 related:
   - organization: oetztal-tourismus
+    role: customer
+  - organization: stadt-alzey
+    role: customer
+  - organization: stadt-freiberg
+    role: customer
+  - organization: stadt-messkirch
+    role: customer
+  - organization: stadt-ravensburg
+    role: customer
+  - organization: verbandsgemeinde-wachenheim
+    role: customer
+  - organization: verbandsgemeinde-westerburg
+    role: customer
+  - organization: schutzstation-wattenmeer
+    role: customer
+  - organization: alpsee-gruenten-tourismus
+    role: customer
+  - organization: eifel-tourismus
+    role: customer
+  - organization: fuessen-tourismus
+    role: customer
+  - organization: bad-woerishofen-tourismus
+    role: customer
+  - organization: rureifel-tourismus
+    role: customer
+  - organization: tourist-information-wittlich
     role: customer
 sources:
   - title: "Sicherheitsvorfall"
@@ -66,4 +104,15 @@ sources:
     kind: media
     publishedOn: "2026-12-16"
     accessedOn: "2026-12-16"
-reviewedAt: "2026-12-16"
+  - title: "Wichtige Information zur Datensicherheit in unseren Buchungssystemen"
+    publisher: Stadt Ravensburg
+    url: https://www.ravensburg.de/rv/aktuelles/2026/wichtige-information-zur-datensicherheit-in-unseren-buchungssystemen.php
+    kind: related-party
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-31"
+  - title: "Aktuelle Information zu IT-Sicherheitsvorfällen"
+    publisher: Alpsee-Grünten Tourismus
+    url: https://www.alpsee-gruenten.de/aktuelle-information
+    kind: related-party
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

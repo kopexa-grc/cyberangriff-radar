@@ -1,0 +1,43 @@
+id: 2026-12-30-bundesaerztekammer
+organization: bundesaerztekammer
+title:
+  de: "E-Mail-Adressen nach Angriff auf Newsletter-Dienst CleverReach betroffen"
+  en: "Email addresses affected after attack on newsletter service CleverReach"
+summary:
+  de: >-
+    Die Bundesärztekammer informierte am 30. Dezember 2026 laut heise online
+    Mitglieder und Partner per E-Mail über den Angriff auf CleverReach.
+    Unbefugte nutzten in der Nacht zum 22. Dezember 2026 eine bis dahin
+    unbekannte Sicherheitslücke bei CleverReach aus und griffen kurzzeitig auf
+    einen Teil der Systeme zu.
+  en: >-
+    According to heise online, the German Medical Association informed members
+    and partners by email on 30 December 2026 about the attack on CleverReach.
+    In the night leading to 22 December 2026, unauthorized parties exploited a
+    previously unknown vulnerability at CleverReach and briefly accessed part
+    of its systems.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-22"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Laut der Mitteilung, die heise online vorliegt, sind nur E-Mail-Adressen
+      betroffen.
+    en: >-
+      According to the notice seen by heise online, only email addresses are
+      affected.
+related:
+  - organization: cleverreach
+    role: supplier
+sources:
+  - title: "Cyberattacke auf Dienstleister enthüllt Kontakte von Union und AfD"
+    publisher: "heise online"
+    url: https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

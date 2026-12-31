@@ -1,0 +1,48 @@
+id: 2026-12-22-ferienhof-brandt
+organization: ferienhof-brandt
+title:
+  de: "Gästedaten über Buchungssoftware vOffice ausgelesen"
+  en: "Guest data read out through booking software vOffice"
+summary:
+  de: >-
+    Der Ferienhof Brandt in Hedwigenkoog informierte mit Stand vom 22.
+    Dezember 2026 über einen Sicherheitsvorfall beim Buchungssoftware-Anbieter
+    vOffice. Am 16. und 17. Dezember kam es zu einem unbefugten Zugriff auf
+    personenbezogene Daten; der Angriffsweg wurde am 18. Dezember geschlossen.
+  en: >-
+    With a notice as of 22 December 2026, the holiday farm Ferienhof Brandt in
+    Hedwigenkoog gave notice of a security incident at the booking software
+    provider vOffice. On 16 and 17 December, personal data was accessed
+    without authorization; the attack path was closed on 18 December.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-12-16"
+  to: "2026-12-17"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eingesehen werden konnten Kontaktdaten, Preise, Status und
+      Buchungskanäle sowie Angaben im Notizfeld. Bank- und Zahlungsdaten,
+      Wohnanschriften und Ausweisdaten sind nach Angaben von vOffice nicht
+      betroffen. Gäste erhielten betrügerische Nachrichten mit zutreffenden
+      Buchungsdaten.
+    en: >-
+      Contact data, prices, status and booking channels as well as entries in
+      the notes field could be viewed. According to vOffice, bank and payment
+      data, home addresses and ID data are not affected. Guests received
+      fraudulent messages with correct booking details.
+related:
+  - organization: voffice
+    role: supplier
+sources:
+  - title: "Wichtiger Sicherheitshinweis"
+    publisher: "Ferienhof Brandt"
+    url: https://www.ferienhof-brandt.de/sicherheitshinweis
+    kind: organization
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

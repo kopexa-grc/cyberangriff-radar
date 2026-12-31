@@ -1,0 +1,52 @@
+id: 2026-12-29-gemeinde-tutzing
+organization: gemeinde-tutzing
+title:
+  de: "Telefonanlage nach Angriff auf Starface-System gestört"
+  en: "Phone system disrupted after attack on Starface system"
+summary:
+  de: >-
+    Das Rathaus der Gemeinde Tutzing im Landkreis Starnberg ist laut Kreisbote
+    vom 29. Dezember 2026 vom Angriff auf Starface-Telefonanlagen betroffen.
+    Auch die Gemeinde weist auf ihrer Website auf die Störung hin. Der Leiter
+    der kommunalen IT-Firma Zio bestätigte dem Kreisboten, dass Angreifer
+    Schadsoftware und Hintertüren auf den Anlagen installierten. Die Systeme
+    waren über Weihnachten abgeschaltet.
+  en: >-
+    According to Kreisbote of 29 December 2026, the town hall of the
+    municipality of Tutzing in the district of Starnberg is affected by the
+    attack on Starface phone systems. The municipality also points to the
+    disruption on its website. The head of the municipal IT company Zio
+    confirmed to Kreisbote that attackers installed malware and backdoors on
+    the systems. The systems were shut down over Christmas.
+disclosedOn: "2026-12-29"
+occurred:
+  from: "2026-12-20"
+attackTypes: [unauthorized-access, supply-chain]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Rathaus blieb laut Kreisbote erreichbar. Nach ersten Erkenntnissen
+      flossen laut Kreisbote keine E-Mails oder anderen Daten der Kommunen ab.
+    en: >-
+      According to Kreisbote, the town hall remained reachable. According to
+      Kreisbote, no emails or other municipal data flowed out as far as first
+      findings show.
+related:
+  - organization: starface
+    role: supplier
+sources:
+  - title: "Startseite"
+    publisher: "Gemeinde Tutzing"
+    url: https://www.tutzing.de/
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Starface-Telefonanlagen: Hackerangriffe auf Rathäuser und Wasserwerk"
+    publisher: "Kreisbote"
+    url: https://www.kreisbote.de/lokales/starnberg/starface-telefonanlagen-hackerangriffe-auf-rathaeuser-und-wasserwerk-94658391.html
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

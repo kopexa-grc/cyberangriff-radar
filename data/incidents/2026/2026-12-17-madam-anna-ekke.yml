@@ -1,0 +1,37 @@
+id: 2026-12-17-madam-anna-ekke
+organization: madam-anna-ekke
+title:
+  de: "Restaurant warnt Gäste nach Angriff auf Reservierungsdienst Aleno"
+  en: "Restaurant warns guests after attack on reservation service Aleno"
+summary:
+  de: >-
+    Das Münchner Restaurant Madam Anna Ekke warnt vor Phishing-E-Mails in
+    seinem Namen, nachdem sein Reservierungsdienstleister Aleno Opfer eines
+    Cyberangriffs geworden ist.
+  en: >-
+    The Munich restaurant Madam Anna Ekke warns of phishing emails sent in its
+    name after its reservation provider Aleno fell victim to a cyberattack.
+disclosedOn: "2026-12-17"
+attackTypes: [supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die E-Mails fordern zu Vorabzahlungen für Reservierungen auf. Der
+      Hinweis trägt kein Datum; der Eintrag steht deshalb unter dem Tag, an
+      dem der Angriff auf Aleno bekannt wurde.
+    en: >-
+      The emails request advance payments for reservations. The notice is
+      undated; the record is therefore filed under the day on which the attack
+      on Aleno became known.
+related:
+  - organization: aleno
+    role: supplier
+sources:
+  - title: "Restaurant Neuhausen"
+    publisher: "Madam Anna Ekke"
+    url: https://www.madamannaekke.de/restaurant-neuhausen/
+    kind: organization
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

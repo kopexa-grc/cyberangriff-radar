@@ -1,0 +1,42 @@
+id: 2026-12-31-offgridtec
+organization: offgridtec
+title:
+  de: "Unbefugter Zugriff auf Shop und Kundendatenbank von Offgridtec"
+  en: "Unauthorized access to Offgridtec shop and customer database"
+summary:
+  de: >-
+    Die Offgridtec AG aus Eggenfelden, Händlerin für Photovoltaik und
+    Batteriespeicher, informierte ihre Kunden über einen Sicherheitsvorfall.
+    Borns Cyber-Security-News berichtete am 31. Dezember 2026 darüber. Vom 18.
+    bis 22. Dezember hatten Unbefugte Zugriff auf Shop und Kundendatenbank, am
+    21. Dezember wurden Kundendaten abgerufen.
+  en: >-
+    Offgridtec AG of Eggenfelden, a retailer of photovoltaic systems and
+    battery storage, informed its customers about a security incident. Borns
+    Cyber-Security-News reported on it on 31 December 2026. From 18 to 22
+    December, unauthorized parties had access to the shop and customer
+    database; customer data was retrieved on 21 December.
+disclosedOn: "2026-12-31"
+occurred:
+  from: "2026-12-18"
+  to: "2026-12-22"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      In den Protokollen fanden sich keine Hinweise auf einen massenhaften
+      Abruf. Da sie unvollständig sind, ist nicht bekannt, welche Kunden
+      betroffen sind; informiert wurden alle.
+    en: >-
+      The logs showed no signs of mass retrieval. As they are incomplete, it
+      is not known which customers are affected; all were informed.
+sources:
+  - title: "Sicherheits-News 31.12.2026: Offgridtec AG, ACP, sammel-box.de / Interzero, FIO Webmakler, Zoho, etc."
+    publisher: "Borns Cyber-Security-News"
+    url: https://borncity.eu/security/2026/12/31/sicherheits-news-31-12-2026-offgridtec-ag-acp-etc/
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

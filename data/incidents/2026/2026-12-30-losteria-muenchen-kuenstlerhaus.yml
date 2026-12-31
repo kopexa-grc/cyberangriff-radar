@@ -1,0 +1,41 @@
+id: 2026-12-30-losteria-muenchen-kuenstlerhaus
+organization: losteria-muenchen-kuenstlerhaus
+title:
+  de: "Restaurant informiert Kunden nach Angriff auf Newsletter-Dienst CleverReach"
+  en: "Restaurant informs customers after attack on newsletter service CleverReach"
+summary:
+  de: >-
+    Die L’Osteria am Künstlerhaus in München informierte nach einem Bericht
+    der tz vom 30. Dezember 2026 ihre Kunden über die Datenpanne bei ihrem
+    Dienstleister CleverReach. Unbefugte nutzten in der Nacht zum 22. Dezember
+    2026 eine bis dahin unbekannte Sicherheitslücke bei CleverReach aus und
+    griffen kurzzeitig auf einen Teil der Systeme zu.
+  en: >-
+    According to a report by tz of 30 December 2026, the L’Osteria restaurant
+    at the Künstlerhaus in Munich informed its customers about the data
+    incident at its service provider CleverReach. In the night leading to 22
+    December 2026, unauthorized parties exploited a previously unknown
+    vulnerability at CleverReach and briefly accessed part of its systems.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-22"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Welche Daten des Restaurants betroffen sind, nennt der Bericht nicht.
+    en: >-
+      The report does not state which of the restaurant's data is affected.
+related:
+  - organization: cleverreach
+    role: supplier
+sources:
+  - title: "Hackerangriff trifft Deutsches Museum und Tierpark Hellabrunn"
+    publisher: "tz"
+    url: https://www.tz.de/muenchen/hackerangriff-trifft-deutsches-museum-und-tierpark-hellabrunn-94659636.html
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

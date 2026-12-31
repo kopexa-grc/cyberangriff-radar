@@ -1,0 +1,48 @@
+id: 2026-12-18-jacobs-douwe-egberts
+organization: jacobs-douwe-egberts
+title:
+  de: "Kundendaten der Kaffeemarke Tassimo bei Dienstleister Yotpo heruntergeladen"
+  en: "Customer data of the coffee brand Tassimo downloaded at service provider Yotpo"
+summary:
+  de: >-
+    Jacobs Douwe Egberts informierte Kunden seiner Marke Tassimo in
+    Deutschland über einen Sicherheitsvorfall beim Dienstleister Yotpo. Borns
+    IT- und Windows-Blog berichtete am 18. Dezember 2026 darüber. Ein
+    Unbefugter griff auf ein internes System von Yotpo zu und lud Daten
+    herunter; der Tassimo-Shop selbst ist nicht betroffen.
+  en: >-
+    Jacobs Douwe Egberts informed customers of its brand Tassimo in Germany
+    about a security incident at the service provider Yotpo. Borns IT- und
+    Windows-Blog reported on it on 18 December 2026. An unauthorized party
+    accessed an internal system of Yotpo and downloaded data; the Tassimo shop
+    itself is not affected.
+disclosedOn: "2026-12-18"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Genannt werden Namen, E-Mail-Adressen und IP-Adressen; weitere
+      Datenarten sind möglich. Passwörter und Zahlungsdaten sind nicht
+      betroffen.
+    en: >-
+      Names, email addresses and IP addresses are mentioned; further types of
+      data are possible. Passwords and payment data are not affected.
+related:
+  - organization: yotpo
+    role: supplier
+sources:
+  - title: "Datensicherheitsvorfall bei einem externen Dienstleister"
+    publisher: "Tassimo"
+    url: https://www.tassimo.com/de/cp/aktuelles-mitteilungen
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Sicherheits-News zum 18.12.2026 - der helle Wahnsinn"
+    publisher: "Borns IT- und Windows-Blog"
+    url: https://borncity.com/blog/2026/12/18/sicherheits-news-zum-18-12-2026-der-helle-wahnsinn/
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

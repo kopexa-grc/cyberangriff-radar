@@ -1,0 +1,48 @@
+id: 2026-12-03-verkehrsverbund-vogtland
+organization: verkehrsverbund-vogtland
+title:
+  de: "Ticket-Apps im Vogtland nach Angriff auf Systemanbieter ausgefallen"
+  en: "Ticket apps in the Vogtland region down after attack on system provider"
+summary:
+  de: >-
+    Der Verkehrsverbund Vogtland meldete am 3. Dezember 2026, dass über seine
+    Ticket-Apps weder Fahrscheine gekauft noch angezeigt werden können. Er
+    selbst spricht von einer Störung beim Systemanbieter; Ursache ist laut
+    Freier Presse ein Cyberangriff auf diesen Anbieter. Zum Jahresende stellt
+    der Verbund den Vertrieb des Deutschlandtickets an Privatkunden ein.
+  en: >-
+    On 3 December 2026, the transport association Verkehrsverbund Vogtland
+    reported that tickets could be neither bought nor displayed through its
+    ticket apps. It speaks of a disruption at the system provider; according
+    to Freie Presse, the cause is a cyberattack on that provider. At the end
+    of the year the association is ending sales of the Deutschlandticket to
+    private customers.
+disclosedOn: "2026-12-03"
+attackTypes: [supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+related:
+  - organization: init-cloud-solutions
+    role: supplier
+sources:
+  - title: "Technische Störung beeinträchtigt Ticket-Apps im Vogtland"
+    publisher: "Verkehrsverbund Vogtland"
+    url: https://www.vogtlandauskunft.de/unternehmen/neuigkeiten/detailseite-news/news-technische-stoerung-beeintraechtigt-ticket-apps-im-vogtland
+    kind: organization
+    publishedOn: "2026-12-03"
+    accessedOn: "2026-12-31"
+  - title: "Nach Hackerangriff: Verkehrsverbund Vogtland stoppt Verkauf der Deutschlandtickets"
+    publisher: "Freie Presse"
+    url: https://www.freiepresse.de/vogtland/reichenbach/nach-hackerangriff-verkehrsverbund-vogtland-stoppt-verkauf-der-deutschlandtickets-artikel14522172
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-31"
+  - title: "IT-Sicherheitsvorfall mit Folgen: Verkehrsverbund kündigt sämtliche privaten Deutschlandticket-Abos"
+    publisher: "Deskmodder.de"
+    url: https://www.deskmodder.de/blog/2026/12/15/it-sicherheitsvorfall-mit-folgen-verkehrsverbund-kuendigt-saemtliche-privaten-deutschlandticket-abos/
+    kind: media
+    publishedOn: "2026-12-15"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

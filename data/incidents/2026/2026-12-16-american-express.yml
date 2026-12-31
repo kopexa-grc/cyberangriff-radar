@@ -1,0 +1,48 @@
+id: 2026-12-16-american-express
+organization: american-express
+title:
+  de: "Kundendaten von American Express bei Dienstleister EY betroffen"
+  en: "American Express customer data affected at service provider EY"
+summary:
+  de: >-
+    American Express informierte Kunden in Deutschland per Brief über einen
+    Sicherheitsvorfall beim Dienstleister Ernst & Young. Caschys Blog
+    berichtete am 16. Dezember 2026 darüber; das Schreiben ist auf den 14.
+    Dezember datiert. Ein Unbefugter hatte Zugriff auf Systeme von EY, in
+    denen Daten zur Aktualisierung von Kundenangaben lagen.
+  en: >-
+    American Express informed customers in Germany by letter about a security
+    incident at the service provider Ernst & Young. Caschys Blog reported on
+    it on 16 December 2026; the letter is dated 14 December. An unauthorized
+    party had access to systems of EY that held data for updating customer
+    details.
+disclosedOn: "2026-12-16"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen sind Name, Kontaktmöglichkeiten, Geburtsdatum oder Geburtsort
+      und die letzten fünf Ziffern der Kartennummer. Die Untersuchung läuft.
+      Wann der Zugriff stattfand und wie viele Menschen betroffen sind, nennt
+      das Schreiben nicht.
+    en: >-
+      Name, contact details, date or place of birth and the last five digits
+      of the card number are affected. The investigation is ongoing. The
+      letter does not state when the access took place or how many people are
+      affected.
+sources:
+  - title: "American Express informiert Kunden über Datenleck"
+    publisher: "Caschys Blog"
+    url: https://stadt-bremerhaven.de/american-express-informiert-kunden-ueber-datenleck/
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-31"
+  - title: "Sicherheits-News zum 16.12.2026 (Roller, Amex, etc.)"
+    publisher: "Borns IT- und Windows-Blog"
+    url: https://borncity.com/blog/2026/12/16/sicherheits-news-zum-16-12-2026-roller-amex-etc/
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

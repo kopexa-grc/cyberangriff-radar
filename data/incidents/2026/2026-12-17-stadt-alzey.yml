@@ -1,0 +1,41 @@
+id: 2026-12-17-stadt-alzey
+organization: stadt-alzey
+title:
+  de: "Gästedaten nach Angriff auf Buchungssystem von feratel möglicherweise betroffen"
+  en: "Guest data possibly affected after attack on feratel booking system"
+summary:
+  de: >-
+    Die Stadt Alzey warnte am 17. Dezember 2026 vor Phishing-Nachrichten,
+    nachdem der Dienstleister feratel sie über eine Cyberattacke auf einen
+    seiner Server informiert hatte. Feratel stellt das Buchungssystem der
+    Tourist-Information Alzeyer Land.
+  en: >-
+    On 17 December 2026, the town of Alzey warned of phishing messages after
+    the service provider feratel had informed it of a cyberattack on one of
+    its servers. Feratel provides the booking system of the tourist
+    information office Alzeyer Land.
+disclosedOn: "2026-12-17"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Stadt geht davon aus, dass bei Buchungen angegebene personenbezogene
+      Daten abgeflossen sind. Betrugsfälle mit Buchungsdaten der
+      Tourist-Information waren ihr nicht bekannt.
+    en: >-
+      The town assumes that personal data provided with bookings has flowed
+      out. It was not aware of any fraud cases using booking data of the
+      tourist information office.
+related:
+  - organization: feratel
+    role: supplier
+sources:
+  - title: "Sicherheitsvorfall bei Buchungssystem-Dienstleister: Stadt Alzey warnt vor Phishing-Nachrichten"
+    publisher: "Stadt Alzey"
+    url: https://www.alzey.de/rathaus-buergerservice/aktuelles-bekanntmachungen/aktuelles/2026/dezember/sicherheitsvorfall-bei-buchungssystem-dienstleister-stadt-alzey-warnt-vor-phishing-nachrichten/
+    kind: organization
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,48 @@
+id: 2026-12-20-koenig-appartement-sylt
+organization: koenig-appartement-sylt
+title:
+  de: "Gästedaten über Buchungssoftware vOffice ausgelesen"
+  en: "Guest data read out through booking software vOffice"
+summary:
+  de: >-
+    Die König Appartement | Sylt GmbH in Westerland informierte am 20.
+    Dezember 2026 Gäste über einen Sicherheitsvorfall bei ihrem Dienstleister
+    vOffice. Ein Angreifer las am 16. und 17. Dezember über eine
+    Sicherheitslücke Daten aus der Buchungssoftware aus. Das Unternehmen
+    erfuhr am 19. Dezember davon.
+  en: >-
+    On 20 December 2026, König Appartement | Sylt GmbH in Westerland informed
+    guests about a security incident at its service provider vOffice. On 16
+    and 17 December, an attacker used a vulnerability to read data from the
+    booking software. The company learned of it on 19 December.
+disclosedOn: "2026-12-20"
+occurred:
+  from: "2026-12-16"
+  to: "2026-12-17"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind Buchungen mit Anreise ab dem 17. Dezember 2026 mit Name,
+      Land, E-Mail-Adresse, Telefonnummer, Reisedaten, Preis und Wohnung; auch
+      Mitreisende können betroffen sein. Bank- und Zahlungsdaten wurden nach
+      Angaben des Anbieters nicht ausgelesen.
+    en: >-
+      Bookings with arrival from 17 December 2026 are affected, with name,
+      country, email address, phone number, travel dates, price and apartment;
+      fellow travellers may also be affected. According to the provider, bank
+      and payment data was not read out.
+related:
+  - organization: voffice
+    role: supplier
+sources:
+  - title: "Wichtiger Sicherheitshinweis zu Ihrer Buchung bei König Appartement Sylt"
+    publisher: "König Appartement | Sylt GmbH"
+    url: https://www.koenig-sylt.de/urlaub/wp-content/uploads/2026/12/Wichtiger-Sicherheitshinweis-zu-Ihrer-Buchung-bei-Koenig-Appartement-Sylt.pdf
+    kind: organization
+    publishedOn: "2026-12-20"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

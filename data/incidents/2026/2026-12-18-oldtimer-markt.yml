@@ -1,0 +1,44 @@
+id: 2026-12-18-oldtimer-markt
+organization: oldtimer-markt
+title:
+  de: "Daten aus dem Online-Shop von OLDTIMER MARKT abgegriffen"
+  en: "Data taken from the OLDTIMER MARKT online shop"
+summary:
+  de: >-
+    Der Online-Shop der Zeitschrift OLDTIMER MARKT wurde am 17. Dezember 2026
+    angegriffen. Borns IT- und Windows-Blog berichtete in seinem Sammelbeitrag
+    vom 18. Dezember darüber. Über ein eingeschleustes Schadprogramm konnte
+    ein Unbefugter die Datenbank abfragen; die Betreiber schalteten den Shop
+    noch am selben Tag ab.
+  en: >-
+    The online shop of the magazine OLDTIMER MARKT was attacked on 17 December
+    2026. Borns IT- und Windows-Blog reported on it in its round-up of 18
+    December. By means of planted malware, an unauthorized party was able to
+    query the database; the operators shut down the shop on the same day.
+disclosedOn: "2026-12-18"
+occurred:
+  from: "2026-12-17"
+attackTypes: [data-breach, malware]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der Angreifer suchte laut der Mitteilung gezielt nach Bank-, Zahlungs-
+      und Bestelldaten und fragte solche Daten ab. Betroffen sein können auch
+      Namen, Kontaktdaten, IBAN und verschlüsselt gespeicherte Passwörter
+      sowie Zugänge zu den Kleinanzeigen.
+    en: >-
+      According to the notice, the attacker specifically searched for and
+      queried bank, payment and order data. Names, contact data, IBANs and
+      passwords stored in encrypted form, as well as accounts for the
+      classified ads, may also be affected.
+sources:
+  - title: "Sicherheits-News zum 18.12.2026 - der helle Wahnsinn"
+    publisher: "Borns IT- und Windows-Blog"
+    url: https://borncity.com/blog/2026/12/18/sicherheits-news-zum-18-12-2026-der-helle-wahnsinn/
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

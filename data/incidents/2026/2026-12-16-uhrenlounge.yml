@@ -1,0 +1,49 @@
+id: 2026-12-16-uhrenlounge
+organization: uhrenlounge
+title:
+  de: "Kundendaten von Uhrenlounge.de in großem Umfang abgerufen"
+  en: "Customer data of Uhrenlounge.de retrieved on a large scale"
+summary:
+  de: >-
+    Der Uhren- und Schmuckhändler Uhrenlounge.de der Aika Juweliere GmbH
+    informierte mit Stand vom 16. Dezember 2026 über einen Datenschutzvorfall.
+    Am 8. Dezember stellte er einen Angriff auf seine IT fest, am 14.
+    Dezember, dass Kundendaten in großem Umfang aus der Datenbank abgerufen
+    wurden. Das Unternehmen erstattete Strafanzeige und informierte die
+    Datenschutzaufsicht.
+  en: >-
+    With a notice as of 16 December 2026, the watch and jewellery retailer
+    Uhrenlounge.de, run by Aika Juweliere GmbH, gave notice of a data
+    protection incident. On 8 December it detected an attack on its IT, and on
+    14 December that customer data had been retrieved from the database on a
+    large scale. The company filed a criminal complaint and informed the data
+    protection authority.
+disclosedOn: "2026-12-16"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind je nach Person Bestellinformationen und verkürzte
+      Kreditkartennummern, bei einem Teil auch IBAN und Angaben aus
+      Überweisungen. Vollständige Kreditkartennummern speichert das
+      Unternehmen nicht.
+    en: >-
+      Depending on the person, order information and truncated credit card
+      numbers are affected, and for some also IBANs and bank transfer details.
+      The company does not store full credit card numbers.
+sources:
+  - title: "Information zum Datenschutzvorfall bei Uhrenlounge.de"
+    publisher: "Uhrenlounge.de"
+    url: https://www.uhrenlounge.de/sicherheitsinformation
+    kind: organization
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-31"
+  - title: "Sicherheits-News zum 18.12.2026 - der helle Wahnsinn"
+    publisher: "Borns IT- und Windows-Blog"
+    url: https://borncity.com/blog/2026/12/18/sicherheits-news-zum-18-12-2026-der-helle-wahnsinn/
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

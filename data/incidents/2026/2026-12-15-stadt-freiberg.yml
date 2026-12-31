@@ -1,0 +1,41 @@
+id: 2026-12-15-stadt-freiberg
+organization: stadt-freiberg
+title:
+  de: "Gästedaten nach Angriff auf Buchungssystem von feratel möglicherweise betroffen"
+  en: "Guest data possibly affected after attack on feratel booking system"
+summary:
+  de: >-
+    Die Stadt Freiberg in Sachsen informierte am 15. Dezember 2026 über einen
+    Cyberangriff auf feratel, den Anbieter ihres Buchungssystems. Buchungen
+    über feratel auf der Website der Stadt waren zu diesem Zeitpunkt nicht
+    möglich.
+  en: >-
+    On 15 December 2026, the town of Freiberg in Saxony gave notice of a
+    cyberattack on feratel, the provider of its booking system. Bookings
+    through feratel on the town's website were not possible at that time.
+disclosedOn: "2026-12-15"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen sein könnten nach Angaben der Stadt Daten aus Buchungen von
+      Führungen und Unterkünften sowie aus dem Online-Shop. Welche Daten es
+      sind, stand noch nicht fest.
+    en: >-
+      According to the town, data from bookings of tours and accommodation and
+      from the online shop could be affected. Which data is involved had not
+      been determined.
+related:
+  - organization: feratel
+    role: supplier
+sources:
+  - title: "Tourist-Info: Cyber-Angriff auf Buchungssoftware Feratel"
+    publisher: "Stadt Freiberg"
+    url: https://www.freiberg.de/stadt-und-buerger/aktuelles/neuigkeiten/tourist-info-cyber-angriff-auf-buchungssoftware-feratel
+    kind: organization
+    publishedOn: "2026-12-15"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

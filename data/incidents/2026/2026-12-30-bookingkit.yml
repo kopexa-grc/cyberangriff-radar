@@ -1,0 +1,43 @@
+id: 2026-12-30-bookingkit
+organization: bookingkit
+title:
+  de: "Automatisierter Cyberangriff auf Buchungssoftware bookingkit"
+  en: "Automated cyberattack on booking software bookingkit"
+summary:
+  de: >-
+    Die bookingkit GmbH aus Berlin, Anbieterin von Buchungssoftware für
+    Freizeitangebote, war Ziel eines automatisierten Cyberangriffs. Das geht
+    aus einer Kundenmitteilung des Anbieters TimeRide hervor, über die Borns
+    Cyber-Security-News am 30. Dezember 2026 berichtete. Unbekannte
+    verschafften sich unter anderem über kurzlebige Zugriffstoken Zugang zu
+    Daten.
+  en: >-
+    bookingkit GmbH of Berlin, a provider of booking software for leisure
+    activities, was the target of an automated cyberattack. This emerges from
+    a customer notice by the operator TimeRide, on which Borns
+    Cyber-Security-News reported on 30 December 2026. Unknown parties gained
+    access to data, among other things by means of short-lived access tokens.
+disclosedOn: "2026-12-30"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Zahlungsdaten sind laut bookingkit nicht betroffen. Der Betrieb läuft
+      demnach seit dem 17. Dezember stabil, die genutzten Zugangswege sind
+      geschlossen. Belegt ist der Zugriff auf Bestelldaten von TimeRide.
+    en: >-
+      According to bookingkit, payment data is not affected. Operations have
+      been stable since 17 December and the access paths used have been
+      closed. Access to order data of TimeRide is documented.
+related:
+  - organization: timeride
+    role: customer
+sources:
+  - title: "Sicherheits-News 30.12.2026: DKV Mobility, Datasport, TimeRide / bookingkit, Starfinanz/CleverReach, Aldi etc."
+    publisher: "Borns Cyber-Security-News"
+    url: https://borncity.eu/security/2026/12/30/sicherheits-news-sammelbeitrag-zum-30-12-2026/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,49 @@
+id: 2026-12-11-stadtwerke-rheinfelden
+organization: stadtwerke-rheinfelden
+title:
+  de: "Stadtwerke Rheinfelden nach Vorfall bei IT-Dienstleister ohne Zugriff auf Kundendaten"
+  en: "Stadtwerke Rheinfelden without access to customer data after incident at IT provider"
+summary:
+  de: >-
+    Die Stadtwerke Rheinfelden (Baden) teilten am 11. Dezember 2026 mit, dass
+    ihr IT-Dienstleister TELEDATA nach einem Sicherheitsvorfall Systeme vom
+    Netz genommen hat. Die Stadtwerke konnten deshalb nicht auf Kundendateien
+    zugreifen und meldeten den Vorfall der Aufsichtsbehörde.
+  en: >-
+    On 11 December 2026, the municipal utility Stadtwerke Rheinfelden (Baden)
+    announced that its IT provider TELEDATA had taken systems offline after a
+    security incident. The utility was therefore unable to access customer
+    files and reported the incident to the supervisory authority.
+disclosedOn: "2026-12-11"
+attackTypes: [supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: false
+  operationsDisrupted: true
+  note:
+    de: >-
+      Am 17. Dezember gaben die Stadtwerke Entwarnung: Nach einer Prüfung gab
+      es keine unbefugten Zugriffe auf Kundendaten und keinen Abfluss. Alle
+      Systeme laufen wieder.
+    en: >-
+      On 17 December the utility gave the all-clear: a review found no
+      unauthorized access to customer data and no outflow. All systems are
+      running again.
+related:
+  - organization: teledata-it
+    role: supplier
+sources:
+  - title: "IT-Dienstleister der Stadtwerke von Sicherheitsvorfall betroffen"
+    publisher: "Stadtwerke Rheinfelden"
+    url: https://www.stadtwerke-rheinfelden.de/Nachrichten/Nachricht?view=publish&item=article&id=1062
+    kind: organization
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-31"
+  - title: "Entwarnung nach Sicherheitsvorfall"
+    publisher: "Stadtwerke Rheinfelden"
+    url: https://www.stadtwerke-rheinfelden.de/Nachrichten/Nachricht?view=publish&item=article&id=1063
+    kind: organization
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

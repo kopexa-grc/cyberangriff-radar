@@ -1,0 +1,41 @@
+id: 2026-12-18-gate-to-the-games
+organization: gate-to-the-games
+title:
+  de: "Kundendatenbank von Gate to the Games abgefragt und Zahlungsformular gefälscht"
+  en: "Gate to the Games customer database queried and payment form faked"
+summary:
+  de: >-
+    Der Spielehändler Gate to the Games setzte nach einem Sicherheitsvorfall
+    in seinem Online-Shop alle Kundenpasswörter zurück. Borns IT- und
+    Windows-Blog gab die Mitteilung am 18. Dezember 2026 wieder. Unbefugte
+    fragten die Kundendatenbank ab; außerdem konnte ein gefälschtes Formular
+    vom 4. November bis zum 15. Dezember 2026 Kartendaten abfangen.
+  en: >-
+    The games retailer Gate to the Games reset all customer passwords after a
+    security incident in its online shop. Borns IT- und Windows-Blog
+    reproduced the notice on 18 December 2026. Unauthorized parties queried
+    the customer database; in addition, a fake form was able to capture card
+    data from 4 November to 15 December 2026.
+disclosedOn: "2026-12-18"
+occurred:
+  from: "2026-11-04"
+  to: "2026-12-15"
+attackTypes: [data-breach, malware]
+status: reported
+impact:
+  note:
+    de: >-
+      Zugänglich waren Namen, Anschriften, E-Mail-Adressen, Telefonnummern,
+      Bestelldaten und Passwort-Prüfwerte. Welche Daten kopiert wurden, ist
+      offen.
+    en: >-
+      Names, addresses, email addresses, phone numbers, order data and
+      password hashes were accessible. Which data was copied is unknown.
+sources:
+  - title: "Sicherheits-News zum 18.12.2026 - der helle Wahnsinn"
+    publisher: "Borns IT- und Windows-Blog"
+    url: https://borncity.com/blog/2026/12/18/sicherheits-news-zum-18-12-2026-der-helle-wahnsinn/
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

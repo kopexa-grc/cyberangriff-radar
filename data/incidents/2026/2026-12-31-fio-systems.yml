@@ -1,0 +1,50 @@
+id: 2026-12-31-fio-systems
+organization: fio-systems
+title:
+  de: "Technische Dateien der Maklersoftware FIO Webmakler abgerufen"
+  en: "Technical files of the estate agent software FIO Webmakler retrieved"
+summary:
+  de: >-
+    Die FIO SYSTEMS AG aus Leipzig informierte über einen unbefugten Zugriff
+    auf ihre Maklersoftware FIO Webmakler. Borns Cyber-Security-News
+    berichtete am 31. Dezember 2026 darüber. Am 21. und 22. Dezember rief ein
+    Unbefugter über Links auf Bilder und Dokumente in Immobilienexposés
+    technische Dateien ab. Das Unternehmen bemerkte dies am 28. Dezember und
+    schloss die Schwachstellen am selben Tag.
+  en: >-
+    FIO SYSTEMS AG of Leipzig gave notice of unauthorized access to its estate
+    agent software FIO Webmakler. Borns Cyber-Security-News reported on it on
+    31 December 2026. On 21 and 22 December, an unauthorized party retrieved
+    technical files through links to images and documents in property
+    listings. The company noticed this on 28 December and closed the
+    vulnerabilities on the same day.
+disclosedOn: "2026-12-31"
+occurred:
+  from: "2026-12-21"
+  to: "2026-12-22"
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind Konfigurationsdateien mit Zugangsdaten zu internen, nicht
+      aus dem Internet erreichbaren Systemen sowie Bilder, Dokumente und
+      Ansprechpartnerdaten aus Nordrhein-Westfalen und Bayern für das
+      Sparkassen-Immobilienportal. Die Datenbanken sind nach aktuellem Stand
+      nicht betroffen.
+    en: >-
+      Affected are configuration files with credentials for internal systems
+      that cannot be reached from the internet, as well as images, documents
+      and contact person data from North Rhine-Westphalia and Bavaria for the
+      savings banks' property portal. The databases are not affected as far as
+      currently known.
+sources:
+  - title: "Sicherheits-News 31.12.2026: Offgridtec AG, ACP, sammel-box.de / Interzero, FIO Webmakler, Zoho, etc."
+    publisher: "Borns Cyber-Security-News"
+    url: https://borncity.eu/security/2026/12/31/sicherheits-news-31-12-2026-offgridtec-ag-acp-etc/
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

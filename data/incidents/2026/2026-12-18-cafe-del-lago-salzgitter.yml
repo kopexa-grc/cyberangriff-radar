@@ -1,0 +1,42 @@
+id: 2026-12-18-cafe-del-lago-salzgitter
+organization: cafe-del-lago-salzgitter
+title:
+  de: "Restaurant warnt Gäste nach Angriff auf Reservierungsdienst Aleno"
+  en: "Restaurant warns guests after attack on reservation service Aleno"
+summary:
+  de: >-
+    Das Café del Lago in Salzgitter informierte Gäste, dass sein
+    Reservierungssystem der Firma Aleno Opfer eines Sicherheitsvorfalls wurde.
+    regionalHeute.de berichtete am 18. Dezember 2026 darüber.
+  en: >-
+    Café del Lago in Salzgitter informed guests that its reservation system by
+    the company Aleno had been hit by a security incident. regionalHeute.de
+    reported on it on 18 December 2026.
+disclosedOn: "2026-12-18"
+attackTypes: [supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Das Café versendet nach eigenen Angaben keine Zahlungsaufforderungen zu
+      Reservierungen. Bestehende Reservierungen sind nicht betroffen.
+    en: >-
+      The café states that it does not send payment requests for reservations.
+      Existing reservations are not affected.
+related:
+  - organization: aleno
+    role: supplier
+sources:
+  - title: "Restaurant in Salzgitter am Salzgittersee"
+    publisher: "Café del Lago"
+    url: https://www.cafedellago.de/
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Kundendaten von Hackern abgegriffen: Restaurants in der Region betroffen"
+    publisher: "regionalHeute.de"
+    url: https://regionalheute.de/kundendaten-von-hackern-abgegriffen-restaurants-in-der-region-betroffen-braunschweig-salzgitter-1797583753/
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

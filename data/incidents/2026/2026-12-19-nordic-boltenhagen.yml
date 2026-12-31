@@ -1,0 +1,45 @@
+id: 2026-12-19-nordic-boltenhagen
+organization: nordic-boltenhagen
+title:
+  de: "Gästedaten über Buchungssoftware vOffice ausgelesen"
+  en: "Guest data read out through booking software vOffice"
+summary:
+  de: >-
+    Die Nordic GmbH in Boltenhagen, Vermittlerin von Ferienunterkünften,
+    informierte ab dem 19. Dezember 2026 Gäste über einen Sicherheitsvorfall
+    beim Buchungssoftware-Anbieter vOffice. Ein Unbekannter verschaffte sich
+    über eine Schwachstelle Zugriff auf Daten; die Lücke ist geschlossen.
+  en: >-
+    From 19 December 2026, Nordic GmbH in Boltenhagen, an agency for holiday
+    accommodation, informed guests about a security incident at the booking
+    software provider vOffice. An unknown party gained access to data through
+    a vulnerability; the gap has been closed.
+disclosedOn: "2026-12-19"
+occurred:
+  from: "2026-12-16"
+  to: "2026-12-17"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Ausgelesen wurden Kontaktdaten sowie Reisedaten, Preis, Status, Portal
+      und Mietobjekt aktueller und künftiger Buchungen. Wohnanschriften, Bank-
+      und Zahlungsdaten, Ausweisdaten und Notizfelder sind nicht betroffen.
+    en: >-
+      Contact data as well as travel dates, price, status, portal and rental
+      property of current and future bookings were read out. Home addresses,
+      bank and payment data, ID data and notes fields are not affected.
+related:
+  - organization: voffice
+    role: supplier
+sources:
+  - title: "Wichtiger Sicherheitshinweis"
+    publisher: "Nordic GmbH"
+    url: https://www.boltenhagen.com/kontakt/sicherheitshinweis
+    kind: organization
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

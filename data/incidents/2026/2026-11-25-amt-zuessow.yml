@@ -1,0 +1,46 @@
+id: 2026-11-25-amt-zuessow
+organization: amt-zuessow
+title:
+  de: "Internetseite des Amtes Züssow nach Hackerangriff nicht erreichbar"
+  en: "Website of Amt Züssow unreachable after hacker attack"
+summary:
+  de: >-
+    Das Amt Züssow in Vorpommern nahm nach einem versuchten Hackerangriff
+    seine Server vorsorglich vom Netz. Der Nordkurier berichtete am 25.
+    November 2026 darüber. Intern konnte weitergearbeitet werden, über das
+    Internet war das Amt nicht erreichbar.
+  en: >-
+    The local authority Amt Züssow in Western Pomerania took its servers
+    offline as a precaution after an attempted hacker attack. Nordkurier
+    reported on it on 25 November 2026. Internal work could continue, but the
+    authority could not be reached through the internet.
+disclosedOn: "2026-11-25"
+attackTypes: [supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Security-Insider nennt das Amt als betroffenen Kunden des Dienstleisters
+      Planet IC.
+    en: >-
+      Security-Insider names the authority as an affected customer of the
+      service provider Planet IC.
+related:
+  - organization: planet-ic
+    role: supplier
+sources:
+  - title: "Internetseite des Amtes wegen Hacker-Angriff nicht erreichbar"
+    publisher: "Nordkurier"
+    url: https://www.nordkurier.de/regional/anklam/zuessow/internetseite-des-amtes-wegen-hacker-angriff-nicht-erreichbar-5036799
+    kind: media
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-31"
+  - title: "Cyberangriff auf Planet IC: Viele Kunden-Websites offline"
+    publisher: "Security-Insider"
+    url: https://www.security-insider.de/cyberangriff-planet-ic-kunden-websites-offline-wemag-datenabfluss-a-a12ee7057dc60704e62f5d5203418ffd/
+    kind: media
+    publishedOn: "2026-11-27"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

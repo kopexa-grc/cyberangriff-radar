@@ -1,0 +1,45 @@
+id: 2026-12-02-wuppertaler-stadtwerke
+organization: wuppertaler-stadtwerke
+title:
+  de: "WSW move App nach Vorfall bei Dienstleister nicht verfügbar"
+  en: "WSW move app unavailable after incident at service provider"
+summary:
+  de: >-
+    Die App WSW move der Wuppertaler Stadtwerke war nach einem
+    IT-Sicherheitsvorfall bei der INIT Cloud Solutions GmbH nicht nutzbar. Das
+    bestätigten die Stadtwerke; die Campuszeitung blickfeld berichtete am 2.
+    Dezember 2026 darüber. Inzwischen sind die wichtigsten Funktionen wieder
+    verfügbar.
+  en: >-
+    The WSW move app of the Wuppertal municipal utility was unusable after an
+    IT security incident at INIT Cloud Solutions GmbH. The utility confirmed
+    this; the campus newspaper blickfeld reported on it on 2 December 2026.
+    The most important functions are now available again.
+disclosedOn: "2026-12-02"
+attackTypes: [supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Anhaltspunkte für einen Abfluss personenbezogener Daten lagen den
+      Stadtwerken nicht vor.
+    en: >-
+      The utility had no indications of an outflow of personal data.
+related:
+  - organization: init-cloud-solutions
+    role: supplier
+sources:
+  - title: "IT-Sicherheitsvorfall bei Dienstleister - WSW move App weiterhin nicht verfügbar"
+    publisher: "Wuppertaler Stadtwerke"
+    url: https://www.wsw-online.de/ueber-uns/presse/pressemitteilungen/pressemeldung/meldung/it-sicherheitsvorfall-bei-dienstleister-wsw-move-app-weiterhin-nicht-verfuegbar/
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Nach IT-Sicherheitsvorfall: WSW move App weiterhin nicht verfügbar"
+    publisher: "blickfeld"
+    url: https://www.blickfeld-wuppertal.de/imtal/nach-it-sicherheitsvorfall-wsw-move-app-weiterhin-nicht-verfuegbar
+    kind: media
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

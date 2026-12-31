@@ -1,0 +1,44 @@
+id: 2026-12-16-stadt-ravensburg
+organization: stadt-ravensburg
+title:
+  de: "Gästedaten nach Angriff auf Buchungssystem von feratel möglicherweise betroffen"
+  en: "Guest data possibly affected after attack on feratel booking system"
+summary:
+  de: >-
+    Die Stadt Ravensburg teilte am 16. Dezember 2026 mit, dass ihr
+    Dienstleister feratel sie über einen Sicherheitsvorfall informiert hat.
+    Unbefugte griffen vom 9. bis 13. Dezember über eine Sicherheitslücke in
+    Microsoft Internet Information Services auf Systeme von feratel zu. Die IT
+    der Stadt selbst ist nach ihren Angaben nicht betroffen.
+  en: >-
+    On 16 December 2026, the city of Ravensburg announced that its service
+    provider feratel had informed it of a security incident. From 9 to 13
+    December, unauthorized parties accessed systems of feratel through a
+    vulnerability in Microsoft Internet Information Services. The city's own
+    IT is not affected, according to the city.
+disclosedOn: "2026-12-16"
+occurred:
+  from: "2026-12-09"
+  to: "2026-12-13"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Der Vorfall betrifft die Systeme für den Erlebnis-Shop mit Führungen und
+      Museumsveranstaltungen, den Souvenir-Shop und Unterkunftsbuchungen.
+    en: >-
+      The incident concerns the systems for the experience shop with tours and
+      museum events, the souvenir shop and accommodation bookings.
+related:
+  - organization: feratel
+    role: supplier
+sources:
+  - title: "Wichtige Information zur Datensicherheit in unseren Buchungssystemen"
+    publisher: "Stadt Ravensburg"
+    url: https://www.ravensburg.de/rv/aktuelles/2026/wichtige-information-zur-datensicherheit-in-unseren-buchungssystemen.php
+    kind: organization
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

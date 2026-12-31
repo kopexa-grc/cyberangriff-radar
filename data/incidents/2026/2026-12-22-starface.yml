@@ -44,7 +44,10 @@ impact:
       Anruferlisten, und nennt vereinzelte Anrufe an 0800-Nummern, finanzielle
       Schäden waren bis dahin nicht gemeldet. Laut heise online lässt sich
       nicht ausschließen, dass weitere Zugangsdaten und Daten offengelegt
-      wurden. Eine CVE-Nummer nennen die Quellen nicht.
+      wurden. Eine CVE-Nummer nennen die Quellen nicht. Laut Kreisbote
+      installierten Angreifer auf Anlagen im Landkreis Starnberg Schadsoftware
+      und Hintertüren. Starface stellt seinen Partnern nach eigenen Angaben
+      Module bereit, die bekannte Schadsoftware entfernen.
     en: >-
       The statement on Starface's website names neither the number of
       affected systems nor affected data. According to Born, the vendor says
@@ -53,13 +56,25 @@ impact:
       isolated calls to 0800 numbers, with no financial damage reported up to
       then. According to heise online, it cannot be ruled out that further
       credentials and data were exposed. The sources name no CVE number.
+      According to Kreisbote, attackers installed malware and backdoors on
+      systems in the district of Starnberg. Starface states that it provides
+      its partners with modules that remove known malware.
+related:
+  - organization: gemeinde-poecking
+    role: customer
+  - organization: gemeinde-tutzing
+    role: customer
+  - organization: gemeinde-berg-starnberger-see
+    role: customer
+  - organization: wasserwerk-starnberg
+    role: customer
 sources:
   - title: "Sicherheitsvorfall bei STARFACE Telefonanlagen"
     publisher: Starface
     url: https://starface.com/sicherheitsvorfall-bei-starface-telefonanlagen/
     kind: organization
     publishedOn: "2026-12-23"
-    accessedOn: "2026-12-25"
+    accessedOn: "2026-12-31"
   - title: "Jetzt handeln! Angriffe auf Starface-Telefonanlagen"
     publisher: heise online
     url: https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html
@@ -71,5 +86,11 @@ sources:
     kind: media
     publishedOn: "2026-12-23"
     accessedOn: "2026-12-23"
+  - title: "Starface-Telefonanlagen: Hackerangriffe auf Rathäuser und Wasserwerk"
+    publisher: Kreisbote
+    url: https://www.kreisbote.de/lokales/starnberg/starface-telefonanlagen-hackerangriffe-auf-rathaeuser-und-wasserwerk-94658391.html
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
 blog: starface-telefonanlage-angriffe-erste-hilfe
-reviewedAt: "2026-12-25"
+reviewedAt: "2026-12-31"

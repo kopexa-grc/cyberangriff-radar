@@ -1,0 +1,43 @@
+id: 2026-12-08-stadt-kehl
+organization: stadt-kehl
+title:
+  de: "Daten von Freibadgästen aus Kehl bei Ticketdienstleister Axess abgeflossen"
+  en: "Data of Kehl outdoor pool guests taken at ticketing provider Axess"
+summary:
+  de: >-
+    Die Stadt Kehl teilte am 8. Dezember 2026 mit, dass beim Dienstleister
+    Axess Daten aus dem Webshop des Freibads Auenheim abgeflossen sind.
+    Betroffen sind Badegäste, die ein Konto zum Buchen von Tickets angelegt
+    hatten.
+  en: >-
+    On 8 December 2026, the town of Kehl announced that data from the web shop
+    of the Auenheim outdoor pool had flowed out at the service provider Axess.
+    Guests who had created an account to book tickets are affected.
+disclosedOn: "2026-12-08"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Abgeflossen sind rund 51.000 Datensätze, davon rund 6.500 mit
+      personenbezogenen Daten: Anrede, Name und Geburtsdatum, teils
+      E-Mail-Adresse und Telefonnummer. Bank- und Zahlungsdaten sind nach
+      damaligem Stand nicht betroffen.
+    en: >-
+      About 51,000 records flowed out, about 6,500 of them with personal data:
+      form of address, name and date of birth, in some cases email address and
+      phone number. Bank and payment data is not affected as far as known at
+      the time.
+related:
+  - organization: axess
+    role: supplier
+sources:
+  - title: "Datenleck bei Axess: Mehrere Tausend Freibadgäste betroffen"
+    publisher: "Stadt Kehl"
+    url: https://www.kehl.de/datenleck+bei+axess
+    kind: organization
+    publishedOn: "2026-12-08"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"
