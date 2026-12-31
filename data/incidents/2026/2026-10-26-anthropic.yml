@@ -1,0 +1,70 @@
+id: 2026-10-26-anthropic
+organization: anthropic
+title:
+  de: "Zugriff auf Vertriebs-, Personal- und IT-Systeme von Anthropic"
+  en: "Access to sales, HR and IT systems at Anthropic"
+summary:
+  de: >-
+    Mitarbeiter des Sicherheits-Start-ups Cathedral gelangten mithilfe von
+    KI-Agenten in interne Systeme des KI-Unternehmens Anthropic. Darüber
+    berichtete die Washington Post am 26. Oktober 2026. Der Weg führte über
+    Geschäftssoftware von Drittanbietern. Anthropic bestätigte laut The
+    Decoder den Zugriff auf eine begrenzte Zahl von Vertriebs-, Personal-
+    und IT-Systemen, darunter Kontaktdaten einiger Kunden und Partner sowie
+    einfache Kontodaten. Unterhaltungen mit Claude, Quellcode und
+    Modellgewichte waren nach Angaben des Unternehmens nicht betroffen.
+  en: >-
+    Staff of the security start-up Cathedral used AI agents to get into
+    internal systems of the AI company Anthropic, the Washington Post
+    reported on 26 October 2026. The route led through third-party business
+    software. According to The Decoder, Anthropic confirmed access to a
+    limited set of sales, HR and IT systems, including contact details of
+    some customers and partners and basic account data. The company says
+    conversations with Claude, source code and model weights were not
+    affected.
+disclosedOn: "2026-10-26"
+attackTypes: [unauthorized-access, data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Cathedral handelte im Rahmen des Bug-Bounty-Programms von Anthropic;
+      laut Anthropic verstieß das Vorgehen gegen dessen Regeln, Cathedral
+      widerspricht. Dauer und Umfang sind strittig: Cathedral nennt weniger
+      als zwölf Stunden und auch Gesprächsprotokolle, Gehaltsdaten und
+      Slack-Nachrichten, Anthropic spricht von mehreren Tagen. Anfang November
+      informierte Anthropic Kunden per E-Mail über den Zugriff eines nicht
+      genannten Sicherheitsunternehmens; dieses habe schriftlich bestätigt,
+      die Daten gelöscht zu haben. Eine Zahl der Betroffenen ist nicht
+      bekannt.
+    en: >-
+      Cathedral was acting under Anthropic's bug bounty programme; Anthropic
+      says the approach broke its rules, which Cathedral disputes. Duration
+      and scope are contested: Cathedral cites less than twelve hours and also
+      meeting transcripts, salary data and Slack messages, while Anthropic
+      speaks of several days. In early November, Anthropic emailed customers
+      about access by an unnamed security company, which it said had certified
+      in writing that it had deleted the data. No number of people affected is
+      known.
+sources:
+  - title: "How an AI start-up founded by ex-DOGE staffers broke into Anthropic"
+    publisher: "The Washington Post"
+    url: https://washingtonpost.com/technology/2026/10/26/researchers-cybersecurity-start-up-cathedral-got-inside-anthropic/
+    kind: media
+    publishedOn: "2026-10-26"
+    accessedOn: "2026-12-31"
+  - title: "AI agents hacked Anthropic, maker of arguably the most capable AI models for cyberdefense"
+    publisher: "The Decoder"
+    url: https://the-decoder.com/ai-agents-hacked-anthropic-maker-of-arguably-the-most-capable-ai-models-for-cyberdefense/
+    kind: media
+    publishedOn: "2026-10-28"
+    accessedOn: "2026-12-31"
+  - title: "Anthropic's Breach Notice Email: What It Says"
+    publisher: "CellCog"
+    url: https://cellcog.ai/blog/anthropic-breach-notice-email/
+    kind: media
+    publishedOn: "2026-11-08"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"
