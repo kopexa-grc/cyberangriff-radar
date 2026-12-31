@@ -23,6 +23,7 @@ script, **browser** needs a browser.
 | [BleepingComputer](https://www.bleepingcomputer.com/feed/) | Companies, ransomware, data theft | feed |
 | [The Record](https://therecord.media/feed) | Authorities, governments, critical infrastructure | feed |
 | [SecurityWeek](https://www.securityweek.com/feed/) | Companies, US filings | feed |
+| [The Hacker News](https://feeds.feedburner.com/TheHackersNews) | Technology companies, software supply chain; mostly summarizes other reports, so open the original it links; many entries are vulnerabilities without a victim | feed |
 | [TechCrunch Security](https://techcrunch.com/category/security/feed/) | Technology companies | feed |
 | [The Register](https://www.theregister.com/security/headlines.atom) | UK and US companies, public sector | feed |
 | [DataBreaches.net](https://databreaches.net/feed/) | Data breaches, healthcare, schools | feed |
