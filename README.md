@@ -64,8 +64,10 @@ npm test
 ## Counting rules
 
 - One attack is one record, however many reports exist.
-- An attack through a supplier is recorded for the supplier; affected customers
-  are listed under `related`.
+- An attack through a supplier is a supply chain attack: the supplier has a
+  record, and affected customers in Germany, Austria, Switzerland and
+  Liechtenstein usually have their own. Customers elsewhere are mostly listed
+  under `related`.
 - Subsidiaries are separate organizations with a `parent`, so counts stay
   separate and can still be totalled per group.
 - The year of an incident is the year it became public (`disclosedOn`).
