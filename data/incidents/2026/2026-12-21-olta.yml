@@ -1,0 +1,44 @@
+id: 2026-12-21-olta
+organization: olta
+title:
+  de: "Kundendateien beim Factoring-Anbieter OLTA abgeflossen"
+  en: "Customer files leaked at factoring provider OLTA"
+summary:
+  de: >-
+    Beim japanischen Factoring-Anbieter OLTA griffen Unbefugte am 19. und
+    20. Dezember 2026 auf einen Dateispeicher zu und entwendeten Dateien.
+    Das Unternehmen sperrte den Zugang am 21. Dezember und informierte am
+    selben Tag die Öffentlichkeit. Laut dritter Mitteilung vom 23.
+    Dezember sind 27.165 Kunden betroffen, meist mit ihrer E-Mail-Adresse.
+  en: >-
+    Unauthorized parties accessed a file store at Japanese factoring
+    provider OLTA on 19 and 20 December 2026 and took files. The company
+    cut off the access on 21 December and informed the public the same
+    day. According to its third notice of 23 December, 27,165 customers
+    are affected, mostly with their email address.
+disclosedOn: "2026-12-21"
+occurred:
+  from: "2026-12-19"
+  to: "2026-12-20"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  peopleAffected: 27165
+  dataExfiltrated: true
+  note:
+    de: >-
+      Unter den Dateien waren auch eingereichte Unterlagen wie
+      Kontoauszüge, sieben Ausweisdokumente und sechs Dokumente mit
+      My-Number-Kennung.
+    en: >-
+      The files also included submitted documents such as bank
+      statements, seven identity documents and six documents with My
+      Number identifiers.
+sources:
+  - title: "【OLTAクラウドファクタリング/INVOY】不正アクセスに伴うお客様情報への影響に関するご報告とお詫び（第三報）"
+    publisher: "OLTA"
+    url: https://corp.olta.co.jp/information/2026-1223
+    kind: organization
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

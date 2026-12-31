@@ -1,0 +1,66 @@
+id: 2026-12-17-sbi-neobanking-system
+organization: sbi-neobanking-system
+title:
+  de: "Angriff auf Banking-Apps von 13 japanischen Banken"
+  en: "Attack on the banking apps of 13 Japanese banks"
+summary:
+  de: >-
+    SBI Neobanking System stellt Banking-Apps für 13 japanische Institute
+    bereit. Am 16. Dezember 2026 stellte das Unternehmen fest, dass
+    Angreifer in ein System der App-Entwicklung eingedrungen waren und
+    Protokolldaten mit Kundendaten entwendet hatten. Ausgenutzt wurde eine
+    Schwachstelle in der Plattform Volt MX. Seit dem 18. Dezember sind die
+    Apps aller 13 Banken abgeschaltet.
+  en: >-
+    SBI Neobanking System supplies banking apps to 13 Japanese
+    institutions. On 16 December 2026 the company found that attackers had
+    entered an app development management system and taken log data
+    containing customer data. A vulnerability in the Volt MX platform was
+    exploited. The apps of all 13 banks have been shut down since 18
+    December.
+disclosedOn: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Bestätigt sind Namen, Geschlecht, Geburtsdaten, E-Mail-Adressen,
+      Kontonummern und einzelne Überweisungsdaten. Eine Gesamtzahl
+      fehlt. Abflüsse von Geld waren bis zum 17. Dezember nicht
+      festgestellt. Genannt sind Banken, die Auswirkungen bekannt
+      gegeben haben.
+    en: >-
+      Names, sex, dates of birth, email addresses, account numbers and
+      some transfer details are confirmed. There is no overall figure.
+      No outflow of money had been found as of 17 December. The banks
+      listed are those that have announced effects.
+related:
+  - organization: yamaguchi-bank
+    role: customer
+  - organization: momiji-bank
+    role: customer
+  - organization: kitakyushu-bank
+    role: customer
+  - organization: ehime-bank
+    role: customer
+  - organization: miyazaki-bank
+    role: customer
+  - organization: nanto-bank
+    role: customer
+sources:
+  - title: "SBI系銀行アプリへの不正アクセス、全13行がアプリを停止 開発基盤「Volt MX」に脆弱性"
+    publisher: "ITmedia NEWS"
+    url: https://www.itmedia.co.jp/news/article/2612/21/2000004225/
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-31"
+  - title: "SBIネオバンキングの銀行アプリ、提供先13行すべてで停止 口座番号など5行で漏えいか"
+    publisher: "innovaTopia"
+    url: https://innovatopia.jp/cyber-security/cyber-security-news/123268/
+    kind: media
+    publishedOn: "2026-12-19"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,47 @@
+id: 2026-12-18-mindfree
+organization: mindfree
+title:
+  de: "Anfragedaten von 23 Auftraggebern bei MindFree abgeflossen"
+  en: "Enquiry data of 23 clients leaked at MindFree"
+summary:
+  de: >-
+    Beim japanischen Marketingdienstleister MindFree nutzten Angreifer
+    eine Schwachstelle in der Authentifizierung eines Dienstes für
+    Anfrageformulare aus. Der Zugriff auf die Datenbank erfolgte in der
+    Nacht vom 13. auf den 14. Dezember 2026. Abgeflossen sind 166.831
+    Datensätze von 105.190 Personen aus 67 Formularen von 23
+    Auftraggebern.
+  en: >-
+    Attackers exploited an authentication vulnerability in an enquiry form
+    service of Japanese marketing service provider MindFree. The database
+    was accessed in the night of 13 to 14 December 2026. A total of
+    166,831 records of 105,190 people from 67 forms of 23 clients were
+    leaked.
+disclosedOn: "2026-12-18"
+occurred:
+  from: "2026-12-13"
+  to: "2026-12-14"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  peopleAffected: 105190
+  recordsAffected: 166831
+  dataExfiltrated: true
+  note:
+    de: >-
+      Bei 36.499 Personen sind Name oder Kontaktdaten enthalten. Auch
+      53.220 Geschenkcodes und 244 Bilder sind betroffen. Die Zahlen
+      stammen aus der zweiten Mitteilung vom 24. Dezember.
+    en: >-
+      For 36,499 people, names or contact details are included. In
+      addition, 53,220 gift codes and 244 images are affected. The
+      figures come from the second notice of 24 December.
+sources:
+  - title: "【第二報】「お問い合わせ関連サービス」への不正アクセスによる 情報漏えいに関するお詫びとご報告"
+    publisher: "MindFree"
+    url: https://mindfree.jp/news/98120/
+    kind: organization
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,38 @@
+id: 2026-12-10-pmda
+organization: pmda
+title:
+  de: "Japans Arzneimittelbehörde stoppt Meldesystem nach unbefugtem Zugriff"
+  en: "Japan's medicines agency halts reporting system after unauthorized access"
+summary:
+  de: >-
+    Die japanische Arzneimittelbehörde PMDA stellte am 10. Dezember 2026
+    einen unbefugten Zugriff fest und schaltete das Onlinesystem für
+    Meldungen über Nebenwirkungen ab. Am 17. Dezember nahm sie es wieder
+    in Betrieb.
+  en: >-
+    Japan's Pharmaceuticals and Medical Devices Agency (PMDA) detected
+    unauthorized access on 10 December 2026 and shut down the online
+    system for reporting side effects. It resumed operation on 17
+    December.
+disclosedOn: "2026-12-10"
+occurred:
+  from: "2026-12-10"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: false
+  downtimeDays: 7
+  operationsDisrupted: true
+  note:
+    de: >-
+      Ein Abfluss von Daten wurde laut Behörde nicht festgestellt.
+    en: >-
+      According to the agency, no data leak was found.
+sources:
+  - title: "副作用等報告の受付システム等の再開について"
+    publisher: "PMDA"
+    url: https://www.pmda.go.jp/about-pmda/news-release/0109.pdf
+    kind: organization
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

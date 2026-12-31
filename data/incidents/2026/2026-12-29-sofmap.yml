@@ -1,0 +1,52 @@
+id: 2026-12-29-sofmap
+organization: sofmap
+title:
+  de: "Abfluss von Kundenanfragen bei Sofmap"
+  en: "Customer enquiries leaked at Sofmap"
+summary:
+  de: >-
+    Beim japanischen Elektronikhändler Sofmap sind Daten aus 110.798
+    Kundenanfragen abgeflossen. Unbefugte meldeten sich am 6. und 7.
+    November 2026 an der Verwaltungsoberfläche des Systems PKSHA FAQ an,
+    das der Anbieter PKSHA Technology bereitstellt. Betroffen sind
+    Anfragen seit September 2017 mit E-Mail-Adressen, Namen und Nummern
+    von Punktekarten.
+  en: >-
+    Data from 110,798 customer enquiries was leaked at Japanese
+    electronics retailer Sofmap. Unauthorized parties logged in to the
+    administration interface of the PKSHA FAQ system, which is supplied by
+    PKSHA Technology, on 6 and 7 November 2026. The enquiries date back to
+    September 2017 and contain email addresses, names and loyalty card
+    numbers.
+disclosedOn: "2026-12-29"
+occurred:
+  from: "2026-11-06"
+  to: "2026-12-09"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  recordsAffected: 110798
+  dataExfiltrated: true
+  note:
+    de: >-
+      In 14 Fällen waren offenbar Kreditkartennummern in den Anfragen
+      enthalten. Am 3. und 9. Dezember gab es weitere Zugriffe über das
+      Anfrageformular. Telefonnummern, Anschriften und Passwörter sind
+      laut Bericht nicht betroffen.
+    en: >-
+      In 14 cases the enquiries apparently contained credit card
+      numbers. There was further access via the enquiry form on 3 and 9
+      December. According to the report, telephone numbers, addresses
+      and passwords are not affected.
+related:
+  - organization: pksha-technology
+    role: supplier
+sources:
+  - title: "ソフマップに問い合わせた人は対象？2017〜2026年の11万798件が漏えい"
+    publisher: "SmartScope"
+    url: https://smartscope.blog/blog/sofmap-data-breach-110-798-customer-inquiry-records-2026/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

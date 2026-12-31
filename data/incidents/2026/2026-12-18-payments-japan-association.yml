@@ -1,0 +1,44 @@
+id: 2026-12-18-payments-japan-association
+organization: payments-japan-association
+title:
+  de: "Datenabfluss aus dem Portal des japanischen Mynapoint-Programms"
+  en: "Data leak from the portal of Japan's Mynapoint programme"
+summary:
+  de: >-
+    Die Payments Japan Association meldete am 18. Dezember 2026 einen
+    Datenabfluss aus dem Portal, über das sie das staatlich geförderte
+    Bonusprogramm Mynapoint abwickelte. Ein Angreifer legte ein Konto an
+    und erlangte durch eine fehlerhafte Rechtevergabe Administratorrechte.
+    Betroffen sind unter anderem 57.795 Anfragen an das Callcenter, 5.929
+    Anträge sowie Kontakte bei Kommunen und Zahlungsanbietern.
+  en: >-
+    The Payments Japan Association reported a data leak on 18 December
+    2026 from the portal it used to run the government-subsidised
+    Mynapoint bonus programme. An attacker created an account and gained
+    administrator rights through a permissions misconfiguration. The data
+    includes 57,795 call centre enquiries, 5,929 applications and contacts
+    at municipalities and payment providers.
+disclosedOn: "2026-12-18"
+attackTypes: [data-breach, unauthorized-access]
+vector: misconfiguration
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Hinzu kommen 163.808 Dateien, die personenbezogene Daten enthalten
+      können. My-Number-Kennungen sind laut Verband nicht betroffen,
+      weil sie nicht erhoben wurden.
+    en: >-
+      In addition, 163,808 files that may contain personal data are
+      affected. According to the association, My Number identifiers are
+      not affected because they were never collected.
+sources:
+  - title: "第2弾マイナポイント事業の事業ポータルへの不正アクセスによる情報漏えいに関するお詫びとお知らせ（第1報）"
+    publisher: "Payments Japan Association"
+    url: https://paymentsjapan.or.jp/important-notice/20261218/
+    kind: organization
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,43 @@
+id: 2026-12-27-ntuc-learninghub
+organization: ntuc-learninghub
+title:
+  de: "Kursdaten von NTUC LearningHub bei einem Dienstleister kopiert"
+  en: "NTUC LearningHub course data copied at a service provider"
+summary:
+  de: >-
+    Beim Weiterbildungsanbieter NTUC LearningHub in Singapur sind Namen
+    und Kursdaten von Teilnehmenden betroffen. Unbefugte nutzten das Konto
+    eines Mitarbeiters eines externen Dienstleisters und kopierten
+    Datenbanksicherungen, Protokolle und Supportunterlagen. Ein Schreiben
+    an Teilnehmende wurde am 27. Dezember 2026 öffentlich bekannt; das
+    Unternehmen bestätigte den Vorfall danach gegenüber Medien.
+  en: >-
+    Names and course details of learners at Singapore training provider
+    NTUC LearningHub are affected. Unauthorized parties used the account
+    of an employee at an external service provider and copied database
+    backups, logs and support documents. A letter to learners became
+    public on 27 December 2026; the company then confirmed the incident to
+    media.
+disclosedOn: "2026-12-27"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die eigenen Systeme waren laut Unternehmen nicht beteiligt. Zur
+      Zahl der Betroffenen gibt es keine Angabe. Die Datenschutzbehörde
+      wurde informiert.
+    en: >-
+      According to the company, its own systems were not involved. The
+      number of people affected has not been stated. The data protection
+      authority was informed.
+sources:
+  - title: "NTUC LearningHub letter circulating online claims learners' data hit in cybersecurity incident"
+    publisher: "AsiaOne"
+    url: https://www.asiaone.com/singapore/ntuc-learninghub-letter-learners-data-cybersecurity-incident
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

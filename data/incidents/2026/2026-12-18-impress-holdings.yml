@@ -1,0 +1,50 @@
+id: 2026-12-18-impress-holdings
+organization: impress-holdings
+title:
+  de: "Unbefugter Zugriff auf Mitgliederserver der Verlagsgruppe Impress"
+  en: "Unauthorized access to member servers of publishing group Impress"
+summary:
+  de: >-
+    Die japanische Verlagsgruppe Impress Holdings meldete am 18. Dezember
+    2026 einen unbefugten Zugriff auf ihre Mitgliederverwaltung vom 16.
+    Dezember. Zwei Server wurden vom Netz getrennt, mehrere
+    Mitgliederseiten der Gruppe wurden angehalten. Möglicherweise
+    betroffen sind Namen, E-Mail-Adressen, Anschriften, gehashte
+    Passwörter und Kaufhistorien.
+  en: >-
+    Japanese publishing group Impress Holdings reported unauthorized
+    access to its member management system on 18 December 2026, which had
+    taken place on 16 December. Two servers were disconnected and several
+    member sites of the group were stopped. Names, email addresses,
+    addresses, hashed passwords and purchase history may be affected.
+disclosedOn: "2026-12-18"
+occurred:
+  from: "2026-12-16"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Bestätigt wurde am 25. Dezember der Abfluss von Namen,
+      E-Mail-Adressen und gehashten Passwörtern geschäftlicher
+      Ansprechpartner der Tochter PUBFUN.
+    en: >-
+      On 25 December, a leak of names, email addresses and hashed
+      passwords of business contacts of the subsidiary PUBFUN was
+      confirmed.
+sources:
+  - title: "不正アクセスによる個人情報漏洩の可能性について（速報）"
+    publisher: "Impress Holdings"
+    url: https://www.impressholdings.com/pdf.php?neid=950
+    kind: organization
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-31"
+  - title: "【重要】不正アクセスによる個人情報漏洩について"
+    publisher: "PUBFUN"
+    url: https://pubfun.jp/blog/info20261225/
+    kind: related-party
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

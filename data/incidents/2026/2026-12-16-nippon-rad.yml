@@ -1,0 +1,40 @@
+id: 2026-12-16-nippon-rad
+organization: nippon-rad
+title:
+  de: "Ransomware auf einem Cloud-Dienst von Nippon RAD"
+  en: "Ransomware on a cloud service of Nippon RAD"
+summary:
+  de: >-
+    Der börsennotierte japanische Softwareanbieter Nippon RAD meldete am
+    16. Dezember 2026 einen Ransomware-Angriff auf seinen Cloud-Dienst
+    Atabo 5 on Azure. Die Angreifer nutzten am 11. Dezember eine
+    Schwachstelle im Webserver IIS aus. Daten von zwei Kunden sind nicht
+    mehr nutzbar.
+  en: >-
+    Listed Japanese software provider Nippon RAD reported a ransomware
+    attack on its cloud service Atabo 5 on Azure on 16 December 2026. The
+    attackers exploited a vulnerability in the IIS web server on 11
+    December. Data of two customers can no longer be used.
+disclosedOn: "2026-12-16"
+occurred:
+  from: "2026-12-11"
+attackTypes: [ransomware, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Entdeckt wurde der Angriff am 14. Dezember. Ob Daten abgeflossen
+      sind, wird untersucht.
+    en: >-
+      The attack was discovered on 14 December. Whether data was taken
+      is under investigation.
+sources:
+  - title: "当社クラウドサービス「アタボ―5」における不正アクセスおよびランサムウェア侵入の発生報告"
+    publisher: "Nippon RAD"
+    url: https://www.nippon-rad.co.jp/ir/release/data/20261216.pdf
+    kind: organization
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

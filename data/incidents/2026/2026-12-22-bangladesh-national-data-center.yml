@@ -1,0 +1,47 @@
+id: 2026-12-22-bangladesh-national-data-center
+organization: bangladesh-national-data-center
+title:
+  de: "Angriff auf Server im nationalen Rechenzentrum von Bangladesch"
+  en: "Attack on servers in Bangladesh's national data center"
+summary:
+  de: >-
+    Angreifer drangen am 30. November 2026 über eine bekannte
+    Schwachstelle in der Software GeoServer in ein System des Bangladesh
+    Agricultural Research Council ein. Von dort folgten am 5. Dezember
+    Anmeldeversuche an Servern des nationalen Rechenzentrums. Nach einer
+    gemeinsamen Erklärung der Regierung vom 22. Dezember wurden 428
+    IP-Adressen getrennt und 72 Server bereinigt oder neu aufgesetzt.
+  en: >-
+    Attackers entered a system of the Bangladesh Agricultural Research
+    Council on 30 November 2026 through a known vulnerability in the
+    GeoServer software. From there, login attempts on servers in the
+    national data center followed on 5 December. According to a joint
+    government statement of 22 December, 428 IP addresses were
+    disconnected and 72 servers were cleaned or rebuilt.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-11-30"
+  to: "2026-12-05"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Klare Belege für einen Datenabfluss liegen laut Erklärung nicht
+      vor. Als Schwachstelle wird CVE-2024-36401 genannt.
+    en: >-
+      According to the statement, there is no clear evidence of data
+      theft. The vulnerability is given as CVE-2024-36401.
+related:
+  - organization: bangladesh-agricultural-research-council
+    role: partner
+sources:
+  - title: "Servers at nat'l data centre were in attackers' crosshairs"
+    publisher: "The Daily Star"
+    url: https://www.thedailystar.net/news/crime-justice/news/servers-natl-data-centre-were-attackers-crosshairs-4367501
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

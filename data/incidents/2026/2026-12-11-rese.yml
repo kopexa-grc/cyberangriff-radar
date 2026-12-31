@@ -1,0 +1,48 @@
+id: 2026-12-11-rese
+organization: rese
+title:
+  de: "Ransomware beim Wasserversorger RESE im Département Charente-Maritime"
+  en: "Ransomware at water utility RESE in Charente-Maritime"
+summary:
+  de: >-
+    Die RESE, der öffentliche Wasserversorger des Verbands Eau 17 im
+    französischen Département Charente-Maritime, entdeckte am 3. Dezember
+    2026 einen Angriff mit der Ransomware Booba. Die Angreifer drangen ein,
+    zogen Daten ab und verschlüsselten Systeme. Die gesamte IT wurde
+    abgeschaltet und wird neu aufgebaut. Trinkwasserversorgung und
+    Abwasserbehandlung laufen weiter.
+  en: >-
+    RESE, the public water utility of the Eau 17 association in the French
+    department of Charente-Maritime, detected an attack with the Booba
+    ransomware on 3 December 2026. The attackers broke in, extracted data
+    and encrypted systems. All IT was shut down and is being rebuilt.
+    Drinking water supply and waste water treatment continue.
+disclosedOn: "2026-12-11"
+occurred:
+  from: "2026-12-03"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Agenturen waren nach dem Angriff für Besucher geschlossen. Eine in
+      den geöffneten Quellen bestätigte Zahl betroffener Kunden liegt nicht
+      vor.
+    en: >-
+      The agencies were closed to visitors after the attack. No confirmed
+      number of customers affected is given in the sources opened.
+sources:
+  - title: "Cyberattaque : la RESE maintient le service d'eau potable et d'assainissement collectif, et reconstruit ses systèmes d'information"
+    publisher: "RESE"
+    url: https://www.rese.fr/actualites/cyberattaque
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Le service d'eau potable de Charente-Maritime victime d'une cyberattaque"
+    publisher: "ICI"
+    url: https://www.ici.fr/nouvelle-aquitaine/charente-maritime-17/le-service-d-eau-potable-de-charente-maritime-victime-d-une-cyberattaque-1033203
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

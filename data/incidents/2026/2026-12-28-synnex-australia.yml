@@ -1,0 +1,53 @@
+id: 2026-12-28-synnex-australia
+organization: synnex-australia
+title:
+  de: "Zugang von Synnex Australia für Zugriffe auf Microsoft-365-Umgebungen von Kunden genutzt"
+  en: "Synnex Australia login used to access customers' Microsoft 365 environments"
+summary:
+  de: >-
+    Über das Konto eines Technikers des australischen IT-Distributors
+    Synnex Australia griffen Unbefugte am 27. Dezember 2026 auf
+    Microsoft-365-Umgebungen von Kunden zu. Das Sicherheitsunternehmen
+    Huntress fand solche Zugriffe in mindestens 426 von ihm geschützten
+    Umgebungen. Synnex Australia informierte seine Partner laut dem
+    IT-Dienstleister CyberNova über den Vorfall und beendete die
+    Sitzungen.
+  en: >-
+    On 27 December 2026, unauthorized parties used a technician account
+    of the Australian IT distributor Synnex Australia to access
+    customers' Microsoft 365 environments. The security company Huntress
+    found such access in at least 426 environments it protects.
+    According to IT service provider CyberNova, Synnex Australia
+    informed its partners about the incident and terminated the
+    sessions.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-27"
+attackTypes: [supply-chain, unauthorized-access, account-takeover]
+status: reported
+impact:
+  note:
+    de: >-
+      In 20 der Umgebungen wurden auch Zugriffstoken für Azure Key
+      Vault ausgestellt. Wie das Konto übernommen wurde und welche
+      Daten eingesehen wurden, ist laut Huntress nicht bekannt. Synnex
+      Australia gehört nicht zu TD SYNNEX.
+    en: >-
+      In 20 of the environments, access tokens for Azure Key Vault
+      were also issued. According to Huntress, it is not known how the
+      account was taken over or which data was viewed. Synnex
+      Australia is not part of TD SYNNEX.
+sources:
+  - title: "The Synnex Australia Compromise: What Huntress Found, and How to Check and Fix It with Grok Bot"
+    publisher: "CIAOPS"
+    url: https://blog.ciaops.com/2026/12/29/the-synnex-australia-compromise-what-huntress-found-and-how-to-check-and-fix-it-with-grok-bot/
+    kind: researcher
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-31"
+  - title: "Synnex Australia Cyber Incident: What to Check in Your Microsoft 365"
+    publisher: "CyberNova"
+    url: https://cybernova.au/synnex-australia-microsoft-365/
+    kind: researcher
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

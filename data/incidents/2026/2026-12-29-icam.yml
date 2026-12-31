@@ -1,0 +1,43 @@
+id: 2026-12-29-icam
+organization: icam
+title:
+  de: "Cyberangriff auf den Druckdienst der Madrider Anwaltskammer ICAM"
+  en: "Cyberattack on the print service of the Madrid Bar Association ICAM"
+summary:
+  de: >-
+    Die Madrider Anwaltskammer ICAM entdeckte am 26. Dezember 2026 einen
+    Cyberangriff auf den Server ihres Druck- und Kopierdienstes, den sie mit
+    einem externen Anbieter betreibt. Am 28. Dezember erfuhr sie, dass
+    personenbezogene Daten betroffen sein können: Namen, Benutzerkennungen,
+    in einigen Fällen Steuernummern, und E-Mail-Adressen. Die Kammer
+    isolierte den Server und leitete die Meldung an die Datenschutzbehörde
+    AEPD ein.
+  en: >-
+    The Madrid Bar Association ICAM detected a cyberattack on 26 December
+    2026 on the server of its printing and copying service, which it runs
+    with an external provider. On 28 December it learned that personal data
+    may be affected: names, user identifiers, in some cases tax numbers, and
+    email addresses. The association isolated the server and began notifying
+    the data protection authority AEPD.
+disclosedOn: "2026-12-29"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Ein Datenabfluss war am 29. Dezember 2026 nicht bestätigt. Bankdaten
+      sind laut ICAM nicht betroffen; auf den Inhalt der verschlüsselten
+      Druckdokumente gab es keine Hinweise auf Zugriff.
+    en: >-
+      An outflow of data had not been confirmed on 29 December 2026. According
+      to ICAM, bank data is not affected and there was no indication of access
+      to the content of the encrypted print documents.
+sources:
+  - title: "El ICAM informa de un incidente de ciberseguridad en su servicio de impresión y reprografía"
+    publisher: "ICAM"
+    url: https://web.icam.es/el-icam-informa-de-un-incidente-de-ciberseguridad-en-su-servicio-de-impresion-y-reprografia/
+    kind: organization
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

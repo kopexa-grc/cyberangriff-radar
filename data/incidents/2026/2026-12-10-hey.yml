@@ -7,42 +7,44 @@ summary:
   de: >-
     Der belgische Mobilfunkanbieter hey! informierte Kunden per E-Mail über
     ein betrügerisches Eindringen in eine seiner Plattformen, bei dem
-    personenbezogene Daten einer begrenzten Zahl von Kunden eingesehen und
-    kopiert wurden. Das Register Bonjour la fuite gibt die E-Mail wieder und
-    führt sie unter dem 10. Dezember 2026. Nach Angaben des Unternehmens
-    handelt es sich um Daten, die zwischen dem Start 2021 und Januar 2023 beim
-    Abschluss des Abonnements erfasst wurden: Name und Vorname, Kontaktdaten,
-    Nationalregisternummer, Geburtsdatum, Personalausweisnummer, Kundennummer
-    und gegebenenfalls Umsatzsteuernummer. Zugangsdaten, Passwörter sowie PIN-
-    und PUK-Codes sind laut der E-Mail nicht betroffen; Hinweise auf eine
-    missbräuchliche Verwendung gab es demnach nicht.
+    personenbezogene Daten von 29.946 Kunden eingesehen und kopiert wurden.
+    Das Register Bonjour la fuite gibt die E-Mail wieder und führt sie unter
+    dem 10. Dezember 2026. Nach Angaben des Unternehmens handelt es sich um
+    Daten, die zwischen dem Start 2021 und Januar 2023 beim Abschluss des
+    Abonnements erfasst wurden: Name und Vorname, Kontaktdaten,
+    Nationalregisternummer, Geburtsdatum, Personalausweisnummer,
+    Kundennummer und gegebenenfalls Umsatzsteuernummer. Zugangsdaten,
+    Passwörter sowie PIN- und PUK-Codes sind laut der E-Mail nicht
+    betroffen; Hinweise auf eine missbräuchliche Verwendung gab es demnach
+    nicht.
   en: >-
     The Belgian mobile provider hey! informed customers by email about a
-    fraudulent intrusion into one of its platforms in which personal data of a
-    limited number of customers was viewed and copied. The Bonjour la fuite
-    register reproduces the email and lists it under 10 December 2026.
-    According to the company, the data was recorded between the launch in 2021
-    and January 2023 when the subscription was taken out: surname and first
+    fraudulent intrusion into one of its platforms in which personal data of
+    29,946 customers was viewed and copied. The Bonjour la fuite register
+    reproduces the email and lists it under 10 December 2026. According to
+    the company, the data was recorded between the launch in 2021 and
+    January 2023 when the subscription was taken out: surname and first
     name, contact details, national register number, date of birth, identity
-    card number, customer number and, where applicable, VAT number. According
-    to the email, login credentials, passwords and PIN and PUK codes are not
-    affected, and there was no evidence of malicious use.
+    card number, customer number and, where applicable, VAT number.
+    According to the email, login credentials, passwords and PIN and PUK
+    codes are not affected, and there was no evidence of malicious use.
 disclosedOn: "2026-12-10"
 attackTypes: [data-breach, unauthorized-access]
-status: reported
+status: confirmed
 impact:
+  peopleAffected: 29946
   dataExfiltrated: true
   note:
     de: >-
-      Einzige Quelle ist die von Bonjour la fuite wiedergegebene
-      Kunden-E-Mail; eine eigene Veröffentlichung des Unternehmens war bei der
-      Prüfung nicht auffindbar. Die E-Mail spricht von einer begrenzten Zahl
-      von Kunden und nennt weder eine Zahl noch den Zeitpunkt des Zugriffs.
+      Bei einer Minderheit der Kunden sind auch Nummern von SIM-Karte und
+      Bankkonto betroffen. hey! informierte die zuständigen Behörden und
+      erstattete Anzeige bei der Staatsanwaltschaft. Den Zeitpunkt des
+      Zugriffs nennt das Unternehmen nicht.
     en: >-
-      The only source is the customer email reproduced by Bonjour la fuite; a
-      publication by the company itself could not be found during the review.
-      The email speaks of a limited number of customers and states neither a
-      figure nor the time of the access.
+      For a minority of customers, SIM card and bank account numbers are also
+      affected. hey! informed the competent authorities and filed a complaint
+      with the public prosecutor. The company does not state the time of the
+      access.
 sources:
   - title: "Bonjour la fuite: Hey"
     publisher: Bonjour la fuite
@@ -50,4 +52,15 @@ sources:
     kind: researcher
     publishedOn: "2026-12-10"
     accessedOn: "2026-12-13"
-reviewedAt: "2026-12-13"
+  - title: "Information importante concernant la sécurité de vos données"
+    publisher: "hey!"
+    url: https://www.heytelecom.be/fr/faq-securite
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Les données d'identification de 30.000 clients de hey! piratées"
+    publisher: "La DH"
+    url: https://www.dhnet.be/dernieres-depeches/2026/12/10/les-donnees-didentification-de-30000-clients-de-hey-piratees-ZTBTWITGN5BJXHZBW7WNNPMBRQ/
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

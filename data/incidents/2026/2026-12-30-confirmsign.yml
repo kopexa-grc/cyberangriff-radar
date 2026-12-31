@@ -1,0 +1,43 @@
+id: 2026-12-30-confirmsign
+organization: confirmsign
+title:
+  de: "Zugriff auf Server von Confirmsign: Kundendaten von Abanca möglicherweise betroffen"
+  en: "Access to Confirmsign servers: Abanca customer data possibly affected"
+summary:
+  de: >-
+    Die spanische Bank Abanca informierte Kunden über einen unbefugten
+    Zugriff auf Server von Confirmsign am 17. Dezember 2026. Das Unternehmen
+    aus A Coruña zertifiziert elektronische Mitteilungen für die Bank.
+    Betroffen sein können Name, Telefonnummer und E-Mail-Adresse. Die
+    eigenen Systeme der Bank sind nach ihren Angaben nicht betroffen; sie
+    informierte die Datenschutzbehörde AEPD.
+  en: >-
+    Spanish bank Abanca informed customers of unauthorised access to servers
+    of Confirmsign on 17 December 2026. The company from A Coruña certifies
+    electronic communications for the bank. Name, telephone number and email
+    address may be affected. The bank says its own systems are not affected;
+    it informed the data protection authority AEPD.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Eine Mitteilung von Confirmsign wurde laut brechas.es nicht gefunden. Ob
+      Daten weiterer Kunden betroffen sind, ist nicht bekannt.
+    en: >-
+      According to brechas.es, no notice from Confirmsign was found. Whether
+      data of other customers is affected is not known.
+related:
+  - organization: abanca
+    role: customer
+sources:
+  - title: "Posible acceso a datos de clientes de Abanca en los servidores de Confirmsign"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/abanca-2026-12-30/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

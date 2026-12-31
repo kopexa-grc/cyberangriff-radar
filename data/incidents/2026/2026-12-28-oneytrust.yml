@@ -1,0 +1,46 @@
+id: 2026-12-28-oneytrust
+organization: oneytrust
+title:
+  de: "Transaktionsdaten beim Betrugspräventionsanbieter Oneytrust entwendet"
+  en: "Transaction data stolen from fraud prevention provider Oneytrust"
+summary:
+  de: >-
+    Der französische Anbieter für Betrugsprävention Oneytrust stellte am 24.
+    Dezember 2026 gegen 9 Uhr einen Einbruch in seine Systeme fest, der um
+    6:07 Uhr begonnen hatte. Nach Schätzung des Unternehmens wurden zwischen
+    10.000 und 46.000 Transaktionen abgezogen. Sie enthalten Identitäts- und
+    Kontaktdaten von Endkunden, Bestellangaben und Prüfergebnisse. Die
+    Dienste waren bis zum 28. Dezember unterbrochen.
+  en: >-
+    French fraud prevention provider Oneytrust detected an intrusion into
+    its systems at around 9 a.m. on 24 December 2026 that had begun at 6:07
+    a.m. The company estimates that between 10,000 and 46,000 transactions
+    were extracted. They contain identity and contact data of end customers,
+    order information and scoring results. Services were interrupted until
+    28 December.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-24"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Auch Name, dienstliche E-Mail-Adresse und Rolle von Nutzern des
+      Kundenportals sind betroffen. Vollständige Kartennummern und Passwörter
+      im Klartext wurden nicht gefunden. Die Datenschutzbehörde CNIL wurde am
+      25. Dezember 2026 informiert.
+    en: >-
+      The name, business email address and role of customer portal users are
+      also affected. No full card numbers or plaintext passwords were found.
+      The data protection authority CNIL was notified on 25 December 2026.
+sources:
+  - title: "Incident de sécurité du 24 décembre 2026 : point de situation et reprise des services"
+    publisher: "Oneytrust"
+    url: https://mailchi.mp/oneytrust/incident-decembre-2026-s1
+    kind: organization
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

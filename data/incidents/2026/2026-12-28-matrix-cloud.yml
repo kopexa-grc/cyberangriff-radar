@@ -1,0 +1,64 @@
+id: 2026-12-28-matrix-cloud
+organization: matrix-cloud
+title:
+  de: "Angriff auf Callcenter-Anbieter Matrix Cloud trifft koreanische Lebensmittelhersteller"
+  en: "Attack on call centre provider Matrix Cloud hits Korean food makers"
+summary:
+  de: >-
+    Beim südkoreanischen Callcenter-Anbieter Matrix Cloud sind
+    Telefonnummern von Kunden mehrerer Unternehmen abgeflossen. Der
+    Angriff erfolgte am 25. Dezember 2026 per SQL-Injection. Laut Anbieter
+    sind zehn Auftraggeber und rund 24.000 Telefonnummern betroffen. Der
+    Lebensmittelhersteller Dongwon F&B informierte am 28. Dezember, danach
+    folgten Ottogi, Paldo und Maeil Dairies.
+  en: >-
+    Telephone numbers of customers of several companies were leaked at
+    South Korean call centre provider Matrix Cloud. The attack took place
+    on 25 December 2026 using SQL injection. According to the provider,
+    ten clients and around 24,000 telephone numbers are affected. Food
+    maker Dongwon F&B gave notice on 28 December, followed by Ottogi,
+    Paldo and Maeil Dairies.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-25"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Ottogi nennt 1.023 Nummern, Ottogi Ramyon 598, Maeil Dairies 1.711
+      und Paldo 225. Bei Samyang ist der Umfang offen. Beim
+      Kosmetikanbieter APR ist ein Abfluss möglich.
+    en: >-
+      Ottogi reports 1,023 numbers, Ottogi Ramyon 598, Maeil Dairies
+      1,711 and Paldo 225. The extent at Samyang is open. A leak is
+      possible at cosmetics company APR.
+related:
+  - organization: dongwon-fnb
+    role: customer
+  - organization: ottogi
+    role: customer
+  - organization: paldo
+    role: customer
+  - organization: maeil-dairies
+    role: customer
+  - organization: samyang-corporation
+    role: customer
+  - organization: apr
+    role: customer
+sources:
+  - title: "오뚜기·매일유업 등 식품업계 줄줄이 해킹…동일 콜센터 이용(종합)"
+    publisher: "연합뉴스"
+    url: https://www.yna.co.kr/amp/view/AKR20261229088251030
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+  - title: "식품 넘어 뷰티업계까지…콜센터 해킹에 유통가 '비상'"
+    publisher: "연합뉴스"
+    url: https://www.yna.co.kr/amp/view/AKR20261229151900030
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

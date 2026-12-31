@@ -1,0 +1,46 @@
+id: 2026-12-22-mesto-trencin
+organization: mesto-trencin
+title:
+  de: "Cyberangriff auf das Parksystem der Stadt Trenčín"
+  en: "Cyberattack on the parking system of the city of Trenčín"
+summary:
+  de: >-
+    Die slowakische Stadt Trenčín bestätigte am 22. Dezember 2026 einen
+    Cyberangriff auf ihr Parksystem. Ein Dritter verschaffte sich unbefugt
+    Zugang zu einem Teil der dort verarbeiteten Daten. Der Dienstleister,
+    der das System betreibt, hatte es am 18. Dezember wegen des Verdachts
+    abgeschaltet.
+  en: >-
+    The Slovak city of Trenčín confirmed a cyberattack on its parking system
+    on 22 December 2026. A third party gained unauthorised access to some of
+    the data processed there. The supplier that runs the system had shut it
+    down on 18 December because of the suspicion.
+disclosedOn: "2026-12-22"
+attackTypes: [unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Umfang der Daten und Zahl der betroffenen Personen werden noch
+      geprüft. Zahlungskartendaten sind nach Angaben der Stadt nicht
+      abgeflossen, weil das System sie nicht direkt verarbeitet.
+    en: >-
+      The extent of the data and the number of people affected are still
+      being examined. According to the city, no payment card data was leaked
+      because the system does not process it directly.
+sources:
+  - title: "Oznámenie o incidente v oblasti kybernetickej bezpečnosti"
+    publisher: "Mesto Trenčín"
+    url: https://trencin.sk/aktuality/oznamenie-o-incidente-v-oblasti-kybernetickej-bezpecnosti/
+    kind: organization
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-31"
+  - title: "Podozrenie z kyberútoku na parkovací systém v Trenčíne sa potvrdilo"
+    publisher: "Teraz.sk (TASR)"
+    url: https://www.teraz.sk/regiony/trencin-podozrenie-z-kybernetickeho/1017487-clanok.html
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -10,19 +10,21 @@ summary:
     das Internet- und Mobilbanking sowie die Verarbeitung von Zahlungen ein,
     was alle 120.000 Kunden betrifft. In einer E-Mail an Kunden berichtete
     die Bank auch von einem unbefugten Zugriff auf einige personenbezogene
-    Daten. Kunden sind laut der Bank keine finanziellen Verluste entstanden,
-    Kartenzahlungen funktionieren weiter.
+    Daten. Von den Konten von etwa 51 Kunden wurde Geld abgebucht, die Bank
+    erstattete es vollständig. Seit dem 30. Dezember sind ausgehende
+    Zahlungen über Berater und Hotline wieder möglich.
   en: >-
     Czech bank J&T Banka says it has been the target of cyberattacks since
     25 December 2026. As a precaution it restricted internet and mobile
     banking and the processing of payments, which affects all 120,000
     clients. In an email to clients the bank also reported unauthorised
-    access to some personal data. According to the bank, clients have
-    suffered no financial losses and card payments continue to work.
+    access to some personal data. Money was taken from the accounts of about
+    51 clients, which the bank refunded in full. Since 30 December outgoing
+    payments have been possible again through advisers and the hotline.
 disclosedOn: "2026-12-27"
 occurred:
   from: "2026-12-25"
-attackTypes: [unauthorized-access, data-breach]
+attackTypes: [unauthorized-access, data-breach, fraud]
 status: reported
 impact:
   operationsDisrupted: true
@@ -30,11 +32,13 @@ impact:
     de: >-
       Der Umfang der betroffenen personenbezogenen Daten wird nach Angaben
       der Bank noch geprüft. Die 120.000 Kunden beziehen sich auf die
-      Einschränkung der Dienste.
+      Einschränkung der Dienste. Der Schaden für die Bank beträgt nach
+      Medienberichten etwa 1,3 Millionen Euro.
     en: >-
       The bank says it is still examining the extent of the personal data
       affected. The figure of 120,000 clients refers to the restriction of
-      services.
+      services. According to media reports, the loss to the bank is about
+      1.3 million euros.
 sources:
   - title: "Česká banka J&T čelí kyberútokům. Klienti Penty šestý den nemohou na účty"
     publisher: "Deník.cz"
@@ -54,4 +58,16 @@ sources:
     kind: media
     publishedOn: "2026-12-27"
     accessedOn: "2026-12-29"
-reviewedAt: "2026-12-29"
+  - title: "Řada firem v Česku čelí v posledních dnech kybernetickým útokům"
+    publisher: "ČT24"
+    url: https://ct24.ceskatelevize.cz/clanek/domaci/rada-firem-v-cesku-celila-v-poslednich-dnech-kybernetickym-utokum-380808
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+  - title: "J&T Banka obnovila část služeb po kybernetickém útoku"
+    publisher: "ČeskéNoviny.cz (ČTK)"
+    url: https://www.ceskenoviny.cz/zpravy/2920731
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

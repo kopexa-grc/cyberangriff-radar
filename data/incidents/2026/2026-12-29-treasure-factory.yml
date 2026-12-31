@@ -1,0 +1,49 @@
+id: 2026-12-29-treasure-factory
+organization: treasure-factory
+title:
+  de: "Bezahlseiten der Onlineshops von Treasure Factory manipuliert"
+  en: "Payment pages of Treasure Factory's online shops altered"
+summary:
+  de: >-
+    Beim börsennotierten japanischen Gebrauchtwarenhändler Treasure
+    Factory wurden Bestell- und Bezahlseiten der Onlineshops TreFac Online
+    und TREFAC FASHION zwischen dem 7. und 16. Dezember 2026 dreimal
+    verändert. Daten aus 1.261 Kartenzahlungen samt Sicherheitscode
+    könnten abgeflossen sein. Das Unternehmen bemerkte den Vorfall am 25.
+    Dezember.
+  en: >-
+    Order and payment pages of the TreFac Online and TREFAC FASHION online
+    shops of listed Japanese second-hand retailer Treasure Factory were
+    altered three times between 7 and 16 December 2026. Data from 1,261
+    card payments including security codes may have been leaked. The
+    company noticed the incident on 25 December.
+disclosedOn: "2026-12-29"
+occurred:
+  from: "2026-12-07"
+  to: "2026-12-16"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Hinzu kommen 690 Bestellungen mit anderen Zahlungsarten. Aus der
+      Datenbank wurden Daten einer Person ausgelesen. Kartenzahlung ist
+      seit dem 28. Dezember ausgesetzt. Laut Unternehmen besteht kein
+      Zusammenhang mit den am 23. Oktober und 30. November gemeldeten
+      Vorfällen.
+    en: >-
+      A further 690 orders with other payment methods are affected. Data
+      of one person was read from the database. Card payment has been
+      suspended since 28 December. According to the company, the case is
+      separate from the incidents announced on 23 October and 30
+      November.
+sources:
+  - title: "当社ECサイトへの不正アクセスによる個人情報漏えいのおそれに関するお知らせ"
+    publisher: "Treasure Factory"
+    url: https://tdnet-pdf.kabutan.jp/20261229/140120261229504936.pdf
+    kind: organization
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

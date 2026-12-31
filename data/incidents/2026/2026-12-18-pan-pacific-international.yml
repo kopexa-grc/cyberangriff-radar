@@ -1,0 +1,45 @@
+id: 2026-12-18-pan-pacific-international
+organization: pan-pacific-international
+title:
+  de: "Kundenanfragen zum Bezahldienst majica von Don Quijote abgeflossen"
+  en: "Customer enquiries on Don Quijote's majica payment service leaked"
+summary:
+  de: >-
+    Bei der japanischen Handelsgruppe Pan Pacific International, zu der
+    Don Quijote gehört, sind Daten aus Anfragen von 748.515 Kunden
+    abgeflossen. Die Angreifer nutzten eine Schwachstelle auf einem Server
+    rund um den Bezahldienst majica. Der Zugriff wurde am 16. Dezember
+    2026 entdeckt, der Server wurde abgeschaltet. Betroffen sind vor allem
+    Telefonnummern, Namen, majica-Nummern und E-Mail-Adressen.
+  en: >-
+    Data from enquiries by 748,515 customers was leaked at Japanese retail
+    group Pan Pacific International, which includes Don Quijote. The
+    attackers exploited a vulnerability on a server related to the majica
+    payment service. The access was detected on 16 December 2026 and the
+    server was shut down. Telephone numbers, names, majica numbers and
+    email addresses are mainly affected.
+disclosedOn: "2026-12-18"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  peopleAffected: 748515
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      In einzelnen Anfragen standen auch 547 Kreditkartennummern ohne
+      Sicherheitscode, 582 Bankverbindungen und 169 Reisepassnummern.
+      Hinzu kommen Kontakte bei 645 Geschäftspartnern.
+    en: >-
+      Some enquiries also contained 547 credit card numbers without
+      security codes, 582 bank accounts and 169 passport numbers.
+      Contacts at 645 business partners are also affected.
+sources:
+  - title: "majica 不正アクセスに関する個人情報漏えいのお詫びとお知らせ"
+    publisher: "Pan Pacific International Holdings"
+    url: https://ppih.co.jp/pdf/20261218_release.pdf
+    kind: organization
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

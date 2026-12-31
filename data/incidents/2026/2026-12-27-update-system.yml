@@ -31,17 +31,28 @@ impact:
   note:
     de: >-
       Welche Unternehmen und Personen in welchem Umfang betroffen sind,
-      steht nach Angaben der Gemeinde Fagersta noch nicht fest.
+      steht nach Angaben der Gemeinde Fagersta noch nicht fest. Der
+      betroffene Betriebsdienstleister ist die Digitalagentur Tankbar. Laut
+      SVT sind mindestens zehn Kommunen betroffen, darunter Emmaboda,
+      Nyköping, Kinda und Degerfors, sowie der Jagdverband Jägarnas
+      riksförbund. Nach Angaben von Emmaboda wurden auch Angaben zu
+      Benutzerkonten kopiert, die Passwörter waren verschlüsselt.
     en: >-
       According to the municipality of Fagersta, it has not yet been
       established which companies and people are affected and to what
-      extent.
+      extent. The hosting provider affected is the digital agency Tankbar.
+      According to SVT, at least ten municipalities are affected, including
+      Emmaboda, Nyköping, Kinda and Degerfors, as well as the hunters'
+      association Jägarnas riksförbund. According to Emmaboda, user account
+      details were also copied; the passwords were encrypted.
 related:
   - organization: fagersta-kommun
     role: customer
   - organization: skinnskattebergs-kommun
     role: customer
   - organization: norbergs-kommun
+    role: customer
+  - organization: nykoepings-kommun
     role: customer
 sources:
   - title: "Skinnskattebergs kommun informerar om dataintrång hos extern systemleverantör - Skinnskatteberg"
@@ -56,4 +67,16 @@ sources:
     kind: media
     publishedOn: "2026-12-27"
     accessedOn: "2026-12-28"
-reviewedAt: "2026-12-28"
+  - title: "Dataintrång hos minst tio kommuner – företagsuppgifter läckta"
+    publisher: "SVT Nyheter"
+    url: https://www.svt.se/nyheter/inrikes/dataintrang-hos-minst-tio-kommuner-foretagsuppgifter-lackta
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+  - title: "Dataintrång hos leverantör av kommunens företagsregister"
+    publisher: "Emmaboda kommun"
+    url: https://www.emmaboda.se/jobb--foretagande/nyheter-for-jobb-och-foretagande/nyheter-for-jobb-och-foretagande/2026-12-28-dataintrang-hos-leverantor-av-kommunens-foretagsregister.html
+    kind: related-party
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

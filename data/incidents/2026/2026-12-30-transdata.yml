@@ -1,0 +1,49 @@
+id: 2026-12-30-transdata
+organization: transdata
+title:
+  de: "Kundendaten der slowakischen Verkehrsplattform Ubian abgeflossen"
+  en: "Customer data of the Slovak transport platform Ubian leaked"
+summary:
+  de: >-
+    Die slowakische Verkehrsplattform Ubian des Betreibers TransData hat
+    einen unbefugten Zugriff auf Kundendaten gemeldet, der am 14. Dezember
+    2026 festgestellt wurde. Medien berichteten am 30. Dezember darüber.
+    Betroffen sein können Namen, Seriennummern von Fahr- oder
+    Studentenkarten, E-Mail-Adressen, Adressen, Geburtsdaten, Telefonnummern
+    und Passwort-Hashes.
+  en: >-
+    The Slovak transport platform Ubian, run by TransData, reported
+    unauthorised access to customer data that was detected on 14 December
+    2026. Media reported on it on 30 December. Names, serial numbers of
+    transport or student cards, email addresses, addresses, dates of birth,
+    phone numbers and password hashes may be affected.
+disclosedOn: "2026-12-30"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Zahl der Betroffenen nennen die Berichte nicht. Vollständige
+      Zahlungskartennummern speichert die Plattform nach eigenen Angaben
+      nicht. Der Vorfall wurde dem Nationalen Sicherheitsamt und der
+      Datenschutzbehörde gemeldet, zudem wurde Strafanzeige erstattet.
+    en: >-
+      The reports give no number of people affected. The platform says it
+      does not store full payment card numbers. The incident was reported to
+      the National Security Authority and the data protection authority, and
+      a criminal complaint was filed.
+sources:
+  - title: "Platforma Ubian zaznamenala únik údajov, odporúča zmenu hesla"
+    publisher: "Teraz.sk"
+    url: https://www.teraz.sk/slovensko/platforma-ubian-zaznamenala-unik-udajo/1019035-clanok.html
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+  - title: "Známa slovenská aplikácia hlási únik údajov. Používatelia by si mali čo najskôr zmeniť heslá"
+    publisher: "Noviny.sk"
+    url: https://www.noviny.sk/slovensko/1307188-ubian-unik-osobnych-udajov-hesla-cestovna-aplikacia-podvody
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

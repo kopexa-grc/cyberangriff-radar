@@ -1,0 +1,40 @@
+id: 2026-12-21-hachijuni-nagano-bank
+organization: hachijuni-nagano-bank
+title:
+  de: "Kundenanträge der Hachijuni Nagano Bank bei Dienstleister einsehbar"
+  en: "Hachijuni Nagano Bank customer requests exposed at a contractor"
+summary:
+  de: >-
+    Die japanische Hachijuni Nagano Bank gab am 21. Dezember 2026 einen
+    unbefugten Zugriff auf ein Websystem für Kundenanträge bekannt, das
+    ein Dienstleister betreibt. Der Zugriff wurde am 6. Dezember entdeckt,
+    das System wurde am selben Tag abgeschaltet. Etwa 45.000 Vorgänge
+    könnten eingesehen worden sein.
+  en: >-
+    Japan's Hachijuni Nagano Bank disclosed unauthorized access to a web
+    system for customer requests, operated by a contractor, on 21 December
+    2026. The access was detected on 6 December and the system was shut
+    down the same day. Around 45,000 procedures may have been viewed.
+disclosedOn: "2026-12-21"
+attackTypes: [unauthorized-access, data-breach]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Bei 44 Kunden sind Ausweisdokumente betroffen. Kernbanksystem und
+      Onlinebanking sind laut Bericht nicht betroffen. Der Dienstleister
+      wird nicht genannt.
+    en: >-
+      Identity documents of 44 customers are affected. According to the
+      report, the core banking system and online banking are not
+      affected. The contractor is not named.
+sources:
+  - title: "八十二長野銀行の漏えい：自分は対象？銀行からの連絡は本物か"
+    publisher: "SmartScope"
+    url: https://smartscope.blog/blog/hachijuni-nagano-bank-data-breach-about-45-000-2026/
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

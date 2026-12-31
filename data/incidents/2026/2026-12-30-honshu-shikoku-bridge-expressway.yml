@@ -1,0 +1,41 @@
+id: 2026-12-30-honshu-shikoku-bridge-expressway
+organization: honshu-shikoku-bridge-expressway
+title:
+  de: "Kontaktdaten beim Betreiber der Brücken nach Shikoku abgeflossen"
+  en: "Contact data leaked at the operator of the bridges to Shikoku"
+summary:
+  de: >-
+    Die japanische Autobahngesellschaft Honshu-Shikoku Bridge Expressway
+    gab am 30. Dezember 2026 einen unbefugten Zugriff auf ihr System zum
+    Informationsaustausch bei Notfällen bekannt. Abgeflossen sind 192
+    Einträge mit Nachnamen, Funktion und E-Mail-Adresse von eigenen
+    Beschäftigten und Personal beteiligter Stellen.
+  en: >-
+    Japanese motorway company Honshu-Shikoku Bridge Expressway disclosed
+    unauthorized access to its system for sharing information in
+    emergencies on 30 December 2026. A total of 192 records with surnames,
+    positions and email addresses of its own employees and staff of
+    partner bodies were leaked.
+disclosedOn: "2026-12-30"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  recordsAffected: 192
+  dataExfiltrated: true
+  note:
+    de: >-
+      Hinzu kommen 238 Einträge mit Namen und E-Mail-Adressen von
+      Institutionen. Daten von Autobahnnutzern sind laut Bericht nicht
+      betroffen.
+    en: >-
+      In addition, 238 entries with names and email addresses of
+      institutions were leaked. According to the report, data of
+      motorway users is not affected.
+sources:
+  - title: "本四高速 不正アクセスで社員と関係機関職員の個人情報が流出"
+    publisher: "KSB瀬戸内海放送"
+    url: https://news.ksb.co.jp/article/17173137
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

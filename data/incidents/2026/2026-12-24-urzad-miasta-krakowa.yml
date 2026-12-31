@@ -19,20 +19,35 @@ summary:
     city notified the relevant services and CSIRT NASK.
 disclosedOn: "2026-12-24"
 occurred:
-  from: "2026-12-24"
+  from: "2026-12-23"
+  to: "2026-12-24"
 attackTypes: [other]
 status: confirmed
 impact:
   operationsDisrupted: true
   note:
     de: >-
-      Ob personenbezogene Daten abgeflossen sind, wird noch geprüft.
+      Ob personenbezogene Daten abgeflossen sind, wird noch geprüft. Laut
+      CyberDefence24 ereignete sich der Vorfall zwischen dem 23. und 24.
+      Dezember. Die Infrastruktur wurde vom Netz getrennt, seit dem 29.
+      Dezember kehren einzelne Dienste wie E-Mail und Ausweisanträge
+      schrittweise zurück.
     en: >-
-      The city is still checking whether personal data was leaked.
+      The city is still checking whether personal data was leaked. According
+      to CyberDefence24, the incident took place between 23 and 24 December.
+      The infrastructure was disconnected from the network, and since 29
+      December individual services such as email and identity card
+      applications have been returning step by step.
 sources:
   - title: "Incydent cyberbezpieczeństwa w Urzędzie Miasta Krakowa"
     publisher: "Urząd Miasta Krakowa"
     url: https://krakow.pl/aktualnosci/351169%2C29%2Ckomunikat%2Cincydent_cyberbezpieczenstwa_w_urzedzie_miasta_krakowa.html
     kind: organization
     accessedOn: "2026-12-27"
-reviewedAt: "2026-12-27"
+  - title: "Kraków przywraca kolejne usługi po cyberataku"
+    publisher: "CyberDefence24"
+    url: https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/krakow-przywraca-kolejne-uslugi-po-cyberataku
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

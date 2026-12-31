@@ -1,0 +1,44 @@
+id: 2026-12-30-edelvives
+organization: edelvives
+title:
+  de: "Kontodaten der Lernplattform Edelvives Digital+ bei Dienstleister abgerufen"
+  en: "Account data of learning platform Edelvives Digital+ accessed at service provider"
+summary:
+  de: >-
+    Am 20. Dezember 2026 griff jemand unbefugt auf eine Testkopie mit echten
+    Daten von Edelvives Digital+ zu, der Plattform für digitale Bücher des
+    spanischen Schulbuchverlags Edelvives. Die Kopie lag bei OneClick, dem
+    technischen Dienstleister des Verlags. Es gibt Hinweise, dass ein Teil
+    der Datensätze heruntergeladen wurde. Je nach Konto sind Name,
+    E-Mail-Adresse, Benutzername, Schule und Schulkennungen betroffen.
+  en: >-
+    On 20 December 2026, someone gained unauthorised access to a test copy
+    containing real data of Edelvives Digital+, the digital book platform of
+    Spanish textbook publisher Edelvives. The copy was held by OneClick, the
+    publisher's technical service provider. There are indications that some
+    of the records were downloaded. Depending on the account, name, email
+    address, username, school and school identifiers are affected.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-20"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Die Kopie konnte auch geschützte Fassungen von Passwörtern enthalten.
+      Informiert werden auch Minderjährige und ihre Familien. Die Zahl der
+      betroffenen Konten wird nicht genannt.
+    en: >-
+      The copy could also contain protected versions of passwords. Minors and
+      their families are also being informed. The number of accounts affected
+      is not given.
+sources:
+  - title: "Acceso a una copia con datos de cuentas de Edelvives Digital+"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/edelvives-2026-12-30/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

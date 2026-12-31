@@ -1,0 +1,60 @@
+id: 2026-12-30-magic-pass
+organization: magic-pass
+title:
+  de: "Unbefugter Zugriff auf Kundendaten des Skiabonnements Magic Pass"
+  en: "Unauthorised access to customer data of ski pass provider Magic Pass"
+summary:
+  de: >-
+    Beim Schweizer Bergbahn-Abonnement Magic Pass verschafften sich
+    Unbefugte in der Nacht vom 28. auf den 29. Dezember 2026 Zugriff auf
+    Daten. Das teilte der Anbieter seinen Kunden am 30. Dezember 2026 in
+    einem Schreiben mit. Entwendet worden sein könnten Name, Anrede,
+    E-Mail-Adresse, Telefonnummer sowie Liefer- und Rechnungsadressen. Die
+    ausgenutzten technischen Schwachstellen sind laut Magic Pass behoben,
+    die Pässe bleiben gültig.
+  en: >-
+    Unauthorised parties gained access to data of the Swiss mountain railway
+    subscription Magic Pass during the night of 28 to 29 December 2026. The
+    provider told its customers in a letter on 30 December 2026. Name, form
+    of address, email address, telephone number and delivery and billing
+    addresses may have been stolen. According to Magic Pass, the technical
+    vulnerabilities exploited have been fixed and passes remain valid.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-28"
+  to: "2026-12-29"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Geburtsdaten, Abonnementnummern, QR-Codes, Passwörter und
+      Zahlungsinformationen sind laut dem Schreiben nicht betroffen. Eine Zahl
+      der Betroffenen wird nicht genannt. Für die Saison 2026/27 wurden bis
+      Ende Oktober mehr als 383.000 Abonnemente verkauft.
+    en: >-
+      According to the letter, dates of birth, subscription numbers, QR codes,
+      passwords and payment information are not affected. No number of people
+      affected is given. More than 383,000 subscriptions had been sold for the
+      2026/27 season by the end of October.
+sources:
+  - title: "Magic Pass von Cyberangriff betroffen"
+    publisher: "watson"
+    url: https://www.watson.ch/wirtschaft/schweiz/465560396-magic-pass-von-cyberangriff-betroffen
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+  - title: "Magic Pass von Cyberangriff betroffen"
+    publisher: "cash"
+    url: https://www.cash.ch/news/magic-pass-von-cyberangriff-betroffen-995606
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+  - title: "Magic Pass gehackt – Kundendaten betroffen"
+    publisher: "Nau.ch"
+    url: https://www.nau.ch/news/schweiz/magic-pass-gehackt-kundendaten-betroffen-67220288
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

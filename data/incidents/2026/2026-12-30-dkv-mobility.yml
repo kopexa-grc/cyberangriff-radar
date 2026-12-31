@@ -1,0 +1,55 @@
+id: 2026-12-30-dkv-mobility
+organization: dkv-mobility
+title:
+  de: "Unbefugter Zugriff auf das Kundenportal DKV Cockpit von DKV Mobility"
+  en: "Unauthorised access to DKV Mobility's customer portal DKV Cockpit"
+summary:
+  de: >-
+    Der Tankkarten- und Mobilitätsdienstleister DKV Mobility aus Ratingen
+    informierte Kunden über einen unbefugten Zugriff auf sein Kundenportal
+    DKV Cockpit. Ursache war nach damaligem Stand eine Sicherheitslücke in
+    einer externen Softwarekomponente. Zugegriffen wurde offenbar auf
+    Firmenname, Umsatzsteuer-Identifikationsnummer, Geschäftsanschrift und
+    E-Mail-Adresse sowie auf vollständige Kartennummern mit Gültigkeitsdatum
+    und Kartenlimits. Das Unternehmen informierte die zuständigen Behörden
+    und erstattete Strafanzeige.
+  en: >-
+    Fuel card and mobility service provider DKV Mobility, based in Ratingen,
+    Germany, informed customers of unauthorised access to its customer
+    portal DKV Cockpit. According to the findings at the time, the cause was
+    a vulnerability in an external software component. The company name, VAT
+    identification number, business address and email address were
+    apparently accessed, as were full card numbers with expiry date and card
+    limits. The company informed the competent authorities and filed a
+    criminal complaint.
+disclosedOn: "2026-12-30"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      In sehr wenigen Fällen könnten laut DKV Mobility auch Transaktions- und
+      Rechnungsdaten betroffen sein; Passwörter, Zugangsdaten und
+      Zahlungsdaten sind demnach nicht betroffen. Der Zeitpunkt des Zugriffs
+      und die Zahl der Betroffenen werden nicht genannt. Die Mitteilung trägt
+      kein Datum; das Datum hier ist der Tag des ersten geöffneten Berichts.
+    en: >-
+      According to DKV Mobility, transaction and invoice data could also be
+      affected in a very limited number of cases; passwords, login details and
+      payment data are not affected. Neither the time of the access nor the
+      number of those affected is given. The notice carries no date; the date
+      used here is the day of the earliest report opened.
+sources:
+  - title: "Information über einen IT-Sicherheitsvorfall bei DKV Mobility"
+    publisher: "DKV Mobility"
+    url: https://webversion.dkv-mobility.com/information-%C3%BCber-einen-it-sicherheitsvorfall-bei-dkv-mobility
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Security-Briefing 30.12.2026: DKV Mobility gehackt"
+    publisher: "nbreview.de"
+    url: https://nbreview.de/security-briefing-30-12-2026-dkv-mobility/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

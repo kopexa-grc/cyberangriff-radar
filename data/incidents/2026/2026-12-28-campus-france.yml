@@ -1,0 +1,51 @@
+id: 2026-12-28-campus-france
+organization: campus-france
+title:
+  de: "Mitgliederdaten des Netzwerks France Alumni entwendet"
+  en: "Member data of the France Alumni network stolen"
+summary:
+  de: >-
+    Zwischen dem 17. und 20. Dezember 2026 wurde die Plattform France
+    Alumni, das Netzwerk für ehemalige internationale Studierende in
+    Frankreich, über Systeme eines technischen Dienstleisters von Campus
+    France angegriffen. Dabei wurden personenbezogene Daten von Mitgliedern
+    abgezogen, je nach Person Identitäts- und Kontaktdaten, berufliche
+    Angaben und das gehashte Passwort. Campus France machte den Vorfall am
+    28. Dezember 2026 öffentlich.
+  en: >-
+    Between 17 and 20 December 2026, the France Alumni platform, the network
+    for former international students in France, was attacked through
+    systems of a technical service provider of Campus France. Personal data
+    of members was extracted, depending on the person identity and contact
+    data, professional information and the hashed password. Campus France
+    made the incident public on 28 December 2026.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-17"
+  to: "2026-12-20"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen und der Name des Dienstleisters werden nicht
+      genannt. Die Datenschutzbehörde CNIL wurde informiert.
+    en: >-
+      The number of people affected and the name of the service provider are
+      not given. The data protection authority CNIL was informed.
+sources:
+  - title: "Incident de sécurité France Alumni : information sur vos données personnelles"
+    publisher: "Campus France"
+    url: https://www.campusfrance.org/fr/incident-de-securite-france-alumni-information-sur-vos-donnees-personnelles
+    kind: organization
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-31"
+  - title: "France Alumni victime d'un vol de données personnelles"
+    publisher: "ZATAZ"
+    url: https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,38 @@
+id: 2026-12-23-core-concept-technologies
+organization: core-concept-technologies
+title:
+  de: "Kundendaten und Quellcode bei Core Concept Technologies abgeflossen"
+  en: "Client data and source code leaked at Core Concept Technologies"
+summary:
+  de: >-
+    Der börsennotierte japanische IT-Dienstleister Core Concept
+    Technologies meldete am 23. Dezember 2026 einen unbefugten Zugriff auf
+    seine Cloud-Umgebung. Die Zugangsdaten stammten aus einem früher
+    genutzten externen Dienst für IT-Verwaltung. Abgeflossen sind E-Mails
+    und Dokumente sowie Quellcode und Zugangsdaten aus Kundenprojekten.
+  en: >-
+    Listed Japanese IT service provider Core Concept Technologies reported
+    unauthorized access to its cloud environment on 23 December 2026. The
+    credentials came from an external IT management service it had used in
+    the past. Emails and documents as well as source code and credentials
+    from client projects were leaked.
+disclosedOn: "2026-12-23"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Einige Dienste wurden vorübergehend angehalten.
+    en: >-
+      Some services were paused temporarily.
+sources:
+  - title: "不正アクセスの発生および情報漏えいに関するお知らせ｜コアコンセプト・テクノロジー（4371）の適時開示"
+    publisher: "Komori"
+    url: https://komori.app/company/4371/disclosure/20261223501825
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

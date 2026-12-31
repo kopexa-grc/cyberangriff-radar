@@ -31,15 +31,20 @@ impact:
   note:
     de: >-
       Allein bei Asahi Shimbun wurden 26.620 abgeflossene Datensätze
-      bestätigt. Passwörter von KDDI-Teilnehmenden waren nach Angaben von
-      KDDI nicht betroffen.
+      bestätigt. Passwörter von KDDI-Teilnehmenden waren nach Angaben
+      von KDDI nicht betroffen. Auch bei Buchungen und Verlosungen des
+      Tokyo Disney Resort könnten Daten abgeflossen sein.
     en: >-
       Asahi Shimbun alone confirmed 26,620 leaked records. According to
-      KDDI, passwords of its participants were not leaked.
+      KDDI, passwords of its participants were not leaked. Data from
+      bookings and prize draws at Tokyo Disney Resort may also have been
+      leaked.
 related:
   - organization: asahi-shimbun
     role: customer
   - organization: kddi
+    role: customer
+  - organization: oriental-land
     role: customer
 sources:
   - title: "外部サービスへの不正アクセスによる個人情報漏えいに関するおわびとご報告"
@@ -53,4 +58,10 @@ sources:
     kind: related-party
     publishedOn: "2026-12-17"
     accessedOn: "2026-12-27"
-reviewedAt: "2026-12-27"
+  - title: "東京ディズニーリゾートの予約情報が漏えいのおそれ、外部サービス「eventos」の管理者権限を第三者が不正取得 パークチケットやホテル予約は対象外"
+    publisher: "テクノエッジ TechnoEdge"
+    url: https://www.techno-edge.net/article/2026/12/14/5993.html
+    kind: media
+    publishedOn: "2026-12-14"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

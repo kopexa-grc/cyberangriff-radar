@@ -7,18 +7,21 @@ title:
 summary:
   de: >-
     Kunden des Zahlungssoftware-Anbieters Serrala meldeten einen unbefugten
-    Zugriff vom 23. Dezember 2026. Menzis erklärte am 24. Dezember, Daten von
-    rund 115.000 Kundenkontakten könnten eingesehen worden sein, darunter
-    E-Mail-Adressen und Zahlungsangaben. DELA nannte am 25. Dezember 37.000
-    betroffene Kunden. Laut DELA wurde der Zugriff gesperrt; Kunden wurden
-    bereits am 24. Dezember benachrichtigt.
+    Zugriff vom 23. Dezember 2026. Menzis erklärte am 24. Dezember, Daten
+    von rund 115.000 Kundenkontakten könnten eingesehen worden sein,
+    darunter E-Mail-Adressen und Zahlungsangaben. DELA nannte am 25.
+    Dezember 37.000 betroffene Kunden. Achmea sprach von rund 198.000 Kunden
+    seiner Marken, ONVZ von rund 46.000 und Eneco von rund 3.000. Laut DELA
+    wurde der Zugriff gesperrt; Kunden wurden bereits am 24. Dezember
+    benachrichtigt.
   en: >-
     Customers of payment software provider Serrala reported unauthorized
     access on 23 December 2026. On 24 December, Menzis said data from around
-    115,000 customer contacts may have been viewed, including email addresses
-    and payment details. DELA reported 37,000 affected customers on
-    25 December. DELA said access had been blocked and customers had already
-    been notified on 24 December.
+    115,000 customer contacts may have been viewed, including email
+    addresses and payment details. DELA reported 37,000 affected customers
+    on 25 December. Achmea gave a figure of around 198,000 customers of its
+    brands, ONVZ around 46,000 and Eneco around 3,000. DELA said access had
+    been blocked and customers had already been notified on 24 December.
 disclosedOn: "2026-12-24"
 occurred:
   from: "2026-12-23"
@@ -29,17 +32,23 @@ impact:
     de: >-
       Eine eigene Bestätigung von Serrala wurde nicht gefunden. Die Zahlen
       betreffen unterschiedliche Kundengruppen und ergeben keine gesicherte
-      Gesamtzahl. Menzis meldet keine Hinweise auf eingesehene Bankkontonummern,
-      Kreditkartendaten oder medizinische Daten.
+      Gesamtzahl. Menzis meldet keine Hinweise auf eingesehene
+      Bankkontonummern, Kreditkartendaten oder medizinische Daten.
     en: >-
       No confirmation from Serrala itself was found. The figures concern
-      different customer groups and do not establish an overall total.
-      Menzis reports no indication that bank account numbers, credit card data
-      or medical data were viewed.
+      different customer groups and do not establish an overall total. Menzis
+      reports no indication that bank account numbers, credit card data or
+      medical data were viewed.
 related:
   - organization: menzis
     role: customer
   - organization: dela
+    role: customer
+  - organization: achmea
+    role: customer
+  - organization: onvz
+    role: customer
+  - organization: eneco
     role: customer
 sources:
   - title: Datalek bij leverancier van Menzis
@@ -60,4 +69,21 @@ sources:
     kind: media
     publishedOn: "2026-12-25"
     accessedOn: "2026-12-29"
-reviewedAt: "2026-12-29"
+  - title: "Achmea vraagt groep klanten extra alert te zijn op phishing"
+    publisher: "Achmea"
+    url: https://nieuws.achmea.nl/achmea-vraagt-groep-klanten-extra-alert-te-zijn-op-phishing/
+    kind: related-party
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-31"
+  - title: "Let extra op voor phishing"
+    publisher: "ONVZ"
+    url: https://www.onvz.nl/nieuws/onvz-vraagt-klanten-extra-op-te-letten-voor-phishing
+    kind: related-party
+    accessedOn: "2026-12-31"
+  - title: "Nepberichten herkennen"
+    publisher: "Eneco"
+    url: https://www.eneco.nl/klantenservice/nepberichten-herkennen/
+    kind: related-party
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

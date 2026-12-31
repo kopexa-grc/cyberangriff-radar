@@ -1,0 +1,45 @@
+id: 2026-12-02-livespace
+organization: livespace
+title:
+  de: "Passwörter aus dem Registrierungssystem des CRM-Anbieters Livespace entwendet"
+  en: "Passwords taken from the sign-up system of CRM provider Livespace"
+summary:
+  de: >-
+    Beim polnischen CRM-Anbieter Livespace hat ein Angreifer am 29. Oktober
+    2026 im Klartext gespeicherte Passwörter aus dem Registrierungssystem
+    erlangt und damit Anmeldungen in der CRM-Anwendung versucht. Das
+    bestätigte das Unternehmen gegenüber Sekurak, das am 2. Dezember
+    berichtete. Die ausgenutzte Schwachstelle in der Zugriffskontrolle wurde
+    am 30. Oktober behoben.
+  en: >-
+    At Polish CRM provider Livespace, an attacker obtained passwords stored
+    in plain text from the sign-up system on 29 October 2026 and used them
+    for login attempts in the CRM application. The company confirmed this to
+    Sekurak, which reported on 2 December. The access control vulnerability
+    that was exploited was fixed on 30 October.
+disclosedOn: "2026-12-02"
+occurred:
+  from: "2026-10-29"
+  to: "2026-10-29"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Livespace setzte gefährdete Passwörter zurück und informierte Kunden
+      nach eigenen Angaben ab dem 30. Oktober, am 13. November auch über das
+      Registrierungssystem.
+    en: >-
+      Livespace reset passwords at risk and, by its own account, informed
+      customers from 30 October, and on 13 November also about the sign-up
+      system.
+sources:
+  - title: "Wyciek z aplikacji Livespace CRM. Część haseł przechowywanych było w formie jawnej."
+    publisher: "Sekurak"
+    url: https://sekurak.pl/wyciek-z-aplikacji-livespace-crm-czesc-hasel-przechowywanych-bylo-w-formie-jawnej/
+    kind: media
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

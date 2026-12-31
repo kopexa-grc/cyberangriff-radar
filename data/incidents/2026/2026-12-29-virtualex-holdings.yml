@@ -1,0 +1,41 @@
+id: 2026-12-29-virtualex-holdings
+organization: virtualex-holdings
+title:
+  de: "Dateien aus einem Cloud-Dienst der Virtualex-Gruppe heruntergeladen"
+  en: "Files downloaded from a cloud service of the Virtualex group"
+summary:
+  de: >-
+    Die börsennotierte japanische Virtualex Holdings meldete am 29.
+    Dezember 2026 einen unbefugten Zugriff auf einen externen Cloud-Dienst
+    ihrer Tochter Virtualex Consulting. Am Abend des 27. Dezember wurden
+    mit gestohlenen Zugangsdaten Dateien heruntergeladen. Sie enthalten
+    Angaben zu Auftraggebern sowie einige Namen und Anschriften.
+  en: >-
+    Listed Japanese company Virtualex Holdings reported unauthorized
+    access to an external cloud service used by its subsidiary Virtualex
+    Consulting on 29 December 2026. On the evening of 27 December, files
+    were downloaded using stolen credentials. They contain information on
+    client companies as well as some names and addresses.
+disclosedOn: "2026-12-29"
+occurred:
+  from: "2026-12-27"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Softwareprodukte des Unternehmens, etwa inspirX, sind laut
+      Mitteilung nicht betroffen.
+    en: >-
+      According to the notice, the company's software products such as
+      inspirX are not affected.
+sources:
+  - title: "不正アクセスによる情報漏えいに関するお詫びとお知らせ"
+    publisher: "Virtualex Holdings"
+    url: https://tdnet-pdf.kabutan.jp/20261229/140120261229504902.pdf
+    kind: organization
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

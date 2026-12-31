@@ -1,0 +1,47 @@
+id: 2026-12-29-virtual-regatta
+organization: virtual-regatta
+title:
+  de: "Spielerdaten des Segelspiels Virtual Regatta kopiert"
+  en: "Player data of sailing game Virtual Regatta copied"
+summary:
+  de: >-
+    Der französische Spieleanbieter Virtual Regatta informierte Nutzer, dass
+    am 27. Dezember 2026 und in der folgenden Nacht jemand mehrere
+    Schwachstellen ausnutzte und Daten von Konten des Spiels Virtual Regatta
+    Offshore kopierte. Betroffen sind E-Mail-Adresse, Pseudonym, gehashtes
+    Passwort, Land und Kaufhistorie, bei einem Teil der Spieler auch Name,
+    Geburtsdatum, Telefonnummer und Adresse.
+  en: >-
+    French game provider Virtual Regatta informed users that on 27 December
+    2026 and during the following night, someone exploited several
+    vulnerabilities and copied data from accounts of the game Virtual
+    Regatta Offshore. The email address, username, hashed password, country
+    and purchase history are affected, and for some players also name, date
+    of birth, telephone number and address.
+disclosedOn: "2026-12-29"
+occurred:
+  from: "2026-12-27"
+  to: "2026-12-28"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Quelle ist die von Bonjour la fuite wiedergegebene E-Mail des
+      Unternehmens. Vollständige Kartennummern wurden demnach nicht gefunden;
+      Passwörter wurden zurückgesetzt. Die Zahl der Betroffenen wird nicht
+      genannt.
+    en: >-
+      The source is the company's email reproduced by Bonjour la fuite.
+      According to it, no full card numbers were found and passwords have been
+      reset. The number of people affected is not given.
+sources:
+  - title: "Bonjour la fuite: Virtual Regatta"
+    publisher: "Bonjour la fuite"
+    url: https://bonjourlafuite.eu.org/img/virtual-regatta.png
+    kind: researcher
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

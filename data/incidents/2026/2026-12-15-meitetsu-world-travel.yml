@@ -1,0 +1,48 @@
+id: 2026-12-15-meitetsu-world-travel
+organization: meitetsu-world-travel
+title:
+  de: "Reisedaten bei Meitetsu World Travel möglicherweise abgeflossen"
+  en: "Travel data possibly leaked at Meitetsu World Travel"
+summary:
+  de: >-
+    Beim japanischen Reiseveranstalter Meitetsu World Travel griffen
+    Unbefugte am 10. Dezember 2026 auf einen Webserver zu. Das Unternehmen
+    prüft bis zu rund vier Millionen Datensätze mit Namen, Geburtsdaten,
+    Anschriften, Kontaktdaten und Reisepassnummern. Onlinebuchungen sind
+    ausgesetzt.
+  en: >-
+    Unauthorized parties accessed a web server at Japanese travel operator
+    Meitetsu World Travel on 10 December 2026. The company is examining up
+    to around four million records with names, dates of birth, addresses,
+    contact details and passport numbers. Online booking has been
+    suspended.
+disclosedOn: "2026-12-15"
+occurred:
+  from: "2026-12-10"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Ein Abfluss war nach der Aktualisierung vom 23. Dezember noch in
+      Prüfung.
+    en: >-
+      According to the update of 23 December, a leak was still being
+      examined.
+related:
+  - organization: nagoya-railroad
+    role: customer
+sources:
+  - title: "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ"
+    publisher: "Meitetsu World Travel"
+    url: https://www.mwt.co.jp/press/2026/press_20261215.pdf
+    kind: organization
+    publishedOn: "2026-12-15"
+    accessedOn: "2026-12-31"
+  - title: "【重要】外部システムにおける個人情報漏えいの可能性に関するお詫びとお知らせ"
+    publisher: "Nagoya Railroad"
+    url: https://www.meitetsu.co.jp/info/1289588_8009.html
+    kind: related-party
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

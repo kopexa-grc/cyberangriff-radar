@@ -1,0 +1,42 @@
+id: 2026-12-28-irn-portugal
+organization: irn-portugal
+title:
+  de: "Unbefugter Massenabruf aus dem portugiesischen Fahrzeugregister"
+  en: "Unauthorised bulk download from the Portuguese vehicle register"
+summary:
+  de: >-
+    Das portugiesische Register- und Notariatsinstitut IRN machte am 28.
+    Dezember 2026 einen Vorfall auf der Plattform Automóvel Online bekannt,
+    der am 22. Dezember entdeckt worden war. Dabei wurden automatisiert und
+    unbefugt Registerauszüge zu Fahrzeugen ausgestellt und heruntergeladen.
+    Sie enthalten Namen und Adressen der Halter sowie Angaben zu
+    eingetragenen Belastungen.
+  en: >-
+    The Portuguese registry and notary institute IRN disclosed an incident
+    on the Automóvel Online platform on 28 December 2026 that had been
+    detected on 22 December. Vehicle register certificates were issued and
+    downloaded automatically and without authorisation. They contain the
+    names and addresses of owners and details of registered encumbrances.
+disclosedOn: "2026-12-28"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Telefonnummern, E-Mail-Adressen und Bankdaten stehen laut IRN nicht in
+      den Auszügen. Das Institut sperrte das genutzte Konto und informierte
+      die Datenschutzbehörde CNPD. Die Zahl der Auszüge wird nicht genannt.
+    en: >-
+      According to the IRN, the certificates contain no telephone numbers,
+      email addresses or bank data. The institute blocked the account used and
+      informed the data protection authority CNPD. The number of certificates
+      is not given.
+sources:
+  - title: "Incidente de segurança na plataforma Automóvel Online deu acesso a nomes e moradas de condutores"
+    publisher: "Observador"
+    url: https://observador.pt/2026/12/28/incidente-de-seguranca-na-plataforma-automovel-online-deu-acesso-a-nomes-e-moradas-de-condutores/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

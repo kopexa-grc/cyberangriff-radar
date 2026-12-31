@@ -1,0 +1,44 @@
+id: 2026-12-31-astro-indonesia
+organization: astro-indonesia
+title:
+  de: "Kundendaten beim indonesischen Lieferdienst Astro betroffen"
+  en: "Customer data affected at Indonesian delivery service Astro"
+summary:
+  de: >-
+    Der indonesische Lebensmittel-Lieferdienst Astro bestätigte einen
+    unbefugten Zugriff auf seine Systeme am 28. Dezember 2026. Betroffen
+    sind Name, Telefonnummer und E-Mail-Adresse aller Kunden. Bei einem
+    Teil kommen Bestell- und Zahlungsverlauf, Anschriften, verschlüsselte
+    Ausweisnummern, gehashte PINs und maskierte Kartendaten hinzu.
+  en: >-
+    Indonesian grocery delivery service Astro confirmed unauthorized
+    access to its systems on 28 December 2026. The name, telephone number
+    and email address of all customers are affected. For some, order and
+    payment history, addresses, encrypted identity card numbers, hashed
+    PINs and masked card data are also involved.
+disclosedOn: "2026-12-31"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Bei wenigen Kunden sind auch Guthaben, Kontonummern für
+      Auszahlungen, IP-Adressen, Standorte und Chats mit dem
+      Kundendienst betroffen. Das Unternehmen informierte das
+      Ministerium für Kommunikation und Digitales. Als Datum ist der Tag
+      des Berichts angegeben.
+    en: >-
+      For a small number of customers, balances, account numbers for
+      withdrawals, IP addresses, locations and customer service chats
+      are also affected. The company informed the ministry of
+      communication and digital affairs. The date given is that of the
+      report.
+sources:
+  - title: "Astro Dibobol, Nama dan Alamat Pengguna hingga Saldo Bocor"
+    publisher: "CNBC Indonesia"
+    url: https://www.cnbcindonesia.com/tech/20261231084601-37-798624/astro-dibobol-nama-dan-alamat-pengguna-hingga-saldo-bocor
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -34,26 +34,33 @@ occurred:
 attackTypes: [unauthorized-access, data-breach]
 status: confirmed
 impact:
+  dataExfiltrated: true
   operationsDisrupted: true
   note:
     de: >-
-      Zahlen zu betroffenen Kunden oder Personen nennt das Unternehmen nicht.
-      Eine Mitnahme von Daten nach außen ist nach seinen Angaben nicht
-      bestätigt, eine Einsichtnahme durch Dritte lässt sich aber nicht
-      ausschließen. Für den Dienst MMDS hält das Unternehmen einen Abfluss
-      personenbezogener Daten für sehr wahrscheinlich. Ursache und
-      Eindringweg nennt der dritte Bericht nicht. Cygames verlegt die
-      Betriebsumgebung der betroffenen Spiele laut dem Bericht zu AWS.
+      Laut vierter Mitteilung vom 18. Dezember sind Systeme von zwölf
+      Hostingkunden und Daten von 34 Kunden des E-Mail-Dienstes MMDS
+      betroffen. Bei einigen Kunden ist ein Abfluss bestätigt, bei
+      anderen lässt sich eine Einsichtnahme nicht ausschließen.
+      Ausgangspunkt waren gestohlene Zugangsdaten eines Kunden, danach
+      wurde eine Schwachstelle in der Verwaltungsoberfläche ausgenutzt.
+      Der Ticketanbieter LivePocket behandelt 10.399.360 E-Mail-Adressen
+      als abgeflossen. Cygames verlegt die Betriebsumgebung der
+      betroffenen Spiele zu AWS.
     en: >-
-      The company gives no figures on affected customers or people. According
-      to the company, removal of data to the outside has not been confirmed,
-      but viewing by third parties cannot be ruled out. For the MMDS service,
-      the company considers a leak of personal data highly likely. The third
-      report does not state the cause or the route of intrusion. According to
-      the report, Cygames is moving the operating environment of the affected
-      games to AWS.
+      According to the fourth report of 18 December, systems of twelve
+      hosting customers and data of 34 customers of the MMDS email
+      service are affected. For some customers a leak is confirmed, for
+      others viewing by third parties cannot be ruled out. The starting
+      point was stolen credentials of a customer, after which a
+      vulnerability in the administration interface was exploited.
+      Ticketing provider LivePocket is treating 10,399,360 email
+      addresses as leaked. Cygames is moving the operating environment
+      of the affected games to AWS.
 related:
   - organization: cygames
+    role: customer
+  - organization: livepocket
     role: customer
 sources:
   - title: "【第3報】弊社データセンター内の管理サーバーへの不正アクセスに関するお知らせ"
@@ -62,4 +69,16 @@ sources:
     kind: organization
     publishedOn: "2026-12-07"
     accessedOn: "2026-12-13"
-reviewedAt: "2026-12-13"
+  - title: "【第4報（一部追記あり）】弊社データセンター内の管理サーバーへの不正アクセスに関するお知らせ"
+    publisher: "NHN Techorus"
+    url: https://nhn-techorus.com/support/detail/2026_1218_1
+    kind: organization
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-31"
+  - title: "電子チケットの「LivePocket」、委託先への不正アクセスで約1040万件のメアドが漏えいの恐れ"
+    publisher: "ケータイ Watch"
+    url: https://k-tai.watch.impress.co.jp/docs/news/2167805.html
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

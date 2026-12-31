@@ -1,0 +1,60 @@
+id: 2026-12-23-oscar-health
+organization: oscar-health
+title:
+  de: "Drei Datenpannen beim Krankenversicherer Oscar Health"
+  en: "Three data breaches at health insurer Oscar Health"
+summary:
+  de: >-
+    Der US-Krankenversicherer Oscar Health informiert seit dem 23.
+    Dezember 2026 über drei Vorfälle. Am 22. und 23. November kopierten
+    Unbefugte über ein Mitarbeiterkonto Mitgliederdaten. Am 24. November
+    fielen betrügerisch registrierte Konten im Portal für
+    Leistungserbringer auf, über die auch falsche Abrechnungen
+    eingereicht wurden. Um den 12. Dezember entdeckte das Unternehmen
+    Anmeldungen mit erbeuteten Zugangsdaten von Leistungserbringern,
+    Maklern und Mitgliedern.
+  en: >-
+    The US health insurer Oscar Health has been notifying people about
+    three incidents since 23 December 2026. On 22 and 23 November,
+    unauthorized parties copied member data through an employee account.
+    On 24 November, fraudulently registered accounts were found in the
+    provider portal, which were also used to file false claims. Around
+    12 December, the company discovered logins with compromised
+    credentials of providers, brokers and members.
+disclosedOn: "2026-12-23"
+occurred:
+  from: "2026-11-22"
+attackTypes: [data-breach, account-takeover, fraud]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      SecurityWeek nennt unter Verweis auf andere Berichte insgesamt
+      8.103.237 Betroffene. In Texas sind nach der Meldung an den
+      Generalstaatsanwalt 1.584.789 Menschen betroffen. Je nach
+      Vorfall geht es um Namen, Kontaktdaten, Geburtsdaten,
+      Sozialversicherungsnummern, klinische Angaben und
+      Abrechnungsdaten.
+    en: >-
+      SecurityWeek gives a total of 8,103,237 people affected with
+      reference to other reports. In Texas, 1,584,789 people are affected according to
+      the notification to the attorney general. Depending on the
+      incident, the data includes names, contact details, dates of
+      birth, Social Security numbers, clinical information and claims
+      data.
+sources:
+  - title: "Oscar Health Data Breaches Impact 8.1 Million People"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+  - title: "Oscar Health Data Breach Impacts At Least 1.58M"
+    publisher: "ClaimDepot"
+    url: https://www.claimdepot.com/data-breach/oscar-health-2026-12
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

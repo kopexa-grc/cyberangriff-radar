@@ -1,0 +1,49 @@
+id: 2026-12-21-apache-software-foundation
+organization: apache-software-foundation
+title:
+  de: "Unbefugter Zugriff auf interne Infrastruktur der Apache Software Foundation"
+  en: "Unauthorized access to internal infrastructure of the Apache Software Foundation"
+summary:
+  de: >-
+    Die Apache Software Foundation entdeckte am 8. Dezember 2026 einen
+    unbefugten Zugriff auf Teile ihrer internen Infrastruktur. Einstieg
+    war eine öffentlich erreichbare Demo-Installation von Apache Syncope
+    mit Test-Zugangsdaten für Administratoren, über die sich Befehle
+    ausführen ließen. Die Angreifer erreichten einige interne Systeme,
+    Sicherungen und gespeicherte Zugangsdaten. Quellcode und
+    veröffentlichte Software sind nach Einschätzung der Stiftung nicht
+    betroffen.
+  en: >-
+    On 8 December 2026, the Apache Software Foundation identified
+    unauthorized access to parts of its internal infrastructure. The
+    entry point was a publicly reachable Apache Syncope demo instance
+    with administrator test credentials, which allowed commands to be
+    executed. The attackers reached some internal systems, backups and
+    stored credentials. The foundation believes that source code and
+    released software are not affected.
+disclosedOn: "2026-12-21"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Ausgenutzt wurde die Schwachstelle CVE-2026-149407. Die Stiftung
+      hat Zugangsdaten ausgetauscht.
+    en: >-
+      The vulnerability CVE-2026-149407 was exploited. The foundation
+      has replaced credentials.
+sources:
+  - title: "Apache Software Foundation Security Notice"
+    publisher: "Apache Software Foundation"
+    url: https://infra.apache.org/blog/security-notice-2026.html
+    kind: organization
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-31"
+  - title: "Apache Software Foundation discloses breach, resets credentials"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

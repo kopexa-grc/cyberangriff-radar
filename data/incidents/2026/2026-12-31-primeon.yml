@@ -1,0 +1,45 @@
+id: 2026-12-31-primeon
+organization: primeon
+title:
+  de: "Angriff auf LangLion, eine polnische Plattform für Sprachschulen"
+  en: "Attack on LangLion, a Polish platform for language schools"
+summary:
+  de: >-
+    Die polnische Plattform LangLion für Sprachschulen, betrieben von
+    Primeon, war am 24. Dezember 2026 Ziel eines automatisierten
+    Massenangriffs auf Administratorkonten. Das berichtete CyberDefence24 am
+    31. Dezember unter Berufung auf die Sprachschule Centrum Języków Obcych
+    Moose. Aus deren Konto luden die Angreifer einen Teil der Daten
+    herunter, darunter möglicherweise Daten von Kindern.
+  en: >-
+    LangLion, a Polish platform for language schools run by Primeon, was the
+    target of an automated mass attack on administrator accounts on 24
+    December 2026. CyberDefence24 reported this on 31 December, citing the
+    language school Centrum Języków Obcych Moose. The attackers downloaded
+    part of the data from the school's account, possibly including data of
+    children.
+disclosedOn: "2026-12-31"
+occurred:
+  from: "2026-12-24"
+  to: "2026-12-24"
+attackTypes: [account-takeover, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Ob weitere Schulen betroffen sind, war nicht bekannt. Primeon sperrte
+      nach Angaben der Schule den Zugriff, machte die Zugangsdaten ungültig
+      und tauschte den API-Schlüssel aus.
+    en: >-
+      It was not known whether further schools are affected. According to
+      the school, Primeon blocked the access, revoked the credentials and
+      replaced the API key.
+sources:
+  - title: "Zhakowano platformę dla szkół językowych. Ryzyko wycieku danych dzieci"
+    publisher: "CyberDefence24"
+    url: https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/zhakowano-platforme-dla-szkol-jezykowych-ryzyko-wycieku-danych-dzieci
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

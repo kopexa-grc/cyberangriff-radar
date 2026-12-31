@@ -1,0 +1,42 @@
+id: 2026-12-23-stanley-black-decker
+organization: stanley-black-decker
+title:
+  de: "Kundendaten von Stanley Black & Decker veröffentlicht"
+  en: "Customer data of Stanley Black & Decker published"
+summary:
+  de: >-
+    Laut Have I Been Pwned hat die Erpressergruppe Redwire im Dezember
+    2026 Daten veröffentlicht, die aus dem Zendesk-System für
+    Kundenanfragen des Werkzeugherstellers Stanley Black & Decker
+    stammen sollen. Darin stehen 4.571.203 E-Mail-Adressen sowie Namen,
+    Telefonnummern, Anschriften und Angaben zu Produkten, Käufen und
+    Garantien.
+  en: >-
+    According to Have I Been Pwned, the extortion group Redwire
+    published data in December 2026 that is said to come from the
+    Zendesk customer support system of tool manufacturer Stanley Black &
+    Decker. It contains 4,571,203 email addresses along with names,
+    telephone numbers, postal addresses and product, purchase and
+    warranty details.
+disclosedOn: "2026-12-23"
+attackTypes: [data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Stellungnahme des Unternehmens lag bei der Prüfung nicht
+      vor.
+    en: >-
+      No statement by the company was available at the time of review.
+actor:
+  name: "Redwire"
+  attributedBy: "Have I Been Pwned"
+sources:
+  - title: "Stanley Black & Decker Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/StanleyBlackAndDecker
+    kind: researcher
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

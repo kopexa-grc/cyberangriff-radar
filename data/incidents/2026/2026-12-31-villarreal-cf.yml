@@ -1,0 +1,46 @@
+id: 2026-12-31-villarreal-cf
+organization: villarreal-cf
+title:
+  de: "Daten von Dauerkarteninhabern des Villarreal CF heruntergeladen"
+  en: "Data of Villarreal CF season ticket holders downloaded"
+summary:
+  de: >-
+    Der spanische Fußballverein Villarreal CF informierte seine
+    Dauerkarteninhaber über einen Angriff auf die Plattform, mit der er
+    Rückerstattungen für abgetretene Dauerkarten abwickelt. Am 27. und 28.
+    Dezember 2026 nutzte jemand eine Schwachstelle aus und lud Daten
+    herunter: Name, Telefonnummer, E-Mail-Adresse, Abonummer, Kennung, PIN
+    und vollständige IBAN. Der Verein sperrte den Zugang am 29. Dezember.
+  en: >-
+    Spanish football club Villarreal CF informed its season ticket holders
+    of an attack on the platform it uses to handle refunds for season
+    tickets passed on. On 27 and 28 December 2026, someone exploited a flaw
+    and downloaded data: name, telephone number, email address, member
+    number, identifier, PIN and full IBAN. The club blocked the access on 29
+    December.
+disclosedOn: "2026-12-31"
+occurred:
+  from: "2026-12-27"
+  to: "2026-12-28"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Über die Plattform wurden auch unbefugte E-Mails zu einer Spielverlegung
+      verschickt. Die Zahl der Betroffenen wird nicht genannt. Das Datum ist
+      der Tag, an dem brechas.es die E-Mail erhielt.
+    en: >-
+      Unauthorised emails about a postponed match were also sent from the
+      platform. The number of people affected is not given. The date is the
+      day on which brechas.es received the email.
+sources:
+  - title: "Descarga de datos de abonados del Villarreal CF"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/villarreal-2026-12-31/
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

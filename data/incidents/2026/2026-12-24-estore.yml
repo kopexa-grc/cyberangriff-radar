@@ -19,16 +19,20 @@ summary:
     stated that stored information may have been leaked to third parties.
 disclosedOn: "2026-12-24"
 attackTypes: [unauthorized-access]
-status: reported
+status: confirmed
 impact:
   operationsDisrupted: true
   note:
     de: >-
       Ein tatsächlicher Datenabfluss war nicht bestätigt. Angaben zu
-      Datenarten und zur Zahl der Betroffenen lagen nicht vor.
+      Datenarten und zur Zahl der Betroffenen lagen nicht vor. Laut
+      Estore waren die Dienste am 24. Dezember um 16 Uhr vollständig
+      abgeschaltet. Ein Termin für den Neustart steht nicht fest.
     en: >-
-      An actual data leak had not been confirmed. No details were available
-      on data types or the number of people affected.
+      An actual data leak had not been confirmed. No details were
+      available on data types or the number of people affected.
+      According to Estore, all services had been shut down by 4 p.m. on
+      24 December. No restart date has been set.
 sources:
   - title: "BASE子会社のEストアーにサイバー攻撃、6サービス停止で個人情報漏洩の恐れ ショップサーブは全店舗の月額利用料を減額"
     publisher: "セキュリティ対策Lab"
@@ -36,4 +40,10 @@ sources:
     kind: media
     publishedOn: "2026-12-28"
     accessedOn: "2026-12-28"
-reviewedAt: "2026-12-28"
+  - title: "不正アクセスによる緊急サービス停止と個人情報漏えいの可能性に関するお知らせ"
+    publisher: "Estore"
+    url: https://estore.jp/press/20261228/
+    kind: organization
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

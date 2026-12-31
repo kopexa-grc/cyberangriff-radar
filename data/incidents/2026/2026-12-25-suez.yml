@@ -5,22 +5,32 @@ title:
   en: "Cyberattack at Suez: customer portals suspended"
 summary:
   de: >-
-    Beim französischen Versorger Suez wurden im Zusammenhang mit einem
-    Cyberangriff Kundenportale ausgesetzt, wie Le Monde Informatique am 25.
-    Dezember 2026 berichtete.
+    Der französische Versorger Suez hat nach einem Cyberangriff vom 22.
+    Dezember 2026 seine Onlinedienste für Wasserkunden vorsorglich
+    abgeschaltet. Kunden können Rechnungen dort weder einsehen noch
+    bezahlen. Die Wasserversorgung ist nach Angaben des Unternehmens nicht
+    betroffen.
   en: >-
-    French utility Suez suspended customer portals in connection with a
-    cyberattack, Le Monde Informatique reported on 25 December 2026.
+    French utility Suez switched off its online services for water customers
+    as a precaution after a cyberattack on 22 December 2026. Customers can
+    neither view nor pay bills there. According to the company, the water
+    supply is not affected.
 disclosedOn: "2026-12-25"
+occurred:
+  from: "2026-12-22"
 attackTypes: [other]
-status: reported
+status: confirmed
 impact:
   operationsDisrupted: true
   note:
     de: >-
-      Laut Bericht sind mindestens 24 Kundenportale ausgesetzt.
+      French Breaches zählte laut Slice42 am 26. Dezember 2026 mindestens 27
+      nicht erreichbare Websites. Art des Angriffs und ein möglicher
+      Datenabfluss sind nicht bekannt.
     en: >-
-      According to the report, at least 24 customer portals are suspended.
+      According to Slice42, French Breaches counted at least 27 unavailable
+      websites on 26 December 2026. The type of attack and any outflow of data
+      are not known.
 sources:
   - title: "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies"
     publisher: "Le Monde Informatique"
@@ -28,4 +38,15 @@ sources:
     kind: media
     publishedOn: "2026-12-25"
     accessedOn: "2026-12-27"
-reviewedAt: "2026-12-27"
+  - title: "Indisponibilité temporaire de nos services en ligne"
+    publisher: "Suez"
+    url: https://www.toutsurmoneau.fr/
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Cyberattaque contre Suez : au moins 27 sites d'eau indisponibles, de Toulouse à Avignon"
+    publisher: "Slice42"
+    url: https://slice42.com/suez-cyberattaque-facture-eau-decembre-2026/
+    kind: media
+    publishedOn: "2026-12-27"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

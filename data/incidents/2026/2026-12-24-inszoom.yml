@@ -1,0 +1,48 @@
+id: 2026-12-24-inszoom
+organization: inszoom
+title:
+  de: "Daten aus der Software für Einwanderungsfälle INSZoom kopiert"
+  en: "Data copied from immigration case software INSZoom"
+summary:
+  de: >-
+    Zwischen dem 26. Oktober und 3. November 2026 kopierten Unbefugte
+    Daten aus INSZoom, einer Cloud-Software für Einwanderungsfälle. Das
+    teilte die US-Kanzlei Maggio Kattar am 24. Dezember mit, deren
+    Mandantendaten betroffen sind. INSZoom hatte sie am 14. Dezember
+    informiert. Es geht unter anderem um Sozialversicherungs-, Pass- und
+    Einwanderungsnummern.
+  en: >-
+    Between 26 October and 3 November 2026, unauthorized parties copied
+    data from INSZoom, a cloud software for immigration cases. This was
+    announced on 24 December by the US law firm Maggio Kattar, whose
+    client data is affected. INSZoom had informed it on 14 December. The
+    data includes Social Security, passport and immigration numbers.
+disclosedOn: "2026-12-24"
+occurred:
+  from: "2026-10-26"
+  to: "2026-11-03"
+attackTypes: [data-breach, supply-chain]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Wie viele Kunden und Personen insgesamt betroffen sind, ist
+      nicht bekannt.
+    en: >-
+      The total number of customers and individuals affected is not
+      known.
+sources:
+  - title: "Notice Of Data Security Incident Involving INSZoom"
+    publisher: "Maggio Kattar"
+    url: https://maggio-kattar.com/news-events/notice-of-data-security-incident-involving-inszoom/
+    kind: related-party
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-31"
+  - title: "INSZoom Data Breach Exposes Personal and Contact Info"
+    publisher: "ClaimDepot"
+    url: https://www.claimdepot.com/data-breach/inszoom-2026-12
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

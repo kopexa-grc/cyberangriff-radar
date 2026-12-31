@@ -1,0 +1,60 @@
+id: 2026-10-11-rohlik-group
+organization: rohlik-group
+title:
+  de: "Datenabfluss aus dem Kundendienst von Rohlík und Kifli.hu"
+  en: "Data theft from the customer support of Rohlík and Kifli.hu"
+summary:
+  de: >-
+    Angreifer hatten Zugriff auf ein internes Werkzeug des Kundendienstes
+    beim tschechischen Online-Supermarkt Rohlík und luden Daten herunter.
+    Betroffen sind Namen, E-Mail-Adressen und die Kommunikation mit dem
+    Kundendienst und dem virtuellen Assistenten, bei einem Teil der Kunden
+    auch Telefonnummern, Gesprächsmitschriften und hochgeladene Dateien. Das
+    Unternehmen bemerkte den Zugriff nach Angaben der ungarischen Tochter
+    Kifli.hu am 5. Oktober 2026 und informierte die Kunden am 11. Oktober.
+    Auch ungarische Kunden können betroffen sein.
+  en: >-
+    Attackers gained access to an internal customer support tool at Czech
+    online supermarket Rohlík and downloaded data. Names, email addresses
+    and communication with customer support and the virtual assistant are
+    affected, and for some customers also phone numbers, call transcripts
+    and uploaded files. According to its Hungarian subsidiary Kifli.hu, the
+    company noticed the access on 5 October 2026 and informed customers on
+    11 October. Hungarian customers may also be affected.
+disclosedOn: "2026-10-11"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Wie viele Kunden betroffen sind, teilte Rohlík nicht mit. Anmelde- und
+      Zahlungssysteme waren nach Angaben des Unternehmens nicht betroffen.
+      Der Vorfall wurde der tschechischen Datenschutzbehörde und der
+      Cybersicherheitsbehörde NÚKIB gemeldet.
+    en: >-
+      Rohlík did not say how many customers are affected. According to the
+      company, login and payment systems were not affected. The incident was
+      reported to the Czech data protection authority and the cybersecurity
+      agency NÚKIB.
+sources:
+  - title: "Část údajů uživatelů Rohlíku byla odcizena, e-shop předal případ úřadům"
+    publisher: "ČeskéNoviny.cz (ČTK)"
+    url: https://www.ceskenoviny.cz/zpravy/2886332
+    kind: media
+    publishedOn: "2026-10-11"
+    accessedOn: "2026-12-31"
+  - title: "Rohlíku unikla data o zákaznících. Útočník mohl vidět jejich adresy, telefony i konverzace s AI"
+    publisher: "Lupa.cz"
+    url: https://www.lupa.cz/aktuality/rohliku-unikla-data-o-zakaznicich-utocnik-mohl-videt-jejich-adresy-telefony-i-konverzace-s-ai/
+    kind: media
+    publishedOn: "2026-10-11"
+    accessedOn: "2026-12-31"
+  - title: "Baj van: feltörték a Kifli.hu rendszerét, adatszivárgás történt, kikerültek az ügyfelek adatai"
+    publisher: "Világgazdaság"
+    url: https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/10/kifli-hu-adatszivargas-ugyfelek-feltortek
+    kind: media
+    publishedOn: "2026-10-11"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

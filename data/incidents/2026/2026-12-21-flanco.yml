@@ -1,0 +1,40 @@
+id: 2026-12-21-flanco
+organization: flanco
+title:
+  de: "E-Mail-Adressen von Onlinekunden der Elektronikkette Flanco abgezogen"
+  en: "Email addresses of online customers extracted from electronics chain Flanco"
+summary:
+  de: >-
+    Die rumänische Elektronikkette Flanco hat am 21. Dezember 2026
+    mitgeteilt, dass bei einem Sicherheitsvorfall E-Mail-Adressen von Kunden
+    unbefugt abgezogen wurden, die auf der Website bestellt hatten. Das
+    Unternehmen warnt vor betrügerischen Nachrichten in seinem Namen und
+    informierte die Datenschutzbehörde ANSPDCP.
+  en: >-
+    The Romanian electronics chain Flanco said on 21 December 2026 that
+    email addresses of customers who had ordered on its website were
+    extracted without authorisation in a security incident. The company
+    warns of fraudulent messages sent in its name and informed the data
+    protection authority ANSPDCP.
+disclosedOn: "2026-12-21"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Andere Daten wie Namen, Passwörter, Adressen, Telefonnummern oder
+      Bankdaten wurden nach Angaben des Unternehmens nicht abgezogen. Eine
+      Zahl der Betroffenen nennt der Bericht nicht.
+    en: >-
+      According to the company, no other data such as names, passwords,
+      addresses, phone numbers or bank data was extracted. The report gives
+      no number of people affected.
+sources:
+  - title: "IKEA și Flanco, vizate de atacuri cibernetice: ce date ale clienților au ajuns în pericol"
+    publisher: "Adevărul"
+    url: https://adevarul.ro/stiri-interne/evenimente/ikea-si-flanco-vizate-de-atacuri-cibernetice-ce-2580882.html
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

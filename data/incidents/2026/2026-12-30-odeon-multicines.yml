@@ -1,0 +1,45 @@
+id: 2026-12-30-odeon-multicines
+organization: odeon-multicines
+title:
+  de: "Zugriff auf das Ticketsystem der spanischen Kinokette Odeon Multicines"
+  en: "Access to the ticketing system of Spanish cinema chain Odeon Multicines"
+summary:
+  de: >-
+    Die spanische Kinokette Odeon Multicines informierte auf ihrer Website
+    und per E-Mail, dass jemand zwischen dem 19. und 20. Dezember 2026 in
+    die Server ihres Ticketsystems eingedrungen ist. Das Unternehmen hält es
+    für wahrscheinlich, dass Kundendaten mehrerer Kinos kopiert wurden:
+    E-Mail-Adresse, Telefonnummer, Postleitzahl und Kaufdetails, bei
+    Rechnungen auch Steuernummer und Anschrift.
+  en: >-
+    Spanish cinema chain Odeon Multicines stated on its website and by email
+    that someone had entered the servers of its ticketing system between 19
+    and 20 December 2026. The company considers it likely that customer data
+    of several cinemas was copied: email address, telephone number, postcode
+    and purchase details, and for invoices also tax number and address.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-19"
+  to: "2026-12-20"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Vollständige Kartennummern wurden in den geprüften Datenbanken nicht
+      gefunden. Die Zahl der Betroffenen wird nicht genannt. Die
+      Datenschutzbehörde AEPD ist informiert, der Betreiber des Ticketverkaufs
+      Cineticket erstattete Anzeige.
+    en: >-
+      No full card numbers were found in the databases examined. The number of
+      people affected is not given. The data protection authority AEPD has
+      been informed, and ticketing operator Cineticket filed a police
+      complaint.
+sources:
+  - title: "Posible copia de datos de clientes de los cines Odeon Multicines"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/odeonmulticines-2026-12-30/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

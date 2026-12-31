@@ -1,0 +1,53 @@
+id: 2026-12-10-microdeb
+organization: microdeb
+title:
+  de: "Kundendaten beim schwedischen Zahlungssystem-Anbieter Microdeb kopiert"
+  en: "Customer data copied at Swedish payment system provider Microdeb"
+summary:
+  de: >-
+    Der schwedische Anbieter von Zahlungssystemen für Gästekarten Microdeb
+    ist in der Nacht vom 4. auf den 5. Dezember 2026 Ziel eines
+    Dateneinbruchs geworden. Die Kommune Kungsbacka machte den Vorfall am
+    10. Dezember öffentlich. Dort wurden Telefonnummern, E-Mail-Adressen
+    oder Personennummern kopiert. Auch Chalmers Konferens informierte Gäste
+    mit Gästekarten.
+  en: >-
+    Microdeb, a Swedish provider of payment systems for guest cards, was hit
+    by a data intrusion in the night of 4 to 5 December 2026. The
+    municipality of Kungsbacka made the incident public on 10 December.
+    There, phone numbers, email addresses or personal identity numbers were
+    copied. Chalmers Konferens also informed guests who hold guest cards.
+disclosedOn: "2026-12-10"
+occurred:
+  from: "2026-12-04"
+  to: "2026-12-05"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Kartendaten sind nach Angaben von Microdeb nicht betroffen. Wie viele
+      Kunden und Personen insgesamt betroffen sind, nennen die Mitteilungen
+      nicht. Microdeb erstattete Anzeige.
+    en: >-
+      According to Microdeb, card data is not affected. The notices do not
+      state how many customers and people are affected in total. Microdeb
+      filed a police report.
+related:
+  - organization: kungsbacka-kommun
+    role: customer
+sources:
+  - title: "Dataintrång hos en av Kungsbacka kommuns leverantörer"
+    publisher: "Kungsbacka kommun"
+    url: https://kungsbacka.se/nyheter/nyhetsarkiv/2026-12-10-dataintrang-hos-en-av-kungsbacka-kommuns-leverantorer
+    kind: related-party
+    publishedOn: "2026-12-10"
+    accessedOn: "2026-12-31"
+  - title: "Information om dataintrång"
+    publisher: "Chalmers Konferens"
+    url: https://chalmerskonferens.se/information-om-dataintrang/
+    kind: related-party
+    publishedOn: "2026-12-15"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

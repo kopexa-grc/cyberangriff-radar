@@ -1,0 +1,39 @@
+id: 2026-12-21-sumitomo-mitsui-trust-bank
+organization: sumitomo-mitsui-trust-bank
+title:
+  de: "Daten von Pensionskunden der Sumitomo Mitsui Trust Bank möglicherweise abgeflossen"
+  en: "Pension customer data possibly leaked at Sumitomo Mitsui Trust Bank"
+summary:
+  de: >-
+    Die Sumitomo Mitsui Trust Bank gab am 21. Dezember 2026 einen
+    unbefugten Zugriff auf ihren Webdienst Life Guide bekannt. Sie hatte
+    ihn am 18. Dezember entdeckt und den Dienst vom Netz genommen. Dort
+    liegen Daten von rund 3,6 Millionen Teilnehmern der betrieblichen
+    Altersvorsorge, darunter Namen, Geburtsdaten und Rentennummern.
+  en: >-
+    Sumitomo Mitsui Trust Bank disclosed unauthorized access to its Life
+    Guide web service on 21 December 2026. It had detected the access on
+    18 December and taken the service offline. The service holds data of
+    around 3.6 million defined contribution pension members, including
+    names, dates of birth and basic pension numbers.
+disclosedOn: "2026-12-21"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Möglicherweise betroffen sind auch rund 170.000 Anträge auf
+      Sparpläne und 850 PINs von Bankkarten. Der Umfang wird noch
+      untersucht.
+    en: >-
+      Around 170,000 savings plan applications and 850 cash card PINs
+      may also be affected. The extent is still under investigation.
+sources:
+  - title: "三井住友信託銀、確定拠出年金の加入者情報漏えいの可能性 約360万件"
+    publisher: "Impress Watch"
+    url: https://www.watch.impress.co.jp/docs/news/2166697.html
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

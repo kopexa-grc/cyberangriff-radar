@@ -1,0 +1,44 @@
+id: 2026-12-27-linktree
+organization: linktree
+title:
+  de: "Kontaktdaten von Linktree-Nutzern über Intercom abgerufen"
+  en: "Contact data of Linktree users retrieved through Intercom"
+summary:
+  de: >-
+    Linktree informierte am 27. Dezember 2026 Nutzer per E-Mail über
+    einen unbefugten Zugriff vom Juli. Unbekannte riefen mit einem
+    Integrationsschlüssel von Linktree Kundendaten aus dessen
+    Arbeitsbereich beim Dienst Intercom ab. Passwörter, Zahlungskarten
+    und Supportgespräche sind laut der Mitteilung nicht betroffen.
+  en: >-
+    On 27 December 2026, Linktree informed users by email about
+    unauthorized access in July. Unknown parties used a Linktree
+    integration key to retrieve customer data from its workspace at the
+    service Intercom. According to the notice, passwords, payment cards
+    and support conversations are not affected.
+disclosedOn: "2026-12-27"
+occurred:
+  from: "2026-07"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Intercom unterrichtete Linktree laut CyPro am 26. Dezember. Eine
+      Zahl der Betroffenen wurde nicht genannt.
+    en: >-
+      According to CyPro, Intercom informed Linktree on 26 December.
+      No number of people affected was given.
+related:
+  - organization: intercom
+    role: supplier
+sources:
+  - title: "Linktree Data Breach: Intercom Access"
+    publisher: "CyPro"
+    url: https://cypro.co.uk/insights/cyber-bulletins/linktree-data-breach-exposes-intercom-records/
+    kind: researcher
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,50 @@
+id: 2026-12-29-ipaidthat
+organization: ipaidthat
+title:
+  de: "Sicherheitsvorfall beim Rechnungsdienst iPaidThat: Geschäftskunden der Caisse d'Épargne informiert"
+  en: "Security incident at invoicing service iPaidThat: Caisse d'Épargne business customers informed"
+summary:
+  de: >-
+    Die französische Bank Caisse d'Épargne informierte Geschäftskunden über
+    einen Sicherheitsvorfall am 25. Dezember 2026 bei iPaidThat, das ihre
+    Plattform für elektronische Rechnungen betreibt. Firmenname und IBAN
+    könnten einsehbar gewesen sein. iPaidThat sperrte die betroffenen
+    Zugänge und schloss die Schwachstelle; Bank und Dienstleister
+    erstatteten Anzeige.
+  en: >-
+    French bank Caisse d'Épargne informed business customers of a security
+    incident on 25 December 2026 at iPaidThat, which runs its electronic
+    invoicing platform. Company name and IBAN may have been exposed.
+    iPaidThat suspended the access concerned and fixed the vulnerability;
+    the bank and the service provider filed a complaint.
+disclosedOn: "2026-12-29"
+occurred:
+  from: "2026-12-25"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Ein Datenabfluss ist in der Mitteilung nicht ausdrücklich bestätigt.
+      Gelder sind laut der Bank nicht betroffen. Die Zahl der Unternehmen wird
+      nicht genannt.
+    en: >-
+      The notice does not explicitly confirm an extraction of data. According
+      to the bank, no funds are affected. The number of companies is not
+      given.
+related:
+  - organization: caisse-d-epargne
+    role: customer
+sources:
+  - title: "Incident de sécurité chez iPaidThat : la Caisse d'Épargne alerte ses clients professionnels"
+    publisher: "French Breaches"
+    url: https://frenchbreaches.com/alertes/caisse-epargne-cyberattaque-ipaidthat-iban-facturation-electronique-myacfiu9wv1wjznh51m
+    kind: media
+    accessedOn: "2026-12-31"
+  - title: "Bonjour la fuite"
+    publisher: "Bonjour la fuite"
+    url: https://bonjourlafuite.eu.org/
+    kind: researcher
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

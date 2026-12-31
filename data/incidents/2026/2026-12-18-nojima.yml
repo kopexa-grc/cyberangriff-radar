@@ -1,0 +1,43 @@
+id: 2026-12-18-nojima
+organization: nojima
+title:
+  de: "Daten von Nojima-Mobile-Mitgliedern aus Analysesystem abgeflossen"
+  en: "Nojima mobile member data leaked from an analysis system"
+summary:
+  de: >-
+    Der japanische Elektronikhändler Nojima gab am 18. Dezember 2026 einen
+    Abfluss aus einem internen System zur Datenanalyse bekannt. Der
+    unbefugte Zugriff erfolgte am 16. Dezember. Bis zu rund 18,48
+    Millionen Datensätze von Mitgliedern bei Nojima Mobile sind betroffen,
+    mit E-Mail-Adresse, Geburtsdatum, Geschlecht, Anschrift bis zur
+    Ortsebene und Mitgliedsnummer.
+  en: >-
+    Japanese electronics retailer Nojima disclosed a leak from an internal
+    data analysis system on 18 December 2026. The unauthorized access took
+    place on 16 December. Up to around 18.48 million records of Nojima
+    Mobile members are affected, with email address, date of birth, sex,
+    address down to town level and membership number.
+disclosedOn: "2026-12-18"
+occurred:
+  from: "2026-12-16"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Namen, Telefonnummern, Kreditkartendaten und Passwörter der
+      Mitglieder sind laut Unternehmen nicht betroffen. Zusätzlich sind
+      Daten von 398 Beschäftigten abgeflossen.
+    en: >-
+      According to the company, members' names, telephone numbers,
+      credit card data and passwords are not affected. Data of 398
+      employees was also leaked.
+sources:
+  - title: "社内データ分析用システムへの不正アクセスに伴う 個人情報漏えいに関するお詫びとお知らせ"
+    publisher: "Nojima"
+    url: https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf
+    kind: organization
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

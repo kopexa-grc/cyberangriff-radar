@@ -5,24 +5,41 @@ title:
   en: "Unauthorised activity on State of Wyoming web servers"
 summary:
   de: >-
-    Das Büro des Gouverneurs von Wyoming (USA) teilte am 20. Dezember 2026
-    mit, dass unbefugte Aktivitäten auf mehreren Webservern des Bundesstaats
-    entdeckt wurden. Die Server wurden vorsorglich abgeschaltet, sodass die
-    Website des Gouverneurs und mehrere Onlinedienste zeitweise nicht
-    erreichbar waren. Hinweise auf einen Abfluss personenbezogener Daten gab
-    es nach diesen Angaben nicht.
+    Der US-Bundesstaat Wyoming war im Dezember 2026 von mehreren
+    Cyberangriffen betroffen. Am 20. Dezember teilte das Büro des
+    Gouverneurs mit, dass unbefugte Aktivitäten auf mehreren Webservern
+    entdeckt und die Server abgeschaltet wurden. Websites und
+    Onlinedienste fielen zeitweise aus. Am 25. Dezember folgte ein
+    weiterer Einbruch. Am 28. Dezember rief der Staat den Notstand aus.
+    Inzwischen ist bestätigt, dass personenbezogene Daten von
+    Beschäftigten und Bürgern gestohlen wurden.
   en: >-
-    On 20 December 2026, the office of the Governor of Wyoming (US) said
-    unauthorised activity had been detected on a group of state web servers.
-    The servers were taken offline as a precaution, leaving the governor's
-    website and several online services temporarily unavailable. According
-    to the statement, there was no indication that personal information had
-    been taken.
+    The US state of Wyoming was hit by several cyberattacks in December
+    2026. On 20 December, the governor's office said that unauthorized
+    activity had been detected on a group of web servers and that the
+    servers had been taken offline. Websites and online services were
+    temporarily unavailable. Another intrusion followed on 25 December.
+    On 28 December the state declared a state of emergency. It has since
+    been confirmed that personal data of employees and members of the
+    public was stolen.
 disclosedOn: "2026-12-20"
-attackTypes: [unauthorized-access]
+attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
 status: reported
 impact:
+  dataExfiltrated: true
   operationsDisrupted: true
+  note:
+    de: >-
+      Der Datendiebstahl hängt nach Angaben des Staats vor allem mit
+      dem Einbruch vom 25. Dezember zusammen. Am 20. Dezember lagen
+      noch keine Hinweise auf einen Datenabfluss vor. Eine Zahl der
+      Betroffenen ist nicht bekannt.
+    en: >-
+      According to the state, the data theft is mainly linked to the
+      intrusion of 25 December. On 20 December there was no indication
+      yet that data had been taken. The number of people affected is
+      not known.
 sources:
   - title: "Wyoming State Servers Hit By Cyberattack, Second Hack To Affect State In Two Weeks | Cowboy State Daily"
     publisher: "Cowboy State Daily"
@@ -36,4 +53,16 @@ sources:
     kind: media
     publishedOn: "2026-12-21"
     accessedOn: "2026-12-27"
-reviewedAt: "2026-12-27"
+  - title: "Wyoming Becomes Fourth State to Declare Cyber Emergency in December"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+  - title: "State says personal data compromised in cyberattacks on government servers"
+    publisher: "WRDW"
+    url: https://www.wrdw.com/2026/12/31/state-says-personal-data-compromised-cyberattacks-government-servers/
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

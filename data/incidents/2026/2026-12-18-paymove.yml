@@ -1,0 +1,63 @@
+id: 2026-12-18-paymove
+formerIds: [2026-12-28-paymove]
+organization: paymove
+title:
+  de: "Datenabfluss beim polnischen Zahlungsdienstleister Paymove"
+  en: "Data leak at Polish payment operator Paymove"
+summary:
+  de: >-
+    Der polnische Zahlungsdienstleister Paymove, über dessen Dienste sich
+    unter anderem Parkgebühren und Fahrkarten bezahlen lassen, hat einen
+    Datenabfluss bestätigt. Das berichtete CyberDefence24 am 28. Dezember
+    2026. Am 11. Dezember stellte das Unternehmen einen unbefugten Zugriff
+    auf Daten von Zahlern in den angebundenen Diensten und Shops fest,
+    betroffen sind auch Partner. Zahlungskartendaten sind nach Angaben des
+    Unternehmens nicht betroffen, da es sie nicht speichert.
+  en: >-
+    Polish payment operator Paymove, whose services can be used to pay for
+    parking and tickets among other things, has confirmed a data leak,
+    CyberDefence24 reported on 28 December 2026. On 11 December the company
+    detected unauthorised access to data of payers in the services and shops
+    it supports; partners are also affected. According to the company,
+    payment card data is not affected because it does not store it.
+disclosedOn: "2026-12-18"
+occurred:
+  from: "2026-11-24"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen nennt der Bericht nicht. Paymove informierte
+      CSIRT KNF, die Datenschutzbehörde und die Polizeieinheit CBZC. Nach
+      einer Bekanntmachung der Gemeinde Wieluń vom 18. Dezember, über die
+      Sekurak berichtete, ereignete sich der Angriff am 24. November.
+      Betroffen sind dort alle Nutzer der elektronischen Parkgebührenzahlung
+      vom 1. April bis 24. November 2026, unter anderem mit E-Mail-Adressen,
+      Kennzeichen und Parkverlauf.
+    en: >-
+      The report does not state how many people are affected. Paymove
+      informed CSIRT KNF, the data protection authority and the police unit
+      CBZC. According to a notice by the municipality of Wieluń dated 18
+      December, reported by Sekurak, the attack took place on 24 November.
+      There, all users of electronic parking payment from 1 April to 24
+      November 2026 are affected, with data including email addresses,
+      vehicle registrations and parking history.
+related:
+  - organization: gmina-wielun
+    role: customer
+sources:
+  - title: "Zhakowano polskiego operatora płatności. Wyciekły dane klientów"
+    publisher: "CyberDefence24"
+    url: https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/zhakowano-polskiego-operatora-platnosci-wyciekly-dane-klientow
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-28"
+  - title: "Wyciek danych użytkowników parkingów w Wieluniu"
+    publisher: "Sekurak"
+    url: https://sekurak.pl/wyciek-danych-uzytkownikow-parkingow-w-wieluniu/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

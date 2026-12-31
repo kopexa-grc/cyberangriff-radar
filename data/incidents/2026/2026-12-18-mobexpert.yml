@@ -1,0 +1,43 @@
+id: 2026-12-18-mobexpert
+organization: mobexpert
+title:
+  de: "Daten aus dem Treueprogramm der Möbelkette Mobexpert heruntergeladen"
+  en: "Loyalty programme data of furniture chain Mobexpert downloaded"
+summary:
+  de: >-
+    Die rumänische Möbelkette Mobexpert hat ihre Kunden über einen
+    Sicherheitsvorfall bei dem externen Dienstleister informiert, der ihr
+    Treueprogramm verwaltet, wie Economedia am 18. Dezember 2026 berichtete.
+    Ein Dritter verschaffte sich Zugriff auf ein internes System des
+    Dienstleisters und lud Namen, E-Mail-Adressen und Telefonnummern
+    herunter.
+  en: >-
+    The Romanian furniture chain Mobexpert informed its customers about a
+    security incident at the external provider that manages its loyalty
+    programme, Economedia reported on 18 December 2026. A third party gained
+    access to an internal system of the provider and downloaded names, email
+    addresses and phone numbers.
+disclosedOn: "2026-12-18"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Den Dienstleister und die Zahl der Betroffenen nennt der Bericht
+      nicht. Die eigenen Systeme von Mobexpert sowie Finanzdaten,
+      Kartendaten und Passwörter sind nach Angaben des Unternehmens nicht
+      betroffen.
+    en: >-
+      The report names neither the provider nor the number of people
+      affected. According to the company, Mobexpert's own systems, financial
+      data, card details and passwords are not affected.
+sources:
+  - title: "Mobexpert anunță un incident de securitate la un furnizor extern"
+    publisher: "Economedia"
+    url: https://economedia.ro/mobexpert-anunta-un-incident-de-securitate-la-un-furnizor-extern-datele-personale-ale-clientilor-inclusiv-numerele-de-telefon-si-adresele-de-email-ar-fi-fost-extrase.html
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

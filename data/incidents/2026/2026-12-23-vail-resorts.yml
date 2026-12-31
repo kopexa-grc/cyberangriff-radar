@@ -1,0 +1,57 @@
+id: 2026-12-23-vail-resorts
+organization: vail-resorts
+title:
+  de: "Gäste- und Mitarbeiterdaten von Vail Resorts veröffentlicht"
+  en: "Guest and employee data of Vail Resorts published"
+summary:
+  de: >-
+    Der US-Skigebietsbetreiber Vail Resorts bestätigte gegenüber der
+    Vail Daily einen unbefugten Zugriff auf einen Teil seiner Systeme.
+    Die Gruppe Inception hatte den Angriff für sich beansprucht und die
+    Daten später veröffentlicht. Have I Been Pwned zählt 8.945.406
+    E-Mail-Adressen, dazu je nach Person Namen, Kontaktdaten,
+    Geburtsdaten, Käufe und unvollständige Kreditkartendaten.
+  en: >-
+    The US ski resort operator Vail Resorts confirmed to the Vail Daily
+    that unauthorized parties had accessed part of its systems. The
+    Inception group had claimed the attack and later published the data.
+    Have I Been Pwned counts 8,945,406 email addresses, along with
+    names, contact details, dates of birth, purchases and partial credit
+    card data depending on the person.
+disclosedOn: "2026-12-23"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Bei Beschäftigten enthalten die Daten auch Funktion und
+      Lohnsatz. Der Betrieb der Skigebiete lief nach Angaben des
+      Unternehmens normal weiter.
+    en: >-
+      For employees, the data also includes job title and pay rate.
+      According to the company, resort operations continued as normal.
+actor:
+  name: "Inception"
+  attributedBy: "Inception (own claim)"
+sources:
+  - title: "Current and former Vail Resorts’ employees should be on high alert following data breach"
+    publisher: "Vail Daily"
+    url: https://www.vaildaily.com/news/current-and-former-vail-resorts-employees-should-be-on-high-alert-following-data-breach/
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-31"
+  - title: "Vail Resorts Data Breach"
+    publisher: "Have I Been Pwned"
+    url: https://haveibeenpwned.com/Breach/Vail
+    kind: researcher
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+  - title: "Datalek skigigant Vail Resorts raakt gegevens van 8,9 miljoen klanten"
+    publisher: "Security.NL"
+    url: https://www.security.nl/posting/968067/Datalek+skigigant+Vail+Resorts+raakt+gegevens+van+8%2C9+miljoen+klanten
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

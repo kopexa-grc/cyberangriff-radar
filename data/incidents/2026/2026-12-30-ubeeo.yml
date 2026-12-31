@@ -1,0 +1,54 @@
+id: 2026-12-30-ubeeo
+organization: ubeeo
+title:
+  de: "Bewerberdaten beim Recruiting-Anbieter Ubeeo betroffen"
+  en: "Applicant data affected at recruitment software provider Ubeeo"
+summary:
+  de: >-
+    Beim Rotterdamer Softwareanbieter Ubeeo, der Bewerbungssysteme betreibt,
+    gab es ein Datenleck. Die niederländische Bahn NS warnte am 30. Dezember
+    2026 mehrere zehntausend Bewerber und Interessenten, dass Angreifer in
+    das System eines externen Dienstleisters eingedrungen sind und die Daten
+    einsehen konnten. Auch Waterschap Rivierenland und die Pflegeeinrichtung
+    Zuidwester sind betroffen.
+  en: >-
+    There was a data breach at Rotterdam software provider Ubeeo, which runs
+    job application systems. On 30 December 2026, Dutch railway NS warned
+    tens of thousands of applicants and interested people that attackers had
+    broken into the system of an external supplier and had been able to view
+    the data. The water authority Waterschap Rivierenland and care provider
+    Zuidwester are also affected.
+disclosedOn: "2026-12-30"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Beim Waterschap Rivierenland geht es laut Omroep Gelderland
+      möglicherweise um Namen, Adressen, Kontaktdaten, Geburtsdaten,
+      Staatsangehörigkeiten und Lebensläufe. Eine eigene Mitteilung von Ubeeo
+      und eine Gesamtzahl der Betroffenen lagen nicht vor.
+    en: >-
+      According to Omroep Gelderland, the Waterschap Rivierenland data may
+      include names, addresses, contact details, dates of birth, nationalities
+      and CVs. No notice from Ubeeo itself and no overall number of people
+      affected were available.
+related:
+  - organization: ns
+    role: customer
+  - organization: waterschap-rivierenland
+    role: customer
+sources:
+  - title: "Waterschap Rivierenland getroffen door datalek"
+    publisher: "Omroep Gelderland"
+    url: https://www.gld.nl/nieuws/8563970/waterschap-rivierenland-getroffen-door-datalek
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+  - title: "NS waarschuwt tienduizenden sollicitanten voor datalek"
+    publisher: "Security.NL"
+    url: https://www.security.nl/posting/968129
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

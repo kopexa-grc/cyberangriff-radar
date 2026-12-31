@@ -1,0 +1,44 @@
+id: 2026-12-23-bauer-media-audio-ireland
+organization: bauer-media-audio-ireland
+title:
+  de: "Teilnehmerdaten des irischen Radiogewinnspiels Cash Machine gestohlen"
+  en: "Participant data stolen from Irish radio game Cash Machine"
+summary:
+  de: >-
+    Unbefugte haben Daten von Teilnehmern des irischen Radiogewinnspiels
+    Cash Machine von Bauer Media Audio erlangt, wie die Irish Times am 23.
+    Dezember 2026 berichtete. Das Unternehmen stellte am 17. Dezember fest,
+    dass sich ein Dritter Zugriff auf das System eines externen
+    Dienstleisters verschafft hatte. Betroffen sind Namen, E-Mail-Adressen
+    und Telefonnummern.
+  en: >-
+    Unauthorised parties obtained data of participants in the Irish radio
+    game Cash Machine run by Bauer Media Audio, The Irish Times reported on
+    23 December 2026. On 17 December the company discovered that a third
+    party had gained access to a system of an external service provider.
+    Names, email addresses and phone numbers are affected.
+disclosedOn: "2026-12-23"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Den Dienstleister und die Zahl der Betroffenen nennt der Bericht
+      nicht. Passwörter und Zahlungsdaten lagen nach Angaben des
+      Unternehmens nicht in dem System. Der Vorfall wurde der irischen
+      Datenschutzbehörde gemeldet.
+    en: >-
+      The report names neither the service provider nor the number of people
+      affected. According to the company, passwords and payment details were
+      not held on the system. The incident was reported to the Data
+      Protection Commission.
+sources:
+  - title: "Customer data stolen in hack of popular Cash Machine radio game"
+    publisher: "The Irish Times"
+    url: https://www.irishtimes.com/ireland/2026/12/23/customer-data-stolen-in-hack-of-popular-cash-machine-radio-game/
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

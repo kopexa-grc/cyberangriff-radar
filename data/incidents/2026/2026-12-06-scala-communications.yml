@@ -38,27 +38,34 @@ impact:
   operationsDisrupted: true
   note:
     de: >-
-      Eine Gesamtzahl nennt Scala nicht; Datenarten und Anzahl werden nach
-      Angaben des Unternehmens noch geprüft. Sigma nennt für seine Dienste
-      79.798 Datensätze nach Bereinigung um doppelte E-Mail-Adressen und
-      spricht von einem möglichen Abfluss. Scala nennt die acht betroffenen
-      Kundenunternehmen nicht. Auch Kontodaten der Verwaltungsoberfläche von
-      i-entry wurden entwendet; die Passwörter sind nach Angaben von Scala
-      gehasht gespeichert. Den Einstiegsweg nennt die Mitteilung nicht; laut
-      Scala unterscheidet sich das Vorgehen von dem beim am 6. Oktober 2026
-      bekannt gemachten Vorfall im System i-ask.
+      Eine Gesamtzahl nennt Scala nicht; Datenarten und Anzahl werden
+      nach Angaben des Unternehmens noch geprüft. Sigma nennt für seine
+      Dienste 79.798 Datensätze nach Bereinigung um doppelte
+      E-Mail-Adressen und spricht von einem möglichen Abfluss. Scala
+      nennt die acht betroffenen Kundenunternehmen nicht. Auch
+      Kontodaten der Verwaltungsoberfläche von i-entry wurden entwendet;
+      die Passwörter sind nach Angaben von Scala gehasht gespeichert.
+      Den Einstiegsweg nennt die Mitteilung nicht; laut Scala
+      unterscheidet sich das Vorgehen von dem beim am 6. Oktober 2026
+      bekannt gemachten Vorfall im System i-ask. Der Finanzierer JACCS
+      beziffert die über i-entry abgeflossenen Datensätze seiner Kunden
+      und Kontakte auf 32.622.
     en: >-
-      Scala gives no total; according to the company, the data items and the
-      number of records are still being reviewed. Sigma states 79,798 records
-      for its services after removing duplicate email addresses and speaks of
-      a possible leak. Scala does not name the eight affected client
-      companies. Account data of the i-entry administration site was also
-      taken; according to Scala, the passwords are stored hashed. The notice
-      does not state the point of entry; according to Scala, the method
-      differs from the one in the incident in the i-ask system disclosed on
-      6 October 2026.
+      Scala gives no total; according to the company, the data items and
+      the number of records are still being reviewed. Sigma states
+      79,798 records for its services after removing duplicate email
+      addresses and speaks of a possible leak. Scala does not name the
+      eight affected client companies. Account data of the i-entry
+      administration site was also taken; according to Scala, the
+      passwords are stored hashed. The notice does not state the point
+      of entry; according to Scala, the method differs from the one in
+      the incident in the i-ask system disclosed on 6 October 2026.
+      Consumer finance company JACCS puts the records of its customers
+      and contacts leaked via i-entry at 32,622.
 related:
   - organization: sigma
+    role: customer
+  - organization: jaccs
     role: customer
 sources:
   - title: "アンケートフォームシステム「i-entry」への不正アクセスによる個人情報流出に関するお詫びとお知らせ"
@@ -73,4 +80,10 @@ sources:
     kind: related-party
     publishedOn: "2026-12-06"
     accessedOn: "2026-12-13"
-reviewedAt: "2026-12-13"
+  - title: "ジャックスの業務委託先に不正アクセス 免許証画像など漏えい"
+    publisher: "週刊アスキー"
+    url: https://weekly.ascii.jp/elem/000/004/464/4464050/
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

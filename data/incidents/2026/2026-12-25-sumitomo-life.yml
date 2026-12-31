@@ -1,0 +1,42 @@
+id: 2026-12-25-sumitomo-life
+organization: sumitomo-life
+title:
+  de: "Kundendaten und Prämienpunkte bei Sumitomo Life betroffen"
+  en: "Customer data and reward coins affected at Sumitomo Life"
+summary:
+  de: >-
+    Beim japanischen Versicherer Sumitomo Life griffen Unbefugte am 20.
+    Dezember 2026 auf die Website eines Dienstleisters für das
+    Bonusprogramm Vitality zu. Mitgliedsnummern, Guthaben und Einlösungen
+    von rund 29.000 Kunden sind abgeflossen. Bei etwa 9.000 Kunden wurden
+    Prämienpunkte unbefugt eingelöst; die Guthaben wurden
+    wiederhergestellt.
+  en: >-
+    Unauthorized parties accessed a contractor's website for the Vitality
+    rewards programme of Japanese insurer Sumitomo Life on 20 December
+    2026. Membership numbers, balances and redemption history of around
+    29,000 customers were leaked. Reward coins of about 9,000 customers
+    were redeemed without authorization; the balances have been restored.
+disclosedOn: "2026-12-25"
+occurred:
+  from: "2026-12-20"
+attackTypes: [data-breach, fraud, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahlen sind gerundet. Der Vorfall ist ein anderer als der am
+      9. November 2026 gemeldete beim Dienstleister NTT DATA.
+    en: >-
+      The figures are rounded. This is a different incident from the one
+      at service provider NTT DATA reported on 9 November 2026.
+sources:
+  - title: "委託先システムへの不正アクセスによるお客さま情報漏えいに関するお詫びとお知らせ"
+    publisher: "Sumitomo Life Insurance"
+    url: https://www.sumitomolife.co.jp/news/news_file/file/261225.pdf
+    kind: organization
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

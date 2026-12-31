@@ -1,0 +1,47 @@
+id: 2026-12-23-heeros
+organization: heeros
+title:
+  de: "Gehaltsdaten beim finnischen Softwareanbieter Heeros entwendet"
+  en: "Payroll data taken from Finnish software provider Heeros"
+summary:
+  de: >-
+    Beim finnischen Anbieter von Finanz- und Personalsoftware Heeros, der zu
+    Finago gehört, haben Angreifer Daten aus dem Lohndienst ePalkat
+    entwendet. Das berichtete Yle am 23. Dezember 2026. Betroffen sind unter
+    anderem Namen, Personenkennzahlen, Adressen, Kontonummern und
+    Gehaltsdaten. Einige Dienste von Heeros fielen aus.
+  en: >-
+    At Heeros, a Finnish provider of finance and HR software that belongs to
+    Finago, attackers took data from the payroll service ePalkat, Yle
+    reported on 23 December 2026. The data includes names, personal identity
+    codes, addresses, account numbers and salary data. Some Heeros services
+    were interrupted.
+disclosedOn: "2026-12-23"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Nach Angaben von Finago sind rund 40 Unternehmen und höchstens 5.000
+      Personen betroffen. Eine betroffene Organisation nennt den 20.
+      Dezember 2026 als Tag der Entdeckung.
+    en: >-
+      According to Finago, around 40 companies and at most 5,000 people are
+      affected. One affected organisation gives 20 December 2026 as the day
+      of discovery.
+sources:
+  - title: "Heerokseen tehtiin tietoturvamurto"
+    publisher: "Yle Uutiset"
+    url: https://yle.fi/a/74-20263910
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-31"
+  - title: "Heerokseen tehtiin tietoturvamurto"
+    publisher: "Lounais-Suomen Syöpäyhdistys"
+    url: https://lounais-suomensyopayhdistys.fi/heerokseen-tehtiin-tietoturvamurto/
+    kind: related-party
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

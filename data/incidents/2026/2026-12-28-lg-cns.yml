@@ -23,21 +23,28 @@ summary:
     ChatGPT Enterprise, which LG CNS resells.
 disclosedOn: "2026-12-28"
 attackTypes: [unauthorized-access]
-status: reported
+status: confirmed
 impact:
   note:
     de: >-
       Ebenfalls am 19. Dezember wurde ein unbefugter Zugriff auf den
-      Personalsystemdienst G-CSS von LG CNS festgestellt, bei dem Daten von
-      Beschäftigten der Kaffeehauskette A Twosome Place abflossen. Ein
-      Zusammenhang ist nicht offiziell bestätigt. Hinweise auf einen Angriff
-      auf Systeme von OpenAI gibt es nicht.
+      Personalsystemdienst G-CSS von LG CNS festgestellt, bei dem Daten
+      von Beschäftigten der Kaffeehauskette A Twosome Place abflossen.
+      Ein Zusammenhang ist nicht offiziell bestätigt. Hinweise auf einen
+      Angriff auf Systeme von OpenAI gibt es nicht. Laut A Twosome Place
+      flossen auch Einwohnernummern und Gehaltsdaten aktiver und
+      früherer Beschäftigter ab.
     en: >-
       Also on 19 December, unauthorised access to the LG CNS HR system
       service G-CSS was established, in which data of employees of the
       coffee chain A Twosome Place was leaked. A connection has not been
-      officially confirmed. There is no indication of an attack on OpenAI's
-      systems.
+      officially confirmed. There is no indication of an attack on
+      OpenAI's systems. According to A Twosome Place, resident
+      registration numbers and salary data of current and former
+      employees were also leaked.
+related:
+  - organization: a-twosome-place
+    role: customer
 sources:
   - title: "LG CNS, 기업용 챗GPT·스마트팩토리 기술지원 시스템 해킹…개인정보 유출 우려"
     publisher: "DailySecu"
@@ -45,4 +52,15 @@ sources:
     kind: media
     publishedOn: "2026-12-28"
     accessedOn: "2026-12-28"
-reviewedAt: "2026-12-28"
+  - title: "개인정보유출안내"
+    publisher: "LG CNS"
+    url: https://www.lgcns.com/kr/notice/privacy-notice
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "투썸플레이스 전·현직 임직원 정보 유출…주민번호·급여 포함"
+    publisher: "연합뉴스"
+    url: https://www.yna.co.kr/amp/view/AKR20261228022700030
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

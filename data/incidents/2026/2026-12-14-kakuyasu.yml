@@ -25,7 +25,7 @@ occurred:
   from: "2026-12-11"
 attackTypes: [data-breach, unauthorized-access]
 vector: vulnerability
-status: reported
+status: confirmed
 impact:
   recordsAffected: 1291116
   dataExfiltrated: true
@@ -47,4 +47,10 @@ sources:
     kind: media
     publishedOn: "2026-12-15"
     accessedOn: "2026-12-29"
-reviewedAt: "2026-12-29"
+  - title: "当社ECサイトへの不正アクセスによる個人情報漏えいに関するお知らせ"
+    publisher: "Hitomairu"
+    url: https://tdnet-pdf.kabutan.jp/20261214/140120261214596368.pdf
+    kind: organization
+    publishedOn: "2026-12-14"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

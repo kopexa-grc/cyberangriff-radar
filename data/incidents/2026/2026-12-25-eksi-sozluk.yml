@@ -1,0 +1,53 @@
+id: 2026-12-25-eksi-sozluk
+organization: eksi-sozluk
+title:
+  de: "Nutzerdaten der türkischen Plattform Ekşi Sözlük abgegriffen"
+  en: "User data of the Turkish platform Ekşi Sözlük taken"
+summary:
+  de: >-
+    Die türkische Internetplattform Ekşi Sözlük hat über einen Datenabfluss
+    informiert, wie türkische Medien am 25. Dezember 2026 berichteten.
+    Angreifer nutzten am 21. Dezember eine Schwachstelle aus und übernahmen
+    die Sitzung eines Beschäftigten. Der Zugriff wurde am 22. Dezember kurz
+    nach Mitternacht entdeckt und beendet. Betroffen sind bei einem Teil der
+    Nutzer E-Mail-Adressen, Benutzernamen, Geburtsdaten, IP-Adressen,
+    Supportanfragen und gemeldete private Nachrichten.
+  en: >-
+    The Turkish internet platform Ekşi Sözlük reported a data breach,
+    Turkish media wrote on 25 December 2026. Attackers exploited a
+    vulnerability on 21 December and took over an employee's session. The
+    access was detected and ended shortly after midnight on 22 December. For
+    some users, email addresses, usernames, dates of birth, IP addresses,
+    support requests and reported private messages are affected.
+disclosedOn: "2026-12-25"
+occurred:
+  from: "2026-12-21"
+  to: "2026-12-22"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Passwörter und Zahlungsdaten sind nach Angaben der Plattform nicht
+      betroffen. Sie geht davon aus, dass der Angriff mit KI unterstützt
+      wurde. Eine Zahl der Betroffenen nennen die Berichte nicht.
+    en: >-
+      According to the platform, passwords and payment data are not
+      affected. It believes that the attack was supported by AI. The reports
+      give no number of people affected.
+sources:
+  - title: "28 yıllık tarihinde bir ilk! Ekşi Sözlük'te veri ihlali: Hangi kullanıcı bilgileri ele geçirildi?"
+    publisher: "Cumhuriyet"
+    url: https://www.cumhuriyet.com.tr/turkiye/28-yillik-tarihinde-bir-ilk-eksi-sozluk-te-veri-ihlali-hangi-kullanici-bilgileri-ele-gecirildi-2567979
+    kind: media
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-31"
+  - title: "Ekşi Sözlük'e siber saldırı: IP adresleri ve bazı özel mesajlar ele geçirildi"
+    publisher: "NTV"
+    url: https://www.ntv.com.tr/teknoloji/galeri-eksi-sozluke-siber-saldiri-ip-adresleri-ve-bazi-ozel-mesajlar-ele-gecirildi-1757178
+    kind: media
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

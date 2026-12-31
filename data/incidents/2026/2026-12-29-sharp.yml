@@ -1,0 +1,44 @@
+id: 2026-12-29-sharp
+organization: sharp
+title:
+  de: "Kundendaten aus dem Onlineshop COCORO STORE von Sharp abgeflossen"
+  en: "Customer data leaked from Sharp's COCORO STORE online shop"
+summary:
+  de: >-
+    Beim japanischen Elektronikhersteller Sharp sind Daten von 198.466
+    Personen abgeflossen. Unbefugte griffen auf Formulare für Gewinnspiele
+    und Umfragen des Onlineshops COCORO STORE zu. Sharp bestätigte den
+    Zugriff am 27. Dezember 2026 und nahm den Shop vom Netz. Betroffen
+    sind unter anderem Namen, Anschriften, Telefonnummern,
+    E-Mail-Adressen, Geburtsdaten und Formularantworten.
+  en: >-
+    Data of 198,466 people was leaked at Japanese electronics manufacturer
+    Sharp. Unauthorized parties accessed competition and survey forms of
+    the COCORO STORE online shop. Sharp confirmed the access on 27
+    December 2026 and took the shop offline. Names, addresses, telephone
+    numbers, email addresses, dates of birth and form answers are among
+    the data affected.
+disclosedOn: "2026-12-29"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  peopleAffected: 198466
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Darunter sind 197.279 Mitglieder und 1.187 Personen ohne
+      Mitgliedskonto. Kreditkartendaten und Passwörter sind laut
+      Unternehmen nicht betroffen.
+    en: >-
+      These include 197,279 members and 1,187 people without a member
+      account. According to the company, credit card data and passwords
+      are not affected.
+sources:
+  - title: "シャープ公式通販「COCORO STORE」の応募・アンケートフォームへの不正アクセスによるお客様情報流出に関するお詫びとお知らせ"
+    publisher: "Sharp"
+    url: https://corporate.jp.sharp/info/notices/261229-a.html
+    kind: organization
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

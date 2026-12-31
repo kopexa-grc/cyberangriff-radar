@@ -1,0 +1,43 @@
+id: 2026-12-18-gesundheitsministerium-japan
+organization: gesundheitsministerium-japan
+title:
+  de: "Angriff auf Japans Abrechnungssystem für Pflegeleistungen"
+  en: "Attack on Japan's billing system for long-term care"
+summary:
+  de: >-
+    Das japanische Gesundheitsministerium meldete am 18. Dezember 2026
+    einen Angriff auf das Informationssystem über Pflegedienste. Angreifer
+    nutzten dort eine Schwachstelle und griffen von dort auf das
+    elektronische Abrechnungssystem zu. Bei 469 Kennungen gab es Versuche,
+    bei 384 einen unbefugten Zugriff. Mehrere Systeme sind seit dem 12.
+    Dezember abgeschaltet.
+  en: >-
+    Japan's health ministry reported an attack on the information system
+    on long-term care services on 18 December 2026. Attackers exploited a
+    vulnerability there and used it to reach the electronic billing
+    system. Attempts were made with 469 IDs, and unauthorized access
+    succeeded with 384. Several systems have been shut down since 12
+    December.
+disclosedOn: "2026-12-18"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betrügerische Anträge auf Änderung von Konten und E-Mail-Adressen
+      wurden für ungültig erklärt. Ein Schaden ist laut Ministerium
+      nicht bestätigt.
+    en: >-
+      Fraudulent requests to change accounts and email addresses were
+      invalidated. According to the ministry, no damage has been
+      confirmed.
+sources:
+  - title: "介護サービス情報公表システム及び電子請求受付システムへの不正アクセス事案について"
+    publisher: "厚生労働省"
+    url: https://www.mhlw.go.jp/stf/newpage_78152.html
+    kind: authority
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -23,18 +23,25 @@ occurred:
 attackTypes: [supply-chain, unauthorized-access, data-breach]
 status: reported
 impact:
+  dataExfiltrated: true
   operationsDisrupted: true
   note:
     de: >-
-      Die Zahl von 63.126 gilt nur für Illinois. Vimo erklärte laut dem
-      Bericht vom 15. Dezember, man gehe nicht davon aus, dass
-      Versichertendaten kompromittiert wurden.
+      Die Zahl von 63.126 gilt nur für Illinois. In Nevada sind nach
+      vorläufigen Angaben der Börse Nevada Health Link rund 41.000
+      Kunden betroffen. Am 15. Dezember hatte Vimo noch erklärt, man
+      gehe nicht davon aus, dass Versichertendaten kompromittiert
+      wurden.
     en: >-
-      The figure of 63,126 applies to Illinois only. According to the report
-      of 15 December, Vimo said it did not believe enrollee data had been
+      The figure of 63,126 applies to Illinois only. In Nevada, about
+      41,000 customers are affected according to preliminary figures
+      from the marketplace Nevada Health Link. On 15 December, Vimo
+      had still said it did not believe enrollee data had been
       compromised.
 related:
   - organization: get-covered-illinois
+    role: customer
+  - organization: nevada-health-link
     role: customer
 sources:
   - title: "Nine state ACA marketplaces went down during open enrollment. Here are the new deadlines"
@@ -48,4 +55,10 @@ sources:
     url: https://getcovered.illinois.gov/latest-news/release-1216202611
     kind: related-party
     accessedOn: "2026-12-27"
-reviewedAt: "2026-12-27"
+  - title: "41,000 affected by Nevada health data breach"
+    publisher: "FOX5 Las Vegas"
+    url: https://www.fox5vegas.com/2026/12/18/nevada-health-link-says-data-breach-affected-about-41000-consumers/
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

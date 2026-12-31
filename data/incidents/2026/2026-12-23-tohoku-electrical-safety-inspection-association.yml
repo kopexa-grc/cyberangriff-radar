@@ -1,0 +1,51 @@
+id: 2026-12-23-tohoku-electrical-safety-inspection-association
+organization: tohoku-electrical-safety-inspection-association
+title:
+  de: "Verdacht auf Datenabfluss bei der Stromprüfstelle in Tohoku"
+  en: "Possible data leak at the electrical safety body in Tohoku"
+summary:
+  de: >-
+    Auf Servern der Tohoku Electrical Safety Inspection Association wurde
+    am 20. Dezember 2026 verdächtiger Datenverkehr entdeckt, der auf einen
+    unbefugten Zugriff hindeutet. Der Verband prüft für den Netzbetreiber
+    Tohoku Electric Power Network Haushalte auf Fehlerströme. Bis zu sechs
+    Millionen Datensätze mit Kundennummer, Name und Anschrift könnten
+    betroffen sein.
+  en: >-
+    Suspicious traffic pointing to unauthorized access was detected on
+    servers of the Tohoku Electrical Safety Inspection Association on 20
+    December 2026. The association checks households for electrical
+    leakage on behalf of grid operator Tohoku Electric Power Network. Up
+    to six million records with customer number, name and address may be
+    affected.
+disclosedOn: "2026-12-23"
+occurred:
+  from: "2026-12-20"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Hinzu kommen etwa 50.000 Kunden der technischen Betriebsführung,
+      zum Teil mit Kontonummer. Ein Abfluss ist nicht bestätigt.
+    en: >-
+      Around 50,000 safety management customers may also be affected,
+      some with account numbers. A leak has not been confirmed.
+related:
+  - organization: tohoku-electric-power-network
+    role: customer
+sources:
+  - title: "東北電気保安協会、家庭の漏電調査用の顧客情報 最大600万件が漏えいの可能性 東北6県と新潟県、サーバーに不正アクセス"
+    publisher: "テクノエッジ TechnoEdge"
+    url: https://www.techno-edge.net/article/2026/12/24/6131.html
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-31"
+  - title: "東北電気保安協会における不正アクセスに伴うお客さま情報の漏えいの可能性について"
+    publisher: "東北電力ネットワーク"
+    url: https://nw.tohoku-epco.co.jp/news/pdf/__icsFiles/afieldfile/2026/12/23/261223001_1.pdf
+    kind: related-party
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

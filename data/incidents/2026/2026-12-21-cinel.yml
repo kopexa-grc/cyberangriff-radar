@@ -1,0 +1,53 @@
+id: 2026-12-21-cinel
+organization: cinel
+title:
+  de: "Daten aus dem Schulungsportal des portugiesischen Ausbildungszentrums CINEL kopiert"
+  en: "Data copied from the training portal of Portuguese training centre CINEL"
+summary:
+  de: >-
+    CINEL, das portugiesische Berufsbildungszentrum für Elektronik, Energie,
+    Telekommunikation und Informationstechnik, informierte am 21. Dezember
+    2026 über einen Sicherheitsvorfall in seinem Schulungsportal. Am 23.
+    Dezember bestätigte es, dass Daten aus der Datenbank und eingescannte
+    Unterlagen der Teilnehmer kopiert wurden. Der Server ist abgeschaltet,
+    das Portal wird neu aufgebaut. CINEL informierte die Datenschutzbehörde
+    CNPD und die Kriminalpolizei.
+  en: >-
+    CINEL, the Portuguese vocational training centre for electronics,
+    energy, telecommunications and information technology, reported a
+    security incident in its training portal on 21 December 2026. On 23
+    December it confirmed that data from the database and scanned documents
+    of participants had been copied. The server has been shut down and the
+    portal is being rebuilt. CINEL informed the data protection authority
+    CNPD and the criminal police.
+disclosedOn: "2026-12-21"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut ciberataques.pt können Name, Geburtsdatum, Adresse,
+      Ausweisdokument, Steuer- und Sozialversicherungsnummer sowie IBAN
+      betroffen sein. Zeitpunkt des Zugriffs und Zahl der Betroffenen nennt
+      das Zentrum nicht.
+    en: >-
+      According to ciberataques.pt, name, date of birth, address, identity
+      document, tax and social security numbers and IBAN may be affected. The
+      centre states neither the time of the access nor the number of people
+      affected.
+sources:
+  - title: "Incidente de Segurança"
+    publisher: "CINEL"
+    url: https://w3.cinel.pt/incidente-de-seguranca/
+    kind: organization
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-31"
+  - title: "Dados de formandos copiados do portal de formação do CINEL"
+    publisher: "ciberataques.pt"
+    url: https://ciberataques.pt/incidentes/2026-cinel/
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

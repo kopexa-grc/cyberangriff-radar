@@ -1,0 +1,39 @@
+id: 2026-12-17-visasq
+organization: visasq
+title:
+  de: "Datenabfluss bei der Expertenplattform VisasQ"
+  en: "Data leak at expert platform VisasQ"
+summary:
+  de: >-
+    Die japanische Expertenplattform VisasQ meldete am 17. Dezember 2026
+    einen unbefugten Zugriff auf Dienste ihrer Gruppe vom Vortag. Ein Teil
+    der Informationen ist abgeflossen. Einige Dienste waren vorübergehend
+    nicht erreichbar und laufen inzwischen wieder.
+  en: >-
+    Japanese expert platform VisasQ reported unauthorized access to
+    services of its group on 17 December 2026, which had taken place the
+    day before. Some information was leaked. Some services were
+    temporarily unavailable and have since resumed.
+disclosedOn: "2026-12-17"
+occurred:
+  from: "2026-12-16"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Kreditkartendaten sind laut Unternehmen nicht betroffen. Den
+      Umfang nennt die erste Mitteilung nicht.
+    en: >-
+      According to the company, credit card data is not affected. The
+      first notice does not state the extent.
+sources:
+  - title: "当社グループサービスへの不正アクセスに関するお知らせとお詫び（第一報）"
+    publisher: "VisasQ"
+    url: https://corp.visasq.co.jp/archives/20970
+    kind: organization
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

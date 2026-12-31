@@ -32,16 +32,20 @@ impact:
     de: >-
       Laut Lava Security erhielten die Angreifer Zugang zu 31
       Galaxy-API-Token, 62 GitHub-Token von Nutzern, dem Passwort der
-      Produktionsdatenbank, einem AWS-Schlüsselpaar und Passwort-Hashes von
-      vier Administratoren. Nutzer sollen seit dem 7. Dezember
-      heruntergeladene Collections prüfen. Die Untersuchung von Red Hat
-      dauert an.
+      Produktionsdatenbank, einem AWS-Schlüsselpaar und
+      Passwort-Hashes von vier Administratoren. Die Datenbank enthielt
+      38.215 Konten. Nutzer sollen seit dem 7. Dezember
+      heruntergeladene Collections prüfen. Red Hat fand nach eigenen
+      Angaben keine Hinweise auf manipulierte Inhalte und nahm den
+      Dienst mit eingeschränkten Funktionen wieder in Betrieb.
     en: >-
-      According to Lava Security, the attackers gained access to 31 Galaxy
-      API tokens, 62 GitHub user tokens, the production database password,
-      an AWS key pair and password hashes of four administrators. Users are
-      asked to check collections downloaded since 7 December. Red Hat's
-      investigation is continuing.
+      According to Lava Security, the attackers gained access to 31
+      Galaxy API tokens, 62 GitHub user tokens, the production
+      database password, an AWS key pair and password hashes of four
+      administrators. The database held 38,215 accounts. Users are
+      asked to check collections downloaded since 7 December. Red Hat
+      says it found no evidence of tampered content and has resumed
+      the service with limited functionality.
 sources:
   - title: "Red Hat haalt Ansible Galaxy offline wegens security-incident - Security.NL"
     publisher: "Security.NL"
@@ -54,4 +58,16 @@ sources:
     kind: media
     publishedOn: "2026-12-29"
     accessedOn: "2026-12-30"
-reviewedAt: "2026-12-30"
+  - title: "Red Hat takes Ansible Galaxy offline following security breach"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+  - title: "Red Hat Investigating Ansible Galaxy Hack"
+    publisher: "SecurityWeek"
+    url: https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,60 @@
+id: 2026-08-27-partners-financial-services
+organization: partners-financial-services
+title:
+  de: "Cyberangriff auf die tschechische Finanzgruppe Partners"
+  en: "Cyberattack on Czech financial group Partners"
+summary:
+  de: >-
+    Der tschechische Finanzvermittler Partners Financial Services bemerkte
+    am 23. August 2026 einen Cyberangriff auf einen Teil seiner IT. Die
+    Angreifer gelangten an personenbezogene Daten von Kunden, vor allem
+    Identifikations- und Kontaktdaten, Vertragsdaten und alte
+    Gesprächsaufzeichnungen aus dem Kundenzentrum bis 2021. Betroffen sind
+    auch weitere Unternehmen der Gruppe wie der Versicherer Simplea und die
+    Pensionsgesellschaft Rentea. Die Partners Banka war nach Angaben der
+    Gruppe nicht betroffen.
+  en: >-
+    Czech financial intermediary Partners Financial Services noticed a
+    cyberattack on part of its IT on 23 August 2026. The attackers obtained
+    personal data of clients, mainly identification and contact data,
+    contract data and old call recordings from the client centre up to 2021.
+    Other companies in the group, such as insurer Simplea and pension
+    company Rentea, are also affected. According to the group, Partners
+    Banka was not affected.
+disclosedOn: "2026-08-27"
+occurred:
+  from: "2026-08-23"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Die Daten waren verschlüsselt, das Unternehmen geht aber davon aus,
+      dass die Angreifer sie entschlüsseln können. Wie viele der 600.000
+      Kunden der Gruppe betroffen sind, teilte sie nicht mit. Der Betrieb
+      lief weiter.
+    en: >-
+      The data was encrypted, but the company assumes that the attackers are
+      able to decrypt it. The group did not say how many of its 600,000
+      clients are affected. Operations continued.
+sources:
+  - title: "Informace o bezpečnostním incidentu a doporučení k obezřetnosti"
+    publisher: "Partners Financial Services"
+    url: https://www.partners.cz/userfiles/infomace-o-bezpecnostnim-incidentu-8a172f7c.pdf
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Partners při útoku unikly citlivé údaje. Klienti mají čekat pokusy o podvod"
+    publisher: "Seznam Zprávy"
+    url: https://www.seznamzpravy.cz/clanek/314130
+    kind: media
+    publishedOn: "2026-08-28"
+    accessedOn: "2026-12-31"
+  - title: "Kybernetický útok zasáhl firmy skupiny Partners, Partners Banka funguje bez omezení"
+    publisher: "Banky.cz"
+    url: https://www.banky.cz/clanky/kyberneticky-utok-zasahl-firmy-skupiny-partners-partners-banka-funguje-bez-omezeni/
+    kind: media
+    publishedOn: "2026-09-01"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

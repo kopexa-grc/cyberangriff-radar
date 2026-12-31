@@ -1,0 +1,60 @@
+id: 2026-10-30-abrigo
+organization: abrigo
+title:
+  de: "Bankensoftware Sageworks von Abrigo nach unbefugtem Zugriff abgeschaltet"
+  en: "Abrigo's Sageworks banking software shut down after unauthorized access"
+summary:
+  de: >-
+    Der US-Softwareanbieter Abrigo schaltete am 30. Oktober 2026 seine
+    Kreditsoftware Sageworks wegen verdächtiger Aktivitäten ab. Später
+    bestätigte er einen Sicherheitsvorfall mit unbefugtem Zugriff. Laut
+    ClaimDepot nutzten die Angreifer ab dem 10. Oktober ein Portalkonto
+    mit einem alten Zugang eines Kreditnehmers. Seit dem 18. Dezember
+    werden Betroffene informiert, deren Daten Banken und
+    Kreditgenossenschaften dort gespeichert hatten.
+  en: >-
+    On 30 October 2026, the US software provider Abrigo shut down its
+    lending software Sageworks because of suspicious activity. It later
+    confirmed a security incident involving unauthorized access.
+    According to ClaimDepot, the attackers used a portal account with an
+    old borrower login from 10 October. Since 18 December, notices have
+    been sent to people whose data banks and credit unions had stored
+    there.
+disclosedOn: "2026-10-30"
+occurred:
+  from: "2026-10-10"
+  to: "2026-10-29"
+attackTypes: [unauthorized-access, data-breach, supply-chain]
+vector: stolen-credentials
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Eine Gesamtzahl der Betroffenen ist nicht bekannt. Betroffen
+      sind auch Sozialversicherungsnummern. Abrigo zählt nach eigenen
+      Angaben mehr als 2.400 Kunden.
+    en: >-
+      The total number of people affected is not known. Social
+      Security numbers are among the data affected. Abrigo says it
+      serves more than 2,400 customers.
+sources:
+  - title: "Fintech platform Sageworks taken offline after suspected cyberattack"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/fintech-platform-sageworks-taken-offline-after-suspected-cyberattack/
+    kind: media
+    publishedOn: "2026-11-02"
+    accessedOn: "2026-12-31"
+  - title: "Abrigo confirms 'data security incident' caused 3-day outage"
+    publisher: "American Banker"
+    url: https://www.americanbanker.com/news/abrigo-confirms-data-security-incident-caused-3-day-outage
+    kind: media
+    publishedOn: "2026-11-03"
+    accessedOn: "2026-12-31"
+  - title: "Abrigo Data Breach Exposes Social Security Numbers of Customers"
+    publisher: "ClaimDepot"
+    url: https://www.claimdepot.com/data-breach/abrigo-2026-12
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,51 @@
+id: 2026-12-01-cyber-records
+organization: cyber-records
+title:
+  de: "Spenderdaten für japanische Kommunen nach Phishing bei Cyber Records betroffen"
+  en: "Donor data of Japanese municipalities affected after phishing at Cyber Records"
+summary:
+  de: >-
+    Beim japanischen Dienstleister Cyber Records übernahmen Unbefugte nach
+    einem Phishing-Angriff das Chatwork-Konto eines Mitarbeiters. Der
+    Zugriff bestand vom 17. bis 18. November 2026. Betroffen sind Daten
+    von Personen, die über das Programm Furusato Nozei an Kommunen
+    gespendet haben. Die Präfektur Kumamoto nennt 38.319 Betroffene.
+  en: >-
+    Unauthorized parties took over the Chatwork account of an employee at
+    Japanese service provider Cyber Records after a phishing attack. The
+    access lasted from 17 to 18 November 2026. Data of people who donated
+    to municipalities through the furusato nozei programme is affected.
+    Kumamoto Prefecture gives a figure of 38,319 people.
+disclosedOn: "2026-12-01"
+occurred:
+  from: "2026-11-17"
+  to: "2026-11-18"
+attackTypes: [account-takeover, data-breach]
+vector: phishing
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl gilt nur für die Präfektur Kumamoto. Auch weitere
+      Kommunen sind betroffen, darunter Kushiro.
+    en: >-
+      The figure applies to Kumamoto Prefecture only. Other
+      municipalities are also affected, including Kushiro.
+related:
+  - organization: kumamoto-prefecture
+    role: customer
+  - organization: city-of-kushiro
+    role: customer
+sources:
+  - title: "弊社従業員のChatworkアカウントへの不正アクセスに関するお詫びとお知らせ"
+    publisher: "Cyber Records"
+    url: https://www.cyber-records.co.jp/news/announcement20261202/
+    kind: organization
+    publishedOn: "2026-12-02"
+    accessedOn: "2026-12-31"
+  - title: "【注意喚起】ふるさと納税における不正アクセスについて"
+    publisher: "熊本県"
+    url: https://www.pref.kumamoto.jp/soshiki/16/285751.html
+    kind: related-party
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

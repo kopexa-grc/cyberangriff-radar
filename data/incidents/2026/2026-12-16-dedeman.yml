@@ -1,0 +1,41 @@
+id: 2026-12-16-dedeman
+organization: dedeman
+title:
+  de: "E-Mail-Adressen und Passwort-Hashes bei der Baumarktkette Dedeman abgezogen"
+  en: "Email addresses and password hashes extracted from DIY chain Dedeman"
+summary:
+  de: >-
+    Die rumänische Baumarktkette Dedeman hat am 16. Dezember 2026 einen
+    Sicherheitsvorfall gemeldet. Aus einem früher genutzten Anmeldesystem
+    der Website dedeman.ro wurden E-Mail-Adressen und Passwort-Hashes
+    abgezogen. Die Onlineplattform war an diesem Tag wegen Wartung nicht
+    erreichbar.
+  en: >-
+    The Romanian DIY chain Dedeman reported a security incident on 16
+    December 2026. Email addresses and password hashes were extracted from
+    an authentication system previously used by the website dedeman.ro. The
+    online platform was unavailable that day because of maintenance.
+disclosedOn: "2026-12-16"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Karten- und Bankdaten, Adressen, Telefonnummern, persönliche
+      Identifikationsnummern (CNP) und Verkaufsdaten wurden nach Angaben des
+      Unternehmens nicht abgezogen. Eine Zahl der Betroffenen nennt der
+      Bericht nicht.
+    en: >-
+      According to the company, card and bank data, addresses, phone
+      numbers, personal identification numbers (CNP) and sales data were not
+      extracted. The report gives no number of people affected.
+sources:
+  - title: "UPDATE - Platforma magazinului de bricolaj Dedeman, nefuncţională / Dedeman anunţă ”un incident de securitate informatică identificat la un sistem de autentificare utilizat în trecut"
+    publisher: "News.ro"
+    url: https://www.news.ro/economic/update-platforma-magazinului-bricolaj-dedeman-nefunctionala-dedeman-anunta-incident-securitate-informatica-identificat-sistem-autentificare-utilizat-trecut-au-extrase-informatii-carduri-adrese-cnp-1922401416002026121523059543
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

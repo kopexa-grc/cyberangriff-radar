@@ -1,0 +1,53 @@
+id: 2026-12-18-ohiohealth
+organization: ohiohealth
+title:
+  de: "Patientendaten bei OhioHealth kopiert"
+  en: "Patient data copied at OhioHealth"
+summary:
+  de: >-
+    Unbefugte hatten zwischen dem 20. und 24. Juli 2026 Zugriff auf
+    Systeme des US-Klinikverbunds OhioHealth und auf Systeme eines
+    Geschäftspartners und kopierten dort Daten. OhioHealth bemerkte den
+    Zugriff am 22. Juli und stellte am 2. November fest, dass
+    personenbezogene Daten betroffen sind. Seit dem 18. Dezember werden
+    Betroffene informiert.
+  en: >-
+    Between 20 and 24 July 2026, unauthorized parties had access to
+    systems of the US health system OhioHealth and to systems of a
+    business associate, and copied data from them. OhioHealth noticed
+    the access on 22 July and established on 2 November that personal
+    data was affected. It has been notifying those affected since 18
+    December.
+disclosedOn: "2026-12-18"
+occurred:
+  from: "2026-07-20"
+  to: "2026-07-24"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Laut ClaimDepot sind rund 3 Millionen Menschen betroffen, neben
+      Patienten auch Ärzte und weiteres medizinisches Personal. Die
+      Daten umfassen je nach Person Namen, Geburtsdaten,
+      Sozialversicherungsnummern und Behandlungsangaben.
+    en: >-
+      According to ClaimDepot, about 3 million people are affected,
+      including physicians and other clinicians as well as patients.
+      Depending on the person, the data includes names, dates of
+      birth, Social Security numbers and treatment information.
+sources:
+  - title: "Security Incident Notice"
+    publisher: "OhioHealth"
+    url: https://www.ohiohealth.com/notice
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "OhioHealth Data Breach Affects 3 Million Patients and Providers"
+    publisher: "ClaimDepot"
+    url: https://www.claimdepot.com/data-breach/ohiohealth-2026-12
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

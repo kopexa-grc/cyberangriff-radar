@@ -1,0 +1,53 @@
+id: 2026-12-18-sportlink
+organization: sportlink
+title:
+  de: "Cybervorfall bei Sportlink legt Apps niederländischer Sportverbände lahm"
+  en: "Cyber incident at Sportlink takes apps of Dutch sports associations offline"
+summary:
+  de: >-
+    Unbefugte griffen am 16. Dezember 2026 über Benutzerkonten auf
+    Mitgliederdaten von Vereinen beim niederländischen Anbieter Sportlink
+    zu. Das Unternehmen nahm seine Anwendungen vorsorglich vom Netz. Der
+    Fußballverband KNVB sagte deshalb am 17. Dezember viele Amateurspiele
+    ab. Laut dem Abschlussbericht vom 23. Dezember gab es bei zwei Vereinen
+    Zugriff auf personenbezogene Daten und bei elf weiteren einen sehr
+    begrenzten Zugriff.
+  en: >-
+    On 16 December 2026, unauthorised parties used user accounts to access
+    club membership data at Dutch provider Sportlink. The company took its
+    applications offline as a precaution. The football association KNVB
+    therefore cancelled many amateur matches on 17 December. According to
+    the final findings of 23 December, personal data was accessed at two
+    clubs and there was very limited access at eleven others.
+disclosedOn: "2026-12-18"
+occurred:
+  from: "2026-12-16"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Anwendungen waren am 18. Dezember 2026 wieder verfügbar. Wie viele
+      Mitglieder betroffen sind und ob Daten kopiert wurden, wird nicht
+      genannt.
+    en: >-
+      The applications were available again on 18 December 2026. The number of
+      members affected and whether data was copied are not stated.
+related:
+  - organization: knvb
+    role: customer
+sources:
+  - title: "Datalek bij KNVB, apps van sportbonden lagen plat door cyberincident"
+    publisher: "NOS"
+    url: https://nos.nl/artikel/2644556-datalek-bij-knvb-apps-van-sportbonden-lagen-plat-door-cyberincident
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-31"
+  - title: "Sportlink-onderzoek: toegang tot persoonsgegevens bij twee verenigingen"
+    publisher: "Cyberaanval Nederland"
+    url: https://cyberaanval-nederland.nl/nieuws/sportlink-storing-knvb-amateurvoetbal-afgelast/
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

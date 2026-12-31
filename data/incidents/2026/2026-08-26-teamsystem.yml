@@ -1,0 +1,45 @@
+id: 2026-08-26-teamsystem
+organization: teamsystem
+title:
+  de: "Datenabfluss aus der Buchhaltungssoftware Contabilità in Cloud von TeamSystem"
+  en: "Data exfiltrated from TeamSystem's accounting software Contabilità in Cloud"
+summary:
+  de: >-
+    Der italienische Softwareanbieter TeamSystem informierte Kunden über
+    einen unbefugten Zugriff auf seine Buchhaltungssoftware Contabilità in
+    Cloud, der seit dem Nachmittag des 24. August 2026 festgestellt wurde.
+    Abgeflossen sind Stammdaten, Kontaktdaten, IBAN und Angaben zu
+    Buchungen. Die italienische Cybersicherheitsbehörde ACN erklärte,
+    betroffen seien Firmenkunden des Anbieters.
+  en: >-
+    Italian software provider TeamSystem informed customers of unauthorised
+    access to its accounting software Contabilità in Cloud, detected from
+    the afternoon of 24 August 2026. Master data, contact details, IBANs and
+    details of accounting entries were exfiltrated. Italy's cybersecurity
+    agency ACN said the provider's business customers were affected.
+disclosedOn: "2026-08-26"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Zugangsdaten sind laut Matrice Digitale nach bisherigen Prüfungen nicht
+      betroffen. Die Zahl der betroffenen Kunden wird nicht genannt.
+    en: >-
+      According to Matrice Digitale, checks so far have found no impact on
+      login credentials. The number of customers affected is not given.
+sources:
+  - title: "TeamSystem, data breach su Contabilità in Cloud: esfiltrati IBAN e movimenti"
+    publisher: "Matrice Digitale"
+    url: https://www.matricedigitale.it/2026/08/26/teamsystem-data-breach-contabilita-cloud-iban/
+    kind: media
+    publishedOn: "2026-08-26"
+    accessedOn: "2026-12-31"
+  - title: "Attacco hacker a TeamSystem: rubati Iban e dati personali dei clienti"
+    publisher: "Sky TG24"
+    url: https://tg24.sky.it/cronaca/2026/08/28/teamsystem-attacco-hacker
+    kind: media
+    publishedOn: "2026-08-28"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

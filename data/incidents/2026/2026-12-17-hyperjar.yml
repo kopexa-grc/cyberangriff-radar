@@ -1,0 +1,42 @@
+id: 2026-12-17-hyperjar
+organization: hyperjar
+title:
+  de: "Kartendaten von Erwachsenen und Kindern beim Prepaid-Anbieter HyperJar offengelegt"
+  en: "Card details of adults and children exposed at prepaid provider HyperJar"
+summary:
+  de: >-
+    Der britische Prepaid-Kartenanbieter HyperJar hat seine Kunden am 14.
+    Dezember 2026 über einen Vorfall bei seinem Zahlungsabwickler
+    informiert, wie The Register am 17. Dezember berichtete. Betroffen sind
+    Namen, Anschriften, E-Mail-Adressen, Telefonnummern sowie Kartennummern
+    und Ablaufdaten von Erwachsenen und Kindern. HyperJar setzte
+    Kartenzahlungen und Überweisungen vorübergehend aus.
+  en: >-
+    British prepaid card provider HyperJar informed its customers on 14
+    December 2026 about a breach at its payment processor, The Register
+    reported on 17 December. Names, addresses, email addresses, phone
+    numbers, card numbers and expiry dates of adults and children are
+    affected. HyperJar temporarily halted card payments and transfers.
+disclosedOn: "2026-12-17"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Den Zahlungsabwickler und die Zahl der Betroffenen nennt HyperJar
+      nicht. Für einen Zugriff auf Prüfnummern (CVV) oder PINs gibt es nach
+      Angaben des Unternehmens keine Hinweise.
+    en: >-
+      HyperJar names neither the payment processor nor the number of people
+      affected. The company says there is no evidence that CVVs or PINs were
+      accessed.
+sources:
+  - title: "Kids' card details caught up in HyperJar payment processor breach"
+    publisher: "The Register"
+    url: https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,61 @@
+id: 2026-12-18-unas-online
+organization: unas-online
+title:
+  de: "Unbefugter Zugriff beim ungarischen Shopanbieter Unas"
+  en: "Unauthorised access at Hungarian shop platform Unas"
+summary:
+  de: >-
+    Der ungarische Anbieter von Onlineshops Unas bemerkte am 14. Dezember
+    2026 Anzeichen für einen unbefugten Zugriff auf Teile seiner Systeme.
+    Der Angreifer nutzte nach Angaben des Unternehmens eine bis dahin
+    unbekannte Schwachstelle und hatte technisch Zugang zu den Daten der
+    Shopbetreiber sowie zu den Kunden- und Bestelldaten in allen Unas-Shops.
+    Betroffen sein können Namen, E-Mail- und Postadressen, Telefonnummern,
+    Bestellungen, IP-Adressen und gehashte Passwörter, bei Shopbetreibern
+    auch API-Schlüssel. Unas informierte die Shopbetreiber am 16. Dezember
+    und meldete den Vorfall am 17. Dezember gesammelt der Datenschutzbehörde
+    NAIH.
+  en: >-
+    Hungarian online shop provider Unas noticed signs of unauthorised access
+    to some of its systems on 14 December 2026. According to the company,
+    the attacker used a previously unknown vulnerability and technically had
+    access to the data of shop operators and to the customer and order data
+    in all Unas shops. Names, email and postal addresses, phone numbers,
+    orders, IP addresses and hashed passwords may be affected, and for shop
+    operators API keys as well. Unas informed the shop operators on 16
+    December and filed a joint report with the data protection authority
+    NAIH on 17 December.
+disclosedOn: "2026-12-18"
+occurred:
+  from: "2026-12-14"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: false
+  note:
+    de: >-
+      Unas fand keine Belege dafür, dass Daten angesehen oder kopiert
+      wurden, kann es aber nicht ausschließen. Daten wurden nicht verändert
+      oder gelöscht, Bankkartendaten speichert das System nicht. Das
+      Nachrichtenportal 444 bezeichnet Unas als größten ungarischen Anbieter
+      von Onlineshops und nennt Fressnapf als Kunden.
+    en: >-
+      Unas found no evidence that data was viewed or copied but cannot rule
+      it out. Data was not altered or deleted, and the system does not store
+      bank card data. News site 444 describes Unas as the largest Hungarian
+      online shop provider and names Fressnapf as a customer.
+sources:
+  - title: "Adatvédelmi incidens összefoglaló"
+    publisher: "Unas"
+    url: https://unas.hu/blog/adatvedelmi-incidens-osszefoglalo
+    kind: organization
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-31"
+  - title: "Megszaporodtak az adatvédelmi incidensek az év végére, több nagy cég ügyfelei is figyelmeztetést kaptak"
+    publisher: "444.hu"
+    url: https://444.hu/2026/12/22/megszaporodtak-az-adatvedelmi-incidensek-az-ev-vegere-tobb-nagy-ceg-ugyfelei-is-figyelmeztetest-kaptak
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

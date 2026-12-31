@@ -1,0 +1,41 @@
+id: 2026-12-28-repsol-portuguesa
+organization: repsol-portuguesa
+title:
+  de: "Kontaktdaten von Repsol in Portugal bei einem Dienstleister entwendet"
+  en: "Contact data of Repsol in Portugal taken from a service provider"
+summary:
+  de: >-
+    Repsol informierte Verbraucher in Portugal, dass am 7. Dezember 2026
+    Daten von der Plattform eines externen Dienstleisters abgezogen wurden.
+    Betroffen sind Name, Telefonnummer, E-Mail-Adresse und Steuernummer von
+    Personen, die wegen eines Strom- oder Gasvertrags Kontakt mit dem
+    Unternehmen hatten, auch ohne Vertragsabschluss.
+  en: >-
+    Repsol informed consumers in Portugal that data had been extracted from
+    an external service provider's platform on 7 December 2026. The name,
+    telephone number, email address and tax number of people who had been in
+    contact with the company about an electricity or gas contract are
+    affected, even if no contract was concluded.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-07"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Bankdaten wurden nach Angaben des Unternehmens nicht festgestellt. Der
+      Dienstleister und die Zahl der Betroffenen werden nicht genannt.
+    en: >-
+      According to the company, no bank data was identified. The service
+      provider and the number of people affected are not named.
+sources:
+  - title: "Repsol sofre incidente informático em Portugal que expõe NIF, email e telefone"
+    publisher: "TugaTech"
+    url: https://tugatech.com.pt/t96388-repsol-sofre-incidente-informatico-em-portugal-que-expoe-nif-email-e-telefone
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

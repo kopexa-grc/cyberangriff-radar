@@ -29,9 +29,18 @@ status: confirmed
 impact:
   note:
     de: >-
-      Laut ScyllaDB wurden 11 Kunden über den Datenschutzvorfall informiert.
+      Laut ScyllaDB wurden 11 Kunden über den Datenschutzvorfall
+      informiert. Die Kryptobörse Crypto.com erklärte am 31. Dezember,
+      Transaktionsdaten von Kunden ihrer Plattform Exchange könnten
+      betroffen sein. Kundengelder seien sicher.
     en: >-
       ScyllaDB says it notified 11 customers about the data breach.
+      The crypto exchange Crypto.com said on 31 December that
+      transaction data of customers of its Exchange platform may have
+      been affected. It said customer funds were safe.
+related:
+  - organization: crypto-com
+    role: customer
 sources:
   - title: "A Letter from Dor Laor on the Scylla Cloud Security Incident"
     publisher: "ScyllaDB"
@@ -39,4 +48,10 @@ sources:
     kind: organization
     publishedOn: "2026-12-20"
     accessedOn: "2026-12-27"
-reviewedAt: "2026-12-27"
+  - title: "Crypto.com warns of possible transaction data exposure after ScyllaDB security incident"
+    publisher: "crypto.news"
+    url: https://crypto.news/crypto-com-scylladb-transaction-data-security-incident
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

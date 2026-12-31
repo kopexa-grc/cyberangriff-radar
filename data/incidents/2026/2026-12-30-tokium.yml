@@ -27,7 +27,7 @@ occurred:
   to: "2026-12-20"
 attackTypes: [data-breach, unauthorized-access]
 vector: vulnerability
-status: reported
+status: confirmed
 impact:
   dataExfiltrated: true
   operationsDisrupted: true
@@ -36,16 +36,27 @@ impact:
       TOKIUM schätzt die im September abgeflossenen Einträge zu
       Rechnungsstellern auf rund 470.000 Zeilen. Etwa 310.000 davon
       enthielten keinen Namen des Absenders. Einträge können mehrfach
-      vorkommen, bei Selbstständigen können Personennamen enthalten sein.
+      vorkommen, bei Selbstständigen können Personennamen enthalten
+      sein. Am 20. Dezember flossen 19.930 Einträge zu Rechnungsstellern
+      ab. Betroffen sind außerdem Angaben zu 5.703 Unternehmen, die
+      Rechnungen empfangen.
     en: >-
-      TOKIUM estimates the entries on invoice senders leaked in September at
-      around 470,000 rows. About 310,000 of them did not contain the
-      sender's name. Entries may occur more than once, and for sole traders
-      they may include personal names.
+      TOKIUM estimates the entries on invoice senders leaked in
+      September at around 470,000 rows. About 310,000 of them did not
+      contain the sender's name. Entries may occur more than once, and
+      for sole traders they may include personal names. On 20 December,
+      19,930 entries on invoice senders were leaked. Details of 5,703
+      companies that receive invoices are also affected.
 sources:
   - title: "TOKIUMにサイバー攻撃、請求書送付企業の登録情報が推計約47万件漏洩 個人事業主の氏名も対象"
     publisher: "セキュリティ対策Lab"
     url: https://rocket-boys.co.jp/security-measures-lab/tokium-invoice-cyberattack-data-breach-470000-20261230/
     kind: media
     accessedOn: "2026-12-30"
-reviewedAt: "2026-12-30"
+  - title: "当社アップロードサイトへの不正アクセスによる情報漏洩に関するお詫びとお知らせ"
+    publisher: "TOKIUM"
+    url: https://corp.tokium.jp/news/91-ei6pzav/
+    kind: organization
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

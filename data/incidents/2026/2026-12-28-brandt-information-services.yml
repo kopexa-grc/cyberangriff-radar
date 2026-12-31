@@ -1,0 +1,60 @@
+id: 2026-12-28-brandt-information-services
+organization: brandt-information-services
+title:
+  de: "Kundendaten von Jagd- und Angelbehörden beim Dienstleister Brandt betroffen"
+  en: "Customer data of US wildlife agencies affected at service provider Brandt"
+summary:
+  de: >-
+    Beim US-Dienstleister Brandt Information Services gab es einen
+    unbefugten Zugriff, der am 24. und 25. Dezember 2026 entdeckt wurde.
+    Brandt betreibt für Behörden mehrerer Bundesstaaten Systeme für
+    Jagd- und Angellizenzen. Die Behörden in Florida und North Carolina
+    teilten mit, dass auch Kundendaten betroffen sind. In North Carolina
+    war die App am 24. und 25. Dezember nicht erreichbar.
+  en: >-
+    The US service provider Brandt Information Services experienced
+    unauthorized access that was discovered on 24 and 25 December 2026.
+    Brandt runs hunting and fishing licence systems for agencies in
+    several states. The agencies in Florida and North Carolina said that
+    customer data is also affected. In North Carolina the app was
+    unavailable on 24 and 25 December.
+disclosedOn: "2026-12-28"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen ist nicht bekannt. Laut der Behörde in
+      Georgia arbeitet Brandt auch für Behörden in South Carolina,
+      Tennessee, Idaho, South Dakota und Oklahoma.
+    en: >-
+      The number of people affected is not known. According to the
+      Georgia agency, Brandt also works for agencies in South
+      Carolina, Tennessee, Idaho, South Dakota and Oklahoma.
+related:
+  - organization: florida-fish-and-wildlife-conservation-commission
+    role: customer
+  - organization: georgia-department-of-natural-resources
+    role: customer
+  - organization: north-carolina-wildlife-resources-commission
+    role: customer
+sources:
+  - title: "FWC: Security incident involving vendor compromised customer information"
+    publisher: "WJHG"
+    url: https://www.wjhg.com/2026/12/28/fwc-security-incident-involving-vendor-compromised-customer-information/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-31"
+  - title: "Data Security Incident Updates"
+    publisher: "North Carolina Wildlife Resources Commission"
+    url: https://www.ncwildlife.gov/data-security-incident-updates
+    kind: related-party
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+  - title: "Vendor security incident"
+    publisher: "Georgia Department of Natural Resources"
+    url: https://georgiawildlife.com/vendorsecurityincident
+    kind: related-party
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

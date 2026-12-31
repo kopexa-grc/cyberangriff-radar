@@ -1,0 +1,48 @@
+id: 2026-12-14-cerballiance
+organization: cerballiance
+title:
+  de: "Patientendaten von Cerballiance-Laboren in der Region Paris betroffen"
+  en: "Patient data of Cerballiance laboratories in the Paris region affected"
+summary:
+  de: >-
+    Der französische Laborverbund Cerballiance informierte Patienten am 14.
+    Dezember 2026 über einen unbefugten Zugriff auf Verwaltungsdaten in der
+    Region Île-de-France. Der Zugriff erfolgte auf einem Server eines
+    IT-Dienstleisters über eine Schwachstelle im System zur Verwaltung der
+    Probenentnahmen. Betroffen sind Name, Geburtsdatum, Geschlecht,
+    Anschrift, Telefonnummer und E-Mail-Adresse, laut Selectra auch die
+    Sozialversicherungsnummer.
+  en: >-
+    French laboratory network Cerballiance informed patients on 14 December
+    2026 of unauthorised access to administrative data in the Île-de-France
+    region. The access took place on a server of an IT service provider
+    through a flaw in the system used to manage sample collection. Name,
+    date of birth, sex, address, telephone number and email address are
+    affected and, according to Selectra, also the social security number.
+disclosedOn: "2026-12-14"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Zahl der Betroffenen und der Zeitpunkt des Zugriffs werden nicht
+      genannt. Cerballiance informierte die Datenschutzbehörde CNIL, die ANSSI
+      und die Gesundheitsbehörde und erstattete Anzeige.
+    en: >-
+      The number of people affected and the time of the access are not given.
+      Cerballiance informed the data protection authority CNIL, ANSSI and the
+      health agency, and filed a complaint.
+sources:
+  - title: "Information RGPD Cerballiance - Décembre 2026"
+    publisher: "Cerballiance"
+    url: https://www.cerballiance.fr/fr/info-rgpd-france
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Cerballiance victime d'une fuite de données : état civil et numéro de Sécu de patients exposés"
+    publisher: "Selectra"
+    url: https://selectra.info/telecom/actualites/marche/cerballiance-fuite-donnees-2026-patients
+    kind: media
+    publishedOn: "2026-12-14"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

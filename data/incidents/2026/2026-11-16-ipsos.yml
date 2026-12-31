@@ -32,14 +32,28 @@ impact:
   note:
     de: >-
       Ipsos nennt weder das betroffene System noch den Zeitpunkt der
-      Entdeckung oder den Angriffsweg. Ob Daten abgeflossen sind, lässt die
-      Mitteilung offen. Laut SecurityWeek und Clubic hatte sich bis zum 17.
-      November 2026 keine bekannte Gruppe zu dem Angriff bekannt.
+      Entdeckung oder den Angriffsweg. Ob Daten abgeflossen sind, ließ die
+      Mitteilung vom 16. November offen. Laut SecurityWeek und Clubic hatte
+      sich bis zum 17. November 2026 keine bekannte Gruppe zu dem Angriff
+      bekannt. Am 23. Dezember bestätigte die irische Tochter Ipsos B&A,
+      dass Informationen aus bestimmten Forschungsprojekten kompromittiert
+      wurden, darunter teils sensible personenbezogene Daten. Personen,
+      deren Bank- oder Zahlungsdaten gefährdet sein können, werden direkt
+      informiert. Betroffen sind auch Teilnehmerdaten der Studie TILDA des
+      Trinity College Dublin.
     en: >-
-      Ipsos names neither the affected system nor the time of discovery or the
-      method of intrusion. The press release leaves open whether data was
-      exfiltrated. According to SecurityWeek and Clubic, no known group had
-      claimed the attack by 17 November 2026.
+      Ipsos names neither the affected system nor the time of discovery or
+      the method of intrusion. The press release of 16 November left open
+      whether data was exfiltrated. According to SecurityWeek and Clubic, no
+      known group had claimed the attack by 17 November 2026. On 23 December
+      the Irish unit Ipsos B&A confirmed that information from certain
+      research projects was compromised, including some sensitive personal
+      information. People whose banking or payment information may be at
+      risk are being informed directly. Participant data of the TILDA study
+      at Trinity College Dublin is also affected.
+related:
+  - organization: trinity-college-dublin
+    role: customer
 sources:
   - title: "Ipsos announced that it filed a complaint on Wednesday, 11 November regarding a breach on one of its internal information systems"
     publisher: Ipsos
@@ -59,4 +73,15 @@ sources:
     kind: media
     publishedOn: "2026-11-17"
     accessedOn: "2026-12-13"
-reviewedAt: "2026-12-13"
+  - title: "Important information on Ipsos B&A cybersecurity incident"
+    publisher: "Ipsos B&A"
+    url: https://www.ipsosbanda.ie/important-information-on-ipsos-ba-cybersecurity-incident/
+    kind: organization
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-31"
+  - title: "Cyber Security incident at Ipsos Behaviour and Attitudes"
+    publisher: "Trinity College Dublin"
+    url: https://tilda.tcd.ie/cyberattack-notification/
+    kind: related-party
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"
