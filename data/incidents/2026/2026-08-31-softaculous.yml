@@ -1,0 +1,48 @@
+id: 2026-08-31-softaculous
+organization: softaculous
+title:
+  de: "Umgeleiteter Datenverkehr: Schädliches Update für Virtualizor"
+  en: "Diverted traffic: malicious update for Virtualizor"
+summary:
+  de: >-
+    Angreifer leiteten vom 28. bis 30. August 2026 den Datenverkehr zu
+    Servern von Softaculous auf eigene Systeme um. Darüber erhielten
+    einzelne Installationen der Virtualisierungssoftware Virtualizor ein
+    schädliches Update, das dauerhaften Vollzugriff einrichtete. Laut
+    Anbieter war eine Handvoll Server betroffen. Updates werden seither
+    signiert.
+  en: >-
+    From 28 to 30 August 2026, attackers diverted traffic to Softaculous
+    servers to their own systems. Through this, some installations of the
+    virtualization software Virtualizor received a malicious update that set
+    up persistent full access. According to the provider, a handful of
+    servers were affected. Updates have been signed since then.
+disclosedOn: "2026-08-31"
+occurred:
+  from: "2026-08-28"
+  to: "2026-08-30"
+attackTypes: [supply-chain, malware]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Betroffen war ein Adressbereich der bei Hetzner betriebenen
+      Infrastruktur. Ein Hostinganbieter fand das schädliche Update auf 5
+      seiner 34 Server.
+    en: >-
+      An address range of infrastructure operated at Hetzner was affected. One
+      hosting provider found the malicious update on 5 of its 34 servers.
+sources:
+  - title: "Security Incident – BGP Hijacking"
+    publisher: "Virtualizor"
+    url: https://www.virtualizor.com/blog/security-incident-bgp-hijacking/
+    kind: organization
+    publishedOn: "2026-08-31"
+    accessedOn: "2026-12-31"
+  - title: "BGP Hijack Delivers Malicious Virtualizor Update That Establishes Persistent Root Access"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/09/bgp-hijack-delivers-malicious.html
+    kind: media
+    publishedOn: "2026-09-02"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

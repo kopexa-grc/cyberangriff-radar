@@ -1,0 +1,32 @@
+id: 2026-06-13-arch-linux
+organization: arch-linux
+title:
+  de: "Mehr als 400 Pakete im Arch User Repository übernommen"
+  en: "More than 400 packages in the Arch User Repository hijacked"
+summary:
+  de: >-
+    Im Juni 2026 übernahmen Angreifer mehr als 400 verwaiste Pakete im Arch
+    User Repository, der von der Gemeinschaft gepflegten Paketsammlung von
+    Arch Linux. Sie änderten die Bauanleitungen, sodass beim Installieren
+    ein Programm zum Diebstahl von Zugangsdaten mitkam. Die offiziellen
+    Paketquellen und die Systeme von Arch Linux waren nach den Berichten
+    nicht betroffen.
+  en: >-
+    In June 2026, attackers took over more than 400 orphaned packages in the
+    Arch User Repository, the community-maintained package collection of
+    Arch Linux. They changed the build scripts so that a credential stealer
+    was installed along with the packages. According to the reports, the
+    official repositories and Arch Linux's own systems were not affected.
+disclosedOn: "2026-06-13"
+occurred:
+  from: "2026-06"
+attackTypes: [supply-chain, malware]
+status: reported
+sources:
+  - title: "Over 400 Arch Linux AUR Packages Hijacked to Deploy Infostealer and eBPF Rootkit"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/06/over-400-arch-linux-aur-packages.html
+    kind: media
+    publishedOn: "2026-06-13"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

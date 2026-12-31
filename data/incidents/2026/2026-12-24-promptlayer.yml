@@ -1,0 +1,41 @@
+id: 2026-12-24-promptlayer
+organization: promptlayer
+title:
+  de: "PromptLayer schließt nach Diebstahl von KI-Schlüsseln seiner Kunden"
+  en: "PromptLayer closes after theft of customers' AI keys"
+summary:
+  de: >-
+    Ein Angreifer stahl am 18. und 19. Dezember 2026 beim US-Dienst
+    PromptLayer Zugangsschlüssel, die Kunden dort für KI-Anbieter hinterlegt
+    hatten. Er hatte auch Zugriff auf Kontodaten. Das Unternehmen gibt auf
+    und nimmt seinen Dienst dauerhaft vom Netz. Kunden sollen jeden jemals
+    hinterlegten Schlüssel sperren.
+  en: >-
+    On 18 and 19 December 2026, an attacker stole access keys that customers
+    had stored with the US service PromptLayer for AI providers. They also
+    had access to account data. The company is closing down and taking its
+    service offline permanently. Customers should revoke every key they ever
+    stored there.
+disclosedOn: "2026-12-24"
+occurred:
+  from: "2026-12-18"
+  to: "2026-12-19"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+sources:
+  - title: "Security incident and company update"
+    publisher: "PromptLayer"
+    url: https://www.promptlayer.com/
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

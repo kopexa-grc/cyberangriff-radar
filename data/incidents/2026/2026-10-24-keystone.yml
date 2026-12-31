@@ -1,0 +1,40 @@
+id: 2026-10-24-keystone
+organization: keystone
+title:
+  de: "Prüfschlüssel und Kundendaten bei Wallet-Hersteller Keystone entwendet"
+  en: "Verification key and customer data taken from wallet maker Keystone"
+summary:
+  de: >-
+    Ein Angreifer verschaffte sich Zugang zur Website von Keystone, einem
+    Hersteller von Hardware-Wallets. Er entwendete den Schlüssel, mit dem
+    die Geräte ihre Echtheit nachweisen, und 25.964 Käuferdatensätze mit
+    Namen, Kontaktdaten und Lieferanschriften. Keystone entdeckte den
+    Zugriff am 20. Oktober 2026 und will 18.835 unverkaufte Geräte
+    vernichten.
+  en: >-
+    An attacker gained access to the website of Keystone, a maker of
+    hardware wallets. They took the key that the devices use to prove they
+    are genuine and 25,964 buyer records with names, contact details and
+    shipping addresses. Keystone discovered the access on 20 October 2026
+    and plans to destroy 18,835 unsold devices.
+disclosedOn: "2026-10-24"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Private Schlüssel und Wiederherstellungsphrasen der Kunden waren laut
+      Keystone nicht betroffen. Gefälschte Geräte sind nicht gemeldet.
+    en: >-
+      According to Keystone, customers' private keys and recovery phrases were
+      not affected. No counterfeit devices have been reported.
+sources:
+  - title: "Keystone to Destroy 18,835 Hardware Wallets After Hackers Steal Device Verification Key"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/10/keystone-to-destroy-18835-hardware.html
+    kind: media
+    publishedOn: "2026-10-27"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

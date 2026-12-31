@@ -1,0 +1,42 @@
+id: 2025-01-22-ipany
+organization: ipany
+title:
+  de: "Manipuliertes Installationsprogramm beim südkoreanischen VPN-Anbieter IPany"
+  en: "Tampered installer at the South Korean VPN provider IPany"
+summary:
+  de: >-
+    Das Sicherheitsunternehmen ESET machte am 22. Januar 2025 einen Angriff
+    auf den südkoreanischen VPN-Anbieter IPany öffentlich. Angreifer hatten
+    das Installationsprogramm auf der Website des Anbieters durch eine
+    Fassung ersetzt, die zusätzlich die Hintertür SlowStepper installierte.
+    ESET datiert den Angriff auf 2023 und entdeckte den Schadcode im Mai
+    2024. Die manipulierte Datei wurde von der Website entfernt.
+  en: >-
+    On 22 January 2025 the security company ESET disclosed an attack on the
+    South Korean VPN provider IPany. Attackers had replaced the installer on
+    the provider's website with a version that also installed the
+    SlowStepper backdoor. ESET dates the attack to 2023 and discovered the
+    malicious code in May 2024. The tampered file was removed from the
+    website.
+disclosedOn: "2025-01-22"
+occurred:
+  from: "2023"
+attackTypes: [supply-chain, malware, espionage]
+status: reported
+actor:
+  name: "PlushDaemon"
+  attributedBy: "ESET"
+sources:
+  - title: "PlushDaemon compromises supply chain of Korean VPN service"
+    publisher: "ESET"
+    url: https://www.welivesecurity.com/en/eset-research/plushdaemon-compromises-supply-chain-korean-vpn-service/
+    kind: researcher
+    publishedOn: "2025-01-22"
+    accessedOn: "2026-12-31"
+  - title: "PlushDaemon APT Targets South Korean VPN Provider in Supply Chain Attack"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2025/01/plushdaemon-apt-targets-south-korean.html
+    kind: media
+    publishedOn: "2025-01-22"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

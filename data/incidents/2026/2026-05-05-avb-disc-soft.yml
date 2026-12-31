@@ -1,0 +1,46 @@
+id: 2026-05-05-avb-disc-soft
+organization: avb-disc-soft
+title:
+  de: "Manipulierte Installationsprogramme von DAEMON Tools"
+  en: "Tampered installers of DAEMON Tools"
+summary:
+  de: >-
+    Seit dem 8. April 2026 lieferte die offizielle Website von DAEMON Tools
+    manipulierte, gültig signierte Installationsprogramme aus. Das machte
+    Kaspersky am 5. Mai öffentlich. Der Hersteller AVB Disc Soft bestätigte
+    einen Eingriff in seine Infrastruktur und stellte eine bereinigte
+    Version bereit. Betroffen war die Windows-Ausgabe DAEMON Tools Lite.
+  en: >-
+    From 8 April 2026, the official DAEMON Tools website delivered tampered
+    installers with valid signatures. Kaspersky disclosed this on 5 May. The
+    manufacturer AVB Disc Soft confirmed interference with its
+    infrastructure and provided a clean version. The Windows edition DAEMON
+    Tools Lite was affected.
+disclosedOn: "2026-05-05"
+occurred:
+  from: "2026-04-08"
+attackTypes: [supply-chain, malware]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Kaspersky beobachtete Infektionen in mehr als 100 Ländern, darunter
+      Deutschland. Eine weitergehende Hintertür erhielten nur rund ein Dutzend
+      Rechner.
+    en: >-
+      Kaspersky observed infections in more than 100 countries, including
+      Germany. Only about a dozen machines received a further backdoor.
+sources:
+  - title: "Security Incident Affecting DAEMON Tools Lite: What We Know So Far"
+    publisher: "AVB Disc Soft"
+    url: https://blog.daemon-tools.cc/post/security-incident
+    kind: organization
+    publishedOn: "2026-05-06"
+    accessedOn: "2026-12-31"
+  - title: "DAEMON Tools Supply Chain Attack Compromises Official Installers with Malware"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/05/daemon-tools-supply-chain-attack.html
+    kind: media
+    publishedOn: "2026-05-05"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

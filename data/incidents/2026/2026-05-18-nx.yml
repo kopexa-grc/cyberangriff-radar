@@ -1,0 +1,48 @@
+id: 2026-05-18-nx
+organization: nx
+title:
+  de: "Schädliche Version der Entwicklererweiterung Nx Console"
+  en: "Malicious version of the developer extension Nx Console"
+summary:
+  de: >-
+    Am 18. Mai 2026 wurde die manipulierte Version 18.95.0 der Erweiterung
+    Nx Console für Visual Studio Code veröffentlicht. Sie stahl
+    Zugangsdaten, sobald ein Projekt geöffnet wurde. Im Marktplatz von
+    Microsoft war sie rund 18 Minuten verfügbar, bei OpenVSX rund 36
+    Minuten. Ausgangspunkt war laut Projekt der Rechner eines Entwicklers,
+    dessen GitHub-Zugang bei einem früheren Vorfall abgeflossen war.
+  en: >-
+    On 18 May 2026, the tampered version 18.95.0 of the Nx Console extension
+    for Visual Studio Code was published. It stole credentials as soon as a
+    project was opened. It was available in Microsoft's marketplace for
+    about 18 minutes and on OpenVSX for about 36 minutes. According to the
+    project, the starting point was a developer's machine whose GitHub
+    credentials had leaked in an earlier incident.
+disclosedOn: "2026-05-18"
+occurred:
+  from: "2026-05-18"
+attackTypes: [supply-chain, malware]
+vector: stolen-credentials
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Erweiterung kommt auf mehr als 2,2 Millionen Installationen. Wie
+      viele die schädliche Version erhielten, ist hier nicht belegt.
+    en: >-
+      The extension has more than 2.2 million installations. How many received
+      the malicious version is not established here.
+sources:
+  - title: "Compromised Nx Console version 18.95.0"
+    publisher: "Nx"
+    url: https://github.com/nrwl/nx-console/security/advisories/GHSA-c9j4-9m59-847w
+    kind: organization
+    publishedOn: "2026-05-18"
+    accessedOn: "2026-12-31"
+  - title: "Compromised Nx Console 18.95.0 Targeted VS Code Developers with Credential Stealer"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/05/compromised-nx-console-18950-targeted.html
+    kind: media
+    publishedOn: "2026-05-19"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

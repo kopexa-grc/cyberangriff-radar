@@ -1,0 +1,42 @@
+id: 2026-10-19-pingcap
+organization: pingcap
+title:
+  de: "Quellcode und Kundendaten beim Datenbankanbieter PingCAP entwendet"
+  en: "Source code and customer data taken from database provider PingCAP"
+summary:
+  de: >-
+    Zwischen dem 9. September und dem 7. Oktober 2026 griff ein Unbefugter
+    mit gestohlenen Zugangsdaten auf interne Systeme von PingCAP zu, dem
+    Anbieter der Datenbank TiDB. Er kopierte Quellcode, Namen und
+    E-Mail-Adressen von Nutzern sowie Vertrags- und Abrechnungsdaten.
+    Hinweise auf einen Zugriff auf in TiDB gespeicherte Daten gibt es laut
+    Unternehmen nicht.
+  en: >-
+    Between 9 September and 7 October 2026, an unauthorized party used
+    stolen credentials to access internal systems of PingCAP, the provider
+    of the TiDB database. They copied source code, user names and email
+    addresses as well as contract and billing data. According to the
+    company, there is no evidence that data stored in TiDB was affected.
+disclosedOn: "2026-10-19"
+occurred:
+  from: "2026-09-09"
+  to: "2026-10-07"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "Security Update October 2026"
+    publisher: "PingCAP"
+    url: https://www.pingcap.com/trust-hub/security/security-update-october-2026/
+    kind: organization
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-31"
+  - title: "ThreatsDay: AI Secrets Leak, PingCAP Source Theft, Signal Hang-Up Flaw, Laravel Auth Bypass + 21 More"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/10/threatsday-ai-secrets-leak-pingcap.html
+    kind: media
+    publishedOn: "2026-10-22"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

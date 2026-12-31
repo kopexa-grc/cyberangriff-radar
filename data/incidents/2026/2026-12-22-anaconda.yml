@@ -1,0 +1,45 @@
+id: 2026-12-22-anaconda
+organization: anaconda
+title:
+  de: "Einbruch in die Bausysteme des Python-Anbieters Anaconda"
+  en: "Break-in at the build systems of Python provider Anaconda"
+summary:
+  de: >-
+    Ein Angreifer drang mit dem gestohlenen Zugangsschlüssel eines
+    Entwicklers in die Software-Bausysteme von Anaconda ein und gelangte von
+    dort in weitere Systeme. Entdeckt wurde das am 23. November 2026,
+    bekannt am 22. Dezember. Zugänglich waren Namen und E-Mail-Adressen
+    eines Teils der Nutzer. Hinweise auf manipulierte Pakete fand Anaconda
+    nicht.
+  en: >-
+    An attacker used a developer's stolen access key to break into
+    Anaconda's software build systems and moved on to other systems from
+    there. This was discovered on 23 November 2026 and disclosed on 22
+    December. Names and email addresses of some users were accessible.
+    Anaconda found no evidence of tampered packages.
+disclosedOn: "2026-12-22"
+attackTypes: [unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  note:
+    de: >-
+      Ein Abfluss der Nutzerdaten ist nach Angaben von Anaconda nicht belegt.
+      Alle Zugriffsschlüssel für anaconda.org wurden zurückgesetzt.
+    en: >-
+      According to Anaconda, there is no evidence that the user data was
+      exfiltrated. All access tokens for anaconda.org were reset.
+sources:
+  - title: "Security Incident Notice: What Happened and What We Did"
+    publisher: "Anaconda"
+    url: https://www.anaconda.com/blog/anaconda-security-incident
+    kind: organization
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-31"
+  - title: "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

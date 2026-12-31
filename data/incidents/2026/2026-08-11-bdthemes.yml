@@ -1,0 +1,31 @@
+id: 2026-08-11-bdthemes
+organization: bdthemes
+title:
+  de: "Manipulierte Daten von BdThemes legten fremde WordPress-Admins an"
+  en: "Poisoned BdThemes data created rogue WordPress administrators"
+summary:
+  de: >-
+    Angreifer veränderten eine Datendatei, die WordPress-Plugins des
+    Anbieters BdThemes für Werbebanner abrufen. Dadurch lief in Browsern
+    angemeldeter Administratoren Schadcode, der fremde Administratorkonten
+    anlegte. WordPress nahm die betroffenen Plugins um den 7. August 2026
+    vorübergehend aus dem Verzeichnis. Allein Element Pack kommt auf mehr
+    als 100.000 Installationen.
+  en: >-
+    Attackers modified a data file that WordPress plugins from the vendor
+    BdThemes fetch for promotional banners. As a result, malicious code ran
+    in the browsers of logged-in administrators and created rogue
+    administrator accounts. WordPress temporarily closed the affected
+    plugins around 7 August 2026. Element Pack alone has more than 100,000
+    installations.
+disclosedOn: "2026-08-11"
+attackTypes: [supply-chain, malware]
+status: reported
+sources:
+  - title: "BdThemes Supply Chain Attack Poisons JSON to Create Rogue WordPress Admins"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/08/bdthemes-supply-chain-attack-poisons.html
+    kind: media
+    publishedOn: "2026-08-11"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

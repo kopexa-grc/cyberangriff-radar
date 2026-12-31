@@ -1,0 +1,49 @@
+id: 2025-04-22-ripple
+organization: ripple
+title:
+  de: "Schadcode im npm-Paket xrpl.js für das XRP-Ledger"
+  en: "Malicious code in the xrpl.js npm package for the XRP Ledger"
+summary:
+  de: >-
+    Am 21. April 2025 wurden manipulierte Versionen von xrpl.js
+    veröffentlicht, der JavaScript-Bibliothek für das von Ripple gestartete
+    XRP-Ledger. Der eingefügte Code griff geheime Schlüssel ab und schickte
+    sie an eine fremde Website. Betroffen waren die Versionen 4.2.1 bis
+    4.2.4 und 2.14.2. Am 22. April wurden bereinigte Versionen
+    veröffentlicht. Das XRP-Ledger selbst war laut dem Bericht des Projekts
+    nicht betroffen.
+  en: >-
+    On 21 April 2025, tampered versions of xrpl.js were published, the
+    JavaScript library for the XRP Ledger, which was launched by Ripple. The
+    injected code captured secret keys and sent them to an outside website.
+    Versions 4.2.1 to 4.2.4 and 2.14.2 were affected. Clean versions were
+    published on 22 April. According to the project's report, the XRP Ledger
+    itself was not affected.
+disclosedOn: "2025-04-22"
+occurred:
+  from: "2025-04-21"
+  to: "2025-04-22"
+attackTypes: [supply-chain, malware]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Laut The Hacker News gehörte das zum Veröffentlichen genutzte npm-Konto
+      wahrscheinlich einer beschäftigten Person von Ripple. Eine Zahl der
+      Betroffenen wird nicht genannt.
+    en: >-
+      According to The Hacker News, the npm account used for publishing likely
+      belongs to a Ripple employee. No number of people affected is given.
+sources:
+  - title: "Malicious Supply Chain Compromise in xrpl.js npm Package"
+    publisher: "XRP Ledger"
+    url: https://xrpl.org/blog/2025/vulnerabilitydisclosurereport-bug-apr2025
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Ripple's xrpl.js npm Package Backdoored to Steal Private Keys in Major Supply Chain Attack"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2025/04/ripples-xrpljs-npm-package-backdoored.html
+    kind: media
+    publishedOn: "2025-04-23"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

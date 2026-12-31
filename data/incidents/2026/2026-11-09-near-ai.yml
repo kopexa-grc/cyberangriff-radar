@@ -1,0 +1,40 @@
+id: 2026-11-09-near-ai
+organization: near-ai
+title:
+  de: "Einbruch in Server des KI-Anbieters NEAR AI"
+  en: "Break-in at servers of AI provider NEAR AI"
+summary:
+  de: >-
+    Ein Angreifer nutzte eine Lücke in der Software SGLang aus und drang am
+    8. November 2026 in Server des KI-Anbieters NEAR AI ein. Er rief
+    Kontodaten von etwa 100 Nutzern ab und kopierte Daten von 18 KI-Agenten,
+    darunter Chatverläufe. Am 25. November teilte das Unternehmen mit, dass
+    die Daten aller Agenten auf zwei älteren Servern lesbar waren.
+  en: >-
+    An attacker exploited a flaw in the SGLang software and broke into
+    servers of the AI provider NEAR AI on 8 November 2026. They retrieved
+    account data of about 100 users and copied data from 18 AI agents,
+    including chat histories. On 25 November, the company announced that the
+    data of all agents on two older servers had been readable.
+disclosedOn: "2026-11-09"
+occurred:
+  from: "2026-11-08"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "Security Incident Report"
+    publisher: "NEAR AI"
+    url: https://near.ai/blog/security-incident-report-sglang-vulnerability
+    kind: organization
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-31"
+  - title: "SGLang RCE Exploit Breaches NEAR AI, Steals Data From 18 Agents and About 100 Users"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/11/sglang-rce-exploit-breaches-near-ai.html
+    kind: media
+    publishedOn: "2026-11-11"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

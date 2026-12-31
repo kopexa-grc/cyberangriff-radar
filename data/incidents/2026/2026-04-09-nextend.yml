@@ -1,0 +1,38 @@
+id: 2026-04-09-nextend
+organization: nextend
+title:
+  de: "Hintertür in Update des WordPress-Plugins Smart Slider 3 Pro"
+  en: "Backdoor in an update of the WordPress plugin Smart Slider 3 Pro"
+summary:
+  de: >-
+    Unbefugte drangen in das Update-System des ungarischen Anbieters Nextend
+    ein und verteilten am 7. April 2026 eine schädliche Version des
+    WordPress-Plugins Smart Slider 3 Pro. Version 3.5.1.35 richtete
+    versteckte Administratorkonten ein und erlaubte Befehle aus der Ferne.
+    Nach rund sechs Stunden wurde sie entdeckt und entfernt. Die kostenlose
+    Ausgabe war nicht betroffen.
+  en: >-
+    Unauthorized parties broke into the update system of the Hungarian
+    provider Nextend and distributed a malicious version of the WordPress
+    plugin Smart Slider 3 Pro on 7 April 2026. Version 3.5.1.35 created
+    hidden administrator accounts and allowed remote commands. It was
+    discovered and removed after about six hours. The free edition was not
+    affected.
+disclosedOn: "2026-04-09"
+occurred:
+  from: "2026-04-07"
+attackTypes: [supply-chain, malware, unauthorized-access]
+status: confirmed
+sources:
+  - title: "WordPress security advisory: Smart Slider 3 Pro 3.5.1.35 compromise"
+    publisher: "Nextend"
+    url: https://smartslider.helpscoutdocs.com/article/2144-wordpress-security-advisory-smart-slider-3-pro-3-5-1-35-compromise
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Backdoored Smart Slider 3 Pro Update Distributed via Compromised Nextend Servers"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/04/backdoored-smart-slider-3-pro-update.html
+    kind: media
+    publishedOn: "2026-04-10"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

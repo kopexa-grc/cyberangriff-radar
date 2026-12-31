@@ -1,0 +1,37 @@
+id: 2026-11-23-hex-pm
+organization: hex-pm
+title:
+  de: "Angreifer führten Befehle auf Servern des Paketdienstes Hex.pm aus"
+  en: "Attackers ran commands on servers of the package registry Hex.pm"
+summary:
+  de: >-
+    Am 23. November 2026 nutzte ein Unbefugter eine Lücke in Hex.pm aus, dem
+    Paketverzeichnis für die Programmiersprachen Elixir und Erlang, und
+    führte Befehle auf den Webservern aus. Nach 20 Minuten war die Lücke
+    geschlossen. Veränderte Pakete fand das Team nicht. Ob E-Mail-Adressen
+    und Passwort-Prüfwerte ausgelesen wurden, lässt sich nicht ausschließen.
+  en: >-
+    On 23 November 2026, an unauthorized party exploited a flaw in Hex.pm,
+    the package registry for the programming languages Elixir and Erlang,
+    and ran commands on the web servers. The flaw was closed within 20
+    minutes. The team found no modified packages. It cannot be ruled out
+    that email addresses and password hashes were read.
+disclosedOn: "2026-11-23"
+occurred:
+  from: "2026-11-23"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: confirmed
+sources:
+  - title: "Security incident on Hex.pm"
+    publisher: "Hex.pm"
+    url: https://hex.pm/blog/security-incident-on-hexpm
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html
+    kind: media
+    publishedOn: "2026-11-25"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

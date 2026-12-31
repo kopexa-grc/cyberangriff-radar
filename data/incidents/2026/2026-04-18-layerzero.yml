@@ -1,0 +1,48 @@
+id: 2026-04-18-layerzero
+organization: layerzero
+title:
+  de: "Rund 290 Millionen Dollar über Server von LayerZero erbeutet"
+  en: "About 290 million dollars stolen through LayerZero servers"
+summary:
+  de: >-
+    Am 18. April 2026 stahlen Angreifer rund 290 Millionen US-Dollar beim
+    Kryptoprojekt Kelp DAO. Sie hatten Server manipuliert, über die
+    LayerZero Labs Transaktionen zwischen Blockchains prüft, und so eine
+    Auszahlung ohne Gegenwert ausgelöst. LayerZero ersetzte die betroffenen
+    Server und sieht Anzeichen für die nordkoreanische Lazarus-Gruppe.
+  en: >-
+    On 18 April 2026, attackers stole about 290 million US dollars from the
+    crypto project Kelp DAO. They had tampered with servers that LayerZero
+    Labs uses to verify transactions between blockchains and so triggered a
+    payout without backing. LayerZero replaced the affected servers and sees
+    indications pointing to North Korea's Lazarus Group.
+disclosedOn: "2026-04-18"
+occurred:
+  from: "2026-04-18"
+attackTypes: [fraud, unauthorized-access, supply-chain]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Wer verantwortlich ist, ist strittig: LayerZero verweist auf die
+      Einstellungen von Kelp DAO, Kelp DAO auf die Infrastruktur von
+      LayerZero.
+    en: >-
+      Responsibility is disputed: LayerZero points to Kelp DAO's
+      configuration, Kelp DAO to LayerZero's infrastructure.
+actor:
+  name: "Lazarus Group (TraderTraitor)"
+  attributedBy: "LayerZero (preliminary)"
+sources:
+  - title: "KelpDAO Incident Statement"
+    publisher: "LayerZero"
+    url: https://layerzero.network/blog/kelpdao-incident-statement
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "ThreatsDay Bulletin: $290M DeFi Hack, macOS LotL Abuse, ProxySmart SIM Farms +25 New Stories"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/04/threatsday-bulletin-290m-defi-hack.html
+    kind: media
+    publishedOn: "2026-04-23"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

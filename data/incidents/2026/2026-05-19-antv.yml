@@ -1,0 +1,29 @@
+id: 2026-05-19-antv
+organization: antv
+title:
+  de: "Übernommenes Entwicklerkonto: Schadcode in AntV-Paketen"
+  en: "Hijacked maintainer account: malicious code in AntV packages"
+summary:
+  de: >-
+    Über ein übernommenes Entwicklerkonto gelangte Schadcode in zahlreiche
+    npm-Pakete von AntV, einer Sammlung zur Datenvisualisierung. Das wurde
+    am 19. Mai 2026 bekannt. Betroffen war auch echarts-for-react mit rund
+    1,1 Millionen Downloads pro Woche. Der Code stiehlt Zugangsdaten. Socket
+    ordnet den Angriff der Welle Mini Shai-Hulud zu.
+  en: >-
+    Malicious code reached numerous npm packages of AntV, a collection for
+    data visualization, through a hijacked maintainer account. This became
+    known on 19 May 2026. Also affected was echarts-for-react with about 1.1
+    million weekly downloads. The code steals credentials. Socket assigns
+    the attack to the Mini Shai-Hulud wave.
+disclosedOn: "2026-05-19"
+attackTypes: [supply-chain, malware, account-takeover]
+status: reported
+sources:
+  - title: "Mini Shai-Hulud Pushes Malicious AntV npm Packages via Compromised Maintainer Account"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/05/mini-shai-hulud-pushes-malicious-antv.html
+    kind: media
+    publishedOn: "2026-05-19"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

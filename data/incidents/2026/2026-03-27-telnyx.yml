@@ -1,0 +1,42 @@
+id: 2026-03-27-telnyx
+organization: telnyx
+title:
+  de: "Schadcode im Python-Paket von Telnyx"
+  en: "Malicious code in the Telnyx Python package"
+summary:
+  de: >-
+    Am 27. März 2026 wurden zwei unbefugte Versionen des Python-Pakets von
+    Telnyx veröffentlicht, einem Anbieter von Kommunikationsdiensten. Die
+    Versionen 4.87.1 und 4.87.2 enthielten Code zum Diebstahl von
+    Zugangsdaten und waren am selben Tag gegen 10:13 Uhr UTC gesperrt.
+    Plattform, Schnittstellen und Infrastruktur von Telnyx waren laut
+    Unternehmen nicht betroffen. Der Vorfall gehört zur Angriffsserie auf
+    Trivy, Checkmarx und LiteLLM.
+  en: >-
+    On 27 March 2026, two unauthorized versions of the Python package of
+    Telnyx, a communications provider, were published. Versions 4.87.1 and
+    4.87.2 contained code to steal credentials and had been quarantined by
+    10:13 UTC the same day. According to the company, the Telnyx platform,
+    APIs and infrastructure were not affected. The incident is part of the
+    series of attacks on Trivy, Checkmarx and LiteLLM.
+disclosedOn: "2026-03-27"
+occurred:
+  from: "2026-03-27"
+attackTypes: [supply-chain, malware]
+status: confirmed
+actor:
+  name: "TeamPCP"
+  attributedBy: "The Hacker News"
+sources:
+  - title: "Telnyx Python SDK: Supply Chain Security Notice"
+    publisher: "Telnyx"
+    url: https://telnyx.com/resources/telnyx-python-sdk-supply-chain-security-notice-march-2026
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "TeamPCP Pushes Malicious Telnyx Versions to PyPI, Hides Stealer in WAV Files"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/03/teampcp-pushes-malicious-telnyx.html
+    kind: media
+    publishedOn: "2026-03-27"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,34 @@
+id: 2026-12-24-eclipse-foundation-adoptium
+organization: eclipse-foundation
+title:
+  de: "Signaturschlüssel von Eclipse Adoptium offengelegt"
+  en: "Signing key of Eclipse Adoptium exposed"
+summary:
+  de: >-
+    Beim Java-Projekt Adoptium der Eclipse Foundation gelangten am 24.
+    Dezember 2026 Schlüssel in öffentliche Protokolle. Danach verwies ein
+    Eintrag für Eclipse Temurin 17 rund vier Minuten lang auf einen fremden
+    Server. Adoptium bestätigte den Vorfall, tauschte die Schlüssel aus und
+    nahm seine Download-Schnittstelle vom Netz. Veränderte Temurin-Dateien
+    fanden Sicherheitsforscher nicht.
+  en: >-
+    At the Eclipse Foundation's Java project Adoptium, keys ended up in
+    public logs on 24 December 2026. After that, a listing for Eclipse
+    Temurin 17 pointed to an outside server for about four minutes. Adoptium
+    confirmed the incident, rotated the keys and took its download interface
+    offline. Security researchers found no modified Temurin files.
+disclosedOn: "2026-12-24"
+occurred:
+  from: "2026-12-24"
+attackTypes: [supply-chain, unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+sources:
+  - title: "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html
+    kind: media
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

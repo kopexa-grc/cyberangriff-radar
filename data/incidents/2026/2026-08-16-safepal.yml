@@ -1,0 +1,48 @@
+id: 2026-08-16-safepal
+organization: safepal
+title:
+  de: "Bestelldaten von SafePal-Kunden abgerufen"
+  en: "Order data of SafePal customers accessed"
+summary:
+  de: >-
+    Beim Anbieter von Krypto-Wallets SafePal hatten Unbefugte Zugriff auf
+    Bestelldaten von 39.798 Kunden. Ursache war laut Unternehmen ein
+    Berechtigungsfehler in einer Erweiterung zur Sendungsverfolgung.
+    Betroffen sind Namen, Anschriften, E-Mail-Adressen, Telefonnummern und
+    Käufe. Am 28. November erweiterte SafePal den Umfang um 37.542 ältere
+    Zahlungsdatensätze.
+  en: >-
+    Unauthorized parties had access to order data of 39,798 customers of the
+    crypto wallet provider SafePal. According to the company, the cause was
+    an authorization flaw in an order-tracking extension. Names, postal
+    addresses, email addresses, phone numbers and purchases are affected. On
+    28 November, SafePal extended the scope by 37,542 older payment records.
+disclosedOn: "2026-08-16"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  peopleAffected: 39798
+  note:
+    de: >-
+      Die 37.542 Datensätze sind nach Angaben von SafePal keine Personenzahl.
+      Zugangsdaten zu Wallets waren nicht betroffen. Kunden erhielten danach
+      betrügerische E-Mails.
+    en: >-
+      According to SafePal, the 37,542 records are not a number of people.
+      Wallet credentials were not affected. Customers later received phishing
+      emails.
+sources:
+  - title: "Unauthorized Access To A Subset Of Customer Order Information"
+    publisher: "SafePal"
+    url: https://www.safepal.com/en/blog/security-update
+    kind: organization
+    publishedOn: "2026-08-16"
+    accessedOn: "2026-12-31"
+  - title: "SafePal Hardware Wallet Maker Says Flaw Exposed Data of Nearly 40,000 Customers"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/08/safepal-hardware-wallet-maker-says-flaw.html
+    kind: media
+    publishedOn: "2026-08-18"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

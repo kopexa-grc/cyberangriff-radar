@@ -1,0 +1,29 @@
+id: 2026-10-08-tensorlake
+organization: tensorlake
+title:
+  de: "Selbst verbreitende Schadsoftware im npm-Paket von Tensorlake"
+  en: "Self-spreading malware in the Tensorlake npm package"
+summary:
+  de: >-
+    Das npm-Paket des KI-Infrastrukturanbieters Tensorlake wurde Anfang
+    Oktober 2026 manipuliert. Version 0.5.144 enthielt einen Wurm, der
+    Zugangsdaten für Entwickler- und Clouddienste stiehlt und sich über
+    Pakete der Betroffenen weiterverbreitet. Die Version wurde aus dem
+    Verzeichnis entfernt.
+  en: >-
+    The npm package of the AI infrastructure provider Tensorlake was
+    tampered with in early October 2026. Version 0.5.144 contained a worm
+    that steals credentials for developer and cloud services and spreads
+    through the victims' packages. The version was removed from the
+    registry.
+disclosedOn: "2026-10-08"
+attackTypes: [supply-chain, malware]
+status: reported
+sources:
+  - title: "Tensorlake npm Package Compromised to Deliver Shai-Hulud Credential-Stealing Worm"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/10/tensorlake-npm-package-compromised-to.html
+    kind: media
+    publishedOn: "2026-10-08"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

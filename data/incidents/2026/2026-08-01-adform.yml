@@ -1,0 +1,40 @@
+id: 2026-08-01-adform
+organization: adform
+title:
+  de: "Manipuliertes Skript von Adform tauschte Krypto-Adressen aus"
+  en: "Tampered Adform script swapped crypto addresses"
+summary:
+  de: >-
+    Angreifer veränderten ein Skript des dänischen Werbetechnik-Anbieters
+    Adform, das auf Websites vieler Kunden eingebunden ist. Kopierten
+    Besucher eine Krypto-Adresse, setzte es eine fremde ein. Adform
+    entdeckte den Vorfall am 27. Juli 2026, entfernte den Schadcode,
+    informierte betroffene Kunden und meldete den Vorfall den Behörden.
+  en: >-
+    Attackers modified a script of the Danish advertising technology
+    provider Adform that is embedded on many customers' websites. When
+    visitors copied a crypto address, it inserted a different one. Adform
+    discovered the incident on 27 July 2026, removed the malicious code,
+    informed affected clients and reported the incident to the authorities.
+disclosedOn: "2026-08-01"
+occurred:
+  from: "2026-07-27"
+attackTypes: [supply-chain, malware, fraud]
+status: reported
+impact:
+  note:
+    de: >-
+      Adform nennt nur den 27. Juli als betroffenen Tag. Ein unabhängiger
+      Sicherheitsforscher sah nach eigenen Angaben schon in der Woche davor
+      schädliche Aktivität.
+    en: >-
+      Adform names only 27 July as the affected day. An independent security
+      researcher says they saw malicious activity as early as the week before.
+sources:
+  - title: "Hackers Poison Adform Script to Swap Crypto Wallet Addresses Across Customer Sites"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/08/hackers-poison-adform-script-to-swap.html
+    kind: media
+    publishedOn: "2026-08-01"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

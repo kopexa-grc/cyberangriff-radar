@@ -1,0 +1,33 @@
+id: 2026-02-06-dydx
+organization: dydx
+title:
+  de: "Manipulierte Softwarepakete der Kryptobörse dYdX"
+  en: "Tampered software packages of the crypto exchange dYdX"
+summary:
+  de: >-
+    In den Verzeichnissen npm und PyPI tauchten manipulierte Versionen der
+    offiziellen Entwicklerpakete von dYdX auf, einer dezentralen
+    Kryptobörse. Das berichtete das Sicherheitsunternehmen Socket Anfang
+    Februar 2026. Der Schadcode stahl Wiederherstellungsphrasen von Wallets,
+    die Python-Fassung enthielt zusätzlich ein Fernzugriffsprogramm.
+    Veröffentlicht wurden die Versionen mit echten Zugangsdaten, vermutet
+    wird ein übernommenes Entwicklerkonto.
+  en: >-
+    Tampered versions of the official developer packages of dYdX, a
+    decentralized crypto exchange, appeared in the npm and PyPI registries.
+    The security company Socket reported this in early February 2026. The
+    malicious code stole wallet seed phrases, and the Python version also
+    contained a remote access trojan. The versions were published with
+    genuine credentials; a compromised developer account is suspected.
+disclosedOn: "2026-02-06"
+attackTypes: [supply-chain, malware]
+vector: stolen-credentials
+status: reported
+sources:
+  - title: "Compromised dYdX npm and PyPI Packages Deliver Wallet Stealers and RAT Malware"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/02/compromised-dydx-npm-and-pypi-packages.html
+    kind: media
+    publishedOn: "2026-02-06"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

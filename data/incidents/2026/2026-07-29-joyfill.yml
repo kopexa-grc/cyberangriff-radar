@@ -1,0 +1,27 @@
+id: 2026-07-29-joyfill
+organization: joyfill
+title:
+  de: "Fernzugriffsprogramm in Vorabversionen von Joyfill-Paketen"
+  en: "Remote access trojan in pre-release Joyfill packages"
+summary:
+  de: >-
+    Zwei Vorabversionen von npm-Paketen des Formularanbieters Joyfill
+    enthielten ein Fernzugriffsprogramm. Das meldete Socket Ende Juli 2026.
+    Die Schadsoftware startete, sobald die Pakete in Node.js geladen wurden,
+    und bezog ihre Befehle über mehrere Blockchains.
+  en: >-
+    Two pre-release versions of npm packages from the form provider Joyfill
+    contained a remote access trojan. Socket reported this in late July
+    2026. The malware started as soon as the packages were loaded in Node.js
+    and obtained its commands via several blockchains.
+disclosedOn: "2026-07-29"
+attackTypes: [supply-chain, malware]
+status: reported
+sources:
+  - title: "Two Compromised joyfill npm Packages Run RAT When Imported Into Node.js"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/07/two-compromised-joyfill-npm-packages.html
+    kind: media
+    publishedOn: "2026-07-29"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

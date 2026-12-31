@@ -1,0 +1,40 @@
+id: 2026-08-23-reliaquest
+organization: reliaquest
+title:
+  de: "Anrufer erschlichen kurzzeitig Zugang bei ReliaQuest"
+  en: "Callers briefly gained access at ReliaQuest by deception"
+summary:
+  de: >-
+    Das US-Sicherheitsunternehmen ReliaQuest wurde am 22. August 2026 Ziel
+    eines Täuschungsversuchs. Anrufer gaben sich als Beschäftigte der
+    Sicherheitsabteilung aus und lockten auf eine gefälschte Anmeldeseite.
+    Eine Person gab ihr Passwort ein und bestätigte die Anmeldung. Die
+    Angreifer sahen dadurch kurz eine Übersicht des Zugangskontos, kamen
+    laut Unternehmen aber nicht weiter.
+  en: >-
+    The US security company ReliaQuest was the target of a social
+    engineering attempt on 22 August 2026. Callers posed as members of the
+    security team and lured employees to a fake sign-in page. One person
+    entered their password and approved the sign-in. This briefly gave the
+    attackers a view of the identity dashboard, but according to the company
+    they got no further.
+disclosedOn: "2026-08-23"
+occurred:
+  from: "2026-08-22"
+attackTypes: [account-takeover]
+vector: social-engineering
+status: confirmed
+sources:
+  - title: "A Social Engineering Attempt Against ReliaQuest: What We Found"
+    publisher: "ReliaQuest"
+    url: https://reliaquest.com/blog/threat-spotlight-social-engineering-attempt-against-reliaquest-what-we-found/
+    kind: organization
+    publishedOn: "2026-08-23"
+    accessedOn: "2026-12-31"
+  - title: "ThreatsDay: 296K IoT Botnet, 100+ Water Systems Targeted, SharePoint RCE Chain + 27 New Stories"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/08/threatsday-296k-iot-botnet-100-water.html
+    kind: media
+    publishedOn: "2026-08-27"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

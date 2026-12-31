@@ -1,0 +1,36 @@
+id: 2026-12-16-julia-language
+organization: julia-language
+title:
+  de: "Zugangsschlüssel aus den Bausystemen der Programmiersprache Julia gestohlen"
+  en: "Access keys stolen from build systems of the Julia programming language"
+summary:
+  de: >-
+    Angreifer erbeuteten Zugangsschlüssel aus den automatischen Bausystemen
+    der Programmiersprache Julia, darunter vier Schlüssel für
+    Amazon-Cloud-Dienste und zwei für den Paketdienst PyPI. Das gab das
+    Projekt Mitte Dezember 2026 bekannt. Manipulierte Veröffentlichungen
+    fand es nicht. Dass Zugriffsprotokolle der Paketserver abgeflossen sind,
+    lässt sich nicht ausschließen.
+  en: >-
+    Attackers obtained access keys from the automated build systems of the
+    Julia programming language, including four keys for Amazon cloud
+    services and two for the PyPI package registry. The project disclosed
+    this in mid-December 2026. It found no tampered releases. It cannot be
+    ruled out that access logs of the package servers were taken.
+disclosedOn: "2026-12-16"
+attackTypes: [unauthorized-access]
+status: confirmed
+sources:
+  - title: "Security Advisory: Wide-scale compromise of CI secrets"
+    publisher: "Julia"
+    url: https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871
+    kind: organization
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-31"
+  - title: "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/12/hackers-breach-julia-programming.html
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

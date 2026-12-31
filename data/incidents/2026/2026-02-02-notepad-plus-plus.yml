@@ -1,0 +1,60 @@
+id: 2026-02-02-notepad-plus-plus
+organization: notepad-plus-plus
+title:
+  de: "Update-Verkehr von Notepad++ monatelang umgeleitet"
+  en: "Notepad++ update traffic redirected for months"
+summary:
+  de: >-
+    Angreifer leiteten ab Juni 2025 den Update-Verkehr ausgewählter Nutzer
+    des Texteditors Notepad++ auf eigene Server um. Das teilte das Projekt
+    am 2. Februar 2026 mit. Der Angriff lief demnach über die Infrastruktur
+    des früheren Hostinganbieters, nicht über eine Lücke im Programmcode.
+    Bis zum 2. Dezember 2025 besaßen die Angreifer noch gültige
+    Zugangsdaten. Notepad++ wechselte den Anbieter und prüft Updates seit
+    Version 8.8.9 strenger.
+  en: >-
+    From June 2025, attackers redirected the update traffic of selected
+    users of the text editor Notepad++ to their own servers. The project
+    announced this on 2 February 2026. According to the statement, the
+    attack ran through the infrastructure of the former hosting provider,
+    not through a flaw in the program code. The attackers still held valid
+    credentials until 2 December 2025. Notepad++ changed providers and has
+    checked updates more strictly since version 8.8.9.
+disclosedOn: "2026-02-02"
+occurred:
+  from: "2025-06"
+  to: "2025-12-02"
+attackTypes: [supply-chain, malware, espionage]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Rapid7 ordnet den Angriff mit mittlerer Sicherheit der Gruppe Lotus
+      Blossom zu. Eine Zahl der betroffenen Nutzer wird nicht genannt.
+    en: >-
+      Rapid7 attributes the attack to the group Lotus Blossom with medium
+      confidence. No number of affected users is given.
+actor:
+  name: "Lotus Blossom"
+  attributedBy: "Rapid7 (medium confidence)"
+sources:
+  - title: "Notepad++ Hijacked by State-Sponsored Hackers"
+    publisher: "Notepad++"
+    url: https://notepad-plus-plus.org/news/hijacked-incident-info-update/
+    kind: organization
+    publishedOn: "2026-02-02"
+    accessedOn: "2026-12-31"
+  - title: "Notepad++ Official Update Mechanism Hijacked to Deliver Malware to Select Users"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/02/notepad-official-update-mechanism.html
+    kind: media
+    publishedOn: "2026-02-02"
+    accessedOn: "2026-12-31"
+  - title: "Notepad++ Hosting Breach Attributed to China-Linked Lotus Blossom Hacking Group"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/02/notepad-hosting-breach-attributed-to.html
+    kind: media
+    publishedOn: "2026-02-03"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

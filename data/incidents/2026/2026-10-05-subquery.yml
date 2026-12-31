@@ -1,0 +1,35 @@
+id: 2026-10-05-subquery
+organization: subquery
+title:
+  de: "Schadcode im npm-Paket von SubQuery"
+  en: "Malicious code in the SubQuery npm package"
+summary:
+  de: >-
+    Am 5. Oktober 2026 erschien eine schädliche Version des npm-Pakets
+    @subql/common von SubQuery, einem Datendienst für Blockchains. Version
+    5.8.3 stahl Zugangsdaten und erlaubte Fernzugriff. Laut StepSecurity
+    wurde sie über den eigenen Veröffentlichungsweg des Projekts verbreitet.
+  en: >-
+    On 5 October 2026, a malicious version of the npm package @subql/common
+    of SubQuery, a data service for blockchains, was released. Version 5.8.3
+    stole credentials and allowed remote access. According to StepSecurity,
+    it was published through the project's own release process.
+disclosedOn: "2026-10-05"
+occurred:
+  from: "2026-10-05"
+attackTypes: [supply-chain, malware]
+status: reported
+sources:
+  - title: "[security]: Malicious release @subql/common@5.8.3 (postinstall credential stealer)"
+    publisher: "StepSecurity"
+    url: https://github.com/subquery/subql/issues/3047
+    kind: researcher
+    publishedOn: "2026-10-05"
+    accessedOn: "2026-12-31"
+  - title: "ThreatsDay: Ransomware Affiliate Betrayal, WhatsApp RAT, Exposed Hacker Tools and 12 More Stories"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/10/threatsday-ransomware-affiliate.html
+    kind: media
+    publishedOn: "2026-10-08"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

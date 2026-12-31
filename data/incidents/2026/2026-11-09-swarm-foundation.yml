@@ -1,0 +1,45 @@
+id: 2026-11-09-swarm-foundation
+organization: swarm-foundation
+title:
+  de: "Schadsoftware in Swarm Desktop und bee-js"
+  en: "Malware in Swarm Desktop and bee-js"
+summary:
+  de: >-
+    Am 9. November 2026 veröffentlichten Angreifer über ein übernommenes
+    Konto schädliche Versionen von Swarm Desktop und der Bibliothek bee-js.
+    Beide gehören zum dezentralen Speichernetz Swarm, das die Swarm
+    Foundation in Neuchâtel fördert. Die Schadsoftware sollte
+    Wallet-Schlüssel stehlen und eine Hintertür einrichten. Swarm Desktop
+    0.56.2 wurde nach rund achteinhalb Stunden zurückgezogen.
+  en: >-
+    On 9 November 2026, attackers used a compromised account to publish
+    malicious versions of Swarm Desktop and the bee-js library. Both belong
+    to the decentralized storage network Swarm, which is supported by the
+    Swarm Foundation in Neuchâtel. The malware was built to steal wallet
+    keys and set up a backdoor. Swarm Desktop 0.56.2 was withdrawn after
+    about eight and a half hours.
+disclosedOn: "2026-11-09"
+occurred:
+  from: "2026-11-09"
+attackTypes: [supply-chain, malware, account-takeover]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Bis zum 9. November war kein Diebstahl von Guthaben gemeldet.
+    en: >-
+      As of 9 November, no theft of funds had been reported.
+sources:
+  - title: "Swarm Desktop v0.56.3 (security release)"
+    publisher: "Ethersphere"
+    url: https://github.com/ethersphere/swarm-desktop/releases/tag/v0.56.3
+    kind: organization
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-31"
+  - title: "Hackers Compromise Ethersphere's bee-js and Swarm Desktop to Deliver Wallet-Stealing Malware"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/11/hackers-compromise-etherspheres-bee-js.html
+    kind: media
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

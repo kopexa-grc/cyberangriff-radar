@@ -1,0 +1,42 @@
+id: 2026-11-09-web3auth
+organization: web3auth
+title:
+  de: "Lücke bei Web3Auth: Kryptoguthaben von Keplr-Nutzern gestohlen"
+  en: "Web3Auth flaw: crypto stolen from Keplr users"
+summary:
+  de: >-
+    Angreifer nutzten eine Sicherheitslücke beim Anmeldedienst Web3Auth aus
+    und stahlen Guthaben von Nutzern der Krypto-Wallet Keplr. Betroffen sind
+    Konten, die mit einer Anmeldung über Google oder Apple erstellt wurden.
+    Das machten beide Unternehmen Anfang November 2026 bekannt. Web3Auth
+    räumte gefährdete Wallets vorsorglich selbst und verwahrt das Geld.
+  en: >-
+    Attackers exploited a security flaw at the sign-in service Web3Auth and
+    stole funds from users of the crypto wallet Keplr. Accounts created with
+    a Google or Apple login are affected. Both companies disclosed this in
+    early November 2026. Web3Auth emptied at-risk wallets itself as a
+    precaution and is holding the money.
+disclosedOn: "2026-11-09"
+attackTypes: [fraud, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Eine Schadenssumme nennen beide Unternehmen nicht. Das
+      Sicherheitsunternehmen GoPlus spricht von mindestens rund einer Million
+      US-Dollar.
+    en: >-
+      Neither company gives a loss figure. The security company GoPlus speaks
+      of at least about one million US dollars.
+related:
+  - organization: keplr
+    role: customer
+sources:
+  - title: "Web3Auth Flaw Exploited to Steal Keplr Crypto, Provider Empties Other Wallets for Safety"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/11/web3auth-flaw-exploited-to-steal-keplr.html
+    kind: media
+    publishedOn: "2026-11-09"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

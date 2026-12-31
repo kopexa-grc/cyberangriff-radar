@@ -1,0 +1,37 @@
+id: 2026-10-16-rank-math
+organization: rank-math
+title:
+  de: "Schadsoftware im WordPress-Plugin Rank Math PRO"
+  en: "Malware in the WordPress plugin Rank Math PRO"
+summary:
+  de: >-
+    Wer das WordPress-Plugin Rank Math PRO zwischen dem Abend des 15. und
+    dem Morgen des 16. Oktober 2026 herunterlud, erhielt eine manipulierte
+    Fassung. Aktivierte Kopien richteten eine Hintertür ein, die sich selbst
+    wiederherstellt. Der Anbieter entfernte die Dateien und veröffentlichte
+    Version 3.0.124. Die kostenlose Ausgabe war nicht betroffen.
+  en: >-
+    Anyone who downloaded the WordPress plugin Rank Math PRO between the
+    evening of 15 and the morning of 16 October 2026 received a tampered
+    version. Activated copies set up a backdoor that restores itself. The
+    provider removed the files and released version 3.0.124. The free
+    edition was not affected.
+disclosedOn: "2026-10-16"
+occurred:
+  from: "2026-10-15"
+  to: "2026-10-16"
+attackTypes: [supply-chain, malware]
+status: confirmed
+sources:
+  - title: "Rank Math PRO 3.0.123 Security Incident: How to Secure Your Website"
+    publisher: "Rank Math"
+    url: https://rankmath.com/kb/pro-3-0-123-security-incident/
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Popular WordPress SEO Plugin Rank Math PRO Hijacked to Deliver Self-Restoring Backdoor"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/10/popular-wordpress-seo-plugin-rank-math.html
+    kind: media
+    publishedOn: "2026-10-19"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

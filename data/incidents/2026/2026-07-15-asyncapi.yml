@@ -1,0 +1,27 @@
+id: 2026-07-15-asyncapi
+organization: asyncapi
+title:
+  de: "Schadsoftware in vier npm-Paketen von AsyncAPI"
+  en: "Malware in four AsyncAPI npm packages"
+summary:
+  de: >-
+    Vier npm-Pakete der AsyncAPI-Initiative, die einen offenen Standard für
+    Schnittstellen pflegt, verteilten im Juli 2026 Schadsoftware. Sie lud
+    beim Einbinden der Pakete die Angriffssoftware Miasma nach. Betroffen
+    waren unter anderem generator 3.3.1 und specs 6.11.2.
+  en: >-
+    Four npm packages of the AsyncAPI Initiative, which maintains an open
+    standard for interfaces, distributed malware in July 2026. It downloaded
+    the attack software Miasma when the packages were loaded. Affected
+    versions included generator 3.3.1 and specs 6.11.2.
+disclosedOn: "2026-07-15"
+attackTypes: [supply-chain, malware]
+status: reported
+sources:
+  - title: "Compromised AsyncAPI npm Packages Deliver Multi-Stage Botnet Malware"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/07/compromised-asyncapi-npm-packages.html
+    kind: media
+    publishedOn: "2026-07-15"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,37 @@
+id: 2026-08-05-quickfox
+organization: quickfox
+title:
+  de: "Hintertür im Installationsprogramm des VPN-Dienstes QuickFox"
+  en: "Backdoor in the installer of the VPN service QuickFox"
+summary:
+  de: >-
+    Das Windows-Installationsprogramm von QuickFox, einem VPN-Dienst für
+    Chinesen im Ausland, enthielt mindestens seit August 2025 Schadcode. Das
+    machte Fortinet Anfang August 2026 öffentlich. Er prüfte den Rechner und
+    installierte bei ausgewählten Zielen die Hintertür FDMTP. Mit Version
+    3.59.6 entfernte QuickFox die schädlichen Teile.
+  en: >-
+    The Windows installer of QuickFox, a VPN service for Chinese users
+    abroad, had contained malicious code since at least August 2025.
+    Fortinet disclosed this in early August 2026. It checked the machine and
+    installed the FDMTP backdoor on selected targets. QuickFox removed the
+    malicious parts with version 3.59.6.
+disclosedOn: "2026-08-05"
+occurred:
+  from: "2025-08"
+attackTypes: [supply-chain, malware, espionage]
+status: reported
+impact:
+  note:
+    de: >-
+      FDMTP wurde früher von der chinesischen Gruppe Mustang Panda eingesetzt.
+    en: >-
+      FDMTP was previously used by the Chinese group Mustang Panda.
+sources:
+  - title: "QuickFox Supply Chain Attack Delivers FDMTP Backdoor via Trojanized Windows Installer"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/08/quickfox-supply-chain-attack-delivers.html
+    kind: media
+    publishedOn: "2026-08-05"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

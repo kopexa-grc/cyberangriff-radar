@@ -1,0 +1,48 @@
+id: 2026-08-31-metr
+organization: metr
+title:
+  de: "Gestohlener Schlüssel: 600.000 Dollar KI-Guthaben bei METR verbraucht"
+  en: "Stolen key: 600,000 dollars of AI credits consumed at METR"
+summary:
+  de: >-
+    Angreifer stahlen im März 2026 einen Zugangsschlüssel der gemeinnützigen
+    KI-Forschungsorganisation METR und verbrauchten damit über drei Wochen
+    KI-Guthaben im Wert von rund 600.000 US-Dollar. METR machte das am 31.
+    August öffentlich. Der Schlüssel lag auf einem Server, dessen Anmeldung
+    durch einen Programmfehler ausgefallen war. Vertrauliche Daten wurden
+    nach Einschätzung von METR nicht erreicht.
+  en: >-
+    In March 2026, attackers stole an access key of the AI research
+    non-profit METR and used it to consume AI credits worth about 600,000 US
+    dollars over three weeks. METR disclosed this on 31 August. The key was
+    on a server whose authentication had failed because of a software error.
+    METR believes no sensitive information was accessed.
+disclosedOn: "2026-08-31"
+occurred:
+  from: "2026-03"
+attackTypes: [unauthorized-access, fraud]
+vector: misconfiguration
+status: confirmed
+impact:
+  note:
+    de: >-
+      Im Mai 2026 beobachtete METR außerdem gezielte Zugriffsversuche auf
+      öffentlich erreichbare Systeme. Der Versuch, interne Daten abzurufen,
+      scheiterte.
+    en: >-
+      In May 2026, METR also observed systematic probing of publicly
+      accessible systems. The attempt to access internal data failed.
+sources:
+  - title: "Update on Security at METR"
+    publisher: "METR"
+    url: https://metr.org/blog/2026-08-31-security-update/
+    kind: organization
+    publishedOn: "2026-08-31"
+    accessedOn: "2026-12-31"
+  - title: "Attackers Steal METR API Key and Consume AI Credits Worth About $600,000"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/09/attackers-steal-metr-api-key-and.html
+    kind: media
+    publishedOn: "2026-09-01"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

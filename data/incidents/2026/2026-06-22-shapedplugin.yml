@@ -1,0 +1,30 @@
+id: 2026-06-22-shapedplugin
+organization: shapedplugin
+title:
+  de: "Hintertür in Bezahl-Plugins von ShapedPlugin"
+  en: "Backdoor in paid plugins from ShapedPlugin"
+summary:
+  de: >-
+    Angreifer drangen in die Erstellung und Auslieferung der
+    WordPress-Plugins von ShapedPlugin ein und verteilten über den
+    offiziellen Update-Weg eine Hintertür. Das berichtete Wordfence im Juni
+    2026. Betroffen waren Bezahlversionen von Product Slider Pro, Real
+    Testimonials Pro und Smart Post Show Pro. Die Schadsoftware las
+    Passwörter und Einmalcodes mit.
+  en: >-
+    Attackers broke into the build and distribution of WordPress plugins
+    from ShapedPlugin and distributed a backdoor through the official update
+    channel. Wordfence reported this in June 2026. Paid versions of Product
+    Slider Pro, Real Testimonials Pro and Smart Post Show Pro were affected.
+    The malware captured passwords and one-time codes.
+disclosedOn: "2026-06-22"
+attackTypes: [supply-chain, malware]
+status: reported
+sources:
+  - title: "ShapedPlugin WordPress Pro Plugins Backdoored in Supply Chain Attack"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/06/shapedplugin-wordpress-pro-plugins.html
+    kind: media
+    publishedOn: "2026-06-22"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,32 @@
+id: 2026-05-23-laravel-lang
+organization: laravel-lang
+title:
+  de: "PHP-Pakete von Laravel Lang verteilten Schadsoftware"
+  en: "Laravel Lang PHP packages distributed malware"
+summary:
+  de: >-
+    Am 22. und 23. Mai 2026 manipulierten Angreifer mehrere PHP-Pakete des
+    Projekts Laravel Lang, das Übersetzungen für Laravel-Anwendungen
+    bereitstellt. Sie schrieben die vorhandenen Versionsmarken so um, dass
+    sie auf Schadcode zum Diebstahl von Zugangsdaten verwiesen. Gezählt
+    wurden mehr als 700 betroffene Versionen.
+  en: >-
+    On 22 and 23 May 2026, attackers tampered with several PHP packages of
+    the Laravel Lang project, which provides translations for Laravel
+    applications. They rewrote the existing version tags so that they
+    pointed to malicious code for stealing credentials. More than 700
+    affected versions were counted.
+disclosedOn: "2026-05-23"
+occurred:
+  from: "2026-05-22"
+  to: "2026-05-23"
+attackTypes: [supply-chain, malware]
+status: reported
+sources:
+  - title: "Laravel-Lang PHP Packages Compromised to Deliver Cross-Platform Credential Stealer"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/05/laravel-lang-php-packages-compromised.html
+    kind: media
+    publishedOn: "2026-05-23"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

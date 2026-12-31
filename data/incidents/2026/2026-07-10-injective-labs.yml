@@ -1,0 +1,31 @@
+id: 2026-07-10-injective-labs
+organization: injective-labs
+title:
+  de: "Entwicklerpakete von Injective Labs stahlen Wallet-Schlüssel"
+  en: "Injective Labs developer packages stole wallet keys"
+summary:
+  de: >-
+    Unbekannte veröffentlichten am 8. Juli 2026 über das GitHub-Projekt von
+    Injective Labs eine schädliche Version des Entwicklerpakets für die
+    Injective-Blockchain. Version 1.20.21 schickte private Schlüssel und
+    Wiederherstellungsphrasen von Krypto-Wallets an die Angreifer. 17
+    weitere Pakete des Anbieters zogen die Version nach.
+  en: >-
+    On 8 July 2026, unknown attackers used the Injective Labs GitHub project
+    to publish a malicious version of the developer package for the
+    Injective blockchain. Version 1.20.21 sent private keys and seed phrases
+    of crypto wallets to the attackers. A further 17 packages of the
+    provider pulled in the version.
+disclosedOn: "2026-07-10"
+occurred:
+  from: "2026-07-08"
+attackTypes: [supply-chain, malware, account-takeover]
+status: reported
+sources:
+  - title: "Injective Labs GitHub Compromise Pushes Wallet-Key-Stealing npm Packages"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/07/injective-labs-github-compromise-pushes.html
+    kind: media
+    publishedOn: "2026-07-10"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

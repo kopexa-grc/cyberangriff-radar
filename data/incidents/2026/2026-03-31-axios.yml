@@ -1,0 +1,56 @@
+id: 2026-03-31-axios
+organization: axios
+title:
+  de: "Fernzugriffsprogramm in zwei Versionen der Bibliothek Axios"
+  en: "Remote access trojan in two versions of the Axios library"
+summary:
+  de: >-
+    Am 31. März 2026 wurden über das Konto des Hauptentwicklers zwei
+    schädliche Versionen von Axios veröffentlicht, einer der meistgenutzten
+    JavaScript-Bibliotheken. Die Versionen 1.14.1 und 0.30.4 installierten
+    ein Fernzugriffsprogramm für macOS, Windows und Linux. Sie waren laut
+    dem Bericht des Projekts rund drei Stunden verfügbar. Wer sie
+    installiert hat, soll alle Zugangsdaten auf dem Rechner austauschen.
+  en: >-
+    On 31 March 2026, two malicious versions of Axios, one of the most
+    widely used JavaScript libraries, were published through the lead
+    maintainer's account. Versions 1.14.1 and 0.30.4 installed a remote
+    access trojan for macOS, Windows and Linux. According to the project's
+    report, they were available for about three hours. Anyone who installed
+    them should replace all credentials on the machine.
+disclosedOn: "2026-03-31"
+occurred:
+  from: "2026-03-31"
+attackTypes: [supply-chain, malware, account-takeover]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Axios kommt laut The Hacker News auf mehr als 83 Millionen Downloads pro
+      Woche. Wie viele Rechner infiziert wurden, ist nicht bekannt.
+    en: >-
+      According to The Hacker News, Axios has more than 83 million weekly
+      downloads. It is not known how many machines were infected.
+actor:
+  name: "UNC1069"
+  attributedBy: "Google"
+sources:
+  - title: "Post Mortem: axios npm supply chain compromise"
+    publisher: "Axios"
+    url: https://github.com/axios/axios/issues/10636
+    kind: organization
+    publishedOn: "2026-04-02"
+    accessedOn: "2026-12-31"
+  - title: "Axios Supply Chain Attack Pushes Cross-Platform RAT via Compromised npm Account"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/03/axios-supply-chain-attack-pushes-cross.html
+    kind: media
+    publishedOn: "2026-03-31"
+    accessedOn: "2026-12-31"
+  - title: "Google Attributes Axios npm Supply Chain Attack to North Korean Group UNC1069"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/04/google-attributes-axios-npm-supply.html
+    kind: media
+    publishedOn: "2026-04-01"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"
