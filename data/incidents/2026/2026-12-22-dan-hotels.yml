@@ -1,0 +1,47 @@
+id: 2026-12-22-dan-hotels
+organization: dan-hotels
+title:
+  de: "Buchungsdaten der israelischen Dan Hotels für Phishing genutzt"
+  en: "Booking data of Israel's Dan Hotels used for phishing"
+summary:
+  de: >-
+    Die israelische Hotelkette Dan Hotels meldet einen Vorfall, der am
+    20. Dezember 2026 begann. Angreifer drangen offenbar über eine
+    Schnittstelle bei einem externen Dienstleister ein, der das
+    Buchungssystem betreibt. Kunden erhielten danach betrügerische SMS.
+  en: >-
+    Israeli hotel chain Dan Hotels reported an incident that began on 20
+    December 2026. Attackers apparently entered through an interface at
+    an external provider that operates the booking system. Customers
+    subsequently received phishing text messages.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-12-20"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: false
+  note:
+    de: >-
+      Betroffen sind Angaben zu Buchungen und Kunden. Zahlungsdaten
+      wurden nach Kenntnis des Unternehmens nicht entwendet. Die eigene
+      IT und das Buchungssystem liefen weiter.
+    en: >-
+      Booking and customer details are affected. To the company's
+      knowledge, payment data was not taken. Its own IT and the booking
+      system continued to operate.
+sources:
+  - title: "Immediate report on an information security incident (Hebrew)"
+    publisher: "Dan Hotels via Tel Aviv Stock Exchange"
+    url: https://mayafiles.tase.co.il/rhtm/1790001-1791000/H1790213.htm
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Israeli hotel group hacked, customer data exposed (Hebrew)"
+    publisher: "i24NEWS"
+    url: https://www.i24news.tv/he/news/science-and-technology/israeli-hotel-group-hacked-customer-data-exposed
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,43 @@
+id: 2026-12-13-flair-airlines
+organization: flair-airlines
+title:
+  de: "Buchungsdaten von Flair Airlines über Fremdsystem eingesehen"
+  en: "Flair Airlines booking data accessed via third-party system"
+summary:
+  de: >-
+    Die kanadische Fluggesellschaft Flair Airlines meldet einen Zugriff
+    auf Buchungsdaten vom 27. November 2026. Er erfolgte über eine
+    Schwachstelle im Buchungssystem eines externen Anbieters. Kunden
+    erhielten danach betrügerische E-Mails.
+  en: >-
+    Canadian airline Flair Airlines reported access to booking data on
+    27 November 2026. It took place through a vulnerability in a third
+    party's booking system. Customers subsequently received scam emails.
+disclosedOn: "2026-12-13"
+occurred:
+  from: "2026-11-27"
+attackTypes: [data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Namen, Geburtsdaten und Kontaktdaten können eingesehen worden
+      sein. Zahlungsdaten waren nicht betroffen.
+    en: >-
+      Names, dates of birth and contact details may have been accessed.
+      Payment data was not affected.
+sources:
+  - title: "Flair Airlines: Scam emails trigger data breach, woman warns"
+    publisher: "MoneySense"
+    url: https://www.moneysense.ca/news/flair-airlines-data-breach-scam-emails/
+    kind: media
+    publishedOn: "2026-12-14"
+    accessedOn: "2026-12-31"
+  - title: "Flair Airlines warns of scam emails after customer data breached"
+    publisher: "BNN Bloomberg"
+    url: https://www.bnnbloomberg.ca/business/company-news/2026/12/14/flair-airlines-warns-of-scam-emails-after-customer-data-accessed-in-breach/
+    kind: media
+    publishedOn: "2026-12-14"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

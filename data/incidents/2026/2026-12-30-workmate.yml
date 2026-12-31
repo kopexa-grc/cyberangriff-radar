@@ -1,0 +1,45 @@
+id: 2026-12-30-workmate
+organization: workmate
+title:
+  de: "Angriff auf Plattform für Fremdfirmen des Kupferkonzerns Codelco"
+  en: "Attack on contractor platform used by copper producer Codelco"
+summary:
+  de: >-
+    Der Dienstleister Workmate hat einen unbefugten Zugriff auf die
+    technische Umgebung der Plattform SUCAL bestätigt. Der staatliche
+    chilenische Kupferkonzern Codelco verwaltet darüber die Zulassung
+    von Beschäftigten seiner Fremdfirmen. Der Vorfall wurde am 20.
+    Dezember 2026 entdeckt und von Codelco am 30. Dezember bestätigt.
+  en: >-
+    Service provider Workmate confirmed unauthorized access to the
+    technical environment of the SUCAL platform. Chilean state copper
+    producer Codelco uses it to manage the accreditation of its
+    contractors' workers. The incident was detected on 20 December 2026
+    and confirmed by Codelco on 30 December.
+disclosedOn: "2026-12-30"
+attackTypes: [unauthorized-access, supply-chain]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Codelco zufolge ist kein Eindringen in die eigene Infrastruktur
+      bestätigt. Seit dem 31. Dezember gilt ein teilautomatisiertes
+      Übergangsverfahren. Workmate hat die nationale
+      Cybersicherheitsbehörde ANCI informiert.
+    en: >-
+      According to Codelco, no breach of its own infrastructure has been
+      confirmed. A partly automated transitional procedure has applied
+      since 31 December. Workmate informed the national cybersecurity
+      agency ANCI.
+related:
+  - organization: codelco
+    role: customer
+sources:
+  - title: "Codelco confirma ciberataque a plataforma SUCAL"
+    publisher: "24 Horas"
+    url: https://www.24horas.cl/actualidad/nacional/codelco-ciberataque-plataforma-sucal
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

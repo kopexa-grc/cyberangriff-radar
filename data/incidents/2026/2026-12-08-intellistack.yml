@@ -1,0 +1,41 @@
+id: 2026-12-08-intellistack
+organization: intellistack
+title:
+  de: "Salesforce trennt Anwendungen von Intellistack nach Sicherheitsvorfall"
+  en: "Salesforce disconnects Intellistack apps after security incident"
+summary:
+  de: >-
+    Salesforce hat am 8. Dezember 2026 die verbundenen Anwendungen des
+    Softwareanbieters Intellistack gesperrt. Grund waren verdächtige
+    Aktivitäten im Zusammenhang mit Intellistack, früher bekannt als
+    Formstack. Das Unternehmen sprach von einem Sicherheitsvorfall.
+  en: >-
+    Salesforce suspended the connected apps of software provider
+    Intellistack on 8 December 2026. The reason was suspicious activity
+    associated with Intellistack, formerly known as Formstack. The
+    company referred to a security incident.
+disclosedOn: "2026-12-08"
+attackTypes: [other]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen waren die Verbindungen von Formstack Forms, Formstack
+      for Salesforce, Formstack Documents und Intellistack Streamline.
+      Die Verbindung von Formstack Forms war am 16. Dezember
+      wiederhergestellt. Eine Schwachstelle in der Plattform von
+      Salesforce liegt laut Salesforce nicht vor.
+    en: >-
+      The connections of Formstack Forms, Formstack for Salesforce,
+      Formstack Documents and Intellistack Streamline were affected. The
+      Formstack Forms connection was restored on 16 December. Salesforce
+      said there was no vulnerability in its core platform.
+sources:
+  - title: "Intellistack restores Salesforce integrations after cyber incident"
+    publisher: "DysruptionHub"
+    url: https://dysruptionhub.com/intellistack-salesforce-cyber-incident/
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

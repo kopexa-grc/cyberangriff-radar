@@ -1,0 +1,46 @@
+id: 2026-12-18-avee-health
+organization: avee-health
+title:
+  de: "Patientendaten der kanadischen Onlinepraxis Avee Health kopiert"
+  en: "Patient data copied from Canadian virtual clinic Avee Health"
+summary:
+  de: >-
+    Die Onlinepraxis Avee Health aus British Columbia hat Patienten am
+    18. Dezember 2026 über einen Angriff vom Vortag informiert.
+    Unbekannte griffen auf Systeme zu und kopierten Patientendaten.
+  en: >-
+    Virtual clinic Avee Health in British Columbia informed patients on
+    18 December 2026 of an attack the previous day. Patient information
+    was accessed and copied without authorization.
+disclosedOn: "2026-12-18"
+occurred:
+  from: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sein können Namen, Kontaktdaten, Geburtsdaten, Angaben
+      zur Krankenversicherung, Rezepte und weitere Inhalte von
+      Patientenakten. In einer eingereichten Sammelklage ist von bis zu
+      300.000 Patienten die Rede. Das Unternehmen nennt keine Zahl.
+    en: >-
+      The data may include names, contact details, dates of birth,
+      health insurance information, prescriptions and other content of
+      medical records. A proposed class action refers to up to 300,000
+      patients. The company has given no figure.
+sources:
+  - title: "Class-action lawsuit launched after virtual medical clinic's data of up to 300,000 B.C. patients breached"
+    publisher: "Vancouver Sun via Yahoo News Canada"
+    url: https://ca.news.yahoo.com/class-action-lawsuit-launched-virtual-210719978.html
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+  - title: "B.C. virtual health breach: Victoria man caught in Avee Health cyberattack"
+    publisher: "CHEK News"
+    url: https://cheknews.ca/b-c-virtual-health-breach-victoria-man-caught-in-avee-health-cyberattack-1371202/
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

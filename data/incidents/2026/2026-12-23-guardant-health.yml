@@ -1,0 +1,47 @@
+id: 2026-12-23-guardant-health
+organization: guardant-health
+title:
+  de: "Patientendaten beim Krebsdiagnostiker Guardant Health entwendet"
+  en: "Patient data taken from cancer diagnostics company Guardant Health"
+summary:
+  de: >-
+    Unbekannte hatten Zugriff auf das Onkologieportal und eine
+    Analyseumgebung in der Cloud von Guardant Health. Das US-Unternehmen
+    entdeckte den Vorfall am 27. Oktober 2026 und stellte am 23.
+    November fest, dass entwendete Dateien Personen- und
+    Gesundheitsdaten enthalten.
+  en: >-
+    An unauthorized actor had access to Guardant Health's oncology
+    portal and a cloud analytics environment. The US company discovered
+    the incident on 27 October 2026 and established on 23 November that
+    acquired files contain personal and health information.
+disclosedOn: "2026-12-23"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  peopleAffected: 176466
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sein können Angaben zur Person, Diagnosen,
+      Testergebnisse und mögliche genetische Informationen. Guardant
+      Health setzte die Passwörter des Portals zurück. Hinweise auf
+      Missbrauch liegen nicht vor.
+    en: >-
+      The data may include demographic information, diagnoses, test
+      results and potentially genetic information. Guardant Health reset
+      the portal passwords. It has received no reports of misuse.
+sources:
+  - title: "Notice of Data Breach"
+    publisher: "Guardant Health"
+    url: https://www.guardanthealth.com/notice-of-data-breach/
+    kind: organization
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-31"
+  - title: "Guardant Health Data Breach Impacts 176K: Medical Data Exposed"
+    publisher: "ClaimDepot"
+    url: https://www.claimdepot.com/data-breach/guardant-health-2026-12
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,49 @@
+id: 2026-12-24-datamax
+organization: datamax
+title:
+  de: "Zugriff auf Server des Abrechnungsdienstleisters Datamax in Südafrika"
+  en: "Access to servers of South African medical claims processor Datamax"
+summary:
+  de: >-
+    Beim südafrikanischen Dienstleister Datamax hatten Unbefugte am 9.
+    Dezember 2026 Zugriff auf zwei Server. Arztpraxen reichen darüber
+    Abrechnungen bei Krankenversicherern ein. Der Zugriff wurde am 10.
+    Dezember gesperrt.
+  en: >-
+    Unauthorized parties had access to two servers of South African
+    service provider Datamax on 9 December 2026. Medical practices use
+    it to submit claims to medical schemes. The access was blocked on 10
+    December.
+disclosedOn: "2026-12-24"
+occurred:
+  from: "2026-12-09"
+  to: "2026-12-10"
+attackTypes: [unauthorized-access, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Das Discovery Health Medical Scheme informierte seine Mitglieder.
+      Betroffen sein können Mitgliedsdaten, Ausweisnummern, Geburtsdaten
+      und Abrechnungsdaten. Ob Daten eingesehen oder kopiert wurden,
+      konnte Datamax nicht bestätigen.
+    en: >-
+      Discovery Health Medical Scheme informed its members. Membership
+      details, identity numbers, dates of birth and claims data may be
+      affected. Datamax could not confirm whether data was viewed or
+      copied.
+related:
+  - organization: discovery-health-medical-scheme
+    role: customer
+sources:
+  - title: "Important notice about your personal information"
+    publisher: "Discovery Health Medical Scheme"
+    url: https://www.discovery.co.za/medical-aid/personal-information-notice-2026
+    kind: related-party
+    accessedOn: "2026-12-31"
+  - title: "All reported South African data breaches"
+    publisher: "breached.co.za"
+    url: https://breached.co.za/breaches
+    kind: media
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,66 @@
+id: 2026-12-11-hazel-health
+organization: hazel-health
+title:
+  de: "Schülerdaten beim Telemedizinanbieter Hazel Health betroffen"
+  en: "Student data affected at telehealth provider Hazel Health"
+summary:
+  de: >-
+    Beim US-Telemedizinanbieter Hazel Health gab es zwischen dem 4. und
+    9. September 2026 einen unbefugten Zugriff auf Schülerdaten.
+    Schulbezirke in mehreren Bundesstaaten informieren seit Dezember
+    2026 Familien.
+  en: >-
+    US telehealth provider Hazel Health experienced unauthorized access
+    to student data between 4 and 9 September 2026. School districts in
+    several states have been informing families since December 2026.
+disclosedOn: "2026-12-11"
+occurred:
+  from: "2026-09-04"
+  to: "2026-09-09"
+attackTypes: [data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Genannt werden etwa 570.000 aktuelle und frühere Schüler im Clark
+      County School District in Nevada, 115.000 der Chicago Public
+      Schools, etwa 42.500 in Henrico County und 4.421 in
+      Fredericksburg, beide in Virginia. Sozialversicherungsnummern
+      waren nicht darunter.
+    en: >-
+      Figures given are about 570,000 current and former students of the
+      Clark County School District in Nevada, 115,000 of Chicago Public
+      Schools, about 42,500 in Henrico County and 4,421 in
+      Fredericksburg, both in Virginia. Social Security numbers were not
+      included.
+related:
+  - organization: chicago-public-schools
+    role: customer
+  - organization: clark-county-school-district
+    role: customer
+sources:
+  - title: "Security incident affects about 570,000 current, former CCSD students"
+    publisher: "FOX5 Vegas"
+    url: https://www.fox5vegas.com/2026/12/30/security-incident-affects-about-570000-current-former-ccsd-students/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+  - title: "Chicago Public Schools' former virtual therapy provider reports student data breach"
+    publisher: "Chalkbeat Chicago"
+    url: https://chalkbeat.org/chicago/2026/12/23/hazel-health-data-breach-reveals-student-information
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-31"
+  - title: "Data Breach: 42,500 Henrico students' personal information exposed"
+    publisher: "WTVR"
+    url: https://www.wtvr.com/news/local-news/henrico-county/school-data-breach-dec-11-2026
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-31"
+  - title: "Data Security Incident Impacts More Than 4,400 Fredericksburg Students"
+    publisher: "Patch"
+    url: https://patch.com/virginia/fredericksburg/amp/35401343/data-security-incident-affects-4-421-current-former-fredericksburg-students
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,56 @@
+id: 2026-12-14-moneris
+organization: moneris
+title:
+  de: "Datendiebstahl beim kanadischen Zahlungsdienstleister Moneris"
+  en: "Data theft at Canadian payment processor Moneris"
+summary:
+  de: >-
+    Der kanadische Zahlungsdienstleister Moneris hat am 14. Dezember
+    2026 einen unbefugten Zugriff auf einige seiner Anwendungen
+    gemeldet. Unbekannte erlangten Angaben zu Händlern sowie wenige
+    Karten- und Kontaktdaten von Verbrauchern. Das Unternehmen schaltete
+    mehrere Händlerdienste vorsorglich ab.
+  en: >-
+    Canadian payment processor Moneris reported on 14 December 2026
+    unauthorized access to some of its applications. An unauthorized
+    third party obtained merchant information and a limited amount of
+    consumer card and contact data. The company took several merchant
+    services offline as a precaution.
+disclosedOn: "2026-12-14"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Händler konnten teils keine Erstattungen, Onlinezahlungen oder
+      telefonischen Zahlungen abwickeln. Das zentrale Zahlungssystem und
+      die Terminals in Geschäften liefen weiter. Moneris bedient etwa
+      325.000 Geschäfte und Standorte. Laut Statusseite sind alle
+      Händlerdienste mit Einschränkungen wieder erreichbar.
+    en: >-
+      Some merchants were unable to process refunds, online payments or
+      phone payments. The core payment system and in-store terminals
+      kept running. Moneris serves about 325,000 businesses and sales
+      locations. According to the status page, all merchant services are
+      accessible again with some limitations.
+sources:
+  - title: "Dozens of businesses affected by Moneris data breach, CFIB head says"
+    publisher: "Yahoo Finance"
+    url: https://finance.yahoo.com/news/dozens-businesses-affected-moneris-data-220256275.html
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-31"
+  - title: "Une panne qui tombe mal pour des milliers de commerçants"
+    publisher: "La Presse"
+    url: https://www.lapresse.ca/affaires/2026-12-23/piratage-de-moneris/une-panne-qui-tombe-mal-pour-des-milliers-de-commercants.php
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2026-12-31"
+  - title: "Moneris Status"
+    publisher: "Moneris"
+    url: https://status.moneris.com/
+    kind: organization
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

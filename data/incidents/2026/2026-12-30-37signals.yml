@@ -1,0 +1,44 @@
+id: 2026-12-30-37signals
+organization: 37signals
+title:
+  de: "37signals meldet Zugriff auf Kontodaten von Basecamp und HEY"
+  en: "37signals reports access to account data of Basecamp and HEY"
+summary:
+  de: >-
+    37signals hat am 30. Dezember 2026 einen unbefugten Zugriff auf
+    Kontodaten öffentlich gemacht. Ein interner Schlüssel war
+    versehentlich in öffentlichem Programmcode enthalten und dort über
+    ein Jahr lang einsehbar. Betroffen sind Konten von Basecamp, HEY,
+    Fizzy und älteren Produkten.
+  en: >-
+    37signals disclosed unauthorized access to account data on 30
+    December 2026. An internal key had been mistakenly included in
+    public code and was visible there for more than a year. Accounts of
+    Basecamp, HEY, Fizzy and older products are affected.
+disclosedOn: "2026-12-30"
+attackTypes: [data-breach]
+vector: misconfiguration
+status: reported
+impact:
+  note:
+    de: >-
+      Es geht um etwa 76.000 Konten. Zu den Daten gehören Kontoname,
+      Tarif, letzte Nutzung, Kartenmarke, die letzten vier Ziffern und
+      das Ablaufdatum der Karte sowie die E-Mail-Adresse für Rechnungen.
+      Passwörter, vollständige Kartennummern und Inhalte der Produkte
+      waren nicht darunter. Die Protokolle reichen etwa einen Monat
+      zurück, ein früherer Zugriff lässt sich nicht ausschließen.
+    en: >-
+      About 76,000 accounts are involved. The data includes account
+      name, plan, last use, card brand, last four digits and expiry date
+      of the card, and the invoice email address. Passwords, full card
+      numbers and product content were not included. The logs go back
+      about a month, so earlier access cannot be ruled out.
+sources:
+  - title: "Basecamp and HEY maker discloses data breach affecting 76,000 accounts"
+    publisher: "9to5Mac"
+    url: https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

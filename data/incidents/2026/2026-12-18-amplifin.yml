@@ -13,16 +13,24 @@ summary:
     reported on 18 December 2026. Curro warned parents of potential fraud as
     a result.
 disclosedOn: "2026-12-18"
-attackTypes: [other]
+occurred:
+  from: "2026-12-06"
+  to: "2026-12-10"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
 status: reported
 impact:
+  dataExfiltrated: true
   note:
     de: >-
-      Angaben zu Hergang und betroffenen Daten sind im frei zugänglichen
-      Teil des Berichts nicht enthalten.
+      Laut Curro nutzte der Angreifer eine Schwachstelle in Software eines
+      Drittanbieters. Amplifin informierte Curro am 14. Dezember. Zu den
+      kopierten Daten können Namen von Eltern, Ausweisnummern,
+      Kontonummern und Kontaktdaten gehören.
     en: >-
-      The freely accessible part of the report contains no details on how
-      the attack unfolded or which data are affected.
+      According to Curro, the attacker used a flaw in third-party software.
+      Amplifin informed Curro on 14 December. The copied data may include
+      parents' names, ID numbers, bank account numbers and contact details.
 related:
   - organization: curro
     role: customer
@@ -33,4 +41,10 @@ sources:
     kind: media
     publishedOn: "2026-12-18"
     accessedOn: "2026-12-29"
-reviewedAt: "2026-12-29"
+  - title: "Transnet Ports and Shops Hit by Hackers"
+    publisher: "The Rio Times"
+    url: https://www.riotimesonline.com/south-africa-company-hacks-transnet-pick-n-pay-psg/
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,44 @@
+id: 2026-12-28-ejercito-argentino
+organization: ejercito-argentino
+title:
+  de: "E-Mail-Konten des argentinischen Heeres und des Verteidigungsministers gehackt"
+  en: "Email accounts of Argentina's army and defence minister hacked"
+summary:
+  de: >-
+    Angreifer haben sich mit gültigen Zugangsdaten Zugriff auf
+    E-Mail-Konten des argentinischen Heeres verschafft. Betroffen sind
+    auch Verteidigungsminister Carlos Presti und der Heereschef. Der
+    Zugriff begann am 16. Dezember 2026 und weitete sich am 23. und 24.
+    Dezember aus.
+  en: >-
+    Attackers used valid credentials to gain access to email accounts of
+    the Argentine army. Defence minister Carlos Presti and the army
+    chief are also affected. The access began on 16 December 2026 and
+    expanded on 23 and 24 December.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-16"
+  to: "2026-12-24"
+attackTypes: [account-takeover, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      Laut einem internen Bericht wurden sieben Benutzerkonten
+      verwendet. Über fünf davon könnten rund 20 GB vom Mailserver
+      übertragen worden sein. Die Konten wurden gesperrt und das Portal
+      für den Fernzugriff geschlossen.
+    en: >-
+      According to an internal report, seven user accounts were used.
+      Around 20 GB may have been transferred from the mail server
+      through five of them. The accounts were disabled and the remote
+      access portal was closed.
+sources:
+  - title: "Hackearon los mails del ministro de Defensa y de dos generales del Ejército: la sospecha del Gobierno"
+    publisher: "Infobae"
+    url: https://www.infobae.com/politica/2026/12/28/hackearon-los-mails-del-ministro-de-defensa-y-de-dos-generales-del-ejercito-la-sospecha-del-gobierno/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"
