@@ -1,0 +1,38 @@
+id: 2026-12-11-innenministerium-japan
+organization: innenministerium-japan
+title:
+  de: "Registrierungsdaten aus Statistikportal des japanischen Innenministeriums abgeflossen"
+  en: "Registration data leaked from Japanese interior ministry's statistics portal"
+summary:
+  de: >-
+    Das japanische Ministerium für Inneres und Kommunikation gab am 11.
+    Dezember 2026 bekannt, dass Registrierungsdaten aus dem Portal e-Micro
+    abgeflossen sind. Darüber werden Mikrodaten der amtlichen Statistik
+    beantragt. Unbefugte nutzten zwischen dem 18. und 22. November eine
+    Schwachstelle in der Anmeldesoftware aus. Das Portal wurde am 1.
+    Dezember abgeschaltet.
+  en: >-
+    Japan's Ministry of Internal Affairs and Communications announced on 11
+    December 2026 that registration data had been leaked from the e-Micro
+    portal, which is used to apply for microdata from official statistics.
+    Unauthorised parties exploited a vulnerability in the authentication
+    software between 18 and 22 November. The portal was shut down on 1
+    December.
+disclosedOn: "2026-12-11"
+occurred:
+  from: "2026-11-18"
+  to: "2026-11-22"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+sources:
+  - title: "総務省の「e-Micro」に不正アクセス、認証ソフトウェアの脆弱性を悪用"
+    publisher: "ScanNetSecurity"
+    url: https://scan.netsecurity.ne.jp/article/2026/12/24/57155.html
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

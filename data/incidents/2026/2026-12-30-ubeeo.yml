@@ -5,38 +5,66 @@ title:
   en: "Applicant data affected at recruitment software provider Ubeeo"
 summary:
   de: >-
-    Beim Rotterdamer Softwareanbieter Ubeeo, der Bewerbungssysteme betreibt,
-    gab es ein Datenleck. Die niederländische Bahn NS warnte am 30. Dezember
-    2026 mehrere zehntausend Bewerber und Interessenten, dass Angreifer in
-    das System eines externen Dienstleisters eingedrungen sind und die Daten
-    einsehen konnten. Auch Waterschap Rivierenland und die Pflegeeinrichtung
-    Zuidwester sind betroffen.
+    Beim Rotterdamer Softwareanbieter Ubeeo, der Bewerbungssysteme
+    betreibt, gab es ein Datenleck. Die niederländische Bahn NS warnte am
+    30. Dezember 2026 mehrere zehntausend Bewerber und Interessenten, dass
+    Angreifer in das System eines externen Dienstleisters eingedrungen
+    sind und die Daten einsehen konnten. Auch Waterschap Rivierenland und
+    die Pflegeeinrichtung Zuidwester sind betroffen. Am 31. Dezember
+    bestätigte Ubeeo den Angriff vom 24. Dezember. Auch Albert Heijn, die
+    Polizei, die Handelskammer KVK, Odido und die Justiz nutzen das System
+    und warnten Bewerber oder trennten die Verbindungen.
   en: >-
-    There was a data breach at Rotterdam software provider Ubeeo, which runs
-    job application systems. On 30 December 2026, Dutch railway NS warned
-    tens of thousands of applicants and interested people that attackers had
-    broken into the system of an external supplier and had been able to view
-    the data. The water authority Waterschap Rivierenland and care provider
-    Zuidwester are also affected.
+    There was a data breach at Rotterdam software provider Ubeeo, which
+    runs job application systems. On 30 December 2026, Dutch railway NS
+    warned tens of thousands of applicants and interested people that
+    attackers had broken into the system of an external supplier and had
+    been able to view the data. The water authority Waterschap
+    Rivierenland and care provider Zuidwester are also affected. On 31
+    December Ubeeo confirmed the attack of 24 December. Albert Heijn, the
+    police, the chamber of commerce KVK, Odido and the judiciary also use
+    the system and warned applicants or cut their connections.
 disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-24"
 attackTypes: [data-breach, unauthorized-access]
 status: reported
 impact:
+  dataExfiltrated: true
   note:
     de: >-
-      Beim Waterschap Rivierenland geht es laut Omroep Gelderland
-      möglicherweise um Namen, Adressen, Kontaktdaten, Geburtsdaten,
-      Staatsangehörigkeiten und Lebensläufe. Eine eigene Mitteilung von Ubeeo
-      und eine Gesamtzahl der Betroffenen lagen nicht vor.
+      Laut Ubeeo hat sich ein angebliches Mitglied der Gruppe
+      ShinyHunters zu dem Angriff bekannt, Lösegeld gefordert und mit
+      Veröffentlichung gedroht. Die Zuordnung ist nicht bestätigt. Laut
+      dem Rat für die Rechtsprechung wurden Kundendaten entwendet.
+      Albert Heijn spricht von mehreren zehntausend Bewerbern und
+      Beschäftigten seiner Franchisenehmer, die KVK von möglicherweise
+      3.000 Personen. Ubeeo hat mehr als 250 Kunden, eine Gesamtzahl der
+      Betroffenen fehlt.
     en: >-
-      According to Omroep Gelderland, the Waterschap Rivierenland data may
-      include names, addresses, contact details, dates of birth, nationalities
-      and CVs. No notice from Ubeeo itself and no overall number of people
-      affected were available.
+      According to Ubeeo, a person claiming to be a member of the group
+      ShinyHunters claimed the attack, demanded a ransom and threatened
+      publication. The attribution is not confirmed. According to the
+      Council for the Judiciary, customer data was taken. Albert Heijn
+      speaks of tens of thousands of applicants and employees of its
+      franchisees, the KVK of possibly 3,000 people. Ubeeo has more than
+      250 customers; there is no overall number of people affected.
 related:
   - organization: ns
     role: customer
   - organization: waterschap-rivierenland
+    role: customer
+  - organization: albert-heijn
+    role: customer
+  - organization: politie
+    role: customer
+  - organization: kamer-van-koophandel
+    role: customer
+  - organization: odido
+    role: customer
+  - organization: raad-voor-de-rechtspraak
+    role: customer
+  - organization: efteling
     role: customer
 sources:
   - title: "Waterschap Rivierenland getroffen door datalek"
@@ -48,6 +76,24 @@ sources:
   - title: "NS waarschuwt tienduizenden sollicitanten voor datalek"
     publisher: "Security.NL"
     url: https://www.security.nl/posting/968129
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+  - title: "Datalek bij Ubeeo raakt ook sollicitanten van de Rechtspraak"
+    publisher: "Raad voor de rechtspraak"
+    url: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/raad-voor-de-rechtspraak/nieuws/2026/12/datalek-bij-ubeeo-raakt-ook-sollicitanten-van-de-rechtspraak
+    kind: related-party
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+  - title: "Gegevens van vele tienduizenden sollicitanten mogelijk in handen van hackers, losgeld geëist"
+    publisher: "NOS"
+    url: https://nos.nl/artikel/2646025-gegevens-van-vele-tienduizenden-sollicitanten-mogelijk-in-handen-van-hackers-losgeld-geeist
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+  - title: "Rotterdams softwarebedrijf achter Odido en NS gehackt, gegevens van tienduizenden sollicitanten op straat"
+    publisher: "Rijnmond"
+    url: https://www.rijnmond.nl/nieuws/2308470/rotterdams-softwarebedrijf-achter-odido-en-ns-gehackt-gegevens-van-tienduizenden-sollicitanten-op-straat
     kind: media
     publishedOn: "2026-12-31"
     accessedOn: "2026-12-31"

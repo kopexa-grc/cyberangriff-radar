@@ -1,0 +1,62 @@
+id: 2026-12-31-france-titres
+organization: france-titres
+title:
+  de: "Französische Behörde France Titres stoppt nach Datenabfluss alle Onlinedienste"
+  en: "French agency France Titres suspends all online services after data compromise"
+summary:
+  de: >-
+    Das französische Innenministerium hat am 31. Dezember 2026 alle
+    Onlinedienste von France Titres (früher ANTS) vorsorglich gesperrt.
+    Die Behörde ist für Personalausweise, Reisepässe und Führerscheine
+    zuständig. Am späten Vormittag wurde festgestellt, dass Daten
+    kompromittiert sind, dem Anschein nach auch personenbezogene. Die
+    Website für Führerscheinanträge war bereits am Abend des 30. Dezember
+    abgeschaltet worden.
+  en: >-
+    On 31 December 2026 the French interior ministry suspended all online
+    services of France Titres (formerly ANTS) as a precaution. The agency
+    handles identity cards, passports and driving licences. In the late
+    morning it was established that data had been compromised, apparently
+    including personal data. The site for driving licence applications had
+    already been taken offline on the evening of 30 December.
+disclosedOn: "2026-12-31"
+attackTypes: [data-breach, unauthorized-access]
+actor:
+  name: "0xRuby"
+  attributedBy: "0xRuby (own claim); the Paris public prosecutor assumes one perpetrator for all four attacks, as reported by La Nouvelle République"
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      In einem Forum werden 120,4 Millionen Datenzeilen aus der
+      Führerscheinverwaltung angeboten. Diese Zahl ist nicht bestätigt
+      und keine Personenzahl. Die Pariser Staatsanwaltschaft führt den
+      Angriff mit denen auf die Nationalversammlung, das Kataster und
+      Parcoursup in einem Verfahren.
+    en: >-
+      A forum post offers 120.4 million rows of data from the driving
+      licence system. This figure is not confirmed and is not a number
+      of people. The Paris public prosecutor is handling the attack in
+      one investigation together with those on the National Assembly,
+      the land registry site and Parcoursup.
+sources:
+  - title: "Cyberattaque : les services de France Titres suspendus en raison d'une compromission de données \"caractérisée\""
+    publisher: "La Nouvelle République"
+    url: https://www.lanouvellerepublique.fr/a-la-une/cyberattaque-les-services-de-france-titres-suspendus-en-raison-d-une-compromission-de-donnees-caracterisee-1798729635
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+  - title: "ANTS piratée : 120 millions d'enregistrements revendiqués"
+    publisher: "French Breaches"
+    url: https://frenchbreaches.com/alertes/france-titres-ants-piratage-permis-conduire-120-millions-mybjuaygp32c67he
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+  - title: "Un \"même acteur malveillant\" derrière les cyberattaques au préjudice de Parcoursup, de l'Assemblée, de l'ANTS et du cadastre"
+    publisher: "La Nouvelle République"
+    url: https://www.lanouvellerepublique.fr/a-la-une/un-meme-acteur-malveillant-derriere-les-cyberattaques-au-prejudice-de-parcoursup-de-l-assemblee-de-l-ants-et-du-cadastre-1798742019
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

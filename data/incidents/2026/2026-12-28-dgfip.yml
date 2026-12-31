@@ -23,18 +23,29 @@ occurred:
   from: "2026-12-23"
   to: "2026-12-24"
 attackTypes: [data-breach, unauthorized-access]
+actor:
+  name: "0xRuby"
+  attributedBy: "0xRuby (own claim); the Paris public prosecutor assumes one perpetrator for all four attacks, as reported by La Nouvelle République"
 status: confirmed
 impact:
   dataExfiltrated: true
   operationsDisrupted: true
   note:
     de: >-
-      Die Bereiche für Privatpersonen und Unternehmen auf impots.gouv.fr sind
-      nach Angaben der DGFiP nicht betroffen. Der Umfang der entwendeten Daten
-      ist nicht genannt.
+      Die Bereiche für Privatpersonen und Unternehmen auf impots.gouv.fr
+      sind nach Angaben der DGFiP nicht betroffen. Der Umfang der
+      entwendeten Daten ist nicht genannt. Die Pariser
+      Staatsanwaltschaft führt den Angriff seit dem 31. Dezember mit
+      weiteren auf französische Behörden in einem Verfahren und geht von
+      demselben Täter aus. Die Onlinedienste von impots.gouv.fr sind
+      vorsorglich bis zum 4. Januar abgeschaltet.
     en: >-
-      According to the DGFiP, the areas for individuals and businesses on
-      impots.gouv.fr are not affected. The amount of data taken is not stated.
+      According to the DGFiP, the areas for individuals and businesses
+      on impots.gouv.fr are not affected. The amount of data taken is
+      not stated. Since 31 December the Paris public prosecutor has been
+      handling the attack in one investigation with others on French
+      authorities and assumes the same perpetrator. The online services
+      of impots.gouv.fr are suspended as a precaution until 4 January.
 sources:
   - title: "Le site des données cadastrales victime d'une cyberattaque"
     publisher: "franceinfo"
@@ -55,4 +66,10 @@ sources:
     kind: media
     publishedOn: "2026-12-28"
     accessedOn: "2026-12-30"
-reviewedAt: "2026-12-30"
+  - title: "Un \"même acteur malveillant\" derrière les cyberattaques au préjudice de Parcoursup, de l'Assemblée, de l'ANTS et du cadastre"
+    publisher: "La Nouvelle République"
+    url: https://www.lanouvellerepublique.fr/a-la-une/un-meme-acteur-malveillant-derriere-les-cyberattaques-au-prejudice-de-parcoursup-de-l-assemblee-de-l-ants-et-du-cadastre-1798742019
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

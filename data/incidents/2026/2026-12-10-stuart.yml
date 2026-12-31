@@ -9,20 +9,41 @@ summary:
     Tesco Schnellbestellungen ausliefert, ist es zu einer Datenpanne
     gekommen, wie am 10. Dezember 2026 berichtet wurde. Laut Tesco könnte
     auf Namen, Anschriften, Telefonnummern und Geburtsdaten einiger
-    Whoosh-Kunden zugegriffen worden sein. Die Systeme von Tesco wurden nach
-    Angaben des Unternehmens nicht kompromittiert.
+    Whoosh-Kunden zugegriffen worden sein. Die Systeme von Tesco wurden
+    nach Angaben des Unternehmens nicht kompromittiert. Am 24. Dezember
+    wurde bekannt, dass auch die polnische Bestellplattform Pyszne.pl
+    Kunden informiert. Bei Stuart Polska wurden demnach am 7. Dezember
+    Daten zu Bestellungen kopiert.
   en: >-
     A data breach occurred at Stuart, a delivery firm handling
     rapid-delivery orders for British supermarket chain Tesco, it was
     reported on 10 December 2026. According to Tesco, names, addresses,
-    phone numbers and dates of birth of some Whoosh customers may have been
-    accessed. Tesco says its own systems were not compromised.
+    phone numbers and dates of birth of some Whoosh customers may have
+    been accessed. Tesco says its own systems were not compromised. On 24
+    December it became known that Polish ordering platform Pyszne.pl is
+    also informing customers. According to the notice, order data was
+    copied from Stuart Polska on 7 December.
 disclosedOn: "2026-12-10"
+occurred:
+  from: "2026-12-07"
 attackTypes: [supply-chain, data-breach]
 vector: third-party
 status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Bei Pyszne.pl geht es um Bestellungen vom 5. Dezember 2025 bis zum
+      19. Oktober 2026. In Polen wurden zuvor auch Kunden von KFC und
+      Pizza Hut informiert. Eine Zahl der Betroffenen ist nicht genannt.
+    en: >-
+      At Pyszne.pl, orders from 5 December 2025 to 19 October 2026 are
+      concerned. In Poland, customers of KFC and Pizza Hut had been
+      informed earlier. The number of people affected is not given.
 related:
   - organization: tesco
+    role: customer
+  - organization: pyszne-pl
     role: customer
 sources:
   - title: "Tesco issues warning to customers as Whoosh delivery supplier suffers data breach"
@@ -31,4 +52,10 @@ sources:
     kind: media
     publishedOn: "2026-12-10"
     accessedOn: "2026-12-27"
-reviewedAt: "2026-12-27"
+  - title: "Wyciek danych klientów Pyszne.pl. Zamawiałeś jedzenie? Uważaj na te wiadomości"
+    publisher: "Spider's Web"
+    url: https://spidersweb.pl/2026/12/wyciek-danych-klientow-pyszne-pl.html
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

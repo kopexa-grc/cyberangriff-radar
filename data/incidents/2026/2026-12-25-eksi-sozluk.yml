@@ -27,16 +27,20 @@ attackTypes: [data-breach, unauthorized-access]
 vector: vulnerability
 status: reported
 impact:
+  peopleAffected: 745798
   dataExfiltrated: true
   note:
     de: >-
-      Passwörter und Zahlungsdaten sind nach Angaben der Plattform nicht
-      betroffen. Sie geht davon aus, dass der Angriff mit KI unterstützt
-      wurde. Eine Zahl der Betroffenen nennen die Berichte nicht.
+      Die Zahl von 745.798 Betroffenen ist eine Schätzung aus der
+      Meldung, die die Datenschutzbehörde KVKK am 30. Dezember
+      veröffentlichte. Passwörter und Zahlungsdaten sind nach Angaben
+      der Plattform nicht betroffen. Sie geht davon aus, dass der
+      Angriff mit KI unterstützt wurde.
     en: >-
+      The figure of 745,798 people is an estimate from the notification
+      published by the data protection authority KVKK on 30 December.
       According to the platform, passwords and payment data are not
-      affected. It believes that the attack was supported by AI. The reports
-      give no number of people affected.
+      affected. It believes that the attack was supported by AI.
 sources:
   - title: "28 yıllık tarihinde bir ilk! Ekşi Sözlük'te veri ihlali: Hangi kullanıcı bilgileri ele geçirildi?"
     publisher: "Cumhuriyet"
@@ -49,5 +53,11 @@ sources:
     url: https://www.ntv.com.tr/teknoloji/galeri-eksi-sozluke-siber-saldiri-ip-adresleri-ve-bazi-ozel-mesajlar-ele-gecirildi-1757178
     kind: media
     publishedOn: "2026-12-25"
+    accessedOn: "2026-12-31"
+  - title: "KVKK'dan 20 veri ihlali duyurusu: Ekşi Sözlük'te 745 bin kişi"
+    publisher: "Memurlar.Net"
+    url: https://www.memurlar.net/haber/1189006/kvkk-dan-20-veri-ihlali-duyurusu-eksi-sozluk-te-745-bin-kisi.html
+    kind: media
+    publishedOn: "2026-12-31"
     accessedOn: "2026-12-31"
 reviewedAt: "2026-12-31"

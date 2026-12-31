@@ -11,15 +11,17 @@ summary:
     Bestelldaten eines Teils seiner Kunden, je nach Händler Namen,
     E-Mail-Adressen, Telefonnummern sowie Angaben zu Bestellungen und
     Produkten. Yotpo informierte seine Kunden am 10. Dezember 2026 und
-    meldete am 14. Dezember, der Zugriff sei eingedämmt.
+    meldete am 14. Dezember, der Zugriff sei eingedämmt. Unter den
+    Betroffenen ist auch Coop Norge mit rund einer Million Kunden.
   en: >-
-    Unauthorized parties gained access to data held by the Israeli provider
-    Yotpo, which runs product reviews and loyalty programs for online
-    retailers. According to the company, order data of some of its customers
-    is affected, depending on the retailer names, email addresses, telephone
-    numbers, and order and product details. Yotpo informed its customers on
-    10 December 2026 and stated on 14 December that the access had been
-    contained.
+    Unauthorized parties gained access to data held by the Israeli
+    provider Yotpo, which runs product reviews and loyalty programs for
+    online retailers. According to the company, order data of some of its
+    customers is affected, depending on the retailer names, email
+    addresses, telephone numbers, and order and product details. Yotpo
+    informed its customers on 10 December 2026 and stated on 14 December
+    that the access had been contained. Coop Norge is among those
+    affected, with about one million customers.
 disclosedOn: "2026-12-11"
 attackTypes: [data-breach, unauthorized-access]
 status: confirmed
@@ -108,6 +110,10 @@ related:
   - organization: ikea-singapore
     role: customer
   - organization: jacobs-douwe-egberts
+    role: customer
+  - organization: coop-norge
+    role: customer
+  - organization: thirdwave
     role: customer
 sources:
   - title: "Notice of Security Incident"
@@ -226,5 +232,17 @@ sources:
     url: https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826
     kind: media
     publishedOn: "2026-12-21"
+    accessedOn: "2026-12-31"
+  - title: "Data breach at third-party site affects Coop Norway customers"
+    publisher: "Co-operative News"
+    url: https://www.thenews.coop/data-breach-at-third-party-site-affects-coop-norway-customers/
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+  - title: "ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか　銀行口座情報も"
+    publisher: "ITmedia NEWS"
+    url: https://www.itmedia.co.jp/news/article/2612/24/2000004366/
+    kind: media
+    publishedOn: "2026-12-24"
     accessedOn: "2026-12-31"
 reviewedAt: "2026-12-31"

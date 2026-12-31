@@ -1,0 +1,41 @@
+id: 2026-12-02-fukoku-life
+organization: fukoku-life
+title:
+  de: "Kundendaten aus dem Portal des Versicherers Fukoku Life abgeflossen"
+  en: "Customer data leaked from insurer Fukoku Life's portal"
+summary:
+  de: >-
+    Der japanische Lebensversicherer Fukoku Life gab am 2. Dezember 2026
+    einen unbefugten Zugriff auf sein Kundenportal bekannt. Am 1. Dezember
+    waren ungewöhnlich viele Zugriffe aufgefallen. Am 8. Dezember nannte das
+    Unternehmen 321.917 Betroffene, bei 205.228 von ihnen flossen auch
+    Kontodaten ab.
+  en: >-
+    Japanese life insurer Fukoku Life disclosed unauthorised access to its
+    customer portal on 2 December 2026. An unusually high volume of access
+    had been noticed on 1 December. On 8 December the company put the number
+    of people affected at 321,917, with bank account details also leaked for
+    205,228 of them.
+disclosedOn: "2026-12-02"
+occurred:
+  from: "2026-12-01"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 321917
+  dataExfiltrated: true
+  note:
+    de: >-
+      Zu den Daten gehören Name, Geburtsdatum, Anschrift, Telefonnummer,
+      Vertragsnummer und Guthaben aus nicht abgerufenen Auszahlungen.
+    en: >-
+      The data includes names, dates of birth, addresses, phone numbers,
+      policy numbers and balances of undrawn payouts.
+sources:
+  - title: "「フコク生命お客さまマイページ」に不正アクセス、新たに預り金残高の漏えいが判明"
+    publisher: "ScanNetSecurity"
+    url: https://scan.netsecurity.ne.jp/article/2026/12/22/57119.html
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

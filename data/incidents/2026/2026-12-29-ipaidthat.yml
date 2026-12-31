@@ -5,18 +5,21 @@ title:
   en: "Security incident at invoicing service iPaidThat: Caisse d'Épargne business customers informed"
 summary:
   de: >-
-    Die französische Bank Caisse d'Épargne informierte Geschäftskunden über
-    einen Sicherheitsvorfall am 25. Dezember 2026 bei iPaidThat, das ihre
-    Plattform für elektronische Rechnungen betreibt. Firmenname und IBAN
-    könnten einsehbar gewesen sein. iPaidThat sperrte die betroffenen
+    Die französische Bank Caisse d'Épargne informierte Geschäftskunden
+    über einen Sicherheitsvorfall am 25. Dezember 2026 bei iPaidThat, das
+    ihre Plattform für elektronische Rechnungen betreibt. Firmenname und
+    IBAN könnten einsehbar gewesen sein. iPaidThat sperrte die betroffenen
     Zugänge und schloss die Schwachstelle; Bank und Dienstleister
-    erstatteten Anzeige.
+    erstatteten Anzeige. Am 31. Dezember wurde bekannt, dass auch die
+    Banque Populaire ihre Geschäftskunden informiert.
   en: >-
     French bank Caisse d'Épargne informed business customers of a security
     incident on 25 December 2026 at iPaidThat, which runs its electronic
     invoicing platform. Company name and IBAN may have been exposed.
     iPaidThat suspended the access concerned and fixed the vulnerability;
-    the bank and the service provider filed a complaint.
+    the bank and the service provider filed a complaint. On 31 December it
+    became known that Banque Populaire is also informing its business
+    customers.
 disclosedOn: "2026-12-29"
 occurred:
   from: "2026-12-25"
@@ -36,6 +39,8 @@ impact:
 related:
   - organization: caisse-d-epargne
     role: customer
+  - organization: banque-populaire
+    role: customer
 sources:
   - title: "Incident de sécurité chez iPaidThat : la Caisse d'Épargne alerte ses clients professionnels"
     publisher: "French Breaches"
@@ -46,5 +51,11 @@ sources:
     publisher: "Bonjour la fuite"
     url: https://bonjourlafuite.eu.org/
     kind: researcher
+    accessedOn: "2026-12-31"
+  - title: "La Banque Populaire alerte ses clients après une cyberattaque"
+    publisher: "Cyberattaque.org"
+    url: https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/
+    kind: media
+    publishedOn: "2026-12-31"
     accessedOn: "2026-12-31"
 reviewedAt: "2026-12-31"

@@ -1,0 +1,41 @@
+id: 2026-12-21-jr-east
+organization: jr-east
+title:
+  de: "Mitglieder- und Bestelldaten des Onlineshops JRE MALL entwendet"
+  en: "Member and order data of online store JRE MALL taken"
+summary:
+  de: >-
+    Die japanische Bahngesellschaft JR East gab am 21. Dezember 2026
+    bekannt, dass Unbefugte Mitglieder- und Bestelldaten ihres Onlineshops
+    JRE MALL abgerufen haben. Der Zugriff wurde am 18. Dezember
+    festgestellt. Der Shop wurde vorübergehend eingestellt.
+  en: >-
+    Japanese railway company JR East announced on 21 December 2026 that
+    unauthorised parties had obtained member and order data of its online
+    store JRE MALL. The access was discovered on 18 December. The store was
+    temporarily suspended.
+disclosedOn: "2026-12-21"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen sind höchstens 150.268 Mitglieder und 234.035 Bestellungen
+      mit Namen, Anschriften, Kontaktdaten und Einkäufen. Außerdem wurden
+      423 Kennungen des Dienstes JRE ID abgerufen. Ein Abfluss von
+      Kreditkartendaten oder Passwörtern ist nicht festgestellt worden.
+    en: >-
+      At most 150,268 members and 234,035 orders are affected, with names,
+      addresses, contact details and purchases. In addition, 423 JRE ID
+      identifiers were obtained. No leak of credit card data or passwords
+      has been found.
+sources:
+  - title: "JR東日本のECモール「JRE MALL」に不正アクセス、最大15万人の顧客情報が漏えいの可能性"
+    publisher: "ネットショップ担当者フォーラム"
+    url: https://netshop.impress.co.jp/n/2026/12/22/17245
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

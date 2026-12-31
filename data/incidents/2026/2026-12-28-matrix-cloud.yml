@@ -28,13 +28,15 @@ impact:
   dataExfiltrated: true
   note:
     de: >-
-      Ottogi nennt 1.023 Nummern, Ottogi Ramyon 598, Maeil Dairies 1.711
-      und Paldo 225. Bei Samyang ist der Umfang offen. Beim
-      Kosmetikanbieter APR ist ein Abfluss möglich.
+      Ottogi nennt 1.023 Nummern, Ottogi Ramyon 598, Maeil Dairies 1.711 und
+      Paldo 225. Bei Samyang ist der Umfang offen. Beim Kosmetikanbieter APR
+      ist ein Abfluss möglich. Bei der Crowdfunding-Plattform Wadiz flossen
+      Telefonnummern und Anrufdaten ab, den Umfang nennt sie nicht.
     en: >-
-      Ottogi reports 1,023 numbers, Ottogi Ramyon 598, Maeil Dairies
-      1,711 and Paldo 225. The extent at Samyang is open. A leak is
-      possible at cosmetics company APR.
+      Ottogi reports 1,023 numbers, Ottogi Ramyon 598, Maeil Dairies 1,711
+      and Paldo 225. The extent at Samyang is open. A leak is possible at
+      cosmetics company APR. Phone numbers and call dates were leaked at the
+      crowdfunding platform Wadiz, which has not disclosed the extent.
 related:
   - organization: dongwon-fnb
     role: customer
@@ -48,6 +50,8 @@ related:
     role: customer
   - organization: apr
     role: customer
+  - organization: wadiz
+    role: customer
 sources:
   - title: "오뚜기·매일유업 등 식품업계 줄줄이 해킹…동일 콜센터 이용(종합)"
     publisher: "연합뉴스"
@@ -60,5 +64,11 @@ sources:
     url: https://www.yna.co.kr/amp/view/AKR20261229151900030
     kind: media
     publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+  - title: "매트릭스클라우드 해킹 피해 펀딩 플랫폼으로 확대…와디즈도 고객 개인정보 유출"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210597
+    kind: media
+    publishedOn: "2026-12-30"
     accessedOn: "2026-12-31"
 reviewedAt: "2026-12-31"

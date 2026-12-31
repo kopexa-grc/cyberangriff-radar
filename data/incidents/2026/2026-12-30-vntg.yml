@@ -1,0 +1,46 @@
+id: 2026-12-30-vntg
+organization: vntg
+title:
+  de: "Beschäftigtendaten aus Sicherheitsportal der SeAH-Gruppe entwendet"
+  en: "Employee data taken from SeAH Group's security portal"
+summary:
+  de: >-
+    VNTG, IT-Dienstleister der südkoreanischen SeAH-Gruppe, meldete am 30.
+    Dezember 2026 einen Angriff auf das konzernweite Sicherheitsportal
+    SecuCenter. Der Angreifer nutzte Zugangsdaten eines öffentlich
+    erreichbaren Entwicklungsservers, um im Produktivsystem
+    Administratorrechte zu erhalten. Zwischen dem 24. und 25. Dezember
+    flossen Daten aktiver und früherer Beschäftigter ab.
+  en: >-
+    VNTG, the IT service provider of South Korea's SeAH Group, reported an
+    attack on the group-wide security portal SecuCenter on 30 December 2026.
+    The attacker used credentials issued by a publicly accessible
+    development server to obtain administrator rights on the production
+    system. Data of current and former employees was taken between 24 and 25
+    December.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-24"
+  to: "2026-12-25"
+attackTypes: [data-breach, unauthorized-access]
+vector: misconfiguration
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind Name, Abteilung, E-Mail-Adresse und Ergebnisse von
+      Phishing-Übungen. Passwörter, Einwohnernummern und Finanzdaten sind
+      laut Unternehmen nicht dabei.
+    en: >-
+      Names, departments, email addresses and results of phishing exercises
+      are affected. According to the company, passwords, resident
+      registration numbers and financial data are not included.
+sources:
+  - title: "[단독] 세아그룹 보안 포털 해킹…계열사 임직원·퇴직자 개인정보 유출"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210633
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

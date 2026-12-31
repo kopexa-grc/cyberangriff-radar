@@ -1,0 +1,43 @@
+id: 2026-12-11-global-financial-sales-korea
+organization: global-financial-sales-korea
+title:
+  de: "Angriff auf südkoreanischen Versicherungsvermittler"
+  en: "Attack on South Korean insurance agency"
+summary:
+  de: >-
+    Der große südkoreanische Versicherungsvermittler Global Financial Sales
+    informierte über einen Angriff auf sein Vertriebssystem, wie am 11.
+    Dezember 2026 berichtet wurde. Am 8. Dezember nutzten Unbefugte eine
+    Schwachstelle in einer Schnittstelle und griffen über das Konto eines
+    Partners auf Daten von Kunden und Vermittlern zu.
+  en: >-
+    The large South Korean insurance agency Global Financial Sales gave
+    notice of an attack on its sales support system, as reported on 11
+    December 2026. On 8 December unauthorised parties exploited an API
+    vulnerability and used a partner's account to access data of customers
+    and agents.
+disclosedOn: "2026-12-11"
+occurred:
+  from: "2026-12-08"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Bei Kunden geht es um Name, Geburtsdatum, Kontaktdaten und
+      Vertragsnummer, bei Vermittlern auch um Einwohnernummer und
+      Bankverbindung. Die Zahl der Betroffenen stand noch nicht fest.
+    en: >-
+      For customers this concerns names, dates of birth, contact details and
+      policy numbers, for agents also resident registration numbers and bank
+      account details. The number of people affected had not been
+      established.
+sources:
+  - title: "[단독] 글로벌금융판매 해킹…고객 보험계약 정보·설계사 주민번호·계좌정보 유출 정황"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210192
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

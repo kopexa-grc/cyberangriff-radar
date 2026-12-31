@@ -1,0 +1,46 @@
+id: 2026-12-30-singapore-police-force
+organization: singapore-police-force
+title:
+  de: "Personendaten über zwei Online-Dienste der Polizei Singapur abgerufen"
+  en: "Personal data accessed via two Singapore police e-services"
+summary:
+  de: >-
+    Die Polizei Singapurs gab am 30. Dezember 2026 bekannt, dass Unbefugte
+    über zwei Online-Dienste auf Daten von mehr als 200 Personen zugegriffen
+    haben. Betroffen sind die Führerscheinauskunft EDDIES und die
+    Meldeplattform SONAR für verdächtige Transaktionen. Entdeckt wurde der
+    Vorfall am 26. Dezember wegen ungewöhnlich vieler Abfragen. Ursache war
+    eine Fehlkonfiguration durch den Dienstleister.
+  en: >-
+    The Singapore Police Force announced on 30 December 2026 that
+    unauthorised parties had accessed data of more than 200 people via two
+    e-services. The driving licence enquiry system EDDIES and the suspicious
+    transaction reporting platform SONAR are affected. The incident was
+    detected on 26 December because of an unusually high number of requests.
+    It was caused by a misconfiguration by the vendor.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-10-05"
+  to: "2026-12-26"
+attackTypes: [data-breach, unauthorized-access]
+vector: misconfiguration
+status: reported
+impact:
+  note:
+    de: >-
+      Bei EDDIES gab es Zugriffe am 5. Oktober sowie am 3., 25. und 26.
+      Dezember, bei SONAR am 25. und 26. Dezember. Betroffen sind unter
+      anderem Namen, Ausweisnummern, Geburtsdaten und Angaben zum
+      Führerschein.
+    en: >-
+      EDDIES was accessed on 5 October and on 3, 25 and 26 December, SONAR
+      on 25 and 26 December. The data includes names, identity numbers,
+      dates of birth and driving licence details.
+sources:
+  - title: "Two SPF e-services hit by cybersecurity incident; personal information of more than 200 people accessed"
+    publisher: "CNA"
+    url: https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

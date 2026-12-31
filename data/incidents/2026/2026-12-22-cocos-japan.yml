@@ -1,0 +1,47 @@
+id: 2026-12-22-cocos-japan
+organization: cocos-japan
+title:
+  de: "Kundendaten der Restaurantkette Coco's über Bestellseite offengelegt"
+  en: "Customer data of restaurant chain Coco's exposed via takeaway site"
+summary:
+  de: >-
+    Bei der japanischen Restaurantkette Coco's griffen Unbefugte auf
+    Zwischendateien der Bestellseite für Speisen zum Mitnehmen zu. Der
+    Vorfall wurde am 17. Dezember 2026 entdeckt und am 22. Dezember vom
+    Mutterkonzern Zensho veröffentlicht. Die Seite war am 18. Dezember
+    wieder erreichbar.
+  en: >-
+    At the Japanese restaurant chain Coco's, unauthorised parties accessed
+    temporary files of the takeaway ordering site. The incident was
+    discovered on 17 December 2026 and published by parent company Zensho on
+    22 December. The site was back online on 18 December.
+disclosedOn: "2026-12-22"
+occurred:
+  from: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen sein können 864.127 gehashte E-Mail-Adressen und
+      Telefonnummern sowie 285.278 Namen mit Telefonnummern. Bei 65.869
+      davon sind auch E-Mail-Adresse und ein Teil der Kreditkartennummer
+      enthalten.
+    en: >-
+      864,127 hashed email addresses and phone numbers and 285,278 names
+      with phone numbers may be affected. 65,869 of the latter also include
+      the email address and part of the credit card number.
+sources:
+  - title: "当社連結子会社(株式会社ココスジャパン)における不正アクセスによる個人情報漏えいに関するお詫びとお知らせ"
+    publisher: "みんかぶ / 適時開示"
+    url: https://minkabu.jp/news/4689727
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-31"
+  - title: "テイクアウトサイトの一時保管ファイルから情報流出か - ココス"
+    publisher: "Security NEXT"
+    url: https://www.security-next.com/194597
+    kind: media
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,24 +1,42 @@
 id: 2026-12-24-a2a
 organization: a2a
 title:
-  de: "Angriffsversuch auf den italienischen Versorger A2A legt Kundenportale lahm"
-  en: "Attempted attack on Italian utility A2A takes customer portals offline"
+  de: "Kundendaten beim italienischen Versorger A2A entwendet, Portale offline"
+  en: "Customer data stolen from Italian utility A2A, portals offline"
 summary:
   de: >-
-    Der italienische Versorger A2A hat nach einem versuchten Cyberangriff am
-    24. Dezember 2026 vorsorglich den Zugang zur Website A2A.it und zur App
-    MyA2A gesperrt. Laut Giornale di Brescia war auch der Kundenbereich
-    nicht erreichbar.
+    Beim italienischen Versorger A2A sind Unbefugte in der Nacht vom 23.
+    auf den 24. Dezember 2026 in eine Datenbank eingedrungen und haben
+    Kundendaten kopiert. Das bestätigte das Unternehmen am 31. Dezember,
+    zuvor hatte es von einem Angriffsversuch gesprochen. Betroffen sind
+    Namen, Steuernummern, Kontaktdaten sowie Benutzername und
+    verschlüsseltes Passwort für MyA2A. Bei Erstattungsanträgen von Erben
+    kommt die IBAN hinzu. Website, Kundenbereich und App sind seit dem 24.
+    Dezember abgeschaltet.
   en: >-
-    Italian utility A2A closed access to its website A2A.it and the MyA2A
-    app as a precaution after an attempted cyberattack on 24 December 2026.
-    According to Giornale di Brescia, the customer area was also
-    unreachable.
+    Unauthorised parties broke into a database of Italian utility A2A in
+    the night of 23 to 24 December 2026 and copied customer data. The
+    company confirmed this on 31 December, having previously spoken of an
+    attempted attack. Names, tax codes, contact details and the username
+    and encrypted password for MyA2A are affected. For refund requests by
+    heirs, the IBAN is affected as well. The website, customer area and
+    app have been offline since 24 December.
 disclosedOn: "2026-12-24"
-attackTypes: [other]
+occurred:
+  from: "2026-12-23"
+  to: "2026-12-24"
+attackTypes: [data-breach, unauthorized-access]
 status: confirmed
 impact:
+  dataExfiltrated: true
   operationsDisrupted: true
+  note:
+    de: >-
+      Die Angreifer nutzten laut A2A KI-Systeme. Die Zahl der
+      betroffenen Kunden ist nicht genannt.
+    en: >-
+      According to A2A, the attackers used AI systems. The number of
+      customers affected is not given.
 sources:
   - title: "Avviso ai clienti"
     publisher: "A2A"
@@ -31,4 +49,16 @@ sources:
     kind: media
     publishedOn: "2026-12-25"
     accessedOn: "2026-12-27"
-reviewedAt: "2026-12-27"
+  - title: "A2A conferma il furto di dati, anche quelli bancari"
+    publisher: "Punto Informatico"
+    url: https://www.punto-informatico.it/a2a-conferma-furto-dati-bancari/
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+  - title: "Attacco hacker ad A2A: rubati nomi, mail, telefoni e dati di accesso all'area clienti e APP"
+    publisher: "Fanpage.it"
+    url: https://www.fanpage.it/innovazione/tecnologia/attacco-hacker-ad-a2a-rubati-nomi-mail-telefoni-e-dati-di-accesso-allarea-clienti-e-app/
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

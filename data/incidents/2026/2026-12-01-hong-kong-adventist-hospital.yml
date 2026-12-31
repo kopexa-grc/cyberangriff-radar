@@ -1,38 +1,40 @@
 id: 2026-12-01-hong-kong-adventist-hospital
 organization: hong-kong-adventist-hospital
 title:
-  de: "Patientendaten über das Webportal des Adventist-Krankenhauses offengelegt"
-  en: "Patient data exposed via the Adventist hospital's web portal"
+  de: "Patientenakten des Hong Kong Adventist Hospital abgeflossen"
+  en: "Patient records of Hong Kong Adventist Hospital leaked"
 summary:
   de: >-
-    Das Hong Kong Adventist Hospital an der Stubbs Road gab am 1. Dezember
-    2026 bekannt, dass Daten von 1.244 Personen über sein externes
-    Webportal offengelegt wurden. Am 18. November hatte ein nicht
-    autorisiertes Programm versucht, die Zugriffskontrolle zu umgehen.
-    Betroffen sind Angaben zur Voranmeldung, darunter Name, Ausweis- oder
-    Passnummer und Geburtsdatum.
+    Das Hong Kong Adventist Hospital meldete am 1. Dezember 2026 zunächst
+    die Offenlegung der Daten von 1.244 Personen über das Webportal des
+    Standorts Stubbs Road. Eine Untersuchung ergab bis zum 31. Dezember,
+    dass Unbefugte auf Patientensysteme beider Standorte zugegriffen haben.
+    In Stubbs Road sind 646.600 Personen betroffen, in der Radiologie des
+    Standorts Tsuen Wan 965.000. Abgeflossen sind Personendaten und
+    Behandlungsunterlagen.
   en: >-
-    Hong Kong Adventist Hospital on Stubbs Road disclosed on 1 December
-    2026 that data of 1,244 people had been exposed via its external web
-    portal. On 18 November an unauthorized program had attempted to bypass
-    the access control. Pre-admission registration details are affected,
-    including name, identity card or passport number and date of birth.
+    Hong Kong Adventist Hospital initially reported on 1 December 2026 that
+    data of 1,244 people had been exposed via the web portal of its Stubbs
+    Road site. By 31 December an investigation had found that unauthorised
+    parties had accessed patient systems at both sites. 646,600 people are
+    affected at Stubbs Road and 965,000 at the diagnostic imaging department
+    of the Tsuen Wan site. Personal data and medical records were leaked.
 disclosedOn: "2026-12-01"
 occurred:
   from: "2026-11-18"
 attackTypes: [data-breach, unauthorized-access]
 status: confirmed
 impact:
-  peopleAffected: 1244
+  dataExfiltrated: true
   note:
     de: >-
-      Hinweise auf einen Download der Daten gab es laut Krankenhaus
-      nicht. Behandlungsunterlagen und Kreditkartendaten sind nicht
-      betroffen.
+      Ob sich die Betroffenen beider Standorte überschneiden, ist nicht
+      angegeben. Das Gesundheitsbüro trennte alle Einrichtungen des
+      Krankenhauses vorsorglich vom staatlichen System eHealth.
     en: >-
-      According to the hospital, there was no evidence that the data was
-      downloaded. Clinical records and credit card data are not
-      affected.
+      It is not stated whether those affected at the two sites overlap. As a
+      precaution, the Health Bureau disconnected all of the hospital's
+      institutions from the government's eHealth system.
 sources:
   - title: "Hong Kong Adventist Hospital – Stubbs Road Important Notice"
     publisher: "Hong Kong Adventist Hospital"
@@ -45,5 +47,11 @@ sources:
     url: https://www.thestandard.com.hk/news/article/350164/Health-Bureau-suspends-Adventist-Hospitals-eHealth-connection-over-data-breach-affecting-1244
     kind: media
     publishedOn: "2026-12-01"
+    accessedOn: "2026-12-31"
+  - title: "Health Bureau highly concerned about data leakage incident of Hong Kong Adventist Hospital"
+    publisher: "The Government of the Hong Kong SAR"
+    url: https://www.info.gov.hk/gia/general/202612/31/P2026123100761.htm
+    kind: authority
+    publishedOn: "2026-12-31"
     accessedOn: "2026-12-31"
 reviewedAt: "2026-12-31"

@@ -1,0 +1,45 @@
+id: 2026-12-28-mypos
+organization: mypos
+title:
+  de: "Zahlungsanforderungen beim Zahlungsdienst myPOS abgegriffen"
+  en: "Payment request records taken from payment provider myPOS"
+summary:
+  de: >-
+    Beim Zahlungsdienst myPOS hat ein Unbekannter über das Händlerportal
+    Datensätze zu Zahlungsanforderungen abgerufen. Das Unternehmen stellte
+    dies am 22. Dezember 2026 fest und benachrichtigt Händler per E-Mail.
+    Enthalten sind je nach Anforderung Name, E-Mail-Adresse oder
+    Telefonnummer von Endkunden, Betrag und Verwendungszweck. Passwörter,
+    Guthaben und Kartenzahlungen sind laut myPOS nicht betroffen.
+  en: >-
+    An unknown party obtained payment request records from payment
+    provider myPOS through its merchant portal. The company detected this
+    on 22 December 2026 and is notifying merchants by email. Depending on
+    the request, the records contain the end customer's name, email
+    address or telephone number, amount and payment reason. According to
+    myPOS, passwords, funds and card payments are not affected.
+disclosedOn: "2026-12-28"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die irische Datenschutzbehörde ist informiert. Die Zahl der
+      Betroffenen ist nicht genannt.
+    en: >-
+      The Irish data protection authority has been notified. The number
+      of people affected is not given.
+sources:
+  - title: "myPOS sofre roubo de dados em pedidos de pagamento e alerta para risco de phishing"
+    publisher: "TugaTech"
+    url: https://tugatech.com.pt/t96400-mypos-sofre-roubo-de-dados-em-pedidos-de-pagamento-e-alerta-para-risco-de-phishing
+    kind: media
+    accessedOn: "2026-12-31"
+  - title: "myPOS atingida pela vaga de ciberataques. Dados da Fidelidade expostos e Repsol confirma fuga de informação"
+    publisher: "Tek Notícias"
+    url: https://tek.sapo.pt/noticias/internet/artigos/mypos-atingida-pela-vaga-de-ciberataques-dados-da-fidelidade-expostos-e-repsol-confirma-fuga-de-informacao/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

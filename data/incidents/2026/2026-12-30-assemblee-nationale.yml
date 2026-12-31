@@ -8,32 +8,46 @@ summary:
     Unbekannte haben in der Nacht zum 30. Dezember 2026 die Website der
     französischen Nationalversammlung und das zugehörige Portal zu den
     Parlamentswahlen verändert. Statt der üblichen Inhalte erschien ein
-    schwarzer Bildschirm mit der Botschaft „Defaced by 0xRuby“. Beide Seiten
-    waren am Morgen nicht erreichbar und zeigten später Wartungshinweise.
-    Zuerst berichtete das Fachmedium FrenchBreaches.
+    schwarzer Bildschirm mit der Botschaft „Defaced by 0xRuby“. Beide
+    Seiten waren am Morgen nicht erreichbar und zeigten später
+    Wartungshinweise. Zuerst berichtete das Fachmedium FrenchBreaches. Am
+    31. Dezember bestätigte die Nationalversammlung den Angriff und
+    erstattete Anzeige. Personenbezogene Daten vor allem von Besuchern und
+    Veranstaltungsteilnehmern könnten kompromittiert sein.
   en: >-
-    In the night to 30 December 2026, unknown attackers altered the website
-    of the French National Assembly and the associated portal on the
-    legislative elections. Instead of the usual content, a black screen
-    appeared with the message "Defaced by 0xRuby". Both sites were
-    unreachable in the morning and later displayed maintenance notices. The
-    specialist outlet FrenchBreaches was the first to report it.
+    In the night to 30 December 2026, unknown attackers altered the
+    website of the French National Assembly and the associated portal on
+    the legislative elections. Instead of the usual content, a black
+    screen appeared with the message "Defaced by 0xRuby". Both sites were
+    unreachable in the morning and later displayed maintenance notices.
+    The specialist outlet FrenchBreaches was the first to report it. On 31
+    December the National Assembly confirmed the attack and filed a
+    complaint. Personal data, mainly of visitors and event participants,
+    may have been compromised.
 disclosedOn: "2026-12-30"
 occurred:
   from: "2026-12-30"
-attackTypes: [unauthorized-access]
+attackTypes: [unauthorized-access, data-breach]
+actor:
+  name: "0xRuby"
+  attributedBy: "0xRuby (own claim); the Paris public prosecutor assumes one perpetrator for all four attacks, as reported by La Nouvelle République"
 status: reported
 impact:
   operationsDisrupted: true
   note:
     de: >-
-      Hinweise auf abgeflossene personenbezogene Daten oder veränderte
-      Wahlergebnisse gab es laut Bericht nicht. Ob weitere Systeme der
-      Nationalversammlung betroffen sind, war offen.
+      Sensible Angaben zu Abgeordneten wurden laut Nationalversammlung
+      nicht entwendet. Die Behauptung, 35 Millionen Datensätze seien
+      abgeflossen, ist nicht bestätigt. Die Pariser Staatsanwaltschaft
+      führt den Angriff seit dem 31. Dezember mit weiteren auf
+      französische Behörden in einem Verfahren und geht von demselben
+      Täter aus.
     en: >-
-      According to the report, there was no indication that personal data
-      had been taken or election results altered. Whether other systems of
-      the National Assembly are affected was still open.
+      According to the National Assembly, no sensitive information on
+      deputies was stolen. The claim that 35 million records were taken
+      is not confirmed. Since 31 December the Paris public prosecutor
+      has been handling the attack in one investigation with others on
+      French authorities and assumes the same perpetrator.
 sources:
   - title: "Un hacker deja fuera de servicio las webs de la Asamblea Nacional francesa y las elecciones legislativas"
     publisher: "Escudo Digital"
@@ -41,4 +55,16 @@ sources:
     kind: media
     publishedOn: "2026-12-30"
     accessedOn: "2026-12-30"
-reviewedAt: "2026-12-30"
+  - title: "Assemblée nationale piratée : fuite de données et plainte"
+    publisher: "French Breaches"
+    url: https://frenchbreaches.com/alertes/assemblee-nationale-piratage-vol-donnees-deputes-my9wy9uzrhk7h72v
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+  - title: "Un \"même acteur malveillant\" derrière les cyberattaques au préjudice de Parcoursup, de l'Assemblée, de l'ANTS et du cadastre"
+    publisher: "La Nouvelle République"
+    url: https://www.lanouvellerepublique.fr/a-la-une/un-meme-acteur-malveillant-derriere-les-cyberattaques-au-prejudice-de-parcoursup-de-l-assemblee-de-l-ants-et-du-cadastre-1798742019
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,47 @@
+id: 2026-12-31-mhc-medical-network
+organization: mhc-medical-network
+title:
+  de: "Angriff auf Dienstleister MHC betrifft Versicherte in Singapur"
+  en: "Attack on service provider MHC affects policyholders in Singapore"
+summary:
+  de: >-
+    Bei MHC Medical Network aus Singapur, das für Versicherer medizinische
+    Leistungen abwickelt, gab es einen unbefugten Zugriff. Income Insurance
+    wurde am 24. Dezember 2026 informiert und machte den Vorfall am 31.
+    Dezember bekannt. Auch der Versicherer MSIG Singapore ist betroffen. Die
+    eigenen Systeme von Income Insurance wurden nach deren Angaben nicht
+    angegriffen.
+  en: >-
+    There was unauthorised access at MHC Medical Network in Singapore, which
+    administers medical services for insurers. Income Insurance was informed
+    on 24 December 2026 and disclosed the incident on 31 December. The
+    insurer MSIG Singapore is also affected. According to Income Insurance,
+    its own systems were not compromised.
+disclosedOn: "2026-12-31"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen sein können Namen, NRIC-Ausweisnummern, Kontaktdaten,
+      Bankverbindungen, Angaben zu Verträgen und Leistungsfällen sowie
+      Diagnosen. MHC sieht den Vorfall als eingedämmt an und hat keine
+      Hinweise auf eine Veröffentlichung der Daten.
+    en: >-
+      Names, NRIC numbers, contact details, bank account numbers, policy and
+      claims details and diagnoses may be affected. MHC says the incident
+      has been contained and there is no evidence that the data was shared
+      online.
+related:
+  - organization: income-insurance
+    role: customer
+  - organization: msig-singapore
+    role: customer
+sources:
+  - title: "External vendor of Income Insurance, MSIG Singapore hit by cyberbreach"
+    publisher: "The Straits Times"
+    url: https://www.straitstimes.com/singapore/income-insurance-says-external-vendor-hit-by-cyberbreach-but-no-indication-own-systems-compromised
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -22,6 +22,7 @@ disclosedOn: "2026-12-27"
 occurred:
   from: "2026-12-24"
 attackTypes: [fraud, unauthorized-access]
+vector: vulnerability
 status: reported
 impact:
   operationsDisrupted: true
@@ -29,11 +30,17 @@ impact:
     de: >-
       Mobile Banking, Karten und Geldautomaten blieben verfügbar,
       Überweisungslimits wurden vorübergehend gesenkt. Polizei und die Cyber
-      Security Agency of Singapore untersuchen den Vorfall.
+      Security Agency of Singapore untersuchen den Vorfall. Laut den
+      Behörden CSA und MAS nutzte der Angreifer eine Schwäche im
+      Anmeldeverfahren des Onlinebankings aus und umging mit einer weiteren
+      Schwäche den zweiten Faktor. Maybank hat beide Schwächen behoben.
     en: >-
       Mobile banking, cards and ATMs remained available, and transfer limits
       were temporarily reduced. The police and the Cyber Security Agency of
-      Singapore are investigating the incident.
+      Singapore are investigating the incident. According to the authorities
+      CSA and MAS, the attacker exploited a weakness in the online banking
+      authentication process and used another weakness to bypass the second
+      factor. Maybank has addressed the weaknesses.
 sources:
   - title: "Maybank Singapore cyberattack: What customers need to know"
     publisher: "Yahoo News Singapore / The Straits Times"
@@ -47,4 +54,10 @@ sources:
     kind: media
     publishedOn: "2026-12-28"
     accessedOn: "2026-12-28"
-reviewedAt: "2026-12-28"
+  - title: "Weaknesses in Maybank Singapore's authentication process allowed cyberattacker to make unauthorised transactions: Authorities"
+    publisher: "CNA"
+    url: https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

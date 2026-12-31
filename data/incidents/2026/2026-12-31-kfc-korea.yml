@@ -1,0 +1,49 @@
+id: 2026-12-31-kfc-korea
+organization: kfc-korea
+title:
+  de: "Personaldaten aus der Groupware von KFC Korea entwendet"
+  en: "Staff data taken from KFC Korea's groupware"
+summary:
+  de: >-
+    KFC Korea teilte am 31. Dezember 2026 mit, dass sich Unbefugte zwischen
+    dem 26. und 28. Dezember mit Zugangsdaten an der internen Groupware
+    angemeldet und Dokumente heruntergeladen haben. Darin stehen Daten
+    aktiver und früherer Beschäftigter sowie von Ansprechpartnern bei
+    Partnerfirmen. Das Unternehmen meldete den Vorfall der Behörde KISA.
+  en: >-
+    KFC Korea said on 31 December 2026 that unauthorised parties had logged
+    in to its internal groupware with account credentials between 26 and 28
+    December and downloaded documents. They contain data of current and
+    former employees and of contacts at partner companies. The company
+    reported the incident to the agency KISA.
+disclosedOn: "2026-12-31"
+occurred:
+  from: "2026-12-26"
+  to: "2026-12-28"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Zu den Daten gehören Namen, Teile der Einwohnernummer, Gehälter und
+      Bankverbindungen. Die Zahl der Betroffenen ist nicht bekannt.
+    en: >-
+      The data includes names, parts of resident registration numbers,
+      salaries and bank account details. The number of people affected is
+      not known.
+sources:
+  - title: "KFC코리아, 그룹웨어 해킹으로 임직원 및 협력사 개인정보 유출"
+    publisher: "보안뉴스"
+    url: https://www.boannews.com/news/articleView.html?idxno=148383
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+  - title: "KFC코리아 해킹…전·현직 임직원 급여·계좌번호·주민등록번호 일부 유출"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210636
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

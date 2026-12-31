@@ -1,0 +1,39 @@
+id: 2026-12-23-cnous
+organization: cnous
+title:
+  de: "Daten von 32.000 Nutzern der französischen Studierendenwerke entwendet"
+  en: "Data of 32,000 users of French student services stolen"
+summary:
+  de: >-
+    Beim Dachverband der französischen Studierendenwerke Crous sind Daten
+    von 32.000 Nutzern abgeflossen. Der Cnous stellte den Vorfall am 22.
+    Dezember 2026 fest und machte ihn am 23. Dezember bekannt. Die Daten
+    stammen aus Kassenbelegen der Mensen, auf die über den
+    Onlineverkaufsdienst zugegriffen wurde. Enthalten sind Namen,
+    E-Mail-Adressen und nationale Studierendennummern (INE).
+  en: >-
+    Data of 32,000 users has been taken from the national body of the
+    French student services Crous. Cnous detected the incident on 22
+    December 2026 and announced it on 23 December. The data comes from
+    restaurant receipts that were accessed through the online sales
+    service. It includes names, email addresses and national student
+    numbers (INE).
+disclosedOn: "2026-12-23"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 32000
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die betroffenen Zugangsdaten wurden gesperrt.
+    en: >-
+      The credentials concerned were revoked.
+sources:
+  - title: "Cyberattaque des Crous : les données de 32 000 usagers volées"
+    publisher: "French Breaches"
+    url: https://frenchbreaches.com/alertes/cyberattaque-crous-32000-etudiants-fuite-donnees-restauration-my8x5shor0g92yw86o
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

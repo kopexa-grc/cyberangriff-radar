@@ -1,0 +1,49 @@
+id: 2026-10-28-token-corporation
+organization: token-corporation
+title:
+  de: "Ransomware beim Bauunternehmen Token Corporation"
+  en: "Ransomware at construction company Token Corporation"
+summary:
+  de: >-
+    Das börsennotierte japanische Bauunternehmen Token Corporation wurde am
+    27. Oktober 2026 mit Ransomware angegriffen und machte den Angriff am
+    28. Oktober bekannt. Arbeitsplatzrechner, Virtualisierung und zentrale
+    Datenbanken wurden verschlüsselt, Buchhaltung, Vertrieb und
+    Vertragswesen standen still. Am 10. Dezember verschob das Unternehmen
+    deshalb seinen Quartalsbericht.
+  en: >-
+    Listed Japanese construction company Token Corporation was hit by
+    ransomware on 27 October 2026 and disclosed the attack on 28 October.
+    Workstations, virtualisation and core databases were encrypted, and
+    accounting, sales and contract systems were down. On 10 December the
+    company postponed its quarterly results as a consequence.
+disclosedOn: "2026-10-28"
+occurred:
+  from: "2026-10-27"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Auch ein Teil der Sicherungskopien wurde zerstört. Es gibt Spuren
+      eines Abflusses von Namen, Anschriften, Telefonnummern und
+      Geburtsdaten; die Zahl der Betroffenen ist nicht bekannt.
+    en: >-
+      Some of the backup data was also destroyed. There are traces of a leak
+      of names, addresses, phone numbers and dates of birth; the number of
+      people affected is not known.
+sources:
+  - title: "東建コーポレーションにランサムウェア攻撃、決算発表を延期"
+    publisher: "ScanNetSecurity"
+    url: https://scan.netsecurity.ne.jp/article/2026/12/22/57124.html
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-31"
+  - title: "東建コーポレーションのサイバー攻撃：氏名・住所などの個人情報が流出した形跡（報道）、自分は対象？やること"
+    publisher: "SmartScope"
+    url: https://smartscope.blog/blog/token-corporation-cyberattack-announced-systems-suspended-personal-information-2026/
+    kind: media
+    publishedOn: "2026-11-01"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,58 @@
+id: 2026-06-03-tving
+organization: tving
+title:
+  de: "Nutzerdaten des Streamingdienstes TVING entwendet"
+  en: "User data of streaming service TVING taken"
+summary:
+  de: >-
+    Ein Angreifer drang in die Datenbank des südkoreanischen
+    Streamingdienstes TVING ein und entwendete Nutzerdaten. TVING meldete
+    den Vorfall am 3. Juni 2026 der Datenschutzbehörde. Nach dem
+    Untersuchungsergebnis der Regierung vom 3. September sind 39,54
+    Millionen Konten betroffen, außerdem flossen interne
+    Entwicklungsprojekte mit Quellcode ab.
+  en: >-
+    An attacker broke into the database of South Korean streaming service
+    TVING and took user data. TVING reported the incident to the privacy
+    regulator on 3 June 2026. According to the government's findings of 3
+    September, 39.54 million accounts are affected, and internal development
+    projects containing source code were also taken.
+disclosedOn: "2026-06-03"
+occurred:
+  from: "2026-05"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die 39,54 Millionen sind Konten, nicht Personen. Betroffen sind auch
+      13.235.452 Kennungen (CI), die Personen dienstübergreifend
+      identifizieren. Wegen fehlender Schutzmaßnahmen für diese Kennungen
+      beschloss die Medienaufsicht am 30. Dezember ein Bußgeld von 11,25
+      Millionen Won.
+    en: >-
+      The 39.54 million are accounts, not people. Also affected are
+      13,235,452 identifiers (CI) that identify people across services. On
+      30 December the media regulator imposed a fine of 11.25 million won
+      for missing safeguards for these identifiers.
+sources:
+  - title: "티빙 해킹사고로 CI 정보도 빠져나갔다는데…괜찮을까"
+    publisher: "뉴시스"
+    url: https://www.newsis.com/view/NISX20260604_0003656119
+    kind: media
+    publishedOn: "2026-06-04"
+    accessedOn: "2026-12-31"
+  - title: "티빙 가입자 정보 \"싹 털렸다\"…3954만개 계정"
+    publisher: "머니투데이"
+    url: https://www.mt.co.kr/tech/2026/09/03/2026090315463528764
+    kind: media
+    publishedOn: "2026-09-03"
+    accessedOn: "2026-12-31"
+  - title: "연계정보 1,323만 건 유출 티빙…방미통위, 과태료 1,125만 원 부과"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210616
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

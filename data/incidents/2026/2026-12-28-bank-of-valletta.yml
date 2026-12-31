@@ -25,19 +25,25 @@ summary:
     stipends, according to The Malta Independent. Internet and mobile banking
     and 3D Secure nevertheless remained unavailable.
 disclosedOn: "2026-12-28"
-attackTypes: [data-breach]
+attackTypes: [data-breach, unauthorized-access]
 status: reported
 impact:
   operationsDisrupted: true
   note:
     de: >-
-      Es war die dritte Abschaltung binnen fünf Tagen. Ob die beiden
-      früheren mit dem Vorfall zusammenhängen, sagte die Bank nicht. Welche
-      Daten und wie viele Kunden betroffen sind, ist nicht genannt.
+      Am 31. Dezember erklärte die Bank den Angriff für eingedämmt.
+      PIN-Nummern und Passwörter gehören demnach nicht zu den
+      betroffenen Daten. Wie viele Kunden betroffen sind, wird noch
+      ermittelt, einen Termin für die Rückkehr des Onlinebankings gibt
+      es nicht. In der Weihnachtswoche hatte es zuvor einen DDoS-Angriff
+      gegeben. Ob er zusammenhängt, konnte die Bank nicht sagen.
     en: >-
-      It was the third suspension in five days. The bank did not say whether
-      the two earlier ones were linked to the incident. Which data and how
-      many customers are affected is not stated.
+      On 31 December the bank said the attack had been contained. It
+      said the data affected does not include PIN numbers and passwords.
+      The number of customers affected is still being determined and
+      there is no date for the return of online banking. There had been
+      a DDoS attack earlier in Christmas week. The bank could not say
+      whether it is linked.
 sources:
   - title: "BOV confirms customer data breach as online and mobile banking remain suspended"
     publisher: "Newsbook"
@@ -62,5 +68,11 @@ sources:
     url: https://www.independent.com.mt/articles/2026-12-30/local-news/BOV-making-progress-in-processing-of-payments-after-cyber-attack-6736295847
     kind: media
     publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+  - title: "BOV says no card PIN numbers, passwords compromised, in cyberattack"
+    publisher: "MaltaToday"
+    url: https://www.maltatoday.com.mt/news/national/146596/bov_says_no_card_pin_numbers_passwords_compromised_in_cyberattack
+    kind: media
+    publishedOn: "2026-12-31"
     accessedOn: "2026-12-31"
 reviewedAt: "2026-12-31"

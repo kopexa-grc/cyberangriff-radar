@@ -1,0 +1,43 @@
+id: 2026-12-24-hot-seasoner
+organization: hot-seasoner
+title:
+  de: "Webserver der Restaurantkette Dongdaemun Yupdduk angegriffen"
+  en: "Web server of restaurant chain Dongdaemun Yupdduk attacked"
+summary:
+  de: >-
+    Hot Seasoner, Betreiber der südkoreanischen Restaurantkette Dongdaemun
+    Yupdduk, informierte am 24. Dezember 2026 über einen Angriff auf seinen
+    Webserver. Zwischen dem 10. und 12. Dezember wurden Zugriffe von außen
+    und hochgeladene Schadprogramme festgestellt. Als Ursache nennt das
+    Unternehmen die Schwachstelle NemesIIS (CVE-2026-142748) in Microsoft
+    IIS.
+  en: >-
+    Hot Seasoner, operator of the South Korean restaurant chain Dongdaemun
+    Yupdduk, gave notice on 24 December 2026 of an attack on its web server.
+    External access and uploaded malicious files were found between 10 and
+    12 December. The company names the NemesIIS vulnerability
+    (CVE-2026-142748) in Microsoft IIS as the cause.
+disclosedOn: "2026-12-24"
+occurred:
+  from: "2026-12-10"
+  to: "2026-12-12"
+attackTypes: [unauthorized-access, malware]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Ob Daten abgeflossen sind, wird noch untersucht. Möglich ist es bei
+      Namen, Kontaktdaten, Einwohnernummern, Kontonummern und Passwörtern.
+    en: >-
+      Whether data was leaked is still being investigated. Names, contact
+      details, resident registration numbers, account numbers and passwords
+      may be affected.
+sources:
+  - title: "동대문엽기떡볶이 웹서버 해킹…치명적 IIS 취약점 악용, 주민등록번호 유출 가능성"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210624
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

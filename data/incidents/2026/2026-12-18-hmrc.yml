@@ -1,0 +1,54 @@
+id: 2026-12-18-hmrc
+organization: hmrc
+title:
+  de: "Britische Steuerbehörde HMRC: Kontaktdaten von 8,5 Millionen Menschen 2023 entwendet"
+  en: "UK tax authority HMRC: contact records of 8.5 million people stolen in 2023"
+summary:
+  de: >-
+    Bei der britischen Steuerbehörde HMRC haben Angreifer zwischen dem 1.
+    September und mindestens dem 25. Oktober 2023 Kontaktdaten von rund
+    8,5 Millionen Menschen entwendet. Bekannt wurde das am 18. Dezember
+    2026 durch eine Rüge der Datenschutzaufsicht. Genutzt wurde eine Lücke
+    in Oracle WebLogic (CVE-2017-10271), auf die HMRC im März 2023
+    hingewiesen worden war. Die Datensätze enthielten Namen, Anschriften
+    und das Datum der Kontaktaufnahme.
+  en: >-
+    Attackers took contact records of about 8.5 million people from UK tax
+    authority HMRC between 1 September and at least 25 October 2023. This
+    became public on 18 December 2026 through a reprimand by the data
+    protection regulator. They used a flaw in Oracle WebLogic
+    (CVE-2017-10271) that HMRC had been warned about in March 2023. The
+    records held names, addresses and the dates of contact.
+disclosedOn: "2026-12-18"
+occurred:
+  from: "2023-09-01"
+  to: "2023-10-25"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  peopleAffected: 8500001
+  dataExfiltrated: true
+  note:
+    de: >-
+      HMRC hat die Betroffenen nicht einzeln informiert und will das
+      auch nicht tun. Die Aufsicht stufte die Daten als wenig riskant
+      ein. Steuerkonten wurden laut HMRC nicht erreicht.
+    en: >-
+      HMRC has not informed those affected individually and says it will
+      not. The regulator judged the data to be low risk. According to
+      HMRC, no tax accounts were reached.
+sources:
+  - title: "UK tax collector gambled on delaying 6-year-old patch – and lost 8.5M customer records"
+    publisher: "The Register"
+    url: https://www.theregister.com/public-sector/2026/12/22/uk-tax-collector-gambled-on-delaying-6-year-old-patch-and-lost-85m-customer-records/5317960
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-31"
+  - title: "HMRC denies cover-up after hackers took 8.5 million people's records"
+    publisher: "The Next Web"
+    url: https://thenextweb.com/news/hmrc-hack-8-5-million-records-unpatched-flaw-jenrick-cover-up
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

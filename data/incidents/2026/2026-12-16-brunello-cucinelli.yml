@@ -1,36 +1,49 @@
 id: 2026-12-16-brunello-cucinelli
 organization: brunello-cucinelli
 title:
-  de: "Cyberangriff auf einen Server von Brunello Cucinelli"
-  en: "Cyberattack on a Brunello Cucinelli server"
+  de: "Unternehmensdateien bei Brunello Cucinelli entwendet"
+  en: "Corporate files stolen from Brunello Cucinelli"
 summary:
   de: >-
-    Der italienische Modekonzern Brunello Cucinelli hat am 15. Dezember 2026
-    erste Hinweise auf einen IT-Vorfall an dem Server festgestellt, auf dem
-    seine Investor-Relations-Website liegt. Nach Angaben des Unternehmens,
-    über die Radiocor am 16. Dezember berichtete, lief der Geschäftsbetrieb
-    ohne Unterbrechung weiter. Welche Systeme und Daten betroffen sind, wird
-    untersucht.
+    Der italienische Modekonzern Brunello Cucinelli hat am 15. Dezember
+    2026 erste Hinweise auf einen IT-Vorfall an dem Server festgestellt,
+    auf dem seine Investor-Relations-Website liegt. Nach Angaben des
+    Unternehmens, über die Radiocor am 16. Dezember berichtete, lief der
+    Geschäftsbetrieb ohne Unterbrechung weiter. Welche Systeme und Daten
+    betroffen sind, wird untersucht. Am 31. Dezember bestätigte der
+    Konzern, dass Unternehmensdateien entwendet wurden, vermutlich auch
+    mit Daten von Kunden und Beschäftigten. Am Vortag war eine
+    Lösegeldforderung eingegangen.
   en: >-
-    On 15 December 2026, Italian fashion group Brunello Cucinelli found the
-    first evidence of an IT incident affecting the server that hosts its
-    investor relations website. According to the company, as reported by
-    Radiocor on 16 December, business operations continued without
+    On 15 December 2026, Italian fashion group Brunello Cucinelli found
+    the first evidence of an IT incident affecting the server that hosts
+    its investor relations website. According to the company, as reported
+    by Radiocor on 16 December, business operations continued without
     interruption. It is investigating which systems and data are affected.
+    On 31 December the group confirmed that corporate files had been
+    stolen, probably including data of customers and employees. A ransom
+    demand had been received the day before.
 disclosedOn: "2026-12-16"
-attackTypes: [unauthorized-access]
+attackTypes: [data-breach, unauthorized-access]
 status: reported
 impact:
+  dataExfiltrated: true
   operationsDisrupted: false
   note:
     de: >-
-      Eine Gruppe namens Emperador behauptet, Daten entwendet zu haben, und
-      stellte eine Geldforderung. Das Unternehmen prüft diese Angaben; die
-      Zuordnung ist nicht bestätigt.
+      Ob der Diebstahl der Unternehmensdateien mit dem Vorfall vom 15.
+      Dezember zusammenhängt, wird untersucht. Zu diesem hatte das
+      Unternehmen am 21. Dezember den Abfluss von Daten von Kunden,
+      Bewerbern und Abonnenten bestätigt. Eine Gruppe namens Emperador
+      hatte sich zu dem früheren Vorfall bekannt; die Zuordnung ist
+      nicht bestätigt.
     en: >-
-      A group calling itself Emperador claims to have stolen data and made a
-      financial demand. The company is checking these claims; the
-      attribution is not confirmed.
+      Whether the theft of the corporate files is linked to the incident
+      of 15 December is under investigation. For that incident, the
+      company had confirmed on 21 December that data of customers,
+      applicants and subscribers was taken. A group calling itself
+      Emperador had claimed the earlier incident; the attribution is not
+      confirmed.
 sources:
   - title: "Brunello Cucinelli: da attacco cyber nessun impatto su operativita' aziendale"
     publisher: "Borsa Italiana (Il Sole 24 Ore Radiocor)"
@@ -38,4 +51,10 @@ sources:
     kind: media
     publishedOn: "2026-12-16"
     accessedOn: "2026-12-27"
-reviewedAt: "2026-12-27"
+  - title: "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand"
+    publisher: "The Record"
+    url: https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"
