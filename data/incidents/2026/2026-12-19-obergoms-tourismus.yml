@@ -1,0 +1,43 @@
+id: 2026-12-19-obergoms-tourismus
+organization: obergoms-tourismus
+title:
+  de: "Betrugsnachrichten an Gäste von Obergoms Tourismus nach Vorfall bei Feratel"
+  en: "Fraudulent messages to guests of Obergoms Tourismus after incident at Feratel"
+summary:
+  de: >-
+    Obergoms Tourismus arbeitet mit der Buchungssoftware von Feratel,
+    auf deren Systeme Unbekannte im Dezember 2026 zugriffen. Laut Blick
+    vom 19. Dezember meldete die Organisation ihren Vermietern
+    zahlreiche Hinweise auf betrügerische Buchungsbestätigungen, die
+    Gäste per WhatsApp erhielten.
+  en: >-
+    Obergoms Tourismus uses the booking software of Feratel, whose
+    systems were accessed by unknown parties in December 2026. According
+    to Blick of 19 December, the organization told its landlords of
+    numerous reports of fraudulent booking confirmations that guests had
+    received via WhatsApp.
+disclosedOn: "2026-12-19"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Welche und wie viele Gäste betroffen sind, wusste Obergoms
+      Tourismus laut Blick nicht. Feratel muss demnach davon ausgehen,
+      dass Buchungsdaten abgeflossen sind.
+    en: >-
+      According to Blick, Obergoms Tourismus did not know which or how
+      many guests are affected. According to the report, Feratel must
+      assume that booking data was taken.
+related:
+  - organization: feratel
+    role: supplier
+sources:
+  - title: "Buchungsplattform von Feratel gehackt: Touristiker im Cyber-Stress"
+    publisher: "Blick"
+    url: https://www.blick.ch/wirtschaft/buchungsplattform-von-feratel-gehackt-touristiker-im-cyber-stress/4nq15f5
+    kind: media
+    publishedOn: "2026-12-19"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,43 @@
+id: 2026-12-01-ams-oesterreich
+organization: ams-oesterreich
+title:
+  de: "Mobilnummern aus einer AMS-Umfrage bei einem SMS-Dienstleister betroffen"
+  en: "Mobile numbers from an AMS survey affected at an SMS provider"
+summary:
+  de: >-
+    Das Arbeitsmarktservice Österreich informierte am 1. Dezember 2026
+    über einen Sicherheitsvorfall bei einem externen Dienstleister.
+    Dieser verschickte die SMS-Einladungen zur Zufriedenheitsbefragung
+    der Berufsinformationszentren. Das AMS kann nicht ausschließen, dass
+    Unbefugte auf Mobiltelefonnummern und die verschickten SMS
+    zugegriffen haben. Namen, Adressen, Kontodaten und Antworten aus der
+    Befragung sind nicht betroffen. Der Vorfall wurde der
+    Datenschutzbehörde gemeldet, der Vertrag mit dem Dienstleister
+    beendet.
+  en: >-
+    On 1 December 2026 the Austrian public employment service AMS
+    disclosed a security incident at an external service provider. The
+    provider sent the text message invitations to the satisfaction
+    survey of the career information centres. AMS cannot rule out that
+    unauthorized parties accessed mobile phone numbers and the text
+    messages sent. Names, addresses, account data and survey answers are
+    not affected. The incident was reported to the data protection
+    authority and the contract with the provider was ended.
+disclosedOn: "2026-12-01"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Das AMS nennt den Dienstleister nicht.
+    en: >-
+      AMS does not name the service provider.
+sources:
+  - title: "Information zu einem Sicherheitsvorfall bei einem SMS-Dienstleister"
+    publisher: "Arbeitsmarktservice Österreich"
+    url: https://www.ams.at/regionen/osterreichweit/news/2026/12/sicherheitsvorfallsms
+    kind: organization
+    publishedOn: "2026-12-01"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

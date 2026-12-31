@@ -1,0 +1,56 @@
+id: 2026-12-17-kleinwalsertal-tourismus
+organization: kleinwalsertal-tourismus
+title:
+  de: "Buchungsdaten im Kleinwalsertal beim Dienstleister Feratel betroffen"
+  en: "Booking data in the Kleinwalsertal affected at service provider Feratel"
+summary:
+  de: >-
+    Kleinwalsertal Tourismus informierte vom 17. bis 19. Dezember 2026
+    Gäste, deren Buchung von einem Sicherheitsvorfall beim
+    Buchungsdienstleister Feratel betroffen sein kann. Unbekannte
+    nutzten eine Sicherheitslücke in einer Serversoftware aus und
+    griffen auf Buchungsdaten zu. Betroffen sind laut Feratel etwa
+    Unterkunft, Reisedaten, Buchungsnummer, Reisepreis und
+    Zahlungsstatus. Kleinwalsertal Tourismus geht davon aus, dass auch
+    Namen und Kontaktdaten betroffen sind. Der Vorfall wurde am 15.
+    Dezember der österreichischen Datenschutzbehörde gemeldet.
+  en: >-
+    From 17 to 19 December 2026, Kleinwalsertal Tourismus informed
+    guests whose bookings may be affected by a security incident at the
+    booking service provider Feratel. Unknown parties exploited a
+    vulnerability in server software and accessed booking data.
+    According to Feratel, this includes accommodation, travel dates,
+    booking number, price and payment status. Kleinwalsertal Tourismus
+    assumes that names and contact details are affected as well. The
+    incident was reported to the Austrian data protection authority on
+    15 December.
+disclosedOn: "2026-12-17"
+occurred:
+  from: "2026-12-05"
+  to: "2026-12-16"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Nach Auskunft von Feratel sind Buchungen mit Reisedatum bis 2029
+      potenziell betroffen, auch stornierte. Der Zeitraum 5. bis 16.
+      Dezember bezeichnet, wie lange die Sicherheitslücke bestand.
+      Kreditkarten- und Bankdaten sind laut Feratel nicht betroffen.
+    en: >-
+      According to Feratel, bookings with travel dates up to 2029 are
+      potentially affected, including cancelled ones. The period of 5
+      to 16 December describes how long the vulnerability existed.
+      According to Feratel, credit card and bank data are not
+      affected.
+related:
+  - organization: feratel
+    role: supplier
+sources:
+  - title: "Sicherheitshinweis zu Ihrer Buchung"
+    publisher: "Kleinwalsertal Tourismus"
+    url: https://www.kleinwalsertal.com/de/sicherheitshinweis
+    kind: organization
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

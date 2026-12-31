@@ -1,0 +1,47 @@
+id: 2026-12-22-stadt-bludenz
+organization: stadt-bludenz
+title:
+  de: "Gästedaten der Stadt Bludenz beim Dienstleister Feratel betroffen"
+  en: "Guest data of the town of Bludenz affected at service provider Feratel"
+summary:
+  de: >-
+    Die Vorarlberger Stadt Bludenz meldete am 22. Dezember 2026 einen
+    Sicherheitsvorfall beim Softwareanbieter Feratel, über den
+    Unterkünfte in Bludenz gebucht und verwaltet werden. Dabei sind nach
+    Angaben der Stadt wahrscheinlich Buchungsdaten von Gästen
+    abgeflossen, etwa Name, Kontaktdaten und Angaben zum Aufenthalt.
+    Kreditkarten- und Bankdaten sind nach dem Stand der Mitteilung nicht
+    betroffen. Gäste erhalten gefälschte Nachrichten, vor allem über
+    WhatsApp, die zum Teil korrekte Buchungsangaben enthalten. Der
+    Vorfall wurde der Datenschutzbehörde gemeldet.
+  en: >-
+    The town of Bludenz in the Austrian state of Vorarlberg reported on
+    22 December 2026 a security incident at the software provider
+    Feratel, through which accommodation in Bludenz is booked and
+    managed. According to its notice, booking data of guests was
+    probably taken, such as names, contact details and information on
+    the stay. As of the notice, credit card and bank data are not
+    affected. Guests are receiving fake messages, mainly via WhatsApp,
+    some of which contain correct booking details. The incident was
+    reported to the data protection authority.
+disclosedOn: "2026-12-22"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Wie viele Gäste betroffen sind, nennt die Stadt nicht.
+    en: >-
+      The town does not state how many guests are affected.
+related:
+  - organization: feratel
+    role: supplier
+sources:
+  - title: "Achtung vor gefälschten Buchungsnachrichten"
+    publisher: "Stadt Bludenz"
+    url: https://www.bludenz.at/stadt-bludenz/aktuelles-presse/detail/achtung-vor-gefaelschten-buchungsnachrichten
+    kind: organization
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,37 @@
+id: 2026-12-17-restaurant-nr-22-basel
+organization: restaurant-nr-22-basel
+title:
+  de: "Reservationen des Restaurants Nr. 22 beim Anbieter Aleno betroffen"
+  en: "Reservations of Restaurant Nr. 22 affected at the provider Aleno"
+summary:
+  de: >-
+    Beim Basler Restaurant Nr. 22 sind nach eigenen Angaben 300
+    Reservationen vom Angriff auf den Reservationsanbieter Aleno
+    betroffen. Das berichtete die Basler Zeitung am 17. Dezember 2026.
+    Das Restaurant schreibt alle Kunden an.
+  en: >-
+    The Basel restaurant Nr. 22 says that 300 of its reservations are
+    affected by the attack on the reservation provider Aleno. Basler
+    Zeitung reported this on 17 December 2026. The restaurant is writing
+    to all customers.
+disclosedOn: "2026-12-17"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl bezeichnet Reservationen, nicht Personen.
+    en: >-
+      The figure refers to reservations, not to people.
+related:
+  - organization: aleno
+    role: supplier
+sources:
+  - title: "Aleno-Hack: Basler Restaurants melden gefälschte Reservationen"
+    publisher: "Basler Zeitung"
+    url: https://www.bazonline.ch/aleno-hack-basler-restaurants-melden-gefaelschte-reservationen-356028852328
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

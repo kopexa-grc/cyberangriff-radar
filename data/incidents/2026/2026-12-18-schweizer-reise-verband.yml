@@ -1,0 +1,39 @@
+id: 2026-12-18-schweizer-reise-verband
+organization: schweizer-reise-verband
+title:
+  de: "Anmeldedaten des Schweizer Reise-Verbands bei Fairgate abgerufen"
+  en: "Registration data of Schweizer Reise-Verband retrieved at Fairgate"
+summary:
+  de: >-
+    Der Schweizer Reise-Verband informierte seine Mitglieder laut
+    Travelnews am 18. Dezember 2026 über einen Sicherheitsvorfall bei
+    Fairgate, dessen Software er für Anmeldungen zu Veranstaltungen und
+    Webinaren nutzt. Unbefugte Dritte konnten Anmeldedaten automatisiert
+    abrufen. Betroffen sind Mobiltelefonnummern und E-Mail-Adressen,
+    nicht aber Passwörter und Zahlungsdaten. Der Verband warnt vor
+    betrügerischen WhatsApp-Nachrichten.
+  en: >-
+    According to Travelnews, Schweizer Reise-Verband informed its
+    members on 18 December 2026 about a security incident at Fairgate,
+    whose software it uses for registrations for events and webinars.
+    Unauthorized third parties were able to retrieve registration data
+    automatically. Mobile phone numbers and email addresses are
+    affected, but not passwords or payment data. The association warns
+    of fraudulent WhatsApp messages.
+disclosedOn: "2026-12-18"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+related:
+  - organization: fairgate
+    role: supplier
+sources:
+  - title: "Phishing-Fälle weiten sich im Reisegeschäft aus"
+    publisher: "Travelnews"
+    url: https://www.travelnews.ch/here-and-there/33545-phishing-faelle-weiten-sich-im-reisegeschaeft-aus.html
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

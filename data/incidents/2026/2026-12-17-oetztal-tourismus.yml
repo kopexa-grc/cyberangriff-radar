@@ -27,6 +27,16 @@ occurred:
 attackTypes: [data-breach, unauthorized-access]
 vector: third-party
 status: reported
+impact:
+  note:
+    de: >-
+      Feratel korrigierte den Zeitraum laut Montafon Tourismus am 30.
+      Dezember: Die Sicherheitslücke bestand demnach vom 5. bis 16.
+      Dezember 2026.
+    en: >-
+      According to Montafon Tourismus, Feratel corrected the period on
+      30 December: the vulnerability existed from 5 to 16 December
+      2026.
 related:
   - organization: feratel
     role: supplier
@@ -37,4 +47,9 @@ sources:
     kind: media
     publishedOn: "2026-12-17"
     accessedOn: "2026-12-25"
-reviewedAt: "2026-12-25"
+  - title: "Sicherheitshinweis zu Buchungen im Montafon"
+    publisher: "Montafon Tourismus"
+    url: https://www.montafon.at/de/impressum-datenschutz/sicherheitshinweis
+    kind: related-party
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

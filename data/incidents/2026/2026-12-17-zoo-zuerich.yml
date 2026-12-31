@@ -1,0 +1,52 @@
+id: 2026-12-17-zoo-zuerich
+organization: zoo-zuerich
+title:
+  de: "Gästedaten des Zoos Zürich beim Anbieter Aleno betroffen"
+  en: "Guest data of Zoo Zürich affected at the provider Aleno"
+summary:
+  de: >-
+    Der Zoo Zürich informierte Gäste nach einem Bericht von 20 Minuten
+    vom 17. Dezember 2026 über den Angriff auf den Reservationsanbieter
+    Aleno. Der Zoo geht davon aus, dass Namen und Kontaktdaten in
+    unbefugte Hände gelangt sind. Laut Blick geht es um rund 14.000
+    E-Mail-Adressen. Eintrittstickets des Zoos sind nicht betroffen.
+  en: >-
+    According to a report by 20 Minuten of 17 December 2026, Zoo Zürich
+    informed guests about the attack on the reservation provider Aleno.
+    The zoo assumes that names and contact data have fallen into
+    unauthorized hands. According to Blick, around 14,000 email
+    addresses are involved. Admission tickets of the zoo are not
+    affected.
+disclosedOn: "2026-12-17"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von rund 14.000 E-Mail-Adressen ist gerundet.
+    en: >-
+      The figure of around 14,000 email addresses is rounded.
+related:
+  - organization: aleno
+    role: supplier
+sources:
+  - title: "Cyberangriffe: SBB-Portal «Kundenstimme» von Sicherheitsvorfall betroffen"
+    publisher: "20 Minuten"
+    url: https://www.20min.ch/story/cyberangriffe-weltweit-schweiz-unternehmen-datenklau-liveticker-103663215
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2026-12-31"
+  - title: "Der Zoo Zürich, das «Dolder Grand» und die «Kronenhalle» sind von einer Cyberattacke betroffen – Kundendaten sind abgeflossen"
+    publisher: "NZZ"
+    url: https://www.nzz.ch/zuerich/cyberangriff-dolder-grand-und-kronenhalle-betroffen-ld.10095349
+    kind: media
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-31"
+  - title: "Zoo Zürich: Hack bei Aleno gefährdet Besucherdaten"
+    publisher: "Blick"
+    url: https://www.blick.ch/wirtschaft/zoo-zuerich-hack-bei-aleno-gefaehrdet-besucherdaten/s6e0f97
+    kind: media
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

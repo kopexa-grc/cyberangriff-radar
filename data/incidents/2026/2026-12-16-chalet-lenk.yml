@@ -1,0 +1,45 @@
+id: 2026-12-16-chalet-lenk
+organization: chalet-lenk
+title:
+  de: "Gästedaten von Chalet Lenk beim Anbieter Aleno betroffen"
+  en: "Guest data of Chalet Lenk affected at the provider Aleno"
+summary:
+  de: >-
+    Das Restaurant Chalet Lenk teilt mit, dass es bei Aleno, dem
+    Anbieter seines Reservationsprogramms, einen Datenabgriff gab. Nach
+    Angaben von Aleno und von bereits betroffenen Kunden wurden dabei
+    auch Gästedaten des Chalet Lenk abgegriffen. Gäste erhielten
+    gefälschte Nachrichten per E-Mail und WhatsApp.
+  en: >-
+    The restaurant Chalet Lenk states that data was taken at Aleno, the
+    provider of its reservation software. According to Aleno and to
+    customers already affected, guest data of Chalet Lenk was also
+    taken. Guests received fake messages by email and WhatsApp.
+disclosedOn: "2026-12-16"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung ist undatiert; als Datum erfasst ist der 16.
+      Dezember 2026, den FM CyberSecurity in seiner Liste nennt.
+    en: >-
+      The notice is undated; the date recorded is 16 December 2026,
+      which FM CyberSecurity gives in its list.
+related:
+  - organization: aleno
+    role: supplier
+sources:
+  - title: "Wichtiger Hinweis"
+    publisher: "Chalet Lenk"
+    url: https://www.chaletlenk.ch/
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Cyberattacks in Switzerland: figures and list of attacks"
+    publisher: "FM CyberSecurity"
+    url: https://fmcybersecurity.com/en/insights/attacks/switzerland/
+    kind: researcher
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

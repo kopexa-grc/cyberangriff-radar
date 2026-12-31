@@ -1,0 +1,50 @@
+id: 2026-12-15-skischule-bettmeralp
+organization: skischule-bettmeralp
+title:
+  de: "Gästedaten der Skischule Bettmeralp abgegriffen"
+  en: "Guest data of the Bettmeralp ski school taken"
+summary:
+  de: >-
+    Die Schweizer Ski- und Snowboardschule Bettmeralp teilt mit, dass
+    ihr Softwareanbieter Opfer eines Angriffs wurde. Dabei wurden
+    Kontakt- und Buchungsdaten von Gästen abgegriffen. Zahlungsdaten
+    sind nach Angaben der Skischule nicht betroffen. Gäste erhielten
+    gefälschte WhatsApp-Nachrichten zu ihrer Buchung. Die
+    Datenschutzbehörde wurde informiert.
+  en: >-
+    The Swiss ski and snowboard school Bettmeralp states that its
+    software provider was the victim of an attack. Contact and booking
+    data of guests was taken. According to the ski school, no payment
+    data is affected. Guests received fake WhatsApp messages about their
+    booking. The data protection authority has been informed.
+disclosedOn: "2026-12-15"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Mitteilung trägt kein Datum; die Datei wurde am 15. Dezember
+      2026 erstellt. SkiNachrichten berichtete an diesem Tag über
+      Warnungen Schweizer Skischulen, ohne deren Namen zu nennen.
+    en: >-
+      The notice bears no date; the file was created on 15 December
+      2026. On that day SkiNachrichten reported on warnings by Swiss
+      ski schools without naming them.
+related:
+  - organization: waldhart-software
+    role: supplier
+sources:
+  - title: "Wichtiger Sicherheitshinweis zu Ihrer Buchung bei unserer Skischule"
+    publisher: "Skischule Bettmeralp"
+    url: https://www.schneesportbettmeralp.ch/fileadmin/user_upload/news/Kundeninfo_Databreach_Waldhart.pdf
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Skischulen warnen Gäste nach Hackerangriff: „Bitte klickt auf keinen Link“"
+    publisher: "SkiNachrichten"
+    url: https://skinachrichten.de/skischulen-warnen-gaeste-nach-hackerangriff/
+    kind: media
+    publishedOn: "2026-12-15"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

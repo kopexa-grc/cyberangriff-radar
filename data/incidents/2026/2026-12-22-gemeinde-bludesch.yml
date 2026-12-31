@@ -1,0 +1,45 @@
+id: 2026-12-22-gemeinde-bludesch
+organization: gemeinde-bludesch
+title:
+  de: "Gästedaten der Gemeinde Bludesch beim Dienstleister Feratel betroffen"
+  en: "Guest data of the municipality of Bludesch affected at service provider Feratel"
+summary:
+  de: >-
+    Die Vorarlberger Gemeinde Bludesch meldete am 22. Dezember 2026
+    einen Sicherheitsvorfall beim Softwareanbieter Feratel, über den in
+    Bludesch das Gästemeldewesen abgewickelt wird. Dabei sind nach
+    Angaben der Gemeinde möglicherweise Buchungsdaten von Gästen
+    abgeflossen, etwa Name, Kontaktdaten und Angaben zum Aufenthalt.
+    Kreditkarten- und Bankdaten sind nach dem Stand der Mitteilung nicht
+    betroffen. Gäste erhalten gefälschte Nachrichten, vor allem über
+    WhatsApp, die zum Teil korrekte Buchungsangaben enthalten.
+  en: >-
+    The municipality of Bludesch in the Austrian state of Vorarlberg
+    reported on 22 December 2026 a security incident at the software
+    provider Feratel, which is used for guest registration in Bludesch.
+    According to its notice, booking data of guests was possibly taken,
+    such as names, contact details and information on the stay. As of
+    the notice, credit card and bank data are not affected. Guests are
+    receiving fake messages, mainly via WhatsApp, some of which contain
+    correct booking details.
+disclosedOn: "2026-12-22"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Wie viele Gäste betroffen sind, nennt die Gemeinde nicht.
+    en: >-
+      The municipality does not state how many guests are affected.
+related:
+  - organization: feratel
+    role: supplier
+sources:
+  - title: "Aktuelle Meldungen"
+    publisher: "Gemeinde Bludesch"
+    url: https://bludesch.at/aktuelles/aktuelle-meldungen/
+    kind: organization
+    publishedOn: "2026-12-22"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

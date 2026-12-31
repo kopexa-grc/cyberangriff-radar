@@ -1,0 +1,58 @@
+id: 2026-12-14-bitpanda
+organization: bitpanda
+title:
+  de: "Unbefugte Überweisung aus einer Kaspa-Wallet von Bitpanda"
+  en: "Unauthorized transfer from a Bitpanda Kaspa wallet"
+summary:
+  de: >-
+    Aus einer Wallet des Wiener Kryptohändlers Bitpanda wurden am 12.
+    Dezember 2026 Kaspa-Token ohne Berechtigung überwiesen. Das teilte
+    das Unternehmen am 14. Dezember mit. Ausgenutzt wurde eine
+    Schwachstelle in der Kaspa-App von Ledger, die am Vortag bekannt
+    geworden war. Ein Dritter gibt an, die Token zum Schutz verschoben
+    zu haben und sie zurückgeben zu wollen. Bitpanda schrieb den Kunden
+    ihre Guthaben gut. Die eigenen Systeme wurden nach Angaben des
+    Unternehmens nicht kompromittiert, Kundendaten sind nicht betroffen.
+  en: >-
+    On 12 December 2026, Kaspa tokens were transferred without
+    authorization from a wallet of the Vienna crypto trading platform
+    Bitpanda. The company announced this on 14 December. A vulnerability
+    in Ledger's Kaspa app, which had become known the day before, was
+    exploited. A third party says it moved the tokens to protect them
+    and intends to return them. Bitpanda credited customers with their
+    balances. According to the company, its own systems were not
+    compromised and no customer data is affected.
+disclosedOn: "2026-12-14"
+occurred:
+  from: "2026-12-12"
+attackTypes: [other]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: false
+  note:
+    de: >-
+      Trending Topics beziffert den Wert auf 33 Millionen Euro;
+      Bitpanda nennt keinen Betrag. Ein endgültiger Schaden steht
+      wegen der angekündigten Rückgabe nicht fest.
+    en: >-
+      Trending Topics puts the value at 33 million euros; Bitpanda
+      gives no amount. Because of the announced return, a final loss
+      has not been established.
+related:
+  - organization: ledger
+    role: supplier
+sources:
+  - title: "Information on an unauthorised transfer from a Bitpanda Kaspa wallet"
+    publisher: "Bitpanda"
+    url: https://blog.bitpanda.com/en/information-on-an-unauthorised-transfer-from-a-bitpanda-kaspa-wallet
+    kind: organization
+    publishedOn: "2026-12-14"
+    accessedOn: "2026-12-31"
+  - title: "Ledger-Bug: Kaspa-Token im Wert von 33 Mio. Euro aus Bitpanda-Wallet abgezogen"
+    publisher: "Trending Topics"
+    url: https://www.trendingtopics.eu/bitpanda-kaspa-ledger-bug/
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

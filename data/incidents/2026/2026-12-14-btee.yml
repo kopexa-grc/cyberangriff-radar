@@ -1,0 +1,51 @@
+id: 2026-12-14-btee
+organization: btee
+title:
+  de: "Angriff auf den Entwickler der Flughafen-App AWHM von BTEE"
+  en: "Attack on the developer of BTEE's airport app AWHM"
+summary:
+  de: >-
+    Die Schweizer BTEE SA teilte am 14. Dezember 2026 mit, dass ihre
+    Anwendung AWHM, mit der Flughäfen Kollisionen mit Tieren erfassen
+    und auswerten, Ziel eines Cyberangriffs war. Das berichtet Aéroport
+    le mag. Der Angriff traf die Infrastruktur des externen
+    Dienstleisters, der die Anwendung entwickelt und hostet. Die eigenen
+    Systeme waren nach Angaben von BTEE nicht betroffen. Die Anwendung
+    enthält demnach berufliche Kontaktdaten der Nutzer, aber keine
+    Finanzdaten. Sie wurde nach etwas mehr als 24 Stunden Arbeit
+    wiederhergestellt.
+  en: >-
+    The Swiss company BTEE SA announced on 14 December 2026 that its
+    application AWHM, which airports use to record and analyse wildlife
+    collisions, had been the target of a cyberattack. This was reported
+    by Aéroport le mag. The attack hit the infrastructure of the
+    external service provider that develops and hosts the application.
+    BTEE says its own systems were not affected. According to the
+    company, the application contains professional contact details of
+    its users but no financial data. It was restored after a little more
+    than 24 hours of work.
+disclosedOn: "2026-12-14"
+attackTypes: [unauthorized-access, supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      BTEE hat ein Verfahren für eine Strafanzeige eingeleitet und den
+      Vorfall dem Bundesamt für Cybersicherheit gemeldet. Die
+      Flugsicherheit war nach Angaben des Unternehmens nicht
+      beeinträchtigt. Ob Daten abflossen, sagt der Bericht nicht.
+    en: >-
+      BTEE has started the process of filing a criminal complaint and
+      reported the incident to the Federal Office for Cybersecurity.
+      According to the company, aviation safety was not affected. The
+      report does not say whether data was taken.
+sources:
+  - title: "Cyberattaque : l’application de gestion du risque animalier AWHM rétablie"
+    publisher: "Aéroport le mag"
+    url: https://aeroportlemag.net/2026/12/16/cyberattaque-lapplication-de-gestion-du-risque-animalier-awhm-retablie/
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

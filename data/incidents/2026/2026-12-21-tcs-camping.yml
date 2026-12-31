@@ -1,0 +1,47 @@
+id: 2026-12-21-tcs-camping
+organization: tcs-camping
+title:
+  de: "Daten von rund 14.000 Kunden von TCS Camping bei einem Zulieferer betroffen"
+  en: "Data of around 14,000 TCS Camping customers affected at a supplier"
+summary:
+  de: >-
+    TCS Camping bestätigte am 21. Dezember 2026 gegenüber Blick einen
+    erneuten Cyberangriff, diesmal bei einem Lieferanten des
+    Buchungsanbieters Camping.care. Betroffen sind rund 14.000 Kunden,
+    die laut TCS bereits informiert wurden. Kreditkartennummern wurden
+    nach Angaben des TCS nicht entwendet, das Leck ist geschlossen. Ein
+    Kunde erhielt eine betrügerische WhatsApp-Nachricht zu seiner
+    Buchung.
+  en: >-
+    On 21 December 2026, TCS Camping confirmed to Blick another
+    cyberattack, this time at a supplier of the booking provider
+    Camping.care. Around 14,000 customers are affected and, according to
+    TCS, have already been informed. TCS says that no credit card
+    numbers were stolen and that the leak has been closed. One customer
+    received a fraudulent WhatsApp message about his booking.
+disclosedOn: "2026-12-21"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl von rund 14.000 ist gerundet. Der Name des Lieferanten
+      wird nicht genannt. Ein erster Vorfall bei Camping.care wurde im
+      Oktober 2026 bekannt.
+    en: >-
+      The figure of around 14,000 is rounded. The supplier is not
+      named. A first incident at Camping.care became known in October
+      2026.
+related:
+  - organization: camping-care
+    role: supplier
+sources:
+  - title: "TCS Camping: Neuer Datenklau betrifft 14'000 Kunden"
+    publisher: "Blick"
+    url: https://www.blick.ch/schweiz/tcs-camping-neuer-datenklau-betrifft-14000-kunden/3lm7n8c
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

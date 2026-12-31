@@ -5,39 +5,37 @@ title:
   en: Theft of customer data via an online service
 summary:
   de: >-
-    Die Services industriels de Genève (SIG) wurden nach Angaben der
-    Nachrichtenagentur Keystone-ATS vom 17. Dezember 2026 Opfer eines
-    Diebstahls von Kundendaten über einen Online-Service. Nach Angaben des
-    Unternehmens wurden Kunden- und Vertragsnummern, Post- und
-    E-Mail-Adressen, Namen und Telefonnummern entwendet, Bankdaten und
-    Passwörter nicht. Das Unternehmen sperrte den Zugang, schaltete das
-    Formular vorübergehend ab und informierte die betroffenen Kunden per
-    E-Mail. Ein betrügerischer Gebrauch der Daten wurde bislang nicht
-    festgestellt.
+    Den Services industriels de Genève (SIG) wurden am 16. Dezember 2026
+    über einen Online-Service Daten von Privatkunden gestohlen.
+    Betroffen sind nach Angaben des Unternehmens vor allem Kunden- und
+    Vertragsnummern, Post- und E-Mail-Adressen, Namen und
+    Telefonnummern, nicht aber Bankdaten und Passwörter. SIG sperrte den
+    Zugang, schaltete das Formular vorübergehend ab und informierte die
+    betroffenen Kunden per E-Mail. Ein betrügerischer Gebrauch der Daten
+    wurde bislang nicht festgestellt.
   en: >-
-    According to a Keystone-ATS report of 17 December 2026, Services
-    industriels de Genève (SIG) fell victim to the theft of customer data via
-    an online service. According to the company, customer and contract
-    numbers, postal and email addresses, names and phone numbers were stolen,
-    but no bank details or passwords. The company blocked access, temporarily
+    On 16 December 2026, data of private customers was stolen from
+    Services industriels de Genève (SIG) via an online service.
+    According to the company, mainly customer and contract numbers,
+    postal and email addresses, names and phone numbers are affected,
+    but no bank details or passwords. SIG blocked access, temporarily
     disabled the form and informed the affected customers by email. No
     fraudulent use of the data has been detected so far.
 disclosedOn: "2026-12-17"
+occurred:
+  from: "2026-12-16"
 attackTypes: [data-breach]
-status: reported
+status: confirmed
 impact:
+  peopleAffected: 13130
   dataExfiltrated: true
   note:
     de: >-
-      Die Zahl der betroffenen Kunden nennen die Quellen nicht. Die Angaben
-      des Unternehmens stammen aus Berichten von Keystone-ATS bzw.
-      Keystone-SDA; eine Mitteilung des Unternehmens selbst war nicht
-      abrufbar. Der genaue Tag des Vorfalls ist nicht belegt.
+      SIG spricht von mehreren Tausend Privatkunden; die Zahl von
+      13.130 stammt aus einem Bericht von Nau.ch.
     en: >-
-      The sources do not state the number of affected customers. The
-      company's statements come from Keystone-ATS and Keystone-SDA reports; a
-      statement by the company itself could not be accessed. The exact day of
-      the incident is not documented.
+      SIG speaks of several thousand private customers; the figure of
+      13,130 comes from a report by Nau.ch.
 sources:
   - title: "Genève: les SIG victimes d'un vol de données de clients"
     publisher: La Télé (Keystone-ATS)
@@ -51,4 +49,20 @@ sources:
     kind: media
     publishedOn: "2026-12-18"
     accessedOn: "2026-12-20"
-reviewedAt: "2026-12-20"
+  - title: "Vol de données clients particuliers"
+    publisher: "SIG"
+    url: https://ww2.sig-ge.ch/actualites/vol-de-donnees-clients-particuliers
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Vol de données clients"
+    publisher: "SIG"
+    url: https://ww2.sig-ge.ch/vol-donnees
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Hier haben Hacker bisher überall zugeschlagen"
+    publisher: "Nau.ch"
+    url: https://www.nau.ch/news/schweiz/hier-haben-hacker-bisher-uberall-zugeschlagen-67219276
+    kind: media
+    publishedOn: "2026-12-25"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

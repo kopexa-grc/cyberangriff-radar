@@ -1,0 +1,52 @@
+id: 2026-12-18-fairgate
+organization: fairgate
+title:
+  de: "Anmeldedaten über Sicherheitslücke bei Fairgate abgerufen"
+  en: "Registration data retrieved via a security flaw at Fairgate"
+summary:
+  de: >-
+    Beim Schweizer Anbieter von Vereinssoftware Fairgate wurde eine
+    Sicherheitslücke bei Online-Anmeldungen zu öffentlichen
+    Veranstaltungen ausgenutzt. Das teilten die Kunden Sport Union
+    Schweiz und Schweizer Reise-Verband am 18. Dezember 2026 mit.
+    Unbefugte konnten auf Personendaten, E-Mail-Adressen und
+    Mobiltelefonnummern aus den Anmeldungen zugreifen. Passwörter und
+    Zahlungsdaten waren demnach nicht betroffen. Laut Sport Union
+    Schweiz ist die Lücke behoben.
+  en: >-
+    A security flaw in online registrations for public events was
+    exploited at the Swiss club software provider Fairgate. Its
+    customers Sport Union Schweiz and Schweizer Reise-Verband disclosed
+    this on 18 December 2026. Unauthorized parties were able to access
+    personal data, email addresses and mobile phone numbers from the
+    registrations. Passwords and payment data were not affected,
+    according to them. Sport Union Schweiz says the flaw has been fixed.
+disclosedOn: "2026-12-18"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Eine eigene Mitteilung von Fairgate lag nicht vor.
+    en: >-
+      No notice by Fairgate itself was available.
+related:
+  - organization: sport-union-schweiz
+    role: customer
+  - organization: schweizer-reise-verband
+    role: customer
+sources:
+  - title: "Datenschutzvorfall bei Fairgate"
+    publisher: "Sport Union Schweiz"
+    url: https://sportunionschweiz.ch/index.php/home/detailview/article/146637/eyJlIjoiMjU1OTQ2IiwiaSI6MH0=
+    kind: related-party
+    publishedOn: "2026-12-18"
+    accessedOn: "2026-12-31"
+  - title: "Phishing-Fälle weiten sich im Reisegeschäft aus"
+    publisher: "Travelnews"
+    url: https://www.travelnews.ch/here-and-there/33545-phishing-faelle-weiten-sich-im-reisegeschaeft-aus.html
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

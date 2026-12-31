@@ -1,0 +1,47 @@
+id: 2026-12-13-bettmerhof
+organization: bettmerhof
+title:
+  de: "Buchungsdaten des Hotels Bettmerhof bei feratel betroffen"
+  en: "Booking data of Hotel Bettmerhof affected at feratel"
+summary:
+  de: >-
+    Das Hotel Bettmerhof auf der Bettmeralp informiert seine Gäste über
+    einen Sicherheitsvorfall beim Buchungssystemanbieter feratel. Nach
+    aktuellem Kenntnisstand des Hotels sind Buchungsdaten betroffen.
+    Seit dem 13. Dezember 2026 werden vereinzelt betrügerische
+    Nachrichten im Zusammenhang mit Unterkunftsbuchungen verschickt,
+    beispielsweise über WhatsApp. Die Abklärungen laufen.
+  en: >-
+    Hotel Bettmerhof on Bettmeralp is informing its guests about a
+    security incident at the booking system provider feratel. According
+    to the hotel's current knowledge, booking data is affected. Since 13
+    December 2026, fraudulent messages related to accommodation bookings
+    have been sent in isolated cases, for example via WhatsApp. The
+    investigation is ongoing.
+disclosedOn: "2026-12-13"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Mitteilung ist undatiert; als Datum erfasst ist der 13.
+      Dezember 2026, den FM CyberSecurity in seiner Liste nennt.
+    en: >-
+      The notice is undated; the date recorded is 13 December 2026,
+      which FM CyberSecurity gives in its list.
+related:
+  - organization: feratel
+    role: supplier
+sources:
+  - title: "Wichtige Information für unsere Gäste"
+    publisher: "Hotel Bettmerhof"
+    url: https://bettmerhof.ch/de/allgemein/eindruecke
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Cyberattacks in Switzerland: figures and list of attacks"
+    publisher: "FM CyberSecurity"
+    url: https://fmcybersecurity.com/en/insights/attacks/switzerland/
+    kind: researcher
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

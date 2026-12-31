@@ -1,0 +1,64 @@
+id: 2026-12-30-mieterverband-deutschschweiz
+organization: mieterverband-deutschschweiz
+title:
+  de: "Mitgliederdaten des Mieterverbands Deutschschweiz abgeflossen"
+  en: "Member data of a Swiss tenants' association taken"
+summary:
+  de: >-
+    Unbekannte verschafften sich in den frühen Morgenstunden des 30.
+    Dezember 2026 Zugriff auf das System zur Mitgliederverwaltung des
+    Mieterinnen- und Mieterverbands Deutschschweiz. Abgeflossen sind
+    Personen- und Kontaktdaten sowie Zahlungsinformationen seit 2023,
+    auch zu Spenden. Daten aus mietrechtlichen Beratungen sind nach
+    aktuellem Kenntnisstand nicht betroffen, Passwörter und
+    Kreditkarteninformationen wurden nach Angaben des Verbands nicht
+    gestohlen. Der Verband meldete den Vorfall dem Eidgenössischen
+    Datenschutz- und Öffentlichkeitsbeauftragten.
+  en: >-
+    In the early hours of 30 December 2026, unknown parties gained
+    access to the member administration system of the tenants'
+    association for German-speaking Switzerland (Mieterinnen- und
+    Mieterverband Deutschschweiz). Personal and contact data were taken,
+    along with payment information since 2023, including on donations.
+    According to current knowledge, data from tenancy law advice is not
+    affected, and the association says no passwords or credit card
+    information were stolen. It reported the incident to the Federal
+    Data Protection and Information Commissioner.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-30"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut watson gehören zu den Zahlungsinformationen auch
+      IBAN-Nummern. Laut zentralplus geht es um hunderttausende
+      Personen, darunter frühere Mitglieder; eine genaue Zahl nennt
+      der Verband nicht.
+    en: >-
+      According to watson, the payment information includes IBANs.
+      According to zentralplus, hundreds of thousands of people are
+      concerned, including former members; the association does not
+      give an exact figure.
+sources:
+  - title: "Cyberangriff beim Mieterinnen- und Mieterverband Deutschschweiz"
+    publisher: "Mieterinnen- und Mieterverband"
+    url: https://www.mieterverband.ch/news/cyberangriff-beim-mieterinnen-und-mieterverband-deutschschweiz/
+    kind: organization
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+  - title: "Cyberangriff auf den Mieterverband: Auch IBAN-Nummern gestohlen"
+    publisher: "watson"
+    url: https://www.watson.ch/schweiz/digital/950065255-cyberangriff-auf-den-mieterverband-auch-iban-nummern-gestohlen
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+  - title: "Auch Mieterverband meldet Cyberangriff"
+    publisher: "zentralplus"
+    url: https://www.zentralplus.ch/news/auch-mieterverband-meldet-cyberangriff-2922002/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,48 @@
+id: 2026-12-07-folio-verlag
+organization: folio-verlag
+title:
+  de: "Gefälschte CAPTCHA-Abfrage auf der Website des Folio Verlags"
+  en: "Fake CAPTCHA prompt on the website of Folio Verlag"
+summary:
+  de: >-
+    Der Folio Verlag mit Sitz in Wien und Bozen nahm seine Website nach
+    einem Sicherheitsvorfall vom Netz. Ihr war eine gefälschte
+    CAPTCHA-Prüfung vorgeschaltet, die Besucher aufforderte, unter
+    Windows Schadcode auszuführen. Betroffen sein können Personen, die
+    die Website zwischen dem 7. und 9. Dezember 2026 besucht haben. Der
+    Verlag empfiehlt ihnen, ihren Computer prüfen zu lassen, falls sie
+    der Aufforderung gefolgt sind.
+  en: >-
+    Folio Verlag, based in Vienna and Bolzano, took its website offline
+    after a security incident. A fake CAPTCHA check had been placed in
+    front of it, asking visitors to run malicious code under Windows.
+    People who visited the website between 7 and 9 December 2026 may be
+    affected. The publisher advises them to have their computer checked
+    if they followed the prompt.
+disclosedOn: "2026-12-07"
+occurred:
+  from: "2026-12-07"
+  to: "2026-12-09"
+attackTypes: [malware, unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Mitteilung ist undatiert; als Datum erfasst ist der 7.
+      Dezember 2026, den FM CyberSecurity in seiner Liste nennt.
+    en: >-
+      The notice is undated; the date recorded is 7 December 2026,
+      which FM CyberSecurity gives in its list.
+sources:
+  - title: "Sicherheitshinweis"
+    publisher: "Folio Verlag"
+    url: https://folio-verlag.com/
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Cyberattacks in Austria: figures and list of attacks"
+    publisher: "FM CyberSecurity"
+    url: https://fmcybersecurity.com/en/insights/attacks/austria/
+    kind: researcher
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

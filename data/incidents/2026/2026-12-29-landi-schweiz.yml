@@ -1,0 +1,55 @@
+id: 2026-12-29-landi-schweiz
+organization: landi-schweiz
+title:
+  de: "E-Mail-Adressen von Kunden des Landi-Webshops abgegriffen"
+  en: "Email addresses of Landi web shop customers taken"
+summary:
+  de: >-
+    Angreifer verschafften sich am 23. Dezember 2026 Zugang zum Webshop
+    landi.ch und griffen E-Mail-Adressen ab. Das teilte die Medienstelle
+    der Muttergesellschaft Fenaco mit; Landi informierte die Kundschaft
+    per E-Mail. Passwörter und Zahlungsdaten sind nach Angaben des
+    Unternehmens nicht betroffen. Die Systemumgebung wurde vom Netz
+    genommen, der Webshop war mehrere Tage nicht erreichbar und ist
+    wieder in Betrieb. Die ausgenutzte Schwachstelle ist laut Landi
+    geschlossen.
+  en: >-
+    On 23 December 2026, attackers gained access to the web shop
+    landi.ch and took email addresses, according to the media office of
+    the parent company Fenaco; Landi informed customers by email.
+    According to the company, passwords and payment data are not
+    affected. The system environment was taken offline, and the web shop
+    was unavailable for several days and is now running again. Landi
+    says the exploited vulnerability has been closed.
+disclosedOn: "2026-12-29"
+occurred:
+  from: "2026-12-23"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Wie viele Personen betroffen sind, nennt Landi nicht. Ob der
+      Vorfall auf den Angriff auf die Fenaco-Gruppe von Anfang
+      Dezember zurückgeht, ließ das Unternehmen laut Nau.ch offen.
+    en: >-
+      Landi does not state how many people are affected. According to
+      Nau.ch, the company left open whether the incident goes back to
+      the attack on the Fenaco group in early December.
+sources:
+  - title: "Landi-Webshop attackiert – Mailadressen abgegriffen"
+    publisher: "Schweizer Bauer"
+    url: https://www.schweizerbauer.ch/artikel/politik-wirtschaft/agrarwirtschaft/landi-webshop-attackiert--mailadressen-abgegriffen
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+  - title: "Nach Cyberattacke auf Landi: Unbefugte greifen auf Daten zu"
+    publisher: "Nau.ch"
+    url: https://www.nau.ch/news/wirtschaft/nach-cyberattacke-auf-landi-unbefugte-greifen-auf-daten-zu-67219922
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

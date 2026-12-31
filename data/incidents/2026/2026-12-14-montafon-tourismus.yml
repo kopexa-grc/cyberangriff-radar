@@ -1,0 +1,55 @@
+id: 2026-12-14-montafon-tourismus
+organization: montafon-tourismus
+title:
+  de: "Gästedaten von Montafon Tourismus beim Dienstleister Feratel betroffen"
+  en: "Guest data of Montafon Tourismus affected at service provider Feratel"
+summary:
+  de: >-
+    Feratel betreibt das Online-Buchungssystem für Unterkünfte im
+    Montafon und informierte Montafon Tourismus am 14. Dezember 2026
+    über einen Sicherheitsvorfall. Am selben Tag schrieb Montafon
+    Tourismus Gäste mit bevorstehender Anreise an. Betroffen sein können
+    Name, Telefonnummer, E-Mail-Adresse, Adresse, Unterkunft,
+    Reisezeitraum, Buchungsnummer, Preis und Zahlungsstatus, laut
+    Feratel aber keine Kreditkarten- und Bankdaten. Montafon Tourismus
+    meldete den Vorfall am 16. Dezember der österreichischen
+    Datenschutzbehörde.
+  en: >-
+    Feratel runs the online booking system for accommodation in the
+    Montafon valley and informed Montafon Tourismus of a security
+    incident on 14 December 2026. On the same day, Montafon Tourismus
+    wrote to guests about to arrive. Names, phone numbers, email
+    addresses, postal addresses, accommodation, travel dates, booking
+    numbers, prices and payment status may be affected, but according to
+    Feratel no credit card or bank data. Montafon Tourismus reported the
+    incident to the Austrian data protection authority on 16 December.
+disclosedOn: "2026-12-14"
+occurred:
+  from: "2026-12-05"
+  to: "2026-12-16"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Laut Montafon Tourismus nannte Feratel zunächst den Zeitraum 9.
+      bis 13. Dezember und korrigierte ihn am 30. Dezember auf 5. bis
+      16. Dezember 2026. Feratel geht demnach davon aus, dass
+      Buchungsdaten abgeflossen sind. Welche Buchungen betroffen sind,
+      steht noch nicht fest.
+    en: >-
+      According to Montafon Tourismus, Feratel first gave the period
+      as 9 to 13 December and corrected it on 30 December to 5 to 16
+      December 2026. Feratel therefore assumes that booking data was
+      taken. Which bookings are affected has not yet been established.
+related:
+  - organization: feratel
+    role: supplier
+sources:
+  - title: "Sicherheitshinweis zu Buchungen im Montafon"
+    publisher: "Montafon Tourismus"
+    url: https://www.montafon.at/de/impressum-datenschutz/sicherheitshinweis
+    kind: organization
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

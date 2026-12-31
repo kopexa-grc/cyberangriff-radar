@@ -1,0 +1,40 @@
+id: 2026-12-15-tourismusverband-osttirol
+organization: tourismusverband-osttirol
+title:
+  de: "Tourismusverband Osttirol vom Vorfall beim Dienstleister Feratel betroffen"
+  en: "East Tyrol tourism board affected by the incident at service provider Feratel"
+summary:
+  de: >-
+    Der Tourismusverband Osttirol ist laut Kleiner Zeitung vom 15.
+    Dezember 2026 vom Datendiebstahl bei Feratel betroffen. Über die
+    Plattform des Innsbrucker Anbieters laufen die Buchungen des
+    Verbandes.
+  en: >-
+    According to Kleine Zeitung of 15 December 2026, the East Tyrol
+    tourism board is affected by the data theft at Feratel. The board's
+    bookings run through the platform of the Innsbruck-based provider.
+disclosedOn: "2026-12-15"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Der frei lesbare Teil des Berichts nennt weder die betroffenen
+      Daten noch die Zahl der Gäste. Eine eigene Mitteilung des
+      Verbandes wurde nicht gefunden.
+    en: >-
+      The freely readable part of the report states neither the data
+      affected nor the number of guests. No notice by the board itself
+      was found.
+related:
+  - organization: feratel
+    role: supplier
+sources:
+  - title: "Buchungsplattform gehackt: Osttirol ist ebenfalls betroffen"
+    publisher: "Kleine Zeitung"
+    url: https://www.kleinezeitung.at/artikel/41551395/buchungsplattform-gehackt-osttirol-ist-ebenfalls-betroffen
+    kind: media
+    publishedOn: "2026-12-15"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

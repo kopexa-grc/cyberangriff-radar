@@ -1,0 +1,53 @@
+id: 2026-12-21-gemeinde-thueringen
+organization: gemeinde-thueringen
+title:
+  de: "Gästedaten der Gemeinde Thüringen beim Dienstleister Feratel betroffen"
+  en: "Guest data of the municipality of Thüringen affected at service provider Feratel"
+summary:
+  de: >-
+    Die Vorarlberger Gemeinde Thüringen meldete im Dezember 2026 einen
+    Sicherheitsvorfall beim Softwareanbieter Feratel, über den in
+    Thüringen das Gästemeldewesen abgewickelt wird. Dabei sind nach
+    Angaben der Gemeinde möglicherweise Buchungsdaten von Gästen
+    abgeflossen, etwa Name, Kontaktdaten und Angaben zum Aufenthalt.
+    Kreditkarten- und Bankdaten sind nach dem Stand der Mitteilung nicht
+    betroffen. Gäste erhalten gefälschte Nachrichten, vor allem über
+    WhatsApp, die zum Teil korrekte Buchungsangaben enthalten.
+  en: >-
+    The municipality of Thüringen in the Austrian state of Vorarlberg
+    reported in December 2026 a security incident at the software
+    provider Feratel, which is used for guest registration in Thüringen.
+    According to its notice, booking data of guests was possibly taken,
+    such as names, contact details and information on the stay. As of
+    the notice, credit card and bank data are not affected. Guests are
+    receiving fake messages, mainly via WhatsApp, some of which contain
+    correct booking details.
+disclosedOn: "2026-12-21"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Wie viele Gäste betroffen sind, nennt die Gemeinde nicht. Die
+      Mitteilung trägt kein Datum; der 21. Dezember 2026 folgt der
+      Übersicht von FM CyberSecurity.
+    en: >-
+      The municipality does not state how many guests are affected.
+      The notice is undated; 21 December 2026 follows the overview by
+      FM CyberSecurity.
+related:
+  - organization: feratel
+    role: supplier
+sources:
+  - title: "Gemeinde Thüringen - Gästemeldewesen"
+    publisher: "Gemeinde Thüringen"
+    url: https://www.thueringen.at/
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Cyberattacks in Austria: figures and list of attacks"
+    publisher: "FM CyberSecurity"
+    url: https://fmcybersecurity.com/en/insights/attacks/austria/
+    kind: researcher
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

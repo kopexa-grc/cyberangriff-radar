@@ -1,0 +1,63 @@
+id: 2026-09-30-tgi
+organization: tgi
+title:
+  de: "Kundendaten des Liechtensteiner Goldhändlers TGI abgeflossen"
+  en: "Customer data of the Liechtenstein gold dealer TGI leaked"
+summary:
+  de: >-
+    Dem österreichischen Magazin NEWS liegt nach einem Bericht vom 30.
+    September 2026 ein mehrere Gigabyte großer Datensatz mit
+    Unternehmens- und Kundendaten der TGI AG und ihres Vorgängers GGMT
+    vor. Eine Kundentabelle umfasst 45.557 Zeilen mit Namen, Adressen,
+    Geburtsdaten, Telefon- und Kontonummern aus dem Zeitraum September
+    2018 bis Februar 2026. Auch verschlüsselte Passwörter, Passkopien
+    und Kontoauszüge sind enthalten. Die Datenschutzstelle Liechtenstein
+    erklärte gegenüber NEWS, dass TGI eine Datenschutzverletzung
+    gemeldet und die Behörde eine Untersuchung eingeleitet hat.
+  en: >-
+    According to a report of 30 September 2026, the Austrian magazine
+    NEWS has a data set of several gigabytes with company and customer
+    data of TGI AG and its predecessor GGMT. A customer table contains
+    45,557 rows with names, addresses, dates of birth, phone numbers and
+    account numbers from the period September 2018 to February 2026.
+    Encrypted passwords, passport copies and account statements are also
+    included. The Liechtenstein data protection authority told NEWS that
+    TGI had reported a personal data breach and that the authority had
+    opened an investigation.
+disclosedOn: "2026-09-30"
+attackTypes: [data-breach]
+status: reported
+impact:
+  recordsAffected: 45557
+  dataExfiltrated: true
+  note:
+    de: >-
+      Wie und wann die Daten abflossen, ist nicht bekannt. Laut NEWS
+      sprechen Stichproben für die Echtheit; TGI beantwortete die
+      Anfrage des Magazins nicht. Die Zahl bezeichnet Tabellenzeilen,
+      nicht bestätigte Betroffene.
+    en: >-
+      How and when the data was taken is not known. According to NEWS,
+      spot checks indicate that it is genuine; TGI did not answer the
+      magazine's enquiry. The figure refers to table rows, not to
+      confirmed persons affected.
+sources:
+  - title: "TGI: Leak legt Daten zehntausender Kunden offen"
+    publisher: "NEWS"
+    url: https://www.news.at/investigativ/tgi-datenleck-kontodaten-kunden
+    kind: media
+    publishedOn: "2026-09-30"
+    accessedOn: "2026-12-31"
+  - title: "Nach Umzug nach Mauritius: TGI-Kunden warten auf ihr Geld"
+    publisher: "NEWS"
+    url: https://www.news.at/investigativ/tgi-goldhaendler-keine-auszahlung
+    kind: media
+    publishedOn: "2026-10-13"
+    accessedOn: "2026-12-31"
+  - title: "TGI-Datenleck: Behörde sieht „hohes Risiko“ – wurden Zehntausende Kunden rechtzeitig gewarnt?"
+    publisher: "BE Conflict Management"
+    url: https://www.bekm.eu/tgi-datenleck-behoerde-sieht-hohes-risiko-wurden-zehntausende-kunden-rechtzeitig-gewarnt/
+    kind: media
+    publishedOn: "2026-10-07"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

@@ -1,0 +1,46 @@
+id: 2026-12-16-restaurant-du-nord-bern
+organization: restaurant-du-nord-bern
+title:
+  de: "Gästedaten von Restaurant Du Nord beim Anbieter Aleno betroffen"
+  en: "Guest data of Restaurant Du Nord affected at the provider Aleno"
+summary:
+  de: >-
+    Restaurant Du Nord in Bern informiert die Gäste über den Angriff auf
+    den Reservationsanbieter Aleno. Dabei wurden nach Angaben des
+    Betriebs Daten entwendet. Möglicherweise sind die Angreifer im
+    Besitz persönlicher Daten seiner Kundschaft. Es sind gefälschte
+    Nachrichten im Umlauf, die zur Bestätigung einer Reservation
+    auffordern.
+  en: >-
+    Restaurant Du Nord in Bern is informing guests about the attack on
+    the reservation provider Aleno. According to the restaurant, data
+    was stolen. The attackers may be in possession of personal data of
+    its customers. Fake messages asking recipients to confirm a
+    reservation are in circulation.
+disclosedOn: "2026-12-16"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Mitteilung ist undatiert; als Datum erfasst ist der 16.
+      Dezember 2026, den FM CyberSecurity in seiner Liste nennt.
+    en: >-
+      The notice is undated; the date recorded is 16 December 2026,
+      which FM CyberSecurity gives in its list.
+related:
+  - organization: aleno
+    role: supplier
+sources:
+  - title: "Hinweis zum Angriff auf Aleno"
+    publisher: "Restaurant Du Nord"
+    url: https://www.du-nord.ch/
+    kind: organization
+    accessedOn: "2026-12-31"
+  - title: "Cyberattacks in Switzerland: figures and list of attacks"
+    publisher: "FM CyberSecurity"
+    url: https://fmcybersecurity.com/en/insights/attacks/switzerland/
+    kind: researcher
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

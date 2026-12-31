@@ -1,0 +1,49 @@
+id: 2026-11-10-zell-am-see-kaprun
+organization: zell-am-see-kaprun
+title:
+  de: "Kundendaten von Zell am See-Kaprun beim Dienstleister Incert betroffen"
+  en: "Customer data of Zell am See-Kaprun affected at the service provider Incert"
+summary:
+  de: >-
+    Zell am See-Kaprun informierte Kunden per E-Mail über einen Zugriff
+    Unbefugter auf einen Webserver des Dienstleisters Incert, auf dem
+    der Gutscheinshop und der Verkauf von Eventtickets laufen. Das
+    berichtete Borns IT-Blog am 10. November 2026. Die Region geht davon
+    aus, dass Kundendaten betroffen sind. Dazu können Name,
+    Geburtsdatum, Anschrift, Kontaktdaten, Bestelldaten sowie Gutschein-
+    und Ticketcodes gehören. Zahlungsdaten sind demnach nicht betroffen.
+  en: >-
+    Zell am See-Kaprun informed customers by email about unauthorized
+    access to a web server of the service provider Incert that hosts its
+    voucher shop and the sale of event tickets. Borns IT-Blog reported
+    this on 10 November 2026. The region assumes that customer data is
+    affected. This may include name, date of birth, address, contact
+    details, order data and voucher and ticket codes. Payment data is
+    not affected, according to the report.
+disclosedOn: "2026-11-10"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Laut der wiedergegebenen Mitteilung kann Incert nicht
+      feststellen, ob das Kundensystem tatsächlich betroffen ist. Die
+      Region hat den Vorfall vorsorglich der Datenschutzbehörde
+      gemeldet.
+    en: >-
+      According to the notice as reproduced, Incert cannot determine
+      whether the customer system is actually affected. The region
+      reported the incident to the data protection authority as a
+      precaution.
+related:
+  - organization: incert
+    role: supplier
+sources:
+  - title: "Cybervorfall bei SmartBox (Geschenke) und INCERT eTourismus GmbH & Co KG (Zell am See)"
+    publisher: "Borns IT- und Windows-Blog"
+    url: https://borncity.com/blog/2026/11/10/cybervorfall-bei-smartbox-geschenke-und-incert-etourismus-gmbh-co-kg/
+    kind: media
+    publishedOn: "2026-11-10"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

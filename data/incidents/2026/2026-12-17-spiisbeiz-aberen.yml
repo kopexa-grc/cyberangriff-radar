@@ -1,0 +1,33 @@
+id: 2026-12-17-spiisbeiz-aberen
+organization: spiisbeiz-aberen
+title:
+  de: "Reservationsdaten der Spiisbeiz Aberen beim Anbieter Aleno betroffen"
+  en: "Reservation data of Spiisbeiz Aberen affected at the provider Aleno"
+summary:
+  de: >-
+    Die Spiisbeiz Aberen in Stäfa teilte mit Stand vom 17. Dezember 2026
+    mit, dass ihr Reservationssystem Aleno Ziel eines Hackerangriffs
+    wurde. Betrüger verschicken im Namen des Restaurants E-Mails und
+    WhatsApp-Nachrichten, die richtige Reservationsdaten der Gäste
+    enthalten können. Bestehende Reservationen bleiben gültig.
+  en: >-
+    Spiisbeiz Aberen in Stäfa announced as of 17 December 2026 that its
+    reservation system Aleno had been the target of a hacker attack.
+    Fraudsters are sending emails and WhatsApp messages in the
+    restaurant's name that may contain guests' correct reservation data.
+    Existing reservations remain valid.
+disclosedOn: "2026-12-17"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+related:
+  - organization: aleno
+    role: supplier
+sources:
+  - title: "Achtung: Gefälschte Nachrichten zu Reservationen"
+    publisher: "Spiisbeiz Aberen"
+    url: https://aberen.ch/
+    kind: organization
+    publishedOn: "2026-12-17"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

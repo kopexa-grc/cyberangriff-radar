@@ -1,0 +1,53 @@
+id: 2026-12-15-lenk-simmental-tourismus
+organization: lenk-simmental-tourismus
+title:
+  de: "Buchungssystem von Lenk-Simmental Tourismus vom Vorfall bei Feratel betroffen"
+  en: "Booking system of Lenk-Simmental Tourismus affected by the incident at Feratel"
+summary:
+  de: >-
+    Der Cyberangriff auf den Tourismusdienstleister Feratel vom 13.
+    Dezember 2026 betrifft laut Simmental Zeitung auch das
+    Buchungssystem, das Lenk-Simmental Tourismus nutzt. Feriengäste
+    erhalten seither betrügerische Nachrichten per WhatsApp, SMS oder
+    E-Mail, die sich auf tatsächliche Buchungen beziehen. Die
+    Tourismusorganisation warnt davor, unerwartete Links anzuklicken.
+  en: >-
+    According to Simmental Zeitung, the cyberattack on the tourism
+    service provider Feratel of 13 December 2026 also affects the
+    booking system used by Lenk-Simmental Tourismus. Since then, holiday
+    guests have been receiving fraudulent messages by WhatsApp, text
+    message or email that refer to actual bookings. The tourism
+    organization warns against clicking unexpected links.
+disclosedOn: "2026-12-15"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Welche Buchungsdaten betroffen sind, wurde zum Zeitpunkt des
+      Berichts noch untersucht. Laut Blick muss Feratel davon
+      ausgehen, dass Buchungsdaten abgeflossen sind. Eine eigene
+      Mitteilung der Tourismusorganisation wurde nicht gefunden.
+    en: >-
+      Which booking data is affected was still being investigated at
+      the time of the report. According to Blick, Feratel must assume
+      that booking data was taken. No notice by the tourism
+      organization itself was found.
+related:
+  - organization: feratel
+    role: supplier
+sources:
+  - title: "Betrügerische Nachrichten an Feriengäste"
+    publisher: "Simmental Zeitung"
+    url: https://www.simmentalzeitung.ch/Simmental/Betruegerische-Nachrichten-an-Feriengaeste-44783.html
+    kind: media
+    publishedOn: "2026-12-15"
+    accessedOn: "2026-12-31"
+  - title: "Buchungsplattform von Feratel gehackt: Touristiker im Cyber-Stress"
+    publisher: "Blick"
+    url: https://www.blick.ch/wirtschaft/buchungsplattform-von-feratel-gehackt-touristiker-im-cyber-stress/4nq15f5
+    kind: media
+    publishedOn: "2026-12-19"
+    accessedOn: "2026-12-31"
+reviewedAt: "2026-12-31"

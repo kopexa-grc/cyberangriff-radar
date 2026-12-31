@@ -28,40 +28,40 @@ summary:
     retrieval of late October 2026.
 disclosedOn: "2026-12-14"
 occurred:
-  from: "2026-12-09"
-  to: "2026-12-13"
-attackTypes: [unauthorized-access]
+  from: "2026-12-05"
+  to: "2026-12-16"
+attackTypes: [unauthorized-access, data-breach]
 vector: vulnerability
 status: confirmed
 impact:
   operationsDisrupted: true
   note:
     de: >-
-      Nach Angaben von Feratel sind nach derzeitigem Kenntnisstand
-      Buchungsdaten betroffen; welche Daten und welche Kunden, stand am 14.
-      Dezember noch nicht fest. Ein Abfluss von Daten bestätigt die Mitteilung
-      nicht. Feratel weist darauf hin, dass betrügerische Nachrichten nicht
-      automatisch auf den eigenen Vorfall zurückzuführen sind, da auch andere
-      Anbieter von Tourismussoftware ähnliche Vorfälle meldeten. Laut Tiroler
-      Tageszeitung wurde kein Lösegeld gefordert und die Urheber sind nicht
-      bekannt. Nach Mitteilungen der Kunden Ravensburg und Alpsee-Grünten
-      Tourismus bestand der Zugriff vom 9. bis 13. Dezember; Ravensburg nennt
-      eine Sicherheitslücke in Microsoft Internet Information Services. Laut
-      Alpsee-Grünten Tourismus wurden Telefonnummern und Buchungsdaten von
-      Gästen abgegriffen, Kreditkartendaten nach damaliger Kenntnis nicht.
+      Feratel geht laut Montafon Tourismus davon aus, dass
+      Buchungsdaten abgeflossen sind; der Umfang steht noch nicht
+      fest. Laut Kleinwalsertal Tourismus und Montafon Tourismus
+      bestand die Sicherheitslücke nach korrigierten Angaben von
+      Feratel vom 5. bis 16. Dezember 2026, zuvor war vom 9. bis 13.
+      Dezember die Rede. Kreditkarten- und Bankdaten sind laut Feratel
+      nicht betroffen. Laut Blick fanden Forensiker Schadsoftware auf
+      Servern, Feratel wandte sich an die Staatsanwaltschaft
+      Innsbruck. Ravensburg nennt eine Sicherheitslücke in Microsoft
+      Internet Information Services. Laut Tiroler Tageszeitung wurde
+      kein Lösegeld
+      gefordert und die Urheber sind nicht bekannt.
     en: >-
-      According to Feratel, booking data is affected as far as currently
-      known; which data and which customers was not yet determined on 14
-      December. The notice does not confirm an outflow of data. Feratel points
-      out that fraudulent messages cannot automatically be traced to its own
-      incident, as other providers of tourism software also reported similar
-      incidents. According to Tiroler Tageszeitung, no ransom was demanded and
-      the perpetrators are not known. According to notices by the customers
-      Ravensburg and Alpsee-Grünten Tourismus, the access lasted from 9 to 13
-      December; Ravensburg names a vulnerability in Microsoft Internet
-      Information Services. According to Alpsee-Grünten Tourismus, phone numbers and
-      booking data of guests were taken, but no credit card data as far as
-      known at the time.
+      According to Montafon Tourismus, Feratel assumes that booking
+      data was taken; the extent has not yet been established.
+      According to Kleinwalsertal Tourismus and Montafon Tourismus,
+      the vulnerability existed from 5 to 16 December 2026 as per
+      corrected information from Feratel; previously 9 to 13 December
+      had been stated. Feratel says credit card and bank data are not
+      affected. According to Blick, forensic investigators found
+      malware on servers and Feratel turned to the public prosecutor
+      in Innsbruck. Ravensburg names a vulnerability in Microsoft
+      Internet Information Services. According to Tiroler
+      Tageszeitung, no ransom was
+      demanded and the perpetrators are not known.
 related:
   - organization: oetztal-tourismus
     role: customer
@@ -91,6 +91,56 @@ related:
     role: customer
   - organization: tourist-information-wittlich
     role: customer
+  - organization: gemeinde-bludesch
+    role: customer
+  - organization: stadt-bludenz
+    role: customer
+  - organization: gemeinde-duenserberg
+    role: customer
+  - organization: marktgemeinde-egg
+    role: customer
+  - organization: gemeinde-gaschurn
+    role: customer
+  - organization: marktgemeinde-goetzis
+    role: customer
+  - organization: gemeinde-hittisau
+    role: customer
+  - organization: gemeinde-innerbraz
+    role: customer
+  - organization: gemeinde-laterns
+    role: customer
+  - organization: gemeinde-moeggers
+    role: customer
+  - organization: marktgemeinde-rankweil
+    role: customer
+  - organization: gemeinde-roens
+    role: customer
+  - organization: gemeinde-st-anton-im-montafon
+    role: customer
+  - organization: gemeinde-satteins
+    role: customer
+  - organization: gemeinde-schnepfau
+    role: customer
+  - organization: marktgemeinde-schruns
+    role: customer
+  - organization: gemeinde-thueringen
+    role: customer
+  - organization: gemeinde-tschagguns
+    role: customer
+  - organization: montafon-tourismus
+    role: customer
+  - organization: kleinwalsertal-tourismus
+    role: customer
+  - organization: tourismusverband-osttirol
+    role: customer
+  - organization: gstaad-saanenland-tourismus
+    role: customer
+  - organization: lenk-simmental-tourismus
+    role: customer
+  - organization: obergoms-tourismus
+    role: customer
+  - organization: bettmerhof
+    role: customer
 sources:
   - title: "Sicherheitsvorfall"
     publisher: Feratel
@@ -104,6 +154,22 @@ sources:
     kind: media
     publishedOn: "2026-12-16"
     accessedOn: "2026-12-16"
+  - title: "Sicherheitshinweis zu Buchungen im Montafon"
+    publisher: "Montafon Tourismus"
+    url: https://www.montafon.at/de/impressum-datenschutz/sicherheitshinweis
+    kind: related-party
+    accessedOn: "2026-12-31"
+  - title: "Sicherheitshinweis zu Ihrer Buchung"
+    publisher: "Kleinwalsertal Tourismus"
+    url: https://www.kleinwalsertal.com/de/sicherheitshinweis
+    kind: related-party
+    accessedOn: "2026-12-31"
+  - title: "Buchungsplattform von Feratel gehackt: Touristiker im Cyber-Stress"
+    publisher: "Blick"
+    url: https://www.blick.ch/wirtschaft/buchungsplattform-von-feratel-gehackt-touristiker-im-cyber-stress/4nq15f5
+    kind: media
+    publishedOn: "2026-12-19"
+    accessedOn: "2026-12-31"
   - title: "Wichtige Information zur Datensicherheit in unseren Buchungssystemen"
     publisher: Stadt Ravensburg
     url: https://www.ravensburg.de/rv/aktuelles/2026/wichtige-information-zur-datensicherheit-in-unseren-buchungssystemen.php
