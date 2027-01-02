@@ -1,0 +1,52 @@
+id: 2026-12-31-recardy
+organization: recardy
+title:
+  de: "Kundendaten der Recardy-Sachbezugskarte entwendet"
+  en: "Customer data of the Recardy benefit card stolen"
+summary:
+  de: >-
+    Ein Webserver von Recardy, einem Anbieter von Guthabenkarten für
+    Mitarbeiter, wurde angegriffen. Das teilte das Unternehmen am 31.
+    Dezember 2026 mit. Unberechtigte entwendeten Kundendaten von Nutzern der
+    Sachbezugskarte. Kartendaten und Guthaben waren nach Angaben von Recardy
+    nicht gefährdet. Der Zahlungsdienst war am 31. Dezember von 0:00 bis
+    9:30 Uhr unterbrochen. Recardy meldete den Vorfall der
+    Datenschutzaufsicht und erstattete Strafanzeige.
+  en: >-
+    A web server of Recardy, a German provider of prepaid benefit cards for
+    employees, was attacked, the company announced on 31 December 2026.
+    Unauthorized parties stole customer data of users of its benefit card.
+    Recardy says card data and balances were not at risk. The payment
+    service was interrupted on 31 December from 0:00 to 9:30. Recardy
+    reported the incident to the data protection authority and filed a
+    criminal complaint.
+disclosedOn: "2026-12-31"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut der Kundenmail können Name, Anschrift und E-Mail-Adresse betroffen
+      sein. Die Mitteilung richtet sich auch an Nutzer der Benefits-Manager
+      AG. Wie viele Personen betroffen sind, steht dort nicht.
+    en: >-
+      According to the customer email, names, addresses and email addresses
+      may be affected. The notice is also addressed to users of
+      Benefits-Manager AG. It does not say how many people are affected.
+sources:
+  - title: "Information zum Cyberangriff vom Dezember 2026"
+    publisher: "Recardy"
+    url: https://www.recardy.com/datenschutz/datenschutz-incident-2026-1/
+    kind: organization
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+  - title: "Sicherheits-News 1.1.2027: Phoenix Contact, …"
+    publisher: "Borns IT-Blog"
+    url: https://borncity.eu/security/2027/01/01/sicherheits-news-1-1-2027-phoenix-contact/
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

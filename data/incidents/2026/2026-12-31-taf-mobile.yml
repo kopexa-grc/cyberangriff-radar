@@ -1,0 +1,51 @@
+id: 2026-12-31-taf-mobile
+organization: taf-mobile
+title:
+  de: "Zugriff auf ein System von TAF mobile, E-Mail-Adressen abgerufen"
+  en: "Access to a TAF mobile system, email addresses retrieved"
+summary:
+  de: >-
+    Unbekannte griffen am 28. Dezember 2026 auf ein System der TAF mobile
+    GmbH zu, das der App-Dienstleister für die Hallesche Verkehrs-AG (HAVAG)
+    betreibt. Sie riefen E-Mail-Adressen von Nutzern der movemix_app ab. Das
+    wurde am 31. Dezember durch eine Kundeninformation der HAVAG bekannt.
+    Missbrauchte Anmeldungen wurden für ungültig erklärt und alle
+    Administrator-Passwörter geändert.
+  en: >-
+    On 28 December 2026, unknown parties accessed a system of TAF mobile
+    GmbH that the app provider operates for Hallesche Verkehrs-AG (HAVAG),
+    the public transport operator in Halle, Germany. They retrieved email
+    addresses of users of the movemix_app. This became known on 31 December
+    through a customer notice from HAVAG. Misused logins were invalidated
+    and all administrator passwords were changed.
+disclosedOn: "2026-12-31"
+occurred:
+  from: "2026-12-28"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine eigene Mitteilung von TAF mobile lag nicht vor. Ob weitere
+      Auftraggeber betroffen sind, ist nicht bekannt.
+    en: >-
+      No statement from TAF mobile itself was available. Whether other clients
+      are affected is not known.
+related:
+  - organization: havag
+    role: customer
+sources:
+  - title: "Phishing-Warnung für Movemix nach Cyberangriff"
+    publisher: "Du bist Halle"
+    url: https://dubisthalle.de/phishing-warnung-fuer-movemix-nach-cyberangriff-unbekannte-erbeuten-e-mail-adressen-bei-havag-partner-passwoerter-bleiben-laut-mitteilung-unberuehrt/
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+  - title: "Datenpanne bei HAVAG-Dienstleister: E-Mail-Adressen von movemix_app-Nutzern abgerufen"
+    publisher: "HalleSpektrum"
+    url: https://hallespektrum.de/aktuelles/datenpanne-bei-havag-dienstleister-e-mail-adressen-von-app-nutzern-abgerufen/481436/
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

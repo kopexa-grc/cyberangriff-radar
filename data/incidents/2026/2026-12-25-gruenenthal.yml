@@ -1,0 +1,47 @@
+id: 2026-12-25-gruenenthal
+organization: gruenenthal
+title:
+  de: "Daten von Grünenthal beim Dienstleister Basware abgeflossen"
+  en: "Grünenthal data taken at service provider Basware"
+summary:
+  de: >-
+    Der Aachener Arzneimittelhersteller Grünenthal informiert seine
+    Geschäftspartner über den Angriff auf Basware, seinen Dienstleister für
+    die Rechnungsverarbeitung. Basware hat bestätigt, dass auf Daten der
+    Grünenthal-Gruppe zugegriffen wurde und dass sie abgeflossen sind.
+    Möglicherweise betroffen sind Namen, geschäftliche Kontaktdaten,
+    Bestell-, Rechnungs- und Zahlungsdaten sowie Bankverbindungen. Der
+    Zugang zur Rechnungsplattform war zeitweise gestört.
+  en: >-
+    The pharmaceutical company Grünenthal, based in Aachen, Germany, is
+    informing business partners about the attack on Basware, its invoice
+    processing provider. Basware confirmed that data of the Grünenthal Group
+    was accessed and exfiltrated. Names, business contact details, purchase
+    order, invoice and payment information and bank account details may be
+    affected. Access to the invoice platform was temporarily disrupted.
+disclosedOn: "2026-12-25"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Mitteilung trägt kein Datum; die Datei wurde am 25. Dezember 2026
+      erstellt. Ob einzelne Datensätze betroffen sind, lässt sich laut
+      Grünenthal nicht abschließend feststellen.
+    en: >-
+      The notice is undated; the file was created on 25 December 2026.
+      Grünenthal says it cannot be conclusively determined whether individual
+      records are affected.
+related:
+  - organization: basware
+    role: supplier
+sources:
+  - title: "Important information about a data security incident"
+    publisher: "Grünenthal"
+    url: https://www.grunenthal.com/api/media/project/corporate/groupsitemaster/pdf/data-privacy/important-information-about-a-data-security-incident.pdf
+    kind: organization
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

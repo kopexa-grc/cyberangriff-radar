@@ -1,0 +1,44 @@
+id: 2026-12-30-basf
+organization: basf
+title:
+  de: "Lieferantendaten von BASF möglicherweise vom Basware-Vorfall betroffen"
+  en: "BASF supplier data possibly affected by the Basware incident"
+summary:
+  de: >-
+    BASF warnt Lieferanten nach dem Sicherheitsvorfall bei Basware vor
+    Zahlungsbetrug. Der Dienstleister verarbeitet Lieferantenrechnungen für
+    den Chemiekonzern. Der Vorfall Ende Dezember 2026 könnte laut BASF
+    Lieferantendaten betreffen, darunter Ansprechpartner, Kontaktdaten,
+    Bestell-, Rechnungs- und Zahlungsdaten sowie Bankverbindungen. Hinweise
+    auf einen Missbrauch hat das Unternehmen nach eigenen Angaben nicht.
+  en: >-
+    BASF is warning suppliers about payment fraud after the security
+    incident at Basware, which processes supplier invoices for the chemical
+    group. According to BASF, the incident in late December 2026 may have
+    affected supplier data, including contact persons, contact details,
+    purchase order, invoice and payment information and bank account
+    details. The company says it is not aware of any misuse.
+disclosedOn: "2026-12-30"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Das Datum ist der Stand der letzten Aktualisierung der Seite. Ein
+      Datenabfluss bei BASF ist nicht bestätigt. Einzelne Rechnungen und
+      Zahlungen können sich verzögern.
+    en: >-
+      The date is that of the page's last update. Data theft concerning BASF
+      is not confirmed. Some invoices and payments may be delayed.
+related:
+  - organization: basware
+    role: supplier
+sources:
+  - title: "Security incident at our service provider Basware"
+    publisher: "BASF"
+    url: https://www.basf.com/global/en/who-we-are/organization/suppliers-and-partners/accounts-payable/basware
+    kind: organization
+    publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

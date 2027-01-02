@@ -1,0 +1,54 @@
+id: 2026-12-31-havag
+organization: havag
+title:
+  de: "E-Mail-Adressen von Nutzern der HAVAG-App movemix abgerufen"
+  en: "Email addresses of users of the HAVAG app movemix retrieved"
+summary:
+  de: >-
+    Die Hallesche Verkehrs-AG (HAVAG) hat Nutzer ihrer movemix_app am 31.
+    Dezember 2026 über einen Angriff auf ihren Dienstleister TAF mobile
+    informiert. Unbekannte griffen am 28. Dezember auf ein System zu, das
+    TAF mobile im Auftrag der HAVAG betreibt, und riefen E-Mail-Adressen ab.
+    Passwörter und Zahlungsdaten sind nach Angaben der HAVAG nicht
+    betroffen. Die App funktioniert weiterhin.
+  en: >-
+    Hallesche Verkehrs-AG (HAVAG), the public transport operator in Halle,
+    Germany, informed users of its movemix_app on 31 December 2026 about an
+    attack on its service provider TAF mobile. On 28 December, unknown
+    parties accessed a system that TAF mobile operates for HAVAG and
+    retrieved email addresses. HAVAG says passwords and payment data are not
+    affected. The app continues to work.
+disclosedOn: "2026-12-31"
+occurred:
+  from: "2026-12-28"
+attackTypes: [supply-chain, data-breach]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Geprüft wird, ob die Angreifer über den Zugang auch Push-Nachrichten an
+      einzelne Nutzer verschickt haben. Wie viele Personen betroffen sind,
+      nennt die HAVAG nicht.
+    en: >-
+      It is being examined whether the attackers also used the access to send
+      push messages to individual users. HAVAG does not say how many people
+      are affected.
+related:
+  - organization: taf-mobile
+    role: supplier
+sources:
+  - title: "Phishing-Warnung für Movemix nach Cyberangriff"
+    publisher: "Du bist Halle"
+    url: https://dubisthalle.de/phishing-warnung-fuer-movemix-nach-cyberangriff-unbekannte-erbeuten-e-mail-adressen-bei-havag-partner-passwoerter-bleiben-laut-mitteilung-unberuehrt/
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+  - title: "Datenpanne bei HAVAG-Dienstleister: E-Mail-Adressen von movemix_app-Nutzern abgerufen"
+    publisher: "HalleSpektrum"
+    url: https://hallespektrum.de/aktuelles/datenpanne-bei-havag-dienstleister-e-mail-adressen-von-app-nutzern-abgerufen/481436/
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

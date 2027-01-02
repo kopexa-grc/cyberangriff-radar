@@ -1,0 +1,46 @@
+id: 2026-12-29-frequentis
+organization: frequentis
+title:
+  de: "Daten aus Avinors Drohnen-App beim Technikpartner Frequentis abgeflossen"
+  en: "Data from the Avinor drone app taken at technology partner Frequentis"
+summary:
+  de: >-
+    Der Datenabfluss aus der Drohnen-App des norwegischen
+    Flughafenbetreibers Avinor soll sich beim österreichischen Hersteller
+    Frequentis ereignet haben. Das berichteten norwegische Medien am 29.
+    Dezember 2026. Frequentis liefert die Technik hinter der App. Betroffen
+    sind Namen, Telefonnummern, E-Mail-Adressen und Flugpläne der
+    vorangegangenen 30 Tage von gut 400 Nutzern.
+  en: >-
+    The data leak from the drone app of Norwegian airport operator Avinor is
+    said to have occurred at the Austrian manufacturer Frequentis, Norwegian
+    media reported on 29 December 2026. Frequentis supplies the technology
+    behind the app. Names, phone numbers, email addresses and flight plans
+    from the preceding 30 days of just over 400 users are affected.
+disclosedOn: "2026-12-29"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Eine Bestätigung von Frequentis lag nicht vor.
+    en: >-
+      No confirmation from Frequentis was available.
+related:
+  - organization: avinor
+    role: customer
+sources:
+  - title: "Over 400 dronepiloter rammet av dataangrep – flygeplaner på avveie"
+    publisher: "Dronemagasinet"
+    url: https://www.dronemag.no/over-400-dronepiloter-rammet-av-dataangrep-flygeplaner-pa-avveie/
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2027-01-02"
+  - title: "Avinors droneapp fra Frequentis ble hacket"
+    publisher: "Document"
+    url: https://www.document.no/2026/12/29/avinors-droneapp-fra-frequentis-ble-hacket
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"
