@@ -1,23 +1,43 @@
 id: 2026-12-31-lietuvos-geologijos-tarnyba
 organization: lietuvos-geologijos-tarnyba
 title:
-  de: "Cybervorfall beim Geologischen Dienst Litauens"
-  en: "Cyber incident at the Lithuanian Geological Survey"
+  de: "Angriff über Litauens Geologischen Dienst führt zu Datendiebstahl im Verwaltungsportal"
+  en: "Attack through Lithuania's Geological Survey leads to data theft from government portal"
 summary:
   de: >-
     Der Geologische Dienst Litauens hat nach einem Cybervorfall den
     Betrieb seiner Informationssysteme ausgesetzt, wie am 31. Dezember
     2026 berichtet wurde. Das staatliche Registerzentrum Registrų centras
     schränkte daraufhin den Zugang ein.
+    Am 1. Januar bestätigte die Digitalbehörde VSSA, dass Angreifer über
+    das Netz des Dienstes auf das Verwaltungsportal VIISP zugriffen und
+    Nutzerdaten stahlen.
   en: >-
     The Lithuanian Geological Survey suspended its information systems
     after a cyber incident, it was reported on 31 December 2026. The state
     enterprise Centre of Registers restricted access in response.
+    On 1 January, digital agency VSSA confirmed that attackers accessed
+    the VIISP government portal through the survey's network and stole
+    user data.
 disclosedOn: "2026-12-31"
-attackTypes: [other]
-status: reported
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
 impact:
   operationsDisrupted: true
+  dataExfiltrated: true
+  note:
+    de: >-
+      VSSA nennt 2,9 Millionen betroffene Nutzer einschließlich juristischer
+      Personen; das ist keine genaue Personenzahl. Gestohlen wurden Namen,
+      Geburtsdaten und Identifikationsnummern. Zusätzlich hinterlegte
+      Bank- und Kontaktdaten könnten ebenfalls zugänglich gewesen sein.
+      Die Identität der Angreifer ist offen.
+    en: >-
+      VSSA reports 2.9 million affected users, including legal entities;
+      this is not an exact count of people. Names, birth dates and
+      identification numbers were stolen. Additional bank and contact
+      details stored in accounts may also have been accessible.
+      The attackers' identities remain unknown.
 sources:
   - title: "Kibernetinis incidentas: sustabdyta Geologijos tarnybos informacinių sistemų veikla"
     publisher: "tv3.lt"
@@ -25,4 +45,10 @@ sources:
     kind: media
     publishedOn: "2026-12-31"
     accessedOn: "2026-12-31"
-reviewedAt: "2026-12-31"
+  - title: "Naujausia informacija apie kibernetinį incidentą Valstybės informacinių išteklių sąveikos platformoje"
+    publisher: "Valstybės skaitmeninių sprendimų agentūra (VSSA)"
+    url: https://vssa.lrv.lt/lt/naujienos/naujausia-informacija-apie-kibernetini-incidenta-valstybes-informaciniu-istekliu-saveikos-platformoje-4yR/
+    kind: authority
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

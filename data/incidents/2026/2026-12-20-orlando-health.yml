@@ -20,20 +20,24 @@ summary:
     Health, the incident is contained based on its investigation so far.
 disclosedOn: "2026-12-20"
 attackTypes: [other]
-status: reported
+status: confirmed
 impact:
   operationsDisrupted: true
   note:
     de: >-
       Orlando Health betreibt nach eigenen Angaben 28 Kliniken und führt den
-      Angriff auf das KI-gestützte Werkzeug ARTEX zurück. Patientenakten und
-      Patientenportal sollten ab dem 31. Dezember wieder zur Verfügung
-      stehen. Ob Daten von Patienten oder Beschäftigten abgeflossen sind,
+      Angriff auf das KI-gestützte Werkzeug ARTEX zurück. Am 31. Dezember
+      bestätigte der Verbund den Wiederanlauf der elektronischen
+      Patientenakte Epic einschließlich des Zugangs über MyChart an den
+      Standorten in Florida und Alabama. Weitere Systeme wurden noch
+      schrittweise verbunden. Ob Daten von Patienten oder Beschäftigten abgeflossen sind,
       hat der Verbund nicht mitgeteilt.
     en: >-
       Orlando Health says it operates 28 hospitals and attributes the attack
-      to the AI-powered tool ARTEX. Patient records and the patient portal
-      were due to return from 31 December. The network has not said whether
+      to the AI-powered tool ARTEX. On 31 December, the network confirmed
+      restoration of its Epic electronic health record, including access
+      through MyChart, at its Florida and Alabama facilities. Other systems
+      were still being reconnected in stages. The network has not said whether
       patient or employee data was compromised.
 related:
   - organization: baptist-health-alabama
@@ -74,5 +78,11 @@ sources:
     url: https://fox13news.com/news/orlando-health-cyberattack-mychart-patient-portals-set-return-thursday-amid-federal-lawsuit
     kind: media
     publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
+  - title: "Orlando Health and Baptist Health successfully restore electronic health record"
+    publisher: "Orlando Health"
+    url: https://www.orlandohealth.com/content-hub/orlando-health-and-baptist-health-successfully-restore-electronic-health-record
+    kind: organization
+    publishedOn: "2026-12-31"
     accessedOn: "2027-01-02"
 reviewedAt: "2027-01-02"
