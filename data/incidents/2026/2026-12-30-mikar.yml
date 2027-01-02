@@ -1,0 +1,60 @@
+id: 2026-12-30-mikar
+organization: mikar
+title:
+  de: "Kundendaten von mikar beim Dienstleister fleetster abgerufen"
+  en: "Customer data of mikar retrieved at the service provider fleetster"
+summary:
+  de: >-
+    Der Carsharing-Anbieter mikar aus Plattling informiert über einen
+    Sicherheitsvorfall in der Buchungssoftware seines Dienstleisters
+    fleetster. Zwischen dem 23. und 28. Dezember 2026 nutzten Unbefugte
+    Sicherheitslücken aus und luden in großem Umfang Kundendaten herunter.
+    Betroffen sein können aktive und ehemalige Nutzer. Zu den Daten können
+    Buchungsdaten sowie Ausweis- und Führerscheinnummern gehören, Passwörter
+    nach bisherigen Angaben des Dienstleisters nicht. Der Vorfall ist der
+    Datenschutzaufsicht gemeldet.
+  en: >-
+    The car sharing provider mikar, based in Plattling, Germany, reports a
+    security incident in the booking software of its service provider
+    fleetster. Between 23 and 28 December 2026, unauthorized parties
+    exploited vulnerabilities and downloaded customer data on a large scale.
+    Current and former users may be affected. The data may include booking
+    data as well as ID card and driving licence numbers, but not passwords,
+    according to what the provider has said so far. The incident has been
+    reported to the data protection authority.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-23"
+  to: "2026-12-28"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Bei rund 8.000 Personen ist nach aktuellem Kenntnisstand auch die IBAN
+      betroffen. Eine Gesamtzahl der Betroffenen nennt mikar nicht. An der
+      vollständigen Schließung der Lücken wurde am 30. Dezember noch
+      gearbeitet.
+    en: >-
+      According to current knowledge, the IBAN of around 8,000 people is also
+      affected. mikar does not give a total number of people affected. Work on
+      fully closing the vulnerabilities was still under way on 30 December.
+related:
+  - organization: fleetster
+    role: supplier
+sources:
+  - title: "Datenschutzvorfall"
+    publisher: "mikar"
+    url: https://mikar.de/datenschutzvorfall/
+    kind: organization
+    publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
+  - title: "Datenleck bei Carsharing-Anbieter mikar: auch Kunden aus der Oberpfalz können betroffen sein"
+    publisher: "Oberpfalz24"
+    url: https://oberpfalz24.de/datenleck-bei-carsharing-anbieter-mikar-auch-kunden-aus-der-oberpfalz-koennen-betroffen-sein/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

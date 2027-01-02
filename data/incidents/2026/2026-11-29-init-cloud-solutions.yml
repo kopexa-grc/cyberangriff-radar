@@ -18,7 +18,9 @@ summary:
     auf eine Cyberattacke. Am 4. Dezember 2026 erklärte das Unternehmen, der
     teilweise Wiederaufbau der Systeme habe begonnen und es gebe nach
     aktuellem Kenntnisstand keine Hinweise auf einen Abfluss
-    personenbezogener Daten.
+    personenbezogener Daten. Der WDR nannte am 23. Dezember 2026 einen
+    Cyberangriff als Grund; die regionalen Apps sollten bis Ende Dezember
+    nach und nach wieder laufen.
   en: >-
     INIT Cloud Solutions announced on 29 November 2026 that it had found
     irregularities on a subsystem in Germany and had isolated the affected
@@ -32,7 +34,9 @@ summary:
     several independent sources. On 4 December 2026, the company stated that
     the partial rebuilding of the systems had begun and that, according to
     current knowledge, there is no evidence that personal data has been
-    exfiltrated.
+    exfiltrated. On 23 December 2026, the broadcaster WDR named a cyberattack
+    as the cause; the regional apps were to be gradually restored by the end
+    of December.
 disclosedOn: "2026-11-29"
 occurred:
   from: "2026-11"
@@ -71,6 +75,18 @@ related:
     role: customer
   - organization: wuppertaler-stadtwerke
     role: customer
+  - organization: dsw21
+    role: customer
+  - organization: ruhrbahn
+    role: customer
+  - organization: verkehrsverbund-oberelbe
+    role: customer
+  - organization: mainzer-mobilitaet
+    role: customer
+  - organization: zvon
+    role: customer
+  - organization: stadtbus-dormagen
+    role: customer
 sources:
   - title: "Verfügbarkeit der Ticketingplattform"
     publisher: INIT Cloud Solutions
@@ -102,4 +118,10 @@ sources:
     kind: media
     publishedOn: "2026-12-01"
     accessedOn: "2026-12-13"
-reviewedAt: "2026-12-13"
+  - title: "Betreiber der ÖPNV-App kündigt Ende der Probleme an"
+    publisher: WDR
+    url: https://www1.wdr.de/nrw/verkehr/verkehrsthemen/oepnv-stoerung-app-nrw-dortmund-dsw21-essen-ruhrbahn-102.html
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

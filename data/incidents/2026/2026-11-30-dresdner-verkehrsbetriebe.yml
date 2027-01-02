@@ -1,0 +1,53 @@
+id: 2026-11-30-dresdner-verkehrsbetriebe
+organization: dresdner-verkehrsbetriebe
+title:
+  de: "Digitale Abos der DVB nach Cyberangriff auf INIT nicht zustellbar"
+  en: "Digital subscriptions of DVB undeliverable after cyberattack on INIT"
+summary:
+  de: >-
+    Ein Cyberangriff auf den Dienstleister INIT hat Ende November 2026 den
+    digitalen Ticketvertrieb der Dresdner Verkehrsbetriebe gestört.
+    Fahrgäste konnten über die App DVB mobil keine Tickets kaufen, und die
+    digitalen Dezember-Abos ließen sich nicht zustellen. Heise online nannte
+    die Dresdner App am 30. November unter den betroffenen. Mitte Dezember
+    verschickten die DVB die Abos über einen anderen Dienstleister.
+  en: >-
+    A cyberattack on the service provider INIT disrupted the digital ticket
+    sales of the Dresden transport company DVB at the end of November 2026.
+    Passengers could not buy tickets in the DVB mobil app, and the digital
+    subscriptions for December could not be delivered. On 30 November, heise
+    online named the Dresden app among those affected. In mid-December, DVB
+    sent out the subscriptions through another provider.
+disclosedOn: "2026-11-30"
+occurred:
+  from: "2026-11"
+attackTypes: [supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen waren laut DVB rund 14.000 Fahrgäste mit digitalem Abo.
+      Chipkarten, Automaten und die App FAIRTIQ funktionierten weiter.
+    en: >-
+      According to DVB, around 14,000 passengers with a digital subscription
+      were affected. Chip cards, ticket machines and the FAIRTIQ app continued
+      to work.
+related:
+  - organization: init-cloud-solutions
+    role: supplier
+sources:
+  - title: "Hinweise auf Cyberattacke: Deutschlandticket-App und weitere noch offline"
+    publisher: "heise online"
+    url: https://www.heise.de/news/Hinweise-auf-Cyberattacke-Deutschlandticket-App-und-weitere-noch-offline-11543495.html
+    kind: media
+    publishedOn: "2026-11-30"
+    accessedOn: "2027-01-02"
+  - title: "Nach Cyberangriff: Was DVB-Kunden in Dresden zu ihren Tickets wissen müssen"
+    publisher: "DieSachsen.de"
+    url: https://www.diesachsen.de/dresden-news/nach-cyberangriff-was-dvb-kunden-in-dresden-zu-ihren-tickets-wissen-muessen-3212914
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

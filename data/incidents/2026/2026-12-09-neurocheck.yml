@@ -1,0 +1,44 @@
+id: 2026-12-09-neurocheck
+organization: neurocheck
+title:
+  de: "Unbefugter Zugriff auf das Netzwerk von NeuroCheck"
+  en: "Unauthorized access to the network of NeuroCheck"
+summary:
+  de: >-
+    Der Bildverarbeitungsspezialist NeuroCheck entdeckte am 2. Dezember 2026
+    einen IT-Sicherheitsvorfall und trennte vorsorglich alle Systeme vom
+    Internet. Die forensische Untersuchung ergab einen unbefugten Zugriff
+    auf das Netzwerk. Der Zugangsweg wurde geschlossen. Nach den bis zum 9.
+    Dezember vorliegenden Erkenntnissen gelang es dem Angreifer nicht,
+    sensible Kundendaten zu stehlen. Der Vorfall wurde den Behörden
+    gemeldet.
+  en: >-
+    The machine vision company NeuroCheck discovered an IT security incident
+    on 2 December 2026 and disconnected all systems from the internet as a
+    precaution. The forensic investigation revealed unauthorized access to
+    the network. The access route was closed. According to findings as of 9
+    December, the attacker did not succeed in stealing sensitive customer
+    data. The incident was reported to the authorities.
+disclosedOn: "2026-12-09"
+occurred:
+  from: "2026-12-02"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Software-Downloads wurden vorübergehend entfernt und geprüft,
+      Schadsoftware wurde nicht gefunden. E-Mail, Teams und Telefon waren am
+      9. Dezember wieder in Betrieb.
+    en: >-
+      The software downloads were temporarily removed and checked; no malware
+      was found. Email, Teams and telephone were working again on 9 December.
+sources:
+  - title: "Security Incident of December 2, 2026"
+    publisher: "NeuroCheck"
+    url: https://www.neurocheck.com/security-incident-of-december-2-2026/
+    kind: organization
+    publishedOn: "2026-12-09"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

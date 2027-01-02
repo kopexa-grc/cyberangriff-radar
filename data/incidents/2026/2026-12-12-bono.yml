@@ -1,0 +1,47 @@
+id: 2026-12-12-bono
+organization: bono
+title:
+  de: "Kundendaten des Onlineshops BONO kopiert"
+  en: "Customer data of the online shop BONO copied"
+summary:
+  de: >-
+    Ein unbekannter Dritter kopierte am 12. November 2026 Kundendaten des
+    Onlineshops BONO, der auch in Deutschland verkauft. Darüber berichtete
+    B2B Cyber Security am 12. Dezember, nachdem das Unternehmen Betroffene
+    per E-Mail informiert hatte. Möglich war der Zugriff über einen
+    Zugangsschlüssel zum Shop, den BONO mit einem externen Dienstleister
+    geteilt hatte. Betroffen sind Name, E-Mail-Adresse, Telefonnummer,
+    Adresse und allgemeine Kontodaten.
+  en: >-
+    On 12 November 2026, an unknown third party copied customer data of the
+    online shop BONO, which also sells in Germany. B2B Cyber Security
+    reported on it on 12 December after the company had informed those
+    affected by email. The access was possible through an access key to the
+    shop that BONO had shared with an external service provider. Name, email
+    address, telephone number, address and general account data are
+    affected.
+disclosedOn: "2026-12-12"
+occurred:
+  from: "2026-11-12"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Passwörter, Zahlungsdaten und der Inhalt von Bestellungen sind laut
+      Unternehmen nicht betroffen. Wie viele Kunden betroffen sind, nennt es
+      nicht.
+    en: >-
+      According to the company, passwords, payment data and the contents of
+      orders are not affected. It does not say how many customers are
+      affected.
+sources:
+  - title: "Onlineshop BONO verliert Kundendaten an Angreifer"
+    publisher: "B2B Cyber Security"
+    url: https://b2b-cyber-security.de/onlineshop-bono-verliert-kundendaten-an-angreifer/
+    kind: media
+    publishedOn: "2026-12-12"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

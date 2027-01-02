@@ -1,0 +1,43 @@
+id: 2026-12-01-ruhrbahn
+organization: ruhrbahn
+title:
+  de: "Ticket-App der Ruhrbahn nach Cyberangriff auf INIT gestört"
+  en: "Ruhrbahn ticket app disrupted after cyberattack on INIT"
+summary:
+  de: >-
+    Bei der Ruhrbahn, die Busse und Bahnen in Essen und Mülheim an der Ruhr
+    betreibt, waren der Ticketkauf über die App ZÄPP und den
+    Online-Ticketshop gestört. Deutschlandtickets ab dem 1. Dezember 2026
+    konnten nicht angezeigt werden. Grund ist laut WDR ein Cyberangriff auf
+    den Dienstleister INIT Cloud Solutions. Am 23. Dezember bestanden die
+    Probleme weiter, Kunden erhielten ihr Ticket als PDF per E-Mail.
+  en: >-
+    At Ruhrbahn, which operates buses and trams in Essen and Mülheim an der
+    Ruhr, ticket purchases through the ZÄPP app and the online ticket shop
+    were disrupted. Deutschlandtickets valid from 1 December 2026 could not
+    be displayed. According to WDR, the cause is a cyberattack on the
+    service provider INIT Cloud Solutions. The problems continued on 23
+    December, and customers received their ticket as a PDF by email.
+disclosedOn: "2026-12-01"
+attackTypes: [supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+related:
+  - organization: init-cloud-solutions
+    role: supplier
+sources:
+  - title: "Hansecom-Störung: Deutschlandticket und Nahverkehrs-Apps bundesweit betroffen"
+    publisher: "Borncity"
+    url: https://borncity.com/news/hansecom-stoerung-deutschlandticket-und-nahverkehrs-apps-bundesweit-betroffen/
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2027-01-02"
+  - title: "Betreiber der ÖPNV-App kündigt Ende der Probleme an"
+    publisher: "WDR"
+    url: https://www1.wdr.de/nrw/verkehr/verkehrsthemen/oepnv-stoerung-app-nrw-dortmund-dsw21-essen-ruhrbahn-102.html
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -1,0 +1,44 @@
+id: 2026-12-16-fb-camping-gruppe
+organization: fb-camping-gruppe
+title:
+  de: "Buchung bei der FB Camping Gruppe vom Vorfall bei feratel betroffen"
+  en: "Booking at the FB Camping group affected by the incident at feratel"
+summary:
+  de: >-
+    Die FB Camping Gruppe informierte am 16. Dezember 2026 über den Abfluss
+    von Gästedaten bei feratel. Nach ihrem Kenntnisstand war eine Buchung
+    betroffen. Der Gast erhielt eine WhatsApp-Nachricht mit einer
+    Zahlungsaufforderung, überwies aber kein Geld. Die Gruppe deaktivierte
+    die Schnittstelle zu feratel vorsorglich, ihr eigenes Buchungssystem war
+    nicht betroffen.
+  en: >-
+    On 16 December 2026, the German campsite operator FB Camping Gruppe
+    reported an outflow of guest data at feratel. As far as it knows, one
+    booking was affected. The guest received a WhatsApp message demanding
+    payment but did not transfer any money. The group deactivated the
+    interface to feratel as a precaution; its own booking system was not
+    affected.
+disclosedOn: "2026-12-16"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Zur Gruppe gehören vier Plätze: Campingpark Südheide, Camping am Deich,
+      Nordseecamping zum Seehund und Campingpark Kalletal.
+    en: >-
+      The group operates four sites: Campingpark Südheide, Camping am Deich,
+      Nordseecamping zum Seehund and Campingpark Kalletal.
+related:
+  - organization: feratel
+    role: supplier
+sources:
+  - title: "Ein Hinweis zu euren Campingbuchungen nach dem Sicherheitsvorfall bei Feratel"
+    publisher: "FB Camping Gruppe"
+    url: https://www.nordseecamping.de/post/ein-hinweis-zu-euren-campingbuchungen-nach-dem-sicherheitsvorfall-bei-feratel
+    kind: organization
+    publishedOn: "2026-12-16"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

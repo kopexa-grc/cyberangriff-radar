@@ -1,0 +1,46 @@
+id: 2026-11-27-stadtbus-dormagen
+organization: stadtbus-dormagen
+title:
+  de: "HandyTicket-App in Dormagen nach Vorfall bei INIT abgeschaltet"
+  en: "Mobile ticket app in Dormagen switched off after incident at INIT"
+summary:
+  de: >-
+    StadtBus Dormagen teilte am 27. November 2026 mit, dass die
+    HandyTicket-App vorsorglich außer Funktion ist, bis Sicherheitslücken
+    behoben sind. Betreiber der App ist INIT, früher HanseCom. Am 21.
+    Dezember bot das Unternehmen den Nutzern eine Übergangslösung an.
+  en: >-
+    On 27 November 2026, StadtBus Dormagen announced that the HandyTicket
+    app had been taken out of service as a precaution until security flaws
+    are fixed. The app is operated by INIT, formerly HanseCom. On 21
+    December the company offered users an interim solution.
+disclosedOn: "2026-11-27"
+attackTypes: [supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Zum damaligen Stand war ein Cyberangriff auf INIT wahrscheinlich, aber
+      nicht bestätigt. Ob Kundendaten abgeflossen sind, war offen.
+    en: >-
+      At that time, a cyberattack on INIT was likely but not confirmed. It was
+      unclear whether customer data had been taken.
+related:
+  - organization: init-cloud-solutions
+    role: supplier
+sources:
+  - title: "UPDATE: Technische Störung in der HandyTicket Deutschland-App"
+    publisher: "StadtBus Dormagen"
+    url: https://www.stadtbus-dormagen.de/
+    kind: organization
+    publishedOn: "2026-12-21"
+    accessedOn: "2027-01-02"
+  - title: "Ticket-Apps mehrerer Verkehrsbetriebe fallen wegen Störung bei INIT aus"
+    publisher: "Dr. Web"
+    url: https://www.drweb.de/init-stoerung-ticket-apps-nahverkehr/
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

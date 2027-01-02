@@ -1,0 +1,56 @@
+id: 2026-12-30-fleetster
+organization: fleetster
+title:
+  de: "Kundendaten über Lücken in der Buchungssoftware fleetster heruntergeladen"
+  en: "Customer data downloaded through flaws in the fleetster booking software"
+summary:
+  de: >-
+    Unbefugte haben zwischen dem 23. und 28. Dezember 2026 Sicherheitslücken
+    in der Buchungssoftware von fleetster ausgenutzt und Kundendaten
+    heruntergeladen. Das teilte der Carsharing-Anbieter mikar mit, der die
+    Software nutzt. Nach Angaben von mikar hat fleetster verdächtige Konten
+    gesperrt und die genutzten Zugriffsmöglichkeiten weitgehend gesperrt. An
+    der vollständigen Schließung der Lücken wurde am 30. Dezember noch
+    gearbeitet.
+  en: >-
+    Between 23 and 28 December 2026, unauthorized parties exploited
+    vulnerabilities in the booking software of fleetster and downloaded
+    customer data. This was announced by the car sharing provider mikar,
+    which uses the software. According to mikar, fleetster has blocked
+    suspicious accounts and largely blocked the access routes used. Work on
+    fully closing the vulnerabilities was still under way on 30 December.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-23"
+  to: "2026-12-28"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Auf den Startseiten und der Newsseite von fleetster fand Blogspan.net am
+      31. Dezember keinen Hinweis auf den Vorfall. Ob weitere Kunden betroffen
+      sind, ist offen.
+    en: >-
+      On 31 December, Blogspan.net found no notice about the incident on the
+      fleetster home pages or news page. Whether other customers are affected
+      is unknown.
+related:
+  - organization: mikar
+    role: customer
+sources:
+  - title: "Datenschutzvorfall"
+    publisher: "mikar"
+    url: https://mikar.de/datenschutzvorfall/
+    kind: related-party
+    publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
+  - title: "Das Datenleck beim Carsharing von mikar kann auch gelöschte Konten treffen"
+    publisher: "Blogspan.net"
+    url: https://www.blogspan.net/mikar-carsharing-datenleck-fleetster/
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

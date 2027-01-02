@@ -1,0 +1,41 @@
+id: 2026-11-26-mobiel
+organization: mobiel
+title:
+  de: "App moBiel YOU nach Cyberangriff auf INIT ausgefallen"
+  en: "moBiel YOU app down after cyberattack on INIT"
+summary:
+  de: >-
+    Der Bielefelder Verkehrsbetrieb moBiel meldete am 26. November 2026 den
+    Ausfall mehrerer Ticket-Apps, darunter die eigene App moBiel YOU. Grund
+    ist laut WDR ein Cyberangriff auf den Dienstleister INIT Cloud
+    Solutions. Am 23. Dezember lief die App nach Angaben des Unternehmens zu
+    großen Teilen wieder, einige Funktionen fehlten noch.
+  en: >-
+    On 26 November 2026, the Bielefeld transport company moBiel reported
+    that several ticket apps were down, including its own app moBiel YOU.
+    According to WDR, the cause is a cyberattack on the service provider
+    INIT Cloud Solutions. On 23 December, the company said the app was
+    largely working again, with some functions still missing.
+disclosedOn: "2026-11-26"
+attackTypes: [supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+related:
+  - organization: init-cloud-solutions
+    role: supplier
+sources:
+  - title: "Ticket-Apps mehrerer Verkehrsbetriebe fallen wegen Störung bei INIT aus"
+    publisher: "Dr. Web"
+    url: https://www.drweb.de/init-stoerung-ticket-apps-nahverkehr/
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2027-01-02"
+  - title: "Betreiber der ÖPNV-App kündigt Ende der Probleme an"
+    publisher: "WDR"
+    url: https://www1.wdr.de/nrw/verkehr/verkehrsthemen/oepnv-stoerung-app-nrw-dortmund-dsw21-essen-ruhrbahn-102.html
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

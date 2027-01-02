@@ -1,0 +1,50 @@
+id: 2026-12-08-dsw21
+organization: dsw21
+title:
+  de: "DSW21-App nach Cyberangriff auf INIT ausgefallen"
+  en: "DSW21 app down after cyberattack on INIT"
+summary:
+  de: >-
+    Über die App des Dortmunder Verkehrsunternehmens DSW21 ließen sich seit
+    Anfang Dezember 2026 keine Tickets kaufen oder vorzeigen. Darüber
+    berichtete der WDR am 8. Dezember. Ursache ist laut WDR ein Cyberangriff
+    auf den Dienstleister INIT Cloud Solutions. Abo-Kunden erhielten
+    digitale Ersatztickets per E-Mail. Das Unternehmen erwartet, dass die
+    App Anfang Januar 2027 wieder funktioniert.
+  en: >-
+    Since early December 2026, tickets could be neither bought nor shown in
+    the app of the Dortmund transport company DSW21, the broadcaster WDR
+    reported on 8 December. According to WDR, the cause is a cyberattack on
+    the service provider INIT Cloud Solutions. Subscribers received digital
+    replacement tickets by email. The company expects the app to work again
+    in early January 2027.
+disclosedOn: "2026-12-08"
+attackTypes: [supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Nach Angaben von DSW21 waren rund 9.600 Abo-Kundinnen und Kunden von der
+      Störung betroffen.
+    en: >-
+      According to DSW21, around 9,600 subscribers were affected by the
+      disruption.
+related:
+  - organization: init-cloud-solutions
+    role: supplier
+sources:
+  - title: "DSW21-App ausgefallen: Alternativen für Tickets"
+    publisher: "WDR"
+    url: https://www1.wdr.de/nrw/dortmund/dortmund-dsw21-stoerung-app-tickets-100.html
+    kind: media
+    publishedOn: "2026-12-08"
+    accessedOn: "2027-01-02"
+  - title: "Betreiber der ÖPNV-App kündigt Ende der Probleme an"
+    publisher: "WDR"
+    url: https://www1.wdr.de/nrw/verkehr/verkehrsthemen/oepnv-stoerung-app-nrw-dortmund-dsw21-essen-ruhrbahn-102.html
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -1,0 +1,60 @@
+id: 2026-12-01-verkehrsverbund-oberelbe
+organization: verkehrsverbund-oberelbe
+title:
+  de: "App VVO mobil nach Vorfall bei INIT ohne Ticketverkauf"
+  en: "VVO mobil app without ticket sales after incident at INIT"
+summary:
+  de: >-
+    Über die App VVO mobil des Verkehrsverbunds Oberelbe lassen sich seit
+    Ende November 2026 keine Fahrkarten kaufen. Hintergrund ist ein
+    IT-Sicherheitsvorfall beim Dienstleister INIT Cloud Solutions, laut WDR
+    ein Cyberangriff. Der Verbund rechnete am 21. Dezember mit einem
+    Neustart zu Beginn des Jahres 2027. Abonnenten bekamen ihre Tickets
+    ersatzweise per E-Mail.
+  en: >-
+    Since the end of November 2026, tickets cannot be bought in the VVO
+    mobil app of the Oberelbe transport association around Dresden. The
+    reason is an IT security incident at the service provider INIT Cloud
+    Solutions, according to WDR a cyberattack. On 21 December, the
+    association expected a restart at the beginning of 2027. Subscribers
+    received their tickets by email instead.
+disclosedOn: "2026-12-01"
+occurred:
+  from: "2026-11"
+attackTypes: [supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Im gesamten Verbund waren rund 14.000 Kundinnen und Kunden mit digitalem
+      Abo betroffen, die Abos vertreiben die Dresdner Verkehrsbetriebe. Nach
+      Angaben von INIT sind keine Kundendaten abgeflossen.
+    en: >-
+      Across the association, around 14,000 customers with a digital
+      subscription were affected; the subscriptions are sold by the Dresden
+      transport company DVB. According to INIT, no customer data was taken.
+related:
+  - organization: init-cloud-solutions
+    role: supplier
+sources:
+  - title: "Hansecom-Störung: Deutschlandticket und Nahverkehrs-Apps bundesweit betroffen"
+    publisher: "Borncity"
+    url: https://borncity.com/news/hansecom-stoerung-deutschlandticket-und-nahverkehrs-apps-bundesweit-betroffen/
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2027-01-02"
+  - title: "VVO-App bleibt bis ins neue Jahr gestört: Das müssen Fahrgäste wissen"
+    publisher: "DieSachsen.de"
+    url: https://www.diesachsen.de/meissen-news/vvo-app-bleibt-bis-ins-neue-jahr-gestoert-das-muessen-fahrgaeste-wissen-3214692
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2027-01-02"
+  - title: "Betreiber der ÖPNV-App kündigt Ende der Probleme an"
+    publisher: "WDR"
+    url: https://www1.wdr.de/nrw/verkehr/verkehrsthemen/oepnv-stoerung-app-nrw-dortmund-dsw21-essen-ruhrbahn-102.html
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

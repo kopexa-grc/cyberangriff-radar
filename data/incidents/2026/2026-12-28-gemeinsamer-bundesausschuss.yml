@@ -1,0 +1,52 @@
+id: 2026-12-28-gemeinsamer-bundesausschuss
+organization: gemeinsamer-bundesausschuss
+title:
+  de: "Nutzerdaten aus Qualitätsberichtsportalen des G-BA abgerufen"
+  en: "User data retrieved from quality report portals of the German Federal Joint Committee"
+summary:
+  de: >-
+    Ein unbefugter Dritter verschaffte sich am 22. Dezember 2026 über eine
+    Sicherheitslücke Zugang zu den Servern der Portale für die
+    Qualitätsberichte der Krankenhäuser beim Gemeinsamen Bundesausschuss.
+    Der G-BA bestätigte den Vorfall gegenüber medconweb. Abgerufen wurden
+    Nutzerlisten mit Namen, E-Mail-Adressen und Angaben zur Organisation,
+    teilweise auch Postanschriften. Der Zugriff wurde noch am selben Tag
+    unterbunden und die Lücke geschlossen. Die Nutzer wurden am 28. Dezember
+    informiert.
+  en: >-
+    On 22 December 2026, an unauthorized third party used a vulnerability to
+    gain access to the servers of the portals for hospital quality reports
+    at the Federal Joint Committee (G-BA), the highest decision-making body
+    of Germany's statutory health system. The G-BA confirmed the incident to
+    medconweb. User lists with names, email addresses and details of the
+    organization were retrieved, in some cases also postal addresses. The
+    access was stopped and the vulnerability closed on the same day. Users
+    were informed on 28 December.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-22"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die vier betroffenen Portale sind vorübergehend nicht verfügbar.
+      Passwörter waren laut G-BA mit dem Verfahren bcrypt geschützt.
+      Veränderungen an den Qualitätsberichten wurden nicht festgestellt. Der
+      Bundesbeauftragte für den Datenschutz ist informiert.
+    en: >-
+      The four affected portals are temporarily unavailable. According to the
+      G-BA, passwords were protected with the bcrypt method. No changes to the
+      quality reports were found. The Federal Commissioner for Data Protection
+      has been informed.
+sources:
+  - title: "Cyberangriff auf G-BA: Personenbezogene Daten aus Qualitätsberichtsportalen abgerufen"
+    publisher: "medconweb"
+    url: https://www.medconweb.de/blog/qualitaet/cyberangriff-auf-g-ba-personenbezogene-daten-aus-qualitaetsberichtsportalen-abgerufen/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

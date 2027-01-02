@@ -1,0 +1,45 @@
+id: 2026-12-30-stadtwerke-muenchen
+organization: stadtwerke-muenchen
+title:
+  de: "Unberechtigter Zugriff auf E-Mail-Verteiler der Stadtwerke München"
+  en: "Unauthorized access to mailing lists of Stadtwerke München"
+summary:
+  de: >-
+    Die Stadtwerke München meldeten am 30. Dezember 2026 einen
+    Datenschutzvorfall beim Newsletter-Dienstleister CleverReach.
+    Unberechtigte konnten am 22. Dezember vorübergehend auf E-Mail-Verteiler
+    zugreifen, die das Unternehmen für den Versand von Pressemitteilungen
+    nutzt. Mögliche Betroffene wurden per E-Mail informiert. Eigene
+    IT-Systeme und Kundendaten sind nach Angaben der Stadtwerke nicht
+    betroffen.
+  en: >-
+    The Munich municipal utility Stadtwerke München reported a data
+    protection incident at the newsletter provider CleverReach on 30
+    December 2026. On 22 December, unauthorized parties were temporarily
+    able to access mailing lists that the company uses to send press
+    releases. People who may be affected were informed by email. According
+    to the utility, its own IT systems and customer data are not affected.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-22"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Namen und Inhalte von E-Mails wurden laut Bericht nicht eingesehen.
+    en: >-
+      According to the report, names and the contents of emails were not
+      viewed.
+related:
+  - organization: cleverreach
+    role: supplier
+sources:
+  - title: "Stadtwerke München von Sicherheitsvorfall betroffen"
+    publisher: "Süddeutsche Zeitung"
+    url: https://www.sueddeutsche.de/muenchen/stadtwerke-muenchen-datenschutzvorfall-cleverreach-e-mail-adressen-muenchen-li.3603271
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

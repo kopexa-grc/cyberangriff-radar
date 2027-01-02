@@ -1,0 +1,48 @@
+id: 2026-11-30-mainzer-mobilitaet
+organization: mainzer-mobilitaet
+title:
+  de: "Apps der Mainzer Mobilität nach Vorfall bei INIT gestört"
+  en: "Apps of Mainzer Mobilität disrupted after incident at INIT"
+summary:
+  de: >-
+    In den Apps der Mainzer Mobilität fielen nach einem Sicherheitsvorfall
+    beim IT-Dienstleister INIT Cloud Solutions der Ticketkauf und die
+    Verbindungsauskunft aus. Gebuchte Tickets wurden nicht richtig
+    angezeigt. Darüber berichteten heise online am 30. November 2026 und Dr.
+    Web am 1. Dezember.
+  en: >-
+    In the apps of transport operator Mainzer Mobilität, ticket sales and
+    journey planning failed after a security incident at IT service provider
+    INIT Cloud Solutions. Tickets already booked were not displayed
+    correctly. heise online reported this on 30 November 2026 and Dr. Web on
+    1 December.
+disclosedOn: "2026-11-30"
+attackTypes: [supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Zum damaligen Stand war ein Cyberangriff auf INIT wahrscheinlich, aber
+      nicht bestätigt. Ob Kundendaten abgeflossen sind, war offen.
+    en: >-
+      At that time, a cyberattack on INIT was likely but not confirmed. It was
+      unclear whether customer data had been taken.
+related:
+  - organization: init-cloud-solutions
+    role: supplier
+sources:
+  - title: "Hinweise auf Cyberattacke: Deutschlandticket-App und weitere noch offline"
+    publisher: "heise online"
+    url: https://www.heise.de/news/Hinweise-auf-Cyberattacke-Deutschlandticket-App-und-weitere-noch-offline-11543495.html
+    kind: media
+    publishedOn: "2026-11-30"
+    accessedOn: "2027-01-02"
+  - title: "Ticket-Apps mehrerer Verkehrsbetriebe fallen wegen Störung bei INIT aus"
+    publisher: "Dr. Web"
+    url: https://www.drweb.de/init-stoerung-ticket-apps-nahverkehr/
+    kind: media
+    publishedOn: "2026-12-01"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

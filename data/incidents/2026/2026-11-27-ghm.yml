@@ -1,0 +1,46 @@
+id: 2026-11-27-ghm
+organization: ghm
+title:
+  de: "Kundendaten der Messe Heim+Handwerk bei Ticketdienstleister abgegriffen"
+  en: "Customer data of the Heim+Handwerk fair taken at ticketing provider"
+summary:
+  de: >-
+    Die Gesellschaft für Handwerksmessen (GHM) in München informierte
+    Besucher, Aussteller und Medien am 27. November 2026 über einen
+    Sicherheitsvorfall beim externen Betreiber ihres Ticket- und
+    Akkreditierungssystems. Die Angreifer griffen am 23. November Daten der
+    Kundenkonten ab, darunter E-Mail-Adresse, Benutzername und Passwort.
+    Zahlungsdaten sind nicht betroffen. Betroffen sein können Kunden der
+    Heim+Handwerk und weiterer Messen der GHM.
+  en: >-
+    The trade fair organizer GHM in Munich informed visitors, exhibitors and
+    media on 27 November 2026 about a security incident at the external
+    operator of its ticketing and accreditation system. On 23 November, the
+    attackers took data from customer accounts, including email address,
+    username and password. Payment data is not affected. Customers of the
+    Heim+Handwerk fair and of other GHM fairs may be affected.
+disclosedOn: "2026-11-27"
+occurred:
+  from: "2026-11-23"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Den Dienstleister nennt der Bericht nicht. Die Zahl der Betroffenen war
+      am 29. November noch offen. Die Passwörter wurden zurückgesetzt, die
+      Datenschutzaufsicht ist informiert.
+    en: >-
+      The report does not name the service provider. The number of people
+      affected was still unknown on 29 November. Passwords were reset and the
+      data protection authority has been informed.
+sources:
+  - title: "Angriff auf bekannte Münchner Messe: Hacker greifen Kundendaten ab"
+    publisher: "tz"
+    url: https://www.tz.de/muenchen/stadt/muenchen-messe-messegelaende-hacker-heim-und-handwerk-food-and-life-internationale-handwerksmesse-94613245.html
+    kind: media
+    publishedOn: "2026-11-29"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

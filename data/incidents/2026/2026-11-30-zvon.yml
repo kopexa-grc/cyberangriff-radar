@@ -1,0 +1,41 @@
+id: 2026-11-30-zvon
+organization: zvon
+title:
+  de: "Ticket-App des ZVON nach Vorfall bei INIT gestört"
+  en: "ZVON ticket app disrupted after incident at INIT"
+summary:
+  de: >-
+    Die App des Verkehrsverbunds Oberlausitz-Niederschlesien (ZVON) zeigte
+    nach einem Sicherheitsvorfall beim IT-Dienstleister INIT Cloud Solutions
+    gebuchte Tickets nicht richtig an. INIT hatte am 25. November 2026
+    Systeme vom Netz genommen. Darüber berichtete heise online am 30.
+    November.
+  en: >-
+    The app of the Oberlausitz-Niederschlesien transport association (ZVON)
+    did not display booked tickets correctly after a security incident at IT
+    service provider INIT Cloud Solutions. INIT had taken systems offline on
+    25 November 2026. heise online reported this on 30 November.
+disclosedOn: "2026-11-30"
+attackTypes: [supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Zum damaligen Stand war ein Cyberangriff auf INIT wahrscheinlich, aber
+      nicht bestätigt. Ob Kundendaten abgeflossen sind, war offen.
+    en: >-
+      At that time, a cyberattack on INIT was likely but not confirmed. It was
+      unclear whether customer data had been taken.
+related:
+  - organization: init-cloud-solutions
+    role: supplier
+sources:
+  - title: "Hinweise auf Cyberattacke: Deutschlandticket-App und weitere noch offline"
+    publisher: "heise online"
+    url: https://www.heise.de/news/Hinweise-auf-Cyberattacke-Deutschlandticket-App-und-weitere-noch-offline-11543495.html
+    kind: media
+    publishedOn: "2026-11-30"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -1,0 +1,52 @@
+id: 2026-11-10-lyceum
+organization: lyceum
+title:
+  de: "Angriff auf die Plattform des Cloud-Anbieters Lyceum"
+  en: "Attack on the platform of the cloud provider Lyceum"
+summary:
+  de: >-
+    Der Cloud-Anbieter Lyceum schaltete seine Plattform am 9. November 2026
+    nach einem Cyberangriff vorübergehend ab. Das Unternehmen schreibt den
+    Angriff einem autonomen, agentenbasierten System zu. Der Angreifer hatte
+    Zugriff auf die Nutzerdatenbank mit E-Mail-Adressen, Ansprechpartnern,
+    Firmenadressen und teilweise Telefonnummern. Lyceum informierte am 10.
+    November alle registrierten Nutzer, meldete den Vorfall der Berliner
+    Datenschutzbehörde und erstattete Strafanzeige. Alle Dienste laufen
+    wieder.
+  en: >-
+    The cloud provider Lyceum temporarily shut down its platform on 9
+    November 2026 after a cyberattack. The company attributes the attack to
+    an autonomous, agent-based system. The attacker had access to the user
+    database with email addresses, contact names, company addresses and in
+    some cases phone numbers. Lyceum notified all registered users on 10
+    November, reported the incident to the Berlin data protection authority
+    and filed a criminal complaint. All services are running again.
+disclosedOn: "2026-11-10"
+occurred:
+  from: "2026-11-09"
+  to: "2026-11-10"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Den Zugang ermöglichten laut Lyceum Angaben im Quellcode einer
+      veralteten Version eines eigenen Open-Source-Werkzeugs und eine
+      Schwachstelle bei einem externen Datenbankanbieter. Zahlungsdaten und
+      API-Schlüssel waren nicht betroffen. Wer hinter dem Angriff steckt, ist
+      nicht bekannt.
+    en: >-
+      According to Lyceum, access was made possible by information in the
+      source code of an outdated version of its own open source tool and a
+      vulnerability at an external database provider. Payment data and API
+      keys were not affected. It is not known who is behind the attack.
+sources:
+  - title: "Update on the November 2026 security incident"
+    publisher: "Lyceum"
+    url: https://lyceum.technology/blog/november-2026-security-incident/
+    kind: organization
+    publishedOn: "2026-11-13"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"
