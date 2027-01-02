@@ -12,7 +12,8 @@ summary:
     demnach vorsorglich vom Netz getrennt, die Verwaltung war nur eingeschränkt
     arbeitsfähig und teilweise per Telefon und E-Mail erreichbar. Zu einem
     Datenabfluss und zum Umfang des Schadens lagen laut dem Portal zunächst
-    keine Angaben vor.
+    keine Angaben vor. Der Bürgermeister bestätigte laut rbb24 in einer
+    Mitteilung, dass die Stadtverwaltung mit Ransomware angegriffen wurde.
   en: >-
     According to Comparitech, the city administration of Wriezen announced on
     18 July 2026 that it had detected a cyberattack. According to the
@@ -22,7 +23,8 @@ summary:
     the administration was able to work only to a limited extent and was
     partly reachable by phone and email. According to the portal, no
     information was initially available on a data outflow or the extent of the
-    damage.
+    damage. According to rbb24, the mayor confirmed in a statement that the
+    city administration had been attacked with ransomware.
 disclosedOn: "2026-07-18"
 attackTypes: [ransomware]
 status: reported
@@ -30,14 +32,16 @@ impact:
   operationsDisrupted: true
   note:
     de: >-
-      Die Einordnung als Ransomware-Angriff stammt vom Fachportal Kommunaler
-      Notbetrieb; die dort verlinkten Mitteilungen der Stadt waren am 13.
+      Laut rbb24 vom 19. Juli 2026 verzögerte sich die Bearbeitung von
+      Bürgeranliegen; ob ein Lösegeld gefordert wurde, war nicht bekannt. Die
+      vom Fachportal Kommunaler Notbetrieb verlinkten Mitteilungen der Stadt waren am 13.
       Dezember 2026 nicht mehr abrufbar. Laut dem Portal meldete die Stadt am
       24. Juli 2026, dass Telefon und E-Mail wieder funktionieren. Die
       Angreifer sind laut Comparitech unbekannt.
     en: >-
-      The classification as a ransomware attack comes from the specialist
-      portal Kommunaler Notbetrieb; the city's notices linked there were no
+      According to rbb24 on 19 July 2026, the handling of residents' requests
+      was delayed; it was not known whether a ransom had been demanded. The
+      city's notices linked by the portal Kommunaler Notbetrieb were no
       longer available on 13 December 2026. According to the portal, the city
       reported on 24 July 2026 that phone and email were working again.
       According to Comparitech, the attackers are unknown.
@@ -53,4 +57,10 @@ sources:
     url: https://www.comparitech.com/news/ransomware-roundup-july-2026/
     kind: researcher
     accessedOn: "2026-12-13"
-reviewedAt: "2026-12-13"
+  - title: "Wriezener Stadtverwaltung ist Opfer von Cyberangriff"
+    publisher: rbb24
+    url: https://www.rbb24.de/panorama/beitrag/2026/07/cyberangriff-auf-stadtverwaltung-wriezen.html
+    kind: media
+    publishedOn: "2026-07-19"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

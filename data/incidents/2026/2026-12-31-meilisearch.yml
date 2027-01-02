@@ -1,0 +1,40 @@
+id: 2026-12-31-meilisearch
+organization: meilisearch
+title:
+  de: "Hauptschlüssel der Cloud-Projekte von Meilisearch entwendet"
+  en: "Master keys of Meilisearch Cloud projects stolen"
+summary:
+  de: >-
+    Beim französischen Suchmaschinen-Anbieter Meilisearch hat ein Unbefugter
+    am Abend des 31. Dezember 2026 auf interne Systeme zugegriffen und Daten
+    entwendet. Darunter sind die Hauptschlüssel der Projekte in Meilisearch
+    Cloud. Das Unternehmen hat alle Projekte auf Lesezugriff gesetzt, bis
+    die Kunden ihren Schlüssel erneuern.
+  en: >-
+    On the evening of 31 December 2026, an unauthorised person accessed
+    internal systems of French search engine provider Meilisearch and stole
+    data. It includes the master keys of Meilisearch Cloud projects. The
+    company has put all projects in read-only mode until customers renew
+    their key.
+disclosedOn: "2026-12-31"
+occurred:
+  from: "2026-12-31"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Hinterlegte Schlüssel für KI-Anbieter sind laut Meilisearch nicht
+      betroffen.
+    en: >-
+      According to Meilisearch, stored keys for AI providers are not affected.
+sources:
+  - title: "Security incident: unauthorized access to internal data"
+    publisher: "Meilisearch"
+    url: https://status.meilisearch.com/en/incident/1171339
+    kind: organization
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -1,0 +1,46 @@
+id: 2026-04-22-foire-du-valais
+organization: foire-du-valais
+title:
+  de: "Foire du Valais vom Ransomware-Angriff auf einen Walliser IT-Dienstleister betroffen"
+  en: "Foire du Valais affected by the ransomware attack on a Valais IT service provider"
+summary:
+  de: >-
+    Foire du Valais ist von dem Cyberangriff betroffen, der am 12. April
+    2026 auch die Gemeinde Vétroz traf. Das berichtete 20 minutes am 22.
+    April 2026 unter Berufung auf Le Nouvelliste. Beide nutzen denselben
+    IT-Dienstleister. Die Messe verlor den Zugriff auf zwei Server, einen
+    für die Buchhaltung und einen für die Drehkreuze. Der Server für die
+    Drehkreuze lief am 22. April wieder, der für die Buchhaltung war am
+    Vortag noch blockiert.
+  en: >-
+    Foire du Valais is affected by the cyberattack that also hit the
+    municipality of Vétroz in the Swiss canton of Valais on 12 April 2026,
+    20 minutes reported on 22 April 2026, citing Le Nouvelliste. Both use
+    the same IT service provider. The trade fair lost access to two servers,
+    one for accounting and one for the turnstiles. The turnstile server was
+    working again by 22 April, while the accounting server was still blocked
+    the day before.
+disclosedOn: "2026-04-22"
+occurred:
+  from: "2026-04-12"
+attackTypes: [ransomware, supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Den Namen des IT-Dienstleisters nennt der Bericht nicht.
+    en: >-
+      The report does not name the IT service provider.
+actor:
+  name: Akira
+  attributedBy: "20 minutes, citing Le Nouvelliste"
+sources:
+  - title: "Valais : La cyberattaque qui a paralysé Vétroz a fait d'autres victimes"
+    publisher: "20 minutes"
+    url: https://www.20min.ch/fr/story/valais-la-cyberattaque-qui-a-paralyse-vetroz-a-fait-d-autres-victimes-103550469
+    kind: media
+    publishedOn: "2026-04-22"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

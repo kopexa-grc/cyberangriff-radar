@@ -1,0 +1,49 @@
+id: 2026-03-28-owncloud
+organization: owncloud
+title:
+  de: "Zugangsdaten der Build-Umgebung von ownCloud durch manipulierten Trivy-Scanner gefährdet"
+  en: "Credentials of ownCloud's build environment exposed by compromised Trivy scanner"
+summary:
+  de: >-
+    ownCloud teilte am 28. März 2026 mit, dass die manipulierte Version des
+    Sicherheitsscanners Trivy in seiner Build-Umgebung lief. Zugangsdaten
+    für die Build- und Release-Infrastruktur gelangten dadurch
+    wahrscheinlich an die Angreifer. Container-Images und Nightly-Builds,
+    die nach dem 19. März entstanden, gelten als möglicherweise
+    kompromittiert und wurden entfernt. Quellcode, ältere stabile Versionen
+    und Kundendaten waren nach Angaben des Unternehmens nicht betroffen.
+  en: >-
+    ownCloud announced on 28 March 2026 that the compromised version of the
+    security scanner Trivy had run in its build environment. Credentials for
+    the build and release infrastructure were therefore likely exposed to
+    the attackers. Container images and nightly builds created after 19
+    March are considered potentially compromised and were removed. According
+    to the company, source code, earlier stable releases and customer data
+    were not affected.
+disclosedOn: "2026-03-28"
+occurred:
+  from: "2026-03-19"
+attackTypes: [supply-chain, malware]
+vector: third-party
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      ownCloud konnte vorübergehend keine neuen Versionen oder Patches
+      veröffentlichen und rechnete mit mehreren Wochen bis zur
+      Wiederherstellung.
+    en: >-
+      ownCloud was temporarily unable to release new versions or patches and
+      expected restoration to take several weeks.
+related:
+  - organization: aqua-security
+    role: supplier
+sources:
+  - title: "Security Notice: Impact of CVE-2026-33634 on ownCloud Build Infrastructure"
+    publisher: "ownCloud"
+    url: https://owncloud.com/security-advisories/security-notice-impact-of-cve-2026-33634-on-owncloud-build-infrastructure/
+    kind: organization
+    publishedOn: "2026-03-28"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

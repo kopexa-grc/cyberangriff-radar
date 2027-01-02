@@ -32,14 +32,17 @@ summary:
 disclosedOn: "2026-04-15"
 occurred:
   from: "2026-04-12"
-attackTypes: [other]
+attackTypes: [ransomware, supply-chain]
 vector: third-party
 status: confirmed
 impact:
   operationsDisrupted: true
   note:
     de: >-
-      Den Dienstleister und die Art des Angriffs nennen die Quellen nicht. Die
+      Den Dienstleister nennen die Quellen nicht. 20 minutes schreibt von einer
+      Ransomware der Gruppe Akira; auch die Foire du Valais, Air-Glaciers und
+      das Unternehmen Abrifeu waren als Kunden desselben Dienstleisters
+      betroffen. Die
       Gemeinde spricht von rund zehn Tagen Beeinträchtigung der Verwaltung;
       Datenbanken und wesentliche Software waren laut Keystone-ATS fast eine
       Woche nicht zugänglich. Nach Angaben der Gemeinde gingen höchstens Daten
@@ -48,7 +51,9 @@ impact:
       April 2026 waren einzelne Zahlungs- und Fakturierungsvorgänge noch nicht
       vollständig wiederhergestellt.
     en: >-
-      The sources do not name the service provider or the type of attack. The
+      The sources do not name the service provider. 20 minutes writes of
+      ransomware by the Akira group; Foire du Valais, Air-Glaciers and the
+      company Abrifeu were also affected as customers of the same provider. The
       municipality speaks of about ten days of disruption to the
       administration; according to Keystone-ATS, databases and essential
       software were inaccessible for nearly a week. According to the
@@ -90,4 +95,10 @@ sources:
     kind: media
     publishedOn: "2026-04-27"
     accessedOn: "2026-12-13"
-reviewedAt: "2026-12-13"
+  - title: "Valais : La cyberattaque qui a paralysé Vétroz a fait d'autres victimes"
+    publisher: "20 minutes"
+    url: https://www.20min.ch/fr/story/valais-la-cyberattaque-qui-a-paralyse-vetroz-a-fait-d-autres-victimes-103550469
+    kind: media
+    publishedOn: "2026-04-22"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

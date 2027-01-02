@@ -1,0 +1,41 @@
+id: 2026-12-28-contec
+organization: contec
+title:
+  de: "Onlineshop des japanischen Herstellers Contec über Dienstleister angegriffen"
+  en: "Online shop of Japanese manufacturer Contec attacked via contractor"
+summary:
+  de: >-
+    Der japanische Hersteller von Industriecomputern Contec meldete einen
+    unbefugten Zugriff auf seinen Onlineshop. Ausgangspunkt war ein Server
+    des Entwicklungsdienstleisters ND&I, in den am 21. Dezember 2026
+    eingebrochen wurde. Kundendaten, Angebote und Bestellungen waren für
+    Dritte zugänglich, der Shop ist seit dem 23. Dezember geschlossen.
+  en: >-
+    Japanese industrial computer maker Contec reported unauthorised access
+    to its online shop. The starting point was a server of development
+    contractor ND&I that was broken into on 21 December 2026. Customer data,
+    quotes and orders were accessible to third parties, and the shop has
+    been closed since 23 December.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-21"
+attackTypes: [unauthorized-access, supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen sein können nach vorläufiger Schätzung bis zu 11.600 Personen.
+      Ein Abfluss ist nicht nachgewiesen.
+    en: >-
+      According to a preliminary estimate, up to 11,600 people may be
+      affected. An outflow has not been proven.
+sources:
+  - title: "コンテック通販に委託先経由で侵入、最大1万1600人漏えいか ― 見積装う偽請求に注意"
+    publisher: "PRSOL:CC"
+    url: https://www.prsol.cc/2027/01/02/contec-eshop-breach-11600-ndi-contractor-analysis/
+    kind: media
+    publishedOn: "2027-01-02"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

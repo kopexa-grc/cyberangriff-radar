@@ -1,0 +1,39 @@
+id: 2026-07-27-bielefeld-marketing
+organization: bielefeld-marketing
+title:
+  de: "Kundendaten aus dem Onlineshop von Bielefeld Marketing gestohlen"
+  en: "Customer data stolen from Bielefeld Marketing's online shop"
+summary:
+  de: >-
+    Aus dem Onlineshop shop.bielefeld.jetzt wurden Kundendaten gestohlen.
+    Der Betreiber Bielefeld Marketing stellte am 23. Juli 2026 einen
+    unbefugten Zugriff auf Teile seiner Systeme fest und informierte die
+    Betroffenen, wie das Westfalen-Blatt am 27. Juli berichtete. Ursache war
+    eine Sicherheitslücke im verwendeten System WordPress.
+  en: >-
+    Customer data was stolen from the online shop shop.bielefeld.jetzt. Its
+    operator Bielefeld Marketing, the marketing company of the German city
+    of Bielefeld, detected unauthorized access to parts of its systems on 23
+    July 2026 and informed those affected, the Westfalen-Blatt reported on
+    27 July. The cause was a vulnerability in the WordPress system used.
+disclosedOn: "2026-07-27"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind laut Bericht mehrere tausend Kunden. Der Geschäftsführer
+      rät zu erhöhter Vorsicht bei Anrufen und E-Mails.
+    en: >-
+      According to the report, several thousand customers are affected. The
+      managing director advises increased caution with calls and emails.
+sources:
+  - title: "Mehrere tausend Kunden von Datendiebstahl betroffen"
+    publisher: "Westfalen-Blatt"
+    url: https://www.westfalen-blatt.de/owl/bielefeld/marketing-datendiebstahl-wordpress-pishing-3605406
+    kind: media
+    publishedOn: "2026-07-27"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

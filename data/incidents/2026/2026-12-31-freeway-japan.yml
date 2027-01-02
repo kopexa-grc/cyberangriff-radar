@@ -1,0 +1,44 @@
+id: 2026-12-31-freeway-japan
+organization: freeway-japan
+title:
+  de: "Lohndaten beim japanischen Anbieter Freeway Japan offengelegt"
+  en: "Payroll data exposed at Japanese provider Freeway Japan"
+summary:
+  de: >-
+    Unbefugte sind am 20. und 21. Dezember 2026 auf einen Server von Freeway
+    Japan gelangt, auf dem Lohnabrechnung und Kundenverwaltung liefen. Nach
+    Angaben des Unternehmens können Daten von Beschäftigten der Kundenfirmen
+    abgeflossen sein, darunter Gehaltsabrechnungen, Bankkonten und
+    Sozialversicherungsnummern. Auch verschlüsselte nationale Identnummern
+    und der Schlüssel dazu lagen auf dem Server.
+  en: >-
+    On 20 and 21 December 2026, unauthorised parties got into a Freeway
+    Japan server that ran payroll and customer management. According to the
+    company, data on employees of its client firms may have leaked,
+    including payslips, bank accounts and social insurance numbers.
+    Encrypted national identity numbers and the key to them were also on the
+    server.
+disclosedOn: "2026-12-31"
+occurred:
+  from: "2026-12-20"
+  to: "2026-12-21"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen spricht von etwa 860.000 Beschäftigten; die Zahl ist
+      geschätzt und enthält Doppelungen.
+    en: >-
+      The company speaks of about 860,000 employees; the number is an estimate
+      and includes duplicates.
+sources:
+  - title: "フリーウェイ給与計算に不正侵入、約86万人漏えいか ― 口座・明細・マイナンバー鍵も"
+    publisher: "PRSOL:CC"
+    url: https://www.prsol.cc/2027/01/02/freeway-payroll-breach-860k-mynumber-key-analysis/
+    kind: media
+    publishedOn: "2027-01-02"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

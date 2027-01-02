@@ -1,0 +1,43 @@
+id: 2027-01-02-korea-university
+organization: korea-university
+title:
+  de: "Daten von Beschäftigten der Korea University entwendet"
+  en: "Staff data stolen from Korea University"
+summary:
+  de: >-
+    Unbefugte haben am 19. Dezember 2026 zwischen 4 und 5 Uhr auf ein
+    Informationssystem der Korea University in Seoul zugegriffen. Dabei sind
+    Daten von Lehrenden und Beschäftigten abgeflossen, darunter
+    Einwohnernummern, Adressen und Kontonummern. Die Hochschule entdeckte
+    den Vorfall am 31. Dezember und informierte am 2. Januar 2027.
+  en: >-
+    Unauthorised parties accessed an information system of Korea University
+    in Seoul between 4 and 5 a.m. on 19 December 2026. Data on teaching
+    staff and employees leaked, including resident registration numbers,
+    addresses and bank account numbers. The university discovered the
+    incident on 31 December and gave notice on 2 January 2027.
+disclosedOn: "2027-01-02"
+occurred:
+  from: "2026-12-19"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Angreifer nutzten laut Hochschule Zugangsdaten eines Angehörigen und
+      Schwachstellen in Software. Bildungsministerium und
+      Datenschutzkommission sind informiert.
+    en: >-
+      According to the university, the attackers used the credentials of one
+      member and vulnerabilities in software. The education ministry and the
+      data protection commission have been informed.
+sources:
+  - title: "[단독] 고려대 정보시스템 침해사고…교수·강사·직원 주민등록번호·계좌번호 등 개인정보 유출"
+    publisher: "Daily Secu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210671
+    kind: media
+    publishedOn: "2027-01-02"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

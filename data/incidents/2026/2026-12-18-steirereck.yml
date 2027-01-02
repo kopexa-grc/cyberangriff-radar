@@ -1,0 +1,49 @@
+id: 2026-12-18-steirereck
+organization: steirereck
+title:
+  de: "Restaurant Steirereck vom Angriff auf den Reservationsanbieter Aleno betroffen"
+  en: "Restaurant Steirereck affected by the attack on the reservation provider Aleno"
+summary:
+  de: >-
+    Das Wiener Restaurant Steirereck informiert auf seiner Website, dass
+    sein Online-Reservierungssystem Opfer eines Hackerangriffs wurde. Gäste
+    mit bestehender Reservierung erhalten demnach E-Mails, SMS und
+    WhatsApp-Nachrichten mit der Bitte, ihre Kreditkartendaten erneut
+    einzugeben. Das Restaurant bittet, dies nicht zu tun und die Nachrichten
+    zu löschen.
+  en: >-
+    The Vienna restaurant Steirereck states on its website that its online
+    reservation system was the victim of a hacker attack. According to the
+    notice, guests with an existing reservation are receiving emails, text
+    messages and WhatsApp messages asking them to enter their credit card
+    details again. The restaurant asks guests not to do so and to delete the
+    messages.
+disclosedOn: "2026-12-18"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Mitteilung ist undatiert; als Datum erfasst ist der 18. Dezember
+      2026, den FM CyberSecurity in seiner Liste nennt. Den Anbieter nennt das
+      Restaurant nicht beim Namen; Aleno nennt FM CyberSecurity.
+    en: >-
+      The notice is undated; the date recorded is 18 December 2026, which FM
+      CyberSecurity gives in its list. The restaurant does not name the
+      provider; FM CyberSecurity names Aleno.
+related:
+  - organization: aleno
+    role: supplier
+sources:
+  - title: "Hinweis zum Angriff auf das Online-Reservierungssystem"
+    publisher: "Steirereck"
+    url: https://www.steirereck.at/
+    kind: organization
+    accessedOn: "2027-01-02"
+  - title: "Cyberattacks in Austria: figures and list of attacks"
+    publisher: "FM CyberSecurity"
+    url: https://fmcybersecurity.com/en/insights/attacks/austria/
+    kind: researcher
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

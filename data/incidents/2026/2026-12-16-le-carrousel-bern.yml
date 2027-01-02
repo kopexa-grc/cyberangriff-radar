@@ -1,0 +1,46 @@
+id: 2026-12-16-le-carrousel-bern
+organization: le-carrousel-bern
+title:
+  de: "Crêperie Le Carrousel vom Angriff auf den Reservationsanbieter Aleno betroffen"
+  en: "Crêperie Le Carrousel affected by the attack on the reservation provider Aleno"
+summary:
+  de: >-
+    Die Crêperie Le Carrousel in Bern informiert auf ihrer Website über ein
+    Datenleck bei ihrem Reservationssystem Aleno. Es könnten falsche
+    Bestätigungsmails verschickt werden. Gäste müssen nach Angaben des
+    Betriebs nie einen Bestätigungslink anklicken, und eine Vorauszahlung
+    wird nicht verlangt.
+  en: >-
+    The crêperie Le Carrousel in Bern informs guests on its website about a
+    data leak at its reservation system Aleno. Fake confirmation emails may
+    be sent. According to the business, guests never have to click a
+    confirmation link and no prepayment is required.
+disclosedOn: "2026-12-16"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Mitteilung ist undatiert; als Datum erfasst ist der 16. Dezember
+      2026, den FM CyberSecurity in seiner Liste nennt. Ob Daten der eigenen
+      Gäste abgeflossen sind, sagt der Betrieb nicht.
+    en: >-
+      The notice is undated; the date recorded is 16 December 2026, which FM
+      CyberSecurity gives in its list. The business does not say whether data
+      of its own guests was taken.
+related:
+  - organization: aleno
+    role: supplier
+sources:
+  - title: "Achtung, gefälschte Nachrichten bei Reservationen möglich"
+    publisher: "Crêperie Le Carrousel"
+    url: https://www.le-carrousel.ch/
+    kind: organization
+    accessedOn: "2027-01-02"
+  - title: "Cyberattacks in Switzerland: figures and list of attacks"
+    publisher: "FM CyberSecurity"
+    url: https://fmcybersecurity.com/en/insights/attacks/switzerland/
+    kind: researcher
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

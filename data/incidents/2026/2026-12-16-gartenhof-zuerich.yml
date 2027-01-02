@@ -1,0 +1,46 @@
+id: 2026-12-16-gartenhof-zuerich
+organization: gartenhof-zuerich
+title:
+  de: "Restaurant Gartenhof vom Angriff auf den Reservationsanbieter Aleno betroffen"
+  en: "Restaurant Gartenhof affected by the attack on the reservation provider Aleno"
+summary:
+  de: >-
+    Das Restaurant Gartenhof in Zürich informiert auf seiner Website über
+    einen Sicherheitsvorfall bei seinem Reservationspartner Aleno.
+    Gefälschte Nachrichten fordern Gäste per E-Mail und möglicherweise auch
+    über WhatsApp auf, ihre Reservation erneut zu bestätigen oder
+    Zahlungsdaten anzugeben.
+  en: >-
+    The restaurant Gartenhof in Zurich informs guests on its website about a
+    security incident at its reservation partner Aleno. Fake messages sent
+    by email and possibly also by WhatsApp ask guests to reconfirm their
+    reservation or provide payment details.
+disclosedOn: "2026-12-16"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Mitteilung ist undatiert; als Datum erfasst ist der 16. Dezember
+      2026, den FM CyberSecurity in seiner Liste nennt. Ob Daten der eigenen
+      Gäste abgeflossen sind, sagt der Betrieb nicht.
+    en: >-
+      The notice is undated; the date recorded is 16 December 2026, which FM
+      CyberSecurity gives in its list. The business does not say whether data
+      of its own guests was taken.
+related:
+  - organization: aleno
+    role: supplier
+sources:
+  - title: "Hinweis zum Sicherheitsvorfall bei aleno"
+    publisher: "Restaurant Gartenhof"
+    url: https://www.gartenhof.net/
+    kind: organization
+    accessedOn: "2027-01-02"
+  - title: "Cyberattacks in Switzerland: figures and list of attacks"
+    publisher: "FM CyberSecurity"
+    url: https://fmcybersecurity.com/en/insights/attacks/switzerland/
+    kind: researcher
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

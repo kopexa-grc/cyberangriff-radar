@@ -1,0 +1,55 @@
+id: 2026-07-16-enseco
+organization: enseco
+title:
+  de: "Kundendaten von Netzbetreibern beim Zählerdienstleister enseco gestohlen"
+  en: "Customer data of grid operators stolen at meter service provider enseco"
+summary:
+  de: >-
+    Die Enseco GmbH, die für Energieversorger in Deutschland unter anderem
+    Arbeiten an Stromzählern übernimmt, wurde angegriffen. Nach einem
+    Schreiben der Hamburger Energienetze hatten die Angreifer Zugriff auf
+    gespeicherte Daten und luden sie nach bisherigen Erkenntnissen herunter.
+    Darüber berichtete die Hamburger Morgenpost am 16. Juli 2026. Enseco
+    schaltete seine Systeme ab und nahm sie später kontrolliert wieder in
+    Betrieb.
+  en: >-
+    Enseco GmbH, which carries out electricity meter work and other services
+    for energy suppliers in Germany, was attacked. According to a letter
+    from the grid operator Hamburger Energienetze, the attackers had access
+    to stored data and, as far as is known, downloaded it, the Hamburger
+    Morgenpost reported on 16 July 2026. Enseco shut down its systems and
+    later brought them back into operation in a controlled manner.
+disclosedOn: "2026-07-16"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der Angriff lag laut dem Bericht vom 16. Juli rund einen Monat zurück.
+      Die EWR AG aus Rheinhessen trennte alle technischen Verbindungen zu
+      Enseco; ihre Systeme und Kundendaten sind nach eigenen Angaben nicht
+      betroffen. Enseco beantwortete eine Anfrage der Zeitung nicht.
+    en: >-
+      According to the report of 16 July, the attack had taken place about a
+      month earlier. The utility EWR AG cut all technical connections to
+      Enseco and says its systems and customer data are not affected. Enseco
+      did not respond to the newspaper's inquiry.
+related:
+  - organization: hamburger-energienetze
+    role: customer
+sources:
+  - title: "Hamburger Energienetze betroffen: Kundendaten bei Cyberangriff gestohlen"
+    publisher: "Hamburger Morgenpost"
+    url: https://www.mopo.de/hamburg/hamburger-energienetze-betroffen-kundendaten-bei-cyberangriff-gestohlen/4886082
+    kind: media
+    publishedOn: "2026-07-16"
+    accessedOn: "2027-01-02"
+  - title: "Phishing-Explosion: SMS-Betrug +162%, QR-Code-Angriffe +146%"
+    publisher: "Börse Express"
+    url: https://www.boerse-express.com/news/articles/phishing-explosion-sms-betrug-162-qr-code-angriffe-146-929652
+    kind: media
+    publishedOn: "2026-07-19"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

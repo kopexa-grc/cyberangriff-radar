@@ -1,0 +1,47 @@
+id: 2026-12-16-hotel-villa-honegg
+organization: hotel-villa-honegg
+title:
+  de: "Hotel Villa Honegg vom Angriff auf den Reservationsanbieter Aleno betroffen"
+  en: "Hotel Villa Honegg affected by the attack on the reservation provider Aleno"
+summary:
+  de: >-
+    Das Hotel Villa Honegg in Ennetbürgen informiert auf seiner Website über
+    einen Sicherheitsvorfall beim Reservationssystem Aleno, das es nutzt.
+    Nach aktuellen Informationen können auch Namen, Kontaktdaten und
+    Reservationsinformationen von Gästen betroffen sein. Gefälschte
+    Reservationsnachrichten kursieren auch im Namen des Hotelrestaurants.
+    Die Untersuchung läuft noch.
+  en: >-
+    Hotel Villa Honegg in Ennetbürgen informs guests on its website about a
+    security incident at the reservation system Aleno, which it uses.
+    According to current information, names, contact data and reservation
+    information of guests may also be affected. Fake reservation messages
+    are also circulating in the name of the hotel restaurant. The
+    investigation is still under way.
+disclosedOn: "2026-12-16"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Mitteilung ist undatiert; als Datum erfasst ist der 16. Dezember
+      2026, den FM CyberSecurity in seiner Liste nennt.
+    en: >-
+      The notice is undated; the date recorded is 16 December 2026, which FM
+      CyberSecurity gives in its list.
+related:
+  - organization: aleno
+    role: supplier
+sources:
+  - title: "Gefälschte Restaurantreservationen"
+    publisher: "Hotel Villa Honegg"
+    url: https://www.villa-honegg.ch/
+    kind: organization
+    accessedOn: "2027-01-02"
+  - title: "Cyberattacks in Switzerland: figures and list of attacks"
+    publisher: "FM CyberSecurity"
+    url: https://fmcybersecurity.com/en/insights/attacks/switzerland/
+    kind: researcher
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

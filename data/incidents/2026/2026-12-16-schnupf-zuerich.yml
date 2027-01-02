@@ -1,0 +1,47 @@
+id: 2026-12-16-schnupf-zuerich
+organization: schnupf-zuerich
+title:
+  de: "Schnupf vom Angriff auf den Reservationsanbieter Aleno betroffen"
+  en: "Schnupf affected by the attack on the reservation provider Aleno"
+summary:
+  de: >-
+    Das Lokal Schnupf in Zürich informiert auf seiner Website über einen
+    Sicherheitsvorfall beim Reservationssystem Aleno, das es nutzt. Im Namen
+    des Schnupf werden falsche E-Mails verschickt. Gäste sollen bei einer
+    unerwarteten Aufforderung zur erneuten Bestätigung keinen Link öffnen
+    und keine Zahlungsdaten eingeben.
+  en: >-
+    The venue Schnupf in Zurich informs guests on its website about a
+    security incident at the reservation system Aleno, which it uses. Fake
+    emails are being sent in the name of Schnupf. Guests are asked not to
+    open any link and not to enter payment details if they unexpectedly
+    receive a request to reconfirm.
+disclosedOn: "2026-12-16"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Mitteilung ist undatiert; als Datum erfasst ist der 16. Dezember
+      2026, den FM CyberSecurity in seiner Liste nennt. Ob Daten der eigenen
+      Gäste abgeflossen sind, sagt der Betrieb nicht.
+    en: >-
+      The notice is undated; the date recorded is 16 December 2026, which FM
+      CyberSecurity gives in its list. The business does not say whether data
+      of its own guests was taken.
+related:
+  - organization: aleno
+    role: supplier
+sources:
+  - title: "Hinweis zum Sicherheitsvorfall bei Aleno"
+    publisher: "Schnupf"
+    url: https://www.schnupf.bar/
+    kind: organization
+    accessedOn: "2027-01-02"
+  - title: "Cyberattacks in Switzerland: figures and list of attacks"
+    publisher: "FM CyberSecurity"
+    url: https://fmcybersecurity.com/en/insights/attacks/switzerland/
+    kind: researcher
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

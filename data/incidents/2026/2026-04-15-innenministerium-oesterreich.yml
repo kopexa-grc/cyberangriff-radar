@@ -1,0 +1,63 @@
+id: 2026-04-15-innenministerium-oesterreich
+organization: innenministerium-oesterreich
+title:
+  de: "Personaldaten aller Bediensteten des Innenministeriums weitergegeben"
+  en: "Personnel data of all Interior Ministry staff passed on"
+summary:
+  de: >-
+    Das elektronische Gesamtpersonalverzeichnis des österreichischen
+    Innenministeriums mit Daten von 36.368 Bediensteten gelangte in fremde
+    Hände. Darüber berichtete der Falter am 15. April 2026. Einen Tag später
+    wurden die Betroffenen über die Ediktsdatei der Justiz informiert. Der
+    Datensatz war 2021 bei einer Hausdurchsuchung auf einem USB-Stick
+    gefunden worden. Die Staatsanwaltschaft Wien ermittelt wegen der
+    Weitergabe. Das Ministerium zeigte laut ORF eine frühere Mitarbeiterin
+    an.
+  en: >-
+    The Austrian Interior Ministry's electronic staff directory, with data
+    on 36,368 employees, ended up in outside hands, the weekly Falter
+    reported on 15 April 2026. One day later, those affected were informed
+    through the justice system's public notice database. The dataset had
+    been found on a USB stick during a house search in 2021. The Vienna
+    public prosecutor is investigating how it was passed on. According to
+    ORF, the ministry filed a complaint against a former employee.
+disclosedOn: "2026-04-15"
+attackTypes: [data-breach]
+vector: insider
+status: reported
+impact:
+  peopleAffected: 36368
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Verzeichnis enthält personenbezogene sowie dienst- und
+      besoldungsrechtliche Daten aller Bediensteten zum Stichtag 1. Februar
+      2018. Die Staatsanwaltschaft geht dem Verdacht nach, dass es am 4. März
+      2020 weitergegeben wurde. Für die Beschuldigten gilt die
+      Unschuldsvermutung. Ob die Daten einen ausländischen Geheimdienst
+      erreichten, ist nicht belegt.
+    en: >-
+      The directory contains personal, employment and pay data of all staff as
+      of 1 February 2018. Prosecutors are looking into the suspicion that it
+      was passed on on 4 March 2020. The accused are presumed innocent. There
+      is no proof that the data reached a foreign intelligence service.
+sources:
+  - title: "Causa Ott: Neue Ermittlungen mit wohl 36.368 Betroffenen"
+    publisher: "ORF"
+    url: https://orf.at/stories/3427114/
+    kind: media
+    publishedOn: "2026-04-16"
+    accessedOn: "2027-01-02"
+  - title: "Mögliches Datenleck betrifft wohl Tausende Beamte"
+    publisher: "MeinBezirk"
+    url: https://www.meinbezirk.at/c-lokales/moegliches-datenleck-betrifft-wohl-tausende-beamte_a8591803
+    kind: media
+    publishedOn: "2026-04-17"
+    accessedOn: "2027-01-02"
+  - title: "Causa Ott: Innenministerium zeigt Ex-Mitarbeiterin an"
+    publisher: "ORF"
+    url: https://orf.at/stories/3428099/
+    kind: media
+    publishedOn: "2026-04-27"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

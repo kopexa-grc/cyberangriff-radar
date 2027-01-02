@@ -1,0 +1,48 @@
+id: 2026-12-17-skischule-pizol
+organization: skischule-pizol
+title:
+  de: "Skischule Pizol vom Angriff auf Waldhart Software betroffen"
+  en: "Pizol ski school affected by the attack on Waldhart Software"
+summary:
+  de: >-
+    Die Skischule Bad Ragaz Wangs Pizol ist vom Angriff auf den
+    Softwareanbieter Waldhart betroffen, wie der Sarganserländer am 17.
+    Dezember 2026 berichtete. Laut der Leiterin war der Portalzugang für die
+    Skilehrer unterbrochen, die Kurse fanden aber wie geplant statt. Ob
+    Kundendaten abgeflossen sind, ließ sie offen.
+  en: >-
+    The Bad Ragaz Wangs Pizol ski school in Switzerland is affected by the
+    attack on the software provider Waldhart, Sarganserländer reported on 17
+    December 2026. According to its head, portal access for the ski
+    instructors was interrupted, but lessons went ahead as planned. She left
+    open whether customer data was taken.
+disclosedOn: "2026-12-17"
+attackTypes: [supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Nach Einschätzung der Zeitung wurden wohl auch Kundendaten der Skischule
+      gestohlen.
+    en: >-
+      The newspaper assumes that customer data of the ski school was probably
+      also stolen.
+related:
+  - organization: waldhart-software
+    role: supplier
+sources:
+  - title: "Hacker greifen Skischulen Pizol und Flumserberg an – Kundendaten wohl betroffen"
+    publisher: "Sarganserländer"
+    url: https://www.sarganserlaender.ch/artikel/hacker-greifen-skischulen-pizol-und-flumserberg-an-kundendaten-wohl-betroffen
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2027-01-02"
+  - title: "Hacker greifen die Skischule am Pizol an"
+    publisher: "W&O"
+    url: https://www.wundo.ch/artikel/hacker-greifen-die-skischule-am-pizol-an/
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

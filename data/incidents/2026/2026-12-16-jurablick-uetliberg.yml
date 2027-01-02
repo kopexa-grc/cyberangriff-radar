@@ -1,0 +1,47 @@
+id: 2026-12-16-jurablick-uetliberg
+organization: jurablick-uetliberg
+title:
+  de: "Restaurant Jurablick vom Angriff auf den Reservationsanbieter Aleno betroffen"
+  en: "Restaurant Jurablick affected by the attack on the reservation provider Aleno"
+summary:
+  de: >-
+    Das Restaurant Jurablick am Uetliberg informiert auf seiner Website,
+    dass der Anbieter seines Reservationssystems, Aleno, gehackt wurde.
+    Gäste könnten E-Mails oder WhatsApp-Nachrichten im Namen des Restaurants
+    erhalten, die nicht von ihm stammen. Sie sollen keine Links anklicken,
+    keine persönlichen Daten angeben und nichts überweisen.
+  en: >-
+    The restaurant Jurablick on the Uetliberg states on its website that
+    Aleno, the provider of its reservation system, was hacked. Guests may
+    receive emails or WhatsApp messages in the restaurant's name that do not
+    come from it. They are asked not to click any links, not to give
+    personal data and not to transfer any money.
+disclosedOn: "2026-12-16"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Mitteilung ist undatiert; als Datum erfasst ist der 16. Dezember
+      2026, den FM CyberSecurity in seiner Liste nennt. Ob Daten der eigenen
+      Gäste abgeflossen sind, sagt der Betrieb nicht.
+    en: >-
+      The notice is undated; the date recorded is 16 December 2026, which FM
+      CyberSecurity gives in its list. The business does not say whether data
+      of its own guests was taken.
+related:
+  - organization: aleno
+    role: supplier
+sources:
+  - title: "Hinweis zum Angriff auf Aleno"
+    publisher: "Restaurant Jurablick"
+    url: https://jurablick.com/
+    kind: organization
+    accessedOn: "2027-01-02"
+  - title: "Cyberattacks in Switzerland: figures and list of attacks"
+    publisher: "FM CyberSecurity"
+    url: https://fmcybersecurity.com/en/insights/attacks/switzerland/
+    kind: researcher
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

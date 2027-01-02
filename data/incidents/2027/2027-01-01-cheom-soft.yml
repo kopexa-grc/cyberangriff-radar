@@ -1,0 +1,40 @@
+id: 2027-01-01-cheom-soft
+organization: cheom-soft
+title:
+  de: "Unbefugter Zugriff beim koreanischen E-Mail-Dienstleister Cheom Soft"
+  en: "Unauthorised access at Korean email provider Cheom Soft"
+summary:
+  de: >-
+    Beim koreanischen E-Mail-Versanddienst Cheom Soft haben Unbefugte auf
+    einen Server zugegriffen, vermutlich schon vor dem 24. Dezember 2026.
+    Das Unternehmen stellte den Zugriff am 30. Dezember fest. Eine
+    Organspende-Stiftung und der Spieleanbieter Actoz Soft warnen, dass
+    Namen und E-Mail-Adressen abgeflossen sein können.
+  en: >-
+    Unauthorised parties accessed a server of Korean email delivery service
+    Cheom Soft, presumably before 24 December 2026. The company identified
+    the access on 30 December. An organ donation foundation and games
+    provider Actoz Soft warn that names and email addresses may have leaked.
+disclosedOn: "2027-01-01"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Ein Datenabfluss ist nicht bestätigt. Der Server wurde isoliert.
+    en: >-
+      An outflow of data has not been confirmed. The server was isolated.
+related:
+  - organization: korea-organ-donor-program
+    role: customer
+  - organization: actoz-soft
+    role: customer
+sources:
+  - title: "이메일 발송 전문업체 처음소프트 해킹 여파...사랑의장기기증운동본부·액토즈소프트 개인정보 유출 가능성"
+    publisher: "Daily Secu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210664
+    kind: media
+    publishedOn: "2027-01-02"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

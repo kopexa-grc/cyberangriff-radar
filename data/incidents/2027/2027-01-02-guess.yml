@@ -1,0 +1,47 @@
+id: 2027-01-02-guess
+organization: guess
+title:
+  de: "Kundendaten von GUESS bei einem Dienstleister kopiert"
+  en: "GUESS customer data copied at a service provider"
+summary:
+  de: >-
+    Ein Unbefugter hat sich Zugang zur IT-Umgebung eines Dienstleisters der
+    Modemarke GUESS verschafft und Daten eines Teils der Kunden kopiert. Das
+    teilt GUESS betroffenen Kunden in Polen mit. Die eigenen Systeme seien
+    nicht betroffen, die Datenschutzbehörden sind informiert.
+  en: >-
+    An unauthorised person gained access to the IT environment of a service
+    provider of fashion brand GUESS and copied data of some of its
+    customers. GUESS is telling affected customers in Poland. It says its
+    own systems were not breached, and the data protection authorities have
+    been informed.
+disclosedOn: "2027-01-02"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut French Breaches warnt GUESS auch auf seiner französischen Website
+      vor dem Vorfall. Den Namen des Dienstleisters und die Zahl der
+      Betroffenen nennen die Berichte nicht. Kartennummern und IBAN gehören
+      laut Mitteilung nicht zu den Daten.
+    en: >-
+      According to French Breaches, GUESS is also warning of the incident on
+      its French website. The reports give neither the name of the provider
+      nor the number of people affected. According to the notice, card numbers
+      and IBANs are not among the data.
+sources:
+  - title: "Wyciekły dane klientów GUESS. Zhakowano dostawcę"
+    publisher: "CyberDefence24"
+    url: https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciekly-dane-klientow-guess-zhakowano-dostawce
+    kind: media
+    publishedOn: "2027-01-02"
+    accessedOn: "2027-01-02"
+  - title: "FrenchBreaches : Fuites de données en France et cyberattaques"
+    publisher: "French Breaches"
+    url: https://frenchbreaches.com/
+    kind: media
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

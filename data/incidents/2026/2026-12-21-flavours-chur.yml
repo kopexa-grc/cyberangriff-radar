@@ -1,0 +1,39 @@
+id: 2026-12-21-flavours-chur
+organization: flavours-chur
+title:
+  de: "Restaurant Flavour’s vom Angriff auf den Reservationsanbieter Aleno betroffen"
+  en: "Restaurant Flavour’s affected by the attack on the reservation provider Aleno"
+summary:
+  de: >-
+    Das Restaurant Flavour’s in Chur informierte am 21. Dezember 2026 auf
+    seiner Website über einen Cyberangriff auf Aleno, den Anbieter seines
+    Reservationssystems. Es mahnt zur Vorsicht bei unerwarteten E-Mails oder
+    WhatsApp-Nachrichten, die zur Bestätigung einer Tischreservation oder
+    zur Angabe von Zahlungsdaten auffordern.
+  en: >-
+    On 21 December 2026, the restaurant Flavour’s in Chur informed guests on
+    its website about a cyberattack on Aleno, the provider of its
+    reservation system. It urges caution with unexpected emails or WhatsApp
+    messages asking recipients to confirm a table reservation or provide
+    payment details.
+disclosedOn: "2026-12-21"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Ob Daten der eigenen Gäste abgeflossen sind, sagt der Betrieb nicht.
+    en: >-
+      The business does not say whether data of its own guests was taken.
+related:
+  - organization: aleno
+    role: supplier
+sources:
+  - title: "Achtung: Gefälschte Nachrichten zu Tischreservationen"
+    publisher: "Flavour’s"
+    url: https://flavoursrestaurant.ch/
+    kind: organization
+    publishedOn: "2026-12-21"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

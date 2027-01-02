@@ -1,0 +1,54 @@
+id: 2026-12-17-scrj-lakers
+organization: scrj-lakers
+title:
+  de: "SCRJ Lakers vom Angriff auf den Reservationsanbieter Aleno betroffen"
+  en: "SCRJ Lakers affected by the attack on the reservation provider Aleno"
+summary:
+  de: >-
+    Der Eishockeyclub SCRJ Lakers meldete am 17. Dezember 2026 einen
+    Hackerangriff auf das Reservationssystem seines Lokals St.Galler
+    Kantonalbank Corner. In gefälschten E-Mails und WhatsApp-Nachrichten
+    wird verlangt, über einen Link eine Zahlung für die Reservation zu
+    leisten. Der Club verlangt nach eigenen Angaben keine Vorauszahlung.
+  en: >-
+    On 17 December 2026, the Swiss ice hockey club SCRJ Lakers reported a
+    hacker attack on the reservation system of its venue St.Galler
+    Kantonalbank Corner. Fake emails and WhatsApp messages ask recipients to
+    pay for their reservation via a link. The club says it does not require
+    prepayment.
+disclosedOn: "2026-12-17"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Den Anbieter nennt der Club nicht beim Namen; Aleno nennt FM
+      CyberSecurity. Der Club datiert den Angriff auf den 16. Dezember 2026.
+      Ob Daten der eigenen Gäste abgeflossen sind, sagt der Club nicht.
+    en: >-
+      The club does not name the provider; FM CyberSecurity names Aleno. The
+      club dates the attack to 16 December 2026. The club does not say whether
+      data of its own guests was taken.
+related:
+  - organization: aleno
+    role: supplier
+sources:
+  - title: "Hacker-Angriff auf Reservationssystem im SGKB Corner"
+    publisher: "SCRJ Lakers"
+    url: https://www.lakers.ch/de/news/hacker-angriff-auf-reservationssystem-im-sgkb-corner
+    kind: organization
+    publishedOn: "2026-12-17"
+    accessedOn: "2027-01-02"
+  - title: "SCRJ: Hackerangriff auf SGKB Corner mit Phishing"
+    publisher: "Linth24"
+    url: https://linth24.ch/articles/426652-scrj-hackerangriff-auf-sgkb-corner-mit-phishing
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2027-01-02"
+  - title: "Cyberattacks in Switzerland: figures and list of attacks"
+    publisher: "FM CyberSecurity"
+    url: https://fmcybersecurity.com/en/insights/attacks/switzerland/
+    kind: researcher
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

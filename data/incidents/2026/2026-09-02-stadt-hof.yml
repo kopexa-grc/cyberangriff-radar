@@ -1,0 +1,49 @@
+id: 2026-09-02-stadt-hof
+organization: stadt-hof
+title:
+  de: "Online-Terminvereinbarung der Stadt Hof nach Angriff auf Kommunix ausgefallen"
+  en: "City of Hof's online appointment booking down after attack on Kommunix"
+summary:
+  de: >-
+    Die Online-Terminvereinbarung der Stadt Hof funktionierte Anfang
+    September 2026 mehrere Tage nicht. Grund war ein
+    Informationssicherheitsvorfall bei der Kommunix GmbH, die die
+    Infrastruktur des Dienstes TEVIS-Online betreibt. Der betroffene Server
+    war am 31. August 2026 vorsorglich außer Betrieb genommen worden. Anfang
+    September stand die Buchung wieder zur Verfügung.
+  en: >-
+    The online appointment booking of the city of Hof, Germany, was down for
+    several days in early September 2026. The cause was an information
+    security incident at Kommunix GmbH, which operates the infrastructure of
+    the TEVIS-Online service. The affected server had been taken out of
+    operation as a precaution on 31 August 2026. Booking became available
+    again in early September.
+disclosedOn: "2026-09-02"
+attackTypes: [unauthorized-access, supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Nach Angaben von Kommunix kann ein Abfluss personenbezogener Daten
+      ausgeschlossen werden.
+    en: >-
+      According to Kommunix, an outflow of personal data can be ruled out.
+related:
+  - organization: kommunix
+    role: supplier
+sources:
+  - title: "Hof: Hackerangriff wirkt sich auf städtische Dienste aus"
+    publisher: "Frankenpost"
+    url: https://www.frankenpost.de/inhalt.hof-hackerangriff-wirkt-sich-auf-staedtische-dienste-aus.31ebf5ac-ab1b-4164-a45c-ca87f37d5e2a.html
+    kind: media
+    publishedOn: "2026-09-02"
+    accessedOn: "2027-01-02"
+  - title: "Online-Terminvereinbarung wieder möglich"
+    publisher: "100% Hof"
+    url: https://www.100prozenthof.de/news/hof-informiert/online-terminvereinbarung-wieder-moeglich
+    kind: media
+    publishedOn: "2026-09-06"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -1,0 +1,47 @@
+id: 2026-12-16-hafenrestaurant-zug
+organization: hafenrestaurant-zug
+title:
+  de: "Hafenrestaurant Zug vom Angriff auf den Reservationsanbieter Aleno betroffen"
+  en: "Hafenrestaurant Zug affected by the attack on the reservation provider Aleno"
+summary:
+  de: >-
+    Das Hafenrestaurant in Zug informiert auf seiner Website, dass das von
+    ihm genutzte Reservationssystem Aleno Opfer eines Hackerangriffs wurde.
+    Im Zusammenhang damit wurden betrügerische E-Mails und
+    WhatsApp-Nachrichten verschickt. Gäste sollen unerwartete
+    Reservationsbestätigungen und Zahlungsaufforderungen ignorieren.
+  en: >-
+    The restaurant Hafenrestaurant in Zug states on its website that the
+    reservation system Aleno, which it uses, was the victim of a hacker
+    attack. Fraudulent emails and WhatsApp messages were sent in connection
+    with it. Guests are asked to ignore unexpected reservation confirmations
+    and payment requests.
+disclosedOn: "2026-12-16"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Mitteilung ist undatiert; als Datum erfasst ist der 16. Dezember
+      2026, den FM CyberSecurity in seiner Liste nennt. Ob Daten der eigenen
+      Gäste abgeflossen sind, sagt der Betrieb nicht.
+    en: >-
+      The notice is undated; the date recorded is 16 December 2026, which FM
+      CyberSecurity gives in its list. The business does not say whether data
+      of its own guests was taken.
+related:
+  - organization: aleno
+    role: supplier
+sources:
+  - title: "Achtung: Hackerangriff auf Reservationssystem Aleno"
+    publisher: "Hafenrestaurant"
+    url: https://www.hafenrestaurant.ch/
+    kind: organization
+    accessedOn: "2027-01-02"
+  - title: "Cyberattacks in Switzerland: figures and list of attacks"
+    publisher: "FM CyberSecurity"
+    url: https://fmcybersecurity.com/en/insights/attacks/switzerland/
+    kind: researcher
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -1,0 +1,56 @@
+id: 2026-10-20-ipct
+organization: ipct
+title:
+  de: "Versichertendaten der Tessiner Pensionskasse IPCT bei PK Softech betroffen"
+  en: "Insured persons' data of the Ticino pension fund IPCT affected at PK Softech"
+summary:
+  de: >-
+    Die Pensionskasse des Kantons Tessin (IPCT) ist vom Angriff auf den
+    Softwarelieferanten PK Softech betroffen. Das wurde am 20. Oktober 2026
+    bekannt. Laut Ticinonline vom 23. Oktober hält es die Kasse für
+    wahrscheinlich, dass Daten eines Teils ihrer 27.000 Versicherten und
+    Rentenbeziehenden entwendet wurden. Es geht vor allem um Personen, die
+    in den Jahren 2024 und 2025 ausgeschieden sind. Die Kasse erstattete
+    Strafanzeige.
+  en: >-
+    The pension fund of the canton of Ticino (IPCT) is affected by the
+    attack on the software supplier PK Softech, as became known on 20
+    October 2026. According to Ticinonline of 23 October, the fund considers
+    it likely that data of some of its 27,000 insured persons and pensioners
+    was stolen. Most of those concerned left the fund in 2024 and 2025. The
+    fund filed a criminal complaint.
+disclosedOn: "2026-10-20"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Die Kasse nennt rund 1.800 möglicherweise Betroffene, davon etwa 1.700
+      Ausgetretene und etwa 80 Beziehende einer Invalidenrente. Es geht um
+      Namen, Adressen, AHV-Nummern und Versichertennummern, teils auch um
+      Austrittsleistung und IBAN oder Angaben zur Invalidität. Renten und
+      Guthaben sind laut der Kasse sicher.
+    en: >-
+      The fund speaks of about 1,800 people who may be affected, including
+      about 1,700 former members and about 80 recipients of a disability
+      pension. The data includes names, addresses, social security numbers and
+      insurance numbers, in some cases also termination benefits and IBANs or
+      details on disability. The fund says pensions and savings are safe.
+related:
+  - organization: pk-softech
+    role: supplier
+sources:
+  - title: "Attacco hacker alle casse pensioni: a rischio anche i dati di 27mila ticinesi"
+    publisher: "Ticinonline"
+    url: https://www.tio.ch/ticino/cronaca/1958050/informazioni-ticino-dati-ipct-attacco
+    kind: media
+    publishedOn: "2026-10-20"
+    accessedOn: "2027-01-02"
+  - title: "Casse pensioni hackerate: interessato anche l'Istituto di previdenza del Cantone Ticino"
+    publisher: "Ticinonline"
+    url: https://www.tio.ch/ticino/attualita/1958742/dati-stati-cantone-istituto-ticino-attacco-pensioni-casse-previdenza
+    kind: media
+    publishedOn: "2026-10-23"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

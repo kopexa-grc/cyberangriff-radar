@@ -1,0 +1,44 @@
+id: 2026-07-16-hamburger-energienetze
+organization: hamburger-energienetze
+title:
+  de: "Kundendaten der Hamburger Energienetze beim Dienstleister enseco gestohlen"
+  en: "Customer data of Hamburger Energienetze stolen at service provider enseco"
+summary:
+  de: >-
+    Die Hamburger Energienetze informierten im Juli 2026 Kunden über einen
+    Cyberangriff auf ihren Dienstleister Enseco, der unter anderem Arbeiten
+    an Stromzählern übernimmt. Die Angreifer hatten Zugriff auf gespeicherte
+    Daten und luden sie nach bisherigen Erkenntnissen herunter. Die eigenen
+    Systeme des städtischen Netzbetreibers waren nicht betroffen.
+  en: >-
+    In July 2026, the Hamburg grid operator Hamburger Energienetze informed
+    customers about a cyberattack on its service provider Enseco, which
+    carries out electricity meter work among other things. The attackers had
+    access to stored data and, as far as is known, downloaded it. The
+    systems of the municipal grid operator itself were not affected.
+disclosedOn: "2026-07-16"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sein können Namen, Adressen, Zählernummern, Fotos von
+      Stromzählern, Termindaten und Kontaktdaten. Bankverbindungen sind laut
+      dem Schreiben nicht betroffen.
+    en: >-
+      Names, addresses, meter numbers, photos of electricity meters,
+      appointment data and contact details may be affected. According to the
+      letter, bank details are not affected.
+related:
+  - organization: enseco
+    role: supplier
+sources:
+  - title: "Hamburger Energienetze betroffen: Kundendaten bei Cyberangriff gestohlen"
+    publisher: "Hamburger Morgenpost"
+    url: https://www.mopo.de/hamburg/hamburger-energienetze-betroffen-kundendaten-bei-cyberangriff-gestohlen/4886082
+    kind: media
+    publishedOn: "2026-07-16"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

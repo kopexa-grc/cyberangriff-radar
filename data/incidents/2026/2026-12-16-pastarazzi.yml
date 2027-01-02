@@ -1,0 +1,47 @@
+id: 2026-12-16-pastarazzi
+organization: pastarazzi
+title:
+  de: "Pastarazzi vom Angriff auf den Reservationsanbieter Aleno betroffen"
+  en: "Pastarazzi affected by the attack on the reservation provider Aleno"
+summary:
+  de: >-
+    Die Zentralschweizer Restaurants von Pastarazzi sind nach eigenen
+    Angaben vom Hackerangriff auf das Reservationssystem Aleno betroffen.
+    Der Betrieb mahnt zur Vorsicht bei WhatsApp-Nachrichten zu
+    Reservationen. Gäste sollen keine verdächtigen Links anklicken, keine
+    Zahlungsdaten bekanntgeben und keine Vorauszahlungen leisten.
+  en: >-
+    The Pastarazzi restaurants in central Switzerland say they are affected
+    by the hacker attack on the reservation system Aleno. The business urges
+    caution with WhatsApp messages about reservations. Guests are asked not
+    to click suspicious links, not to disclose payment details and not to
+    make any prepayments.
+disclosedOn: "2026-12-16"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Die Mitteilung ist undatiert; als Datum erfasst ist der 16. Dezember
+      2026, den FM CyberSecurity in seiner Liste nennt. Ob Daten der eigenen
+      Gäste abgeflossen sind, sagt der Betrieb nicht.
+    en: >-
+      The notice is undated; the date recorded is 16 December 2026, which FM
+      CyberSecurity gives in its list. The business does not say whether data
+      of its own guests was taken.
+related:
+  - organization: aleno
+    role: supplier
+sources:
+  - title: "Hinweis zum Hackerangriff auf aleno"
+    publisher: "Pastarazzi"
+    url: https://www.pastarazzi.ch/
+    kind: organization
+    accessedOn: "2027-01-02"
+  - title: "Cyberattacks in Switzerland: figures and list of attacks"
+    publisher: "FM CyberSecurity"
+    url: https://fmcybersecurity.com/en/insights/attacks/switzerland/
+    kind: researcher
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

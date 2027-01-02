@@ -1,0 +1,44 @@
+id: 2026-08-11-bonifatius
+organization: bonifatius
+title:
+  de: "Cyberangriff auf Webserver des Paderborner Medienhauses Bonifatius"
+  en: "Cyberattack on web server of Paderborn media company Bonifatius"
+summary:
+  de: >-
+    Angreifer haben eine Sicherheitslücke in einem externen System genutzt
+    und den Webserver der Bonifatius GmbH in Paderborn angegriffen. Das
+    Druck- und Medienunternehmen schaltete einzelne Websites und die
+    betroffenen Systeme vorübergehend ab. Auch die Website der
+    Kirchenzeitung Der Dom war nicht erreichbar.
+  en: >-
+    Attackers exploited a vulnerability in an external system and attacked
+    the web server of Bonifatius GmbH in Paderborn, Germany. The printing
+    and media company temporarily switched off individual websites and the
+    affected systems. The website of church newspaper Der Dom was also
+    unavailable.
+disclosedOn: "2026-08-11"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Als Datum erfasst ist der 11. August 2026, den FM CyberSecurity in
+      seiner Liste nennt.
+    en: >-
+      The date recorded is 11 August 2026, which FM CyberSecurity gives in its
+      list.
+sources:
+  - title: "Cyberangriff: Paderborner berichten von ihren Erfahrungen"
+    publisher: "Westfalen-Blatt"
+    url: https://www.westfalen-blatt.de/owl/kreis-paderborn/paderborn/cyberangriff-hamborn-bonifatius-erfahrungen-3619873
+    kind: media
+    publishedOn: "2026-08-16"
+    accessedOn: "2027-01-02"
+  - title: "Cyberattacks in Germany: figures and list of attacks"
+    publisher: "FM CyberSecurity"
+    url: https://fmcybersecurity.com/en/insights/attacks/germany/
+    kind: researcher
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

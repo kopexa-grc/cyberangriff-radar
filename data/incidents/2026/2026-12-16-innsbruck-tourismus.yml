@@ -1,0 +1,50 @@
+id: 2026-12-16-innsbruck-tourismus
+organization: innsbruck-tourismus
+title:
+  de: "Innsbruck Tourismus warnt vor dem Sicherheitsvorfall bei Feratel"
+  en: "Innsbruck Tourismus warns of the security incident at Feratel"
+summary:
+  de: >-
+    Innsbruck Tourismus weist auf seiner Website auf den Sicherheitsvorfall
+    beim Buchungsdienstleister Feratel hin und verlinkt auf dessen
+    Informationen. Feratel geht laut Montafon Tourismus davon aus, dass im
+    Dezember 2026 Buchungsdaten abgeflossen sind.
+  en: >-
+    Innsbruck Tourismus draws attention on its website to the security
+    incident at the booking service provider Feratel and links to the
+    provider's information. According to Montafon Tourismus, Feratel assumes
+    that booking data was taken in December 2026.
+disclosedOn: "2026-12-16"
+attackTypes: [supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Der Hinweis ist undatiert und sagt nicht, ob Daten eigener Gäste
+      betroffen sind. Erfasst ist der 16. Dezember 2026, den FM CyberSecurity
+      in seiner Liste nennt.
+    en: >-
+      The notice is undated and does not say whether data of its own guests is
+      affected. The date recorded is 16 December 2026, which FM CyberSecurity
+      gives in its list.
+related:
+  - organization: feratel
+    role: supplier
+sources:
+  - title: "Achtung: Sicherheitsvorfall bei feratel media technologies AG!"
+    publisher: "Innsbruck Tourismus"
+    url: https://www.innsbruck.info/
+    kind: organization
+    accessedOn: "2027-01-02"
+  - title: "Sicherheitshinweis zu Buchungen im Montafon"
+    publisher: "Montafon Tourismus"
+    url: https://www.montafon.at/de/impressum-datenschutz/sicherheitshinweis
+    kind: related-party
+    accessedOn: "2027-01-02"
+  - title: "Cyberattacks in Austria: figures and list of attacks"
+    publisher: "FM CyberSecurity"
+    url: https://fmcybersecurity.com/en/insights/attacks/austria/
+    kind: researcher
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

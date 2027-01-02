@@ -1,0 +1,35 @@
+id: 2027-01-01-seven-elec
+organization: seven-elec
+title:
+  de: "Gesundheitsdaten des koreanischen Dienstes Health&You entwendet"
+  en: "Health data stolen from Korean service Health&You"
+summary:
+  de: >-
+    Angreifer sind mit einem gestohlenen Zugangsschlüssel zwischen dem 10.
+    und 20. Dezember 2026 in den Server des koreanischen Gesundheitsdienstes
+    Health&You eingedrungen. Abgeflossen sind Kontodaten, Messwerte wie
+    Blutdruck und Blutzucker, Beratungsinhalte und Gespräche mit dem
+    KI-Coach. Auch ausgetretene Mitglieder sind betroffen.
+  en: >-
+    Between 10 and 20 December 2026, attackers used a stolen access key to
+    get into the server of Korean health service Health&You. Account data,
+    readings such as blood pressure and blood sugar, counselling content and
+    conversations with the AI coach leaked. Former members are affected as
+    well.
+disclosedOn: "2027-01-01"
+occurred:
+  from: "2026-12-10"
+  to: "2026-12-20"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+sources:
+  - title: "세븐일렉 ‘헬스앤유’ 해킹…건강 측정 기록부터 AI 상담·탈퇴 회원 정보까지 유출"
+    publisher: "Daily Secu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210665
+    kind: media
+    publishedOn: "2027-01-02"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

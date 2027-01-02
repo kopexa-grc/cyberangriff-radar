@@ -1,0 +1,39 @@
+id: 2026-12-21-flying-doctor
+organization: flying-doctor
+title:
+  de: "Daten von Ärzten der koreanischen Plattform mobiDoc abgeflossen"
+  en: "Data of doctors leaked from Korean platform mobiDoc"
+summary:
+  de: >-
+    Der koreanische Betreiber der Telemedizin-Plattform mobiDoc meldete am
+    21. Dezember 2026 einen Datenabfluss. Angreifer hatten zwei Tage zuvor
+    eine Schwachstelle in der Anmeldeverknüpfung ausgenutzt. Betroffen sind
+    Name, Zulassungsnummer und Mobilnummer von medizinischem Personal.
+  en: >-
+    The Korean operator of telemedicine platform mobiDoc reported a data
+    leak on 21 December 2026. Two days earlier, attackers had exploited a
+    vulnerability in the linked login function. The name, licence number and
+    mobile number of medical staff are affected.
+disclosedOn: "2026-12-21"
+occurred:
+  from: "2026-12-19"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der Betroffenen ist nicht veröffentlicht. Ob Patientendaten
+      betroffen sind, ist laut Bericht nicht geklärt.
+    en: >-
+      The number of people affected has not been published. According to the
+      report, it is unclear whether patient data is affected.
+sources:
+  - title: "의료 플랫폼 모비닥 해킹…의료진 면허번호·휴대전화번호 유출"
+    publisher: "Daily Secu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210670
+    kind: media
+    publishedOn: "2027-01-02"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

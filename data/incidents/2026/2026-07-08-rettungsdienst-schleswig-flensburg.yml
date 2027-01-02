@@ -1,0 +1,53 @@
+id: 2026-07-08-rettungsdienst-schleswig-flensburg
+organization: rettungsdienst-schleswig-flensburg
+title:
+  de: "Angriff auf ausgelagerten Server mit Patientendaten des Rettungsdienstes Schleswig-Flensburg"
+  en: "Attack on outsourced server holding patient data of the Schleswig-Flensburg rescue service"
+summary:
+  de: >-
+    Ein ausgelagerter Server, auf dem der Rettungsdienst des Kreises
+    Schleswig-Flensburg seine Einsätze dokumentiert, wurde im März 2026
+    angegriffen. Dem Rettungsdienst wurde das erst später bekannt, der NDR
+    berichtete am 8. Juli. Auf dem Server lagen unter anderem Daten zu
+    Patienten, Einsätzen und Behandlungen. Es wurde Anzeige gegen Unbekannt
+    erstattet.
+  en: >-
+    An outsourced server on which the rescue service of the German district
+    of Schleswig-Flensburg documents its missions was attacked in March
+    2026. The rescue service only learned of this later, and the broadcaster
+    NDR reported it on 8 July. The server held data on patients, missions
+    and treatments, among other things. A criminal complaint was filed
+    against persons unknown.
+disclosedOn: "2026-07-08"
+occurred:
+  from: "2026-03"
+attackTypes: [unauthorized-access, supply-chain]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Ob Daten heruntergeladen oder gelöscht wurden, ermittelt die
+      Staatsanwaltschaft. Der NDR spricht von einem versuchten Datendiebstahl,
+      shz.de von einem Zugriff auf Patientendaten. Den Namen des
+      Software-Dienstleisters nennen die frei lesbaren Teile der Berichte
+      nicht.
+    en: >-
+      The public prosecutor's office is investigating whether data was
+      downloaded or deleted. NDR speaks of an attempted data theft, shz.de of
+      access to patient data. The freely readable parts of the reports do not
+      name the software provider.
+sources:
+  - title: "Versuchter Datendiebstahl beim Rettungsdienst Schleswig-Flensburg"
+    publisher: "NDR"
+    url: https://www.ndr.de/nachrichten/schleswig-holstein/flensburg_nordfriesland_schleswig-flensburg/versuchter-datendiebstahl-beim-rettungsdienst-schleswig-flensburg,regionflensburgnews-2866.html
+    kind: media
+    publishedOn: "2026-07-08"
+    accessedOn: "2027-01-02"
+  - title: "Hacker erlangen Zugriff auf sensible Patientendaten des Rettungsdienstes"
+    publisher: "shz.de"
+    url: https://www.shz.de/lokales/gluecksburg-angeln/artikel/hacker-greifen-auf-patientendaten-des-rettungsdienstes-sl-fl-zu-50891067
+    kind: media
+    publishedOn: "2026-07-08"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

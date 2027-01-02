@@ -1,0 +1,53 @@
+id: 2026-09-01-landkreis-cochem-zell
+organization: landkreis-cochem-zell
+title:
+  de: "Online-Terminvergabe des Kreises Cochem-Zell nach Angriff auf Kommunix gesperrt"
+  en: "Cochem-Zell district's online appointment booking blocked after attack on Kommunix"
+summary:
+  de: >-
+    Die Kreisverwaltung Cochem-Zell sperrte am 1. September 2026 ihre
+    Online-Terminvergabe. Auf Nachfrage des Wochenspiegels bestätigte sie,
+    dass die IT-Infrastruktur der Kommunix GmbH angegriffen wurde, die den
+    Dienst TEVIS-Online betreibt. Die eigene IT des Kreises war nicht
+    betroffen. Seit dem 4. September lassen sich Termine bei der
+    Kfz-Zulassungsstelle wieder online buchen.
+  en: >-
+    The district administration of Cochem-Zell, Germany, blocked its online
+    appointment booking on 1 September 2026. Asked by the Wochenspiegel
+    newspaper, it confirmed that the IT infrastructure of Kommunix GmbH,
+    which operates the TEVIS-Online service, had been attacked. The
+    district's own IT was not affected. Appointments at the vehicle
+    registration office can be booked online again since 4 September.
+disclosedOn: "2026-09-01"
+occurred:
+  from: "2026-08-26"
+  to: "2026-08-31"
+attackTypes: [unauthorized-access, supply-chain]
+vector: third-party
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der Kreis gehört nach eigenen Angaben nicht zu den beiden Kunden von
+      Kommunix, bei denen Aktivitäten des Angreifers festgestellt wurden.
+    en: >-
+      According to the district, it is not one of the two Kommunix customers
+      for which activity by the attacker was found.
+related:
+  - organization: kommunix
+    role: supplier
+sources:
+  - title: "Hackerangriff legt Online-Termine der Kreisverwaltung Cochem-Zell lahm"
+    publisher: "Wochenspiegel"
+    url: https://www.wochenspiegellive.de/kreis-cochem-zell/artikel/hackerangriff-legt-online-termine-der-kreisverwaltung-cochem-zell-lahm
+    kind: media
+    publishedOn: "2026-09-01"
+    accessedOn: "2027-01-02"
+  - title: "Online-Terminvergabe Cochem-Zell läuft nach Sicherheitsvorfall wieder"
+    publisher: "COC-Presse"
+    url: https://coc-presse.de/news/tevis-online-terminvergabe-cochem-zell/
+    kind: media
+    publishedOn: "2026-09-02"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

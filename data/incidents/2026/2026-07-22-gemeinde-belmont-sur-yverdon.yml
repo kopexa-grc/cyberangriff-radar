@@ -1,0 +1,54 @@
+id: 2026-07-22-gemeinde-belmont-sur-yverdon
+organization: gemeinde-belmont-sur-yverdon
+title:
+  de: "Dokumente der Gemeinde Belmont-sur-Yverdon nach Angriff auf Treuhandfirma veröffentlicht"
+  en: "Documents of the municipality of Belmont-sur-Yverdon published after an attack on an accounting firm"
+summary:
+  de: >-
+    Nach einem Angriff auf eine Treuhandfirma in Yverdon-les-Bains am 30.
+    Juni 2026 wurden auch Dokumente der Waadtländer Gemeinde
+    Belmont-sur-Yverdon im Darknet veröffentlicht. Das berichtete Le Temps
+    am 22. Juli 2026. Darunter sind Kontoauszüge und das Hauptbuch der
+    Gemeinde. Der Gemeindepräsident sagte der Zeitung, die Gemeinde sei
+    Anfang der Woche informiert worden.
+  en: >-
+    After an attack on an accounting firm in Yverdon-les-Bains on 30 June
+    2026, documents of the municipality of Belmont-sur-Yverdon in the Swiss
+    canton of Vaud were also published on the dark web, Le Temps reported on
+    22 July 2026. They include bank statements and the municipality's
+    general ledger. The mayor told the newspaper that the municipality had
+    been informed early that week.
+disclosedOn: "2026-07-22"
+occurred:
+  from: "2026-06-30"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Insgesamt sind laut Le Temps 15 Gemeinden betroffen. Den Namen der
+      Treuhandfirma nennt die Zeitung nicht. Die Firma erstattete Strafanzeige
+      und zahlte nach eigenen Angaben kein Lösegeld.
+    en: >-
+      According to Le Temps, 15 municipalities are affected in total. The
+      newspaper does not name the accounting firm. The firm filed a criminal
+      complaint and says it paid no ransom.
+actor:
+  name: BravoX
+  attributedBy: "BravoX (own claim), as reported by Le Temps and Inside IT"
+sources:
+  - title: "Cyberangriff legt Westschweizer Behördendaten offen"
+    publisher: "Inside IT"
+    url: https://www.inside-it.ch/cyberangriff-legt-westschweizer-behoerdendaten-offen-20260723
+    kind: media
+    publishedOn: "2026-07-23"
+    accessedOn: "2027-01-02"
+  - title: "Le piratage d'une fiduciaire vaudoise expose sur le dark web 100 000 dossiers de clients, dont celui d'un conseiller d'Etat"
+    publisher: "Le Temps"
+    url: https://www.letemps.ch/suisse/vaud/le-piratage-d-une-fiduciaire-vaudoise-expose-sur-le-dark-web-100-000-dossiers-de-clients-dont-celui-d-un-conseiller-d-etat
+    kind: media
+    publishedOn: "2026-07-22"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

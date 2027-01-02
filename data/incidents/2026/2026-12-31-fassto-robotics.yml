@@ -1,0 +1,42 @@
+id: 2026-12-31-fassto-robotics
+organization: fassto-robotics
+title:
+  de: "Liefer- und Kundendaten bei koreanischem Logistiker Fassto Robotics abgeflossen"
+  en: "Delivery and customer data leaked at Korean logistics firm Fassto Robotics"
+summary:
+  de: >-
+    Beim koreanischen Logistikdienstleister Fassto Robotics gab es zwei
+    Angriffe. Am 8. November 2026 griffen Unbefugte auf das Lagersystem zu,
+    am 17. Dezember auf das Anfragesystem der Website. Betroffen sind Namen,
+    Kontaktdaten, Bestell- und Lieferdaten sowie Inhalte von Kundenanfragen.
+  en: >-
+    Korean logistics provider Fassto Robotics was attacked twice.
+    Unauthorised parties accessed the warehouse system on 8 November 2026
+    and the enquiry system of the website on 17 December. Names, contact
+    details, order and delivery data and the content of customer enquiries
+    are affected.
+disclosedOn: "2026-12-31"
+occurred:
+  from: "2026-11-08"
+  to: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Beim ersten Zugriff wurde laut Bericht vermutlich KI eingesetzt.
+      Betroffen sind auch Kunden des Wallet-Herstellers IoTrust, der den
+      Versand beauftragt hatte.
+    en: >-
+      According to the report, AI was presumably used in the first access.
+      Customers of wallet maker IoTrust, which had outsourced its shipping,
+      are affected as well.
+sources:
+  - title: "파스토로보틱스 두 차례 해킹 피해…물류 배송정보·고객 상담내역 유출"
+    publisher: "Daily Secu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210667
+    kind: media
+    publishedOn: "2027-01-02"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"
