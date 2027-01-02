@@ -1,0 +1,53 @@
+id: 2026-12-23-access-group
+organization: access-group
+title:
+  de: "Dateien aus Personalsoftware FastTrack360 der Access Group heruntergeladen"
+  en: "Files downloaded from Access Group staffing software FastTrack360"
+summary:
+  de: >-
+    Access Software Australia, Teil der Access Group, stellte am 17.
+    Dezember 2026 einen unbefugten Zugriff auf die Personalsoftware
+    FastTrack360 fest. Dritte luden Dateien herunter, die Ausweis-, Finanz-
+    und Gesundheitsunterlagen sowie Führungszeugnisse von Bewerbern und
+    Beschäftigten enthalten können. Die Systeme wurden abgeschaltet,
+    gehärtet und wieder in Betrieb genommen. Zu den Kunden gehört der
+    Personaldienstleister Programmed.
+  en: >-
+    Access Software Australia, part of The Access Group, identified
+    unauthorized access to its staffing software FastTrack360 on 17 December
+    2026. Third parties downloaded files that may contain identity,
+    financial, medical and criminal history documents of candidates and
+    workers. The systems were taken offline, hardened and restored.
+    Customers include the staffing company Programmed.
+disclosedOn: "2026-12-23"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen informierte seine Kunden am 22. Dezember und meldete den
+      Vorfall den Datenschutzbehörden in Australien und Neuseeland. Eine Zahl
+      der Betroffenen ist nicht veröffentlicht.
+    en: >-
+      The company informed its customers on 22 December and reported the
+      incident to the privacy regulators in Australia and New Zealand. No
+      number of people affected has been published.
+related:
+  - organization: programmed
+    role: customer
+sources:
+  - title: "Cyber Incident Update on FastTrack360"
+    publisher: "The Access Group"
+    url: https://www.theaccessgroup.com/en-au/products/fasttrack360/cyber-incident-update/
+    kind: organization
+    publishedOn: "2026-12-23"
+    accessedOn: "2027-01-02"
+  - title: "FastTrack 360 Security Update - Programmed AU | Driven by purpose. Built by people."
+    publisher: "Programmed"
+    url: https://programmed.com.au/fasttrack-360-security-update/
+    kind: related-party
+    publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

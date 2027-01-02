@@ -1,0 +1,42 @@
+id: 2026-12-30-bati-nakliyat
+organization: bati-nakliyat
+title:
+  de: "Dateien aus Microsoft-365-Konto der Spedition Batı Nakliyat heruntergeladen"
+  en: "Files downloaded from Microsoft 365 account of haulier Batı Nakliyat"
+summary:
+  de: >-
+    Beim türkischen Logistikunternehmen Batı Nakliyat meldeten sich
+    Unbefugte am 8. Dezember 2026 mit einem gültigen Passwort an einem
+    Microsoft-365-Konto an. Sie luden Dateien aus den Bereichen OneDrive
+    und SharePoint herunter, auf die eine Führungskraft Zugriff hat. Die
+    Datenschutzbehörde KVKK veröffentlichte die Meldung am 30. Dezember.
+  en: >-
+    At Turkish logistics company Batı Nakliyat, unauthorised parties
+    logged in to a Microsoft 365 account with a valid password on 8
+    December 2026. They downloaded files from OneDrive and SharePoint
+    areas to which a manager has access. The data protection authority
+    KVKK published the notification on 30 December.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-08"
+attackTypes: [data-breach, unauthorized-access, account-takeover]
+vector: stolen-credentials
+status: reported
+impact:
+  recordsAffected: 4900
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind Beschäftigte, Kunden und Interessenten. Wegen doppelter
+      Einträge steht die Zahl der Personen noch nicht fest.
+    en: >-
+      Employees, customers and prospective customers are affected. Because
+      of duplicate entries, the number of people has not been established.
+sources:
+  - title: "Batı Nakliyat ve Ticaret A.Ş. bünyesinde veri ihlali yaşandı"
+    publisher: "Siberpol"
+    url: https://siberpol.com/bati-nakliyat-ve-ticaret-a-s-bunyesinde-veri-ihlali-yasandi
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

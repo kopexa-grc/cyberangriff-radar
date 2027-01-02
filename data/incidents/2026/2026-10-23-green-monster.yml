@@ -1,0 +1,40 @@
+id: 2026-10-23-green-monster
+organization: green-monster
+title:
+  de: "Nutzerdaten der japanischen App FX Navi möglicherweise abgerufen"
+  en: "User data of Japanese app FX Navi possibly retrieved"
+summary:
+  de: >-
+    Green Monster, Betreiber der japanischen Übungsapp für Devisenhandel FX
+    Navi, teilte am 23. Oktober 2026 mit, dass Dritte vom 27. bis 30. April
+    möglicherweise fortlaufend Nutzerdaten über eine
+    Programmierschnittstelle abgerufen haben. Aufgefallen war das bei der
+    Untersuchung eines anderen Zugriffs vom 17. Oktober. Namen, Anschriften
+    und Telefonnummern erfasst die App nicht.
+  en: >-
+    Green Monster, operator of the Japanese foreign exchange practice app FX
+    Navi, said on 23 October 2026 that third parties may have continuously
+    retrieved user data through a programming interface from 27 to 30 April.
+    This came to light while investigating another access on 17 October. The
+    app does not collect names, addresses or phone numbers.
+disclosedOn: "2026-10-23"
+occurred:
+  from: "2026-04-27"
+  to: "2026-04-30"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Möglicherweise betroffen sind etwa 6,19 Millionen Datensätze, darunter
+      auch solche ohne Personenbezug.
+    en: >-
+      About 6.19 million records may be affected, some of which are not
+      personal data.
+sources:
+  - title: "当社アプリ「FXなび」におけるユーザー情報等漏えいのおそれに関するお詫びとお知らせ ｜ グリーンモンスター株式会社"
+    publisher: "Green Monster"
+    url: https://greenmonster.co.jp/topics/2356/
+    kind: organization
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

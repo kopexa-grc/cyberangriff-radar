@@ -1,0 +1,42 @@
+id: 2026-12-30-agfo
+organization: agfo
+title:
+  de: "Unbefugte Anmeldung am Websitekonto der Prüfstelle AGFO"
+  en: "Unauthorised login to website account of inspection body AGFO"
+summary:
+  de: >-
+    Bei der türkischen Prüf- und Zertifizierungsstelle AGFO meldeten sich
+    Unbefugte am 23. und 24. Dezember 2026 aus dem Ausland mit einem
+    gültigen Passwort am Administratorkonto der Website an. Betroffen sind
+    unter anderem Personen aus einer 2022 hochgeladenen Kontaktliste. Die
+    Datenschutzbehörde KVKK veröffentlichte die Meldung am 30. Dezember.
+  en: >-
+    At Turkish inspection and certification body AGFO, unauthorised
+    parties logged in to the website administrator account from abroad
+    with a valid password on 23 and 24 December 2026. Those affected
+    include people on a contact list uploaded in 2022. The data protection
+    authority KVKK published the notification on 30 December.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-23"
+  to: "2026-12-24"
+attackTypes: [data-breach, unauthorized-access, account-takeover]
+vector: stolen-credentials
+status: reported
+impact:
+  peopleAffected: 948
+  note:
+    de: >-
+      Betroffen sind auch acht Konten von Beschäftigten mit E-Mail-Adressen
+      und verschlüsselten Passwörtern.
+    en: >-
+      Eight staff accounts with email addresses and encrypted passwords are
+      also affected.
+sources:
+  - title: "AGFO Teknik Kontrol ve Belgelendirme Hizmetleri Ltd. Şti. veri ihlali bildiriminde bulundu"
+    publisher: "Siberpol"
+    url: https://siberpol.com/agfo-teknik-kontrol-ve-belgelendirme-hizmetleri-ltd-sti-veri-ihlali-bildiriminde-bulundu
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

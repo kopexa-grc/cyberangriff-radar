@@ -1,0 +1,49 @@
+id: 2026-12-18-myrepublic
+organization: myrepublic
+title:
+  de: "Kundendaten beim Telekommunikationsanbieter MyRepublic abgeflossen"
+  en: "Customer data leaked at telecom provider MyRepublic"
+summary:
+  de: >-
+    Der Telekommunikationsanbieter MyRepublic aus Singapur gab am 18.
+    Dezember 2026 einen Angriff auf sein Kundendienstsystem vom 14. Dezember
+    bekannt. Betroffen sind Namen, Ausweisnummern, Telefonnummern und
+    E-Mail-Adressen früherer und aktueller Mobilfunkkunden. Ende Dezember
+    teilte das Unternehmen mit, dass auch reine Breitbandkunden betroffen
+    sind.
+  en: >-
+    Singapore telecom provider MyRepublic disclosed on 18 December 2026 an
+    attack on its customer support system that took place on 14 December.
+    Names, identity numbers, phone numbers and email addresses of past and
+    present mobile customers are affected. In late December the company said
+    that broadband-only customers are also affected.
+disclosedOn: "2026-12-18"
+occurred:
+  from: "2026-12-14"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Genannt sind 18.450 reine Breitbandkunden; eine Zahl für Mobilfunkkunden
+      liegt nicht vor. Bei weniger als 20 Kunden flossen hochgeladene
+      Dokumente ab.
+    en: >-
+      18,450 broadband-only customers are cited; no figure is available for
+      mobile customers. Uploaded documents of fewer than 20 customers were
+      leaked.
+sources:
+  - title: "Disclosure of Cybersecurity Attack on MyRepublic Mobile and Data Breach"
+    publisher: "MyRepublic"
+    url: https://myrepublic.net/sg/disclosure-cybersecurity-attack-and-data-breach/
+    kind: organization
+    publishedOn: "2026-12-18"
+    accessedOn: "2027-01-02"
+  - title: "MyRepublic says 18,450 broadband customers hit by data breach as Mount Alvernia Hospital reports separate incident"
+    publisher: "The Online Citizen"
+    url: https://news.theonlinecitizen.com/2026/12/29/my-republic-says-18-450-broadband-customers-hit-by-data-breach-as-mount-alvernia-hospital-reports-separate-incident
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -1,0 +1,47 @@
+id: 2026-07-31-epark-relax-esthe
+organization: epark-relax-esthe
+title:
+  de: "Kundendatenbank des japanischen Buchungssystems PeakManager kopiert und gelöscht"
+  en: "Customer database of Japanese booking system PeakManager copied and deleted"
+summary:
+  de: >-
+    Beim japanischen Anbieter EPARK Relax & Esthe griffen Unbekannte auf die
+    Datenbank des Buchungs- und Kundensystems PeakManager zu, übertrugen
+    Daten nach außen und löschten sie anschließend. Entdeckt wurde das am
+    27. Juli 2026. Betroffen sind Kundendaten von Salons, darunter Namen,
+    Kontaktdaten und teils Notizen zum Gesundheitszustand. Die gelöschten
+    Daten sind wiederhergestellt.
+  en: >-
+    At Japanese provider EPARK Relax & Esthe, unknown parties accessed the
+    database of the booking and customer system PeakManager, transferred
+    data to the outside and then deleted it. This was discovered on 27 July
+    2026. Customer data of salons is affected, including names, contact
+    details and in some cases notes on health. The deleted data has been
+    restored.
+disclosedOn: "2026-07-31"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Nach Bereinigung nennt das Unternehmen rund 22,18 Millionen Datensätze,
+      zuvor rund 33 Millionen. Die Zahl der Personen lässt sich nach seinen
+      Angaben nicht bestimmen.
+    en: >-
+      After removing duplicates, the company cites about 22.18 million
+      records, down from about 33 million. It says the number of people cannot
+      be determined.
+sources:
+  - title: "不正アクセスによる個人情報漏えいの可能性に関するお知らせ（第一報）"
+    publisher: "EPARK Relax & Esthe"
+    url: https://www.epark-relax.co.jp/news/225
+    kind: organization
+    publishedOn: "2026-07-31"
+    accessedOn: "2027-01-02"
+  - title: "不正アクセスと個人情報漏えいに関するお知らせ（第二報）"
+    publisher: "EPARK Relax & Esthe"
+    url: https://www.epark-relax.co.jp/news/231
+    kind: organization
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

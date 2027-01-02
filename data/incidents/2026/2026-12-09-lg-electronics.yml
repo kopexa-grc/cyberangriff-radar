@@ -1,0 +1,42 @@
+id: 2026-12-09-lg-electronics
+organization: lg-electronics
+title:
+  de: "Zugriff auf Kundendatensätze von LG über die Cloud eines Dienstleisters"
+  en: "Access to LG customer records through a processor's cloud"
+summary:
+  de: >-
+    LG Electronics meldete der türkischen Datenschutzbehörde einen
+    unbefugten Zugriff auf die Cloud-Umgebung eines Auftragsverarbeiters.
+    Er dauerte vom 15. bis 22. Oktober 2026 und gelang mit erbeuteten
+    Zugangsdaten eines weiteren Dienstleisters. Die Datenschutzbehörde
+    KVKK veröffentlichte die Meldung am 9. Dezember.
+  en: >-
+    LG Electronics notified the Turkish data protection authority of
+    unauthorised access to a processor's cloud environment. It lasted from
+    15 to 22 October 2026 and was carried out with stolen credentials of
+    another service provider. The data protection authority KVKK published
+    the notification on 9 December.
+disclosedOn: "2026-12-09"
+occurred:
+  from: "2026-10-15"
+  to: "2026-10-22"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+vector: third-party
+status: reported
+impact:
+  recordsAffected: 2377
+  note:
+    de: >-
+      LG bemerkte den Vorfall am 24. November. Die Veröffentlichung nennt
+      den Dienstleister nicht.
+    en: >-
+      LG detected the incident on 24 November. The publication does not name
+      the provider.
+sources:
+  - title: "LG Electronics Incorporation tarafından gerçekleştirilen veri ihlali bildirimi"
+    publisher: "Siberpol"
+    url: https://siberpol.com/lg-electronics-incorporation-tarafindan-gerceklestirilen-veri-ihlali-bildirimi
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

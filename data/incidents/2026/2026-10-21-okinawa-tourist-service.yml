@@ -1,0 +1,45 @@
+id: 2026-10-21-okinawa-tourist-service
+organization: okinawa-tourist-service
+title:
+  de: "Kundendaten des Reiseanbieters Okinawa Tourist Service abgeflossen"
+  en: "Customer data leaked at travel company Okinawa Tourist Service"
+summary:
+  de: >-
+    Der japanische Reiseanbieter Okinawa Tourist Service bestätigte am 23.
+    Oktober 2026 einen Abfluss von Kundendaten. Betroffen sind unter anderem
+    Namen, Geburtsdaten, Anschriften, Kontaktdaten und Führerscheinnummern.
+    Neue Buchungen für Mietwagen und weitere Dienste waren ab dem 20.
+    Oktober ausgesetzt. Mietwagen sind seit dem 13. November wieder buchbar.
+  en: >-
+    Japanese travel company Okinawa Tourist Service confirmed a leak of
+    customer data on 23 October 2026. Names, dates of birth, addresses,
+    contact details and driving licence numbers are among the data affected.
+    New bookings for rental cars and other services were suspended from 20
+    October. Rental cars can be booked again since 13 November.
+disclosedOn: "2026-10-21"
+attackTypes: [data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt höchstens 730.000 Betroffene. Ob auch Bilder von
+      höchstens 6.000 Führerscheinen abgeflossen sind, ist offen.
+    en: >-
+      The company cites at most 730,000 people. Whether images of at most
+      6,000 driving licences also leaked is open.
+sources:
+  - title: "お客様の個人情報漏えいに関する調査状況についてのお知らせ（第二報）｜沖縄ツーリスト株式会社（OTS）公式企業サイト"
+    publisher: "Okinawa Tourist Service"
+    url: https://otspremium.com/news/3030
+    kind: organization
+    publishedOn: "2026-10-23"
+    accessedOn: "2027-01-02"
+  - title: "お客様の個人情報漏えいに関する調査状況、および一部サービス再開についてのお知らせ（第三報）｜沖縄ツーリスト株式会社（OTS）公式企業サイト"
+    publisher: "Okinawa Tourist Service"
+    url: https://otspremium.com/news/3059
+    kind: organization
+    publishedOn: "2026-11-13"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -1,0 +1,41 @@
+id: 2026-09-28-saga-university
+organization: saga-university
+title:
+  de: "Ransomware auf Verwaltungsspeicher der Universität Saga"
+  en: "Ransomware on administrative storage at Saga University"
+summary:
+  de: >-
+    Die Universität Saga in Japan stellte am 24. September 2026 auf einem
+    Netzwerkspeicher der Verwaltung einen mutmaßlichen Ransomware-Schaden
+    fest. Rechner der Verwaltung waren bis zum 27. September außer Betrieb.
+    Am 30. Oktober teilte die Universität mit, dass personenbezogene Daten
+    abgeflossen sein können, darunter Patientendaten.
+  en: >-
+    Saga University in Japan found presumed ransomware damage on an
+    administrative network storage device on 24 September 2026.
+    Administrative terminals were out of use until 27 September. On 30
+    October the university said that personal data may have leaked,
+    including patient information.
+disclosedOn: "2026-09-28"
+occurred:
+  from: "2026-09-24"
+attackTypes: [ransomware]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Möglicherweise betroffen sind Daten von rund 80.000 Studierenden,
+      Beschäftigten, Ehemaligen und weiteren Personen. Die Zahl der Patienten
+      ist nicht genannt.
+    en: >-
+      Data of about 80,000 students, staff, former members and others may be
+      affected. The number of patients is not stated.
+sources:
+  - title: "事務情報システムにおけるランサムウェア被害の発生について"
+    publisher: "Saga University"
+    url: https://www.saga-u.ac.jp/koho/press/2026103041765
+    kind: organization
+    publishedOn: "2026-10-30"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

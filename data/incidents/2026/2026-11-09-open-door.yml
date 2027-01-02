@@ -1,0 +1,35 @@
+id: 2026-11-09-open-door
+organization: open-door
+title:
+  de: "E-Mail-Adressen des japanischen Reiseportals Travelko abgeflossen"
+  en: "Email addresses stolen from Japanese travel site Travelko"
+summary:
+  de: >-
+    Open Door, Betreiber des japanischen Reisevergleichsportals Travelko,
+    gab am 9. November 2026 einen unbefugten Zugriff auf seine Website
+    bekannt. Er war am 6. November aufgefallen. Abgeflossen sind
+    E-Mail-Adressen von Abonnenten des Newsletters, teils mit Angaben zum
+    Wohnort.
+  en: >-
+    Open Door, operator of Japanese travel comparison site Travelko,
+    disclosed on 9 November 2026 unauthorized access to its website. It had
+    been noticed on 6 November. Email addresses of newsletter subscribers
+    leaked, some with details of the place of residence.
+disclosedOn: "2026-11-09"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind 381.926 E-Mail-Adressen.
+    en: >-
+      381,926 email addresses are affected.
+sources:
+  - title: "旅行比較サイト「トラベルコ」に不正アクセス、メールマガジンに登録のあった38万1,926件のメールアドレスが流出 | ScanNetSecurity"
+    publisher: "ScanNetSecurity"
+    url: https://scan.netsecurity.ne.jp/article/2026/11/25/56888.html
+    kind: media
+    publishedOn: "2026-11-25"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

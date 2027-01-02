@@ -1,0 +1,48 @@
+id: 2027-01-01-chemist-warehouse
+organization: chemist-warehouse
+title:
+  de: "Kundendaten aus abgelehnten Onlinezahlungen bei Chemist Warehouse abgerufen"
+  en: "Customer data from declined online payments accessed at Chemist Warehouse"
+summary:
+  de: >-
+    Die australische Apothekenkette Chemist Warehouse gab am 1. Januar 2027
+    bekannt, dass Unbefugte auf einen Datensatz mit abgelehnten
+    Onlinezahlungen zugegriffen haben. Er enthält persönliche Angaben sowie
+    die letzten vier Ziffern und das Ablaufdatum von Zahlungskarten. Das
+    Unternehmen bemerkte den Zugriff am 29. Dezember und schaltete seine
+    Website bis auf Weiteres ab. Gesundheitsdaten sind nach seinen Angaben
+    nicht betroffen.
+  en: >-
+    Australian pharmacy chain Chemist Warehouse announced on 1 January 2027
+    that unauthorized parties had accessed a dataset of declined online
+    payment attempts. It contains personal details and the last four digits
+    and expiry dates of payment cards. The company identified the access on
+    29 December and took its website offline until further notice. It says
+    health data is not affected.
+disclosedOn: "2027-01-01"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen sind laut Unternehmen rund 4.300 Kunden in Australien und
+      Neuseeland. Der Zugriff fand mehrere Wochen vor der Entdeckung statt.
+    en: >-
+      According to the company, about 4,300 customers in Australia and New
+      Zealand are affected. The access took place several weeks before it was
+      discovered.
+sources:
+  - title: "Chemist Warehouse finds breach of declined payments dataset"
+    publisher: "iTnews"
+    url: https://www.itnews.com.au/news/chemist-warehouse-finds-breach-of-declined-payments-dataset-631300
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+  - title: "Chemist Warehouse, mycar, Peter Alexander, Smiggle and FuelWatch hit by cyber attacks"
+    publisher: "HeadTopics"
+    url: https://au.headtopics.com/news/chemist-warehouse-says-customer-data-stolen-in-cyber-91182940
+    kind: media
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

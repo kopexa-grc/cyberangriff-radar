@@ -1,0 +1,40 @@
+id: 2026-08-28-kindal
+organization: kindal
+title:
+  de: "Kundendaten des japanischen Modehändlers Kindal nach Phishing abgeflossen"
+  en: "Customer data of Japanese fashion retailer Kindal stolen after phishing"
+summary:
+  de: >-
+    Beim japanischen Händler für gebrauchte Mode Kindal erbeuteten Angreifer
+    per Phishing-Mail die Zugangsdaten eines Mitarbeiterkontos und entnahmen
+    Kundendaten aus der Shopplattform. Das Mutterunternehmen Treasure
+    Factory machte den Vorfall am 28. August 2026 bekannt und legte im
+    Oktober die Ergebnisse der Untersuchung vor. Zahlungskartendaten und
+    Passwörter sind nicht betroffen.
+  en: >-
+    At Japanese second-hand fashion retailer Kindal, attackers used a
+    phishing email to steal the credentials of a staff account and took
+    customer data from the shop platform. Parent company Treasure Factory
+    disclosed the incident on 28 August 2026 and presented the findings of
+    the investigation in October. Payment card data and passwords are not
+    affected.
+disclosedOn: "2026-08-28"
+attackTypes: [data-breach, unauthorized-access]
+vector: phishing
+status: confirmed
+impact:
+  peopleAffected: 136464
+  dataExfiltrated: true
+  note:
+    de: >-
+      Bei 109.311 der Betroffenen sind auch Anschriften darunter.
+    en: >-
+      For 109,311 of those affected, addresses are included.
+sources:
+  - title: "当社連結子会社における不正アクセスによる個人情報漏えいに関する調査結果及び再発防止策について（第三報）"
+    publisher: "Treasure Factory"
+    url: https://ssl4.eir-parts.net/doc/3093/tdnet/2893776/00.pdf
+    kind: organization
+    publishedOn: "2026-10-13"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -1,0 +1,39 @@
+id: 2026-12-11-usmart-securities
+organization: usmart-securities
+title:
+  de: "Kundendaten beim Hongkonger Wertpapierhaus uSmart abgeflossen"
+  en: "Customer data leaked at Hong Kong brokerage uSmart"
+summary:
+  de: >-
+    Beim Hongkonger Wertpapierhaus uSmart nutzte ein Angreifer am 3.
+    Dezember 2026 eine Sicherheitslücke im System zur Aufgabenplanung aus
+    und las Nutzerdaten aus. Betroffen sind Namen, E-Mail-Adressen und
+    Telefonnummern. Bankdaten, Passwörter und Handelsdaten sind laut
+    Unternehmen nicht abgeflossen.
+  en: >-
+    On 3 December 2026 an attacker exploited a security flaw in the task
+    scheduling system of Hong Kong brokerage uSmart and extracted user data.
+    Names, email addresses and phone numbers are affected. The company says
+    bank details, passwords and trading records did not leak.
+disclosedOn: "2026-12-11"
+occurred:
+  from: "2026-12-03"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Laut Datenschutzbehörde können mehr als 31.000 Personen betroffen sein.
+    en: >-
+      According to the privacy regulator, more than 31,000 people may be
+      affected.
+sources:
+  - title: "盈立證券應用程式資料外洩 或逾3.1萬人受影響"
+    publisher: "HK01"
+    url: https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420611/
+    kind: media
+    publishedOn: "2026-12-11"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

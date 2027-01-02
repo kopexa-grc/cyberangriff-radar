@@ -1,0 +1,37 @@
+id: 2026-12-28-sbi-remit
+organization: sbi-remit
+title:
+  de: "Unbefugte Überweisungsvorgänge bei SBI Remit"
+  en: "Unauthorized transfer operations at SBI Remit"
+summary:
+  de: >-
+    Der japanische Anbieter für Auslandsüberweisungen SBI Remit stellte am
+    28. Dezember 2026 einen unbefugten Zugriff und unberechtigte
+    Überweisungsvorgänge fest. Ab dem Abend schaltete er App, Website und
+    weitere Dienste mit Anmeldung schrittweise ab. Ein Termin für den
+    Neustart stand am 29. Dezember nicht fest.
+  en: >-
+    Japanese remittance provider SBI Remit found unauthorized access and
+    unauthorized transfer operations on 28 December 2026. From that evening
+    it gradually suspended its app, website and other services requiring
+    login. As of 29 December there was no date for resumption.
+disclosedOn: "2026-12-28"
+attackTypes: [unauthorized-access, fraud]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Ob Überweisungen ausgeführt wurden, wie hoch der Schaden ist und wie
+      viele Kunden betroffen sind, ist nicht veröffentlicht.
+    en: >-
+      Whether transfers were completed, the amount of the loss and the number
+      of customers affected have not been published.
+sources:
+  - title: "SBIレミットが不正アクセスと不正な送金操作を確認 アプリ・Webの一部サービスを停止"
+    publisher: "セキュリティ対策Lab"
+    url: https://rocket-boys.co.jp/security-measures-lab/sbi-remit-unauthorized-transfers-20261228/
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

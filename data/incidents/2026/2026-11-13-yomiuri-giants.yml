@@ -1,0 +1,47 @@
+id: 2026-11-13-yomiuri-giants
+organization: yomiuri-giants
+title:
+  de: "E-Mail-Adressen von Fanclub-Mitgliedern der Yomiuri Giants abgeflossen"
+  en: "Email addresses of Yomiuri Giants fan club members stolen"
+summary:
+  de: >-
+    Der japanische Baseballverein Yomiuri Giants gab am 13. November 2026
+    einen Cyberangriff auf das Mitgliedersystem seines Fanclubs bekannt. Am
+    12. November flossen zwischen etwa 3 und 9 Uhr E-Mail-Adressen ab.
+    Spätere Auswertungen ergaben, dass bei einem Teil der Mitglieder auch
+    weitere Angaben betroffen sind, etwa Telefonnummern und gehashte
+    Passwörter.
+  en: >-
+    Japanese baseball club Yomiuri Giants disclosed on 13 November 2026 a
+    cyberattack on the member system of its fan club. Email addresses were
+    taken on 12 November between about 3 and 9 am. Later analysis showed
+    that for some members other details are also affected, such as phone
+    numbers and hashed passwords.
+disclosedOn: "2026-11-13"
+occurred:
+  from: "2026-11-12"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind 807.030 E-Mail-Adressen, 15.434 Telefonnummern und 274
+      gehashte Passwörter.
+    en: >-
+      807,030 email addresses, 15,434 phone numbers and 274 hashed passwords
+      are affected.
+sources:
+  - title: "サイバー攻撃によるメールアドレス流出に関するお詫びとお知らせ | 読売ジャイアンツ（巨人軍）公式サイト"
+    publisher: "Yomiuri Giants"
+    url: https://www.giants.jp/news/31752/
+    kind: organization
+    publishedOn: "2026-11-13"
+    accessedOn: "2027-01-02"
+  - title: "サイバー攻撃によるメールアドレス流出に関するお詫びとお知らせ（第２報） | 読売ジャイアンツ（巨人軍）公式サイト"
+    publisher: "Yomiuri Giants"
+    url: https://www.giants.jp/news/31858/
+    kind: organization
+    publishedOn: "2026-11-19"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

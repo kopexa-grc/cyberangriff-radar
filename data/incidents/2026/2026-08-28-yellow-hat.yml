@@ -1,0 +1,41 @@
+id: 2026-08-28-yellow-hat
+organization: yellow-hat
+title:
+  de: "Kundendaten des japanischen Autozubehörhändlers Yellow Hat abgeflossen"
+  en: "Customer data stolen from Japanese car accessories retailer Yellow Hat"
+summary:
+  de: >-
+    Der japanische Autozubehörhändler Yellow Hat meldete am 28. August 2026
+    einen unbefugten Zugriff auf sein System zur Terminbuchung. Am 15.
+    Oktober bestätigte er nach einer forensischen Untersuchung den Abfluss
+    von Mitgliederdaten. Dazu gehören Namen, Anschriften, Geburtsdaten,
+    Kontaktdaten und nicht wiederherstellbar gespeicherte Passwörter.
+    Zahlungskartendaten sind nicht betroffen.
+  en: >-
+    Japanese car accessories retailer Yellow Hat reported unauthorized
+    access to its appointment booking system on 28 August 2026. On 15
+    October, after a forensic investigation, it confirmed that member data
+    had leaked. This includes names, addresses, dates of birth, contact
+    details and passwords stored in irreversible form. Payment card data is
+    not affected.
+disclosedOn: "2026-08-28"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 1797124
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Zunächst hatte das Unternehmen höchstens 1.801.499 Betroffene genannt.
+      Der Vorfall bei 2 Rinkan ist davon getrennt.
+    en: >-
+      The company had initially cited at most 1,801,499 people. The incident
+      at 2 Rinkan is separate.
+sources:
+  - title: "イエローハット、不正アクセスによるサイバー攻撃で179万7,124人分の個人情報漏えいを確認|セキュリティニュースのセキュリティ対策Lab"
+    publisher: "セキュリティ対策Lab"
+    url: https://rocket-boys.co.jp/?p=43846
+    kind: media
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

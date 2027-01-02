@@ -1,0 +1,36 @@
+id: 2026-08-18-voising
+organization: voising
+title:
+  de: "Fandaten der japanischen Agentur VOISING abgeflossen"
+  en: "Fan data stolen from Japanese agency VOISING"
+summary:
+  de: >-
+    Die japanische Künstleragentur VOISING machte am 18. August 2026 einen
+    unbefugten Zugriff auf ein Auswertungsprogramm öffentlich. Angreifer
+    nutzten eine bekannte Schwachstelle aus, bevor das Update eingespielt
+    war. Betroffen sind Namen, Anschriften, Kontaktdaten, Geburtsdaten und
+    Einkäufe von Fans. Kartendaten und Passwörter sind nicht darunter.
+  en: >-
+    Japanese talent agency VOISING disclosed unauthorized access to an
+    analytics tool on 18 August 2026. Attackers exploited a known flaw
+    before the update had been applied. Names, addresses, contact details,
+    dates of birth and purchases of fans are affected. Card data and
+    passwords are not included.
+disclosedOn: "2026-08-18"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Bestätigt ist der Abfluss von rund 170.000 Datensätzen.
+    en: >-
+      The leak of about 170,000 records is confirmed.
+sources:
+  - title: "【第四報】当社が利用するBIツールへの不正アクセスおよび個人情報漏えいに関する調査結果と再発防止策について - VOISING【公式】"
+    publisher: "VOISING"
+    url: https://voising-official.com/news/1015
+    kind: organization
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

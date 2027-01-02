@@ -1,0 +1,42 @@
+id: 2026-12-23-janpara
+organization: janpara
+title:
+  de: "Kundendaten beim japanischen Elektronikhändler Janpara abgeflossen"
+  en: "Customer data leaked at Japanese electronics retailer Janpara"
+summary:
+  de: >-
+    Der japanische Händler für gebrauchte Elektronik Janpara gab am 23.
+    Dezember 2026 bekannt, dass Daten zu früheren Geschäften, Mitgliedern
+    und Beschäftigten abgeflossen sind. Unbefugte gelangten am 11. Dezember
+    über die Entwicklungsumgebung des beauftragten Website-Dienstleisters
+    auf den Server. Der Händler setzte am 15. Dezember alle
+    Mitgliederpasswörter zurück.
+  en: >-
+    Japanese used electronics retailer Janpara announced on 23 December 2026
+    that data on past transactions, members and employees had leaked.
+    Unauthorized parties reached the server on 11 December via the
+    development environment of its website contractor. The retailer reset
+    all member passwords on 15 December.
+disclosedOn: "2026-12-23"
+occurred:
+  from: "2026-12-11"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Gesamtzahl von 780.673 ist um Mehrfachnennungen bereinigt. Zu den
+      Mitgliederdaten gehören auch gehashte Passwörter.
+    en: >-
+      The total of 780,673 excludes duplicates. The member data also includes
+      hashed passwords.
+sources:
+  - title: "「じゃんぱら」のサーバに業務委託先を経由した不正アクセス 約78万人分の個人情報などが漏えい"
+    publisher: "ITmedia PC USER"
+    url: https://www.itmedia.co.jp/pcuser/articles/2612/25/news101.html
+    kind: media
+    publishedOn: "2026-12-25"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

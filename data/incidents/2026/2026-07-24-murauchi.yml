@@ -1,0 +1,42 @@
+id: 2026-07-24-murauchi
+organization: murauchi
+title:
+  de: "Kundendaten des japanischen Onlinehändlers Murauchi.com abgeflossen"
+  en: "Customer data stolen from Japanese online retailer Murauchi.com"
+summary:
+  de: >-
+    Der japanische Onlinehändler Murauchi.com machte am 24. Juli 2026 einen
+    unbefugten Zugriff öffentlich und bestätigte am 15. September den
+    Abfluss von Kundendaten. Auslöser der
+    Untersuchung war eine Störung interner Systeme am 15. Juli. Betroffen sind Namen,
+    Anschriften, Kontaktdaten und Geburtsdaten. Passwörter und Zahlungsdaten
+    sind nicht darunter.
+  en: >-
+    Japanese online retailer Murauchi.com disclosed unauthorized access on
+    24 July 2026 and confirmed a leak of customer data on 15 September.
+    The
+    investigation was prompted by a failure of internal systems on 15 July. Names, addresses, contact details and dates of birth are
+    affected. Passwords and payment data are not included.
+disclosedOn: "2026-07-24"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen nennt 7.716.811 Datensätze.
+    en: >-
+      The company cites 7,716,811 records.
+sources:
+  - title: "ムラウチドットコム、 771万6,811件の個人情報漏洩を確認 不正アクセスによるサイバー攻撃で氏名・住所・電話番号などを外部へ持ち出し|セキュリティニュースのセキュリティ対策Lab"
+    publisher: "セキュリティ対策Lab"
+    url: https://rocket-boys.co.jp/security-measures-lab/murauchi-7716811-customer-data-report/
+    kind: media
+    accessedOn: "2027-01-02"
+  - title: "ムラウチドットコムに不正アクセス、771万6,811件の個人情報が漏えい | ScanNetSecurity"
+    publisher: "ScanNetSecurity"
+    url: https://scan.netsecurity.ne.jp/article/2026/10/06/56391.html
+    kind: media
+    publishedOn: "2026-10-06"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

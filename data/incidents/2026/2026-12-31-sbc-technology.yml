@@ -1,0 +1,48 @@
+id: 2026-12-31-sbc-technology
+organization: sbc-technology
+title:
+  de: "Nutzerliste der Seoul National University über Dienstleister SBC Technology abgeflossen"
+  en: "Seoul National University user list leaked via service provider SBC Technology"
+summary:
+  de: >-
+    Über Zugangsinformationen des südkoreanischen Dienstleisters SBC
+    Technology, der Google Workspace für die Seoul National University
+    betreut, wurde am 30. Dezember 2026 eine Nutzerliste der Universität
+    abgerufen. Die Universität informierte darüber am 31. Dezember. Die
+    Liste enthält Namen, E-Mail-Adressen, Zugehörigkeit und die Angabe, ob
+    es sich um Studierende oder Beschäftigte handelt.
+  en: >-
+    On 30 December 2026, access information held by South Korean service
+    provider SBC Technology, which manages Google Workspace for Seoul
+    National University, was used to retrieve a list of the university's
+    users. The university gave notice on 31 December. The list contains
+    names, email addresses, affiliation and whether the person is a student
+    or a staff member.
+disclosedOn: "2026-12-31"
+occurred:
+  from: "2026-12-30"
+attackTypes: [supply-chain, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Zahl der betroffenen Konten ist nicht bekannt.
+    en: >-
+      The number of affected accounts is not known.
+related:
+  - organization: seoul-national-university
+    role: customer
+sources:
+  - title: "서울대 구글 메일 이용자 개인정보 유출…유지보수 업체 에쓰비씨테크놀러지 해킹 여파"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210646
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+  - title: "주간 해킹·개인정보 유출 일지 [12월 26일~1월 1일]"
+    publisher: "Coxnews"
+    url: https://www.coxnews.co.kr/news/articleView.html?idxno=7551
+    kind: media
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

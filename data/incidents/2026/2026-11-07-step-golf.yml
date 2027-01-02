@@ -1,0 +1,38 @@
+id: 2026-11-07-step-golf
+organization: step-golf
+title:
+  de: "Mitgliederdaten der japanischen Golfschule Step Golf betroffen"
+  en: "Member data affected at Japanese golf school Step Golf"
+summary:
+  de: >-
+    Bei der japanischen Golfschulkette Step Golf griffen Dritte am 23. und
+    25. Oktober sowie am 5. November 2026 mit missbrauchten Zugangsdaten von
+    Beschäftigten auf das Geschäftssystem zu. Möglicherweise abgeflossen
+    sind Daten von Mitgliedern und Probekunden, darunter Unterrichtsnotizen
+    und Kontoverbindungen.
+  en: >-
+    At Japanese golf school chain Step Golf, third parties used
+    misappropriated staff credentials to access the business system on 23
+    and 25 October and 5 November 2026. Data of members and trial customers
+    may have leaked, including lesson notes and bank account details.
+disclosedOn: "2026-11-07"
+occurred:
+  from: "2026-10-23"
+  to: "2026-11-05"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  note:
+    de: >-
+      Betroffen sind höchstens 192.426 Datensätze aus der Zeit seit März 2015.
+    en: >-
+      At most 192,426 records dating back to March 2015 are affected.
+sources:
+  - title: "当社業務システムへの不正アクセスによる個人情報漏えいのおそれに関するお詫びとご報告（第四報）"
+    publisher: "Step Golf"
+    url: https://www.stepgolf.co.jp/news/261126
+    kind: organization
+    publishedOn: "2026-11-26"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

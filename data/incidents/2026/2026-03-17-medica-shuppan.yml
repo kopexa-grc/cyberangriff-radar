@@ -1,0 +1,44 @@
+id: 2026-03-17-medica-shuppan
+organization: medica-shuppan
+title:
+  de: "Ransomware-Angriff auf japanischen Medizinverlag Medica Shuppan"
+  en: "Ransomware attack on Japanese medical publisher Medica Shuppan"
+summary:
+  de: >-
+    Beim japanischen Medizinverlag Medica Shuppan drangen Angreifer mit
+    gültigen Zugangsdaten in das Netzwerk ein und verschlüsselten am 13.
+    März 2026 Dateien. Annahme und Versand von Bestellungen standen still.
+    Der Abschlussbericht vom Mai schließt einen Abfluss personenbezogener
+    Daten nicht aus.
+  en: >-
+    At Japanese medical publisher Medica Shuppan, attackers entered the
+    network with valid credentials and encrypted files on 13 March 2026.
+    Order processing and shipping came to a halt. The final report of May
+    does not rule out that personal data leaked.
+disclosedOn: "2026-03-17"
+occurred:
+  from: "2026-03-13"
+attackTypes: [ransomware]
+vector: stolen-credentials
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Möglicherweise betroffen sind rund 641.000 Personen, Mehrfachzählungen
+      eingeschlossen.
+    en: >-
+      About 641,000 people may be affected, possibly including duplicates.
+sources:
+  - title: "不正アクセス（ランサムウェア）事案に関する調査結果および再発防止策のご報告 | メディカ出版"
+    publisher: "Medica Shuppan"
+    url: https://www.medica.co.jp/news/information/3544/
+    kind: organization
+    accessedOn: "2027-01-02"
+  - title: "メディカ出版にランサムウェア攻撃、商品の受注・発送業務、問い合わせ窓口等の対応が停止 | ScanNetSecurity"
+    publisher: "ScanNetSecurity"
+    url: https://scan.netsecurity.ne.jp/article/2026/03/27/54924.html
+    kind: media
+    publishedOn: "2026-03-27"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

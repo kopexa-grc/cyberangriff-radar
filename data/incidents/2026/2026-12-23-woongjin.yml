@@ -10,13 +10,17 @@ summary:
     der aktuellen und früheren Beschäftigten abgeflossen sind. Als Zeitpunkt
     nennt es vermutlich den 10. Dezember. Zu den Daten gehören Namen und
     Personalnummern. Das Unternehmen isolierte den Server, sperrte externe
-    Zugänge und informierte die Behörden.
+    Zugänge und informierte die Behörden. Am 31. Dezember ergänzte es, dass
+    auch verschlüsselte Passwörter für das interne System WPMS und einige
+    dienstliche E-Mail-Adressen abgeflossen sind.
   en: >-
     South Korean company Woongjin announced on 23 December 2026 that
     personal data of some current and former employees had been leaked in an
     external attack. It gives 10 December as the presumed date. The data
     includes names and employee numbers. The company isolated the server,
-    blocked external access routes and informed the authorities.
+    blocked external access routes and informed the authorities. On 31
+    December it added that encrypted passwords for the internal WPMS system
+    and some company email addresses had also leaked.
 disclosedOn: "2026-12-23"
 occurred:
   from: "2026-12-10"
@@ -27,10 +31,12 @@ impact:
   note:
     de: >-
       Das Datum des Abflusses ist eine Schätzung des Unternehmens. Die Zahl
-      der Betroffenen nennt die Mitteilung nicht.
+      der Betroffenen nennt die Mitteilung nicht. Alle WPMS-Passwörter
+      wurden am 30. Dezember zurückgesetzt.
     en: >-
       The date of the leak is an estimate by the company. The notice does
-      not state how many people are affected.
+      not state how many people are affected. All WPMS passwords were reset
+      on 30 December.
 sources:
   - title: "전·현직 임직원(일부)의 개인정보 유출 사실 안내 및 사과의 말씀"
     publisher: "Woongjin"
@@ -38,4 +44,10 @@ sources:
     kind: organization
     publishedOn: "2026-12-23"
     accessedOn: "2026-12-28"
-reviewedAt: "2026-12-28"
+  - title: "[단독] 웅진 해킹, 임직원 계정 비밀번호도 유출…31일 추가 확인 공식 공지"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210652
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

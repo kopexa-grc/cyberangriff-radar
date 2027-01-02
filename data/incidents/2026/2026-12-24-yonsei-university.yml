@@ -11,26 +11,34 @@ summary:
     Angehörigen, dass möglicherweise personenbezogene Daten abgeflossen
     sind, und beschränkte den Zugang zu Informationssystemen auf das
     Campusnetz. Laut DailySecu geht die Polizei von einem Ransomware-Angriff
-    aus.
+    aus. Am 27. Dezember bestätigte die Universität den Abfluss von Daten,
+    darunter Einwohnerregisternummern, Kontonummern und Studiendaten.
   en: >-
     South Korea's Yonsei University detected abnormal external access to its
     main website on 24 December 2026 and received a threatening email
     demanding money. The university told its members that personal data may
     have leaked and restricted access to information systems to the campus
     network. According to DailySecu, police presume it was a ransomware
-    attack.
+    attack. On 27 December the university confirmed that data had leaked,
+    including resident registration numbers, account numbers and academic
+    data.
 disclosedOn: "2026-12-24"
 occurred:
   from: "2026-12-24"
-attackTypes: [unauthorized-access]
+attackTypes: [data-breach, unauthorized-access]
 status: reported
 impact:
+  dataExfiltrated: true
   operationsDisrupted: true
   note:
     de: >-
       Ein Zusammenhang mit dem Vorfall vom Oktober 2026 ist nicht bestätigt.
+      Die Gruppe OBSOFT behauptet, 420,86 GB Daten entwendet zu haben; eine
+      vollständige Veröffentlichung ist nicht bestätigt.
     en: >-
-      A link to the October 2026 incident has not been confirmed.
+      A link to the October 2026 incident has not been confirmed. The group
+      OBSOFT claims to have taken 420.86 GB of data; a full release has not
+      been confirmed.
 sources:
   - title: "연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정"
     publisher: "DailySecu"
@@ -38,4 +46,15 @@ sources:
     kind: media
     publishedOn: "2026-12-25"
     accessedOn: "2026-12-27"
-reviewedAt: "2026-12-27"
+  - title: "연세대, 31일 미래캠퍼스도 해킹 피해 공식 확인…주민등록번호·학적정보 유출"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210651
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+  - title: "연세대 420.86GB 탈취 주장한 옵소프트, 다크웹 게시물 ‘공개’ 상태로 변경"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210655
+    kind: media
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

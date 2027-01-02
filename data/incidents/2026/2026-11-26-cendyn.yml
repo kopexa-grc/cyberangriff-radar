@@ -39,22 +39,25 @@ status: reported
 impact:
   note:
     de: >-
-      Eine Gesamtzahl nennt keine Quelle. Angaben je Hotel, jeweils möglicher
-      Abfluss: Palace Hotel Tokyo 5.569 Reservierungen (zunächst bis zu
-      14.304), Zentis Osaka 2.686 Reservierungen (zunächst bis zu 8.163); beide
-      Hotels grenzten den Kreis am 3. Dezember 2026 auf Reservierungen mit
-      Anreise ab dem 24. November 2026 ein. Die Rosewood Hotel Group nennt
-      keine Zahl. Bei einem Teil der Gäste können auch Geburtsdatum,
-      Geschlecht, Nationalität, bevorzugte Sprache und Firmenname betroffen
-      sein.
+      Eine Gesamtzahl nennt keine Quelle. Angaben je Hotel, jeweils
+      möglicher Abfluss: Palace Hotel Tokyo 5.569 Reservierungen (zunächst
+      bis zu 14.304), Zentis Osaka 2.686 Reservierungen (zunächst bis zu
+      8.163); beide Hotels grenzten den Kreis am 3. Dezember 2026 auf
+      Reservierungen mit Anreise ab dem 24. November 2026 ein. Die Rosewood
+      Hotel Group nennt keine Zahl. Bei einem Teil der Gäste können auch
+      Geburtsdatum, Geschlecht, Nationalität, bevorzugte Sprache und
+      Firmenname betroffen sein. Das Muckleshoot Casino Resort in den USA
+      nennt einen Zugriff zwischen dem 25. November und dem 2. Dezember
+      2026.
     en: >-
-      No source gives a total. Figures per hotel, each a possible leak: Palace
-      Hotel Tokyo 5,569 reservations (initially up to 14,304), Zentis Osaka
-      2,686 reservations (initially up to 8,163); on 3 December 2026 both
-      hotels narrowed the scope to reservations arriving on or after 24
+      No source gives a total. Figures per hotel, each a possible leak:
+      Palace Hotel Tokyo 5,569 reservations (initially up to 14,304), Zentis
+      Osaka 2,686 reservations (initially up to 8,163); on 3 December 2026
+      both hotels narrowed the scope to reservations arriving on or after 24
       November 2026. Rosewood Hotel Group gives no figure. For some guests,
-      date of birth, gender, nationality, preferred language and company name
-      may also be affected.
+      date of birth, gender, nationality, preferred language and company
+      name may also be affected. Muckleshoot Casino Resort in the US gives
+      an access period between 25 November and 2 December 2026.
 related:
   - organization: palace-hotel-tokyo
     role: customer
@@ -63,6 +66,8 @@ related:
   - organization: rosewood-hotel-group
     role: customer
   - organization: sonesta
+    role: customer
+  - organization: muckleshoot-casino-resort
     role: customer
 sources:
   - title: "外部システムへの不正アクセスに関するお知らせ"
@@ -87,4 +92,9 @@ sources:
     url: https://www.sonesta.com/cendyn-notice
     kind: related-party
     accessedOn: "2026-12-31"
-reviewedAt: "2026-12-31"
+  - title: "Cendyn Data Security Incident"
+    publisher: "Muckleshoot Casino Resort"
+    url: https://muckleshootcasino.com/resort/cendyn-data-security-incident
+    kind: related-party
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

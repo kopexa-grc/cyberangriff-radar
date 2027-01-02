@@ -1,0 +1,45 @@
+id: 2026-12-24-ocac-taiwan
+organization: ocac-taiwan
+title:
+  de: "Stipendiendaten bei Taiwans Rat für Auslandsgemeinden abgeflossen"
+  en: "Scholarship data leaked at Taiwan's Overseas Community Affairs Council"
+summary:
+  de: >-
+    Taiwans Rat für Auslandsgemeinden stellte am 9. Dezember 2026 einen
+    Angriff auf sein System für Stipendienanträge fest und schaltete es ab.
+    Die forensische Untersuchung ergab am 22. Dezember, dass Daten nach
+    außen übertragen wurden. Betroffen sein können Namen, Hochschulen,
+    Noten, Herkunftsländer, Adressen, Geburtsdaten und Kontaktdaten von
+    Studierenden. Der Rat informierte am 24. Dezember.
+  en: >-
+    Taiwan's Overseas Community Affairs Council found an attack on its
+    scholarship application system on 9 December 2026 and shut it down. The
+    forensic examination showed on 22 December that data had been
+    transferred out. Names, universities, grades, home countries, addresses,
+    dates of birth and contact details of students may be affected. The
+    council gave notice on 24 December.
+disclosedOn: "2026-12-24"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der Rat geht von etwa 5.400 betroffenen Studierenden aus.
+    en: >-
+      The council estimates that about 5,400 students are affected.
+sources:
+  - title: "僑委會獎學金申請系統遭駭，發現資料異常外傳，約5,400名僑生個資恐外洩"
+    publisher: "iThome"
+    url: https://www.ithome.com.tw/news/181716
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2027-01-02"
+  - title: "僑委會獎學金申請系統一度遭駭 籲僑生提高警覺 | 政治 | 中央社 CNA"
+    publisher: "CNA"
+    url: https://www.cna.com.tw/news/aipl/202612260016.aspx
+    kind: media
+    publishedOn: "2026-12-26"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

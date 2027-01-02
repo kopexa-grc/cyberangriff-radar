@@ -1,0 +1,62 @@
+id: 2026-10-23-future-shop
+organization: future-shop
+title:
+  de: "Mitgliederdaten aus Shopsystem futureshop abgeflossen"
+  en: "Member data stolen from shop platform futureshop"
+summary:
+  de: >-
+    Beim japanischen Shopsystem-Anbieter Future Shop nutzte ein Angreifer am
+    17. Oktober 2026 eine Softwarelücke auf einem Server aus und entnahm
+    Mitgliederdaten eines Onlineshops. Nach einem Fachbericht handelt es
+    sich um den Schokoladenhersteller Lindt in Japan. Betroffen sind Namen,
+    Anschriften, Kontaktdaten, Geburtsdaten und gehashte Passwörter.
+    Zahlungskartendaten sind nicht betroffen.
+  en: >-
+    At Japanese shop platform provider Future Shop, an attacker exploited a
+    software flaw on a server on 17 October 2026 and extracted member data
+    of one online shop. According to a trade report, the shop is that of
+    chocolate maker Lindt in Japan. Names, addresses, contact details, dates
+    of birth and hashed passwords are affected. Payment card data is not
+    affected.
+disclosedOn: "2026-10-23"
+occurred:
+  from: "2026-10-17"
+  to: "2026-10-18"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Future Shop nannte 3.147.469 Datensätze; Lindt korrigierte die Zahl laut
+      Fachbericht am 30. Oktober auf 3.147.377. Ein weiterer unbefugter
+      Zugriff vom 21. Oktober auf vier Server ist laut Anbieter ein eigener
+      Vorfall.
+    en: >-
+      Future Shop cited 3,147,469 records; according to the trade report,
+      Lindt corrected the figure to 3,147,377 on 30 October. The provider says
+      another unauthorized access to four servers on 21 October is a separate
+      incident.
+related:
+  - organization: lindt-japan
+    role: customer
+sources:
+  - title: "【重要】不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第一報）｜お知らせ｜SaaS型ECサイト構築プラットフォームはfutureshop"
+    publisher: "Future Shop"
+    url: https://www.future-shop.jp/news/2026/10/23.html
+    kind: organization
+    publishedOn: "2026-10-23"
+    accessedOn: "2027-01-02"
+  - title: "PHP脆弱性対策に伴う長時間メンテナンス、および不正アクセス事案に関するお詫びとご説明｜お知らせ｜SaaS型ECサイト構築プラットフォームはfutureshop"
+    publisher: "Future Shop"
+    url: https://www.future-shop.jp/news/2026/10/25.html
+    kind: organization
+    publishedOn: "2026-10-25"
+    accessedOn: "2027-01-02"
+  - title: "チョコレートブランド「リンツ（Lindt）」、フューチャーショップへのサイバー攻撃でオンラインショップの会員 314万7,377件の個人情報漏洩|セキュリティニュースのセキュリティ対策Lab"
+    publisher: "セキュリティ対策Lab"
+    url: https://rocket-boys.co.jp/?p=45040
+    kind: media
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

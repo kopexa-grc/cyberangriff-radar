@@ -1,0 +1,49 @@
+id: 2026-12-09-phillip-securities-japan
+organization: phillip-securities-japan
+title:
+  de: "Kundendaten von Phillip Securities Japan abgeflossen"
+  en: "Customer data leaked at Phillip Securities Japan"
+summary:
+  de: >-
+    Beim japanischen Wertpapierhaus Phillip Securities Japan griffen
+    Unbefugte in der Nacht vom 3. auf den 4. Dezember 2026 auf ein
+    Handelssystem zu, das eine verbundene Gesellschaft betreibt. Das
+    Unternehmen informierte am 9. Dezember und erweiterte die Angaben am 17.
+    Dezember. Abgeflossen sind Namen, Geburtsdaten, Adressen, Kontaktdaten
+    sowie Ein- und Auszahlungs- und Handelsdaten.
+  en: >-
+    In the night of 3 to 4 December 2026 unauthorized parties accessed a
+    trading system of Japanese brokerage Phillip Securities Japan that is
+    run by an affiliated company. The company gave notice on 9 December and
+    extended the details on 17 December. Names, dates of birth, addresses,
+    contact details and deposit, withdrawal and trading records leaked.
+disclosedOn: "2026-12-09"
+occurred:
+  from: "2026-12-03"
+  to: "2026-12-04"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: confirmed
+impact:
+  peopleAffected: 7426
+  dataExfiltrated: true
+  note:
+    de: >-
+      Unbefugte Anmeldungen in Kundendepots oder Handelsgeschäfte wurden nicht
+      festgestellt.
+    en: >-
+      No unauthorized logins to customer accounts or trades were found.
+sources:
+  - title: "【重要】弊社委託先（関係会社）が管理するシステムへの不正アクセスによるお客様情報の漏えいに関するお詫びとお知らせ | フィリップ・キャピタル証券"
+    publisher: "Phillip Securities Japan"
+    url: https://www.phillip.co.jp/information/info/11601
+    kind: organization
+    publishedOn: "2026-12-09"
+    accessedOn: "2027-01-02"
+  - title: "弊社委託先（関係会社）が管理するシステムへの不正アクセスによるお客様情報の漏えいに関するお詫びとお知らせ（続報） | フィリップ・キャピタル証券"
+    publisher: "Phillip Securities Japan"
+    url: https://www.phillip.co.jp/information/info/11627
+    kind: organization
+    publishedOn: "2026-12-17"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -1,0 +1,49 @@
+id: 2026-04-23-2rinkan-yellow-hat
+organization: 2rinkan-yellow-hat
+title:
+  de: "Mitgliederdaten des japanischen Motorradhändlers 2 Rinkan abgeflossen"
+  en: "Member data stolen from Japanese motorcycle retailer 2 Rinkan"
+summary:
+  de: >-
+    Beim japanischen Händler für Motorradzubehör 2 Rinkan nutzten Angreifer
+    die Programmierschnittstelle der App aus und entnahmen Mitgliederdaten.
+    Der Vorfall wurde am 23. April 2026 bekannt. Laut Abschlussbericht sind
+    Namen, Anschriften, Kontaktdaten, Geburtsdaten, App-Passwörter und
+    Fahrzeugdaten betroffen. Die App ging erst nach einem Umbau wieder in
+    Betrieb.
+  en: >-
+    At Japanese motorcycle accessories retailer 2 Rinkan, attackers abused
+    the app's programming interface and took member data. The incident
+    became known on 23 April 2026. According to the final report, names,
+    addresses, contact details, dates of birth, app passwords and vehicle
+    data are affected. The app returned to service only after being rebuilt.
+disclosedOn: "2026-04-23"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  peopleAffected: 3179454
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Frühere Berichte hatten höchstens 3.455.754 Betroffene genannt.
+    en: >-
+      Earlier reports had cited at most 3,455,754 people.
+sources:
+  - title: "当社における不正アクセスによる個人情報漏えいに関するお詫びとお知らせ【最終報】"
+    publisher: "2 Rinkan Yellow Hat"
+    url: https://2rinkan.jp/annai/20260423/
+    kind: organization
+    accessedOn: "2027-01-02"
+  - title: "２りんかん公式アプリ 再開とログインについてお知らせ"
+    publisher: "2 Rinkan Yellow Hat"
+    url: https://2rinkan.jp/annai/app-restart/
+    kind: organization
+    accessedOn: "2027-01-02"
+  - title: "2りんかんイエローハットに不正アクセス、「2りんかんアプリ」で個人情報漏えいの可能性 | ScanNetSecurity"
+    publisher: "ScanNetSecurity"
+    url: https://scan.netsecurity.ne.jp/article/2026/05/12/55244.html
+    kind: media
+    publishedOn: "2026-05-12"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -1,0 +1,39 @@
+id: 2026-10-21-monitas
+organization: monitas
+title:
+  de: "Datenbank des japanischen Umfrageportals Qzoo angegriffen"
+  en: "Database of Japanese survey site Qzoo attacked"
+summary:
+  de: >-
+    Beim japanischen Marktforscher Monitas griffen Unbekannte am 17. Oktober
+    2026 per SQL-Injection lesend und schreibend auf die Datenbank des
+    Umfrageportals Qzoo zu. Möglicherweise betroffen sind Namen,
+    Anschriften, Kontaktdaten, Passwörter, Kontoverbindungen und
+    Umfrageantworten. Das Unternehmen stellte den Dienst vorübergehend ein.
+  en: >-
+    At Japanese market research firm Monitas, unknown parties used SQL
+    injection on 17 October 2026 to read and alter the database of survey
+    site Qzoo. Names, addresses, contact details, passwords, bank account
+    details and survey answers may be affected. The company temporarily
+    suspended the service.
+disclosedOn: "2026-10-21"
+occurred:
+  from: "2026-10-17"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Datenbank enthielt am 17. Oktober rund 400.000 Mitgliederdatensätze.
+    en: >-
+      The database held about 400,000 member records on 17 October.
+sources:
+  - title: "当社が運営するアンケートサイト「Qzoo」への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ | 株式会社モニタス"
+    publisher: "Monitas"
+    url: https://monitas.co.jp/news/security-notice-20261021.html
+    kind: organization
+    publishedOn: "2026-10-21"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

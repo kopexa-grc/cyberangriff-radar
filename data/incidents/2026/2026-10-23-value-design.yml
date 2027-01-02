@@ -1,0 +1,40 @@
+id: 2026-10-23-value-design
+organization: value-design
+title:
+  de: "Kartennummern und PINs aus Guthabensystem Value Card abgeflossen"
+  en: "Card IDs and PINs stolen from prepaid system Value Card"
+summary:
+  de: >-
+    PayCloud Holdings gab am 23. Oktober 2026 einen unbefugten Zugriff auf
+    einen Server seiner Tochter Value Design bekannt. Sie betreibt das
+    System Value Card für Guthabenkarten von Händlern in Japan. Abgeflossen
+    sind Kartennummern, PINs und Guthabenstände. Der Angreifer nutzte eine
+    Schwachstelle eines Webservers aus. Ein Missbrauch ist laut Unternehmen
+    nicht eingetreten.
+  en: >-
+    PayCloud Holdings disclosed on 23 October 2026 unauthorized access to a
+    server of its subsidiary Value Design. The company runs the Value Card
+    system for retailers' prepaid cards in Japan. Card IDs, PINs and
+    balances leaked. The attacker exploited a web server flaw. The company
+    says no misuse has occurred.
+disclosedOn: "2026-10-23"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Abgeflossen sind 569.224 Nummern ausgegebener Karten und 855.524 Nummern
+      noch nicht verkaufter Karten.
+    en: >-
+      569,224 IDs of issued cards and 855,524 IDs of cards not yet sold
+      leaked.
+sources:
+  - title: "当社連結子会社が提供するシステムへの不正アクセスに関するお知らせ"
+    publisher: "PayCloud Holdings"
+    url: https://www2.jpx.co.jp/disc/40150/140120261023555340.pdf
+    kind: organization
+    publishedOn: "2026-10-23"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

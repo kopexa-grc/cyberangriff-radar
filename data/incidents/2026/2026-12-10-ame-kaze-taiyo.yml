@@ -1,0 +1,45 @@
+id: 2026-12-10-ame-kaze-taiyo
+organization: ame-kaze-taiyo
+title:
+  de: "Nutzerdaten des japanischen Lebensmittelmarktplatzes Pocket Marche abgeflossen"
+  en: "User data leaked from Japanese food marketplace Pocket Marche"
+summary:
+  de: >-
+    Am 10. Dezember 2026 griffen Unbefugte über eine Schwachstelle in einem
+    internen Analysewerkzeug auf Systeme des japanischen Unternehmens Ame
+    Kaze Taiyo zu, das den Lebensmittelmarktplatz Pocket Marche betreibt.
+    Das Unternehmen schaltete den Dienst am selben Abend ab. Am 14. Dezember
+    teilte es mit, dass deutlich mehr Daten abgeflossen sind als zunächst
+    angenommen.
+  en: >-
+    On 10 December 2026 unauthorized parties used a vulnerability in an
+    internal analytics tool to access systems of Japanese company Ame Kaze
+    Taiyo, which runs the food marketplace Pocket Marche. The company shut
+    the service down the same evening. On 14 December it said that
+    considerably more data had leaked than first assumed.
+disclosedOn: "2026-12-10"
+occurred:
+  from: "2026-12-10"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Genannt werden 385.024 Verbraucher und 6.771 Erzeuger, jeweils
+      einschließlich ehemaliger Nutzer. Die Zahlen umfassen auch
+      möglicherweise abgeflossene Daten.
+    en: >-
+      The company cites 385,024 consumers and 6,771 producers, in each case
+      including former users. The figures also cover data that may have
+      leaked.
+sources:
+  - title: "【重要】不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（12月14日更新） | 株式会社雨風太陽"
+    publisher: "Ame Kaze Taiyo"
+    url: https://ame-kaze-taiyo.jp/news/2026121022124596/
+    kind: organization
+    publishedOn: "2026-12-10"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

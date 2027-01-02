@@ -1,0 +1,41 @@
+id: 2026-12-14-open-government-products
+organization: open-government-products
+title:
+  de: "Parkdaten aus der App Parking.sg in Singapur abgerufen"
+  en: "Parking data retrieved from Singapore's Parking.sg app"
+summary:
+  de: >-
+    Open Government Products, ein Technologieteam der Regierung Singapurs,
+    informierte am 14. Dezember 2026 über einen unbefugten Zugriff auf das
+    Verwaltungsportal der App Parking.sg. Ein Angreifer legte am 12.
+    Dezember über ein falsch eingestelltes Anmeldeverfahren ein Konto an und
+    rief Parkvorgänge ab. Sie enthalten Kennzeichen, Ort, Zeit und Betrag,
+    aber keine Namen oder Kontaktdaten.
+  en: >-
+    Open Government Products, a technology team of the Singapore government,
+    gave notice on 14 December 2026 of unauthorized access to the admin
+    portal of the Parking.sg app. On 12 December an attacker created an
+    account through a misconfigured login method and retrieved parking
+    sessions. They contain licence plates, place, time and amount, but no
+    names or contact details.
+disclosedOn: "2026-12-14"
+occurred:
+  from: "2026-12-12"
+attackTypes: [data-breach, unauthorized-access]
+vector: misconfiguration
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Abgerufen wurden 47.820 Parkvorgänge.
+    en: >-
+      47,820 parking sessions were retrieved.
+sources:
+  - title: "Parking.sg security incident: How did it actually happen?"
+    publisher: "Open Government Products"
+    url: https://opengovsg.substack.com/p/parkingsg-security-incident-how-did
+    kind: organization
+    publishedOn: "2026-12-15"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

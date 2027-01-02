@@ -1,0 +1,47 @@
+id: 2026-12-21-niied
+organization: niied
+title:
+  de: "Mitgliederdaten des Portals Study in Korea abgeflossen"
+  en: "Member data leaked from the Study in Korea portal"
+summary:
+  de: >-
+    Das südkoreanische National Institute for International Education
+    stellte am 18. Dezember 2026 fest, dass bei einem Angriff von außen
+    Daten von Mitgliedern des Portals Study in Korea abgeflossen sind. Am
+    21. Dezember schrieb es die Betroffenen per E-Mail an, am 22. Dezember
+    folgte eine öffentliche Mitteilung. Über das Portal laufen unter anderem
+    Bewerbungen für staatliche Stipendien.
+  en: >-
+    South Korea's National Institute for International Education found on 18
+    December 2026 that data of members of the Study in Korea portal had
+    leaked in an external attack. It emailed those affected on 21 December
+    and published a notice on 22 December. The portal handles applications
+    for government scholarships, among other things.
+disclosedOn: "2026-12-21"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die öffentliche Mitteilung nennt weder die Zahl der Betroffenen noch die
+      Arten der Daten. Betroffene können ihre abgeflossenen Angaben im Portal
+      abfragen.
+    en: >-
+      The public notice states neither the number of people affected nor the
+      types of data. Those affected can look up their leaked details on the
+      portal.
+sources:
+  - title: "Notice and Apology Regarding a Personal Information Breach"
+    publisher: "NIIED"
+    url: https://www.studyinkorea.go.kr/en/community/noticeRead.do?nttId=4550&bbsId=BBSMSTR_000000000431
+    kind: organization
+    publishedOn: "2026-12-22"
+    accessedOn: "2027-01-02"
+  - title: "국립국제교육원 해킹…한국유학종합시스템 회원 개인정보 유출"
+    publisher: "DailySecu"
+    url: https://www.dailysecu.com/news/articleView.html?idxno=210440
+    kind: media
+    publishedOn: "2026-12-22"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

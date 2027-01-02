@@ -25,14 +25,24 @@ impact:
     de: >-
       Laut Curro nutzte der Angreifer eine Schwachstelle in Software eines
       Drittanbieters. Amplifin informierte Curro am 14. Dezember. Zu den
-      kopierten Daten können Namen von Eltern, Ausweisnummern,
-      Kontonummern und Kontaktdaten gehören.
+      kopierten Daten können Namen von Eltern, Ausweisnummern, Kontonummern
+      und Kontaktdaten gehören. Auch der Kartenanbieter RCS, der
+      Kundenkonten für die Handelskette Makro führt, und der Verband
+      Sakeliga informierten Betroffene. Amplifin hatte beide am 14. Dezember
+      benachrichtigt.
     en: >-
       According to Curro, the attacker used a flaw in third-party software.
       Amplifin informed Curro on 14 December. The copied data may include
       parents' names, ID numbers, bank account numbers and contact details.
+      Card provider RCS, which runs customer accounts for retail chain
+      Makro, and the association Sakeliga also informed those affected.
+      Amplifin had notified both on 14 December.
 related:
   - organization: curro
+    role: customer
+  - organization: rcs-cards
+    role: customer
+  - organization: sakeliga
     role: customer
 sources:
   - title: "Curro warns parents of potential fraud after hack at debit order service provider – news24"
@@ -47,4 +57,15 @@ sources:
     kind: media
     publishedOn: "2026-12-22"
     accessedOn: "2026-12-31"
-reviewedAt: "2026-12-31"
+  - title: "Important notice regarding the security of your personal information"
+    publisher: "RCS Cards"
+    url: https://rcs.co.za/media/b10fxscs/makro-amplifin-letter-final.pdf
+    kind: related-party
+    accessedOn: "2027-01-02"
+  - title: "Security compromise at service provider"
+    publisher: "Sakeliga"
+    url: https://www.sakeliga.org.za/insight/precautionary-notification-security-compromise-at-service-provider
+    kind: related-party
+    publishedOn: "2026-12-18"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

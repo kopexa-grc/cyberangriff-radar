@@ -1,0 +1,42 @@
+id: 2026-10-21-sankei-living
+organization: sankei-living
+title:
+  de: "Mitgliederdatenbank von Sankei Living abgeflossen"
+  en: "Sankei Living member database leaked"
+summary:
+  de: >-
+    Der japanische Verlag Sankei Living Shimbun stellte am 16. Oktober 2026
+    einen unbefugten Zugriff auf seinen Server fest und machte ihn am 21.
+    Oktober öffentlich. Am 22. Dezember bestätigte er, dass Daten aus der
+    Mitgliederdatenbank abgeflossen sind, darunter Namen, Adressen,
+    Telefonnummern, E-Mail-Adressen und Geburtsdaten. Zugangsdaten für das
+    Websitesystem waren von außen abrufbar und wurden missbraucht.
+  en: >-
+    Japanese publisher Sankei Living Shimbun found unauthorized access to
+    its server on 16 October 2026 and made it public on 21 October. On 22
+    December it confirmed that data from the member database had leaked,
+    including names, addresses, phone numbers, email addresses and dates of
+    birth. Login information for the website system had been retrievable
+    from outside and was misused.
+disclosedOn: "2026-10-21"
+attackTypes: [data-breach, unauthorized-access]
+vector: misconfiguration
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Es geht um 1.352.663 Datensätze einschließlich Mehrfachregistrierungen
+      und Daten von Beschäftigten. Passwörter sind nicht darunter.
+    en: >-
+      1,352,663 records including duplicate registrations and employee data
+      are concerned. Passwords are not included.
+sources:
+  - title: "当社サーバーへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第三報）"
+    publisher: "Sankei Living Shimbun"
+    url: https://oshirase.living.jp/news/20261222.html
+    kind: organization
+    publishedOn: "2026-12-22"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

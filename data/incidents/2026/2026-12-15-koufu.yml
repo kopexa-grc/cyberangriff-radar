@@ -1,0 +1,40 @@
+id: 2026-12-15-koufu
+organization: koufu
+title:
+  de: "Kundendaten der früheren Bestell-App von Koufu abgerufen"
+  en: "Customer data from Koufu's former ordering app accessed"
+summary:
+  de: >-
+    Der Betreiber von Gastronomiehallen Koufu aus Singapur bestätigte am 15.
+    Dezember 2026 einen Abfluss von Kundendaten seiner eingestellten App
+    EAT. Unbefugte hatten auf eine archivierte Datenbank bei einem früheren
+    IT-Dienstleister zugegriffen und sich am 26. Mai bei Koufu gemeldet.
+    Betroffen sind Namen, E-Mail-Adressen, Mobilnummern und verschlüsselte
+    Passwörter.
+  en: >-
+    Singapore foodcourt operator Koufu confirmed on 15 December 2026 a
+    breach of customer data from its discontinued EAT app. Unauthorized
+    parties had accessed an archived database at a former IT vendor and
+    contacted Koufu on 26 May. Names, email addresses, mobile numbers and
+    encrypted passwords are affected.
+disclosedOn: "2026-12-15"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen nennt keine Zahl der Betroffenen. Kartendaten sind nicht
+      darunter.
+    en: >-
+      The company gives no number of people affected. Card data is not
+      included.
+sources:
+  - title: "More than six months later, Singapore’s Koufu confirms EAT app data breach"
+    publisher: "Malay Mail"
+    url: https://www.malaymail.com/news/singapore/2026/12/16/more-than-six-months-later-singapores-koufu-confirms-eat-app-data-breach/247351
+    kind: media
+    publishedOn: "2026-12-16"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

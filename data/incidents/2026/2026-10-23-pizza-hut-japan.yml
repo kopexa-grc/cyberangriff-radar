@@ -1,0 +1,41 @@
+id: 2026-10-23-pizza-hut-japan
+organization: pizza-hut-japan
+title:
+  de: "Kundendaten des Onlinebestelldienstes von Pizza Hut Japan abgeflossen"
+  en: "Customer data of Pizza Hut Japan online ordering leaked"
+summary:
+  de: >-
+    Unbefugte nutzten am 19. Oktober 2026 eine Schwachstelle in der
+    Zahlungsschnittstelle des Onlinebestelldienstes von Pizza Hut Japan aus
+    und entnahmen Kundendaten aus einer Datenbank. Das Unternehmen
+    informierte am 23. Oktober darüber und nannte am 16. Dezember die Zahl
+    der Datensätze.
+  en: >-
+    On 19 October 2026 unauthorized parties exploited a vulnerability in the
+    payment interface of Pizza Hut Japan's online ordering service and took
+    customer data from a database. The company gave notice on 23 October and
+    stated the number of records on 16 December.
+disclosedOn: "2026-10-23"
+occurred:
+  from: "2026-10-19"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind 4.074.382 Datensätze; die Zahl der Personen kann davon
+      abweichen. Bei 14.570 Datensätzen sind die letzten vier Ziffern und das
+      Ablaufdatum von Kreditkarten enthalten.
+    en: >-
+      4,074,382 records are affected; the number of people may differ. 14,570
+      records contain the last four digits and expiry dates of credit cards.
+sources:
+  - title: "個人データ漏えいにつながる不正アクセスに関するお詫びとお知らせ（第２報） - Pizzahut Japan 公式ウェブサイト"
+    publisher: "Pizza Hut Japan"
+    url: https://corp.pizzahut.jp/info/5652
+    kind: organization
+    publishedOn: "2026-12-16"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

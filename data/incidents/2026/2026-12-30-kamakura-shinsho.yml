@@ -20,9 +20,12 @@ summary:
     including names, addresses, telephone numbers, dates of birth and
     contract details. Four websites were shut down.
 disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-10-20"
+  to: "2026-11-29"
 attackTypes: [unauthorized-access, data-breach]
 vector: vulnerability
-status: reported
+status: confirmed
 impact:
   operationsDisrupted: true
   note:
@@ -42,4 +45,10 @@ sources:
     kind: media
     publishedOn: "2026-12-30"
     accessedOn: "2026-12-31"
-reviewedAt: "2026-12-31"
+  - title: "当社子会社への不正アクセスによる個人情報漏えいのおそれに関するお詫びとお知らせ"
+    publisher: "Kamakura Shinsho"
+    url: https://www.release.tdnet.info/inbs/140120261230505050.pdf
+    kind: organization
+    publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

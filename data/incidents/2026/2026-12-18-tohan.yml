@@ -1,0 +1,41 @@
+id: 2026-12-18-tohan
+organization: tohan
+title:
+  de: "Mitgliederdaten der japanischen Buchplattform e-hon möglicherweise abgeflossen"
+  en: "Member data of Japanese book platform e-hon may have leaked"
+summary:
+  de: >-
+    Beim japanischen Buchgroßhändler Tohan griffen Unbefugte am 14. Dezember
+    2026 auf den Server der Bestellplattform e-hon zu. Am 18. Dezember
+    teilte das Unternehmen mit, dass Spuren eines Exports von
+    Mitgliederdaten gefunden wurden und die Daten möglicherweise abgeflossen
+    sind. Die Plattform ist vorübergehend abgeschaltet.
+  en: >-
+    Unauthorized parties accessed the server of ordering platform e-hon at
+    Japanese book wholesaler Tohan on 14 December 2026. On 18 December the
+    company said traces of an export of member data had been found and that
+    the data may have leaked. The platform is temporarily offline.
+disclosedOn: "2026-12-18"
+occurred:
+  from: "2026-12-14"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Plattform hat rund 3 Millionen Mitglieder. Kreditkartennummern
+      speichert das Unternehmen nicht. Über die Abschaltung hatte es schon
+      zuvor informiert; das genaue Datum wurde nicht geprüft.
+    en: >-
+      The platform has around 3 million members. The company does not store
+      credit card numbers. It had already given notice of the shutdown
+      earlier; the exact date was not checked.
+sources:
+  - title: "不正アクセスによるECサイト一時停止および個人情報漏えいのおそれに関するお詫びとお知らせ（第2報） ｜ 株式会社トーハン"
+    publisher: "Tohan"
+    url: https://www.tohan.jp/news/20261218_20093/
+    kind: organization
+    publishedOn: "2026-12-18"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

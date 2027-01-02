@@ -1,0 +1,41 @@
+id: 2026-12-15-shiji-group
+organization: shiji-group
+title:
+  de: "Hotelbuchungsdaten aus ReviewPro von Shiji abgerufen"
+  en: "Hotel booking data accessed in Shiji's ReviewPro"
+summary:
+  de: >-
+    Unbefugte griffen auf Buchungsdaten mehrerer Hotels in ReviewPro zu,
+    einem System von Shiji zur Auswertung von Gästebewertungen. Shiji
+    informierte die Hotelgruppe Langham am 11. Dezember 2026; am 15.
+    Dezember wurde der Vorfall öffentlich. Betroffen sind Namen,
+    Kontaktdaten, Nationalität und Aufenthaltsdaten. Langham trennte
+    ReviewPro von allen Hotels.
+  en: >-
+    Unauthorized parties accessed booking data of several hotels in
+    ReviewPro, a Shiji system for managing guest reviews. Shiji informed the
+    Langham hotel group on 11 December 2026; the incident became public on
+    15 December. Names, contact details, nationality and stay details are
+    affected. Langham disconnected ReviewPro from all its hotels.
+disclosedOn: "2026-12-15"
+attackTypes: [supply-chain, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Shiji vermutet, dass die Daten für betrügerische WhatsApp-Nachrichten an
+      Gäste genutzt wurden. Die Zahl der Gäste ist nicht bekannt.
+    en: >-
+      Shiji suspects that the data was used for fraudulent WhatsApp messages
+      to guests. The number of guests is not known.
+related:
+  - organization: langham-hospitality-group
+    role: customer
+sources:
+  - title: "朗廷酒店集團訂房資料遭擅取 遇可疑 WhatsApp 勿點連結"
+    publisher: "unwire.hk"
+    url: https://unwire.hk/2026/12/15/langham-shiji-reviewpro-booking-data-whatsapp-scam/tech-secure/
+    kind: media
+    publishedOn: "2026-12-15"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

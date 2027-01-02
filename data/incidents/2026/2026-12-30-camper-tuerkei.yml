@@ -1,0 +1,41 @@
+id: 2026-12-30-camper-tuerkei
+organization: camper-tuerkei
+title:
+  de: "Zugriff auf das Redaktionssystem von camper.com betrifft Kunden in der Türkei"
+  en: "Access to the content system of camper.com affects customers in Turkey"
+summary:
+  de: >-
+    Die türkische Gesellschaft Santanyani Ayakkabı meldete einen
+    unbefugten Zugriff auf das Redaktionssystem von camper.com, der
+    Website der Schuhmarke Camper. Er dauerte vom 5. bis 17. Dezember
+    2026. Die Datenschutzbehörde KVKK veröffentlichte die Meldung am 30.
+    Dezember.
+  en: >-
+    The Turkish company Santanyani Ayakkabı reported unauthorised access
+    to the content management system of camper.com, the website of shoe
+    brand Camper. It lasted from 5 to 17 December 2026. The data
+    protection authority KVKK published the notification on 30 December.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-05"
+  to: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 3998
+  dataExfiltrated: true
+  note:
+    de: >-
+      Auch unverschlüsselt gespeicherte Zugangsdaten für die Dienste Emarsys
+      und Zendesk flossen ab.
+    en: >-
+      Credentials for the services Emarsys and Zendesk, stored in plain
+      text, were also leaked.
+sources:
+  - title: "Santanyani Ayakkabı Ticaret Limited Şirketi bünyesinde veri ihlali yaşandı"
+    publisher: "Siberpol"
+    url: https://siberpol.com/santanyani-ayakkabi-ticaret-limited-sirketi-bunyesinde-veri-ihlali-yasandi
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

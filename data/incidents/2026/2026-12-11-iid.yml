@@ -1,0 +1,33 @@
+id: 2026-12-11-iid
+organization: iid
+title:
+  de: "Mitgliederdaten der japanischen Medien Response und Media Innovation abgeflossen"
+  en: "Member data leaked from Japanese media outlets Response and Media Innovation"
+summary:
+  de: >-
+    Das japanische Medienunternehmen IID gab am 11. Dezember 2026 bekannt,
+    dass Mitgliederdaten seiner Portale Response und Media Innovation
+    abgeflossen sind. Unbefugte nutzten eine Schwachstelle in einem internen
+    System aus; die Auffälligkeit wurde am 27. November bemerkt. Betroffen
+    sind vor allem E-Mail-Adressen und Namen, aber keine Passwörter.
+  en: >-
+    Japanese media company IID announced on 11 December 2026 that member
+    data of its portals Response and Media Innovation had leaked.
+    Unauthorized parties exploited a vulnerability in an internal system;
+    the anomaly was noticed on 27 November. Email addresses and names are
+    mainly affected, but no passwords.
+disclosedOn: "2026-12-11"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  peopleAffected: 38765
+  dataExfiltrated: true
+sources:
+  - title: "「レスポンス」および「Media Innovation」の会員情報の漏洩に関するお詫びとお知らせ | レスポンス（Response.jp）"
+    publisher: "IID"
+    url: https://response.jp/pages/info/notice.html
+    kind: organization
+    publishedOn: "2026-12-11"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

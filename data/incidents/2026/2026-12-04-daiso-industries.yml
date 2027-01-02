@@ -1,0 +1,41 @@
+id: 2026-12-04-daiso-industries
+organization: daiso-industries
+title:
+  de: "Bestelldaten der japanischen Handelskette Daiso abgeflossen"
+  en: "Order data leaked from Japanese retail chain Daiso"
+summary:
+  de: >-
+    Die japanische Handelskette Daiso gab am 4. Dezember 2026 bekannt, dass
+    Unbefugte sich Administratorrechte für das System zur Sonderbestellung
+    in Filialen verschafft und Kundendaten abgerufen haben. Betroffen sind
+    Namen, Telefonnummern, Bestellinhalte und teils E-Mail-Adressen. Das
+    System ist seit dem 1. Dezember abgeschaltet. Filialen und Onlineshops
+    sind nicht betroffen.
+  en: >-
+    Japanese retail chain Daiso announced on 4 December 2026 that
+    unauthorized parties had gained administrator rights to its in-store
+    special order system and retrieved customer data. Names, phone numbers,
+    order contents and in some cases email addresses are affected. The
+    system has been offline since 1 December. Stores and online shops are
+    not affected.
+disclosedOn: "2026-12-04"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen sind 266.080 Datensätze zu Bestellungen vom 18. Februar 2021
+      bis 30. November 2026.
+    en: >-
+      266,080 records on orders from 18 February 2021 to 30 November 2026 are
+      affected.
+sources:
+  - title: "店舗別注システムへの不正アクセスによる個人情報漏洩のお詫びとお知らせ"
+    publisher: "Daiso Industries"
+    url: https://www.daiso-sangyo.co.jp/wp-content/uploads/2026/12/cebb524ac5ae51e506d5a38c002c45b7.pdf
+    kind: organization
+    publishedOn: "2026-12-04"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

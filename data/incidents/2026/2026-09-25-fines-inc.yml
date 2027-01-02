@@ -1,0 +1,45 @@
+id: 2026-09-25-fines-inc
+organization: fines-inc
+title:
+  de: "Kundendaten aus Reservierungssystemen des Anbieters Fines abgeflossen"
+  en: "Customer data leaked from reservation systems of provider Fines"
+summary:
+  de: >-
+    Der japanische Anbieter Fines informierte am 25. September 2026 über
+    unbefugte Zugriffe auf seine Reservierungssysteme Itsuaki und TSUNAGU,
+    die Geschäfte für Buchungen nutzen. Am 21. und 22. September entnahmen
+    Dritte Kundendaten und Angaben zu den Geschäften. Weitere Zugriffe
+    folgten am 6. und 7. Oktober. Am 20. November legte das Unternehmen die
+    Untersuchungsergebnisse vor.
+  en: >-
+    On 25 September 2026 Japanese provider Fines gave notice of unauthorized
+    access to its reservation systems Itsuaki and TSUNAGU, which shops use
+    for bookings. Third parties took customer data and shop details on 21
+    and 22 September. Further access followed on 6 and 7 October. The
+    company presented the results of its investigation on 20 November.
+disclosedOn: "2026-09-25"
+occurred:
+  from: "2026-09-21"
+  to: "2026-10-07"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Es geht um 1.542.254 Datensätze, gezählt je Geschäft und daher mit
+      möglichen Mehrfachnennungen. Auch von Dezember 2024 bis Mai 2025 gab es
+      unbefugte Zugriffe.
+    en: >-
+      1,542,254 records are concerned, counted per shop and therefore possibly
+      including duplicates. There was also unauthorized access from December
+      2024 to May 2025.
+sources:
+  - title: "弊社システムへの不正アクセスによる個人情報の漏えいについて（第2報：調査結果のご報告） | 株式会社ファインズ"
+    publisher: "Fines"
+    url: https://e-tenki.co.jp/news/reserve-system-incident-final/
+    kind: organization
+    publishedOn: "2026-11-20"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

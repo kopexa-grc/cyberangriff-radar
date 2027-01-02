@@ -1,0 +1,50 @@
+id: 2027-01-01-mindlistic
+organization: mindlistic
+title:
+  de: "Klientendaten des Singapore Counselling Centre aus Plattform Mindlistic kopiert"
+  en: "Singapore Counselling Centre client data copied from Mindlistic platform"
+summary:
+  de: >-
+    Unbefugte griffen am 28. Dezember 2026 auf die Buchungsplattform
+    Mindlistic zu und kopierten Daten von Klienten des Singapore Counselling
+    Centre. Das Zentrum informierte am 1. Januar 2027. Meist geht es um
+    E-Mail-Adressen, bei einem kleineren Teil um Anmeldeformulare und
+    Aufzeichnungen von Beratungsgesprächen. Die Plattform wurde
+    abgeschaltet.
+  en: >-
+    Unauthorized parties accessed the booking platform Mindlistic on 28
+    December 2026 and copied data of Singapore Counselling Centre clients.
+    The centre gave notice on 1 January 2027. Most cases concern email
+    addresses, a smaller number registration forms and counselling session
+    records. The platform was taken offline.
+disclosedOn: "2027-01-01"
+occurred:
+  from: "2026-12-28"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen sind rund 8.700 Klienten. Eine Forderung über 50.000 US-Dollar
+      ging ein; gezahlt wurde laut dem Zentrum nicht.
+    en: >-
+      About 8,700 clients are affected. A demand for US$50,000 was received;
+      the centre says no payment was made.
+related:
+  - organization: singapore-counselling-centre
+    role: customer
+sources:
+  - title: "Statement on Mindlistic Security Incident - Counselling Services by Singapore Counselling Centre"
+    publisher: "Singapore Counselling Centre"
+    url: https://scc.sg/e/statement-on-mindlistic-security-incident/
+    kind: related-party
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+  - title: "Singapore Counselling Centre data breach (2027): what to do"
+    publisher: "SG Breaches"
+    url: https://sgbreaches.com/incidents/singapore-counselling-centre-2027/
+    kind: media
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

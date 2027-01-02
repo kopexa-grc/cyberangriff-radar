@@ -1,0 +1,49 @@
+id: 2026-11-16-bywater-solutions
+organization: bywater-solutions
+title:
+  de: "Zugriff auf Bibliothekskonten über Schnittstellenschlüssel bei ByWater Solutions"
+  en: "Access to library accounts via API keys at ByWater Solutions"
+summary:
+  de: >-
+    Der US-Anbieter ByWater Solutions, der Bibliothekssoftware betreibt,
+    entdeckte am 16. November 2026 verdächtige Aktivitäten mit erbeuteten
+    Schlüsseln für die Anbindung des Dienstes Communico. Er schaltete alle
+    Erweiterungen ab. In Ohio griffen Unbefugte auf Nutzerkonten mehrerer
+    Bibliotheken zu.
+  en: >-
+    US provider ByWater Solutions, which hosts library software, found
+    suspicious activity on 16 November 2026 involving compromised API keys
+    for the Communico plugin. It shut down access to all plugins. In Ohio,
+    unauthorised parties accessed patron accounts at several libraries.
+disclosedOn: "2026-11-16"
+occurred:
+  from: "2026-11-15"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+vector: stolen-credentials
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Betroffen sind nach Angaben der Bibliotheken unter anderem Namen,
+      Adressen, Geburtsdaten und Ausweisnummern der Bibliothek, nicht aber
+      Ausleihverläufe. Wie die Schlüssel erbeutet wurden, ist nicht bekannt.
+    en: >-
+      According to the libraries, names, addresses, dates of birth and
+      library card numbers are among the data affected, but not borrowing
+      histories. How the keys were obtained is not known.
+related:
+  - organization: cuyahoga-county-public-library
+    role: customer
+  - organization: akron-summit-county-public-library
+    role: customer
+  - organization: westlake-porter-public-library
+    role: customer
+sources:
+  - title: "ByWater Solutions cyber incident disrupts library apps"
+    publisher: "DysruptionHub"
+    url: https://dysruptionhub.com/bywater-library-software-cyber-incident/
+    kind: media
+    publishedOn: "2026-11-19"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

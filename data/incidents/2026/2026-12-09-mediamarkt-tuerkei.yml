@@ -1,0 +1,41 @@
+id: 2026-12-09-mediamarkt-tuerkei
+organization: mediamarkt-tuerkei
+title:
+  de: "Bestelldaten von 86.394 Kunden von MediaMarkt in der Türkei betroffen"
+  en: "Order data of 86,394 MediaMarkt customers in Turkey affected"
+summary:
+  de: >-
+    Unbefugte griffen vom 15. bis 22. Oktober 2026 auf die Cloud-Umgebung
+    eines Unterauftragnehmers von MediaMarkt in der Türkei zu und
+    erbeuteten Daten. Betroffen sind Bestelldatensätze von September bis
+    zum 22. Oktober 2026. MediaMarkt bemerkte dies am 29. November. Die
+    Datenschutzbehörde KVKK veröffentlichte die Meldung am 9. Dezember.
+  en: >-
+    Unauthorised parties accessed the cloud environment of a subprocessor
+    of MediaMarkt in Turkey from 15 to 22 October 2026 and obtained data.
+    Order records from September to 22 October 2026 are affected.
+    MediaMarkt noticed this on 29 November. The data protection authority
+    KVKK published the notification on 9 December.
+disclosedOn: "2026-12-09"
+occurred:
+  from: "2026-10-15"
+  to: "2026-10-22"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+vector: third-party
+status: reported
+impact:
+  peopleAffected: 86394
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Veröffentlichung nennt den Dienstleister nicht.
+    en: >-
+      The publication does not name the provider.
+sources:
+  - title: "Media Markt Turkey bünyesinde gerçekleşen veri ihlali bildirimi yayımlandı"
+    publisher: "Siberpol"
+    url: https://siberpol.com/media-markt-turkey-bunyesinde-gerceklesen-veri-ihlali-bildirimi-yayimlandi
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

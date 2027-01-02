@@ -1,0 +1,45 @@
+id: 2026-12-23-resol-life-support
+organization: resol-life-support
+title:
+  de: "Unbefugter Zugriff auf Mitgliederportal von Resol Life Support"
+  en: "Unauthorized access to Resol Life Support member portal"
+summary:
+  de: >-
+    Beim japanischen Anbieter von Mitarbeitervorteilen Resol Life Support
+    griffen Unbefugte vom 12. bis 14. Dezember 2026 auf das Portal Members
+    Navi zu. Das teilte der Mutterkonzern Resol Holdings am 23. Dezember
+    mit. Abgeflossen sind mit hoher Wahrscheinlichkeit E-Mail-Adressen und
+    Angaben zu digitalen Geschenkgutscheinen. Einige Gutscheine wurden
+    missbraucht. Das Portal ist seit dem 15. Dezember abgeschaltet.
+  en: >-
+    Unauthorized parties accessed the Members Navi portal of Japanese
+    employee benefits provider Resol Life Support from 12 to 14 December
+    2026, parent company Resol Holdings said on 23 December. Email addresses
+    and details of digital gift vouchers very probably leaked. Some vouchers
+    were misused. The portal has been offline since 15 December.
+disclosedOn: "2026-12-23"
+occurred:
+  from: "2026-12-12"
+  to: "2026-12-14"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Genannt werden 247.662 E-Mail-Adressen und 11.753 Gutscheindatensätze.
+      Rund 400 Mitgliedskonten können vom Missbrauch betroffen sein; der
+      Schaden wird auf höchstens etwa 5 Millionen Yen geschätzt.
+    en: >-
+      The notice cites 247,662 email addresses and 11,753 voucher records.
+      Around 400 member accounts may be affected by misuse; the loss is
+      estimated at no more than about 5 million yen.
+sources:
+  - title: "当社連結子会社における不正アクセスによる情報漏えいの可能性に関するお知らせ"
+    publisher: "Resol Holdings"
+    url: https://www.resol.jp/news/contents/20261223/pdf/20261223_notification.pdf
+    kind: organization
+    publishedOn: "2026-12-23"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

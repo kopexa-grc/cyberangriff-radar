@@ -1,0 +1,42 @@
+id: 2026-12-30-airhost
+organization: airhost
+title:
+  de: "Gästedaten aus Hotelsoftware AirHost abgeflossen"
+  en: "Guest data leaked from hotel software AirHost"
+summary:
+  de: >-
+    Der japanische Anbieter von Hotelsoftware AirHost gab am 30. Dezember
+    2026 unbefugte Zugriffe auf sein System zwischen dem 25. und 27.
+    Dezember bekannt. Am 26. Dezember wurden über eine Schwachstelle auf der
+    Seite für den Onlinecheck-in Gästedaten entnommen. Dazu können Namen,
+    Adressen, Passnummern, Ausweisbilder und Gesichtsfotos gehören.
+  en: >-
+    Japanese hotel software provider AirHost disclosed on 30 December 2026
+    unauthorized access to its system between 25 and 27 December. On 26
+    December guest data was taken via a vulnerability in the online check-in
+    page. It may include names, addresses, passport numbers, images of
+    identity documents and facial photos.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-25"
+  to: "2026-12-27"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Zahl der Gäste und betroffene Unterkünfte sind nicht veröffentlicht. Bei
+      einigen Unterkünften wurden auch Anmeldedaten missbraucht.
+    en: >-
+      The number of guests and the accommodation affected have not been
+      published. At some properties, login data was also misused.
+sources:
+  - title: "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ"
+    publisher: "AirHost"
+    url: https://airhost.jp/press-release/security-notice-202612
+    kind: organization
+    publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

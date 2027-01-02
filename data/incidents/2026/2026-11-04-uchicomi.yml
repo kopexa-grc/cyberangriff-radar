@@ -1,0 +1,37 @@
+id: 2026-11-04-uchicomi
+organization: uchicomi
+title:
+  de: "Ransomware-Angriff auf japanisches Immobilienportal Uchicomi"
+  en: "Ransomware attack on Japanese property portal Uchicomi"
+summary:
+  de: >-
+    Das japanische Immobilienportal Uchicomi teilte im November 2026 mit,
+    dass eine Serverstörung vom 6. Juli auf einen Ransomware-Angriff
+    zurückging. Dabei wurden Dateien verschlüsselt und einige entwendet.
+    Möglicherweise betroffen sind Namen, Kontaktdaten, Geburtsdaten und
+    Vertragsangaben von Mitgliedern.
+  en: >-
+    Japanese property portal Uchicomi said in November 2026 that a server
+    failure on 6 July had been caused by a ransomware attack. Files were
+    encrypted and some were stolen. Names, contact details, dates of birth
+    and contract information of members may be affected.
+disclosedOn: "2026-11-04"
+occurred:
+  from: "2026-07-06"
+attackTypes: [ransomware, data-breach]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Möglicherweise betroffen sind 142.591 Nutzerkonten.
+    en: >-
+      142,591 user accounts may be affected.
+sources:
+  - title: "当社サイトへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ"
+    publisher: "Uchicomi"
+    url: https://uchicomi.co.jp/news/647
+    kind: organization
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

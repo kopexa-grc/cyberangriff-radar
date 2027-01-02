@@ -27,11 +27,20 @@ status: reported
 impact:
   note:
     de: >-
-      Eine Gesamtzahl ist nicht bekannt. Gemeldet wurden rund 241
-      Betroffene in New Hampshire und 1.525 in Massachusetts.
+      Eine Gesamtzahl ist nicht bekannt. Gemeldet wurden rund 241 Betroffene
+      in New Hampshire und 1.525 in Massachusetts. Am Massachusetts Bay
+      Community College sind 23 Studierende betroffen. Laut dem College
+      meldete Parchment eine Schwachstelle in der Konfiguration der
+      zentralen Anmeldung bei einigen Kunden.
     en: >-
-      No total is known. About 241 people affected were reported in
-      New Hampshire and 1,525 in Massachusetts.
+      No total is known. About 241 people affected were reported in New
+      Hampshire and 1,525 in Massachusetts. At Massachusetts Bay Community
+      College, 23 students are affected. According to the college, Parchment
+      reported a vulnerability in the single sign-on configuration of some
+      customers.
+related:
+  - organization: massachusetts-bay-community-college
+    role: customer
 sources:
   - title: "Parchment Data Breach Compromises Social Security Numbers"
     publisher: "ClaimDepot"
@@ -39,4 +48,10 @@ sources:
     kind: media
     publishedOn: "2026-12-22"
     accessedOn: "2026-12-31"
-reviewedAt: "2026-12-31"
+  - title: "Parchment (Transcript Services) – Security Incident"
+    publisher: "Massachusetts Bay Community College"
+    url: https://www.massbay.edu/parchment-transcript-services-security-incident
+    kind: related-party
+    publishedOn: "2026-12-21"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

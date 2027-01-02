@@ -1,0 +1,49 @@
+id: 2026-08-12-white-essence
+organization: white-essence
+title:
+  de: "Kundendaten der japanischen Zahnpflegekette White Essence abgeflossen"
+  en: "Customer data stolen from Japanese dental care chain White Essence"
+summary:
+  de: >-
+    Die japanische Zahnpflegekette White Essence stellte am 5. August 2026
+    einen unbefugten Zugriff auf ihre Buchungsseite und ihr Kernsystem fest.
+    Sie setzte Buchungen vorübergehend aus. Am 5. Oktober bestätigte sie,
+    dass Angreifer über eine Schwachstelle der Buchungsseite eingedrungen
+    waren und Kundendaten entnommen hatten.
+  en: >-
+    Japanese dental care chain White Essence found unauthorized access to
+    its booking site and core system on 5 August 2026. It temporarily
+    suspended bookings. On 5 October it confirmed that attackers had entered
+    through a flaw in the booking site and taken customer data.
+disclosedOn: "2026-08-12"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Laut Fachbericht sind rund 1,05 Millionen Nutzerkonten betroffen.
+    en: >-
+      According to a trade report, about 1.05 million user accounts are
+      affected.
+sources:
+  - title: "ホワイトエッセンスの予約サイトおよび基幹システムに不正アクセス、Webサイト・アプリ等からの予約等を一時停止 | ScanNetSecurity"
+    publisher: "ScanNetSecurity"
+    url: https://scan.netsecurity.ne.jp/article/2026/09/01/56093.html
+    kind: media
+    publishedOn: "2026-09-01"
+    accessedOn: "2027-01-02"
+  - title: "ホワイトエッセンスへの不正アクセス、予約サイトのプログラムに存在した脆弱性を悪用 | ScanNetSecurity"
+    publisher: "ScanNetSecurity"
+    url: https://scan.netsecurity.ne.jp/article/2026/10/27/56575.html
+    kind: media
+    publishedOn: "2026-10-27"
+    accessedOn: "2027-01-02"
+  - title: "ホワイトエッセンス、不正アクセスによるサイバー攻撃で約105万アカウントの個人情報漏洩―予約サイトの脆弱性を悪用|セキュリティニュースのセキュリティ対策Lab"
+    publisher: "セキュリティ対策Lab"
+    url: https://rocket-boys.co.jp/?p=42502
+    kind: media
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

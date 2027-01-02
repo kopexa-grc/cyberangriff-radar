@@ -1,0 +1,35 @@
+id: 2026-12-09-adiyorem
+organization: adiyorem
+title:
+  de: "Kartendaten aus dem Bestellsystem von Adıyörem erbeutet"
+  en: "Card data taken from ordering system of Adıyörem"
+summary:
+  de: >-
+    Angreifer nutzten am 30. November 2026 eine Schwachstelle im
+    Händlerbestellsystem des türkischen Lebensmittelunternehmens Adıyörem.
+    Sie erbeuteten Kreditkartennummern mit Ablaufdatum und Prüfziffer im
+    Klartext sowie Benutzernamen, Passwörter und E-Mail-Adressen. Die
+    Datenschutzbehörde KVKK veröffentlichte die Meldung am 9. Dezember.
+  en: >-
+    On 30 November 2026, attackers exploited a flaw in the dealer ordering
+    system of Turkish food company Adıyörem. They obtained credit card
+    numbers with expiry date and security code in plain text, as well as
+    usernames, passwords and email addresses. The data protection
+    authority KVKK published the notification on 9 December.
+disclosedOn: "2026-12-09"
+occurred:
+  from: "2026-11-30"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  peopleAffected: 1858
+  dataExfiltrated: true
+sources:
+  - title: "Adıyörem Grup Gıda İnşaat Lojistik Turizm Sanayi ve Ticaret Limited Şirketi veri ihlali yaşadı"
+    publisher: "Siberpol"
+    url: https://siberpol.com/adiyorem-grup-gida-insaat-lojistik-turizm-sanayi-ve-ticaret-limited-sirketi-veri-ihlali-yasadi
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -1,0 +1,40 @@
+id: 2026-12-23-city-of-sault-ste-marie
+organization: city-of-sault-ste-marie
+title:
+  de: "Ransomware-Angriff auf Grundsteuerdienst der Stadt Sault Ste. Marie"
+  en: "Ransomware attack on property tax service of Sault Ste. Marie"
+summary:
+  de: >-
+    Angreifer drangen in einen Webserver der kanadischen Stadt Sault Ste.
+    Marie ein, der den Onlinedienst für Grundsteuern betreibt. Sie
+    verschlüsselten Protokolldateien mit personenbezogenen Angaben,
+    hinterließen eine Lösegeldforderung und drohten mit einer
+    Veröffentlichung. Die Stadt nahm den Dienst vom Netz.
+  en: >-
+    Attackers broke into a web server of the Canadian City of Sault Ste.
+    Marie that runs its online property tax service. They encrypted log
+    files containing personal information, left a ransomware message and
+    threatened to publish the data. The city took the service offline.
+disclosedOn: "2026-12-23"
+attackTypes: [ransomware, data-breach]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der Zugang gelang über eine Schwachstelle in Webserversoftware von
+      Microsoft. Die Protokolle stammen aus den Jahren 2019, 2021, 2022 und
+      2024.
+    en: >-
+      Access was gained through a vulnerability in Microsoft web server
+      software. The logs date from 2019, 2021, 2022 and 2024.
+sources:
+  - title: "Ransomware attack forces City of Sault Ste. Marie to take online property tax service offline"
+    publisher: "BNN Bloomberg"
+    url: https://www.bnnbloomberg.ca/business/technology/2026/12/23/ransomware-attack-forces-city-of-sault-ste-marie-to-take-online-property-tax-service-offline/
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

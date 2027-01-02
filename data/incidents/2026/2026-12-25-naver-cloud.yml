@@ -9,20 +9,34 @@ summary:
     2026 zu einem Cyber-Sicherheitsvorfall, wie die Behörde KISA laut
     DailySecu am 25. Dezember bestätigte und deren Untersuchung läuft. Das
     Unternehmen hat den Vorfall der Datenschutzkommission gemeldet.
-    Angriffsweg, betroffene Systeme und ein möglicher Datenabfluss sind noch
-    nicht geklärt.
+    Die Provinz Gyeonggi gab am 31. Dezember bekannt, dass über einen
+    Dienstleister, der NAVER Cloud nutzt, Daten von Teilnehmern eines
+    Einkommensprogramms für Menschen mit Behinderung abgeflossen sind.
   en: >-
     South Korean cloud provider NAVER Cloud suffered a cyber intrusion
     incident on 22 December 2026, the agency KISA confirmed according to
     DailySecu on 25 December, and it is investigating. The company reported
-    the incident to the Personal Information Protection Commission. The
-    attack path, affected systems and any data leak have not yet been
-    established.
+    the incident to the Personal Information Protection Commission. On 31
+    December Gyeonggi Province announced that data of participants in an
+    income programme for people with disabilities had leaked via a service
+    provider that uses NAVER Cloud.
 disclosedOn: "2026-12-25"
 occurred:
   from: "2026-12-22"
-attackTypes: [other]
+attackTypes: [data-breach]
 status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Der Angriffsweg und die Gesamtzahl der betroffenen Kunden sind nicht
+      geklärt.
+    en: >-
+      The attack path and the total number of customers affected have not been
+      established.
+related:
+  - organization: gyeonggi-province
+    role: customer
 sources:
   - title: "네이버클라우드, 12월 22일 사이버 침해사고 발생…KISA 조사 착수"
     publisher: "DailySecu"
@@ -30,4 +44,10 @@ sources:
     kind: media
     publishedOn: "2026-12-25"
     accessedOn: "2026-12-27"
-reviewedAt: "2026-12-27"
+  - title: "(경기도 대변인 서면 브리핑)네이버클라우드 사이버침해 사건과 관련해 말씀드립니다"
+    publisher: "Gyeonggi Province"
+    url: https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72434
+    kind: related-party
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

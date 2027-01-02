@@ -1,0 +1,40 @@
+id: 2026-12-14-city-of-west-kelowna
+organization: city-of-west-kelowna
+title:
+  de: "Angriff auf Server der Stadt West Kelowna"
+  en: "Attack on servers of the City of West Kelowna"
+summary:
+  de: >-
+    Angreifer gelangten nach Angaben der kanadischen Stadt West Kelowna
+    mithilfe von KI-Werkzeugen auf deren Webserver sowie auf interne
+    Netzwerk- und Anwendungsserver. Die Stadt schaltete die betroffenen
+    Server ab. Der Zugang zu Bauanträgen, Grundsteuer- und Gebührenkonten
+    war dadurch nicht möglich.
+  en: >-
+    According to the Canadian City of West Kelowna, attackers using AI
+    tools accessed its web servers and its internal network and
+    application servers. The city shut down the affected servers. Access
+    to development applications, property tax and utility accounts was
+    unavailable as a result.
+disclosedOn: "2026-12-14"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Hinweise auf abgeflossene Daten lagen zunächst nicht vor, die Stadt
+      schloss einen späteren Abfluss aber nicht aus. Wasserversorgung,
+      Feuerwehr und Polizei waren nicht betroffen.
+    en: >-
+      There was initially no indication that data had been taken, but the
+      city did not rule out later exfiltration. Water supply, fire and
+      police services were not affected.
+sources:
+  - title: "West Kelowna’s online services impacted due to cybersecurity breach: Westmap, CityView, and Online Services"
+    publisher: "City of West Kelowna"
+    url: https://www.westkelownacity.ca/news/posts/west-kelowna-s-online-services-impacted-due-to-cybersecurity-breach/
+    kind: organization
+    publishedOn: "2026-12-14"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

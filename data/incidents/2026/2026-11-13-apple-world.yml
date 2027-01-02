@@ -1,0 +1,45 @@
+id: 2026-11-13-apple-world
+organization: apple-world
+title:
+  de: "Buchungsdaten des japanischen Reiseanbieters Apple World gefährdet"
+  en: "Booking data at risk at Japanese travel provider Apple World"
+summary:
+  de: >-
+    Unbefugte griffen vom 5. bis 9. November 2026 auf das Buchungssystem
+    Rikisha Easy REZ! des japanischen Reiseanbieters Apple World zu, das
+    Reisebüros nutzen. Das Unternehmen informierte am 13. November darüber.
+    Ein Zugangsschlüssel wurde missbraucht; Quellcode mit Zugangsdaten war
+    beim Entwicklungsdienstleister von außen einsehbar. Buchungs- und
+    Kartendaten sind möglicherweise abgeflossen.
+  en: >-
+    From 5 to 9 November 2026 unauthorized parties accessed the booking
+    system Rikisha Easy REZ! of Japanese travel provider Apple World, which
+    is used by travel agencies. The company gave notice on 13 November. An
+    access key was misused; source code containing credentials had been
+    viewable from outside at the development contractor. Booking and card
+    data may have leaked.
+disclosedOn: "2026-11-13"
+occurred:
+  from: "2026-11-05"
+  to: "2026-11-09"
+attackTypes: [data-breach, unauthorized-access]
+vector: stolen-credentials
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Das Unternehmen nennt bis zu 676.059 Buchungen nach Abzug von
+      Mehrfachnennungen. Neu eingegebene Kreditkartendaten sind in bis zu 61
+      Fällen betroffen.
+    en: >-
+      The company cites up to 676,059 bookings after removing duplicates.
+      Newly entered credit card data is affected in up to 61 cases.
+sources:
+  - title: "当社が運営する旅行会社様向け予約手配システム「Rikisha Easy REZ!」への不正アクセスによる個人情報等の流出のおそれに関するお詫びとサービス一部再開のお知らせ（第二報、2026年12月8日更新）"
+    publisher: "Apple World"
+    url: https://appleworld.co.jp/news/3lykpchjc
+    kind: organization
+    publishedOn: "2026-12-02"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

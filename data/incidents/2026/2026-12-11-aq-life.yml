@@ -1,0 +1,52 @@
+id: 2026-12-11-aq-life
+organization: aq-life
+title:
+  de: "Kundendaten von Gasversorgern über Abrechnungsportal EGG-NAVI abgeflossen"
+  en: "Gas suppliers' customer data leaked via billing portal EGG-NAVI"
+summary:
+  de: >-
+    Der japanische Dienstleister AQ Life betreibt das Abrechnungs- und
+    Kundenportal EGG-NAVI, das vor allem Gasversorger nutzen. Über die
+    Schwachstelle CVE-2026-142748 in einem Microsoft-Produkt griffen
+    Unbefugte darauf zu. Der Anbieter bemerkte den Angriff am 10. Dezember
+    2026, informierte am 11. Dezember und bestätigte danach den Abfluss von
+    Kundendaten. Die Passwörter wurden zurückgesetzt und die Dienste
+    schrittweise wieder gestartet.
+  en: >-
+    Japanese service provider AQ Life runs the billing and customer portal
+    EGG-NAVI, used mainly by gas suppliers. Unauthorized parties accessed it
+    through the vulnerability CVE-2026-142748 in a Microsoft product. The
+    provider noticed the attack on 10 December 2026, gave notice on 11
+    December and then confirmed that customer data had leaked. Passwords
+    were reset and services restarted in stages.
+disclosedOn: "2026-12-11"
+occurred:
+  from: "2026-12-09"
+  to: "2026-12-10"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Bankverbindungen und Kreditkartendaten speichert das System nach Angaben
+      des Unternehmens nicht.
+    en: >-
+      According to the company, the system does not store bank account or
+      credit card data.
+sources:
+  - title: "【重要】Web請求・顧客ポータルサービス（egg-navi.jp）をご利用のお客様へ | 株式会社AQライフ"
+    publisher: "AQ Life"
+    url: https://aqlife.co.jp/post20261213/
+    kind: organization
+    publishedOn: "2026-12-13"
+    accessedOn: "2027-01-02"
+  - title: "Web請求サービス「EGG-NAVI」に不正アクセス、NemesIISを悪用"
+    publisher: "ScanNetSecurity"
+    url: https://scan.netsecurity.ne.jp/article/2026/12/25/57168.html
+    kind: media
+    publishedOn: "2026-12-25"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -1,0 +1,42 @@
+id: 2026-12-16-burgan-bank-tuerkei
+organization: burgan-bank-tuerkei
+title:
+  de: "Fehlkonfiguration legt Kundendaten der Burgan Bank offen"
+  en: "Misconfiguration exposes customer data of Burgan Bank"
+summary:
+  de: >-
+    Bei der türkischen Burgan Bank waren seit dem 27. November 2026
+    Kundendaten über eine unzureichend abgesicherte Schnittstelle der
+    Mobile-Banking-App zugänglich. Die Bank bemerkte dies am 11. Dezember.
+    Die Datenschutzbehörde KVKK veröffentlichte die Meldung am 16.
+    Dezember.
+  en: >-
+    At Turkey's Burgan Bank, customer data was accessible from 27 November
+    2026 through an insufficiently secured interface of the mobile banking
+    app. The bank noticed this on 11 December. The data protection
+    authority KVKK published the notification on 16 December.
+disclosedOn: "2026-12-16"
+occurred:
+  from: "2026-11-27"
+attackTypes: [data-breach]
+vector: misconfiguration
+status: reported
+impact:
+  note:
+    de: >-
+      Bei 516 Kunden geht es um Ausweisnummer, Kontakt- und Kontodaten, bei
+      234 um Überweisungsbeträge und IBAN, bei 17.065 um Ausweisnummer und
+      weitere App-Mitteilungen. Wer zugegriffen hat, steht in der
+      Veröffentlichung nicht.
+    en: >-
+      For 516 customers this covers ID number, contact and account details,
+      for 234 transfer amounts and IBAN, and for 17,065 ID number and other
+      app notifications. The publication does not say who accessed the data.
+sources:
+  - title: "Burgan Bank A.Ş. tarafından gerçekleştirilen veri ihlali bildirimi"
+    publisher: "Siberpol"
+    url: https://siberpol.com/burgan-bank-a-s-tarafindan-gerceklestirilen-veri-ihlali-bildirimi
+    kind: media
+    publishedOn: "2026-12-17"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

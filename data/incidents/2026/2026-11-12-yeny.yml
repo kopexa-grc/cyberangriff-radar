@@ -1,0 +1,38 @@
+id: 2026-11-12-yeny
+organization: yeny
+title:
+  de: "Mitgliederdaten des japanischen Zahlungsdienstes Yeny abgerufen"
+  en: "Member data retrieved from Japanese payment service Yeny"
+summary:
+  de: >-
+    Beim japanischen Zahlungsdienst Yeny wurden durch eine fehlerhafte
+    Einstellung einer Programmierschnittstelle Telefonnummern und
+    Mitgliedsnummern unbefugt abgerufen. Ein angebundenes Unternehmen hatte
+    am 31. Oktober 2026 auffällige Aufrufe gemeldet. Betroffen sind mehrere
+    Bezahlkarten und Apps, darunter Ultra Pay. Zahlungsdaten sind nicht
+    betroffen.
+  en: >-
+    At Japanese payment service Yeny, phone numbers and member IDs were
+    retrieved without authorization because of a faulty programming
+    interface setting. A connected business had reported suspicious calls on
+    31 October 2026. Several payment cards and apps are affected, including
+    Ultra Pay. Payment data is not affected.
+disclosedOn: "2026-11-12"
+attackTypes: [data-breach, unauthorized-access]
+vector: misconfiguration
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind 1.332.505 Datensätze, auch von ehemaligen Mitgliedern.
+    en: >-
+      1,332,505 records are affected, including those of former members.
+sources:
+  - title: "不正アクセスによる会員情報の漏えいに関するお詫びとお知らせ ｜株式会社Yeny"
+    publisher: "Yeny"
+    url: https://yeny.jp/pressrelease/1547/
+    kind: organization
+    publishedOn: "2026-11-12"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

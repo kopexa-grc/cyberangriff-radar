@@ -1,0 +1,46 @@
+id: 2026-03-26-moonstar
+organization: moonstar
+title:
+  de: "Kundendaten des japanischen Schuhherstellers MoonStar entwendet"
+  en: "Customer data stolen from Japanese shoe maker MoonStar"
+summary:
+  de: >-
+    Der japanische Schuhhersteller MoonStar meldete am 26. März 2026 den
+    Verdacht auf einen unbefugten Serverzugriff. Im September erhielten
+    Kunden gefälschte E-Mails mit Angaben aus früheren Bestellungen. Im
+    Oktober kam das Unternehmen zu dem Schluss, dass Kundendaten entwendet
+    wurden, wahrscheinlich zwischen dem 14. und 19. Mai. Passwörter und
+    Kartendaten lagen nicht auf dem Server.
+  en: >-
+    Japanese shoe maker MoonStar reported suspected unauthorized server
+    access on 26 March 2026. In September, customers received fake emails
+    containing details of earlier orders. In October the company concluded
+    that customer data had been stolen, probably between 14 and 19 May.
+    Passwords and card data were not stored on the server.
+disclosedOn: "2026-03-26"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das Unternehmen nennt höchstens 593.000 möglicherweise Betroffene aus
+      acht Onlineshops. Wie der Verdacht vom März mit dem Abfluss im Mai
+      zusammenhängt, ist nicht erklärt.
+    en: >-
+      The company cites at most 593,000 people from eight online shops who may
+      be affected. How the suspicion of March relates to the leak in May has
+      not been explained.
+sources:
+  - title: "ムーンスター、不正アクセスによるサイバー攻撃で最大59万3,000人の個人情報漏えいの可能性―楽天・Amazonなど8店舗が対象、注文情報を悪用した偽メールも|セキュリティニュースのセキュリティ対策Lab"
+    publisher: "セキュリティ対策Lab"
+    url: https://rocket-boys.co.jp/?p=43911
+    kind: media
+    accessedOn: "2027-01-02"
+  - title: "ムーンスターのサーバに不正アクセス、オンラインストアを利用した顧客情報が漏えいした可能性 | ScanNetSecurity"
+    publisher: "ScanNetSecurity"
+    url: https://scan.netsecurity.ne.jp/article/2026/10/23/56551.html
+    kind: media
+    publishedOn: "2026-10-23"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

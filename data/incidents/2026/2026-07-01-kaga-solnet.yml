@@ -1,0 +1,38 @@
+id: 2026-07-01-kaga-solnet
+organization: kaga-solnet
+title:
+  de: "Kundendaten des japanischen Bildungsshops Academico Navi abgeflossen"
+  en: "Customer data stolen from Japanese education shop Academico Navi"
+summary:
+  de: >-
+    Kaga Solnet aus Japan meldete am 1. Juli 2026 einen unbefugten Zugriff
+    auf seinen Onlineshop Academico Navi für Schüler und Studierende.
+    Angreifer nutzten eine Schwachstelle aus und entnahmen eine Datei mit
+    Kundendaten. Betroffen sind Namen, Anschriften, Kontaktdaten, Schule und
+    Einkäufe von Eltern oder Studierenden.
+  en: >-
+    Kaga Solnet of Japan reported unauthorized access to its online shop
+    Academico Navi for pupils and students on 1 July 2026. Attackers
+    exploited a flaw and took a file with customer data. Names, addresses,
+    contact details, school and purchases of parents or students are
+    affected.
+disclosedOn: "2026-07-01"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  peopleAffected: 165587
+  dataExfiltrated: true
+  note:
+    de: >-
+      Passwörter und Zahlungsdaten sind nicht betroffen.
+    en: >-
+      Passwords and payment data are not affected.
+sources:
+  - title: "当社ECサイトに対する不正アクセスに関する続報（第二報）"
+    publisher: "Kaga Solnet"
+    url: https://www.solnet.ne.jp/news/20260817
+    kind: organization
+    publishedOn: "2026-08-17"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

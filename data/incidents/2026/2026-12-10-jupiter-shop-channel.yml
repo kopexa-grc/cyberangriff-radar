@@ -1,0 +1,40 @@
+id: 2026-12-10-jupiter-shop-channel
+organization: jupiter-shop-channel
+title:
+  de: "Kundendaten beim japanischen Teleshoppingsender Shop Channel abgerufen"
+  en: "Customer data accessed at Japanese TV shopping company Shop Channel"
+summary:
+  de: >-
+    Der japanische Teleshoppinganbieter Jupiter Shop Channel stellte vom 5.
+    bis 7. Dezember 2026 unbefugte Zugriffe auf seine Onlineshops fest und
+    informierte am 10. Dezember darüber. Kundendaten sind abgeflossen oder
+    möglicherweise abgeflossen. Passwörter, Kreditkartendaten und Adressen
+    sind nicht betroffen.
+  en: >-
+    Japanese TV shopping company Jupiter Shop Channel found unauthorized
+    access to its online shops from 5 to 7 December 2026 and gave notice on
+    10 December. Customer data has leaked or may have leaked. Passwords,
+    credit card data and addresses are not affected.
+disclosedOn: "2026-12-10"
+occurred:
+  from: "2026-12-05"
+  to: "2026-12-07"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Genannt werden 50.770 Datensätze mit Namen und Geburtsdaten sowie 641
+      Datensätze mit weiteren Kontaktdaten.
+    en: >-
+      The notice cites 50,770 records with names and dates of birth and 641
+      records with other contact details.
+sources:
+  - title: "当社システムへの不正アクセスに関するお詫びとお知らせ"
+    publisher: "Jupiter Shop Channel"
+    url: https://www.shopch.jp/pc/cmn/a/info/notice261210
+    kind: organization
+    publishedOn: "2026-12-10"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

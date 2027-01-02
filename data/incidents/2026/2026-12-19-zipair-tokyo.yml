@@ -1,0 +1,40 @@
+id: 2026-12-19-zipair-tokyo
+organization: zipair-tokyo
+title:
+  de: "Chatdaten von Kunden der Fluggesellschaft ZIPAIR abgeflossen"
+  en: "Customer chat data leaked at airline ZIPAIR"
+summary:
+  de: >-
+    Die japanische Fluggesellschaft ZIPAIR Tokyo gab am 19. Dezember 2026
+    bekannt, dass bei einem unbefugten Zugriff auf ein externes Chatsystem
+    für Kundenanfragen Daten abgeflossen sind. Betroffen sind Namen,
+    E-Mail-Adressen und Buchungsnummern, die Nutzer im Chat eingegeben
+    haben. Ein Abfluss von Pass- oder Kartendaten wurde nicht festgestellt.
+  en: >-
+    Japanese airline ZIPAIR Tokyo announced on 19 December 2026 that data
+    had leaked in unauthorized access to an external chat system for
+    customer enquiries. Names, email addresses and booking numbers entered
+    by users in the chat are affected. No leak of passport or card data was
+    found.
+disclosedOn: "2026-12-19"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Es geht um rund 97.000 Datensätze aus Chats in Japanisch, Koreanisch,
+      Thailändisch und Chinesisch.
+    en: >-
+      About 97,000 records from chats in Japanese, Korean, Thai and Chinese
+      are concerned.
+sources:
+  - title: "ZIPAIR、チャット利用者の情報約9万7000件が流出 氏名、メールアドレス、予約番号"
+    publisher: "CNET Japan"
+    url: https://japan.cnet.com/article/35256671/
+    kind: media
+    publishedOn: "2026-12-20"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

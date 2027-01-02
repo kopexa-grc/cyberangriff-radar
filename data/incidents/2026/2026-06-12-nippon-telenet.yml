@@ -1,0 +1,40 @@
+id: 2026-06-12-nippon-telenet
+organization: nippon-telenet
+title:
+  de: "Ransomware-Angriff auf japanischen Dienstleister Nippon Telenet"
+  en: "Ransomware attack on Japanese service provider Nippon Telenet"
+summary:
+  de: >-
+    Beim japanischen Dienstleister Nippon Telenet drangen Angreifer am 9.
+    März 2026 über ein Netzwerkgerät ein und verschlüsselten Dateiserver. Im
+    Juni legte das Unternehmen die Ergebnisse der Untersuchung vor. Spuren
+    einer Datenübertragung nach außen fanden sich nicht, ein Abfluss gilt
+    aber als möglich. Betroffen wären auch Daten von Auftraggebern.
+  en: >-
+    At Japanese service provider Nippon Telenet, attackers broke in through
+    a network device on 9 March 2026 and encrypted file servers. In June the
+    company presented the findings of its investigation. No traces of data
+    transfer to the outside were found, but a leak is considered possible.
+    This would also concern data of clients.
+disclosedOn: "2026-06-12"
+occurred:
+  from: "2026-03-09"
+attackTypes: [ransomware]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die möglicherweise betroffenen Bestände umfassen 602.000, 404.000,
+      33.000 und 2.044 Datensätze.
+    en: >-
+      The data sets that may be affected comprise 602,000, 404,000, 33,000 and
+      2,044 records.
+sources:
+  - title: "サイバー攻撃によるシステム障害発生について - 日本テレネット株式会社"
+    publisher: "Nippon Telenet"
+    url: https://www.nippon-tele.net/release/20260612_4675/
+    kind: organization
+    publishedOn: "2026-06-12"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

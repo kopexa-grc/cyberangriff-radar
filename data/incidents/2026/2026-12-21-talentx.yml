@@ -11,14 +11,16 @@ summary:
     Unternehmen mit, dass personenbezogene Daten von Bewerbern und weiteren
     Personen abgeflossen sind. Betroffen sind Kunden wie der Pflege- und
     Bildungsanbieter Nichii Gakkan, die Versicherer Mitsui Sumitomo
-    Insurance und Aioi Nissay Dowa Insurance sowie Tokyu Community.
+    Insurance und Aioi Nissay Dowa Insurance, Tokyu Community, Sony und
+    Hitachi.
   en: >-
     Japanese software provider TalentX detected unauthorized access to its
     recruiting system MyTalent CRM on 20 December 2026 and issued a notice
     on 21 December. On 22 December the company said that personal data of
     applicants and other people had been leaked. Affected customers include
     the care and training provider Nichii Gakkan, the insurers Mitsui
-    Sumitomo Insurance and Aioi Nissay Dowa Insurance, and Tokyu Community.
+    Sumitomo Insurance and Aioi Nissay Dowa Insurance, Tokyu Community, Sony
+    and Hitachi.
 disclosedOn: "2026-12-21"
 attackTypes: [data-breach, unauthorized-access]
 status: reported
@@ -29,13 +31,15 @@ impact:
     de: >-
       Eine Gesamtzahl liegt nicht vor. Nichii Gakkan nennt 47.733
       Datensätze, die beiden Versicherer zusammen bis zu 22.888, Tokyu
-      Community 1.289 Personen. Darunter sind Daten, die die Kunden bereits
+      Community 1.289 Personen, Sony 88.202 und Hitachi 4.711. Eine
+      Übersicht von Fachmedien zählt 30 betroffene Organisationen. Darunter sind Daten, die die Kunden bereits
       gelöscht hatten, die aber in der Datenbank von TalentX verblieben
       waren.
     en: >-
       No overall figure is available. Nichii Gakkan reports 47,733 records,
       the two insurers together up to 22,888, and Tokyu Community 1,289
-      people. These include data that customers had already deleted but that
+      people, Sony 88,202 and Hitachi 4,711. An overview by trade media
+      counts 30 affected organisations. These include data that customers had already deleted but that
       had remained in TalentX's database.
 related:
   - organization: nichii-gakkan
@@ -49,6 +53,10 @@ related:
   - organization: japan-automobile-federation
     role: customer
   - organization: deloitte-tohmatsu
+    role: customer
+  - organization: sony-group
+    role: customer
+  - organization: hitachi
     role: customer
 sources:
   - title: "三井住友海上とあいおいニッセイ同和損保、採用候補者の個人情報が最大2万2,888件漏洩 削除済み8,831件も対象"
@@ -75,4 +83,21 @@ sources:
     kind: related-party
     publishedOn: "2026-12-28"
     accessedOn: "2026-12-31"
-reviewedAt: "2026-12-31"
+  - title: "Access Denied"
+    publisher: "Sony Group"
+    url: https://www.sony.com/ja/SonyInfo/News/ServiceArea/261229/
+    kind: related-party
+    publishedOn: "2026-12-29"
+    accessedOn: "2027-01-02"
+  - title: "採用支援サービス「MyTalent CRM」への不正アクセスによる当社関連個人情報の漏えいについて：日立"
+    publisher: "Hitachi"
+    url: https://www.hitachi.com/ja-jp/information/articles/2026/1229/
+    kind: related-party
+    publishedOn: "2026-12-29"
+    accessedOn: "2027-01-02"
+  - title: "MyTalent CRMへのサイバー攻撃、被害企業まとめ ソニーグループや日立など30社・団体の個人情報漏洩と影響範囲"
+    publisher: "セキュリティ対策Lab"
+    url: https://rocket-boys.co.jp/security-measures-lab/mytalent-crm-cyberattack-affected-companies/
+    kind: media
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

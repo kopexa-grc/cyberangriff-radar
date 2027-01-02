@@ -1,0 +1,42 @@
+id: 2026-12-30-value-books
+organization: value-books
+title:
+  de: "Kundendaten beim japanischen Buchhändler VALUE BOOKS abgeflossen"
+  en: "Customer data leaked at Japanese bookseller VALUE BOOKS"
+summary:
+  de: >-
+    Der japanische Gebrauchtbuchhändler VALUE BOOKS gab am 30. Dezember 2026
+    bekannt, dass Unbefugte am 12. Dezember über sein
+    Verkaufsverwaltungssystem Kundendaten abgerufen haben. Betroffen sind
+    Namen, Adressen, Telefonnummern, E-Mail-Adressen und Bestellinhalte.
+    Entdeckt wurde der Zugriff am 29. Dezember. Kartendaten und Passwörter
+    sind nicht darunter.
+  en: >-
+    Japanese second-hand bookseller VALUE BOOKS announced on 30 December
+    2026 that unauthorized parties had obtained customer data through its
+    sales management system on 12 December. Names, addresses, phone numbers,
+    email addresses and order contents are affected. The access was
+    discovered on 29 December. Card data and passwords are not included.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-12"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  peopleAffected: 66587
+  dataExfiltrated: true
+  note:
+    de: >-
+      Es geht um 66.587 Mitglieder und 134.877 Bestellungen. Das Unternehmen
+      hält die Ausnutzung einer Softwareschwachstelle für wahrscheinlich.
+    en: >-
+      66,587 members and 134,877 orders are concerned. The company considers
+      exploitation of a software vulnerability likely.
+sources:
+  - title: "バリューブックス侵入で6万6587人漏えい、注文情報も流出 ― 1か月半で2度目の開示"
+    publisher: "PRSOL:CC"
+    url: https://prsol.cc/valuebooks
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

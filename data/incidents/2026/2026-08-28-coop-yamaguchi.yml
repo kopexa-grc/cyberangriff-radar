@@ -1,0 +1,39 @@
+id: 2026-08-28-coop-yamaguchi
+organization: coop-yamaguchi
+title:
+  de: "Mitgliederdatenbank der japanischen Genossenschaft Co-op Yamaguchi gelöscht"
+  en: "Member database of Japanese cooperative Co-op Yamaguchi deleted"
+summary:
+  de: >-
+    Bei der japanischen Verbrauchergenossenschaft Co-op Yamaguchi griffen
+    Unbekannte am 27. August 2026 auf die Datenbank einer LINE-Anwendung zu
+    und löschten alle Daten. Die Genossenschaft stellte sie am selben Tag
+    aus einer Sicherung wieder her. Ob Mitgliederdaten kopiert wurden, ist
+    ungeklärt. Dazu gehören Nachnamen, Telefonnummern sowie Nummern und PINs
+    von Guthabenkarten.
+  en: >-
+    At Japanese consumer cooperative Co-op Yamaguchi, unknown parties
+    accessed the database of a LINE app on 27 August 2026 and deleted all
+    data. The cooperative restored it from a backup the same day. Whether
+    member data was copied is unclear. It includes surnames, phone numbers,
+    and the numbers and PINs of prepaid cards.
+disclosedOn: "2026-08-28"
+occurred:
+  from: "2026-08-27"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Allein bei den Inhabern von Guthabenkarten sind 143.126 Datensätze
+      möglicherweise betroffen.
+    en: >-
+      Among holders of prepaid cards alone, 143,126 records may be affected.
+sources:
+  - title: "コープやまぐちLINEミニアプリへの不正アクセスによる個人情報漏えいのおそれについて（第二報） | コープやまぐち"
+    publisher: "Co-op Yamaguchi"
+    url: https://www.yamaguti-coop.or.jp/line-miniapp-incident-report2/
+    kind: organization
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -1,0 +1,50 @@
+id: 2026-08-10-rext-holdings
+organization: rext-holdings
+title:
+  de: "Ransomware-Angriff auf japanischen Handelskonzern REXT"
+  en: "Ransomware attack on Japanese retail group REXT"
+summary:
+  de: >-
+    Beim japanischen Handelskonzern REXT, einer Tochter von RIZAP,
+    verschlüsselten Angreifer am 9. August 2026 zahlreiche Rechner und
+    Server. Kassen und Buchhaltung fielen aus. Zum Konzern gehören Ketten
+    wie WonderGOO und Shinseido. Die Angreifer veröffentlichten 310 Dateien
+    mit Daten von Bewerbern, Beschäftigten, Mitgliedern und
+    Geschäftspartnern. Alle Filialen sind wieder geöffnet.
+  en: >-
+    At Japanese retail group REXT, a subsidiary of RIZAP, attackers
+    encrypted numerous computers and servers on 9 August 2026. Tills and
+    accounting systems failed. The group includes chains such as WonderGOO
+    and Shinseido. The attackers published 310 files with data of
+    applicants, employees, members and business partners. All stores have
+    reopened.
+disclosedOn: "2026-08-10"
+occurred:
+  from: "2026-08-09"
+attackTypes: [ransomware, data-breach]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Auf den verschlüsselten Servern lagen weitere 1.044.906 Datensätze. Ein
+      Abfluss ist dort nicht belegt, aber nicht ausgeschlossen. Die Gruppe
+      RansomHouse bekannte sich im September.
+    en: >-
+      A further 1,044,906 records were stored on the encrypted servers. A leak
+      of these is not evidenced but not ruled out. The group RansomHouse
+      claimed responsibility in September.
+sources:
+  - title: "ライザップ 傘下のREXT Holdings、ランサムウェアによるサイバー攻撃で104万4,906件の個人情報漏洩の恐れ-WonderGOO・新星堂なども影響|セキュリティニュースのセキュリティ対策Lab"
+    publisher: "セキュリティ対策Lab"
+    url: https://rocket-boys.co.jp/security-measures-lab/rext-rizap-1044906-records-310-files-fifth-report-20261012/
+    kind: media
+    accessedOn: "2027-01-02"
+  - title: "REXTにランサムウェア攻撃、RIZAP「APORITO」事業でシステム障害 | ScanNetSecurity"
+    publisher: "ScanNetSecurity"
+    url: https://scan.netsecurity.ne.jp/article/2026/08/20/55979.html
+    kind: media
+    publishedOn: "2026-08-20"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

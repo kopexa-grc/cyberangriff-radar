@@ -1,0 +1,40 @@
+id: 2026-12-09-veriban
+organization: veriban
+title:
+  de: "Angreifer erlangen Zugriff auf Datenbanken des E-Rechnungsdienstes Veriban"
+  en: "Attackers access databases of e-invoicing service Veriban"
+summary:
+  de: >-
+    Unbefugte nutzten seit dem 22. Oktober 2026 eine Schwachstelle in
+    einer Anwendung des türkischen Datendienstleisters Veriban. Sie legten
+    Dateien für den Fernzugriff auf dem Server ab und gelangten so an
+    Datenbanken mit Kundenkonten und Daten von Portalnutzern. Das
+    Unternehmen bemerkte dies am 30. November. Die Datenschutzbehörde KVKK
+    veröffentlichte die Meldung am 9. Dezember.
+  en: >-
+    From 22 October 2026, unauthorised parties exploited a flaw in an
+    application of Turkish data service provider Veriban. They placed
+    remote access files on the server and reached databases with customer
+    accounts and portal user data. The company noticed this on 30
+    November. The data protection authority KVKK published the
+    notification on 9 December.
+disclosedOn: "2026-12-09"
+occurred:
+  from: "2026-10-22"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Die Zahl der Betroffenen steht noch nicht fest.
+    en: >-
+      The number of people affected has not been established.
+sources:
+  - title: "Veriban Elektronik Veri İşleme ve Saklama Hizmetleri AŞ bünyesinde veri ihlali yaşandı"
+    publisher: "Siberpol"
+    url: https://siberpol.com/veriban-elektronik-veri-isleme-ve-saklama-hizmetleri-as-bunyesinde-veri-ihlali-yasandi
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

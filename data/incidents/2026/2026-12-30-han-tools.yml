@@ -1,0 +1,39 @@
+id: 2026-12-30-han-tools
+organization: han-tools
+title:
+  de: "Kundendaten aus dem CRM des Werkzeughändlers Han Tools exportiert"
+  en: "Customer data exported from CRM of tool dealer Han Tools"
+summary:
+  de: >-
+    Beim türkischen Werkzeughändler Han Tools griffen Unbefugte am 22.
+    Dezember 2026 auf das Kundenverwaltungssystem zu und exportierten
+    Kundendaten und Bestellungen. Das Unternehmen bemerkte dies am 26.
+    Dezember. Die Datenschutzbehörde KVKK veröffentlichte die Meldung am
+    30. Dezember.
+  en: >-
+    At Turkish tool dealer Han Tools, unauthorised parties accessed the
+    customer management system on 22 December 2026 and exported customer
+    data and orders. The company noticed this on 26 December. The data
+    protection authority KVKK published the notification on 30 December.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-22"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Das System enthält 51.237 Kundendatensätze. Wegen möglicher
+      Doppelungen steht die Zahl der Personen noch nicht fest.
+    en: >-
+      The system holds 51,237 customer records. Because of possible
+      duplicates, the number of people has not been established.
+sources:
+  - title: "Han Tools Hırdavat Makina Sanayi Limited Şirketi veri ihlali bildiriminde bulundu"
+    publisher: "Siberpol"
+    url: https://siberpol.com/han-tools-hirdavat-makina-sanayi-limited-sirketi-veri-ihlali-bildiriminde-bulundu
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

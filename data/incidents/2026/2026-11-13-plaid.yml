@@ -52,7 +52,8 @@ impact:
       gelöscht worden waren. Angaben einzelner Kunden: MUFG Bank rund 6,5
       Millionen Datensätze (Geschlecht, Alter, Wohnregion), Raksul rund 5,11
       Millionen Datensätze über drei Dienste, Rakuten Securities bis zu etwa
-      1,568 Millionen Datensätze. Der Dienst ist seit dem 13. November 2026
+      1,568 Millionen Datensätze, die Fluggesellschaft Peach höchstens
+      9,44 Millionen Datensätze, obwohl ihr Vertrag 2025 endete. Der Dienst ist seit dem 13. November 2026
       eingestellt.
     en: >-
       PLAID does not state a total number of affected people. Affected
@@ -64,9 +65,13 @@ impact:
       not been deleted after the contract ended are also affected. Figures from
       individual customers: MUFG Bank about 6.5 million records (gender, age,
       region of residence), Raksul about 5.11 million records across three
-      services, Rakuten Securities up to about 1.568 million records. The
+      services, Rakuten Securities up to about 1.568 million records, and the
+      airline Peach at most 9.44 million records although its contract ended
+      in 2025. The
       service has been suspended since 13 November 2026.
 related:
+  - organization: peach-aviation
+    role: customer
   - organization: mufg-bank
     role: customer
   - organization: raksul
@@ -110,4 +115,10 @@ sources:
     kind: related-party
     publishedOn: "2026-12-10"
     accessedOn: "2026-12-13"
-reviewedAt: "2026-12-13"
+  - title: "ピーチ、「KARTE」不正アクセスで最大約944万件情報漏えい プレイドが契約終了後も削除漏れ"
+    publisher: "Aviation Wire"
+    url: https://www.aviationwire.jp/archives/355193
+    kind: media
+    publishedOn: "2026-11-26"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"
