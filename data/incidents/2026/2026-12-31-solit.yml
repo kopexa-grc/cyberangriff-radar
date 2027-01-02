@@ -9,17 +9,17 @@ summary:
     GmbH aus Wiesbaden, hat seine Kunden am 31. Dezember 2026 über einen
     Hackerangriff informiert. Darüber berichtete Borns IT-Blog am 2. Januar
     2027. Am 28. Dezember verschafften sich Unbefugte Zugang zu einem Teil
-    der Systeme, dabei flossen Kunden- und Bestelldaten ab. Der Onlineshop
-    ist seitdem vorübergehend nicht verfügbar. Die Behörden sind informiert,
-    eine forensische Untersuchung läuft.
+    der Systeme, dabei flossen Kunden- und Bestelldaten ab. Laut etailment
+    war der Onlineshop am 2. Januar nicht erreichbar. Die Behörden sind
+    informiert, eine forensische Untersuchung läuft.
   en: >-
     The precious metals dealer goldsilbershop.de, a brand of SOLIT
     Management GmbH in Wiesbaden, Germany, informed its customers about a
     hacker attack on 31 December 2026, Borns IT-Blog reported on 2 January
     2027. On 28 December, unauthorized parties gained access to part of the
-    systems, and customer and order data was taken. The online shop is
-    temporarily unavailable. The authorities have been informed and a
-    forensic investigation is under way.
+    systems, and customer and order data was taken. According to etailment,
+    the online shop was unavailable on 2 January. The authorities have been
+    informed and a forensic investigation is under way.
 disclosedOn: "2026-12-31"
 occurred:
   from: "2026-12-28"
@@ -30,19 +30,29 @@ impact:
   operationsDisrupted: true
   note:
     de: >-
-      Zu den Daten gehören laut Benachrichtigung Produkte, Bestellwerte und
-      Bestelldatum. Ob Passwörter oder Zahlungsdaten betroffen sind, sagt die
+      Zu den Daten gehören laut den Berichten Namen, Adressen,
+      E-Mail-Adressen, Telefonnummern, in einzelnen Fällen das Geburtsdatum
+      sowie Produkte, Bestellwerte und Bestelldatum. Auch Ankäufe sind
+      enthalten. Die Zahl der Betroffenen ist nicht bekannt. Ob Passwörter oder Zahlungsdaten betroffen sind, sagt die
       Mitteilung laut Bericht nicht ausdrücklich. Der Hinweis auf der Website
       nennt keinen Grund für die Abschaltung.
     en: >-
-      According to the notification, the data includes products, order values
-      and order dates. The report says the notice does not expressly mention
+      According to the reports, the data includes names, addresses, email
+      addresses, phone numbers, in some cases dates of birth, and products,
+      order values and order dates. Purchases from customers are also
+      included. The number of people affected is not known. The report says the notice does not expressly mention
       whether passwords or payment data are affected. The notice on the
       website gives no reason for the outage.
 sources:
   - title: "Sicherheits-News 2.1.2027: goldsilbershop.de"
     publisher: "Borns IT-Blog"
     url: https://borncity.eu/security/2027/01/02/sicherheits-news-2-1-2027-goldsilbershop-de/
+    kind: media
+    publishedOn: "2027-01-02"
+    accessedOn: "2027-01-02"
+  - title: "goldsilbershop.de nach Datenleck offline"
+    publisher: "etailment"
+    url: https://www.etailment.de/magazin/2027-01-02-datenleck-legt-goldsilbershop-de-vorerst-lahm
     kind: media
     publishedOn: "2027-01-02"
     accessedOn: "2027-01-02"
