@@ -1,0 +1,44 @@
+id: 2027-01-02-brainboard
+organization: brainboard
+title:
+  de: Hinterlegte Cloud-Zugänge von Kunden möglicherweise kompromittiert
+  en: Cloud credentials stored by customers possibly compromised
+summary:
+  de: >-
+    Brainboard, ein Dienst zum Entwerfen und Ausrollen von
+    Cloud-Infrastruktur, forderte seine Kunden am 2. Januar 2027 per E-Mail
+    auf, alle mit dem Dienst verbundenen Cloud-Zugänge als kompromittiert zu
+    behandeln und sofort zu sperren. Mehrere Kunden hatten nach Angaben des
+    Unternehmens bereits eine unbefugte Nutzung ihrer Zugänge gemeldet. Das
+    berichtet Kopexa, dem die Mitteilung vorliegt.
+  en: >-
+    Brainboard, a service for designing and deploying cloud infrastructure,
+    told its customers by email on 2 January 2027 to treat all cloud
+    credentials connected to the service as compromised and to revoke them
+    immediately. According to the company, several customers had already
+    reported unauthorized use of their credentials. This is reported by
+    Kopexa, which received the notice.
+disclosedOn: "2027-01-02"
+attackTypes: [unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Wie die Angreifer an die Zugänge gelangten, wie viele Kunden betroffen
+      sind und ob auf weitere gespeicherte Geheimnisse wie Git- und
+      Registry-Tokens, Variablen oder State-Dateien zugegriffen wurde, war
+      laut Brainboard am 2. Januar 2027 noch nicht bekannt.
+    en: >-
+      According to Brainboard, it was not yet known on 2 January 2027 how the
+      attackers obtained the credentials, how many customers are affected or
+      whether other stored secrets such as Git and registry tokens, variables
+      or state files were accessed.
+sources:
+  - title: "Brainboard-Vorfall: Cloud-Zugänge jetzt sperren"
+    publisher: Kopexa
+    url: https://kopexa.com/de/blog/brainboard-sicherheitsvorfall-cloud-zugaenge
+    kind: related-party
+    publishedOn: "2027-01-02"
+    accessedOn: "2027-01-02"
+blog: brainboard-sicherheitsvorfall-cloud-zugaenge
+reviewedAt: "2027-01-02"
