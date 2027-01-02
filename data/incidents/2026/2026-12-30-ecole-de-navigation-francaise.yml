@@ -1,0 +1,45 @@
+id: 2026-12-30-ecole-de-navigation-francaise
+organization: ecole-de-navigation-francaise
+title:
+  de: "Schülerdatei der Bootsschule École de Navigation Française entwendet"
+  en: "Student file taken from boating school École de Navigation Française"
+summary:
+  de: >-
+    Ein Unbefugter hat am 2. Dezember 2026 eine Datei mit Nutzern der
+    Lernplattform Naviforma heruntergeladen, die zur französischen
+    Bootsführerschule École de Navigation Française gehört. Die Schule
+    entdeckte dies am 22. Dezember und informierte am 30. Dezember. Auf
+    ihrer Anmeldeplattform fand sie außerdem Dateien, die sie für sehr
+    wahrscheinlich schädlich hält.
+  en: >-
+    On 2 December 2026 an unauthorised party downloaded a file of users of
+    the Naviforma learning platform, which belongs to French boating licence
+    school École de Navigation Française. The school discovered this on 22
+    December and gave notice on 30 December. On its registration platform it
+    also found files it considers very likely malicious.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-02"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Datei enthält Name, E-Mail-Adresse, Bootsschule, alte Zugangscodes
+      und meist das Geburtsdatum. Auf der Anmeldeplattform waren
+      möglicherweise Ausweise, ärztliche Atteste und Rechnungen zugänglich,
+      eine Kopie ist nicht bestätigt.
+    en: >-
+      The file contains names, email addresses, boating school, old access
+      codes and in most cases dates of birth. Identity documents, medical
+      certificates and invoices may have been accessible on the registration
+      platform, but copying has not been confirmed.
+sources:
+  - title: "Fuite de données : École de Navigation Française, décembre 2026"
+    publisher: "Données exposées"
+    url: https://donneesexposees.fr/fuites/ecole-de-navigation-francaise-naviforma-ecole-navigation-francaise-2026/
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

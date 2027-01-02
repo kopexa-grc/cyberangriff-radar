@@ -1,0 +1,50 @@
+id: 2026-12-28-comune-di-fidenza
+organization: comune-di-fidenza
+title:
+  de: "Daten von Wohnungsbewerbern in Fidenza bei Softwareanbieter angegriffen"
+  en: "Housing applicants' data in Fidenza hit by attack on software supplier"
+summary:
+  de: >-
+    Ein Cyberangriff zwischen dem 9. und 11. Dezember 2026 traf den
+    Softwareanbieter, über dessen Plattform ACER Parma Anträge auf
+    Sozialwohnungen verwaltet. Die Gemeinde Fidenza erfuhr davon am 17.
+    Dezember und informierte die Öffentlichkeit am 28. Dezember. Das
+    betroffene Archiv enthält Daten von 1.882 Personen, darunter 603
+    Minderjährige.
+  en: >-
+    A cyberattack between 9 and 11 December 2026 hit the software supplier
+    whose platform ACER Parma uses to manage applications for social
+    housing. The municipality of Fidenza learned of it on 17 December and
+    informed the public on 28 December. The archive affected contains data
+    of 1,882 people, including 603 minors.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-09"
+  to: "2026-12-11"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: confirmed
+impact:
+  note:
+    de: >-
+      Im Archiv liegen Ausweisdokumente, Aufenthaltstitel, Mietverträge,
+      Räumungsbescheide, Einkommensangaben und weitere Antragsdaten, aber
+      keine Bankverbindungen. Die Daten waren nicht verschlüsselt und Zugriffe
+      wurden nicht protokolliert. Eine Kopie lässt sich deshalb laut Gemeinde
+      nicht ausschließen.
+    en: >-
+      The archive holds identity documents, residence permits, rental
+      contracts, eviction orders, income data and other application data, but
+      no bank details. The data was not encrypted and access was not logged.
+      The municipality therefore cannot rule out that it was copied.
+related:
+  - organization: acer-parma
+    role: supplier
+sources:
+  - title: "Violazione dei dati personali di chi ha presentato domanda per un alloggio ERP: cosa è successo e cosa fare"
+    publisher: "Comune di Fidenza"
+    url: https://www.comune.fidenza.pr.it/notizia/violazione-dei-dati-personali-di-chi-ha-presentato-domanda-per-un-alloggio-erp-cosa-e-successo-e-cosa-fare/
+    kind: organization
+    publishedOn: "2026-12-28"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

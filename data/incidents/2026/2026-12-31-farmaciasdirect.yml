@@ -1,0 +1,41 @@
+id: 2026-12-31-farmaciasdirect
+organization: farmaciasdirect
+title:
+  de: "Kundendaten der Online-Apotheke Farmaciasdirect entwendet"
+  en: "Customer data taken from online pharmacy Farmaciasdirect"
+summary:
+  de: >-
+    Die Online-Apotheke Farmaciasdirect aus Sevilla informierte Kunden am
+    31. Dezember 2026 über einen Cyberangriff auf eine interne Anwendung.
+    Sie erkannte und stoppte ihn am 23. Dezember und spricht von entwendeten
+    Informationen. Betroffen sind Name, Steuernummer und Anschrift, teils
+    auch Telefonnummer und E-Mail-Adresse.
+  en: >-
+    On 31 December 2026, online pharmacy Farmaciasdirect from Seville
+    informed customers about a cyberattack on an internal application. It
+    detected and stopped the attack on 23 December and refers to extracted
+    information. Names, tax numbers and addresses are affected, in some
+    cases also phone numbers and email addresses.
+disclosedOn: "2026-12-31"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Gekaufte Produkte und Zahlungsdaten lassen sich laut Unternehmen nicht
+      ablesen. Die Zahl der Betroffenen nannte es nicht. Die
+      Datenschutzaufsicht wurde am 25. Dezember informiert.
+    en: >-
+      According to the company, purchased products and payment data cannot be
+      derived from the information. It did not state how many people are
+      affected. The data protection authority was notified on 25 December.
+sources:
+  - title: "Ciberataque a una aplicación interna de Farmaciasdirect"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/farmaciasdirect-2026-12-31/
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

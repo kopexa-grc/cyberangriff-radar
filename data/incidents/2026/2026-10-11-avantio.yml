@@ -1,0 +1,46 @@
+id: 2026-10-11-avantio
+organization: avantio
+title:
+  de: "Buchungsdaten beim Ferienvermietungs-Softwareanbieter Avantio kopiert"
+  en: "Booking data copied at holiday rental software provider Avantio"
+summary:
+  de: >-
+    Bei Avantio aus Paterna bei Valencia, Anbieter einer Software für
+    Ferienvermietungen, haben Unbefugte am 8. und 9. Oktober 2026 über einen
+    Programmfehler Buchungen zahlreicher Unterkünfte eingesehen und kopiert.
+    Das berichteten Kunden aus Italien, Polen, Schottland und Guadeloupe.
+    Zwei von ihnen meldeten betrügerische Nachrichten mit diesen Daten.
+  en: >-
+    At Avantio from Paterna near Valencia, a provider of software for
+    holiday rentals, unauthorised parties used a program flaw on 8 and 9
+    October 2026 to view and copy bookings of numerous properties. Customers
+    in Italy, Poland, Scotland and Guadeloupe reported this. Two of them
+    reported fraudulent messages using the data.
+disclosedOn: "2026-10-11"
+occurred:
+  from: "2026-10-08"
+  to: "2026-10-09"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind Name, Kontaktdaten, Unterkunft, Reisedaten und
+      Buchungsbetrag, je nach Unterkunft auch weitere Angaben. Karten und
+      Passwörter sind laut den Mitteilungen nicht dabei. Avantio selbst
+      veröffentlichte keine bekannte Mitteilung.
+    en: >-
+      Names, contact details, property, travel dates and booking amount are
+      affected, and further data depending on the property. The notices say
+      cards and passwords are not included. No public notice by Avantio itself
+      is known.
+sources:
+  - title: "Acceso a las reservas de Avantio, un programa de alquiler vacacional"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/avantio-2026-10-11/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

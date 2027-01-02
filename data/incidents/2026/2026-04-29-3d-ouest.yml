@@ -1,0 +1,32 @@
+id: 2026-04-29-3d-ouest
+organization: 3d-ouest
+title:
+  de: "Kurtaxe-Dienst von 3D Ouest für Bordeaux Métropole gehackt"
+  en: "3D Ouest tourist tax service for Bordeaux Métropole hacked"
+summary:
+  de: >-
+    Der Dienst für die Kurtaxe, den der Anbieter 3D Ouest für Bordeaux
+    Métropole bereitstellt, wurde gehackt. Der Gemeindeverband bestätigte
+    dies in einer Mitteilung an Betroffene. Daten aus Kurtaxe-Erklärungen
+    wurden auf illegalen Seiten veröffentlicht.
+  en: >-
+    The tourist tax service that supplier 3D Ouest provides for Bordeaux
+    Métropole was hacked. The authority confirmed this in a message to those
+    affected. Data from tourist tax declarations was published on illegal
+    sites.
+disclosedOn: "2026-04-29"
+attackTypes: [data-breach, supply-chain]
+status: reported
+impact:
+  dataExfiltrated: true
+related:
+  - organization: bordeaux-metropole
+    role: customer
+sources:
+  - title: "Fuite de données : Bordeaux Métropole, avril 2026"
+    publisher: "Données exposées"
+    url: https://donneesexposees.fr/fuites/bordeaux-metropole-taxe-de-sejour-bordeaux-metropole-2026/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -1,0 +1,42 @@
+id: 2026-12-21-leonardo-web
+organization: leonardo-web
+title:
+  de: "Server des kommunalen Schulplattform-Anbieters Leonardo Web kompromittiert"
+  en: "Server of municipal school platform provider Leonardo Web compromised"
+summary:
+  de: >-
+    Der italienische Anbieter Leonardo Web stellte in der Nacht zum 21.
+    Dezember 2026 fest, dass der Server seiner Plattform Melix
+    kompromittiert wurde. Darüber laufen Schul- und Verpflegungsdienste von
+    Kommunen. Die Angreifer hatten laut der Stadt Saluzzo Zugriff auf Daten
+    von Eltern und Kindern.
+  en: >-
+    Italian provider Leonardo Web found in the night of 21 December 2026
+    that the server of its Melix platform had been compromised. The platform
+    is used for school and meal services of municipalities. According to the
+    town of Saluzzo, the attackers had access to data of parents and
+    children.
+disclosedOn: "2026-12-21"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen sein können Name, Steuernummer, Anschrift, Kontaktdaten,
+      Geburtsdatum sowie Angaben zu Ernährung, Einkommensstufe und Zahlungen.
+      Das Schreiben der Stadt nennt kein Datum, angegeben ist der Tag der
+      Entdeckung.
+    en: >-
+      Names, tax codes, addresses, contact details, dates of birth and
+      information on diet, income bracket and payments may be affected. The
+      town's letter is undated, so the day of discovery is given.
+related:
+  - organization: comune-di-saluzzo
+    role: customer
+sources:
+  - title: "Comunicazione agli utenti dei servizi scolastici e mensa"
+    publisher: "Comune di Saluzzo"
+    url: https://comune.saluzzo.cn.it/wp-content/uploads/sites/62/2026/12/comunicazione-utenti-serv-scolastici-mensa.pdf
+    kind: related-party
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

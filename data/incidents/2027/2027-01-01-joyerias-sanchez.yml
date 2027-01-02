@@ -1,0 +1,43 @@
+id: 2027-01-01-joyerias-sanchez
+organization: joyerias-sanchez
+title:
+  de: "Kundenkonten im Online-Shop von Joyerías Sánchez einsehbar"
+  en: "Customer accounts in Joyerías Sánchez online shop accessible"
+summary:
+  de: >-
+    Ein Angreifer nutzte eine Schwachstelle im Online-Shop der Schmuckkette
+    Joyerías Sánchez aus Granada und konnte zwischen dem 9. und 24. November
+    2026 Kundenkonten einsehen. Das Unternehmen bemerkte dies am 23.
+    November. Hinweise auf kopierte Kundenlisten fand es nicht, ausschließen
+    kann es sie nicht.
+  en: >-
+    An attacker exploited a vulnerability in the online shop of jewellery
+    chain Joyerías Sánchez from Granada and was able to view customer
+    accounts between 9 and 24 November 2026. The company noticed this on 23
+    November. It found no signs that customer lists were copied but cannot
+    rule it out.
+disclosedOn: "2027-01-01"
+occurred:
+  from: "2026-11-09"
+  to: "2026-11-24"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Einsehbar waren Name, Kontaktdaten, Bestellverlauf und verschlüsseltes
+      Passwort. Der Zeitpunkt der Kundenmitteilung ist nicht bekannt, sie lag
+      brechas.es am 1. Januar 2027 vor.
+    en: >-
+      Names, contact details, order history and encrypted passwords were
+      visible. The date of the customer notice is not known. It reached
+      brechas.es on 1 January 2027.
+sources:
+  - title: "Acceso a las cuentas de clientes de la tienda online de Joyerías Sánchez"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/joyeriassanchez-2027-01-01/
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

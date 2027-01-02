@@ -1,0 +1,42 @@
+id: 2026-12-29-intelier-hotels
+organization: intelier-hotels
+title:
+  de: "Gästedaten von Intelier Hotels über Dienstleisterzugang abgerufen"
+  en: "Guest data of Intelier Hotels accessed via supplier connection"
+summary:
+  de: >-
+    Die spanische Hotelkette Intelier Hotels & Suites informierte Kunden am
+    29. Dezember 2026 über einen Einbruch in ihre Datenbank. Der Zugriff
+    erfolgte am 17. und 18. Dezember über eine Verbindung, die ein nicht
+    genannter Technologiedienstleister nutzte. Entdeckt wurde er am 23.
+    Dezember.
+  en: >-
+    Spanish hotel chain Intelier Hotels & Suites informed customers on 29
+    December 2026 about a break-in on its database. The access took place on
+    17 and 18 December through a connection used by a technology supplier
+    that was not named. It was detected on 23 December.
+disclosedOn: "2026-12-29"
+occurred:
+  from: "2026-12-17"
+  to: "2026-12-18"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen sind Name, Kontaktdaten, Geburtsdatum, Land, Art und Nummer
+      des Ausweisdokuments sowie Angaben zu Aufenthalten. Bank- und
+      Kartendaten sowie Passwörter sind laut Kette nicht dabei.
+    en: >-
+      Names, contact details, dates of birth, country, type and number of ID
+      document and information on stays are affected. According to the chain,
+      bank and card data and passwords are not included.
+sources:
+  - title: "Acceso a la base de datos de clientes de Intelier Hotels & Suites"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/intelier-2026-12-29/
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

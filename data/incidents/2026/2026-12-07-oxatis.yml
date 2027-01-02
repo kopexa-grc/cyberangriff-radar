@@ -1,0 +1,51 @@
+id: 2026-12-07-oxatis
+organization: oxatis
+title:
+  de: "Datenbank der Shop-Plattform Oxatis teilweise kopiert"
+  en: "Part of shop platform Oxatis's database copied"
+summary:
+  de: >-
+    Ein Unbefugter hat einen Teil der Datenbank der französischen
+    E-Commerce-Plattform Oxatis kopiert. Das bestätigte das Unternehmen
+    gegenüber Cyberattaque.org. Je nach Shop sind Name, Kontaktdaten und
+    Bestellungen von Käufern betroffen, teils auch IP-Adresse und
+    verschlüsseltes Passwort.
+  en: >-
+    An unauthorised party copied part of the database of French e-commerce
+    platform Oxatis. The company confirmed this to Cyberattaque.org.
+    Depending on the shop, names, contact details and orders of buyers are
+    affected, in some cases also IP address and encrypted password.
+disclosedOn: "2026-12-07"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Auch Passwörter und Zugangsschlüssel der Händler für andere Dienste
+      wurden kopiert. Racines und Espace Produits Bio informierten ihre
+      Kunden.
+    en: >-
+      Merchants' passwords and access keys for other services were also
+      copied. Racines and Espace Produits Bio informed their customers.
+related:
+  - organization: racines
+    role: customer
+  - organization: espace-produits-bio
+    role: customer
+  - organization: naolib
+    role: customer
+sources:
+  - title: "Fuite de données : Oxatis, décembre 2026"
+    publisher: "Données exposées"
+    url: https://donneesexposees.fr/fuites/oxatis-boutiques-en-ligne-oxatis-2026/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2027-01-02"
+  - title: "Fuite de données : Naolib (Nantes), novembre 2026"
+    publisher: "Données exposées"
+    url: https://donneesexposees.fr/fuites/naolib-boutique-en-ligne-nantes-naolib-2026/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

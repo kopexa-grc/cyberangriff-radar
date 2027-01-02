@@ -1,0 +1,38 @@
+id: 2026-12-30-bert-encheres
+organization: bert-encheres
+title:
+  de: "Nutzerkonten des Auktionsportals Bert Enchères kopiert"
+  en: "User accounts of auction site Bert Enchères copied"
+summary:
+  de: >-
+    Bei einem Cyberangriff am 26. Dezember 2026 wurden die Daten der
+    Nutzerkonten des französischen Online-Auktionsportals Bert Enchères
+    kopiert. In der folgenden Nacht gingen von seiner Adresse gefälschte
+    E-Mails im Namen von Amazon aus.
+  en: >-
+    In a cyberattack on 26 December 2026 the user account data of French
+    online auction site Bert Enchères was copied. During the following
+    night, fake emails imitating Amazon were sent from its address.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-26"
+  to: "2026-12-27"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Passwörter lagen geschützt vor. Bankverbindungen und Kartennummern
+      speichert das Portal nach eigenen Angaben nicht.
+    en: >-
+      Passwords were stored in protected form. The site says it does not store
+      bank details or card numbers.
+sources:
+  - title: "Fuite de données : Bert Enchères, décembre 2026"
+    publisher: "Données exposées"
+    url: https://donneesexposees.fr/fuites/bert-encheres-bert-encheres-2026/
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

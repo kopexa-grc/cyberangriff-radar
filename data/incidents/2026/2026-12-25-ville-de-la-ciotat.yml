@@ -1,0 +1,49 @@
+id: 2026-12-25-ville-de-la-ciotat
+organization: ville-de-la-ciotat
+title:
+  de: "Website der Stadt La Ciotat mit Nachricht eines Angreifers überschrieben"
+  en: "Website of the town of La Ciotat replaced with attacker's message"
+summary:
+  de: >-
+    Am Abend des 25. Dezember 2026 erschien auf der Website der
+    südfranzösischen Stadt La Ciotat die Nachricht eines Angreifers anstelle
+    der Startseite. Die Stadt bestätigte den Angriff und erstattete am 28.
+    Dezember Anzeige. Interne Server sind laut Stadt nicht betroffen.
+  en: >-
+    On the evening of 25 December 2026, an attacker's message replaced the
+    home page of the website of La Ciotat, a town in southern France. The
+    town confirmed the attack and filed a complaint on 28 December. It says
+    its internal servers are not affected.
+disclosedOn: "2026-12-25"
+occurred:
+  from: "2026-12-25"
+attackTypes: [unauthorized-access]
+actor:
+  name: "Kezuraa"
+  attributedBy: "Clubic"
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der Angreifer behauptet, mehr als 11 GB kopiert zu haben. Fuites Infos
+      sah in der veröffentlichten Probe Ausweise und Kontaktdaten. Die Stadt
+      hat einen Diebstahl personenbezogener Daten nicht bestätigt.
+    en: >-
+      The attacker claims to have copied more than 11 GB. Fuites Infos saw
+      identity documents and contact details in the published sample. The town
+      has not confirmed a theft of personal data.
+sources:
+  - title: "Cyberattaque : Ville de La Ciotat, décembre 2026"
+    publisher: "Données exposées"
+    url: https://donneesexposees.fr/fuites/ville-de-la-ciotat-la-ciotat-2026/
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+  - title: "La Ciotat demande à ses habitants de ne pas ouvrir les e-mails du pirate présumé de son site, qui dit avoir volé 11 Go de données"
+    publisher: "Clubic"
+    url: https://www.clubic.com/actualite-645799-la-ciotat-cyberattaque-mairie-email-kezuraa-ne-pas-ouvrir.html
+    kind: media
+    publishedOn: "2026-12-26"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -1,0 +1,50 @@
+id: 2026-12-23-eudonet
+organization: eudonet
+title:
+  de: "Altes Supportwerkzeug von NetAnswer unbefugt geöffnet"
+  en: "Old NetAnswer support tool accessed without authorisation"
+summary:
+  de: >-
+    Kunden des französischen Softwareanbieters Eudonet meldeten einen
+    unbefugten Zugriff auf ein altes Supportwerkzeug von NetAnswer, mit dem
+    Ehemaligenvereine arbeiten. Er wurde am 19. Dezember 2026 erkannt. Das
+    Werkzeug enthielt vor allem E-Mail-Adressen, teils Namen und
+    Telefonnummern.
+  en: >-
+    Customers of French software provider Eudonet reported unauthorised
+    access to an old support tool of NetAnswer, which is used by alumni
+    associations. It was detected on 19 December 2026. The tool mainly
+    contained email addresses, in some cases names and phone numbers.
+disclosedOn: "2026-12-23"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Der Ehemaligenverein des Prytanée national militaire nennt auch
+      Bankverbindungen und Ausweisdokumente, die in Supportanfragen enthalten
+      sein können.
+    en: >-
+      The alumni association of the Prytanée national militaire also mentions
+      bank details and identity documents that support requests may contain.
+related:
+  - organization: alumni-insa-lyon
+    role: customer
+  - organization: skema-business-school
+    role: customer
+  - organization: prytanee-anciens-eleves
+    role: customer
+sources:
+  - title: "Fuite de données : Eudonet / NetAnswer, décembre 2026"
+    publisher: "Données exposées"
+    url: https://donneesexposees.fr/fuites/eudonet-netanswer-reseaux-d-anciens-eleves-eudonet-2026/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
+  - title: "Fuite de données : Anciens élèves du Prytanée, décembre 2026"
+    publisher: "Données exposées"
+    url: https://donneesexposees.fr/fuites/association-des-anciens-eleves-du-prytanee-national-militaire-prytanee-anciens-eleves-2026/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -1,0 +1,37 @@
+id: 2026-01-23-federation-francaise-de-golf
+organization: federation-francaise-de-golf
+title:
+  de: "Daten von Lizenzinhabern des französischen Golfverbands entwendet"
+  en: "Data of licence holders of French golf federation taken"
+summary:
+  de: >-
+    Der französische Golfverband informierte seine Lizenzinhaber über einen
+    unbefugten Zugriff auf eines seiner Systeme, bei dem Daten abgezogen
+    wurden. Betroffen sind Identität, Kontaktdaten und Verwaltungsangaben
+    zur Lizenz. Der Verband erstattete Anzeige und informierte die
+    Datenschutzaufsicht.
+  en: >-
+    The French golf federation informed its licence holders about
+    unauthorised access to one of its systems in which data was extracted.
+    Identity, contact details and administrative licence information are
+    affected. The federation filed a complaint and notified the data
+    protection authority.
+disclosedOn: "2026-01-23"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Bankdaten und Passwörter sind nach dem damaligen Stand nicht betroffen.
+    en: >-
+      According to the findings at the time, bank details and passwords are
+      not affected.
+sources:
+  - title: "Fuite de données : Fédération française de golf, janvier 2026"
+    publisher: "Données exposées"
+    url: https://donneesexposees.fr/fuites/federation-francaise-de-golf-ffgolf-ff-golf-2026/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

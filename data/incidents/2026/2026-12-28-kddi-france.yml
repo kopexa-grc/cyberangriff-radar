@@ -1,0 +1,39 @@
+id: 2026-12-28-kddi-france
+organization: kddi-france
+title:
+  de: "Angreifer kopiert Passwort-Hashes beim Hoster KDDI France"
+  en: "Attacker copies password hashes at hosting provider KDDI France"
+summary:
+  de: >-
+    Beim Cloud- und Hosting-Anbieter KDDI France hatte ein Unbefugter
+    zeitweise Administratorrechte in der Hauptdomäne. Er kopierte die Hashes
+    der Passwörter und die Anmeldegeheimnisse aller Konten dieser Domäne
+    sowie die Datenbank der Supportanfragen. Das Unternehmen erfuhr davon am
+    25. Dezember 2026 und informierte Kunden am 28. Dezember.
+  en: >-
+    At cloud and hosting provider KDDI France, an unauthorised party
+    temporarily had administrator rights on the main domain. It copied the
+    password hashes and authentication secrets of all accounts in that
+    domain and the database of support tickets. The company learned of this
+    on 25 December 2026 and informed customers on 28 December.
+disclosedOn: "2026-12-28"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  note:
+    de: >-
+      Auch Konten von Nutzern bei Kunden gehören dazu. Dass die Daten die
+      Systeme verlassen haben, ist laut KDDI France nicht belegt, aber auch
+      nicht ausgeschlossen.
+    en: >-
+      Accounts of users at customers are included. KDDI France says it has not
+      been established that the data left its systems, but it does not rule
+      this out.
+sources:
+  - title: "Fuite de données : KDDI France, décembre 2026"
+    publisher: "Données exposées"
+    url: https://donneesexposees.fr/fuites/kddi-france-cloud-et-hebergement-kddi-france-2026/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

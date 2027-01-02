@@ -1,0 +1,38 @@
+id: 2026-12-15-primotexto
+organization: primotexto
+title:
+  de: "Einbruch beim SMS-Versanddienst Primotexto"
+  en: "Break-in at SMS marketing service Primotexto"
+summary:
+  de: >-
+    Unbefugte drangen am Abend des 14. Dezember 2026 in Systeme der
+    französischen SMS-Plattform Primotexto ein. E-Mail-Adressen,
+    Passwort-Hashes und API-Schlüssel von Kunden könnten offengelegt worden
+    sein. Der Anbieter machte die Schlüssel ungültig und setzte den Dienst
+    aus.
+  en: >-
+    Unauthorised parties entered systems of French SMS platform Primotexto
+    on the evening of 14 December 2026. Email addresses, password hashes and
+    API keys of customers may have been exposed. The provider invalidated
+    the keys and suspended the service.
+disclosedOn: "2026-12-15"
+occurred:
+  from: "2026-12-14"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Bankdaten und die Kontakte der Kunden sind laut Primotexto nicht
+      betroffen.
+    en: >-
+      Primotexto says bank data and its customers' contacts are not affected.
+sources:
+  - title: "Fuite de données : Primotexto, décembre 2026"
+    publisher: "Données exposées"
+    url: https://donneesexposees.fr/fuites/primotexto-primotexto-2026/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

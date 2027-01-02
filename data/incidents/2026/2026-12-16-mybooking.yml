@@ -1,0 +1,43 @@
+id: 2026-12-16-mybooking
+organization: mybooking
+title:
+  de: "Mietwagendaten von Toyota und Kinto beim Dienstleister MyBooking kopiert"
+  en: "Car rental data of Toyota and Kinto copied at supplier MyBooking"
+summary:
+  de: >-
+    Beim Dienstleister MyBooking, der Reservierungen und Verträge von Kinto
+    Rent und für Ersatzfahrzeuge verwaltet, haben Unbefugte zwischen dem 4.
+    und 5. Oktober 2026 Datenbanken kopiert. Toyota España und der Händler
+    Kobe informierten ihre Kunden per E-Mail.
+  en: >-
+    At MyBooking, a supplier that manages reservations and contracts for
+    Kinto Rent and replacement vehicles, unauthorised parties copied
+    databases between 4 and 5 October 2026. Toyota España and its dealer
+    Kobe informed their customers by email.
+disclosedOn: "2026-12-16"
+occurred:
+  from: "2026-10-04"
+  to: "2026-10-05"
+attackTypes: [data-breach, supply-chain]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind Name, Ausweisnummer, Kontaktdaten und Betrag der
+      Leistung. Das Datum 16. Dezember ist der Tag, an dem die Mitteilung
+      brechas.es vorlag.
+    en: >-
+      Names, ID numbers, contact details and the amount of the service are
+      affected. 16 December is the day the notice reached brechas.es.
+related:
+  - organization: toyota-espana
+    role: customer
+sources:
+  - title: "Copia de datos de alquileres de Toyota y Kinto en un proveedor"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/toyota-2026-12-16/
+    kind: media
+    publishedOn: "2026-12-20"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

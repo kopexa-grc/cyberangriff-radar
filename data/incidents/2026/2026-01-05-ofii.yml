@@ -1,0 +1,39 @@
+id: 2026-01-05-ofii
+organization: ofii
+title:
+  de: "Daten von Zugewanderten bei französischer Behörde OFII abgerufen"
+  en: "Data of immigrants accessed at French authority OFII"
+summary:
+  de: >-
+    Bei der französischen Behörde für Einwanderung und Integration OFII
+    hatten Unbefugte am 1. Januar 2026 Zugriff auf das Verwaltungswerkzeug
+    für Integrationsverträge. Betroffen sind Identität, E-Mail-Adresse,
+    Telefonnummer und teils die Anschrift. Laut Solutions Numériques wurden
+    Daten verbreitet und zwei Verdächtige im Alter von 17 und 20 Jahren
+    formell beschuldigt.
+  en: >-
+    At French immigration and integration office OFII, unauthorised parties
+    accessed the tool for managing integration contracts on 1 January 2026.
+    Identity, email address, phone number and in some cases address are
+    affected. According to Solutions Numériques, data was circulated and two
+    suspects aged 17 and 20 were placed under formal investigation.
+disclosedOn: "2026-01-05"
+occurred:
+  from: "2026-01-01"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Passwörter und Bankdaten sind laut Behörde nicht betroffen.
+    en: >-
+      The authority says passwords and bank details are not affected.
+sources:
+  - title: "Fuite de données : OFII (immigration), janvier 2026"
+    publisher: "Données exposées"
+    url: https://donneesexposees.fr/fuites/office-francais-de-l-immigration-et-de-l-integration-ofii-ofii-2026/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

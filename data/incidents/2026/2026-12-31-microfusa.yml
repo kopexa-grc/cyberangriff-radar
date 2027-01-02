@@ -1,0 +1,43 @@
+id: 2026-12-31-microfusa
+organization: microfusa
+title:
+  de: "Unbefugter Zugriff auf Systeme des Musikhändlers Microfusa"
+  en: "Unauthorised access to systems of music retailer Microfusa"
+summary:
+  de: >-
+    Microfusa aus Barcelona, Fachgeschäft und Schule für Ton und Musik,
+    informierte Kunden am 31. Dezember 2026 über einen unbefugten Zugriff
+    auf einige Systeme. Er fand am 9. Dezember über eine Schwachstelle
+    statt, die am Vortag bekannt geworden war. Belege für einen Datenabfluss
+    fand das Unternehmen nicht, schließt ihn aber nicht aus.
+  en: >-
+    Microfusa from Barcelona, a shop and school for sound and music,
+    informed customers on 31 December 2026 about unauthorised access to some
+    of its systems. It took place on 9 December through a vulnerability that
+    had been published the day before. The company found no evidence that
+    data was taken but does not rule it out.
+disclosedOn: "2026-12-31"
+occurred:
+  from: "2026-12-09"
+  to: "2026-12-11"
+attackTypes: [unauthorized-access, malware]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen sein können Name, Ausweis- oder Steuernummer, Anschrift,
+      E-Mail-Adresse und Telefonnummer, teils auch Rechnungs- und Bankdaten.
+      Die Schadsoftware wurde am 11. Dezember entfernt.
+    en: >-
+      Names, ID or tax numbers, addresses, email addresses and phone numbers
+      may be affected, in some cases also billing and bank details. The
+      malware was removed on 11 December.
+sources:
+  - title: "Acceso a sistemas de Microfusa con datos de clientes"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/microfusa-2026-12-31/
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -1,0 +1,41 @@
+id: 2027-01-01-qdivzero
+organization: qdivzero
+title:
+  de: "Kontodaten und Sicherungskopien des KI-Dienstes QDivZero abgerufen"
+  en: "Account data and backups of AI service QDivZero accessed"
+summary:
+  de: >-
+    QDivZero, ein KI-Dienst für Programmierer des spanischen Unternehmens
+    Valendra Tech, informierte Kunden am 1. Januar 2027 über einen Einbruch
+    in interne Systeme. Er wurde am 31. Dezember 2026 während des laufenden
+    Angriffs erkannt. Die Angreifer sahen Listen mit Kontodaten und luden
+    verschlüsselte Sicherungskopien herunter.
+  en: >-
+    QDivZero, an AI service for programmers run by Spanish company Valendra
+    Tech, informed customers on 1 January 2027 about a break-in on internal
+    systems. It was detected on 31 December 2026 while the attack was still
+    in progress. The attackers viewed lists of account data and downloaded
+    encrypted backups.
+disclosedOn: "2027-01-01"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Die Listen enthielten E-Mail-Adresse, Nutzerkennung und Basisdaten des
+      Kontos, aber keine Passwörter oder Bankdaten. Ob die Sicherungskopien
+      entschlüsselt wurden, ist offen.
+    en: >-
+      The lists contained email addresses, user IDs and basic account data,
+      but no passwords or bank details. It is not known whether the backups
+      were decrypted.
+sources:
+  - title: "Acceso a datos de cuentas y a copias de seguridad de QDivZero"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/qdivzero-2027-01-01/
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

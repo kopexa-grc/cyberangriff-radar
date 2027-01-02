@@ -1,0 +1,45 @@
+id: 2027-01-01-costa-serra
+organization: costa-serra
+title:
+  de: "Kundendaten des Versicherungsmaklers Costa Serra bei Dienstleister kopiert"
+  en: "Customer data of insurance broker Costa Serra copied at supplier"
+summary:
+  de: >-
+    Der spanische Versicherungsmakler Costa Serra informierte Kunden über
+    einen Angriff auf einen Technologiedienstleister, der zahlreiche Makler
+    in Spanien betreut. Ein Unbefugter kopierte dort am 3. November 2026
+    Daten von aktuellen und früheren Kunden sowie von Interessenten. Der
+    Dienstleister wurde nicht genannt.
+  en: >-
+    Spanish insurance broker Costa Serra informed customers about an attack
+    on a technology supplier that serves numerous brokers in Spain. On 3
+    November 2026 an unauthorised party copied data of current and former
+    customers and of people who had asked for quotes. The supplier was not
+    named.
+disclosedOn: "2027-01-01"
+occurred:
+  from: "2026-11-03"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Je nach Fall geht es um Name, Steuernummer, Geburtsdatum, Familienstand,
+      Führerscheinangaben und Kontaktdaten, bei einigen Kunden auch um die
+      Kontonummer. Das Schreiben trägt kein Datum und lag brechas.es am 1.
+      Januar 2027 vor.
+    en: >-
+      Depending on the case, this concerns names, tax numbers, dates of birth,
+      marital status, driving licence details and contact data, and for some
+      customers the bank account number. The notice is undated and reached
+      brechas.es on 1 January 2027.
+sources:
+  - title: "Costa Serra: copian datos de clientes en un proveedor tecnológico"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/costaserra-2027-01-01/
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

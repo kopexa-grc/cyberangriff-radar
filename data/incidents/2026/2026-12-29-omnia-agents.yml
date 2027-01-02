@@ -1,0 +1,46 @@
+id: 2026-12-29-omnia-agents
+organization: omnia-agents
+title:
+  de: "Nutzerdaten des Marketing-Werkzeugs Omnia kopiert"
+  en: "User data of marketing tool Omnia copied"
+summary:
+  de: >-
+    Ein Angreifer hat am 28. Dezember 2026 die Kontodaten aller Nutzer des
+    KI-Werkzeugs Omnia aus Madrid kopiert. Er brachte einen KI-Agenten der
+    Anwendung dazu, Befehle auf den Systemen auszuführen und einen internen
+    Schlüssel anzuzeigen. Danach hatte er dreieinhalb Stunden Zugriff auf
+    die Datenbank. Omnia schaltete den Dienst ab und nahm ihn am 30.
+    Dezember eingeschränkt wieder in Betrieb.
+  en: >-
+    On 28 December 2026, an attacker copied the account data of all users of
+    Omnia, an AI tool from Madrid. The attacker got one of the application's
+    AI agents to run commands on its systems and reveal an internal key,
+    then had access to the database for three and a half hours. Omnia took
+    the service offline and restored it with limited functions on 30
+    December.
+disclosedOn: "2026-12-29"
+occurred:
+  from: "2026-12-28"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Kopiert wurden Name, E-Mail-Adresse und in einigen Fällen die
+      Telefonnummer, bei mindestens einer Organisation auch Unterhaltungen mit
+      dem Assistenten. Die Zahl der Nutzer nannte Omnia nicht.
+    en: >-
+      The copied data includes names, email addresses and in some cases phone
+      numbers, and for at least one organisation also conversations with the
+      assistant. Omnia did not state the number of users.
+sources:
+  - title: "Descarga de datos de los usuarios de Omnia, una herramienta de marketing con IA"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/omnia-2026-12-29/
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

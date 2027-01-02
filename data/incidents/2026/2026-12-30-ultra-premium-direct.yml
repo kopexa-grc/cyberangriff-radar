@@ -1,0 +1,43 @@
+id: 2026-12-30-ultra-premium-direct
+organization: ultra-premium-direct
+title:
+  de: "Kundendaten von Ultra Premium Direct erneut kopiert"
+  en: "Customer data of Ultra Premium Direct copied again"
+summary:
+  de: >-
+    Ein Unbefugter hat am 27. Dezember 2026 Daten aus dem Verwaltungssystem
+    des französischen Tierfutterhändlers Ultra Premium Direct kopiert. Der
+    Zugriff wurde am folgenden Tag gesperrt. Betroffen sind Identität,
+    Bestellungen und Teile der Kartendaten. Das Unternehmen hatte bereits im
+    August und Anfang Dezember Datenabflüsse gemeldet.
+  en: >-
+    An unauthorised person copied data from the administration system of
+    French pet food retailer Ultra Premium Direct on 27 December 2026. The
+    access was blocked the next day. Identity, orders and parts of card data
+    are affected. The company had already reported leaks in August and
+    earlier in December.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-27"
+  to: "2026-12-28"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Bei Kartenzahlungen geht es um Bank, Kartentyp, erste und letzte Ziffern
+      sowie Ablaufdatum. Passwörter und Prüfnummern sind laut Unternehmen
+      nicht betroffen.
+    en: >-
+      For card payments this covers the bank, card type, first and last digits
+      and expiry date. The company says passwords and security codes are not
+      affected.
+sources:
+  - title: "Fuite de données : Ultra Premium Direct, décembre 2026"
+    publisher: "Données exposées"
+    url: https://donneesexposees.fr/fuites/ultra-premium-direct-ultra-premium-direct-2026-12-30/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

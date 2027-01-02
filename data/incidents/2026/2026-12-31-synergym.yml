@@ -1,0 +1,40 @@
+id: 2026-12-31-synergym
+organization: synergym
+title:
+  de: "Angreifer probierten Passwörter für Mitgliederkonten von Synergym durch"
+  en: "Attackers tried out passwords on Synergym member accounts"
+summary:
+  de: >-
+    Bei der spanischen Fitnesskette Synergym drangen Unbefugte am 29.
+    Dezember 2026 in einige Konten des Mitgliederbereichs ein. Sie
+    probierten automatisiert Kombinationen aus Benutzername und Passwort bei
+    einem nicht genannten Dienstleister durch, der den Bereich betreibt.
+    Synergym beendete alle Sitzungen und änderte die Passwörter.
+  en: >-
+    Unauthorised parties entered some accounts in the member area of Spanish
+    gym chain Synergym on 29 December 2026. They automatically tried out
+    combinations of usernames and passwords on the systems of a supplier
+    that runs the area and was not named. Synergym closed all sessions and
+    changed the passwords.
+disclosedOn: "2026-12-31"
+occurred:
+  from: "2026-12-29"
+attackTypes: [account-takeover]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      Einsehbar waren Ausweisdokument, Telefonnummer, E-Mail-Adresse und
+      weitere Kontodaten. Die Zahl der Konten nannte das Unternehmen nicht.
+    en: >-
+      ID document, phone number, email address and other account data were
+      visible. The company did not state the number of accounts.
+sources:
+  - title: "Acceso a cuentas de socios de Synergym probando contraseñas"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/synergym-2026-12-31/
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

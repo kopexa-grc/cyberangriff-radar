@@ -1,0 +1,38 @@
+id: 2026-12-17-assurimo
+organization: assurimo
+title:
+  de: "Datenbanken des Versicherungsmaklers Assurimo heruntergeladen"
+  en: "Databases of insurance broker Assurimo downloaded"
+summary:
+  de: >-
+    Über eine Schwachstelle im Extranet des französischen
+    Immobilienversicherungsmaklers Assurimo wurden Datenbanken
+    heruntergeladen. Betroffen sind Name, Anschrift, E-Mail-Adresse oder
+    Telefonnummer und die Höhe der Prämie. Das Unternehmen informierte seine
+    Kunden.
+  en: >-
+    Databases were downloaded through a vulnerability in the extranet of
+    French property insurance broker Assurimo. Names, addresses, email
+    addresses or phone numbers and premium amounts are affected. The company
+    informed its customers.
+disclosedOn: "2026-12-17"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Passwörter, Bankkarten und Lastschriftmandate sind laut Unternehmen
+      nicht betroffen. Die Zahl der Kunden nannte es nicht.
+    en: >-
+      The company says passwords, bank cards and direct debit mandates are not
+      affected. It did not state the number of customers.
+sources:
+  - title: "Fuite de données : Assurimo, décembre 2026"
+    publisher: "Données exposées"
+    url: https://donneesexposees.fr/fuites/assurimo-assurimo-2026/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

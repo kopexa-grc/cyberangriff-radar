@@ -1,0 +1,46 @@
+id: 2026-12-29-energia-viva
+organization: energia-viva
+title:
+  de: "Angreifer auf Server des Stromanbieters Energía Viva"
+  en: "Attacker on server of electricity supplier Energía Viva"
+summary:
+  de: >-
+    Der Stromanbieter Energía Viva aus Martorell informierte Kunden am 29.
+    Dezember 2026 über einen Einbruch in einen seiner Server. Die Angreifer
+    nutzten eine kurz zuvor veröffentlichte Schwachstelle und führten
+    zwischen dem 9. und 11. Dezember Programme aus. Der Kundenbereich wurde
+    vom Netz genommen. Hinweise auf eine Kopie der Kundendatenbank gibt es
+    laut Unternehmen nicht, ganz ausschließen kann es sie nicht.
+  en: >-
+    Electricity supplier Energía Viva from Martorell informed customers on
+    29 December 2026 about a break-in on one of its servers. The attackers
+    exploited a vulnerability published shortly before and ran programs
+    between 9 and 11 December. The customer area was taken offline. The
+    company says there are no signs that the customer database was copied
+    but cannot fully rule it out.
+disclosedOn: "2026-12-29"
+occurred:
+  from: "2026-12-09"
+  to: "2026-12-11"
+attackTypes: [unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      In der Datenbank stehen unter anderem Kontaktdaten, Steuernummer,
+      Bankverbindung, Vertragsdaten sowie Benutzernamen und geschützte
+      Passwörter des Kundenbereichs.
+    en: >-
+      The database contains contact details, tax numbers, bank account
+      details, contract data and the usernames and protected passwords of the
+      customer area, among other data.
+sources:
+  - title: "Acceso a un servidor de la comercializadora eléctrica Energía Viva"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/energiaviva-2026-12-29/
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

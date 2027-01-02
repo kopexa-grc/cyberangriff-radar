@@ -1,0 +1,38 @@
+id: 2026-10-29-sercotel
+organization: sercotel
+title:
+  de: "Gästedaten von Sercotel bei Buchungsdienstleister möglicherweise betroffen"
+  en: "Guest data of Sercotel possibly affected at booking supplier"
+summary:
+  de: >-
+    Die spanische Hotelkette Sercotel informierte Kunden am 29. Oktober 2026
+    über einen Sicherheitsvorfall beim Anbieter der Buchungsfunktion ihrer
+    Website. Den Anbieter nannte sie nicht. Ob Daten kopiert wurden und wie
+    viele Gäste betroffen sind, teilte sie nicht mit.
+  en: >-
+    Spanish hotel chain Sercotel informed customers on 29 October 2026 about
+    a security incident at the supplier of its website's booking engine. It
+    did not name the supplier, nor did it say whether data was copied or how
+    many guests are affected.
+disclosedOn: "2026-10-29"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Es geht um Name, Kontaktdaten, Geburtsdatum, Ausweisnummer,
+      Nationalität, Anschrift und Angaben zu Aufenthalten. Bankdaten sind laut
+      Sercotel nicht betroffen.
+    en: >-
+      Names, contact details, dates of birth, ID numbers, nationality,
+      addresses and stay information are concerned. Sercotel says bank data is
+      not affected.
+sources:
+  - title: "Posible acceso a datos de clientes de Sercotel a través de su proveedor de reservas"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/sercotel-2026-10-29/
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

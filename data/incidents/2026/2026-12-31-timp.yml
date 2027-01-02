@@ -1,0 +1,42 @@
+id: 2026-12-31-timp
+organization: timp
+title:
+  de: "Kontaktdaten des Softwareanbieters TIMP bei Intercom abgerufen"
+  en: "Contact data of software provider TIMP accessed at Intercom"
+summary:
+  de: >-
+    TIMP aus Valencia, Anbieter einer Verwaltungssoftware für
+    Fitnessstudios, Praxen und Akademien, informierte am 31. Dezember 2026
+    über einen unbefugten Zugriff auf Kontaktdaten in seinem
+    Kundendienstwerkzeug von Intercom. Der Zugriff fand zwischen dem 18. und
+    20. Juli statt. Der Anbieter meldete ihn TIMP am 26. Dezember.
+  en: >-
+    TIMP from Valencia, a provider of management software for gyms, clinics
+    and academies, gave notice on 31 December 2026 of unauthorised access to
+    contact data in its Intercom customer service tool. The access took
+    place between 18 and 20 July. The provider informed TIMP on 26 December.
+disclosedOn: "2026-12-31"
+occurred:
+  from: "2026-07-18"
+  to: "2026-07-20"
+attackTypes: [data-breach, supply-chain]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen sind Name, E-Mail-Adresse, Telefonnummer und Angaben aus dem
+      Supportprofil. Hinweise auf Zugriffe auf Passwörter oder Zahlungen gibt
+      es laut TIMP nicht. Linktree meldete denselben Angriff.
+    en: >-
+      Names, email addresses, phone numbers and support profile information
+      are affected. TIMP says there are no signs of access to passwords or
+      payments. Linktree reported the same attack.
+sources:
+  - title: "Acceso a datos de contacto de TIMP en su proveedor Intercom"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/timp-2026-12-31/
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

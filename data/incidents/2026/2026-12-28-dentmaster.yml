@@ -1,0 +1,40 @@
+id: 2026-12-28-dentmaster
+organization: dentmaster
+title:
+  de: "Phishing verschafft Angreifer Zugriff auf Postfach von DentMaster"
+  en: "Phishing gives attacker access to DentMaster mailbox"
+summary:
+  de: >-
+    Nach einem Phishing-Angriff hatte ein Unbefugter vom 11. bis 15.
+    Dezember 2026 Zugriff auf ein internes Konto für E-Mail und Dateiablage
+    des französischen Autoreparaturbetriebs DentMaster. Nachrichten, Anhänge
+    und Reparaturunterlagen wurden eingesehen oder übertragen. Kunden wurden
+    am 28. Dezember informiert.
+  en: >-
+    After a phishing attack, an unauthorised party had access from 11 to 15
+    December 2026 to an internal email and storage account of French car
+    repair company DentMaster. Messages, attachments and repair files were
+    viewed or transferred. Customers were informed on 28 December.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-11"
+  to: "2026-12-15"
+attackTypes: [account-takeover, data-breach]
+vector: phishing
+status: reported
+impact:
+  note:
+    de: >-
+      Bei einigen Kunden sind auch die letzten vier Ziffern der Karte
+      betroffen. Passwörter und IBAN sind es laut Unternehmen nicht.
+    en: >-
+      For some customers the last four card digits are also affected. The
+      company says passwords and IBANs are not.
+sources:
+  - title: "Fuite de données : DentMaster, décembre 2026"
+    publisher: "Données exposées"
+    url: https://donneesexposees.fr/fuites/dentmaster-reparation-automobile-dentmaster-2026/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

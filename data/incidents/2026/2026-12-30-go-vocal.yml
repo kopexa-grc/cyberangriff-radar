@@ -1,0 +1,48 @@
+id: 2026-12-30-go-vocal
+organization: go-vocal
+title:
+  de: "Nutzerdaten der Beteiligungsplattform Go Vocal aus altem Testprogramm geladen"
+  en: "User data of participation platform Go Vocal downloaded from old test program"
+summary:
+  de: >-
+    Ein Unbefugter hatte am 23. und 24. Dezember 2026 Zugriff auf ein altes
+    Testprogramm von Go Vocal, das Beteiligungsplattformen für Kommunen
+    betreibt. Er lud dort Daten von 121 Nutzern der Plattform der
+    niederländischen Gemeinde Rijswijk herunter. Go Vocal entdeckte den
+    Vorfall am 25. Dezember und schaltete das Programm ab.
+  en: >-
+    On 23 and 24 December 2026 an unauthorised party had access to an old
+    test program of Go Vocal, which runs participation platforms for
+    municipalities. Data of 121 users of the platform of the Dutch
+    municipality of Rijswijk was downloaded. Go Vocal discovered the
+    incident on 25 December and switched the program off.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-23"
+  to: "2026-12-24"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Es geht um verschlüsselte E-Mail-Adressen, Projektbeteiligung,
+      Kontodaten und Kurzprofile. Namen, Passwörter und Antworten aus Umfragen
+      sind laut Gemeinde nicht betroffen. Rijswijk informierte die
+      Datenschutzaufsicht.
+    en: >-
+      This concerns encoded email addresses, project participation, account
+      data and short profiles. The municipality says names, passwords and
+      survey answers are not affected. Rijswijk notified the data protection
+      authority.
+related:
+  - organization: gemeente-rijswijk
+    role: customer
+sources:
+  - title: "Datalek bij participatieplatform gemeente Rijswijk treft 121 gebruikers"
+    publisher: "InRijswijk"
+    url: https://inrijswijk.com/2026/12/30/datalek-bij-participatieplatform-gemeente-rijswijk-treft-121-gebruikers/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

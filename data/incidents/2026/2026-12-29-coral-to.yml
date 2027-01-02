@@ -1,0 +1,46 @@
+id: 2026-12-29-coral-to
+organization: coral-to
+title:
+  de: "Datenbank der Spendenplattform Coral kopiert"
+  en: "Database of donation platform Coral copied"
+summary:
+  de: >-
+    Unbefugte sind in die Datenbank der Spendenplattform Coral eingedrungen
+    und haben Informationen kopiert. Sie nutzten eine Schwachstelle in einem
+    externen Werkzeug und hatten zwischen August und Dezember 2026 Zugriff.
+    Coral erfuhr davon am 29. Dezember durch das spanische
+    Cybersicherheitsinstitut INCIBE und informierte die Nutzer am selben
+    Tag.
+  en: >-
+    Unauthorised parties entered the database of donation platform Coral and
+    copied information. They exploited a vulnerability in an external tool
+    and had access between August and December 2026. Coral learned of it on
+    29 December from Spain's cybersecurity institute INCIBE and informed
+    users the same day.
+disclosedOn: "2026-12-29"
+occurred:
+  from: "2026-08"
+  to: "2026-12"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Betroffen sind E-Mail-Adressen, Namen und Angaben zu Spenden, auch zu
+      anonymen, bei einem Teil der Nutzer zusätzlich Ausweisnummer, Name und
+      Anschrift für die Steuer. Kartendaten speichert Coral nach eigenen
+      Angaben nicht.
+    en: >-
+      Email addresses, names and information on donations, including anonymous
+      ones, are affected, and for some users also ID number, name and address
+      for tax purposes. Coral says it does not store card data.
+sources:
+  - title: "Copia de la base de datos de donantes de Coral"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/coral-2026-12-29/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

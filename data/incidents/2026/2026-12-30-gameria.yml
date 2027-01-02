@@ -1,0 +1,40 @@
+id: 2026-12-30-gameria
+organization: gameria
+title:
+  de: "Zahlungen im Spieleshop Gameria auf gefälschte Seite umgeleitet"
+  en: "Payments at games shop Gameria diverted to fake page"
+summary:
+  de: >-
+    Im Online-Shop des Spielegeschäfts Gameria aus Barcelona lief Schadcode,
+    der am 27. und 28. Dezember 2026 einige Zahlungen auf eine gefälschte
+    Seite mit ähnlichem Namen umleiten konnte. Das Unternehmen entdeckte den
+    unbefugten Zugriff am 28. Dezember und informierte Kunden per E-Mail.
+  en: >-
+    Malicious code ran in the online shop of games retailer Gameria from
+    Barcelona and may have diverted some payments on 27 and 28 December 2026
+    to a fake page with a similar name. The company discovered the
+    unauthorised access on 28 December and informed customers by email.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-27"
+  to: "2026-12-28"
+attackTypes: [malware, data-breach]
+status: reported
+impact:
+  note:
+    de: >-
+      Im Shop gespeichert waren Name, Kontaktdaten, Bestellverlauf und
+      verschlüsseltes Passwort, aber keine Kartendaten. Wer Kartendaten auf
+      der gefälschten Seite eingab, kann sie den Angreifern übermittelt haben.
+    en: >-
+      The shop stored names, contact details, order history and encrypted
+      passwords, but no card data. Anyone who entered card details on the fake
+      page may have passed them to the attackers.
+sources:
+  - title: "Pagos desviados a una página falsa en la tienda online Gameria"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/gameria-2026-12-30/
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"
