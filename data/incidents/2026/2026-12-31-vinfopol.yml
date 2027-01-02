@@ -1,0 +1,53 @@
+id: 2026-12-31-vinfopol
+organization: vinfopol
+title:
+  de: "Daten beim Polizeisoftware-Anbieter VinfoPOL in Spanien entwendet"
+  en: "Data taken from police software provider VinfoPOL in Spain"
+summary:
+  de: >-
+    Beim Anbieter der spanischen Software VinfoPOL, mit der Ortspolizeien
+    arbeiten, griffen Unbefugte zwischen dem 10. und 22. Dezember 2026 auf
+    Datenbanken und Dokumente zu und entwendeten einen Teil davon. Das
+    teilte die Gemeinde Paiporta am 31. Dezember mit. Betroffen sein können
+    Personalien, Kontaktdaten, Fahrzeugdaten, Anzeigen und
+    Ermittlungsberichte. Was davon kopiert wurde, steht noch nicht fest.
+  en: >-
+    At the provider of the Spanish software VinfoPOL, used by local police
+    forces, unauthorised parties accessed databases and documents between 10
+    and 22 December 2026 and took part of them. The municipality of Paiporta
+    announced this on 31 December. Personal details, contact data, vehicle
+    data, complaints and police reports may be affected. What was copied has
+    not yet been established.
+disclosedOn: "2026-12-31"
+occurred:
+  from: "2026-12-10"
+  to: "2026-12-22"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Nach eigenen Angaben nutzen mehr als 200 Gemeinden das Programm. Das ist
+      die Kundenzahl und keine Angabe zu Betroffenen. Villena und Benitatxell
+      meldeten ähnliche Vorfälle bei einem Dienstleister ihrer Ortspolizei,
+      ohne ihn zu nennen.
+    en: >-
+      The provider says more than 200 municipalities use the program. This is
+      the number of customers and not a figure for those affected. Villena and
+      Benitatxell reported similar incidents at a supplier of their local
+      police without naming it.
+sources:
+  - title: "Roban datos de la plataforma que usa la Policía Local de Paiporta y el Ayuntamiento desconoce a quién afecta"
+    publisher: "Noticias Paiporta"
+    url: https://noticiaspaiporta.es/roban-datos-plataforma-policia-local-paiporta-vinfopol/
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+  - title: "Copian datos de VinfoPOL, el programa que usa la Policía Local de Paiporta"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/paiporta-2026-12-31/
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

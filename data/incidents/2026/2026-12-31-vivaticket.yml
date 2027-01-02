@@ -1,0 +1,58 @@
+id: 2026-12-31-vivaticket
+organization: vivaticket
+title:
+  de: "Unbefugte Erstattungen im Ticketsystem von Vivaticket"
+  en: "Unauthorised refunds in the Vivaticket ticketing system"
+summary:
+  de: >-
+    Der Ticketanbieter Vivaticket stellte am Morgen des 31. Dezember 2026
+    unbefugte Vorgänge bei Ticketzahlungen und Erstattungen in seinem System
+    VivaSaaS fest. Käufer in Spanien erhielten Erstattungen, die nicht
+    veranlasst waren, etwa für das Gran Teatro in Elche und das Auditori
+    Teulada Moraira. Das Kongresszentrum FIBES in Sevilla teilte mit,
+    Vivaticket habe ihm einen Cyberangriff gemeldet.
+  en: >-
+    On the morning of 31 December 2026, ticketing provider Vivaticket
+    detected unauthorised activity in ticket transactions and refunds in its
+    VivaSaaS system. Buyers in Spain received refunds that had not been
+    ordered, for example for the Gran Teatro in Elche and the Auditori
+    Teulada Moraira. The FIBES congress centre in Seville said Vivaticket
+    had reported a cyberattack to it.
+disclosedOn: "2026-12-31"
+attackTypes: [unauthorized-access, supply-chain]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Ob personenbezogene Daten oder Bankdaten entwendet wurden, ist nicht
+      bestätigt. Betroffen sind auch das Auditorio Alfredo Kraus und das
+      Teatro Pérez Galdós in Las Palmas sowie laut dem Auditori Teulada
+      Moraira zwei Häuser in Alicante.
+    en: >-
+      Whether personal or bank data was taken is not confirmed. The Auditorio
+      Alfredo Kraus and Teatro Pérez Galdós in Las Palmas are also affected,
+      as are two venues in Alicante according to the Auditori Teulada Moraira.
+related:
+  - organization: fibes-sevilla
+    role: customer
+sources:
+  - title: "Información sobre incidencia de seguridad de VIVATICKET IBERICA, S.L, proveedor de venta de entradas de Fibes"
+    publisher: "CONTURSA / FIBES"
+    url: https://fibes.es/wp-content/uploads/2026/12/COMUNICADO-INCIDENCIA-VIVATICKET-.pdf
+    kind: related-party
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+  - title: "Vivaticket investiga un ciberataque en el sistema de venta de entradas del Auditori Teulada Moraira"
+    publisher: "Calp Digital"
+    url: https://calpdigital.es/art/12710/vivaticket-ciberataque-entradas-auditori-teulada-moraira
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+  - title: "Ciberataque a Vivaticket: qué pasa con las entradas de conciertos y espectáculos en Canarias"
+    publisher: "Diario de Avisos"
+    url: https://diariodeavisos.elespanol.com/2027/01/ciberataque-vivaticket-entradas/
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

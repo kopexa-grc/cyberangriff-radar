@@ -1,0 +1,38 @@
+id: 2026-12-23-gl-events
+organization: gl-events
+title:
+  de: "Kontaktdaten aus dem Kundenbereich von GL events entwendet"
+  en: "Contact data taken from the GL events customer area"
+summary:
+  de: >-
+    Der französische Veranstaltungskonzern GL events informierte Kunden über
+    einen Zugriff auf Datenbanken seines Kundenbereichs, von dem er am 23.
+    Dezember 2026 erfuhr. Entwendet wurden Namen, E-Mail-Adressen,
+    Telefonnummern, Unternehmen, Funktion und Sprache. Onlineverkauf und
+    Onlineanmeldung sind ausgesetzt.
+  en: >-
+    French events group GL events informed customers about access to
+    databases of its customer area, which it learned of on 23 December 2026.
+    Names, email addresses, phone numbers, company, job title and language
+    were taken. Online sales and registration are suspended.
+disclosedOn: "2026-12-23"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Bankdaten sind laut GL events nicht betroffen. Eine Zahl der Betroffenen
+      ist nicht bekannt.
+    en: >-
+      Bank details are not affected, according to GL events. The number of
+      people affected is not known.
+sources:
+  - title: "Contacts de participants à des événements extraits"
+    publisher: "Données exposées"
+    url: https://donneesexposees.fr/fuites/gl-events-espace-client-gl-events-2026/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -34,13 +34,20 @@ impact:
       Basware, die Peab wiedergibt, am 15. Dezember 2026 und wurde am 21.
       Dezember entdeckt. ENGIE hatte den 18. Dezember als Tag des Vorfalls
       genannt. Peab liegt noch kein vollständiger Vorfallbericht vor.
+      Gegenüber VINCI Autoroutes bestätigte Basware am 27. Dezember den
+      Abfluss von Daten, gegenüber JCDecaux am 28. Dezember. Bei JCDecaux geht
+      es um Rechnungen vom 15. bis 22. Dezember. Die ausgenutzte Schwachstelle
+      ist laut Basware behoben.
     en: >-
-      According to RTBF, Belgium's Europabank says around 20,000 customers
-      may be affected. Varma states, based on information from Basware, that
-      its data is not compromised. According to Basware, as relayed by Peab,
-      the access began on 15 December 2026 and was discovered on 21 December.
+      According to RTBF, Belgium's Europabank says around 20,000 customers may
+      be affected. Varma states, based on information from Basware, that its
+      data is not compromised. According to Basware, as relayed by Peab, the
+      access began on 15 December 2026 and was discovered on 21 December.
       ENGIE had named 18 December as the day of the incident. Peab has not yet
-      received a full incident report.
+      received a full incident report. Basware confirmed to VINCI Autoroutes
+      on 27 December that data had been taken, and to JCDecaux on 28 December.
+      At JCDecaux this concerns invoices from 15 to 22 December. Basware says
+      the vulnerability exploited has been fixed.
 related:
   - organization: europabank
     role: customer
@@ -73,6 +80,10 @@ related:
   - organization: elo
     role: customer
   - organization: paijat-hameen-hyvinvointialue
+    role: customer
+  - organization: jcdecaux
+    role: customer
+  - organization: vinci-autoroutes
     role: customer
 sources:
   - title: "Security incident at Peab's service provider Basware"
@@ -168,4 +179,16 @@ sources:
     kind: related-party
     publishedOn: "2026-12-28"
     accessedOn: "2026-12-31"
-reviewedAt: "2026-12-31"
+  - title: "JCDecaux touché par une cyberattaque, cinq sociétés du groupe concernées"
+    publisher: "Cyberattaque.org"
+    url: https://www.cyberattaque.org/jcdecaux-touche-par-une-cyberattaque-cinq-societes-du-groupe-concernees/
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+  - title: "VINCI Autoroutes : des données de fournisseurs dérobées après une cyberattaque"
+    publisher: "Cyberattaque.org"
+    url: https://www.cyberattaque.org/vinci-autoroutes-des-donnees-de-fournisseurs-derobees-apres-une-cyberattaque/
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

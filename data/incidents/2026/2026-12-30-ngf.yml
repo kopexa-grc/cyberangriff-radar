@@ -1,28 +1,39 @@
 id: 2026-12-30-ngf
 organization: ngf
 title:
-  de: "Cyberangriff auf den niederländischen Golfverband NGF"
-  en: "Cyberattack on the Dutch golf federation NGF"
+  de: "Daten aller aktiven Golfer beim niederländischen Golfverband NGF entwendet"
+  en: "Data of all active golfers taken from the Dutch golf federation NGF"
 summary:
   de: >-
-    Der niederländische Golfverband NGF ist von einem Cyberangriff auf
-    seine digitale Umgebung betroffen. Am 30. Dezember 2026 schaltete er
-    vorsorglich alle Verbindungen zu den Anbietern von Vereinssoftware ab.
-    Die App GOLF.NL funktioniert deshalb nur eingeschränkt. Ob
-    personenbezogene Daten abgeflossen sind, wird untersucht. Die
-    Datenschutzbehörde ist informiert.
+    Unbefugte haben beim niederländischen Golfverband NGF Daten aus der
+    Mitgliederdatenbank heruntergeladen. Betroffen sind nach Angaben des
+    Verbands alle aktiven Golfer, darunter Namen, Geburtsdaten, Anschriften,
+    E-Mail-Adressen und Telefonnummern. Der Abfluss wurde am 30. Dezember
+    2026 festgestellt. Der Verband trennte an diesem Tag die Verbindungen zu
+    Anbietern von Vereinssoftware, die App GOLF.NL funktioniert deshalb nur
+    eingeschränkt.
   en: >-
-    The Dutch golf federation NGF has been hit by a cyberattack on its
-    digital environment. On 30 December 2026 it switched off all
-    connections to club software suppliers as a precaution. The GOLF.NL
-    app is therefore not working as normal. Whether personal data was
-    taken is under investigation. The data protection authority has been
-    notified.
+    Unauthorised parties downloaded data from the membership database of the
+    Dutch golf federation NGF. According to the federation, all active
+    golfers are affected, including names, dates of birth, addresses, email
+    addresses and phone numbers. The breach was identified on 30 December
+    2026. That day the federation cut connections to club software
+    suppliers, so the GOLF.NL app is not working as normal.
 disclosedOn: "2026-12-30"
-attackTypes: [other]
+attackTypes: [data-breach, unauthorized-access]
 status: confirmed
 impact:
+  dataExfiltrated: true
   operationsDisrupted: true
+  note:
+    de: >-
+      Bankdaten, Passwörter und Bürgernummern sind laut NGF nicht betroffen,
+      ebenso wenig frühere Mitglieder. Auch im Vereinsportal Caddie gab es
+      einen Sicherheitsvorfall. Die Ursache wird untersucht.
+    en: >-
+      According to NGF, bank details, passwords and citizen service numbers
+      are not affected, nor are former members. There was also a security
+      incident in the club portal Caddie. The cause is under investigation.
 sources:
   - title: "NGF getroffen door cyberaanval: dit is er aan de hand"
     publisher: "NGF / Golf.nl"
@@ -36,4 +47,15 @@ sources:
     kind: media
     publishedOn: "2026-12-31"
     accessedOn: "2026-12-31"
-reviewedAt: "2026-12-31"
+  - title: "Q&A datalek NGF-ledendatabase"
+    publisher: "NGF"
+    url: https://www.ngf.nl/over-de-ngf/datalek-qanda
+    kind: organization
+    accessedOn: "2027-01-02"
+  - title: "Cyberaanval: informatie voor golfclubs, -accommodaties en golfers"
+    publisher: "NGF"
+    url: https://www.ngf.nl/over-de-ngf/nieuws/2026/dec/cyber-aanval
+    kind: organization
+    publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -1,0 +1,75 @@
+id: 2026-12-01-retain24
+organization: retain24
+title:
+  de: "Angriff auf Geschenkkartensystem Retain24 legt Karten vieler Händler still"
+  en: "Attack on gift card system Retain24 halts cards at many retailers"
+summary:
+  de: >-
+    Beim schwedischen Geschenkkartensystem Retain24, das zu Awardit gehört,
+    verschaffte sich ein Unbefugter Zugang zu Informationen über
+    Geschenkkarten. Retain24 meldete den Vorfall am 1. Dezember 2026,
+    stoppte Verkauf und Einlösung und erstattete Anzeige. Rund 130
+    Handelsketten nutzen das System. Laut dem Partner GoGift müssen alle vor
+    dem 1. Dezember gekauften digitalen und alle vor dem 11. Dezember
+    gekauften physischen Karten der betroffenen Marken ersetzt werden.
+  en: >-
+    At the Swedish gift card system Retain24, which belongs to Awardit, an
+    unauthorised party gained access to information about gift cards.
+    Retain24 reported the incident on 1 December 2026, halted sales and
+    redemption and filed a police report. Around 130 retail chains use the
+    system. According to partner GoGift, all digital cards bought before 1
+    December and all physical cards bought before 11 December for the
+    affected brands must be replaced.
+disclosedOn: "2026-12-01"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Der Umtausch soll laut GoGift im Januar 2027 beginnen, Restwert und
+      Laufzeit der Karten bleiben gleich. Aufgeführt ist eine Auswahl der
+      betroffenen Händler.
+    en: >-
+      According to GoGift, replacement is expected to start in January 2027,
+      with the remaining value and validity of the cards unchanged. The
+      retailers listed are a selection of those affected.
+related:
+  - organization: nordstan
+    role: customer
+  - organization: clas-ohlson
+    role: customer
+  - organization: jula
+    role: customer
+  - organization: stadium
+    role: customer
+  - organization: akademibokhandeln
+    role: customer
+  - organization: bokus
+    role: customer
+sources:
+  - title: "Gift card outages leave some families unable to pay for groceries"
+    publisher: "Malwarebytes"
+    url: https://malwarebytes.com/blog/news/2026/12/gift-card-outages-leave-some-families-unable-to-pay-for-groceries
+    kind: media
+    publishedOn: "2026-12-14"
+    accessedOn: "2027-01-02"
+  - title: "Gift card theft hits stores in Christmas shopping season"
+    publisher: "Sweden Herald / TT"
+    url: https://swedenherald.com/article/gift-card-theft-hits-stores-in-christmas-shopping-season
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2027-01-02"
+  - title: "Uppdaterad information gällande Nordstans presentkort"
+    publisher: "Nordstan"
+    url: https://www.nordstan.se/sv/artikel/uppdatering-nordstans-presentkort
+    kind: related-party
+    publishedOn: "2026-12-17"
+    accessedOn: "2027-01-02"
+  - title: "Retain24/Awardit Service Status"
+    publisher: "GoGift"
+    url: https://support.gogift.com/en/article/3d2e73-retain24-awardit-service-status
+    kind: related-party
+    publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

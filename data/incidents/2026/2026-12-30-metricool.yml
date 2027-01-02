@@ -1,0 +1,46 @@
+id: 2026-12-30-metricool
+organization: metricool
+title:
+  de: "Kunden- und Zahlungsdaten bei Metricool kopiert"
+  en: "Customer and payment data copied at Metricool"
+summary:
+  de: >-
+    Metricool, ein Madrider Anbieter für die Verwaltung sozialer Netzwerke,
+    informierte Nutzer am 30. Dezember 2026 über einen Datenabfluss. Am 15.
+    Dezember kopierte ein Angreifer die Datenbank der Kurs-Website des
+    Unternehmens, am 19. Dezember lud er auch Daten zu Zahlungen von Kunden
+    herunter. Darunter sind Namen, E-Mail-Adressen, Beträge und Kopien von
+    Belegen. Metricool entdeckte den Zugriff am 21. Dezember.
+  en: >-
+    Metricool, a Madrid provider of social media management tools, informed
+    users on 30 December 2026 about a data breach. On 15 December an
+    attacker copied the database of the company's course website, and on 19
+    December also downloaded data on customer payments. It includes names,
+    email addresses, amounts and copies of receipts. Metricool discovered
+    the access on 21 December.
+disclosedOn: "2026-12-30"
+occurred:
+  from: "2026-12-15"
+  to: "2026-12-19"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      In einigen Fällen sind auch Kartenmarke, die letzten vier Ziffern und
+      das Ablaufdatum betroffen. Vollständige Kartennummern und Bankkonten
+      sind laut Metricool nicht betroffen. Eine Zahl der betroffenen Personen
+      nennt das Unternehmen nicht.
+    en: >-
+      In some cases, card brand, last four digits and expiry date are also
+      affected. Full card numbers and bank accounts are not affected,
+      according to Metricool. The company gives no number of people affected.
+sources:
+  - title: "Copia de datos de clientes y pagos de Metricool"
+    publisher: "brechas.es"
+    url: https://brechas.es/brecha/metricool-2026-12-30/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

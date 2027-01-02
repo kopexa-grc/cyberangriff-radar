@@ -23,8 +23,25 @@ occurred:
 attackTypes: [supply-chain, unauthorized-access]
 vector: vulnerability
 status: reported
+impact:
+  note:
+    de: >-
+      Auch Lyon informierte am 24. Dezember Inhaber von Bewohnerparkrechten
+      über einen Angriff auf den Dienstleister. Betroffen sind dort Identität,
+      Kontaktdaten, Standortangaben und einige sozioökonomische Felder, aber
+      keine Bankdaten. Dass der Angriff über Extenso lief, berichtete Le
+      Progrès laut Clubic. Demnach ist Extenso eine Tochter von Flowbird.
+    en: >-
+      Lyon also informed holders of residents' parking rights on 24 December
+      about an attack on the service provider. Identity, contact details,
+      location information and some socio-economic fields are affected there,
+      but no bank details. Le Progrès reported that the attack went through
+      Extenso, according to Clubic. It describes Extenso as a subsidiary of
+      Flowbird.
 related:
   - organization: ville-de-versailles
+    role: customer
+  - organization: ville-de-lyon
     role: customer
 sources:
   - title: "Versailles : fuite de données après le piratage d'Extenso"
@@ -33,4 +50,10 @@ sources:
     kind: media
     publishedOn: "2026-12-23"
     accessedOn: "2026-12-27"
-reviewedAt: "2026-12-27"
+  - title: "Le stationnement résidentiel de Lyon a subi une cyberattaque qui a compromis des données personnelles, mais aucune donnée bancaire"
+    publisher: "Clubic"
+    url: https://www.clubic.com/actualite-645811-lyon-stationnement-residentiel-cyberattaque-prestataire-mot-de-passe.html
+    kind: media
+    publishedOn: "2026-12-26"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

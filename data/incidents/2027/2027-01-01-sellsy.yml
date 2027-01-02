@@ -1,0 +1,48 @@
+id: 2027-01-01-sellsy
+organization: sellsy
+title:
+  de: "Zugriff auf Kundendaten beim Softwareanbieter Sellsy, Plattform bis 4. Januar offline"
+  en: "Access to customer data at software provider Sellsy, platform offline until 4 January"
+summary:
+  de: >-
+    Der französische Anbieter von Vertriebs- und Rechnungssoftware Sellsy
+    informiert Kunden über einen unbefugten Zugriff, wie am 1. Januar 2027
+    bekannt wurde. Ein Angreifer hatte demnach seit mindestens 21. Dezember
+    2026 Zugang zu einer Testumgebung, erhielt dort Sicherheitsschlüssel und
+    griff damit am 24. und 25. Dezember auf Daten der Berichtsfunktion zu.
+    Betroffen sind unter anderem Namen und E-Mail-Adressen von Nutzern sowie
+    Bankverbindungen der Kunden von Sellsy. Die Plattform ist bis zum 4.
+    Januar 2027 abgeschaltet.
+  en: >-
+    French sales and invoicing software provider Sellsy is informing
+    customers about unauthorised access, it became known on 1 January 2027.
+    An attacker reportedly had access to a test environment since at least
+    21 December 2026, obtained security keys there and used them on 24 and
+    25 December to access data behind the reporting feature. Names and email
+    addresses of users and bank details of Sellsy's customers are among the
+    data affected. The platform is switched off until 4 January 2027.
+disclosedOn: "2027-01-01"
+occurred:
+  from: "2026-12-21"
+  to: "2026-12-30"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Sellsy entdeckte und beendete den Zugriff am 30. Dezember. Passwörter
+      sind laut dem Unternehmen nicht betroffen. Eine Zahl der betroffenen
+      Kunden ist nicht bekannt.
+    en: >-
+      Sellsy discovered and ended the access on 30 December. Passwords are not
+      affected, according to the company. The number of customers affected is
+      not known.
+sources:
+  - title: "Sellsy confirme une cyberattaque et suspend sa plateforme pendant quatre jours"
+    publisher: "Cyberattaque.org"
+    url: https://www.cyberattaque.org/sellsy-confirme-une-cyberattaque-et-suspend-sa-plateforme-pendant-quatre-jours/
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

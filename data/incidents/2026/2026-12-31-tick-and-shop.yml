@@ -1,0 +1,44 @@
+id: 2026-12-31-tick-and-shop
+organization: tick-and-shop
+title:
+  de: "Daten aus der Ticketplattform von Up Kalidea bei Tick&Shop betroffen"
+  en: "Data from the Up Kalidea ticketing platform affected at Tick&Shop"
+summary:
+  de: >-
+    Der französische Dienstleister Tick&Shop meldete Nutzern am 31. Dezember
+    2026 einen unbefugten Zugriff vom 10. Dezember. Er betreibt den
+    Ticketshop von Up Kalidea, über den Beschäftigte Vergünstigungen ihrer
+    Betriebsräte nutzen. Betroffen sind Namen, Anschriften, E-Mail-Adressen,
+    Telefonnummern sowie Angaben zu Bestellungen und elektronischen Tickets.
+  en: >-
+    On 31 December 2026 French service provider Tick&Shop notified users of
+    unauthorised access on 10 December. It runs the ticket shop of Up
+    Kalidea, through which employees use benefits from their works councils.
+    Names, addresses, email addresses, phone numbers and details of orders
+    and electronic tickets are affected.
+disclosedOn: "2026-12-31"
+occurred:
+  from: "2026-12-10"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+status: reported
+impact:
+  note:
+    de: >-
+      Bankdaten und Passwörter sind laut Tick&Shop nicht betroffen. Die Zahl
+      der Nutzer und die ausgenutzte Lücke werden nicht genannt. Ältere Links
+      zu elektronischen Tickets wurden gesperrt und ersetzt.
+    en: >-
+      Bank details and passwords are not affected, according to Tick&Shop. The
+      number of users and the flaw exploited are not stated. Older links to
+      electronic tickets were disabled and replaced.
+related:
+  - organization: up-kalidea
+    role: customer
+sources:
+  - title: "Cyberattaque chez Up Kalidea : les données des utilisateurs de la billetterie des CSE compromises"
+    publisher: "French Breaches"
+    url: https://frenchbreaches.com/alertes/up-kalidea-piratage-billetterie-cse-tickandshop-mybw48fwmam9kswey0l
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

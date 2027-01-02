@@ -1,0 +1,66 @@
+id: 2026-12-15-salary-finance
+organization: salary-finance
+title:
+  de: "Kundendaten beim Lohnvorschuss-Anbieter Salary Finance kopiert"
+  en: "Customer data copied at pay advance provider Salary Finance"
+summary:
+  de: >-
+    Der britische Anbieter von Lohnvorschüssen und Krediten Salary Finance
+    stellte am 9. Dezember 2026 einen unbefugten Zugriff auf einen Teil
+    seiner Plattform fest. Dabei wurden Daten kopiert, darunter Namen,
+    E-Mail-Adressen, Mobilnummern und Kundennummern. Bei einem Teil der
+    Kunden sind weitere Angaben betroffen. Die Plattform war im Dezember
+    zeitweise nicht verfügbar.
+  en: >-
+    British pay advance and loan provider Salary Finance identified
+    unauthorised access to part of its platform on 9 December 2026. Data was
+    copied, including names, email addresses, mobile numbers and customer
+    references. Further information is affected for some customers. The
+    platform was unavailable for part of December.
+disclosedOn: "2026-12-15"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Allein bei Royal Mail sind laut der Gewerkschaft CWU 7.783 Beschäftigte
+      betroffen, bei 307 von ihnen wurden auch Finanzangaben wie Kontonummern
+      kopiert. Eine Gesamtzahl für alle Arbeitgeber liegt nicht vor. Für
+      kopierte Passwörter gibt es laut Salary Finance keine Hinweise. Der 15.
+      Dezember ist das Datum, unter dem Breaches.co.uk den Vorfall führt.
+    en: >-
+      At Royal Mail alone, 7,783 employees are affected according to the union
+      CWU, and for 307 of them financial details such as account numbers were
+      also copied. There is no overall figure for all employers. Salary
+      Finance says there is no evidence that passwords were copied. 15
+      December is the date under which Breaches.co.uk lists the incident.
+related:
+  - organization: royal-mail
+    role: customer
+sources:
+  - title: "What happened?"
+    publisher: "Salary Finance"
+    url: https://salaryfinancehelp.freshdesk.com/support/solutions/articles/75000152656-what-happened-
+    kind: organization
+    publishedOn: "2026-12-23"
+    accessedOn: "2027-01-02"
+  - title: "What information may have been involved?"
+    publisher: "Salary Finance"
+    url: https://salaryfinancehelp.freshdesk.com/support/solutions/articles/75000152657-what-information-may-have-been-involved-
+    kind: organization
+    publishedOn: "2026-12-23"
+    accessedOn: "2027-01-02"
+  - title: "LTB 356/26 – Royal Mail: Cyber Security Incident – Third Party (Salary Finance) Data Breach"
+    publisher: "Communication Workers Union"
+    url: https://www.cwu.org/ltb/ltb-356-26-royal-mail-cyber-security-incident-third-party-salary-finance-data-breach/
+    kind: related-party
+    publishedOn: "2026-12-21"
+    accessedOn: "2027-01-02"
+  - title: "Salary Finance data breach"
+    publisher: "Breaches.co.uk"
+    url: https://breaches.co.uk/breaches/salary-finance-2026/
+    kind: media
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

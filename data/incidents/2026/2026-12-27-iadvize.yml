@@ -1,0 +1,55 @@
+id: 2026-12-27-iadvize
+organization: iadvize
+title:
+  de: "Konten aller Kunden der Chat-Plattform iAdvize exportiert"
+  en: "Accounts of all customers of chat platform iAdvize exported"
+summary:
+  de: >-
+    Ein Angreifer hat bei iAdvize, einem französischen Anbieter von
+    Chat-Software für Websites, die vollständige Liste der Nutzerkonten
+    aller Kunden exportiert. Sie umfasst Namen, E-Mail-Adressen, Rollen und
+    Schlüssel für die zentrale Anmeldung, auch von gelöschten Konten. Der
+    Vorfall begann laut iAdvize am 26. Dezember 2026. Das Unternehmen
+    meldete ihn ab dem 27. Dezember auf seiner Statusseite und nahm die
+    Plattform vom Netz.
+  en: >-
+    An attacker exported the full list of user accounts across all customers
+    at iAdvize, a French provider of chat software for websites. It contains
+    names, email addresses, roles and single sign-on keys, including those
+    of deleted accounts. According to iAdvize, the incident began on 26
+    December 2026. The company reported it on its status page from 27
+    December and took the platform offline.
+disclosedOn: "2026-12-27"
+occurred:
+  from: "2026-12-26"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  operationsDisrupted: true
+  note:
+    de: >-
+      Passwörter waren laut iAdvize nicht enthalten. Bei einigen wenigen
+      Kunden wurden weitere Daten gelesen. Nach der Meldung vom 31. Dezember
+      war die Plattform noch nicht wiederhergestellt. Kunden sollen dort
+      gespeicherte Zugangsdaten zu anderen Werkzeugen ersetzen.
+    en: >-
+      According to iAdvize, no passwords were included. For a few customers,
+      other data was read. As of the update of 31 December, the platform had
+      not yet been restored. Customers are asked to replace credentials for
+      other tools stored there.
+sources:
+  - title: "(P0) Security incident: iAdvize platform unavailable"
+    publisher: "iAdvize"
+    url: https://status.iadvize.com/incidents/pzkw3vrprtwg
+    kind: organization
+    publishedOn: "2026-12-27"
+    accessedOn: "2027-01-02"
+  - title: "iAdvize : comptes utilisateurs exposés, vérifications des entreprises clientes au 30 décembre 2026"
+    publisher: "DPO Partage"
+    url: https://www.dpo-partage.fr/iadvize-comptes-utilisateurs-exposes-verifications-entreprises/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"
