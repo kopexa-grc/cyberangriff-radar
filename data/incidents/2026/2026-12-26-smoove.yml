@@ -1,0 +1,40 @@
+id: 2026-12-26-smoove
+organization: smoove
+title:
+  de: "Unbefugter Zugriff auf Backups des Mailingdienstes smoove"
+  en: "Unauthorized access to backups of mailing service smoove"
+summary:
+  de: >-
+    Der israelische Marketingdienst smoove entdeckte am 25. Dezember 2026
+    einen unbefugten Zugriff auf Backups und nahm sein System vom Netz. Am
+    Abend des 26. Dezember war es wieder erreichbar. Schlüssel für
+    Schnittstellen wurden gesperrt.
+  en: >-
+    The Israeli marketing service smoove detected unauthorized access to
+    backups on 25 December 2026 and took its system offline. It was
+    available again on the evening of 26 December. API keys were revoked.
+disclosedOn: "2026-12-26"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Belege für einen Massenabzug von Daten fand smoove nicht, schließt
+      eine Offenlegung aber nicht aus.
+    en: >-
+      smoove found no evidence of bulk data extraction but does not rule out
+      exposure.
+sources:
+  - title: "Security update (Hebrew)"
+    publisher: "smoove"
+    url: https://www.smoove.io/he/security-update/
+    kind: organization
+    accessedOn: "2027-01-02"
+  - title: "Cyberattacks hit smoove and Rav Messer in Israel"
+    publisher: "Slate"
+    url: https://www.slate.co.il/en/news/2026-12-28-cyberattacks-hit-smoove-and-rav-messer-in-israel
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

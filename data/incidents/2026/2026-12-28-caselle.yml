@@ -19,17 +19,29 @@ summary:
     30 December it had regained access to the hosted software, while
     online payments remained unavailable.
 disclosedOn: "2026-12-28"
-attackTypes: [unauthorized-access, supply-chain]
+attackTypes: [data-breach, unauthorized-access, supply-chain]
 status: reported
 impact:
   operationsDisrupted: true
   note:
     de: >-
-      Einen Zugriff auf Daten von Einwohnern Wellingtons hatte Caselle
-      bis dahin nicht festgestellt.
+      Einen Zugriff auf Daten von Einwohnern Wellingtons hatte Caselle bis
+      dahin nicht festgestellt. Die Städte Norwalk und Clive in Iowa sowie
+      Woodstock in Illinois meldeten dagegen einen unbefugten Zugriff auf
+      Daten von Versorgungskunden, in Norwalk möglicherweise Namen,
+      Adressen, Kontonummern beim Versorger und Rechnungsverläufe. Laut
+      DysruptionHub meldeten mindestens 18 Kommunen und Versorgungsbezirke
+      in neun Bundesstaaten Störungen, die sicher oder wahrscheinlich mit
+      dem Ausfall zusammenhängen.
     en: >-
-      Up to that point, Caselle had not identified any access to
-      information of Wellington residents.
+      Up to that point, Caselle had not identified any access to information
+      of Wellington residents. The cities of Norwalk and Clive in Iowa and
+      Woodstock in Illinois, however, reported unauthorized access to
+      utility customer records, in Norwalk possibly including names,
+      addresses, utility account numbers and billing histories. According to
+      DysruptionHub, at least 18 municipalities and utility districts in
+      nine states reported disruptions linked or likely linked to the
+      outage.
 sources:
   - title: "Update 12/30: Online Utility Payment Outage"
     publisher: "Town of Wellington"
@@ -37,4 +49,10 @@ sources:
     kind: related-party
     publishedOn: "2026-12-28"
     accessedOn: "2026-12-31"
-reviewedAt: "2026-12-31"
+  - title: "Caselle cyberattack disrupts utility payments in multiple states"
+    publisher: "DysruptionHub"
+    url: https://dysruptionhub.com/caselle-cyberattack-utility-payments/
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

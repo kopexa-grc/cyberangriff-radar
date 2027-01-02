@@ -1,0 +1,39 @@
+id: 2026-12-31-plaud
+organization: plaud
+title:
+  de: "Unbefugter Zugriff auf Aufnahmen von Kunden bei Plaud"
+  en: "Unauthorized access to customer recordings at Plaud"
+summary:
+  de: >-
+    Plaud, Anbieter von KI-Aufnahmegeräten, entdeckte am 15. Dezember 2026
+    unbefugte Aktivitäten in einem Teil seines Cloudspeichers bei AWS. Am
+    31. Dezember stand fest, welche Kunden betroffen sind. Bei ihnen wurde
+    auf Dateien wie Aufnahmen, Transkripte und KI-Zusammenfassungen
+    zugegriffen.
+  en: >-
+    Plaud, a maker of AI recording devices, discovered unauthorized
+    activity in part of its AWS cloud storage on 15 December 2026. By 31
+    December it had identified the affected customers. Files such as
+    recordings, transcripts and AI summaries of these customers were
+    accessed.
+disclosedOn: "2026-12-31"
+attackTypes: [unauthorized-access, data-breach]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Plaud nennt keine Zahl der Betroffenen und benachrichtigt sie in
+      Etappen. Hinweise auf einen Missbrauch der Daten liegen laut
+      Unternehmen nicht vor. Strafverfolgungsbehörden sind informiert.
+    en: >-
+      Plaud gives no number of people affected and is notifying them in
+      stages. The company says it has no evidence of misuse. Law enforcement
+      has been informed.
+sources:
+  - title: "Plaud Cybersecurity Incident: What You Need to Know"
+    publisher: "Plaud"
+    url: https://security.plaud.ai/notice
+    kind: organization
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -1,0 +1,38 @@
+id: 2026-12-13-solarwinds
+organization: solarwinds
+title:
+  de: "Unbefugter Zugriff auf SolarWinds Incident Response"
+  en: "Unauthorized access to SolarWinds Incident Response"
+summary:
+  de: >-
+    SolarWinds informierte am 13. Dezember 2026 Kunden über einen
+    unbefugten Zugriff auf eine Produktivumgebung des Dienstes SolarWinds
+    Incident Response, früher Squadcast. Das Unternehmen erneuerte alle
+    Zugangsdaten der Kunden und deaktivierte Schnittstellen-Token.
+    Automatische Abläufe und Webhooks wurden vorübergehend abgeschaltet.
+  en: >-
+    On 13 December 2026, SolarWinds informed customers of unauthorized
+    access to a production environment of its service SolarWinds Incident
+    Response, formerly Squadcast. The company rotated all customer
+    credentials and deactivated API tokens. Workflows and webhooks were
+    temporarily disabled.
+disclosedOn: "2026-12-13"
+attackTypes: [unauthorized-access]
+status: confirmed
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Die Alarmierung funktionierte laut SolarWinds weiter. Die Untersuchung
+      läuft.
+    en: >-
+      According to SolarWinds, alerting continued to work. The investigation
+      is ongoing.
+sources:
+  - title: "SolarWinds Incident Response December 2026 Security Incident"
+    publisher: "SolarWinds"
+    url: https://www.solarwinds.com/trust-center/security-advisories/solarwinds-incident-response-december-2026-security-incident
+    kind: organization
+    publishedOn: "2026-12-14"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

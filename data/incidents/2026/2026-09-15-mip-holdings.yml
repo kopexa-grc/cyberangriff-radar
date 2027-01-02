@@ -1,0 +1,45 @@
+id: 2026-09-15-mip-holdings
+organization: mip-holdings
+title:
+  de: "Kundendaten von rund 45 Versicherern bei MIP Holdings entwendet"
+  en: "Customer data of around 45 insurers taken from MIP Holdings"
+summary:
+  de: >-
+    Beim südafrikanischen Softwareanbieter MIP Holdings wurden im Juni
+    2026 Kundendaten von rund 45 Unternehmen entwendet, überwiegend
+    Lebensversicherern. Das bestätigte Firmenchef Richard Firth gegenüber
+    TechCentral. Die Angreifer waren etwa drei Wochen in einer
+    Supportplattform aktiv, kopierten Daten und verschlüsselten einen Teil
+    davon.
+  en: >-
+    Customer data of around 45 companies, mostly life insurers, was taken
+    from the South African software provider MIP Holdings in June 2026.
+    Chief executive Richard Firth confirmed this to TechCentral. The
+    attackers were active in a support platform for about three weeks,
+    copied data and encrypted part of it.
+disclosedOn: "2026-09-15"
+attackTypes: [ransomware, data-breach, supply-chain]
+vector: stolen-credentials
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Nach Angaben von Firth geht es um etwa 400.000 Datensätze mit
+      E-Mail-Adressen, Mobilnummern sowie Policen- und Ausweisnummern. Die
+      Angreifer nutzten Zugangsdaten eines Mitarbeiters, die aus einem
+      anderen Datenleck stammten. MIP zahlte einen nicht genannten Betrag an
+      die Gruppe The Gentlemen.
+    en: >-
+      According to Firth, about 400,000 records with email addresses, mobile
+      numbers, policy numbers and identity numbers are involved. The
+      attackers used an employee's credentials from another data breach. MIP
+      paid an undisclosed amount to the group The Gentlemen.
+sources:
+  - title: "Customers of 45 insurers exposed in South African cyber breach"
+    publisher: "TechCentral"
+    url: https://techcentral.co.za/customers-45-insurers-exposed-cyber-breach/286139/
+    kind: media
+    publishedOn: "2026-09-15"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

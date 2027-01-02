@@ -1,0 +1,41 @@
+id: 2026-12-24-prefeitura-do-recife
+organization: prefeitura-do-recife
+title:
+  de: "Patientendaten der Stadt Recife bei Terminplattform betroffen"
+  en: "Patient data of the city of Recife affected at scheduling platform"
+summary:
+  de: >-
+    Die brasilianische Stadt Recife informierte Patienten über einen
+    Angriff auf die Terminplattform Absens eines externen Anbieters. Er
+    fand am 19. Dezember 2026 statt, die Stadt erfuhr am 21. Dezember
+    davon. Es gibt Hinweise, dass eine Kopie des Patientenregisters
+    heruntergeladen wurde.
+  en: >-
+    The Brazilian city of Recife informed patients of an attack on the
+    scheduling platform Absens, run by an external provider. It took place
+    on 19 December 2026, and the city learned of it on 21 December. There
+    are indications that a copy of the patient register was downloaded.
+disclosedOn: "2026-12-24"
+occurred:
+  from: "2026-12-19"
+attackTypes: [data-breach, unauthorized-access]
+vector: third-party
+status: reported
+impact:
+  note:
+    de: >-
+      Das Register enthält Name, Nummer der Gesundheitskarte und Name der
+      Mutter, bei einigen auch Steuernummer, Telefon und Geburtsdatum.
+      Diagnosen sind nicht enthalten.
+    en: >-
+      The register contains name, health card number and mother's name, and
+      for some people also tax number, phone number and date of birth. It
+      contains no diagnoses.
+sources:
+  - title: "Tentativa de ataque hacker atinge serviço de saúde do Recife e prefeitura notifica pacientes"
+    publisher: "Jornal do Commercio"
+    url: https://jc.uol.com.br/pernambuco/2026/12/24/tentativa-de-ataque-hacker-atinge-servico-de-saude-do-recife-e-prefeitura-notifica-pacientes.html
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

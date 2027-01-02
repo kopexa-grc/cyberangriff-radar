@@ -1,0 +1,48 @@
+id: 2026-12-21-stamped
+organization: stamped
+title:
+  de: "Manipuliertes Bewertungsmodul von Stamped leitet Käufer auf gefälschte Shops"
+  en: "Tampered Stamped review widget redirects shoppers to fake stores"
+summary:
+  de: >-
+    Unbekannte veränderten ab dem 18. Dezember 2026 die zentrale Datei des
+    Bewertungsmoduls von Stamped, das Onlineshops einbinden. In 28
+    Shopify-Shops leitete der Schadcode einen Teil der mobilen Besucher
+    auf nachgebaute Shops um, die Zahlungen annahmen. Die Sicherheitsfirma
+    Reflectiz entdeckte den Vorfall. Stamped stellte die Datei am 21.
+    Dezember wieder her.
+  en: >-
+    From 18 December 2026, unknown attackers changed the central file of
+    the Stamped review widget that online stores embed. In 28 Shopify
+    stores the malicious code redirected a share of mobile visitors to
+    cloned stores that accepted payments. Security firm Reflectiz
+    discovered the incident. Stamped restored the file on 21 December.
+disclosedOn: "2026-12-21"
+occurred:
+  from: "2026-12-18"
+  to: "2026-12-21"
+attackTypes: [supply-chain, malware, fraud]
+status: reported
+impact:
+  note:
+    de: >-
+      Auf der Zielliste standen 42 Shops. Wie die Datei verändert werden
+      konnte und wie viele Käufer in den gefälschten Shops bezahlten, ist
+      nicht bekannt.
+    en: >-
+      The target list named 42 stores. How the file could be changed and how
+      many shoppers paid in the fake stores is not known.
+sources:
+  - title: "Reflectiz Agent Finds: Stamped.io Widget Compromised, Shopify Shoppers Redirected to Fake Stores"
+    publisher: "Reflectiz"
+    url: https://www.reflectiz.com/blog/stamped-io-widget-compromised-shopify-shoppers-redirected/
+    kind: researcher
+    publishedOn: "2026-12-21"
+    accessedOn: "2027-01-02"
+  - title: "Hacked review app sent shoppers to fake stores"
+    publisher: "Slate"
+    url: https://www.slate.co.il/en/news/2026-12-26-hacked-review-app-sends-shoppers-to-fake-stores
+    kind: media
+    publishedOn: "2026-12-26"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

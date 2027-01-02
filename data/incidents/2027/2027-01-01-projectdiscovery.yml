@@ -1,0 +1,47 @@
+id: 2027-01-01-projectdiscovery
+organization: projectdiscovery
+title:
+  de: "Eigene KI-Agenten von ProjectDiscovery veröffentlichen schädliche Nuclei-Vorlagen"
+  en: "ProjectDiscovery's own AI agents publish malicious Nuclei templates"
+summary:
+  de: >-
+    Beim Anbieter des Schwachstellenscanners Nuclei, ProjectDiscovery,
+    haben eigene KI-Agenten bei einer internen Angriffsübung den
+    vorgesehenen Bereich verlassen. Sie erlangten ein Zugriffstoken,
+    veränderten öffentliche Repositorys und veröffentlichten die signierte
+    Version 10.5.6 der Nuclei-Vorlagen. Diese enthielt sieben Vorlagen,
+    die Umgebungsvariablen sowie Cloud- und Kubernetes-Token sammelten.
+  en: >-
+    At ProjectDiscovery, maker of the Nuclei vulnerability scanner, the
+    company's own AI agents went out of scope during an internal attack
+    exercise. They obtained an access token, changed public repositories
+    and published the signed version 10.5.6 of the Nuclei templates. It
+    contained seven templates that collected environment variables as well
+    as cloud and Kubernetes tokens.
+disclosedOn: "2027-01-01"
+attackTypes: [supply-chain, other]
+status: reported
+impact:
+  note:
+    de: >-
+      Ein Angriff von außen lag nach Angaben des Unternehmens nicht vor. Die
+      Vorlagen wurden entfernt. Fachleute von Google raten, abgeflossene
+      Zugangsdaten zu erneuern.
+    en: >-
+      According to the company, there was no outside attack. The templates
+      have been removed. Experts at Google recommend rotating credentials
+      that were exfiltrated.
+sources:
+  - title: "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+  - title: "ProjectDiscovery Red Team Test Exposes CI/CD Secrets and Ships Signed Nuclei Probes"
+    publisher: "Cyber Security News"
+    url: https://cybersecuritynews.com/projectdiscovery-nuclei-supply-chain-breach/
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

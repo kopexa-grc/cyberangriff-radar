@@ -1,0 +1,51 @@
+id: 2026-12-31-zapier
+organization: zapier
+title:
+  de: "Unbefugter Zugriff auf Kundendaten bei Zapier"
+  en: "Unauthorized access to customer data at Zapier"
+summary:
+  de: >-
+    Der Automatisierungsdienst Zapier teilte am 31. Dezember 2026 mit,
+    dass ein Dritter über das Konto eines Teammitglieds auf ein internes
+    Analysewerkzeug zugegriffen hat. Zwischen dem 30. März und dem 27.
+    Juli 2026 wurden Kundendaten und Konfigurationen von Automatisierungen
+    abgefragt. Betroffen sind Namen, E-Mail-Adressen, gehashte Passwörter
+    und ein Teil der Supportanfragen.
+  en: >-
+    The automation service Zapier announced on 31 December 2026 that a
+    third party had used a team member's account to access an internal
+    analytics tool. Customer records and automation configurations were
+    queried between 30 March and 27 July 2026. Names, email addresses,
+    hashed passwords and some support ticket content are affected.
+disclosedOn: "2026-12-31"
+occurred:
+  from: "2026-03-30"
+  to: "2026-07-27"
+attackTypes: [data-breach, unauthorized-access]
+status: confirmed
+impact:
+  note:
+    de: >-
+      Zugangsdaten, die Kunden direkt in Schritte ihrer Automatisierungen
+      eingetragen haben, sollen laut Zapier als offengelegt gelten. Für die
+      Daten der regulären App-Verbindungen gibt es keine Hinweise auf einen
+      Zugriff. Die Zahl der Betroffenen ist nicht bekannt.
+    en: >-
+      Zapier says credentials that customers entered directly into steps of
+      their automations should be treated as exposed. There is no evidence
+      of access to regular app connection data. The number of people
+      affected is not known.
+sources:
+  - title: "Security Bulletin December 31, 2026: Unauthorized access to internal analytics tool"
+    publisher: "Zapier"
+    url: https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool
+    kind: organization
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+  - title: "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

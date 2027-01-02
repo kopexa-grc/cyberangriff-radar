@@ -1,0 +1,52 @@
+id: 2026-12-28-duncan-solutions
+organization: duncan-solutions
+title:
+  de: "Sicherheitsvorfall bei Duncan Solutions legt Zahlung von Parkstrafen lahm"
+  en: "Security incident at Duncan Solutions halts parking ticket payments"
+summary:
+  de: >-
+    Der US-Dienstleister Duncan Solutions, der für Städte Parkstrafen
+    abrechnet, bemerkte verdächtige Aktivitäten im Zahlungsportal eines
+    Kunden. Er schaltete daraufhin Online- und Telefonzahlungen für alle
+    Kunden ab. Betroffen sind unter anderem die Parkbehörde von
+    Philadelphia und die Stadt Milwaukee, die den Ausfall am 28. Dezember
+    2026 bekannt machten.
+  en: >-
+    The US service provider Duncan Solutions, which processes parking
+    citations for cities, noticed suspicious activity on one client's
+    payment portal. It then disabled online and phone payments for all
+    clients. Those affected include the Philadelphia Parking Authority and
+    the City of Milwaukee, which announced the outage on 28 December 2026.
+disclosedOn: "2026-12-28"
+attackTypes: [other, supply-chain]
+status: reported
+impact:
+  operationsDisrupted: true
+  note:
+    de: >-
+      Hinweise auf betroffene Kundendaten der Parkbehörde von Philadelphia
+      gab es nicht. Sie rechnete mit der Rückkehr der Zahlungen am 4. Januar
+      2027.
+    en: >-
+      There was no indication that customer data of the Philadelphia Parking
+      Authority was affected. It expected payments to return on 4 January
+      2027.
+related:
+  - organization: philadelphia-parking-authority
+    role: customer
+  - organization: city-of-milwaukee
+    role: customer
+sources:
+  - title: "Online and Phone Payments for Parking Citations and Permits Temporarily Unavailable"
+    publisher: "City of Milwaukee Department of Public Works"
+    url: https://urbanmilwaukee.com/pressrelease/online-and-phone-payments-for-parking-citations-and-permits-temporarily-unavailable/
+    kind: related-party
+    publishedOn: "2026-12-28"
+    accessedOn: "2027-01-02"
+  - title: "Philadelphia Parking Authority's online and phone payments down due to cybersecurity incident"
+    publisher: "Billy Penn"
+    url: https://billypenn.com/2026/12/29/philadelphia-parking-authority-online-phone-payments-disabled-cybersecurity/
+    kind: media
+    publishedOn: "2026-12-29"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

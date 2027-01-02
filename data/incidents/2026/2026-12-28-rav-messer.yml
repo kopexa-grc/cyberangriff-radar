@@ -1,0 +1,38 @@
+id: 2026-12-28-rav-messer
+organization: rav-messer
+title:
+  de: "Kontaktdaten und gehashte Passwörter bei Rav Messer abgeflossen"
+  en: "Contact details and hashed passwords leaked at Rav Messer"
+summary:
+  de: >-
+    Der israelische Mailingdienst Rav Messer wurde in der Nacht vom 26.
+    auf den 27. Dezember 2026 angegriffen. Ziel waren Server eines alten
+    Systems. Dabei flossen Kontaktdaten, Benutzernamen und gehashte
+    Passwörter ab.
+  en: >-
+    The Israeli mailing service Rav Messer was attacked overnight from 26
+    to 27 December 2026. The target was servers of an old system. Contact
+    details, usernames and hashed passwords were leaked.
+disclosedOn: "2026-12-28"
+occurred:
+  from: "2026-12-26"
+  to: "2026-12-27"
+attackTypes: [data-breach, unauthorized-access]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Ob auch Empfängerlisten und Schlüssel betroffen sind, wurde am 28.
+      Dezember noch geprüft.
+    en: >-
+      Whether recipient lists and keys are also affected was still being
+      checked on 28 December.
+sources:
+  - title: "Cyberattacks hit smoove and Rav Messer in Israel"
+    publisher: "Slate"
+    url: https://www.slate.co.il/en/news/2026-12-28-cyberattacks-hit-smoove-and-rav-messer-in-israel
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

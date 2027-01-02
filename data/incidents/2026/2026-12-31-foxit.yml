@@ -1,0 +1,53 @@
+id: 2026-12-31-foxit
+organization: foxit
+title:
+  de: "Angreifer erbeuten Zugangsdaten von Kunden aus der Foxit-Verwaltungskonsole"
+  en: "Attackers obtain customer credentials from the Foxit Admin Console"
+summary:
+  de: >-
+    Der PDF-Softwareanbieter Foxit informierte ab dem 31. Dezember 2026
+    Kunden über einen Angriff auf seine Verwaltungskonsole. Angreifer
+    nutzten eine Schwachstelle in der Trennung zwischen Kundenkonten und
+    gelangten an Einstellungen, SAML-Zugangsdaten und einige geheime
+    Schlüssel für Microsoft Entra ID. Foxit beobachtete danach unbefugte
+    Anmeldungen an Entra-ID-Anwendungen von Kunden.
+  en: >-
+    From 31 December 2026, PDF software provider Foxit informed customers
+    of an attack on its Admin Console. Attackers exploited a flaw in the
+    separation between customer accounts and obtained settings, SAML
+    credentials and some client secrets for Microsoft Entra ID. Foxit then
+    observed unauthorized sign-ins to customers' Entra ID applications.
+disclosedOn: "2026-12-31"
+occurred:
+  from: "2026-11-24"
+attackTypes: [unauthorized-access, data-breach, supply-chain]
+vector: vulnerability
+status: confirmed
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Foxit bemerkte den Angriff am 29. Dezember und führt erste Erkundungen
+      auf den 24. November zurück. Die Schwachstelle wurde am 30. Dezember
+      behoben. Bereits entwendete Schlüssel werden dadurch nicht ungültig,
+      Kunden sollen sie löschen. Die Zahl der betroffenen Kunden ist nicht
+      bekannt.
+    en: >-
+      Foxit noticed the attack on 29 December and traces first
+      reconnaissance back to 24 November. The flaw was fixed on 30 December.
+      This does not invalidate secrets already taken, and customers are
+      asked to delete them. The number of affected customers is not known.
+sources:
+  - title: "Foxit Provides Notice of Coordinated Cyberattack Affecting Foxit Systems"
+    publisher: "Foxit"
+    url: https://via.tt.se/pressmeddelande/4705320/foxit-provides-notice-of-coordinated-cyberattack-affecting-foxit-systems?lang=en&publisherId=259167
+    kind: organization
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+  - title: "Foxit Confirms Admin Console Breach"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

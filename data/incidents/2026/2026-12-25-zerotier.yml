@@ -24,17 +24,22 @@ occurred:
   from: "2026-12-18"
   to: "2026-12-22"
 attackTypes: [unauthorized-access, data-breach]
+vector: vulnerability
 status: reported
 impact:
   note:
     de: >-
       Ob die Angreifer die Controller-Schlüssel erlangt haben, ist nicht
       geklärt; Hinweise auf unbefugte Änderungen an Netzwerken liegen laut
-      ZeroTier nicht vor.
+      ZeroTier nicht vor. Ausgenutzt wurde mutmaßlich eine zuvor unbekannte
+      Schwachstelle in der älteren Plattform Legacy Central. Sie ist
+      inzwischen geschlossen.
     en: >-
       It has not been established whether the attackers obtained the
       controller keys; ZeroTier says it has found no evidence of
-      unauthorized network modifications.
+      unauthorized network modifications. The attackers are suspected of
+      having used a previously unknown vulnerability in the older Legacy
+      Central platform. It has since been patched.
 sources:
   - title: "ZeroTier confirms data breach, urges users to recreate their networks"
     publisher: "CyberInsider"
@@ -48,4 +53,10 @@ sources:
     kind: media
     publishedOn: "2026-12-26"
     accessedOn: "2026-12-29"
-reviewedAt: "2026-12-29"
+  - title: "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
+    kind: media
+    publishedOn: "2026-12-31"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

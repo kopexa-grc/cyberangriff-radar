@@ -1,61 +1,73 @@
 id: 2026-09-22-fbi
 organization: fbi
 title:
-  de: Erpressergruppe ShinyHunters behauptet Einbruch in das FBI-Jobportal FBIJobs.gov
-  en: Extortion group ShinyHunters claims breach of the FBI job portal FBIJobs.gov
+  de: "FBI meldet Datenabfluss nach Angriff der Gruppe ShinyHunters"
+  en: "FBI reports data compromise after attack by the group ShinyHunters"
 summary:
   de: >-
-    Die Erpressergruppe ShinyHunters behauptete am 22. September 2026, in das
-    Jobportal FBIJobs.gov der US-Bundespolizei FBI eingedrungen zu sein und
-    Daten zu nahezu allen FBI-Agenten sowie zu Bewerbern gestohlen zu haben,
-    wie heise online unter Berufung auf Reuters berichtet. Das FBI erklärte am
-    23. September 2026 laut NBC News, ihm sei die Behauptung einer
-    Kompromittierung des Portals bekannt und es untersuche sie; wo der
-    Einbruch erfolgt sei, sei noch nicht geklärt. Einen Einbruch in eigene
-    Systeme bestätigte das FBI nicht; es arbeite mit den Dienstleistern
-    zusammen, die das Portal unterstützen. Reuters glich laut heise online
-    einen Teil einer Stichprobe mit rund 5.000 Einträgen mit anderen
-    Datenbeständen ab und fand in mindestens zehn Fällen übereinstimmende
-    Angaben. Das Portal war laut den Berichten nicht erreichbar.
+    Die Erpressergruppe ShinyHunters behauptete am 22. September 2026, in
+    das Jobportal FBIJobs.gov der US-Bundespolizei FBI eingedrungen zu
+    sein und Daten zu nahezu allen FBI-Agenten sowie zu Bewerbern
+    gestohlen zu haben, wie heise online unter Berufung auf Reuters
+    berichtet. Das FBI erklärte am 23. September 2026 laut NBC News, ihm
+    sei die Behauptung einer Kompromittierung des Portals bekannt und es
+    untersuche sie; wo der Einbruch erfolgt sei, sei noch nicht geklärt.
+    Einen Einbruch in eigene Systeme bestätigte das FBI nicht; es arbeite
+    mit den Dienstleistern zusammen, die das Portal unterstützen. Reuters
+    glich laut heise online einen Teil einer Stichprobe mit rund 5.000
+    Einträgen mit anderen Datenbeständen ab und fand in mindestens zehn
+    Fällen übereinstimmende Angaben. Das Portal war laut den Berichten
+    nicht erreichbar. Im Dezember wurde bekannt, dass das FBI den Kongress
+    über die Kompromittierung persönlicher Daten informiert hat.
   en: >-
     The extortion group ShinyHunters claimed on 22 September 2026 to have
     breached FBIJobs.gov, the job portal of the US Federal Bureau of
     Investigation, and to have stolen data on nearly all FBI agents and on
-    applicants, as heise online reports with reference to Reuters. According
-    to NBC News, the FBI said on 23 September 2026 that it was aware of the
-    claim of a compromise of the portal and was investigating it; the point of
-    the breach was still undetermined. The FBI did not confirm a breach of its
-    own systems and said it was working with the service providers that
-    support the portal. According to heise online, Reuters compared part of a
-    sample of about 5,000 entries with other data sets and found matching
-    details in at least ten cases. According to the reports, the portal was
-    not accessible.
+    applicants, as heise online reports with reference to Reuters.
+    According to NBC News, the FBI said on 23 September 2026 that it was
+    aware of the claim of a compromise of the portal and was investigating
+    it; the point of the breach was still undetermined. The FBI did not
+    confirm a breach of its own systems and said it was working with the
+    service providers that support the portal. According to heise online,
+    Reuters compared part of a sample of about 5,000 entries with other
+    data sets and found matching details in at least ten cases. According
+    to the reports, the portal was not accessible. In December it became
+    known that the FBI had informed Congress that personal information had
+    been compromised.
 disclosedOn: "2026-09-22"
 attackTypes: [data-breach, unauthorized-access]
-status: claimed
+status: reported
 impact:
   note:
     de: >-
-      Alle Angaben zum Umfang stammen von der Gruppe und sind nicht bestätigt:
+      Die folgenden Angaben stammen von der Gruppe und sind nicht bestätigt:
       Gegenüber NBC News erklärte sie, das Portal am 21. September 2026
-      gehackt, danach auf weitere Programme der Behörde zugegriffen und 2 bis
-      3 Terabyte an Dateien entwendet zu haben; laut BBC spricht sie von rund
-      60.000 aktuellen und ehemaligen FBI-Beschäftigten und gibt an, eine
-      Schwachstelle in einem Oracle-Cloud-Speichersystem ausgenutzt zu haben
-      (jeweils laut heise online). Die Stichprobe enthielt laut heise online
-      Namen, Wohnanschriften, Sozialversicherungsnummern und Arbeitsbereiche.
-      Eine frühere FBI-Beamtin bestätigte gegenüber NBC News die Echtheit
-      eines Beispieldokuments.
+      gehackt, danach auf weitere Programme der Behörde zugegriffen und 2
+      bis 3 Terabyte an Dateien entwendet zu haben; laut BBC spricht sie von
+      rund 60.000 aktuellen und ehemaligen FBI-Beschäftigten und gibt an,
+      eine Schwachstelle in einem Oracle-Cloud-Speichersystem ausgenutzt zu
+      haben (jeweils laut heise online). Die Stichprobe enthielt laut heise
+      online Namen, Wohnanschriften, Sozialversicherungsnummern und
+      Arbeitsbereiche. Eine frühere FBI-Beamtin bestätigte gegenüber NBC
+      News die Echtheit eines Beispieldokuments. Nach einem Bericht des FBI
+      an den Kongress sind persönliche Daten von mindestens 100.000 Menschen
+      kompromittiert, die endgültige Zahl dürfte deutlich höher liegen. Das
+      geht aus einem Brief des Abgeordneten Jamie Raskin vom 9. Dezember
+      2026 hervor.
     en: >-
-      All statements on the scope come from the group and are unconfirmed: it
+      The following statements come from the group and are unconfirmed: it
       told NBC News that it hacked the portal on 21 September 2026, then
       accessed other programs of the agency and took 2 to 3 terabytes of
       files; according to the BBC, it speaks of about 60,000 current and
-      former FBI employees and says it exploited a vulnerability in an Oracle
-      cloud storage system (both as reported by heise online). According to
-      heise online, the sample contained names, home addresses, Social
-      Security numbers and areas of work. A former FBI official confirmed the
-      authenticity of a sample document to NBC News.
+      former FBI employees and says it exploited a vulnerability in an
+      Oracle cloud storage system (both as reported by heise online).
+      According to heise online, the sample contained names, home addresses,
+      Social Security numbers and areas of work. A former FBI official
+      confirmed the authenticity of a sample document to NBC News. According
+      to an FBI report to Congress, personal information of at least 100,000
+      people has been compromised, and the final number is likely to be
+      significantly higher. This is stated in a letter by Congressman Jamie
+      Raskin dated 9 December 2026.
 actor:
   name: ShinyHunters
   attributedBy: ShinyHunters (own claim), as reported by NBC News
@@ -77,4 +89,10 @@ sources:
     url: https://www.heise.de/news/ShinyHunters-weiter-aktiv-Details-zu-FBI-Datendiebstahl-11469449.html
     kind: media
     accessedOn: "2026-12-13"
-reviewedAt: "2026-12-13"
+  - title: "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people"
+    publisher: "BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/
+    kind: media
+    publishedOn: "2026-12-10"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

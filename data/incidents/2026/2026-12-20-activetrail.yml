@@ -1,0 +1,47 @@
+id: 2026-12-20-activetrail
+organization: activetrail
+title:
+  de: "Kontaktdaten aus Mailingdienst ActiveTrail gestohlen"
+  en: "Contact data stolen from mailing service ActiveTrail"
+summary:
+  de: >-
+    Beim israelischen E-Mail-Marketingdienst ActiveTrail wurden Namen,
+    E-Mail-Adressen und Telefonnummern gestohlen. Das Unternehmen
+    entdeckte den unbefugten Zugriff am 16. Dezember 2026 und informierte
+    seine Kunden. Die israelische Nationalbibliothek teilte ihren
+    Abonnenten mit, dass deren Daten wahrscheinlich betroffen sind.
+  en: >-
+    Names, email addresses and phone numbers were stolen from the Israeli
+    email marketing service ActiveTrail. The company detected the
+    unauthorized access on 16 December 2026 and informed its customers.
+    The National Library of Israel told its subscribers that their details
+    were likely exposed.
+disclosedOn: "2026-12-20"
+attackTypes: [data-breach, unauthorized-access, supply-chain]
+status: reported
+impact:
+  dataExfiltrated: true
+  note:
+    de: >-
+      Kartendaten, Ausweisnummern und Passwörter sind laut ActiveTrail nicht
+      abgeflossen. Die Zahl der Betroffenen ist nicht bekannt.
+    en: >-
+      According to ActiveTrail, no card details, ID numbers or passwords
+      were leaked. The number of people affected is not known.
+related:
+  - organization: national-library-of-israel
+    role: customer
+sources:
+  - title: "Israeli firm ActiveTrail suffers data breach exposing personal information"
+    publisher: "The Jerusalem Post"
+    url: https://www.jpost.com/israel-news/article-918825
+    kind: media
+    publishedOn: "2026-12-21"
+    accessedOn: "2027-01-02"
+  - title: "Israel reports data leaks at 3 suppliers to businesses"
+    publisher: "Slate"
+    url: https://www.slate.co.il/en/news/2026-12-23-israel-reports-data-leaks-at-3-business-suppliers
+    kind: media
+    publishedOn: "2026-12-23"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

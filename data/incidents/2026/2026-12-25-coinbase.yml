@@ -25,17 +25,23 @@ impact:
   operationsDisrupted: false
   note:
     de: >-
-      Coinbase sprach von einem kleinen Betrag und nannte keine Summe. The
-      Block wertete die Blockchain-Daten aus und kam auf 43 Wallets, die rund
-      81,4 Millionen USDC und cbBTC im Wert von etwa 5 Millionen US-Dollar
-      abzogen. Zwei dieser Wallets hatten demnach schon am 20. und
-      23. Dezember kleinere Beträge abgehoben.
+      Coinbase sprach zunächst von einem kleinen Betrag. The Block wertete
+      die Blockchain-Daten aus und kam auf 43 Wallets, die rund 81,4
+      Millionen USDC und cbBTC im Wert von etwa 5 Millionen US-Dollar
+      abzogen. Zwei dieser Wallets hatten demnach schon am 20. und 23.
+      Dezember kleinere Beträge abgehoben. In einer Auswertung vom 29.
+      Dezember bezifferte Coinbase den Verlust auf rund 87,5 Millionen
+      US-Dollar. Der Angreifer versuchte 298 falsche Einzahlungen über 54
+      Konten und nutzte einen Fehler in der Prüfung von Solana-Einzahlungen.
     en: >-
-      Coinbase described the loss as a small amount and gave no figure. The
-      Block analysed the blockchain data and counted 43 wallets that withdrew
-      about 81.4 million USDC and around 5 million US dollars' worth of cbBTC.
-      Two of these wallets had already withdrawn smaller amounts on 20 and
-      23 December, it reports.
+      Coinbase initially described the loss as a small amount. The Block
+      analysed the blockchain data and counted 43 wallets that withdrew
+      about 81.4 million USDC and around 5 million US dollars' worth of
+      cbBTC. Two of these wallets had already withdrawn smaller amounts on
+      20 and 23 December, it reports. In a post-mortem on 29 December,
+      Coinbase put the loss at around 87.5 million US dollars. The attacker
+      attempted 298 fraudulent deposits across 54 accounts and exploited a
+      flaw in the verification of Solana deposits.
 sources:
   - title: "Coinbase Confirms Exploit Amid $80M Withdrawal Reports"
     publisher: "Cointelegraph"
@@ -49,5 +55,11 @@ sources:
     kind: media
     publishedOn: "2026-12-26"
     accessedOn: "2026-12-27"
+  - title: "Coinbase confirms $87.5M loss from Christmas Day exploit"
+    publisher: "Cointelegraph"
+    url: https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit
+    kind: media
+    publishedOn: "2026-12-30"
+    accessedOn: "2027-01-02"
 blog: coinbase-hack-einzahlungsfehler-firmengelder
-reviewedAt: "2026-12-27"
+reviewedAt: "2027-01-02"

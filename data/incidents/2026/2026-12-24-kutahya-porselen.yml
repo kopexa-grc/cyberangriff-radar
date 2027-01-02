@@ -1,0 +1,47 @@
+id: 2026-12-24-kutahya-porselen
+organization: kutahya-porselen
+title:
+  de: "Bestelldaten aus dem Onlineshop von Kütahya Porselen abgegriffen"
+  en: "Order data accessed in the Kütahya Porselen online shop"
+summary:
+  de: >-
+    Bei dem Porzellanhersteller Kütahya Porselen in der Türkei griffen
+    Angreifer am 13. und 14. Dezember 2026 auf Bestelldaten von Kunden des
+    Onlineshops zu. Das Unternehmen bemerkte dies am 17. Dezember und
+    meldete es der Datenschutzbehörde KVKK. Die Angreifer nutzten eine
+    Schwachstelle in der Bestellschnittstelle der eingesetzten
+    Shopsoftware. Betroffen sind Namen, Lieferadressen, Telefonnummern,
+    E-Mail-Adressen und Bestelldaten.
+  en: >-
+    At the porcelain maker Kütahya Porselen in Turkey, attackers accessed
+    order data of online shop customers on 13 and 14 December 2026. The
+    company noticed this on 17 December and reported it to the data
+    protection authority KVKK. The attackers exploited a vulnerability in
+    the order interface of the shop software in use. Names, delivery
+    addresses, phone numbers, email addresses and order details are
+    affected.
+disclosedOn: "2026-12-24"
+occurred:
+  from: "2026-12-13"
+  to: "2026-12-14"
+attackTypes: [data-breach, unauthorized-access]
+vector: vulnerability
+status: reported
+impact:
+  note:
+    de: >-
+      Betroffen sind laut Unternehmen nur Bestellungen ohne Kundenkonto und
+      über Marktplätze. Bestätigt war der Abfluss zunächst für sieben
+      Personen, die Prüfung läuft.
+    en: >-
+      According to the company, only guest orders and marketplace orders are
+      affected. The leak was initially confirmed for seven people, and the
+      review continues.
+sources:
+  - title: "Kütahya Porselen müşterilerinin kişisel bilgileri ele geçirildi"
+    publisher: "LOG"
+    url: https://www.log.com.tr/kutahya-porselen-musterilerinin-kisisel-bilgileri-ele-gecirildi/
+    kind: media
+    publishedOn: "2026-12-24"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

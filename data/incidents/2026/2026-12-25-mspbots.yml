@@ -1,0 +1,51 @@
+id: 2026-12-25-mspbots
+organization: mspbots
+title:
+  de: "Angreifer nutzen Zugänge von MSPbots für Zugriffe auf IT-Dienstleister"
+  en: "Attackers use MSPbots access to reach IT service providers"
+summary:
+  de: >-
+    MSPbots, ein Anbieter von Automatisierungssoftware für
+    IT-Dienstleister, meldete am 25. Dezember 2026 einen Einbruch.
+    Angreifer nutzten Anwendungen und gespeicherte Schlüssel des
+    Anbieters, um auf Microsoft-365-Umgebungen und die
+    Dokumentationssoftware IT Glue von Kunden zuzugreifen. MSPbots
+    forderte heutige und frühere Kunden auf, alle erteilten Zugänge zu
+    widerrufen.
+  en: >-
+    MSPbots, a provider of automation software for managed service
+    providers, disclosed a breach on 25 December 2026. Attackers used the
+    provider's applications and stored secrets to access customers'
+    Microsoft 365 environments and the documentation software IT Glue.
+    MSPbots asked current and former customers to revoke all access they
+    had granted.
+disclosedOn: "2026-12-25"
+attackTypes: [unauthorized-access, data-breach, supply-chain]
+status: reported
+impact:
+  note:
+    de: >-
+      Laut dem Firmenchef wurden IT-Glue-Zugangsdaten von etwa zehn Kunden
+      offengelegt. Die Sicherheitsfirma Huntress deaktivierte vorsorglich
+      mehr als 1.000 MSPbots-Anwendungen bei ihren Kunden. Der Zugangsweg zu
+      MSPbots und die Zahl der Betroffenen sind nicht bekannt.
+    en: >-
+      According to the chief executive, IT Glue credentials of about ten
+      customers were exposed. As a precaution, security firm Huntress
+      disabled more than 1,000 MSPbots applications at its customers. How
+      the attackers got into MSPbots and how many customers are affected is
+      not known.
+sources:
+  - title: "MSPbots Tells MSPs to Revoke Every API Key and Microsoft 365 App After Attackers Used Its Access"
+    publisher: "SMTPedia"
+    url: https://smtpedia.com/mspbots-breach-revoke-api-keys-microsoft-365-entra-apps/
+    kind: media
+    publishedOn: "2026-12-26"
+    accessedOn: "2027-01-02"
+  - title: "HaloPSA and MSPbots Security Incidents: What MSPs Must Do"
+    publisher: "Channel Insider"
+    url: https://www.channelinsider.com/security/halopsa-mspbots-security-incidents-msp-response/
+    kind: media
+    publishedOn: "2026-12-28"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

@@ -1,0 +1,42 @@
+id: 2026-12-31-datadog
+organization: datadog
+title:
+  de: "Unbefugter Zugriff auf Partnerdaten bei Datadog"
+  en: "Unauthorized access to partner data at Datadog"
+summary:
+  de: >-
+    Beim US-Anbieter Datadog gelangte ein Dritter mit erbeuteten
+    Zugangsdaten eines Mitarbeiters in ein System mit API- und
+    Anwendungsschlüsseln von Organisationen aus dem Partnerprogramm. Das
+    berichtete The Hacker News unter Berufung auf Reuters und eine
+    Mitteilung des Unternehmens. Der Zugriff wurde am 29. Dezember 2026
+    entdeckt. Aus den betroffenen Organisationen wurden begrenzt Daten
+    gelesen.
+  en: >-
+    At US provider Datadog, a third party used leaked employee credentials
+    to enter a system holding API and application keys of organizations in
+    its partner programme. This was reported by The Hacker News, citing
+    Reuters and a company notice. The access was discovered on 29 December
+    2026. Limited data was read from the affected organizations.
+disclosedOn: "2026-12-31"
+attackTypes: [unauthorized-access, data-breach]
+vector: stolen-credentials
+status: reported
+impact:
+  note:
+    de: >-
+      Datadog benachrichtigte eine kleine Zahl von Partnern. Die Umgebung
+      für US-Behörden und andere Systeme sind nach Angaben des Unternehmens
+      nicht betroffen.
+    en: >-
+      Datadog notified a small number of partners. According to the company,
+      its environment for US government customers and other systems are not
+      affected.
+sources:
+  - title: "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens"
+    publisher: "The Hacker News"
+    url: https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"

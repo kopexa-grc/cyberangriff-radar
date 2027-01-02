@@ -9,19 +9,18 @@ summary:
     Dezember 2026 einen Sicherheitsvorfall bei ihren Krypto-Wallets
     festgestellt. Sie sperrte nach eigenen Angaben vorsorglich den Zugang
     zur Plattform. Das Unternehmen untersucht den Vorfall und verfolgt die
-    Mittel gemeinsam mit Branchenpartnern und Behörden. Zu möglichen
-    Verlusten der Kunden machte es keine Angaben.
+    Mittel gemeinsam mit Branchenpartnern und Behörden.
   en: >-
     Brazilian crypto exchange Brasil Bitcoin identified a security incident
     involving its crypto wallets on the morning of 29 December 2026. It says
     it suspended access to the platform as a precaution. The company is
     investigating the incident and tracing the funds together with industry
-    partners and authorities. It gave no information on possible customer
-    losses.
+    partners and authorities.
 disclosedOn: "2026-12-29"
 occurred:
   from: "2026-12-29"
 attackTypes: [unauthorized-access]
+vector: vulnerability
 status: reported
 impact:
   operationsDisrupted: true
@@ -29,11 +28,17 @@ impact:
     de: >-
       Die Sicherheitsfirma Scam Sniffer schätzt die verdächtigen Abflüsse
       auf 6,7 Millionen US-Dollar über 15 Blockchains. Das Unternehmen hat
-      keinen Betrag bestätigt.
+      keinen Betrag bestätigt. Am 1. Januar 2027 wurde bekannt, dass Kunden
+      nach Angaben der Börse keine finanziellen Verluste erleiden sollen.
+      Die ausgenutzte Schwachstelle ist gefunden, die Plattform war weiter
+      nicht erreichbar.
     en: >-
       Security firm Scam Sniffer estimates the suspicious outflows at 6.7
       million US dollars across 15 blockchains. The company has not
-      confirmed any amount.
+      confirmed any amount. On 1 January 2027 it was reported that,
+      according to the exchange, customers will not suffer any financial
+      losses. The exploited vulnerability has been identified, and the
+      platform remained offline.
 sources:
   - title: "Brasil Bitcoin suspende acesso à plataforma após ataque hacker"
     publisher: "Times Brasil | CNBC"
@@ -47,4 +52,10 @@ sources:
     kind: media
     publishedOn: "2026-12-30"
     accessedOn: "2026-12-30"
-reviewedAt: "2026-12-30"
+  - title: "Brasil Bitcoin pledges no customer losses after security breach as platform remains offline"
+    publisher: "crypto.news"
+    url: https://crypto.news/brasil-bitcoin-pledges-no-customer-losses-security-breach/
+    kind: media
+    publishedOn: "2027-01-01"
+    accessedOn: "2027-01-02"
+reviewedAt: "2027-01-02"
